@@ -14,7 +14,7 @@
 \newcommand{\linesdraft}{\href{../03_lines_and_broken_fibrations/marked_caps_and_the_last_zero_circle.pdf}{marked-cap manuscript}}
 \title{The last twisted zero circle and smooth recognition\\of a homotopy four-sphere}
 \author{Drafted for Edward B. Baker III}
-\date{Initial manuscript, 29 November 2026}
+\date{Revised 29 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -27,9 +27,10 @@ on its components and formulate a geometric question about the choice of
 that current. A strict upper bound on its largest boundary density excess
 would give a smooth collar all along the circle. The density gap also
 makes this a finite family of tests at one scale on one current. We
-identify the additional disk, framing and extension problems required to
-turn a collar into a proof, and a direct pole-form criterion that would
-bypass these problems.
+show that a single exterior area measurement detects the entire collar.
+Independently, positive characteristic action on a smooth four-ball
+enclosing the zero circle gives a cap-relative positive replacement.
+Two short negative-action orbits obstruct small changes of the thin tube.
 \end{abstract}
 
 \section{What a proof on every smooth type requires}
@@ -300,6 +301,83 @@ Proposition~\ref{prop:selection} for at least one preparation on each
 smooth type entering the one-circle case. A bound for all preparations
 would be stronger. Neither bound has been obtained.
 
+\subsection{One exterior measurement for the full circle}
+
+The equatorial sheet carries area that is forced by its signed degree.
+Subtracting that area before estimating concentration gives a test
+supported away from the entire zero circle. Fix one actual current \(C\)
+in the prepared exact tube. Write \(N^2=x^2+y^2+z^2\), let \(\ell\)
+be the downstairs length, and take \(R<R_{\rm exact}\) and \(s=R/4\)
+with \(2s<\ell/2\). Choose a smooth radial weight \(0\le w_R\le1\)
+equal to one through \(R/2\) and zero from \(R\) onward. Put
+\begin{equation}\label{eq:whole-tube}
+ E_R=P-C\big((1-w_R)\bar\omega\big)
+          -\ell\int_0^R w_R(n)n\,dn .
+\end{equation}
+
+\begin{proposition}[Exterior criterion]\label{prop:whole-tube}
+The current \(C\) has a full embedded boundary collar if and only if,
+at some admissible \(R\), \(E_R<b_\chi (R/4)^3/50\).
+On a full collar \(E_R=O(R^4)\) as \(R\downarrow0\). In the presence
+of an exceptional point that prevents a full collar,
+\(E_R\ge b_\chi(R/4)^3/50\) at every admissible radius.
+\end{proposition}
+\begin{proof}
+On the punctured tube let \(\pi(t,x,y,z)=(t,N)\). The projection
+descends through the twist. The preimage of a compact subannulus is
+compact in the ambient punctured tube. There the projected integration
+current is closed and has top dimension on the cylinder, so is an
+integer multiple of the oriented base. Slicing at a regular radius
+identifies the multiple with the exterior meridional degree \(+1\) for
+the base orientation \(dt\wedge dN\). Indeed the inner boundary of
+an exterior truncation is oriented by \(+dt\). The current energy has
+density \(\lambda=\sqrt{N^2+3z^2}\) with respect to its oriented flat
+area. Since \(dt,dN\) are orthonormal and \(\lambda\ge N\), the measure
+\[
+ d\nu=\bar\omega|_C-(N\,dt\wedge dN)|_C
+\]
+is nonnegative on this current. Finite energy bounds both terms
+absolutely, so the base integral identity extends down to \(N=0\)
+by excision. Thus \(E_R=\int_C w_R\,d\nu\).
+
+The centered cutoff factors through \(\pi\), since the squared distance
+to \(v\) is \(d_Z(t,v)^2+N^2\) on its support. Its base integral against
+\(N\,dt\,dN\) is \(2b_\chi s^3/3\). The support lies where \(w_R=1\).
+Consequently every center obeys
+\[
+ 0\le b_\chi s^3(D_s^C(v)-2/3)
+    =\int_C\chi(r_v/s)\,d\nu \le E_R .
+\]
+The fixed-current density gap gives the forward certificate and the
+cubic lower bound in the singular case.
+
+Conversely a full equatorial collar has the local parametrization
+\((t,N)\mapsto(t,N u(t,N))\), where \(|u|=1\), the axial component
+\(u_z=O(N)\), and both first derivatives of \(u\) are bounded. This
+follows from the smooth equatorial graph \(z=O(\rho^2)\) and
+\(N/\rho=1+O(\rho^2)\). Compactness gives one tube containing only this
+collar. The induced metric in these coordinates is
+\(I+N^2(\partial_i u\cdot\partial_j u)_{ij}\). Its area factor and
+\(\lambda/N\) are both \(1+O(N^2)\). The excess against \(dt\,dN\)
+is \(O(N^3)\), so integration gives \(E_R=O(R^4)\).
+\end{proof}
+
+Only one signed exterior pairing enters \eqref{eq:whole-tube}.
+Its smooth test \((1-w_R)\bar\omega\) vanishes on a neighborhood of
+\(Z\). If \(Q\) approximates the exterior pairing on the actual current
+within \(\epsilon_Q\), its certified lower bound is \(Q-\epsilon_Q\).
+Use upper endpoints for \(P,\epsilon_Q\), and lower endpoints for the
+baseline integral and threshold. No center mesh or axis-excision error
+enters this measurement. Weak convergence of the defining monopole
+subsequence supplies no error rate for a finite parameter. In particular
+\(d((1-w_R)\bar\omega)=-dw_R\wedge\bar\omega\) can be nonzero on the
+transition, so the bundle class alone does not determine \(Q\).
+The extra cone has sharp whole-tube excess \(4\pi R^3/(3\sqrt3)\);
+its mean centered excess is proportional to \(s/\ell\) although its
+peak is constant. These computations explain the cubic scale in the
+criterion. A certified exterior lower bound on some current for each
+smooth type remains open.
+
 \section{From an annulus to a relative modification}
 
 A normal meridian supplies a restriction even on constructions which vary
@@ -348,6 +426,172 @@ positive-plane construction of Section~1. This class compactifies
 smoothly at \(p\), and its zero-free pole form gives recognition.
 \end{proof}
 
+\section{A ball enclosing the zero circle}
+
+There is a separate way to use a smooth spanning disk. In the interior
+of the simply connected original core, any smooth embedded circle can
+be moved into a coordinate ball by ambient isotopy. Indeed, in a smooth
+one-parameter homotopy to a small round embedded circle, coincident
+distinct parameters have a three-dimensional source and a diagonal of
+codimension four. Failure of immersion has codimension four on the
+two-dimensional parameter space. Relative transversality and isotopy
+extension give the claim \cite[Ch.~3, \S2 and Ch.~8, \S1]{Hirsch1976DifferentialTopology}.
+Pulling back the round disk and a slightly larger ball gives a smooth
+embedded spanning disk and a smooth closed four-ball containing \(Z\).
+
+More precisely, prescribe an embedded parametrized inward collar germ
+and an ordered oriented normal two-frame along it. In the spin core,
+some smooth spanning disk realizes that framed germ exactly when the
+four-frame consisting of positive boundary tangent, inward tangent and
+normal pair has a nonclosed spin lift, as for a round planar disk.
+To see this, first straighten the collar of the unframed disk to the
+given germ. The inward normal directions along the circle are homotopic
+as sections of its trivial oriented three-plane bundle, since
+\(\pi_1(S^2)=0\). Collar straightening and ambient isotopy extend the
+identification. An extending normal frame for this disk differs from
+the desired frame along the boundary by \(k\) turns. In a trivialization
+over the disk its tangent boundary pair makes one turn, giving the
+stated criterion modulo two. For even \(k\) the loop of rotations of
+the three-dimensional normal space which fixes the inward ray and
+rotates its complement \(k\) times contracts in \(SO(3)\).
+Interpolate radially in a tube using this contraction, taking it constant
+at both ends of the radial interpolation. This gives a diffeomorphism
+fixing the straightened collar germ, identity near the outer tube,
+which carries the old disk and frame to a disk realizing the requested
+frame. A fixed disk still requires integer winding zero. A smooth disk
+obtained this way has no prescribed relation to the holomorphic
+normalization or pointwise positivity of the original form on its interior.
+
+\begin{proposition}[An enclosing ball with positive action]\label{prop:contact-ball}
+On the original puncture, let \(B\) be a smoothly parametrized closed
+four-ball containing the entire zero set in its interior, disjoint
+from the fixed end and its attaching collar. Write \(H=\partial B\)
+with its outward orientation and \(d\alpha=\omega\) on the puncture.
+For a positive volume form \(v\) on \(H\), define
+\(\iota_X v=\omega|_H\), and let \(\Phi_t\) denote its flow.
+If every invariant probability measure has
+\(\int_H\alpha(X)\,d\mu>0\), there is a smooth closed positive
+replacement equal to \(\omega\) on a collar of \(H\) and throughout the
+exterior. In particular the given marked puncture admits a zero-free
+pole form for a suitable compactifying conformal class.
+\end{proposition}
+\begin{proof}
+Put \(g=\alpha(X)\). For some \(T>0\), its time average \(G_T\) has
+positive minimum on \(H\). Otherwise empirical measures over intervals
+of unbounded length started at nonpositive averages have an invariant
+weak limit of nonpositive action. On \(H\) define
+\[
+ f_T=T^{-1}\int_0^T(T-t)\,g\circ\Phi_t\,dt .
+\]
+Then \(g+Xf_T=G_T\). Extend \(f_T\) to a collar and put
+\(\lambda=\alpha+df_T\). The associated Liouville field points out of
+\(B\) since \(\lambda\wedge\omega|_H=G_T v>0\).
+Conversely an outward primitive gives strict positivity for all
+invariant probabilities since \(H^1(H)=0\). This is the positive
+case of McDuff's criterion \cite[Theorem~5.2]{McDuff1987Convex}.
+
+The complement of \(B\) out to a standard end sphere is a strong
+symplectic cobordism from \(H\) to the standard contact \(S^3\).
+It is the original homotopy sphere with two smoothly parametrized balls
+removed. In this case the ordinary monopole Floer cobordism maps act
+as the identity on the sphere groups, over \(\mathbb F_2\)
+\cite[p.~4 of the preprint]{Gerig2021Homotopy}. Echeverria's
+naturality theorem sends the standard nonzero contact class to the
+inner contact class in the canonical spin-c structure
+\cite[Theorem~1, Corollaries~2 and~4]{Echeverria2020Naturality}.
+Thus the latter is nonzero and the oriented contact sphere is tight.
+
+Eliashberg identifies this contact structure with the standard one and
+gives smooth extension of a boundary diffeomorphism over the four-ball
+\cite[Theorems~2.1.1 and~2.4.1]{Eliashberg1992Contact}. In a
+coorientation-preserving contact parametrization of \(H\), the form
+\(\lambda|_H\) becomes \(k\lambda_0\), where \(k>0\) and \(\lambda_0\)
+is the standard radial primitive on the unit sphere. The radial graph
+of \(\sqrt{k}\) bounds a smooth star-shaped ball inducing this
+primitive. Liouville flow matches the collars with primitive
+\(e^t k\lambda_0\). Extend the inner collar identification over the
+two parametrized balls and pull back the standard form. The seam agrees
+on an open collar, giving the required endpoint and the original marked
+end. Apply the recognition result of Section~1.
+\end{proof}
+
+Linear interpolation gives a path of closed forms relative to the
+exterior. Control of singularities along this path would require
+additional input. The contact argument does not require any regularity
+or disk property of the chamber current. The exterior end sphere
+itself has positive contact action, but a proof that its compact
+inside is a smooth four-ball on every input would already be a
+recognition result.
+
+There is a stable obstruction to locating \(H\) close to the thin
+model tube. At \(N=R\) the outward orientation near the equator is
+\(-dt\wedge d\phi\wedge dz\). A positive characteristic generator is
+\[
+ (3z^2-R^2)\partial_t-3z\partial_\phi .
+\]
+The two deck-fixed orbits \(z=0,\ \phi=0,\pi\) each run through one
+turn with decreasing \(t\). Since \(\alpha=b_0+(P/\ell)dt+df_0\) on
+the tube, their action is \(\ell R^2/2-P<0\). The strict sign follows
+from \(P\ge\ell R'^2/2\) at any larger retained \(R'\), by the
+projected measure bound above. The bare tube admits closed changes of
+primitive with nonzero period. On an enclosing sphere all such changes
+are exact. In a section at a short orbit, with \(\theta=\phi-\phi_0\),
+the one-turn return downstairs is
+\[
+ (\theta,z)\longmapsto
+ \bigl(-\theta+3\ell z/(R^2-3z^2),-z\bigr).
+\]
+Both eigenvalues are \(-1\). The simple orbit and its strictly negative
+action persist on boundaries sufficiently \(C^2\)-close on its whole
+orbit neighborhood, independent of changes elsewhere. Thus a candidate
+sphere for Proposition~\ref{prop:contact-ball} must leave both of these
+local classes. The open geometric problem is to find one smooth enclosing
+ball with positive action for all invariant measures on the same boundary.
+
+\subsection{A signed disk test on the standard control}
+
+Gerig's actual matched Example~1.7
+\cite[Example~1.7]{Gerig2021Homotopy} distinguishes a condition on
+the boundary from a restriction on the replacement itself. Write
+\((z,w)\in\mathbb C^2\) in the original chart and \(\kappa>0\) for the
+core factor. On \(w=0\) the original form has planar restriction
+\(\kappa(|z|^2-\epsilon)dA_z\). On a round enclosing sphere of radius
+\(\sqrt{\epsilon}<r\le\sqrt{2\epsilon}\), the counterclockwise
+orbit of the characteristic has action
+\[
+ \kappa\pi r^2(r^2/2-\epsilon)\le0 .
+\]
+The sign holds on every enclosing ball inside this core that is
+invariant under \((z,w)\mapsto(z,-w)\). Indeed the outward normal
+at a fixed point lies in the fixed plane, so the planar slice is
+transverse and the boundary contains the whole \(w\)-plane in its
+tangent space there. The outer Jordan curve of the slice component
+containing the zero circle surrounds the radius-\(\sqrt{\epsilon}\)
+disk. The coefficient of \(dA_w\) is positive on the curve and it is
+a positive counterclockwise characteristic. Its action is the integral
+over the planar Jordan disk, including any holes of the slice. Enlarging
+this disk to radius \(\sqrt{2\epsilon}\) adds nonnegative density and
+gives integral zero. On a distant round sphere beyond the matching
+region the original form is standard and all Hopf orbits have positive
+action \(\pi r^2\).
+
+Suppose now that a smooth closed positive endpoint agrees with the
+original form on a collar of and outside the radius-\(\sqrt{2\epsilon}\)
+ball. Its integral on the full fixed planar disk is still zero:
+the difference of the forms has a compactly supported primitive in the
+open ball. In the oriented Cartesian \(z,w\) planes let \(a,b\) be the
+two pure coefficients and \(A\) the \(2\)-by-\(2\) matrix of mixed
+coefficients in \(dx_i\wedge dy_j\) order. The coefficient \(a\)
+is strictly positive near the rim and has zero integral over the disk.
+It must be negative somewhere and cross zero. Positivity of the square
+requires \(ab-\det A>0\), so \(\det A<0\) wherever \(a=0\).
+An invariant form has \(A=0\) on the fixed plane. Thus an invariant
+positive replacement with this fixed collar is impossible, even if
+the path leading to it can break the symmetry. A general positive
+replacement would have to mix the two planes with full rank somewhere.
+This use of the actual standard-sphere form neither selects a chamber
+current nor excludes a larger support.
+
 \section{An independent route to a positive result}
 
 A direct construction on the puncture can circumvent the disk problem.
@@ -374,15 +618,16 @@ The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pd
 gives an individual test and identifies the exterior matching conditions
 that have defeated the trials so far.
 
-There are consequently two ways for a bound to contribute to a proof.
-A density estimate must see where a \emph{selected current}
-places its area near every point of the last circle. A pole estimate
-must see where a \emph{selected residue} gives a nonvanishing form on
-the entire puncture. The former still needs relative disk geometry.
-The latter bypasses it if a construction supplies a complete cover
-on every smooth type. A successful named example would test the
-estimates or recognize that individual sphere. Universality would then
-require control of the geometry as the smooth presentation varies.
+The three approaches now have different outstanding premises. A bound
+on \eqref{eq:whole-tube} selects a collared current. Using that current
+for removal still requires interior geometry and a relative construction.
+Proposition~\ref{prop:contact-ball} gives a positive endpoint directly
+once one smoothly identified enclosing ball has the required boundary
+dynamics. A direct pole estimate seeks one residue surviving the entire
+puncture. The same smooth type, cap and pole data must be tracked through
+each proposed construction. An individual marked example can distinguish
+proposed bounds. The universal conclusion requires a successful construction
+on every type.
 
 \paragraph{Scope and provenance.}
 Prepared for Edward B. Baker III with OpenAI Codex assistance on
@@ -396,6 +641,11 @@ for a suitable preparation on each smooth type is open.
 The \href{../07_counterexample_tests/02_invariants/genus_pole_and_centered_twistor_tests.pdf}{pole and genus comparisons}
 give the dilation controls. The branch reference index links the
 primary readings, detailed arguments and independent replays.
+
+The 29 November revision at base \texttt{fe5ddadc2805} adds the
+whole-tube estimate, relative smooth disk criterion and contact-boundary
+argument. The dated LCP register identifies the independent mathematical
+replays and the hypotheses still open on arbitrary inputs.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

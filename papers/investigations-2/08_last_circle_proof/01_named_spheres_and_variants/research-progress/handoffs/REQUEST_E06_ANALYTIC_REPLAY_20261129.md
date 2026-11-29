@@ -1,0 +1,3 @@
+# NSV E06 · independent reconstruction of boundary obstruction, revision 1
+
+29 November 2026 for Edward B. Baker III, Codex lead, serving settings unavailable; independent gpt-6.2-sol/ultra dispatch. [Register](../REGISTER.md). Reconstruct [E02](../../notes/E02_BOUNDARY_PERIODS.md) on working base fe5ddadc2805 using the original master B08 flux note, E20 and E27. Verify both ASD test forms, norms, signs, boundary conditions and all constants for all real parameters, signed cap orientation, either physical mark, every allowed radius/net, fixed u1 and domain limitations. Check an exact self-dual control. Give counterexample or detailed calculation. Sole output reviews/E06_BOUNDARY_RECONSTRUCTION.md. No new search, shared edits or delegation.

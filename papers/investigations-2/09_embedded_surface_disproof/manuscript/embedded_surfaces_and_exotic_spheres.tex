@@ -27,9 +27,13 @@ ball. Alternatively, a properly embedded surface in the coordinate
 puncture of a given homotopy sphere could give the genus discrepancy
 directly. We derive the closed implication, the constraints imposed
 by the two original surgery belts in the minus Miller--Schupp example,
-and the signed relation to a closed filtration invariant. The smooth
-disk and the distinguishing embedded surface remain open construction
-problems.
+and the signed relation to a closed filtration invariant. For the signed \(16n68278\), a normalized disk movie must pass through
+a ribbon knot with at least thirteen crossings and two Maslov parities at a
+specified Alexander grade. A family of connected-sum movies fails the
+single-band test for every integer twist except two possible indices. On the native side
+the double of the signed Whitehead probe under connected sum has genus
+one or two in the puncture and genus two in the ordinary ball.
+Both distinguishing surface constructions remain open.
 \end{abstract}
 
 \section{A boundary comparison that survives closing}
@@ -205,6 +209,184 @@ search omitting some band isotopy classes can exclude only its stated
 class. Even exhaustion of the displayed event orders at a fixed
 complexity would leave disks with other Morse data open.
 
+\section{A necessary midpoint for the signed disk}
+
+Let \(K=16n68278\) with the increasing traversal of the signed diagram.
+Call \(J\) a ribbon successor of \(K\) if there is a smooth oriented
+ribbon concordance \(K\to J\) in \(S^3\times I\).
+
+\begin{proposition}[Midpoint with prescribed counts]\label{prop:counts}
+A disk for \(K\) with at most \(m\ge1\) minima and at most \(d\ge0\) maxima
+exists precisely when there is a ribbon successor \(J\) with a ribbon
+disk using at most \(m-1\) fusion saddles and a ribbon concordance
+\(K\to J\) using at most \(d\) births.
+\end{proposition}
+\begin{proof}
+Cut just above the first minimum to get an annulus from the unknot.
+Juh\'asz, Miller and Zemke rearrange the critical points of a connected
+knot cobordism into births, one fusion for each birth, the remaining
+saddles and then deaths \cite[proof of Proposition~4.1]{JMZ}. If the
+disk has \(m_0,d_0\) extrema of the two types, the first \(m_0-1\)
+merges produce a single knot \(J\). Restoring the bottom disk gives
+the ribbon disk for \(J\). By Euler characteristic the upper annulus
+has \(d_0\) saddles and \(d_0\) deaths. Reverse time to obtain the
+specified ribbon concordance; the spatial orientation of \(S^3\)
+stays fixed. Conversely glue the lower disk to the reverse concordance
+along oriented product collars. If exact instead of upper counts are
+desired, local cancelling minimum--saddle and saddle--maximum pairs
+supply any deficits. This rearrangement is relative to the outer knot
+and allows the intermediate levels and their markings to move.
+\end{proof}
+
+In particular every disk with two minima and one maximum admits the
+word \(BBMSX\). This identifies an existence test common to the six
+orders above. The test still requires a matched pair of embedded
+halves. In the opening trial the forward midpoint is the actual
+untied band of Friedl and Teichner \cite[Figure~1.1]{FT}. Its ribbon
+disk exterior group is \(\mathbb Z\ltimes\mathbb Z[1/2]\) by their
+Section~2, so their Alexander polynomial condition gives determinant
+\(9\). Backwards, birth a small split circle in a ball off arc~1 of
+\(K\) and merge it with that arc by the untwisted planar connected-sum
+band. The union of its rectangle and the circle's planar disk sweeps
+the detour back to the original arc. The midpoint is \(K\), with
+determinant \(1\), and the same ball supplies a disjoint maximum cap.
+The determinant rejects this match. Using the literal forward knot
+as the outgoing knot instead makes the two halves match by the same
+local isotopy. The authors' clarification identifies \(K(-2)=6_1\)
+and \(K(0)=9_{46}\) in its corrected band family
+\cite[Lemma~1 and Figure~2]{FTcorr}. The determinant argument avoids
+the erroneous isotopy in the original Section~7.
+
+\begin{proposition}[Crossings of the intermediate knot]\label{prop:cross}
+For every ribbon successor \(J\) of the signed \(K\) and every
+connected planar diagram \(D\) of \(J\) with \(n\) crossings,
+\[
+                        n\ge12+g_T(D)\ge13,
+\]
+where \(g_T(D)\) is the genus of the Turaev surface of \(D\).
+Moreover \(\widehat{HFK}(J;\mathbb F_2)\) has both Maslov parities
+in Alexander grading \(g_3(K)>0\).
+\end{proposition}
+\begin{proof}
+Genus detection and the graded Euler characteristic for knot Floer
+homology \cite{OSgenus,OSknot} give a nonzero group of Euler
+characteristic zero at \(A=g_3(K)\), since \(K\) is nontrivial and
+\(\Delta_K=1\) \cite[proof of Theorem~5.14]{DG}. Zemke's
+bigraded injection puts both parities at that grade for \(J\)
+\cite[Theorem~1.2]{Zemke}. The alternating-knot formula then
+excludes an alternating \(J\) \cite[Theorem~1.3]{OSalt}.
+
+Use unreduced rational Khovanov homology with the unknot in quantum
+degrees \(-1,1\). On the signed 16-crossing input the graded Euler
+coefficients at \(-13,+13\) are \(+1,-1\), respectively.
+Here is the finite calculation. For a resolution with \(r\) ones and
+\(k\) circles, add
+\[
+             (-1)^{r-9}q^{\,r+7-18}(q+q^{-1})^k
+\]
+over all \(2^{16}\) resolutions. The input has seven positive
+and nine negative crossings. For increasing odd quantum degrees
+from \(-13\) to \(13\) the resulting coefficients are
+\[
+  1,-2,2,-1,-1,2,-2,4,-2,1,1,-2,2,-1 .
+\]
+The state sum and its independent reconstruction use the same
+signed planar diagram \cite{ESDcalc}. Both end groups are nonzero
+and inject into those for \(J\) by Levine and Zemke
+\cite[Theorem~1]{LZ}.
+
+Write \(a,b\) for the all-zero and all-one circle counts of \(D\).
+Changing one smoothing changes the count by one, so \(k\le a+r\)
+and \(k\le b+n-r\). Apart from the common shift, the quantum
+degrees at this state lie between \(r-k\) and \(r+k\). Thus the
+whole quantum breadth is at most \(n+a+b=2n+2-2g_T(D)\), by the
+Euler characteristic of the Turaev surface. A genus-zero Turaev
+surface gives an alternating presentation on a sphere
+\cite[Section~3]{Lowrance}. Now \(g_T(D)\ge1\) and the breadth
+is at least \(26\).
+\end{proof}
+
+For example, replacing the lower band by the dotted band of Giller's
+Kinoshita--Terasaka diagram \cite[Figure~21]{Giller} yields a genuine
+one-fusion midpoint which meets the determinant-one test. Both hands
+fail Proposition~\ref{prop:cross}. More specifically, the two
+unreduced rational quantum supports have extremes \([-13,9]\) and
+\([-9,13]\) \cite{ESDcalc}. Each misses a required end group.
+Juh\'asz, Miller and Zemke's independent one-variable torsion-order
+bound \(\operatorname{Ord}_v(K)\le m_0-1\) for a disk with \(m_0\)
+minima \cite[Corollary~1.5]{JMZ} tests the number of minima directly.
+
+\paragraph{A realized upper half.}
+Let \(R_n\) be the knot in the corrected Figure~2 of Friedl and
+Teichner. Puncture its one-band ribbon movie just above its first
+birth to get a ribbon concordance \(U\to R_n\). Along a small
+persisting product arc away from the critical charts, take its
+levelwise connected sum with the stationary signed \(K\).
+This realizes \(K\to K\#R_n\) with one birth, one saddle and a
+specified split birth ball. The lower question is now a one-band
+split of \(K\#R_n\) into an unlink.
+
+When \(3\mid n\), \emph{every} proposed lower band fails.
+Indeed \(R_n\) has genus one and determinant nine by the surface
+and matrix \(V=\left(\begin{smallmatrix}n&2\\1&0\end{smallmatrix}\right)\)
+in the clarification. It is prime by additivity of Seifert genus.
+The double branched cover has first homology presented by
+\(V+V^T=\left(\begin{smallmatrix}2n&3\\3&0\end{smallmatrix}\right)\),
+hence \((\mathbb Z/3)^2\) when \(3\mid n\).
+A two-bridge knot has a lens-space double cover, and every nontrivial
+two-bridge knot has determinant greater than one. The other prime
+summand \(K\) has determinant one. Thus the composite \(K\#R_n\)
+has no two-bridge summand, contrary to the necessary condition of
+Bleiler and Eudave-Mu\~noz for a single fusion of the split unlink
+\cite[Theorem~1.3]{BEM}. At \(n=-2\) the summand is the two-bridge
+\(6_1\). A lower band disjoint from the decomposing sphere leaves
+a nontrivial connected summand in one output component. Reversing
+the elementary connected-sum neck produces \(K\sqcup 6_1\).
+A band interacting with both sides in a different way remains open.
+
+\begin{proposition}[Twist indices for a lower fusion]\label{prop:twist}
+In the corrected family, a one-fusion lower half for \(K\#R_n\) requires
+\(n=-2\) or \(n=-1\).
+\end{proposition}
+\begin{proof}
+By the two-bridge-summand theorem \(R_n\) must be two-bridge.
+Up to reflection, the rational-knot types of determinant nine are
+the two denominator orbits \(\{1,8\},\{2,4,5,7\}\) under sign and
+inversion modulo nine \cite[Theorem~2]{KL}. The first orbit contains
+\(T(2,9)\), of genus four. The other contains the two-bridge
+genus-one stevedore. Thus the Jones polynomial of \(R_n\) must be that
+of \(6_1\) or of its mirror.
+
+In the corrected diagram, one increment of \(n\) gives a full twist of
+two oppositely oriented edges of the left band. In the two-strand bracket
+algebra use \(e^2=\delta e\) with \(\delta=-A^2-A^{-2}\).
+The crossing \(A I+A^{-1}e\) acts on \(I-e/\delta,e/\delta\) by
+\(A,-A^{-3}\), respectively. Squaring, then multiplying by \(A^6\)
+for the antiparallel writhe correction, gives eigenvalues \(A^8,1\).
+Reversing the twist inverts them. Closure against the fixed tangle
+is linear \cite[Section~2]{Kauffman}. Hence, in the knot Jones
+normalization at \(t=A^{-4}=2\),
+\[
+ Y_n=V_{R_n}(2)=a+b\,4^{\epsilon n},\qquad \epsilon\in\{-1,1\}
+\]
+with a fixed sign for the entire family.
+
+The clarification gives \(Y_0=99/64\) and \(R_{-2}=6_1\).
+The two stevedore values at two are \(p=51/16\) and \(p'=39/4\);
+the polynomial in one convention is
+\(t^2-t+2-2t^{-1}+t^{-2}-t^{-3}+t^{-4}\).
+Neither value equals \(Y_0\), so \(b\ne0\) and \(Y_{-2}\) occurs just
+once. To obtain the other value \(z\) we must have
+\[
+ 4^{\epsilon n}=1+\frac{z-Y_0}{Y_{-2}-Y_0}(4^{-2\epsilon}-1).
+\]
+For \((Y_{-2},\epsilon)=(p,+1),(p,-1),(p',+1),(p',-1)\) the
+right sides are \(-59/16,76,13/16,4\), respectively. Only the last
+is an integral power of four, giving \(n=-1\). This allows both
+handedness conventions and uses the same parameter as the Seifert
+matrix. Equality in the Jones test supplies no band at either index.
+\end{proof}
+
 \section{A genus saving in a specified surgery sphere}
 
 The native construction supplies the ambient \(M\) before seeking
@@ -331,13 +513,54 @@ to vanish \cite{INV}. Equations~\eqref{eq:splus}--\eqref{eq:sminus}
 already give the ordinary Rasmussen bound in both punctures.
 The smooth types of those two closings remain open in this comparison.
 
+\paragraph{A positive-genus comparison in the original puncture.}
+Put \(D=D_+(T_{2,3},2)\) in the reflected north chart and
+\(L=D\# D\), with both clasps positive and both twist parameters
+relative to the Seifert longitude. Hedden and Ording compute
+\(s_{\Q}(D)=2\) and \(\tau(D)=0\) \cite[Theorem~1.1]{HO}.
+Additivity of Rasmussen's invariant gives \(g_4(L)\ge2\);
+the boundary sum of two genus-one surfaces attains it.
+On the native side, attach the second surface in the outer collar
+to the existing genus-one \(D\) surface. This keeps one positive and
+one negative point on each original belt and gives genus two.
+
+In fact \(1\le g_W(L)\le2\). For the lower bound let \(Y\) be the
+double cover of \(S^3\) branched over \(D\). The nine correction terms
+for the signed \(Y\), in the positive \(9/2\)-surgery labeling, are
+\[
+ \tfrac19(-10,-10,-18,-16,-4,0,-4,-16,-18)
+\]
+by the surgery calculation in series~06 \cite{INV}. Correction terms
+add on \(Y\#Y\) \cite[Theorem~4.3]{OSd}, leaving only one zero among
+81 structures. A smooth rational homology ball would require nine
+extending structures with zero value \cite[Lemma~2.1 and
+Proposition~4.1]{OwensStrle}. Branching an integral homology ball
+along an embedded disk would give precisely such a filling. More
+generally the mod-two transfer sequence, with relative term
+\(C_*(W,F;\mathbb F_2)\), gives \(b_1=0,\ b_2=2g(F)\) for the
+branched cover (the rational rank follows also from the Euler
+characteristic). Thus the disk obstruction leaves genus one open.
+A genus-one surface here would imply
+\(\slas(M;0)\le-2\) by \eqref{eq:splus}.
+
+On the displayed genus-two surface a proposed compression needs a
+smooth disk with interior disjoint from the surface and the framing
+that permits two parallel replacements. A compression supported in
+the north collar leaves the clean cap-2 leaf replacement available.
+It would give a genus-one surface missing the second belt, in
+contradiction with Proposition~\ref{prop:belt}. For a curve in a
+single genus-one summand, a compressing disk disjoint also from
+the disk that reverses the boundary sum would give an embedded disk
+for \(D\). These support conditions isolate the unverified geometric
+step in the candidate.
+
 \section{Outstanding constructions}
 
 For \(16n68278\) the next mathematical object is an embedded
 movie whose outgoing oriented diagram can be identified with the
-input of Criterion~\ref{crit:dg}. The incidence calculation
-narrows a small class in which one can try to realize such a
-movie. A nonsliceness theorem for this particular knot would
+input of Criterion~\ref{crit:dg}. The corrected \(K\#6_1\) construction fixes the entire upper half.
+The immediate lower problem asks for a framed split band meeting the
+decomposing sphere and producing a two-component unlink. A nonsliceness theorem for this particular knot would
 retire that implication and leave Proposition~\ref{prop:puncture}
 available on other inputs.
 
@@ -371,9 +594,11 @@ master's first numbered brainstorm. The exact serving configuration
 was unavailable. The branch inherits the mathematical readings of
 the geometry and invariants investigations \cite{WEX,INV}.
 The conditional constructions above retain the evidence levels of
-their cited inputs. Both existential premises remain open in this draft.
+their cited inputs. The 29 November additions use checkout \texttt{fe5ddadc2805},
+the signed computational receipts and the branch's non-author readings.
+They give obstructions to specified constructions and leave sliceness open.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{FGMW} M.~Freedman, R.~Gompf, S.~Morrison and K.~Walker,
 \textit{Man and machine thinking about the smooth four-dimensional
 Poincar\'e conjecture}, Quantum Topol.\ 1 (2010), 171--208.
@@ -392,7 +617,34 @@ standard-ball knot test}}, series~2, investigation~07/01 (2026),
 especially the signed peripheral match and the two-belt transfer.
 \bibitem{Zemke} I.~Zemke, \textit{Knot Floer homology obstructs ribbon
 concordance}, \href{https://doi.org/10.4007/annals.2019.190.3.5}{Ann. of Math.\
-190 (2019), 931--947}, Theorem~1.5.
+190 (2019), 931--947}, Theorems~1.2 and~1.5.
+\bibitem{JMZ} A.~Juh\'asz, M.~Miller and I.~Zemke,
+\href{https://arxiv.org/abs/1904.02735}{J. Topol.\ 13 (2020), 1701--1724}.
+\bibitem{FT} S.~Friedl and P.~Teichner,
+\href{https://arxiv.org/abs/math/0505233}{Geom. Topol.\ 9 (2005), 2129--2158}.
+\bibitem{FTcorr} S.~Friedl and P.~Teichner,
+\href{https://friedl.app.uni-regensburg.de/papers/topslice_second_correction.pdf}
+{clarification of 13 December 2007}, Lemma~1.
+\bibitem{OSgenus} P.~Ozsv\'ath and Z.~Szab\'o,
+\href{https://arxiv.org/abs/math/0311496}{Geom. Topol.\ 8 (2004), 311--334}.
+\bibitem{OSknot} P.~Ozsv\'ath and Z.~Szab\'o,
+\href{https://arxiv.org/abs/math/0209056}{Adv. Math.\ 186 (2004), 58--116}.
+\bibitem{OSalt} P.~Ozsv\'ath and Z.~Szab\'o,
+\href{https://arxiv.org/abs/math/0209149}{Geom. Topol.\ 7 (2003), 225--254}.
+\bibitem{ESDcalc} E.~B.~Baker III, computational records prepared for the author,
+series~2, investigation~09, E07 state sums and E04a skein replay (29 November 2026).
+\bibitem{LZ} A.~S.~Levine and I.~Zemke,
+\href{https://arxiv.org/abs/1903.01546}{arXiv:1903.01546v2}, Theorem~1.
+\bibitem{Lowrance} A.~Lowrance,
+\href{https://arxiv.org/abs/0709.0720}{Algebr. Geom. Topol.\ 8 (2008), 1141--1162}.
+\bibitem{Giller} C.~A.~Giller,
+\href{https://people.dm.unipi.it/frigerio/files/giller.pdf}{Trans. Amer. Math. Soc.\ 270 (1982), 75--109}.
+\bibitem{BEM} S.~A.~Bleiler and M.~Eudave-Mu\~noz,
+\href{https://doi.org/10.1090/S0002-9947-1990-0968881-9}{Trans. Amer. Math. Soc.\ 321 (1990), 231--243}.
+\bibitem{KL} L.~H.~Kauffman and S.~Lambropoulou,
+\href{https://arxiv.org/abs/math/0212011}{arXiv:math/0212011v2}, Theorem~2.
+\bibitem{Kauffman} L.~H.~Kauffman,
+\href{https://doi.org/10.1016/0040-9383(87)90009-7}{Topology 26 (1987), 395--407}.
 \bibitem{INV} E.~B.~Baker III, working manuscript prepared for the author,
 \href{run:../06_invariants_and_candidates/smooth_sphere_invariant_comparisons.pdf}
 {\textit{Smooth-sphere invariant comparisons}}, series~2, investigation~06
@@ -402,5 +654,11 @@ genus-one control.
 \textit{Khovanov homology and exotic 4-manifolds},
 \href{https://arxiv.org/html/2402.10452v3}{arXiv:2402.10452v3},
 Proposition~1.14, Theorem~4.11 and Corollary~4.15.
+\bibitem{HO} M.~Hedden and P.~Ording,
+\href{https://arxiv.org/abs/math/0512348}{Amer. J. Math.\ 130 (2008), 441--453}.
+\bibitem{OSd} P.~Ozsv\'ath and Z.~Szab\'o,
+\href{https://arxiv.org/abs/math/0110170}{Adv. Math.\ 173 (2003), 179--261}.
+\bibitem{OwensStrle} B.~Owens and S.~Strle,
+\href{https://www.maths.ed.ac.uk/~v1ranick/papers/owens.pdf}{Adv. Math.\ 200 (2006), 196--216}.
 \end{thebibliography}
 \end{document}

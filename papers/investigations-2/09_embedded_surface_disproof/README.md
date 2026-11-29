@@ -9,3 +9,5 @@ Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict nat
 - [Named spheres and variants](../08_last_circle_proof/01_named_spheres_and_variants/README.md) supplies marked inputs and receives case-specific geometric evidence. [Last-circle proof](../08_last_circle_proof/README.md) pursues universal recognition. [Counterexample tests](../07_counterexample_tests/README.md) owns the underlying geometry and invariant tests. [Second master](../../master-2/README.md) integrates consequences for the conjecture.
 
 The lead owns the end-to-end disproof and can change avenues after activation under the [series working rules](../README.md#working-rules).
+
+The activated work gives a [13-crossing lower bound for any ribbon successor](notes/B06_MIDPOINT_BOUND.md), [two remaining twist indices for a one-band lower half](notes/B10_TWIST_SPECIALIZATION.md) and a [native genus interval](notes/E02_NATIVE_DOUBLE_SUM.md). The [current closing](continuation-notes/CLOSING_MIDPOINT_20261129.md) gives the next signed tests.

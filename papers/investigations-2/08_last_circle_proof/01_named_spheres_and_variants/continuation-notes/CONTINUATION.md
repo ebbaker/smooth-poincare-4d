@@ -1,3 +1,3 @@
 # Current continuation
 
-Begin with the [dated setup and activation prompt](CONTINUATION_20261129.md) and the [sole live register](../research-progress/REGISTER.md). For a resumed round the latest recorded inputs and dependencies in the register take precedence.
+Resume from the [first assessed horizon and exact next inputs](CLOSING_20261129.md) and the [sole live register](../research-progress/REGISTER.md). The [opening activation](CONTINUATION_20261129.md), [power-switch milestone](POWER_SWITCHES_20261129.md) and [common-partner milestone](COMMON_PARTNER_20261129.md) retain the earlier decisions.

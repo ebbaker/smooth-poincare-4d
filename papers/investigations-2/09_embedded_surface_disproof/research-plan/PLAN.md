@@ -31,3 +31,20 @@ B decisions belong to the selected lead, recommended Astra/ultra, since they cho
 4. **Rerank.** Preserve failures with their exact markings, scope and a reopening condition. Prefer an attempt that changes the least justified premise and could decide a new geometric fact. Put that attempt and at least one distinct reserve in the register, naming their prerequisites. If a standardness certificate retires a sphere, use it as a control and move the disproof effort to another input. New B/E rows continue their own numbering. Numerical scores are unnecessary.
 
 The series' evidence labels apply. A written proof is working, a non-author mathematical reconstruction can make it replayed, and formal establishment requires the series' Lean standard. The [continuation](../continuation-notes/CONTINUATION.md) supplies instructions for starting or resuming this process.
+
+## Second horizon opened on 29 November
+
+The [register](../research-progress/REGISTER.md) adjudicates the completed rounds. The following IDs extend the initial horizon.
+
+| Lead decision or execution packet | Question and exit |
+| --- | --- |
+| E05 / E06 | Compute the signed one-variable Floer torsion order on the original PD if a full complex is available; separately test the directions of the published ribbon inequalities and the Floer-thin obstruction. |
+| B05 / E07 | Compare a genuine thick ribbon midpoint with the two ends of the signed Khovanov support. Exact state sums, normalized controls and independent reconstruction are required. |
+| B06 / E08 | Determine whether the midpoint bounds restrict every ordering of the same critical counts. Verify the relative normalization and the \(12+g_T\) diagram bound separately. |
+| B07 / E09 / E10 | Build an actual ribbon successor by inserting the stationary input in the corrected one-band family. Test lower splits against the decomposing sphere and Bleiler–Eudave-Muñoz, including the signed \(n=-2,0\) controls. |
+| B08 / E11 | Select an actual mixed splitting band on a corrected signed \(K\#6_1\) diagram. Freeze its feet, winding, framing, diagram moves and both output checks before execution. A proved two-minimum obstruction redirects to three minima or the native route. |
+| B09 / E12 | On the marked two-belt genus-two surface for the positive-positive double, test a genuinely mixed compression against the leaf and reverse-band disk. Freeze only after giving its curve, surface framing and proposed disk. A filling obstruction at genus one would retire this probe on the specified filling. |
+
+With an exact positive match, replay the embedded collars, cap and terminal transport, then return the closed implication to 08/01 and the master. A certificate ruling out one band class changes the chosen geometry; the other route proceeds independently.
+
+B10, E13 and E14 test the entire integer full-twist family: first constrain the two-bridge summand by determinant and genus, then specialize the normalized Jones skein on the fixed band in both possible handedness conventions. Return only necessary surviving indices to B08 and require an independent reading of the arithmetic and the one-full-turn parameter.

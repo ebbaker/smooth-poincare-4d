@@ -1,0 +1,5 @@
+# B01 · Measure the exterior of a whole tube
+
+For Edward B. Baker III, 29 November 2026. OpenAI Codex lead; exact serving configuration unavailable. Base fe5ddadc2805. Decision and predictions before testing. [Round record](../../research-progress/REGISTER.md#activation-and-frozen-predictions--29-november-working-base-fe5ddadc2805).
+
+Hold the chart, residue, cap (including actual line), twisted Taubes model, adapted exterior and one chamber current fixed within each trial. At N=R compare its total period minus the area outside the tube with the degree-one projected equatorial area. If projection gives a positive measure difference, every translated radial cutoff samples part of the same excess. The alternative is a local cone, which carries energy invisible to algebraic degree. Compute its translated profile as well as its contribution at a complete tube boundary. The end dilation challenges every use of the dimensional period alone. If exterior lower bounds remain unavailable, try a boundary circulation and test how far an independently constructed smooth spanning disk can carry the proof.

@@ -26,3 +26,21 @@ B rows are conceptual decisions taken by the selected lead, recommended Astra/ul
 Each round begins with the builder writing the exact strongest proposed implication and a way to reconstruct its evidence. The challenger tries the same inference on an input differing in just the feature it could have lost. For a cyclic-word join, change the common basis at the seam and test whether the two based changes still compose. For a prism comparison, add the single positive meridian turn. For a pole estimate, test whether the claimed sign survives its error allowance and whether every patch used the same residue. For a genus witness, reverse the outward boundary chart or attempt to carry the claimed lower bound to every homology ball. Keep the genuine input and altered control labeled separately.
 
 The lead puts both predictions, the discriminating observation and a fresh fallback into the [round record](../research-progress/REGISTER.md) before the check. After the return, adjudicate from the actual evidence. Branch hypotheses may compete in parallel with disjoint owners. A changed premise gets a new round or task ID and an explanation of what it adds. A promise of more search at the same bounds earns no priority. Promote a route that yields a checkable new endpoint, eliminates a substantial class on the correct marking, or isolates a transferable missing inequality. A flawless replay of an unmarked path is a legitimate milestone even if every transport column remains open.
+
+## Extension on activation · 29 November 2026
+
+NSV-E05 tests whether the index of a conjugate-power relator can change along an arbitrarily long itinerary of such pivots, using the abelianized seam and cyclic HNN length. NSV-E06 is reserved for the analytic non-author replay. The next algebraic decision, NSV-B05, chooses a pivot outside any family actually excluded or an exact alternative AK representative. Tasks and packet ownership are in the [register](../research-progress/REGISTER.md).
+
+NSV-E07 applies the BS(3,4) quotient at the checked K3 endpoint to two explicit native prefix words. Its new input is the actual word at each prefix and the remaining integral twist after abelianization and inner conjugation. Acceptance requires signed conjugacy on both sides before based reconstruction.
+
+NSV-B06 constructs a middle word with signed outer legs by lifting the generator y in two different single-relator quotients. NSV-E08 tests one such word, outside the bounded graphs, against the middle conjugacy condition. A non-author reconstruction precedes promotion.
+
+NSV-E09 tests w[r,h]^k at all integers using finite residue certificates. NSV-E10 independently reconstructs the signed common-partner construction, the nonstandard prefix tests and the family evidence. Handoffs preserve each frozen question and computation limit.
+
+NSV-B07 changes the exterior solving domain by restoring just the second cradle. NSV-E11 tests existence of a pole-matched exterior with positive signed flux and an exact formula for the remaining cap energy. NSV-E12 is an independent replay of this analytic construction. A numerical cap comparison requires the actual boundary data of this new solve.
+
+NSV-E13 tests the exact k=3 survivor and the signed stabilizers at k=0,3. NSV-E14 independently assesses those two individual relative-basis claims.
+
+NSV-B08 owns the normalized restored boundary solve and a rigorous comparison of both marked filling energies. NSV-E15 is reserved until trace, trial extensions and error budgets are specified. NSV-B09 chooses a new relative whisker and representative in the intersection of the two outer normal closures. NSV-E16 is reserved for its explicit based word, middle quotient and signed-basis check. A newly passing necessary test triggers the actual assembly and subsequent non-author reconstruction. [Next inputs](../continuation-notes/CLOSING_20261129.md).
+
+NSV-E17 and independent NSV-E18 compare the actual two marks through the product interval to test whether one restored background and a monotonic ratio suffice. This comparison can change the first-priority mark in B08.

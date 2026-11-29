@@ -1,0 +1,19 @@
+# Unregistered partial public record · NSV activation
+
+29 November 2026. The session supplied thread ID 6b0c8a99-fea4-83e8-b376-ac6f2a4b80f9. Exact-ID local diagnostics found no thread metadata or rollout. The supported app reader for this ID returned an error. Native title, turn ID and message timestamps are unavailable. The text below is a partial manual copy of public messages visible this turn. It is outside the chat registry; no final answer has been captured here.
+
+**User**
+
+> Activate sustained SP4-NSV in `papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/`. Read the root AGENTS, setup, model and reference workflows, series-2 rules, this branch's README, overview, plan, sole register, and the exact source handoffs in this dated continuation. Decide the smooth type of a specified sphere or derive a substantial, independently checked constraint on the mechanisms that could decide it. Preserve my selected lead and effort; otherwise use Astra/ultra for the scientific choices. Bounded gpt-6.2-sol/ultra execution and a separate non-author replay are authorized. You have broad authority to continue in scope for as long as needed, across as many rounds and sessions as needed, to reach significant assessed milestones. Extend the first horizon and pursue newly justified routes, examples, analytical derivations, finite computations and literature leads. A failed packet or one unfavorable branch does not end the investigation. For genuine limits, checkpoint the working round and the exact next input.
+>
+> Start with NSV-B01 on the original minus $n=2$ source and a signed route to a checked AK(3) endpoint beyond the held-word and low-return exclusions. In self-play, give the builder and challenger the same marked input, record rival predictions and a discriminating test, freeze bounded E checks, obtain a non-author reconstruction and adjudicate. The analytic alternative is the annular exterior and signed-cap estimate on the same $u_1$ across the whole marked cover. Separate unmarked recognition from the transports of both belts, framing, puncture, pole and residue. Keep the order-11 and order-17 $a$ controls and the two opposite framings distinct. Admit a new weight-element surgery only on its own marked diagram. Route any strict embedded genus saving with its signed standard-ball lower bound to 09; send precise reusable hypotheses to the universal proof parent. Coordinate with the existing mathematical owners, preserve evidence scope and the sole live register, and maintain authentic public chat capture and a continuation at each significant milestone.
+
+**Assistant · public commentary**
+
+> I’ll recover the exact minus \(n=2\) presentation and the checked AK(3) endpoint, then use the recorded exclusions to choose a test that can distinguish a new route from one already ruled out.
+
+> The first test found an obstruction that does not depend on search height. For either choice of final AK(3) relator, a matrix trace rules out a direct switch from either native relator, even after an arbitrary change of generators. I’m testing whether intermediate Baumslag–Solitar relators can bypass that obstruction and having the endpoint calculation reconstructed independently.
+
+> We now have a signed construction that reaches the same intermediate word from the native side and from the checked \(K_3\) side. The missing middle move can be tested directly. For the first constructed word, two matrices over \(\mathbb F_{11}\) show that move is impossible. I’m testing changes to the word that preserve both constructed legs.
+
+> The analytic route has also advanced. Restoring just the second cradle gives a background on which the same \(u_1\) admits an exact self-dual exterior field. The remaining preliminary test compares two filling energies on the same marked boundary. There is one free longitudinal period to optimize, and it leaves the pole residue fixed.

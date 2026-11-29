@@ -2,8 +2,10 @@
 
 [Read the current draft (PDF)](../../../../output/pdf/08_last_circle_proof/last_circle_and_smooth_recognition.pdf)
 
-[Editable initial manuscript](last_circle_and_smooth_recognition.tex) for Edward B. Baker III, 29 November 2026, with OpenAI Codex assistance. Actual serving variant and effort unavailable. Its starting point is the [numbered strategy note](../../../master-2/brainstorm/notes/01_MOST_PROMISING_ROUTES_TO_SPC4_20261129.md) and the reviewed manuscripts in the working tree at commit 6949662ad1be.
+[Editable manuscript](last_circle_and_smooth_recognition.tex) for Edward B. Baker III, 29 November 2026, with OpenAI Codex assistance. Actual serving variant and effort unavailable. Its starting point is the [numbered strategy note](../../../master-2/brainstorm/notes/01_MOST_PROMISING_ROUTES_TO_SPC4_20261129.md) and the reviewed manuscripts in the working tree at commit 6949662ad1be.
 
 The [second master](../../../master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) gives the complete recognition argument. The [pole-form manuscript](../../01_chiral_transfer_and_pole_forms/manuscript/chiral_transfer_and_pole_forms.tex) supplies the linear theory and common-residue test. The [marked-cap manuscript](../../03_lines_and_broken_fibrations/manuscript/marked_caps_and_the_last_zero_circle.tex) supplies the cap, the chamber and the component-area argument. The [density proof](../../../master-2/notes/TWISTED_CIRCLE_DENSITY_20261127.md) and its [independent replay](../../../master-2/reviews/E16_TWISTED_REPLAY_20261127.md) give the local criterion. The draft derives the strict selection criterion for the exterior and identifies the open interior and removal steps.
 
 The [overview](../research-overview/OVERVIEW.md) maps the companion tools. The [sole progress register](../research-progress/REGISTER.md) owns the current research state.
+
+The 29 November revision incorporates the [exterior collar and contact-boundary results](../continuation-notes/CLOSING_20261129.md) and their limits on the actual standard control.

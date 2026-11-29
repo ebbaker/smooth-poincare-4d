@@ -12,3 +12,17 @@
 | [LINE fibration and trisection readings](../../03_lines_and_broken_fibrations/research-progress/handoffs/LINE_E04_RETURN.md) | Inherited. If using a positive pencil, check whether the actual line, exceptional section, normal framing and chosen fold all survive the construction invoked. |
 
 Append a new source reading here with the exact passage and evidence level before relying on a further global theorem. Project-owned inputs and independent mathematical readings remain indexed with their original owners.
+
+## Contact boundaries and framed disks
+
+29 November 2026, for Edward B. Baker III with OpenAI Codex assistance, base fe5ddadc2805. These are checked passages; bibliography keys below refer to the [canonical bibliography](../../../../references/references.bib).
+
+| Bibliography key and passage | Use |
+| --- | --- |
+| [Taubes, exact model, Examples 1.3–1.6 and Prop. 7.1](https://arxiv.org/pdf/math/9901142), and [§7 of the existence paper](https://arxiv.org/pdf/math/9907199) | Local forms, possible ends, equatorial smooth graph and signed current limit. Whole-tube subtraction is derived in [E03](../notes/E03_PROJECTED_EXCESS_20261129.md). |
+| [Hirsch1976DifferentialTopology, ch. 3 §2 Thm. 2.7 and ch. 8 §1 Thms. 1.3 and 1.5](https://people.dm.unipi.it/benedett/HIRSCH.pdf) | Finite-parameter transversality and compactly supported extension of an isotopy in the interior. The framed collar construction and change of disk realizing even twists are in [E04](../notes/E04_FRAMED_DISK_20261129.md). |
+| [McDuff1987Convex, §5, Thm. 5.2 and Note 5.3](https://www.numdam.org/article/AIF_1987__37_1_107_0.pdf) | Structural boundary criterion for an exact form of maximal rank. On an oriented sphere only the outward sign is used. The direct time-average proof and finite-net allowance appear in the [action note](../notes/ENCLOSING_BALL_AND_ACTION_20261129.md). |
+| [Gerig2021Homotopy, arXiv v3, Example 1.7, p. 3 and p. 4 after Thm. 1.9](https://arxiv.org/pdf/1905.10938v3) | The original raw core and matched Euclidean region have different explicit forms. The twice-punctured homotopy-sphere cobordism acts by the identity in the three ordinary monopole flavors. |
+| [Echeverria2020Naturality, Thm. 1, Cor. 2 and 4, pp. 1797, 1800–01](https://doi.org/10.2140/agt.2020.20.1795) | Under a strong symplectic cobordism the canonical map takes the positive end contact class to the negative end contact class, over the field of two elements. Overtwisted vanishing and standard nonvanishing. [E06](../notes/E06_CONTACT_SPHERE_20261129.md) |
+| [KronheimerMrowka2007Monopoles, Prop. 3.3.1, (3.9)–(3.10), Prop. 39.1.2](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kronmrowka.pdf#page=738) | The bar map has unit multiplier for an integral homology cobordism between spheres. Its projection to the to flavor is surjective on the sphere. The [E06 receipts](../notes/E06_CONTACT_SPHERE_20261129.md#source-receipts) identify the degree conventions. |
+| [Eliashberg1992Contact, Thms. 2.1.1 and 2.4.1, pp. 169–70](https://www.numdam.org/item/10.5802/aif.1288.pdf) | The positive tight structure on a three-sphere is isotopic to standard; the required boundary diffeomorphism extends over an already parametrized smooth ball. |
