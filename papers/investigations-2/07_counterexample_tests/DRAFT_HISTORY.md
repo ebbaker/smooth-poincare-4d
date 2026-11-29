@@ -25,3 +25,7 @@ See the [examples plan](01_examples/research-plan/PLAN.md) and [invariants plan]
 - **27 November 2026 · Second-pass integration.** Replayed the two-cap tree and native homology-ball control. Derived the immersed commutator-length formula and calibrated embedded genus zero, one and two on fixed path data. [Current continuation](continuation-notes/BASED_ROUTES_20261127.md).
 
 - **28 November 2026 · Sibling investigations.** Opened field theory and the classical twistor action as separate task families. WIN retains the genus, minimum-circle and centered-gap comparisons. The [crosswalk](research-progress/handoffs/SIBLING_CROSSWALK_20261128.md) preserves the original evidence and activation history.
+
+## 29 November 2026 · Research planning
+
+Opened [SP4-WGT](05_weight_element_surgeries/README.md) and linked all five children. The [ownership table](research-progress/handoffs/SURGERY_AND_WITNESS_OWNERS_20261129.md) and [continuation](continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md) distinguish native recognition, an embedded genus saving and the independent ordinary-ball knot test. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

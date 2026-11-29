@@ -22,3 +22,7 @@
 
 - **28 November 2026 · Conway genus.** The signed Conway knot has embedded genus one in the actual two-belt puncture and in every marked integral homology ball. Its fourfold cover rules out the proposed disk, even though the four-return immersed disk exists. [B10](brainstorm/notes/B10_CONWAY_PROBE.md) · [Non-author reading](reviews/E35_CONWAY.md)
 - **28 November 2026 · Last-circle period.** Integrated the Gerig disk integral, the \(L^{-2}\) law at fixed pole and numerical residue, and the fixed-germ reduction for zero-free existence. B09 remains a metric comparison. [Non-author reading](reviews/E35_PERIOD.md) · [Closing](continuation-notes/CLOSING_CONWAY_PERIOD_20261128.md)
+
+## 29 November 2026 · Research planning
+
+Adopted [genus-specific probe selection](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#relative-invariants), including the extending-structure filter and the signed closed bound. B09/E32 keep their spectral scope. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

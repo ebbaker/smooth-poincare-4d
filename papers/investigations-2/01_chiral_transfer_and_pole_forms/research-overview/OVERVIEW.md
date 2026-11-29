@@ -55,3 +55,7 @@ B04 fixes the radius-one class, the pole over the planar origin, and the first t
 ## Ownership
 
 Owns the proofs of A1 and A2, the kernel and its normalization, the pointwise algebra, the first checked family, and the comparison with the author's drafts. It does not own the manuscript of the [second master](../../../master-2/README.md), the zero set ([02](../../02_zero_circles/README.md)) or any Lean file. Statements for the formal side go to [certificates](../../05_certificates/README.md), which drafts the ledger, by handoff.
+
+## A fixed-end hypersymplectic triple · 29 November 2026
+
+On the puncture a definite pole triple spans a positive three-plane for the wedge pairing. Test positivity along a prescribed deformation keeping the pole, asymptotic germ and normalized residue basis fixed. The lowest eigenvalue has meaning only with the comparison volume fixed. A1 controls the asymptotic expansion for a marked class. A deformation needs uniform end constants and bounds across the compact core. A2 already needs only one zero-free direction. [Quantifiers and conditional branch decision](../../../master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md)

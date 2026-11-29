@@ -2,7 +2,11 @@
 
 27 November 2026, America/New_York. For Edward B. Baker III, with OpenAI Codex assistance. Research baseline `e171829f1c59a8a1fc66a2f1bd7ff42b2037aa6b`. The lead retained the selected session for all B decisions. The runtime identifies Codex, GPT-6 family; exact serving variant and effort are unavailable. Author and non-author E packets used explicitly configured `gpt-6.2-sol` / ultra dispatch. Serving variants and effort have no separate runtime attestation. Replayed means an independent mathematical reading. Formal verification is pending.
 
-Sole live register. [Overview](../research-overview/OVERVIEW.md) · [Plan](../research-plan/PLAN.md) · [Current continuation](../continuation-notes/CLOSING_CONWAY_PERIOD_20261128.md) · [B08 closing](../continuation-notes/CLOSING_B08_EFFECTIVE_GAP_20261128.md) · [Parent](../../research-progress/REGISTER.md).
+## Genus, pole and spectral dispositions · 29 November 2026
+
+WIN-B10/B11 reached their stated endpoints. The oriented trefoil, the specified Hedden–Ording double and the signed Conway knot all have genus one in every admitted smooth integral homology ball. The one-circle period scales as $L^{-2}$ across conformal classes at fixed pole and numerical residue. These are controls for WIN-B12, planned for a different signed probe and target genus. WIN-E36 is unissued. WIN-B09/E32 keep the fixed-metric spectral reservation. A choice-independent pole obstruction on a candidate remains open. [Signed and period results](../continuation-notes/CLOSING_CONWAY_PERIOD_20261128.md) · [Next comparison](../research-plan/PLAN.md)
+
+Sole live register. [Overview](../research-overview/OVERVIEW.md) · [Plan](../research-plan/PLAN.md) · [Current direction](../../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#relative-invariants) · [28 November closing](../continuation-notes/CLOSING_CONWAY_PERIOD_20261128.md) · [B08 closing](../continuation-notes/CLOSING_B08_EFFECTIVE_GAP_20261128.md) · [Parent](../../research-progress/REGISTER.md).
 
 ## Signed Conway genus and last-circle period · 28 November 2026
 

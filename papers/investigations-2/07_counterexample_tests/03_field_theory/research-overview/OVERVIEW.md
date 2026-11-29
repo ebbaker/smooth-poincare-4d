@@ -7,6 +7,10 @@ Setup at checkout 86b24d9f9c2d and the working-tree inputs pinned in the
 selects a standard boundary control. The papers and earlier calculations
 retain their recorded scope. This opening overview describes SP4-FTI at setup. The [register](../research-progress/REGISTER.md) records the subsequently activated research.
 
+## An exterior state on the twisted cut · 29 November 2026
+
+Can exteriors with the same Gerig first jet, marked line, line-adapted spin lift and signed boundary admit different relative states whose distinction survives the prescribed cap pairing? The finite orientation-cover insertion detects the line marking and the regulated point on the tested closed fillings measures the prescribed scalar variance $1/t$. The ordinary closed Bauer–Furuta unit is another control. A useful new state must specify which exterior restrictions or monopole solutions enter its definition and which changes of data preserve the comparison. [Cover and gluing](../notes/FIELD_COMPARISON.md) · [Regulated point and remaining question](../continuation-notes/CLOSING_B05_20261128.md)
+
 ## Domain and comparison
 
 Let $\Sigma$ be any smooth closed connected oriented homotopy

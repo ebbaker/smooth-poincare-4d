@@ -39,3 +39,7 @@
 - **28 November 2026 · E12.** Integrated the [actual seam trial and quotient](research-progress/handoffs/RETURN_FTI_E12.md). The retained odd exact modes give a primitive of the difference between the point insertion and the square of the constant scalar. Issued the [independent joint replay](research-progress/handoffs/REQUEST_FTI_E13.md).
 
 - **28 November 2026 · E13 and B05.** The [non-author reconstruction](reviews/E13_REGULATED_POINT_REPLAY.md) accepted the closed quotient, contour, mixed Ward test, and equal regulated values on the signed controls. The [B05 closing](continuation-notes/CLOSING_B05_20261128.md) records which limit diverges and why this point class supplies no genus saving. Sent the finite statements and the marked comparison to their owners by local handoff.
+
+## 29 November 2026 · Research planning
+
+Adopted [FTI-B06](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#field-theory) for an exterior-dependent twisted boundary state. E14 depends on a defined comparison. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

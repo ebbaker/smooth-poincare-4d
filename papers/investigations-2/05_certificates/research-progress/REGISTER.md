@@ -2,6 +2,10 @@
 
 27 November 2026, for Edward B. Baker III. Original setup by Claude Fable at b607bd1. Author activated SP4-CERT at checkout 6a422ce7814fe1ad278d6904970e3b19b05a9890, including the working owner inputs. Selected lead OpenAI Codex (GPT-6 family, serving variant and reasoning effort unavailable); all helper dispatches explicitly selected gpt-6.2-sol / ultra. This record supersedes the activation status in the dated setup. [Plan](../research-plan/PLAN.md) · [Intake and completion conditions](../continuation-notes/CONTINUATION.md).
 
+## Minus Miller–Schupp standardness · 29 November 2026
+
+CERT-B04 is the first certificate priority for the next activation. The [specific $n=2$ request](../../../master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) has been received. CERT-E14 and independent CERT-E15 are unissued. The reported link has no move ledger in the current evidence. The earlier four-move ball and the $n=3$ certificates settle their original finite questions. Smooth recognition of the unmarked minus boundary by this route is conditional. [Plan](../research-plan/PLAN.md)
+
 | Task | State and evidence |
 | --- | --- |
 | SP4-CERT-E01 · C1 | The initial conditional table was superseded when the lead recovered the original v2. Figure 11 identifies the signed clasp. See E12 for the replay of both actual presentations. [Request](handoffs/REQUEST_CERT_E01_20261127.md) · [return](handoffs/RETURN_CERT_E01_20261127.md) · [source handoff](handoffs/TO_REFERENCES_ORDER_SEVEN_SOURCE_20261127.md). |

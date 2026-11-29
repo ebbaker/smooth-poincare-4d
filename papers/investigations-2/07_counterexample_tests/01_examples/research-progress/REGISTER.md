@@ -2,7 +2,13 @@
 
 27 November 2026, America/New_York. For Edward B. Baker III, with OpenAI Codex assistance. Research baseline `e171829f1c59a8a1fc66a2f1bd7ff42b2037aa6b`. The lead retained the selected session for all B decisions. The runtime identifies Codex, GPT-6 family; exact serving variant and effort are unavailable. Author and non-author E packets used explicitly configured `gpt-6.2-sol` / ultra dispatch. Serving variants and effort have no separate runtime attestation. Replayed means an independent mathematical reading. Formal verification is pending.
 
-[Current continuation and geometric results](../../continuation-notes/BASED_ROUTES_20261127.md). Earlier entries below retain their original input status.
+## Signed disk and native surfaces · 29 November 2026
+
+**WEX-B06 · Planned. WEX-E12 · Unissued.** The one-minimum obstruction and two-birth incidence classification are complete. The next return needs embedded signed bands and caps in the standard ball. The raw archive hashes remain external at the scope of the diagram replay. General sliceness of $16n68278$ is open. The $18nh00000601$ nonsliceness route remains retired because an ordinary-ball disk is known. [Incidence replay](../reviews/E11_MOVIE_INCIDENCE.md) · [Movie and finite-coverage conditions](../research-plan/PLAN.md)
+
+On the native side, triviality of the four-section word supplies an immersed planar connector. Any claimed smaller embedded genus requires its own surface and the same signed knot on the standard side. [Four-section result](../../continuation-notes/BASED_ROUTES_20261127.md)
+
+[27 November geometric results](../../continuation-notes/BASED_ROUTES_20261127.md). Earlier entries below retain their original input status.
 
 Sole live register. The [initial setup](../continuation-notes/CONTINUATION_20261127.md) preceded explicit activation in this session. [Plan](../research-plan/PLAN.md) · [Closing](../continuation-notes/CLOSING_20261127.md) · [Parent](../../research-progress/REGISTER.md).
 
@@ -21,7 +27,7 @@ Sole live register. The [initial setup](../continuation-notes/CONTINUATION_20261
 
 The natural external-knot search class beyond this exclusion has two births, two saddles and one maximum; further diagram and band budgets must be frozen before running it. On the native side the open object is a properly embedded two-cap surface in W with an independently certified smaller genus than in B⁴. The original first-series GST moves have their original scope.
 
-## Current second-pass result, 27 November
+## Second-pass result, 27 November
 
 | ID | Evidence and limits |
 | --- | --- |
@@ -29,4 +35,4 @@ The natural external-knot search class beyond this exclusion has two births, two
 | WEX-E08, E09 | [Frozen literal signed diagrams](../notes/E08_SIGNED_INPUT.md), [peripheral comparison](../notes/E09_PERIPHERAL.md), [input check](../../reviews/E07_INPUT.md) and [transport reading](../../reviews/E07_TRANSPORT.md). Original cusp 1 matches the named knot by an ambient orientation-preserving map with matrix −I. The recorded SnapPy canonicalization is an input to the independent integer check. Minimum-label splicing of component C uses arc 25 where the original auxiliary reduction printed 27. Raw V1 archive/member checksums are external. |
 | WEX-E10, E11 | [Incidence theorem and geometric controls](../notes/E10_MOVIE_INCIDENCE.md) and [non-author reading](../reviews/E11_MOVIE_INCIDENCE.md). Three endpoint-decorated trees, six strict event words, two special interleavings admitting a replacement lower movie. Smooth sliceness of 16n68278 remains undecided. |
 
-The two-cap geometry is available. A candidate disk requires a signed probe surviving homology-ball obstructions and an embedded exterior with trivial ordered based word. A separate standard-ball movie search can use the frozen PD and signed transport now, with finite band, isotopy and cap budgets. [Current continuation](../../continuation-notes/BASED_ROUTES_20261127.md)
+The two-cap geometry is available. A candidate disk requires a signed probe surviving homology-ball obstructions and an embedded exterior with trivial ordered based word. A separate standard-ball movie search can use the frozen PD and signed transport now, with finite band, isotopy and cap budgets. [Current continuation](../../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#examples)

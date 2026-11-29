@@ -24,3 +24,7 @@ For Edward B. Baker III, OpenAI Codex lead, exact serving variant/effort unavail
 ## 27 November 2026 · The boundary of the marked twisted circle
 
 For Edward B. Baker III, OpenAI Codex lead (serving variant and effort unavailable), base `6a422ce`, with six bounded Sol 6.2/ultra dispatches. B07 added the signed marked-current calculation, a cap-preserving regular-point result, an explicit exceptional cone and a quantitative collar criterion to the manuscript. E15/E16 replayed the argument. LINE and CERT received written handoffs for owner integration. The missing global estimate is for finitely many off-axis pairings on the same marked current. [Derivation](notes/TWISTED_CIRCLE_DENSITY_20261127.md) · [Current continuation](continuation-notes/TWISTED_CIRCLE_20261127.md)
+
+## 29 November 2026 · Research planning
+
+Adopted the [counterexample revisions](brainstorm/notes/COUNTEREXAMPLE_PROGRAM_REVISIONS_20261128.md), qualified Gate 3 and recorded receipt of the [B08 atlas](../investigations-2/01_chiral_transfer_and_pole_forms/research-progress/handoffs/TO_MASTER2_B08_MARKED_ATLAS_20261127.md). The [continuation](continuation-notes/GATE3_AND_POLE_PROGRAM_20261129.md) routes the distinct certificate, invariant and geometric decisions. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

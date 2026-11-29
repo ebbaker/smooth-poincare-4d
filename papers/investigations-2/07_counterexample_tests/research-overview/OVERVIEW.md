@@ -2,6 +2,16 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Setup baseline `6a422ce7814f`, together with the working-tree inputs identified in the [opening brainstorm](../brainstorm/notes/WITNESS_ROUTES_20261127.md) and [source index](../references/README.md). Family `SP4-WIT`. The question is open.
 
+## Three different conclusions · 29 November 2026
+
+| Input | Sufficient evidence and what it would decide |
+| --- | --- |
+| Minus Miller–Schupp $\Sigma_P$ | The specific reported $P_1\sim_{\rm AC}\mathrm{AK}(3)$ chain, replayed on the $n=2$ input, suffices for unmarked recognition via the standard five-dimensional AK thickening. Transport of the original charts, belts or pole is additional data. [Certificate owner](../../../master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) |
+| A named coordinate puncture | A properly embedded surface and a strictly larger independent ordinary-ball genus bound on the same signed knot distinguish its ambient sphere. On the original minus trial, a saving of $k$ meets each original belt at least $2k$ times. For four prescribed cap sections and based paths the word gives immersed genus. [Two-belt comparison](../notes/ONE_BELT_TRANSFER.md) · [Based paths](../continuation-notes/BASED_ROUTES_20261127.md) |
+| $16n68278$ in ordinary $B^4$ | An embedded disk gives the independent Dunfield–Gong implication. Its resulting sphere has no supplied identification with $\Sigma_P$. [Named diagram and movie evidence](../01_examples/research-progress/REGISTER.md) |
+
+The new [weight-element surgery investigation](../05_weight_element_surgeries/README.md) supplies marked comparison inputs, starting with the standard meridian and one pair $15_2,15_6$. [Series 06](../../06_invariants_and_candidates/README.md) owns closed invariant evaluations. A comparison of different surgery inputs requires its own diagram and independent standard control.
+
 Can the project's marked handle descriptions, framed bands and independent certificate checks produce a finite piece of geometry whose existence distinguishes a smooth homotopy four-sphere from the standard sphere? A productive search would spend most of its time on the missing geometric object. The implication from that object to exoticity, and the identity of the manifold to which it applies, should be fixed before searching.
 
 ## The objects and the two initial tests

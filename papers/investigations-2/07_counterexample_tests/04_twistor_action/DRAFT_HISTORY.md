@@ -39,3 +39,7 @@
 The E26 proof received one TeX spacing change after the replays so a quadratic product renders correctly in link checkers. Removing the single thin-space command immediately before the first occurrence of the parenthesized sum of squared Fourier coefficients restores the frozen bytes. Frozen SHA-256 `8a3814bb4474d5e4a8b402cceeff2a1354deebce4f8961633517cdd76a4810fd`, integrated SHA-256 `1b183b74cf2143c952b20a434e09e7062f1f16752087efaeda652bd2085f05e3`.
 
 - **28 November 2026 · E38.** The necessary angular length bound excludes a four-stage trial of nonzero relative degree for all its smooth timings and amplitudes. Localizing the topology shows why this test controls the specified path. [Proof](notes/B09_ANGULAR_LENGTH.md) · [Replay](reviews/E38_LENGTH_REPLAY.md).
+
+## 29 November 2026 · Research planning
+
+Recorded the spin obstruction for the all-periodic torus and the [coordinate three-sphere pilot](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#exact-twistor-action). The periodic endpoint retains its own B10. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

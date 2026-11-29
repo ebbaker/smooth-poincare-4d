@@ -2,6 +2,12 @@
 
 28 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving variant and reasoning effort unavailable. Planning baseline `86b24d9f9c2d` plus the [pinned working-tree inputs](../references/README.md). This dated sequence gives proposed scope. Read the [sole live register](../research-progress/REGISTER.md) for readiness and evidence.
 
+## Coordinate three-sphere boundary action · 29 November 2026
+
+**TWA-B11 · Lead, first cut for a smooth-sphere application.** Choose a ball with conformally Euclidean metric equal to the Euclidean metric near its center and to $r^{-2}g_{\rm Euc}$ near $r=1$. The collar is round product in log radius. Fix the canonical spin identification and the nonzero full trace induced by a conformally transported Euclidean parallel spinor. For exactly $J_g^4$, specify admissible fields, zero jets, and trace and conormal conventions. Then choose common data for the ball and an actual punctured exterior. A smooth gluing must match the full trace, the seam regularity and opposite outward variational momenta. State what measurement can change with the exterior and what its dependence on metric and cut would be. [Spin obstruction](../research-overview/OVERVIEW.md) · [Continuation](../../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#exact-twistor-action)
+
+**TWA-E39 · Reserved for the ball control after B11 fixes its data.** Verify the spinor transport, zero twistor derivative and zero action at its full trace in the given metric. Return a fixed-filling calculation or its first failed identification. A separate replay precedes use of the result. The mixed-spectrum all-periodic endpoint remains TWA-B10 and can be studied as an independent variational question. [Exact cylinder endpoint](../continuation-notes/CLOSING_B09_ENDPOINT_20261128.md)
+
 Use \(S_g=J_g^4\) and the [overview conventions](../research-overview/OVERVIEW.md). After activation the recommended lead for B decisions is GPT-6.2 Astra at ultra. Use authorized bounded GPT-6.2 Sol at ultra for E packets with fixed methods and targets. Preserve the author's selected lead and record actual settings separately. Freeze each packet before dispatch with input versions, hypotheses, limits, assigned files and a completion test. Independent packets have disjoint outputs. Only the lead integrates evidence in the register and draft history.
 
 | ID and recommendation | Prerequisites and reason for routing | Bounded deliverable, evidence and completion test | Next decision if the approach fails |

@@ -10,7 +10,7 @@
 | [Research overview](research-overview/OVERVIEW.md) | The objective, what is inherited with its evidence level, what still needs a global extension, and the place of this investigation in the route. |
 | [Research plan](research-plan/PLAN.md) | The bounded tasks of the family `SP4-POLE`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-POLE`. |
-| [Continuation](continuation-notes/CONTINUATION.md) | The end states of the investigation, the routing table, the exact inputs and the launch prompt. |
+| [Fixed-end deformation question](../../master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md) · [Initial continuation](continuation-notes/CONTINUATION.md) | POLE-B05 treats one definite triple with fixed pole germ and residue frame. The [marked atlas closing](continuation-notes/CLOSING_HANDLE_ATLAS_20261127.md) retains its separate signed exterior question. |
 | [Second master](../../master-2/README.md) | The frame and the shared [conventions](../../master-2/research-overview/OVERVIEW.md#fixed-setting-and-conventions). The [series README](../README.md) has the working rules and the session conventions. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels, and the setup milestone. |
 

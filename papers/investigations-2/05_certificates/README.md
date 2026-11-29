@@ -9,7 +9,7 @@
 | [Research overview](research-overview/OVERVIEW.md) | The objective, what is inherited with its evidence level, what still needs a global extension, and the place of this investigation in the route. |
 | [Research plan](research-plan/PLAN.md) | The bounded tasks of the family `SP4-CERT`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-CERT`. |
-| [Continuation](continuation-notes/CONTINUATION.md) | The end states of the investigation, the routing table, the exact inputs and the launch prompt. |
+| [Current certificate request](../../master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) · [Original continuation](continuation-notes/CONTINUATION.md) | CERT-B04 targets the reported $n=2$ move chain from $P_1$ to $\mathrm{AK}(3)$ and specifies the evidence for unmarked recognition. |
 | [Second master](../../master-2/README.md) | The frame and the shared [conventions](../../master-2/research-overview/OVERVIEW.md#fixed-setting-and-conventions). The [series README](../README.md) has the working rules and the session conventions. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels, and the setup milestone. |
 

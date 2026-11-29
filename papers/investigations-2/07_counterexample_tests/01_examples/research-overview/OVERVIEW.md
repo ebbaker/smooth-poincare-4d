@@ -2,6 +2,10 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual model variant and effort unavailable. Setup at `6a422ce7814f` plus the [dated geometric inputs](../references/README.md). The [opening brainstorm](../brainstorm/notes/EXAMPLE_CHOICES_20261127.md) explains the choice of two starting examples.
 
+## Construction priority · 29 November 2026
+
+The first construction is a proper smooth disk for the **signed $16n68278$ in ordinary $B^4$**. Dunfield–Gong’s implication is independent of the smooth type of the minus Miller–Schupp sphere. The signed cusp and outward chart are part of the input. The native problem is a surface in a different, specified filling. Construction there is worthwhile when an eligible knot and a plausible embedded upper bound survive comparison at the proposed genus. A saving of $k$ on the original marked minus sphere requires $2k$ intersections with each original belt. [Signed input](../notes/E08_SIGNED_INPUT.md) · [Peripheral transport](../notes/E09_PERIPHERAL.md) · [Native transfer bound](../../notes/ONE_BELT_TRANSFER.md)
+
 ## What a witness would establish
 
 | Object | Geometric evidence sought | Independent comparison and consequence |

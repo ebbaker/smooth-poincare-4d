@@ -2,6 +2,12 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual setup model variant and effort unavailable. Inputs are checkout `6a422ce7814f` and the [source and marking index](../references/README.md). The [SP4-WEX register](../research-progress/REGISTER.md) owns live states.
 
+## Construct one signed disk movie · 29 November 2026
+
+**WEX-B06 · Lead choice on activation.** Start with one classified order, for example $BBMSX$ (two births, a merge, a split and a maximum). Fix an encoding of band arcs on a signed diagram, their feet and framings, the depth of diagram isotopies, and a finite cap test. Use the original cusp-1 identification and replay the padded unknot control. A different order remains available if this choice fails. [Permitted orders](../notes/E10_MOVIE_INCIDENCE.md) · [Frozen diagrams](../notes/E08_SIGNED_INPUT.md) · [Signed map](../notes/E09_PERIPHERAL.md)
+
+**WEX-E12 · Reserved after B06.** On the fixed input construct or test actual bands, disjoint embedded tracks, birth and death caps, product collars and terminal transport. Record the resulting oriented surface, Euler count and signed boundary. A failed candidate eliminates that movie. An exhaustive claim must include the exact finite generator, bounds and coverage. A non-author reconstructs a claimed disk or finite exclusion before WIT uses it. The separate native route reopens on an eligible signed knot and a proposed properly embedded surface in its actual puncture. [Continuation](../../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#examples)
+
 The selected lead keeps B decisions, writes each request and integrates returns. Astra/ultra is recommended for choices of construction or changed mathematical scope. Fixed E packets and independent replays may use authorized bounded `gpt-6.2-sol`/ultra helpers. Each has exclusive output files and a finite stop. Record the actual model and effort, including unavailable fields, for every assignment. Research activation is separate from this plan.
 
 | ID | Prerequisites and assignment | Deliverable, completion and escalation |

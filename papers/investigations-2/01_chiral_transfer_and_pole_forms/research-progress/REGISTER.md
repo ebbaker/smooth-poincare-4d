@@ -2,6 +2,10 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. Sole live owner of the task family `SP4-POLE`. Author activated SP4-POLE on 27 November 2026. Codex lead (exact variant/effort unavailable), bounded gpt-6.2-sol/ultra authors and non-author readers. Working tree based on 6a422ce. [Plan](../research-plan/PLAN.md) · [Overview](../research-overview/OVERVIEW.md) · [Continuation](../continuation-notes/CONTINUATION.md) · [Second master's register](../../../master-2/research-progress/REGISTER.md)
 
+## Fixed-end triple · 29 November 2026
+
+POLE-B05 is a planned bounded question in this branch. POLE-E09 awaits a specified deformation, input solutions and uniform end norm. The promoted criterion is a new fixed-end estimate beyond the marked controls or a verified degeneration. The [B04 handle-atlas obstruction](handoffs/TO_MASTER2_B08_MARKED_ATLAS_20261127.md) remains specific to the old cap residual estimate and has reached Master-2. [Scope and continuation](../../../master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md)
+
 The [marked pilot closing and continuation](../continuation-notes/CLOSING_HANDLE_ATLAS_20261127.md) and the [M2-B08 handoff](handoffs/TO_MASTER2_B08_MARKED_ATLAS_20261127.md) give the current result. The author activated the [original handle-atlas assignment](../continuation-notes/HANDLE_ATLAS_20261127.md) on 27 November 2026 (New York).
 
 | Task | Current state | Evidence or exact dependency |

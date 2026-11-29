@@ -7,6 +7,12 @@ First planning horizon at checkout 86b24d9f9c2d and the
 fixes the first control. This is a planning snapshot. The
 [SP4-FTI register](../research-progress/REGISTER.md) owns states.
 
+## Exterior-dependent twisted boundary condition · 29 November 2026
+
+**FTI-B06 · Lead, next on activation.** Fix one boundary condition or restriction map using the actual Gerig first jet, line-adapted spin lift and a genuine datum of the exterior. Specify the boundary fields and gauge quotient, signed ends and cap, and the state or pairing on two exteriors with identical boundary marking. Give the continuation, compactness and gluing statements that the proposed scope needs. First decide whether the map is defined on the stated quotient. A linear boundary projector certifies only the linear construction. [Original cut and controls](../notes/FIELD_COMPARISON.md) · [B05 closing](../continuation-notes/CLOSING_B05_20261128.md)
+
+**FTI-E14 · Reserved.** Freeze one check only after B06 has defined its input, quotient, cap and common comparison, for example one map’s well-definedness or gauge equivariance on the specified fields. A mismatch returns to B06. Seek independent reconstruction before interpreting a difference. Send smooth-type interpretation to 07/02 and a matched witness to WIT. [Continuation](../../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#field-theory)
+
 ## Sequence and limits
 
 The aim is to determine whether a field-theoretic observable can supply

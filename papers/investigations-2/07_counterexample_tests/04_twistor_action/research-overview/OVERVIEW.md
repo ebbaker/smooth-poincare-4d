@@ -2,6 +2,12 @@
 
 28 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving variant and reasoning effort unavailable. Baseline `86b24d9f9c2d` plus the [working-tree inputs](../references/README.md). Setup preserves the evidence status of those inputs.
 
+## Which cut can occur in a homotopy four-sphere? · 29 November 2026
+
+A smooth embedded $T^3$ separates an oriented integral homology four-sphere. Mayer–Vietoris makes the second homology of each side come from the boundary. Its intersection form has signature zero. Thus the induced boundary spin structure has Rokhlin invariant $0$ modulo $16$. The all-periodic Lie spin structure used by the flat parallel-spinor control has invariant $8$. This rules out this **spin-marked** torus as a cut. The proofs on the abstract all-periodic cylinder keep their original domain. [Spin argument and Kirby–Melvin passage](../../reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md) · [Periodic endpoint](../continuation-notes/CLOSING_B09_ENDPOINT_20261128.md)
+
+For a realizable cut take the uniquely spin $S^3$ bounding a coordinate ball. Keep exactly $S_g=J_g^4$ for the positive half-spinor. Specify full common spin traces, the admissible jets at zeros, and the opposite outward boundary momenta from the ball and the true exterior. Only an exterior comparison with controlled metric and cut dependence could reach a smooth-type conclusion.
+
 ## Fields and action
 
 Let \((M,g)\) be a smooth, compact, oriented spin four-manifold with a smooth Riemannian metric, with or without smooth boundary. Use smooth commuting sections \(\psi\not\equiv 0\) of the complex rank-two positive half-spin bundle \(S_g^+\), the chirality on which real self-dual two-forms act. The spin connection is the Levi–Civita lift. Use \(X\cdot X=-|X|_g^2\), \(D_g=\sum_{i=1}^4 e_i\cdot\nabla^g_{e_i}\) and \((P_g\psi)(X)=\nabla_X^g\psi+\tfrac14X\cdot D_g\psi\). Pair all variations by the real part of the Hermitian product. The classical Euclidean action is exactly

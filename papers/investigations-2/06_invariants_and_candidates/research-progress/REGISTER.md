@@ -2,6 +2,16 @@
 
 27 November 2026, for Edward B. Baker III. Author activation on checkout `6a422ce7814f` including the working CERT inputs. Selected lead OpenAI Codex (GPT-6 family, precise serving variant and effort unavailable). Bounded helpers dispatched with `gpt-6.2-sol`, ultra. [Plan](../research-plan/PLAN.md) · [Assignment and end states](../continuation-notes/CONTINUATION.md) · [Second master](../../../master-2/research-progress/REGISTER.md).
 
+## Filtered rational comparison · 29 November 2026
+
+| ID | Status and evidence |
+| --- | --- |
+| INV-B03 | Planned after the approved [revision](../../../master-2/brainstorm/notes/COUNTEREXAMPLE_PROGRAM_REVISIONS_20261128.md). The signed genus inequality in the [source assessment](../../07_counterexample_tests/reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md) is received for owner verification. $\Sigma(x)=S^4$ is the normalization. The closed value of the nonmeridional pilot is open. |
+| INV-E09 | Unissued. Source and meridian normalization can be checked after the sign and framing are frozen. |
+| INV-E10 | Reserved for the first [marked surgery diagram](../../07_counterexample_tests/05_weight_element_surgeries/research-progress/REGISTER.md), a specified filtered class and control of the closing relations. |
+
+B01’s negative feasibility finding, B02’s reservation and the rational results on the two opposite prism framings retain their stated scope. [Scoped invariant handoff](../../07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) · [Next work](../research-plan/PLAN.md)
+
 | Task | State | Evidence or dependency |
 | --- | --- | --- |
 | SP4-INV-E01 | Primary reading delivered | [Frozen request](handoffs/REQUEST_INV_E01_E02_E03_20261127.md) · [Corollary B(2) and its scope](handoffs/RETURN_INV_E01_20261127.md). |

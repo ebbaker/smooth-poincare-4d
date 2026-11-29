@@ -125,3 +125,7 @@ The previous handoff imported the 06 working proof on the strictly entered band,
 The concurrent [Route 05 register](../../../formalization/investigations/05_variational_comparison/research-progress/REGISTER.md) specifies a variational formalization route. Its pending geometric and physical-scale packets do not change the analytical statuses above.
 
 The [earlier decision and remaining-type comparison](../brainstorm/notes/MARKED_EXTERIORS_AND_ANNULI_20261125.md) and [frozen research handoffs](handoffs/MARKED_TESTS_20261125.md) describe the marked-tests edition. Formal routes 06–09 were being organized concurrently. No Lean declaration verifies these master returns.
+
+## Half-PIC filling · 29 November 2026
+
+SP4-MASTER-B07 received the [second-series proposal](../../master-2/research-progress/handoffs/TO_MASTER_HALF_PIC_INSTANTONS_20261129.md) for a bounded source and topology check. Charge-one compactification along an admissible path and recognition of the component as a standard five-ball remain open in the program. The first-band entry and existing attained-minimum tasks keep their recorded scopes. [Plan](../research-plan/PLAN.md)

@@ -1,5 +1,9 @@
 # SP4-FTI research-progress register
 
+## Exterior-state question · 29 November 2026
+
+FTI-B06 is planned. FTI-E14 is conditional and unissued. The tested finite cover gives outer values $0,1$ for the twisted and zero-free markings, and the corresponding capped values are $0,1/2$. The normalized point is $1/t$ at common positive precision in the tested closed field model. Those comparisons close at that scope. An exterior-dependent state on common twisted data, its continuation and its gluing law remain open. [Values and independent reading](../continuation-notes/CLOSING_B05_20261128.md) · [B06 and E14](../research-plan/PLAN.md)
+
 Sole live register for SP4-FTI. 28 November 2026, America/New_York.
 Prepared for Edward B. Baker III with OpenAI Codex assistance.
 Actual serving variant and effort are unavailable. Setup baseline

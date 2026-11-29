@@ -9,11 +9,11 @@
 | [Research overview](research-overview/OVERVIEW.md) | The objective, what is inherited with its evidence level, what still needs a global extension, and the place of this investigation in the route. |
 | [Research plan](research-plan/PLAN.md) | The bounded tasks of the family `SP4-INV`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-INV`. |
-| [Continuation](continuation-notes/CONTINUATION.md) | The end states of the investigation, the routing table, the exact inputs and the launch prompt. |
+| [Current filtered comparison](../07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) · [Original continuation](continuation-notes/CONTINUATION.md) | Start with the signed source normalization under INV-B03. Check one marked nonmeridional surgery after its handle and closing data arrive. |
 | [Second master](../../master-2/README.md) | The frame and the shared [conventions](../../master-2/research-overview/OVERVIEW.md#fixed-setting-and-conventions). The [series README](../README.md) has the working rules and the session conventions. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels, and the setup milestone. |
 
-**Ownership.** Owns the record of which invariants are excluded and by which theorem, and the decision whether to attempt a computation on a candidate. It is the only investigation of the series aimed at a counterexample. It does not own handle diagrams, which [05](../05_certificates/README.md) produces, or the candidates themselves.
+**Ownership.** Series 06 owns exclusions and closed invariant computations. [Series 05](../05_certificates/README.md) supplies finite recognition certificates, [07/05](../07_counterexample_tests/05_weight_element_surgeries/README.md) prepares the new marked surgery geometry and [07](../07_counterexample_tests/README.md) integrates geometric witnesses. Master-2 decides Gate 3 admission.
 
 **Project theorem, 27 November 2026.** On 05's replayed original-framing identifications, the opposite prism closings at orders 11 and 17 have the standard rational \(\mathfrak{gl}_2\) skein lasagna module. On the presentation sphere the corresponding computation remains open. The [candidate decision](brainstorm/notes/B01_CANDIDATE_DECISION_20261127.md) gives the exclusions, the scope of 05's handles and a zero-framed disk criterion for reopening. [Closing note](continuation-notes/CLOSING_20261127.md) · [sole register](research-progress/REGISTER.md).
 

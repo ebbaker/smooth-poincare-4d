@@ -2,6 +2,10 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. An investigation of the [second series](../../README.md). The [register](../research-progress/REGISTER.md) alone owns live status.
 
+## Recognition of the native minus presentation · 29 November 2026
+
+The first certificate priority is the reported $n=2$ equivalence from the symmetric minus presentation $P_1$ to $\mathrm{AK}(3)$. A move-by-move certificate suffices for unmarked recognition of $\Sigma_P$ via the known standard AK thickening. No AC trivialization of AK(3) is required. Carreras’s certified minus-to-mirror relation and the certified $n=3$ paths have distinct endpoints from this missing link. WGT prepares new geometric inputs and the existing 05 handle model remains the source for the original presentation. [Exact endpoints and return to Master-2](../../../master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) · [Source record](../../../investigations-1/07_positive_subcritical_entry/notes/PRESENTATION_SOURCES.md)
+
 ## Objective
 
 Which statements about named homotopy four-spheres can be settled by finite certificates that Lean can check, and what must the ledger of imports contain for those certificates, and for the frame of the second master, to count as proofs?

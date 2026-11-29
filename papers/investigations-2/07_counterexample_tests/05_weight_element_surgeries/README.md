@@ -1,0 +1,7 @@
+# Marked weight-element surgeries
+
+Which circle surgeries in the same four-manifold $N_1$ with group $BS(2,3)$ supply a marked example that can be compared with the meridian surgery giving $S^4$? The first target is the length-five mirror pair $15_2,15_6$.
+
+29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex. Exact serving variant and reasoning effort unavailable. Planning baseline `57fe917a5a72`. Family SP4-WGT. [Opening choice](brainstorm/notes/OPENING_20261129.md) · [Objects and the finite catalog](research-overview/OVERVIEW.md) · [Research plan](research-plan/PLAN.md) · [Sole progress register](research-progress/REGISTER.md) · [Continuation and activation prompt](continuation-notes/CONTINUATION_20261129.md) · [Sources](references/README.md) · [Draft history](DRAFT_HISTORY.md)
+
+This investigation owns the group-word-to-diagram identification, the circle exterior, the cap gluing and the transport of the puncture and belt. The [certificate owner](../../05_certificates/research-progress/REGISTER.md) tests recognition, the [invariant owner](../../06_invariants_and_candidates/research-progress/REGISTER.md) studies the closed filtered class and the [examples owner](../01_examples/research-progress/REGISTER.md) constructs embedded surfaces. The [parent](../research-progress/REGISTER.md) integrates a comparison on the same smooth input. The [second master](../../../master-2/research-progress/REGISTER.md) decides candidate admission. [Series working rules](../../README.md#working-rules)

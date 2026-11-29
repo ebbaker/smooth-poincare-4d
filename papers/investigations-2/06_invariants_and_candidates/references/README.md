@@ -36,3 +36,7 @@
 The setup remarks about Donaldson, Seiberg–Witten and twistor field theories remain historical heuristics here. They supply no general exclusion of refined gauge or field-theoretic observables in this ledger.
 
 **Certificate, transfer status.** CERT-E11 integrated the first SP4-INV source records into its bibliography addendum. The final single-source addendum brings the tested shared sequence to 403 distinct keys. Canonical application is pending. [Shared-file owner sequence](../research-progress/handoffs/TO_05_REFERENCES_BIBLIOGRAPHY_20261127.md).
+
+## Closed filtered comparison · 29 November 2026
+
+Use the existing `RenWillis2024Khovanov` record. The specific dependencies of INV-B03 are Theorem 4.11(1),(4) on the closed zero class and the zero-framed signed knot, followed by Corollary 4.15 for one boundary component and zero relative self-intersection. The [28 November source reading](../../07_counterexample_tests/reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md) records the specialization and the orientation reversal. The [owner handoff](../../07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) sets its proof and normalization check. [Ren–Willis v3](https://arxiv.org/html/2402.10452v3)

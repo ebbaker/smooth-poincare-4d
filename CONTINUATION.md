@@ -1,18 +1,18 @@
 # Continue the smooth Poincaré program
 
-Setup date: 2026-11-21; navigation updated 2026-11-26, America/New_York. Prepared for Edward Baker with OpenAI assistance; actual selected model/effort unavailable. This is a handoff snapshot; live task status belongs only to the owning registers.
+Setup date: 2026-11-21; navigation updated 2026-11-29, America/New_York. Prepared for Edward Baker with OpenAI assistance; actual selected model/effort unavailable. This is a handoff snapshot; live task status belongs only to the owning registers.
 
 | Program | Destination | Next-session entry |
 | --- | --- | --- |
 | Master program | [Master investigation](papers/master/README.md) | [Program continuation](papers/master/continuation-notes/CONTINUATION.md) |
-| Second master | [Self-dual forms with a pole](papers/master-2/README.md) | [Prompts for the master and for the whole second series](papers/master-2/continuation-notes/CONTINUATION.md) |
-| Second series 01 | [Chiral transfer and pole forms](papers/investigations-2/01_chiral_transfer_and_pole_forms/README.md) | [Prompt](papers/investigations-2/01_chiral_transfer_and_pole_forms/continuation-notes/CONTINUATION.md) |
+| Second master | [Self-dual forms with a pole](papers/master-2/README.md) | [Gate 3 and marked atlas](papers/master-2/continuation-notes/GATE3_AND_POLE_PROGRAM_20261129.md) · [Gate 2 marked current](papers/master-2/continuation-notes/TWISTED_CIRCLE_20261127.md) |
+| Second series 01 | [Chiral transfer and pole forms](papers/investigations-2/01_chiral_transfer_and_pole_forms/README.md) | [Fixed-end triple](papers/master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md) · [Marked handle atlas](papers/investigations-2/01_chiral_transfer_and_pole_forms/continuation-notes/CLOSING_HANDLE_ATLAS_20261127.md) |
 | Second series 02 | [Zero circles](papers/investigations-2/02_zero_circles/README.md) | [Prompt](papers/investigations-2/02_zero_circles/continuation-notes/CONTINUATION.md) |
 | Second series 03 | [Lines and broken fibrations](papers/investigations-2/03_lines_and_broken_fibrations/README.md) | [Prompt](papers/investigations-2/03_lines_and_broken_fibrations/continuation-notes/CONTINUATION.md) |
 | Second series 04 | [Entropy of embeddings](papers/investigations-2/04_entropy_of_embeddings/README.md) | [Prompt](papers/investigations-2/04_entropy_of_embeddings/continuation-notes/CONTINUATION.md) |
-| Second series 05 | [Certificates](papers/investigations-2/05_certificates/README.md) | [Prompt](papers/investigations-2/05_certificates/continuation-notes/CONTINUATION.md) |
-| Second series 06 | [Invariants and candidate spheres](papers/investigations-2/06_invariants_and_candidates/README.md) | [Prompt](papers/investigations-2/06_invariants_and_candidates/continuation-notes/CONTINUATION.md) |
-| Second series 07 | [Counterexample tests](papers/investigations-2/07_counterexample_tests/README.md) | [Parent and sibling prompts](papers/investigations-2/07_counterexample_tests/continuation-notes/CONTINUATION_20261127.md) |
+| Second series 05 | [Certificates](papers/investigations-2/05_certificates/README.md) | [Reported n=2 equivalence](papers/master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) |
+| Second series 06 | [Invariants and candidate spheres](papers/investigations-2/06_invariants_and_candidates/README.md) | [Closed filtered comparison](papers/investigations-2/07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) |
+| Second series 07 | [Counterexample tests](papers/investigations-2/07_counterexample_tests/README.md) | [Parent and sibling prompts](papers/investigations-2/07_counterexample_tests/continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md) · [Marked surgery activation](papers/investigations-2/07_counterexample_tests/05_weight_element_surgeries/continuation-notes/CONTINUATION_20261129.md) |
 | Intrinsic entry | [Positive subcritical entry](papers/investigations-1/07_positive_subcritical_entry/README.md) | [Select the first marked boundary](papers/investigations-1/07_positive_subcritical_entry/continuation-notes/CONTINUATION.md) |
 | Formalization | [Edition 06 proof plan](formalization/investigations/research-plan/06_PLAN.md) | [Continue after E51](formalization/investigations/continuation-notes/AFTER_E51_COUPLED_INTERIOR_AND_POINTED_SCALAR_20261126.md) |
 | Fixed-type attainment | [Bour investigation](papers/investigations-1/06_bour_flow_and_fixed_type_attainment/README.md) | [Attainment audit and post-attainment tests](papers/investigations-1/06_bour_flow_and_fixed_type_attainment/continuation-notes/CONTINUATION.md) |

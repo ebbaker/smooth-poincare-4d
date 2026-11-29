@@ -8,7 +8,7 @@ The second master asks one question. Does every smooth homotopy four-sphere $M$ 
 | [Research plan](research-plan/PLAN.md) | The integration and gate tasks of the family `SP4-M2`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-M2` and its active gate decisions. The table below links the second-series registers. |
 | [Manuscript](manuscript/README.md) | Working draft with A1 and the conditional recognition theorem A2. [self_dual_pole_forms_and_smooth_poincare.tex](manuscript/self_dual_pole_forms_and_smooth_poincare.tex). |
-| [Current continuation](continuation-notes/TWISTED_CIRCLE_20261127.md) | Marked-current energy test, exact inputs, error allowances and continuation prompt. |
+| [Gate 3 continuation](continuation-notes/GATE3_AND_POLE_PROGRAM_20261129.md) · [Gate 2 continuation](continuation-notes/TWISTED_CIRCLE_20261127.md) | The missing $n=2$ certificate, the first marked surgery pair and B08’s received atlas. The Gate 2 note retains the separate marked-current and local-energy problem. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels and dated research milestones. |
 
 | Investigation of the [second series](../investigations-2/README.md) | Question | Register |

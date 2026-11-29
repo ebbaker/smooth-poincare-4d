@@ -2,6 +2,12 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual setup model and effort unavailable. Baseline `6a422ce7814f` and [source inputs](../references/README.md). The [register](../research-progress/REGISTER.md) owns live status. Use `SP4-WIN` as the family prefix on handoffs.
 
+## Probe selection at the claimed genus · 29 November 2026
+
+**WIN-B12 · Lead choice.** Specify a new signed knot, the outward reflected chart, target genus $h$ and a standard-ball bound strictly greater than $h$. Check whether the same bound already holds in every admitted integral homology ball at genus $h$. A disk obstruction can coexist with a saving to positive genus. For a branched-cover disk test use the extending $\mathrm{Spin}^c$ structures or an appropriate metabolizer coset. Only a proof covering all admissible extensions excludes the disk. Compare 06’s signed filtered bound with the actual proposed surface. [Correction terms and extending structures](../../reviews/E07_FILLING.md) · [Conway comparison](../reviews/E35_CONWAY.md) · [Signed closed bound](../../research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md)
+
+**WIN-E36 · Reserved.** After a viable probe and an embedded upper bound have been identified, freeze one matched computation with the ambient puncture, signs and standard source fixed. A uniform filling bound sends the probe back to B12. For a proposed pole obstruction first test the standard zero-free and single-twisted-circle controls, end dilation and admissible changes of class. WIN-B09/E32 retain their fixed-metric five-mode question, requiring the specified separated cluster and certified bounds over the cover. [Continuation](../../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#relative-invariants)
+
 ## Continuation after the signed Conway and period tests
 
 B10 and B11 reached their stated stopping tests. For another signed genus probe, start with the ordinary lower bound and inexpensive homology-ball exclusions before constructing a native surface. For a proposed pole obstruction, fix one end germ and distinguish a lower bound over all classes from a test on a single class. B09 retains its fixed-metric DIR-E33 comparison. E32 keeps its original dependencies. [Closing and inputs](../continuation-notes/CLOSING_CONWAY_PERIOD_20261128.md) · [Sole register](../research-progress/REGISTER.md)

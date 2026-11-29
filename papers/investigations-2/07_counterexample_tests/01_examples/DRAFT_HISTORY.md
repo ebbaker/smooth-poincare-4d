@@ -6,3 +6,7 @@
 - **27 November 2026 · Geometric returns.** The [uncapped and padded controls and one-birth obstruction](reviews/E06_MOVIES.md) and [paired first-cap unknot disk](reviews/E06_CAP.md) were independently replayed.
 
 - **27 November 2026 · Second-pass integration.** Integrated the four-section tree, signed knot intake and peripheral comparison. Classified the incidence of the two-birth, one-death movies and their limited ribbon replacements. [Current continuation](../continuation-notes/BASED_ROUTES_20261127.md).
+
+## 29 November 2026 · Research planning
+
+Set the next geometric effort to one classified [signed two-birth movie](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#examples) for $16n68278$. The bands and caps remain to be constructed. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

@@ -41,3 +41,7 @@ For B08, the primary inputs were Friedrich, published §1, projection and (1.1),
 ## B09 source check
 
 On 28 November 2026 the lead reinspected Friedrich, printed p. 59, §1 and (1.1), for the orthogonal Riemannian twistor projection with Clifford square \(-|X|^2\). Talenti, printed p. 353, (1)–(2), supplies the scalar Euclidean \(m=4,p=2\) bound used through the already checked E12 cylinder estimate. The flat determinant, current norm, flux and Fourier comparisons are derived in this branch. [Friedrich](https://dml.cz/bitstream/handle/10338.dmlcz/701462/WSGP_09-1989-1_7.pdf#page=2) · [Talenti](https://math.jhu.edu/~js/Math646/talenti.sobolev.pdf#page=1) · [E12 cylinder estimate](../notes/E12_CYLINDER_CONSTANT.md)
+
+## Spin structure of a realizable cut · 29 November 2026
+
+Kirby–Melvin, Example 2.9(c) and footnote 3, pp. 99–100, distinguish the Lie spin structure on $T^3$ using a signature $-8$ spin filling. The [shared catalog](../../../../../references/README.md#counterexample-tests-and-marked-surgeries) owns the citation. The [homology-sphere argument](../../reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md) compares this to the signature-zero pieces of an embedded torus. This input motivates the $S^3$ control in TWA-B11.

@@ -2,6 +2,12 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving model and effort unavailable. Setup baseline `6a422ce7814f`, supplemented by the working-tree inputs in the [source index](../references/README.md). The [opening brainstorm](../brainstorm/notes/INVARIANT_CHOICES_20261127.md) records the choices. Family `SP4-WIN` owns the design and comparison of proposed observables in investigation 07.
 
+## Relative genus and the closed filtered bound · 29 November 2026
+
+Compare a smoothly embedded, connected upper-genus surface in the actual puncture with an independently proved standard-ball lower bound on the identical signed knot. Series 06 owns the source specialization $2g_\Sigma(K)\ge s_{\mathbb Q}(K)+s_{\rm las}(\Sigma;0)$ for the outward reflected, Seifert-zero-framed boundary. Its two orientations can constrain the Rasmussen part of the profile. An actual upper surface and other independent standard-ball obstructions are separate inputs. [Closed invariant and conventions](../../../06_invariants_and_candidates/research-overview/OVERVIEW.md) · [Genus and period controls](../continuation-notes/CLOSING_CONWAY_PERIOD_20261128.md)
+
+The all-class pole-circle minimum is zero for the standard sphere and one for a hypothetical exotic sphere. Computing a uniform lower bound on a candidate is the unresolved step. Bad-direction area can vary with markings on the standard sphere. The centered gap detects conformal roundness for a fixed metric. Any new smooth-type obstruction must specify its allowed class, pole and residue changes and survive them. [Fixed-metric theorem](../notes/FIXED_METRIC_GAP.md) · [Dilation reading](../reviews/E35_PERIOD.md)
+
 The native test asks for a signed knot \(K\) and a smooth embedded surface in a coordinate puncture of a candidate homotopy sphere \(\Sigma\), of genus strictly below a verified lower bound for \(g_4(K)\). Finding that surface is the hard step. Can a calculation on the handles, on a three-manifold where we cut them, or on the associated pole forms give a certified comparison with \(S^4\) at lower cost? The goal is an invariant of the smooth sphere with a check one can carry out on a specified presentation. A one-sided bound suffices if it separates the candidate from the calibrated standard value. [Parent test](../../research-overview/OVERVIEW.md) · [Comparative plan](../research-plan/PLAN.md)
 
 ## Which quantities could detect smooth type?

@@ -143,3 +143,7 @@ The marked-tests edition compared the physical spherical annulus, the retained i
 ### Four investigations that can run in parallel
 
 The initial four specialized owners retain their [ownership crosswalk](../research-progress/handoffs/PARALLEL_OWNERSHIP_20261125.md) and separate live records. [Immersed constructions](../../investigations-1/04_hypersurface_immersions/01_immersed_handle_constructions/research-progress/REGISTER.md) · [Two-handle recognition](../../investigations-1/04_hypersurface_immersions/02_two_handle_recognition/research-progress/REGISTER.md) · [Neck geometry](../../investigations-1/03_first_order_twistor/01_sections_and_connections/01_neck_geometry/research-progress/REGISTER.md) · [Fixed-type descent](../01_fixed_type_variational_descent/research-progress/REGISTER.md)
+
+## Half-PIC instanton proposal · 29 November 2026
+
+**SP4-MASTER-B07 · Secondary recognition question, scoped reading.** On the [fixed chirality and charge-one input](../../master-2/research-progress/handoffs/TO_MASTER_HALF_PIC_INSTANTONS_20261129.md), identify the source hypotheses for the unobstructed moduli space, parametric gluing at the ideal flat connection and the topology of the component that bounds the given sphere. Compare with round $S^4$ and retain all hypotheses needed for continuation of the pair. Return a justified standard-ball identification or the first unverified implication. This is a recognition check within S. B02 and the existing entry work retain their own smooth type and metric.

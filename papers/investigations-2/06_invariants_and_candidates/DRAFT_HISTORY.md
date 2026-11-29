@@ -19,3 +19,7 @@ Scientific content was imported, not produced by setup tasks. It comes from sect
 - 27 November 2026 · After 05’s replay of both original-framing identifications, [INV-E07](research-progress/handoffs/RETURN_INV_E07_20261127.md) independently checked the order-eleven specialization. [The closing note](continuation-notes/CLOSING_20261127.md) records all three end states and the concrete inputs that reopen B01.
 
 - 27 November 2026 · [INV-E08](notes/E08_TWO_BELT_KNOT.md) and the [independent filling replay](../07_counterexample_tests/reviews/E07_FILLING.md) determined genus one for the specified positive two-twisted Whitehead double of the right-handed trefoil in the standard ball and every marked homotopy-sphere puncture.
+
+## 29 November 2026 · Research planning
+
+Adopted the [signed closed-filtration comparison](../07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) under INV-B03. A meridian normalization can proceed independently of the new marked diagram. The earlier B01 decision is retained. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

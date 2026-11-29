@@ -34,3 +34,7 @@ At the author's request, the investigation now owns [Chiral transfer and pole fo
 - E08 identified the [residual error floor](notes/E08_GLOBAL_RESIDUAL.md) for the actual A1 inverse and the [Gram ambiguity](notes/E08_TRACE_GRAM.md) for local exact fields. The lead derived the [finite signed collar test](notes/E08_SIGNED_COLLAR_MOMENTS.md) for the original second cap.
 - E08 obtained the [physical tangential trace factor and one-sided cap comparison](notes/E08_CAP_TRACE.md). The [independent moment reading](reviews/E08_MOMENT_REPLAY.md) reproduced the two shell clearances, kernel constant and compact-cap bound.
 - The independent reader replayed [the assembled obstruction and both conditional cap tests](reviews/E08_INTEGRATED_REPLAY.md). The [M2-B08 handoff](research-progress/handoffs/TO_MASTER2_B08_MARKED_ATLAS_20261127.md) closes the first pilot at its tested scope. [Continuation](continuation-notes/CLOSING_HANDLE_ATLAS_20261127.md).
+
+## 29 November 2026 · Research planning
+
+Recorded the [fixed-end hypersymplectic triple pilot](../../master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md) as POLE-B05 within the existing investigation. Its quantitative test and any future branch depend on a specified deformation and end control. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

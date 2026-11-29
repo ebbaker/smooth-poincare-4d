@@ -29,3 +29,5 @@ on the same marked object. [Sibling crosswalk](../research-progress/handoffs/SIB
 Baker III with OpenAI Codex assistance on 86b24d9f9c2d and the pinned
 working records. Actual serving variant and effort are unavailable.
 The author activated the branch on 28 November. See the [current register](research-progress/REGISTER.md) and [draft history](DRAFT_HISTORY.md).
+
+**29 November direction.** [Continue FTI-B06](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#field-theory) on a state sensitive to two exteriors with the same twisted boundary. The finite line-cover and common-precision point values supply controls. [Live register](research-progress/REGISTER.md)

@@ -2,9 +2,15 @@
 
 27 November 2026, America/New_York. For Edward B. Baker III, with OpenAI Codex assistance. Research baseline `e171829f1c59a8a1fc66a2f1bd7ff42b2037aa6b`. The lead retained the selected session for all B decisions. The runtime identifies Codex, GPT-6 family; exact serving variant and effort are unavailable. Author and non-author E packets used explicitly configured `gpt-6.2-sol` / ultra dispatch. Serving variants and effort have no separate runtime attestation. Replayed means an independent mathematical reading. Formal verification is pending.
 
-[Current continuation and geometric results](../continuation-notes/BASED_ROUTES_20261127.md). Earlier entries below retain their original input status.
+## Integrated status · 29 November 2026
 
-Sole live parent register. The author activated SP4-WIT, SP4-WEX and SP4-WIN together. The [examples register](../01_examples/research-progress/REGISTER.md) and [invariants register](../02_invariants/research-progress/REGISTER.md) retain those results. On 28 November the author requested two more siblings. The [field-theory register](../03_field_theory/research-progress/REGISTER.md) and [twistor-action register](../04_twistor_action/research-progress/REGISTER.md) open at setup. [Dated ownership crosswalk](handoffs/SIBLING_CROSSWALK_20261128.md). [Setup snapshot](../continuation-notes/CONTINUATION_20261127.md) · [Closing and continuation](../continuation-notes/CLOSING_20261127.md).
+**WIT-B06 · Coordination adopted.** Series 05 has the missing $n=2$ certificate question. The new [SP4-WGT register](../05_weight_element_surgeries/research-progress/REGISTER.md) owns the four matched pairs and the first marked diagram. They are comparison inputs outside the current Gate 3 list. The signed $16n68278$ disk and the native embedded-surface comparison remain distinct open tests. The original belt lower bound and the immersed four-section formula retain their markings. [Evidence and owners](handoffs/SURGERY_AND_WITNESS_OWNERS_20261129.md) · [Current continuation](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md)
+
+FTI completed the finite orientation-cover and regulated-point comparisons. The latter gives $1/t$ on the admitted capped inputs at common precision. TWA completed the small-trace global theorem and the prescribed-norm and local results at the six-mode crossing. Its unrestricted periodic threshold is bracketed, and its first proposed smooth-sphere cut is $S^3$. [Field return](../03_field_theory/continuation-notes/CLOSING_B05_20261128.md) · [Action return](../04_twistor_action/continuation-notes/CLOSING_B09_ENDPOINT_20261128.md) · [Relative invariants](../02_invariants/research-progress/REGISTER.md)
+
+[27 November geometric results](../continuation-notes/BASED_ROUTES_20261127.md). Earlier entries below retain their original input status.
+
+Sole live parent register. The author activated SP4-WIT, SP4-WEX and SP4-WIN together. The [examples register](../01_examples/research-progress/REGISTER.md) and [invariants register](../02_invariants/research-progress/REGISTER.md) retain those results. On 28 November the author requested two more siblings. The [field-theory](../03_field_theory/research-progress/REGISTER.md) and [twistor-action](../04_twistor_action/research-progress/REGISTER.md) registers opened at setup on 28 November. Their later returns are recorded above. [Dated ownership crosswalk](handoffs/SIBLING_CROSSWALK_20261128.md). [Setup snapshot](../continuation-notes/CONTINUATION_20261127.md) · [Closing and continuation](../continuation-notes/CLOSING_20261127.md).
 
 | Parent ID | Disposition | Evidence |
 | --- | --- | --- |
@@ -17,7 +23,7 @@ Sole live parent register. The author activated SP4-WIT, SP4-WEX and SP4-WIN tog
 
 **Verification and provenance.** All 14 setup input hashes match. The original E06 handle checker and 07-relative link checks passed. The repository-wide hygiene scan also reports four references in series 1 to the same absent `RETURNS_SECOND_20261127.md` on the input checkout. No file in that branch was changed. A navigation-only link correction in WEX-B02 followed the geometric checks; the E04 receipt retains its original input hash. Exact chat capture was unavailable; see the [unregistered partial public record](../chat-histories/UNREGISTERED_PARTIAL_ACTIVATION_20261127.md).
 
-## Current result, 27 November · Based seam paths
+## Result, 27 November · Based seam paths
 
 | ID | Result and scope |
 | --- | --- |

@@ -28,3 +28,7 @@ Scientific content was imported, not produced by setup tasks: the status of the 
 - 27 November · Integrated [E12](research-progress/handoffs/RETURN_CERT_E12_20261127.md). Both order-seven groups have exact upper and lower bounds on the actual signed meridians. The versioned PDF matches the HTML at the clasp and both slopes.
 
 - 27 November · Integrated [E13](research-progress/handoffs/RETURN_CERT_E13_20261127.md). The two independent enumerations closed at six and eight and reproduced the E12 signed actions. [Closed C1–C8](continuation-notes/CLOSING_20261127.md) with owner handoffs and open smooth cases identified.
+
+## 29 November 2026 · Research planning
+
+Set the [specific $n=2$ equivalence](../../master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) as the first certificate priority. The scoped request separates the unmarked consequence from transport of the native geometry. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.

@@ -2,6 +2,14 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. An investigation of the [second series](../../README.md). The [register](../research-progress/REGISTER.md) alone owns live status.
 
+## A closed filtered bound for punctured genus · 29 November 2026
+
+For a smooth closed oriented homotopy four-sphere $\Sigma$, let $g_\Sigma(K)$ be the least genus of a connected properly embedded oriented surface in a coordinate puncture, with signed boundary $K$ in the outward reflected chart and Seifert framing zero. For rational coefficients the source specialization is
+\[
+2g_\Sigma(K)\ \ge\ s_{\mathbb Q}(K)+s_{\rm las}(\Sigma;0).
+\]
+Ren–Willis, Theorem 4.11(1),(4) and Corollary 4.15, apply to the zero class and the interior connected sum with $(B^4,K)$. The one boundary component and its zero relative self-intersection fix the normalization. Apply the opposite orientation and mirrored knot for the opposite sign. A surface saving genus below a positive Rasmussen bound forces a negative closed value. The converse requires an embedded construction. The graded classical rational module and the rank of the unfiltered Lee module do not give the filtration of its closed generator. [Signed specialization](../../07_counterexample_tests/reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md) · [Marked inputs and source](../../07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) · [Coefficient-specific prism controls](../brainstorm/notes/B01_CANDIDATE_DECISION_20261127.md)
+
 ## Objective
 
 Which field-theoretic invariants does a theorem exclude from distinguishing a homotopy four-sphere from $S^4$, and can an invariant that is not excluded be computed on a named candidate?
@@ -29,15 +37,15 @@ Whether a lasagna module can be computed for a sphere whose handle diagram has o
 
 ## Place in the route to the conjecture
 
-Not on the route to a proof. [Gate 3](../../../master-2/research-overview/OVERVIEW.md#the-route-and-its-gates) moves effort here if the sweeps of [05](../../05_certificates/README.md) isolate spheres that resist every recognition tried. Until then the investigation consists of three readings and is a watch item.
+Master-2’s [Gate 3 decision](../../../master-2/brainstorm/notes/GATE_DECISIONS_20261127.md) supplied the original candidates. The approved filtered comparison starts with the standard meridian. A nonmeridional calculation depends on a [marked diagram](../../07_counterexample_tests/05_weight_element_surgeries/research-progress/REGISTER.md) and the applicable filtered closing maps. WIT can meanwhile pursue the separate geometric tests.
 
 ## Unresolved decisions
 
-Whether any computation is attempted, on which candidate and with which invariant (INV-B01). Whether other families of invariants are worth a reading (INV-B02, reserved).
+INV-B03 asks which closed filtered class or bound can actually survive all closing relations on the selected pilot. INV-B02 remains reserved for other invariant families.
 
 ## Ownership
 
-Owns the record of exclusions and the decision on a computation. It does not own handle diagrams ([05](../../05_certificates/README.md)) or the candidates.
+Series 06 owns the scope of exclusions, the closed filtered calculation and its comparison with the standard value. [Series 05](../../05_certificates/research-progress/REGISTER.md) supplies recognition certificates and [07/05](../../07_counterexample_tests/05_weight_element_surgeries/research-progress/REGISTER.md) supplies the new family’s marked geometry.
 
 ## Result of the activated investigation
 
