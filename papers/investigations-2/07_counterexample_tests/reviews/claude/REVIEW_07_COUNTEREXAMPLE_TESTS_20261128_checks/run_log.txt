@@ -1,0 +1,67 @@
+Run log of the three check scripts. 28 November 2026 (America/New_York), Claude Cowork cloud workspace (Linux). Python 3.13.18, sympy 1.14.0, numpy 2.5.3.
+
+$ python3 check_01_words.py
+PASS  (a) exponent matrix is [[0,-1],[-1,0]]  [[[0, -1], [-1, 0]]]
+PASS  (a) determinant is -1 (perfect quotient, so H_1 = 0)
+PASS  (a) letter-occurrence matrix mod 2 is [[0,1],[1,0]] (invertible)  [[[0, 1], [1, 0]]]
+PASS  (b) r1 with x killed is y^-1  [Y]
+PASS  (b) r2 with y killed is x^-1  [X]
+PASS  (b) r1 with y killed is trivial (so the other choice fails)
+PASS  (b) r2 with x killed is trivial (so the other choice fails)
+PASS  (c) [r,x][s,y] is cyclically reduced of length 30  [30]
+PASS  (c) it equals the 30-letter word of WIT-E08  [XyyxYYYxyyyXYYXyxxYXXyxxyXXYxY]
+PASS  (c) the word is nontrivial, so cl >= 1
+PASS  (c) seven four-letter windows have no inverse occurrence and disjoint gaps
+PASS  (c) 4-cut enumeration: no inverse-paired splitting  [27405 splittings, 0 matches]
+PASS  (c) 6-cut enumeration: no inverse-paired splitting  [593775 splittings, 0 matches]
+PASS  (c) Wicks-form search: the 30-letter word is not a commutator
+PASS  (c) Wicks search accepts [x,y]
+PASS  (c) Wicks search accepts [r,x]
+PASS  (c) Wicks search accepts [xy,yx]
+PASS  (c) Wicks search rejects [x,y]^2... (cl = 2 by Culler)
+NOTE  (c) the upper bound 2 is the displayed product of two commutators, so cl([r,x][s,y]) = 2
+PASS  (d) [r,s][s,r] is trivial
+PASS  (d) (1,s,1,r) product r (s r^-1 s^-1) s (r s^-1 r^-1) is trivial
+PASS  (e) Heisenberg central coordinate of [r,x^m][s,y^n] is m - n
+PASS  (f) r2 is cyclically Britton-reduced of stable length 5 in <x,y | x^-1 y^2 x = y^3>  [length 5, reduced True]
+PASS  (f) r1 is cyclically Britton-reduced of stable length 5 in <x,y | y x^2 y^-1 = x^3>  [length 5, reduced True]
+NOTE  (f) x has stable length 1; by Collins' lemma conjugate cyclically reduced elements have equal
+      stable length, so r2 is not conjugate to x^{+-1} in the first group, nor r1 to y^{+-1} in the second
+PASS  (g) u = (x0 x1^-1)^2 equals y^-2  [YY]
+PASS  (g) x1 = u x0 u^-1 is a cyclic conjugate of r1^{+-1}  [xYYYXyy]
+
+25 passed, 0 failed
+
+$ python3 check_02_surgery_and_fibre.py
+PASS  (a) d(L(2,1),0) = 1/4 and d(L(2,1),1) = -1/4
+PASS  (a) V_0 = V_1 = 1 and V_s = 0 for s >= 2  [[1, 1, 0, 0, 0, 0]]
+PASS  (a) the nine correction terms agree with the table of WIT-E06  [-10/9, -10/9, -2, -16/9, -4/9, 0, -4/9, -16/9, -2]
+PASS  (a) the only zero is at label 5
+PASS  (a) every coset of the order-three subgroup carries a nonzero value
+PASS  (a) conjugation i -> p+q-1-i mod p fixes 5 only and preserves d
+PASS  (b) density 6t(1-t) has unit mass
+PASS  (b) A^2 coefficient is 6(1/6 - d^2/2 + d^3/3)
+PASS  (b) C^2 coefficient is 6(-log d - 11/6 + 3d - 3d^2/2 + d^3/3)
+PASS  (b) mixed coefficient is 6(1-d)^3/3
+PASS  (b) linear control equals 12 log(1/eps) - 11 + 18 eps^2 - 9 eps^4 + 2 eps^6
+PASS  (c) 16|det C| <= |C|^4 on 20000 random matrices  [largest ratio 0.912850]
+PASS  (c) |F(S+N)| <= 102 |S+N|^2 |N|^2 on 20000 random pairs  [largest ratio 3.9554; the constant 102 is far from sharp]
+PASS  (d) period of the completed model is -kappa*pi*eps^2/2
+
+14 passed, 0 failed
+
+$ python3 check_03_flat_cylinder.py
+PASS  (a) Clifford trace of P s vanishes for an arbitrary spinor field
+PASS  (b) |P psi|^2 / |psi|^2 = (3/4) u'^2 for psi = exp(u(t))  [3*Derivative(u(t), t)**2/4]
+PASS  (b) S(exp(bt)) = 9 b^4 / 8 on [-1,1] x T^3
+PASS  (b) affine path: S_cl = 9 V d^4 / (16 L^3) and p = dS/du_1 = 9 V d^3 / (4 L^3) (V = 1)
+PASS  (c) second derivative equals the E14 Hessian: helical wave, one sign  [-3*pi*b**2*(16*b - 51*pi)/16]
+PASS  (c) second derivative equals the E14 Hessian: helical wave, other sign  [3*pi*b**2*(16*b + 51*pi)/16]
+PASS  (c) second derivative equals the E14 Hessian: longitudinal wave  [185*pi**2*b**2/32]
+PASS  (c) second derivative equals the E14 Hessian: log-amplitude mode  [27*pi**2*b**2/16]
+PASS  (c) second derivative equals the E14 Hessian: mixed amplitude and longitudinal  [89*pi**2*b**2/8]
+PASS  (d) the helical Hessian vanishes at b = +-51 pi/16 and at no other nonzero b  [[51*pi/16, -51*pi/16]]
+PASS  (d) (3/2)((2 pi)^2 + (pi/2)^2)/(2 pi) = 51 pi/16
+PASS  (d) one helicity gives a negative direction for b slightly above 51 pi/16  [51 pi/16 = 10.01383]
+
+12 passed, 0 failed

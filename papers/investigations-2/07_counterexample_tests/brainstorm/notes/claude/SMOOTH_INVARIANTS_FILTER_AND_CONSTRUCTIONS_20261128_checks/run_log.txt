@@ -1,0 +1,88 @@
+Run log of the three check scripts. 28 November 2026 (America/New_York), Claude Cowork cloud workspace (Linux). Python 3.13.18, sympy 1.14.0, numpy 2.5.3.
+
+$ python3 check_01_reformulations.py
+PASS  (a) p_1(Lambda^+) = 2 chi + 3 sigma = 4
+PASS  (a) x^2 = y and x^3 = 1, the cubic form of CP^3
+PASS  (a) p_1(Z) = 4 x^2, as for CP^3
+PASS  (b) Eells-Kuiper invariant (p_1^2 - 4 sigma)/896 vanishes for c_2 = +-1
+PASS  (c) dim M_1 = 5 and dim M_k = 8k - 3
+PASS  (c) strata M_{k-j} x Sym^j have codimension 4j for 0 < j < k
+PASS  (c) the stratum {theta} x Sym^k has codimension 4k - 3 (a boundary for k = 1 only)
+PASS  (d) at gamma = 1/2 the gradient terms cancel and Lap(f^(1/2)) >= (lam/2) f^(1/2)
+PASS  (d) refined Kato constant 3/2 gives f Lap f >= (1/2)|grad f|^2 + lam f^2
+PASS  (e) v -> L^-1 v/|L^-1 v| inverts u -> Lu/|Lu| on 2000 random invertible L  [max error 7.55e-14]
+PASS  (f) substituting x = y^(-ek) from the relator x^e y^k turns r_1 into y^-1, for e = +-1 and |k| <= 8
+PASS  (f) mod 2 letter-count matrices of (r_1, x) and (r_1, r_2) are invertible  [[(0, 1), (1, 0)] and [(0, 1), (1, 0)]]
+PASS  (g) 0 <= 1 - 27 det q <= 1 on 20000 random q, and the only interior critical point is q = Id/3 with value 0  [observed range [3.136e-02, 1.000000]]
+
+13 passed, 0 failed
+
+$ python3 check_02_weight_classes.py
+PASS  (a) defining relation x^-1 y^2 x = y^3
+PASS  (a) shift identities y^3m x^-1 = x^-1 y^2m and y^2m x = x y^3m for |m| <= 5
+PASS  (a) the reducer does not trivialize x, y, [x, y] or r_2
+PASS  (b) length 1: y^3k (x^-1 y^k) y^-3k = x^-1 for |k| <= 12, so the only class of length one over -1 is the meridian
+PASS  (c) length 3: the shift lattice has index 6
+PASS  (c) length 3: exactly 2 cyclically reduced classes over -1  [representatives [(0, 1, -1), (0, 1, 1)]]
+PASS  (c) length 3: the two classes are exchanged by y -> y^-1
+PASS  (c) length 3: every reduced exponent vector with |k_i| <= 5 is conjugate in G_1 to its class representative  [528 vectors]
+PASS  (c) the recorded trivial families (-k, 1, 1) and (0, -1, 1) lie in one class, so with its mirror they cover length 3
+PASS  (c) group check: x^-1 (x^-1 y^-1 x y x^-1) x = x^-1 x^-1 y^-1 x y
+PASS  (d) length 5, pattern (-1, -1, -1, 1, 1): index 36, 12 reduced classes, 6 up to y -> y^-1; 144 random vectors conjugated to their representatives in G_1
+PASS  (d) length 5, pattern (-1, -1, 1, -1, 1): index 36, 4 reduced classes, 2 up to y -> y^-1; 40 random vectors conjugated to their representatives in G_1
+PASS  (d) length 5: 16 classes over -1 in all, 8 up to y -> y^-1  [[((-1, -1, -1, 1, 1), 36, 12, 6), ((-1, -1, 1, -1, 1), 36, 4, 2)]]
+PASS  (d) r_2 rotated is the pattern (-,-,-,+,+), is cyclically reduced, and equals the rotated word in G_1 up to conjugacy  [class representative (0, 0, 1, 0, -1), mirror representative (0, 0, -1, 0, 1)]
+PASS  (e) coset count of classes over -1 at lengths 1, 3, 5 agrees with the box count: 1, 2, 16
+PASS  (e) lengths 3 to 9: coset counts 2, 16, 152, 1600 agree with the closed formula (1, 8, 76, 800 up to y -> y^-1)  [{1: 1, 3: 2, 5: 16, 7: 152, 9: 1600}]
+PASS  (f) the image of r_1 in the symmetric description is the inverse of x^-3 y^-1 x^2 y, which is the mirror of r_2 rotated
+PASS  (g) y -> y^-1 fixes r_1 up to rotation and inversion and takes the minus relator to that of MS(2, x^-2 y^-1 x^2 y)
+PASS  (g) the relation x = x^-2 y^-1 x^2 y is y^-1 x^2 y = x^3 (free-group identity of the relators)
+PASS  (g) y -> y^-1 takes the plus relator to that of MS(2, x^-2 y^-1 x^2 y^-1)
+
+shortest representatives, capitals for inverses, mirror pairs on one line:
+  length 3  XXyxY          | XXyxy         
+  length 5  XXXYxxY        | XXXyxxy       
+  length 5  XXXYxxy        | XXXyxxY          <- mirror class of r_2
+  length 5  XXXYxYxY       | XyXXYxxy      
+  length 5  XXXYxYxy       | XyXXYxxY      
+  length 5  XXXyxYxY       | XyXXyxxy      
+  length 5  XXXyxYxy       | XyXXyxxY      
+  length 5  XXyxYXyxY      | XXyxyXyxy     
+  length 5  XXyxYXyxy      | XXyxyXyxY     
+
+20 passed, 0 failed
+
+$ python3 check_03_ac_paths.py --paths
+PASS  (b) the step checker rejects a non-step and a path with a wrong start
+PASS  (a,b) length 3: <x, y | r_1, XXyxy> trivialized and the path verified  [10 steps, 55 states expanded, longest relator 8]
+      (XXyxy, XYYxyyy) -> (XXYxyyyy, XYYxyyy) -> (XYYxyyy, XYxyXyy) -> (XYXyxy, XYxyXyy) -> (XXyyy, XYxyXyy) -> (XYxYxy, XYxyXyy) -> (XYxYxy, XyXyy) -> (XyXyy, Xyy) -> (Xy, Xyy) -> (Xy, Y) -> (X, Y)
+PASS  (a,b) length 3: <x, y | r_1, XXyxY> trivialized and the path verified  [7 steps, 8 states expanded, longest relator 7]
+      (XXyxY, XYYxyyy) -> (XXYxyy, XXyxY) -> (XXyxY, XYXyy) -> (XXXy, XXyxY) -> (XXXy, XXy) -> (X, XXy) -> (X, Xy) -> (X, Y)
+PASS  (a,b) length 5, pattern (-,-,+,-,+): <x, y | r_1, XXyxYXyxY> trivialized and the path verified  [22 steps, 173 states expanded, longest relator 10]
+      (XXyxYXyxY, XYYxyyy) -> (XXYxyyXyxY, XXyxYXyxY) -> (XXyxYXyxY, XYXYxyyxy) -> (XXyxyxyXYY, XYXYxyyxy) -> (XYXYxyyxy, XYYXyyxyy) -> (XYXYxyyxy, XYXyxyyy) -> (XYXyxyyy, XYxYYxY) -> (XYXyxyyy, XYYYxyy) -> (XYXyyyyxy, XYYYxyy) -> (XYYYxyy, XYxYxY) -> (XYYXyxyyy, XYYYxyy) -> (XXYYxyyy, XYYYxyy) -> (XXyxy, XYYYxyy) -> (XXyyyyxY, XYYYxyy) -> (XYYYxyy, XYxYYxy) -> (XYXyxy, XYxYYxy) -> (XXyyy, XYxYYxy) -> (XYxYYxy, XYxyXy) -> (XYxyXy, XyXyy) -> (XyXyy, Xyy) -> (Xy, Xyy) -> (Xy, Y) -> (X, Y)
+PASS  (a,b) length 5, pattern (-,-,+,-,+): <x, y | r_1, XXyxyXyxy> trivialized and the path verified  [48 steps, 202 states expanded, longest relator 12]
+      (XXyxyXyxy, XYYxyyy) -> (XXYxyyyyXyxy, XYYxyyy) -> (XXYxyXyyyxy, XYYxyyy) -> (XXYxyXyxyyyy, XYYxyyy) -> (XYYxyyy, XYxYXyxYYxY) -> (XYXyxyXyxy, XYYxyyy) -> (XYYxyyy, XYxYXYxYxyy) -> (XYYxyyy, XYxYxYXyxY) -> (XYYxyyy, XYxYxYXYxyy) -> (XYYxyyy, XYxYXyxYxY) -> (XYYXyxyXyxy, XYYxyyy) -> (XXyxyXyxYY, XYYxyyy) -> (XXyxyXYxy, XYYxyyy) -> (XXyxYYXyxy, XYYxyyy) -> (XXYxyXyxy, XYYxyyy) -> (XXYxyXYxyyyy, XYYxyyy) -> (XYYxyyy, XYxyXYxyXyy) -> (XYXyxyXYxy, XYYxyyy) -> (XYXyxYYXyxy, XYYxyyy) -> (XYXYxyXyxy, XYYxyyy) -> (XYYxyyy, XYxYXyxYxyy) -> (XYYxyyy, XYxyXYxyXy) -> (XYYXyxyXYxy, XYYxyyy) -> (XXyxyXYxYY, XYYxyyy) -> (XXyxYYXyxYY, XYYxyyy) -> (XXYxyXyxYY, XYYxyyy) -> (XXYxyXYxy, XYYxyyy) -> (XXYxyXYxy, XXyxYYXYxy) -> (XXYxyXYxy, XYxYxyXyy) -> (XXYxYxYXyy, XYxYxyXyy) -> (XYYxYYXyy, XYxYxyXyy) -> (XYxYYYXy, XYxYxyXyy) -> (XYYXYxY, XYxYYYXy) -> (XYYYxyy, XYxYYYXy) -> (XYXyyxYYY, XYYYxyy) -> (XYXYxY, XYYYxyy) -> (XYXYYYYxy, XYYYxyy) -> (XYYYXYxy, XYYYxyy) -> (XXYxY, XYYYxyy) -> (XXYYYYxy, XYYYxyy) -> (XYYXYxy, XYYYxyy) -> (XYYXYxy, XYxYXy) -> (XXYYY, XYYXYxy) -> (XYXyxY, XYYXYxy) -> (XYXYY, XYXyxY) -> (XYXYY, XYY) -> (XY, XYY) -> (XY, Y) -> (X, Y)
+PASS  (a,b) length 5, pattern (-,-,+,-,+): <x, y | r_1, XXyxYXyxy> trivialized and the path verified  [25 steps, 68 states expanded, longest relator 12]
+      (XXyxYXyxy, XYYxyyy) -> (XXYxyyXyxy, XYYxyyy) -> (XXYxYXyyyxy, XYYxyyy) -> (XXYxYXyxyyyy, XYYxyyy) -> (XYYxyyy, XYxYXyxyXyy) -> (XYXyxYXyxy, XYYxyyy) -> (XYYxyyy, XYxYxyyXYxy) -> (XYYxyyy, XYxYxYXyxy) -> (XYYxyyy, XYxyXyXYxyy) -> (XYYxyyy, XYxYXyxyXy) -> (XYYXyxYXyxy, XYYxyyy) -> (XXyxYXyxYY, XYYxyyy) -> (XXyxYXYxy, XYYxyyy) -> (XXYxyyXYxy, XYYxyyy) -> (XXYxYXyxy, XXYxyyXYxy) -> (XXYXYxyyy, XXYxYXyxy) -> (XXXXYxyy, XXYXYxyyy) -> (XXXXYxyy, XXXyxxY) -> (XXXyxxY, XXYXXyy) -> (XXXXXy, XXXyxxY) -> (XXXXXy, XXXXy) -> (X, XXXXy) -> (X, XXXy) -> (X, XXy) -> (X, Xy) -> (X, Y)
+PASS  (a,b) length 5, pattern (-,-,+,-,+): <x, y | r_1, XXyxyXyxY> trivialized and the path verified  [24 steps, 74 states expanded, longest relator 12]
+      (XXyxyXyxY, XYYxyyy) -> (XXyxyXYxyy, XYYxyyy) -> (XXyxYYXyxyy, XYYxyyy) -> (XXYxyXyxyy, XYYxyyy) -> (XYYxyyy, XYxYXyxYYxy) -> (XYXyxyXyxY, XYYxyyy) -> (XYXyxyXYxyy, XYYxyyy) -> (XYYxyyy, XYxYXyXyxy) -> (XYYxyyy, XYxYxyXYxyy) -> (XYYxyyy, XYxYXyxYxy) -> (XYYXyxyXyxY, XYYxyyy) -> (XXyxyXyxYYYY, XYYxyyy) -> (XXyxyXYxY, XYYxyyy) -> (XXyxYYXyxY, XXyxyXYxY) -> (XXyXyxYYY, XXyxyXYxY) -> (XXXXyxYY, XXyXyxYYY) -> (XXXXyxYY, XXXYxxy) -> (XXXYxxy, XXYYXXy) -> (XXXXXY, XXXYxxy) -> (XXXXXY, XXXXY) -> (X, XXXXY) -> (X, XXXY) -> (X, XXY) -> (X, XY) -> (X, Y)
+
+7 passed, 0 failed
+
+$ python3 check_03_ac_paths.py --long 100000 --half 0        (lines of part (c))
+(c) bounded search, 100000 states per word, relators of length at most 20:
+NOTE  (c) XXXyxxY: no trivialization among 100000 states (68 s); this proves nothing
+NOTE  (c) XXXYxxy: no trivialization among 100000 states (70 s); this proves nothing
+NOTE  (c) XXXyxxy: no trivialization among 100000 states (69 s); this proves nothing
+NOTE  (c) XXXYxxY: no trivialization among 100000 states (68 s); this proves nothing
+NOTE  (c) XXXYxYxY: no trivialization among 100000 states (60 s); this proves nothing
+NOTE  (c) XyXXYxxy: no trivialization among 100000 states (58 s); this proves nothing
+
+$ python3 check_03_ac_paths.py --long 100000 --half 1        (lines of part (c))
+(c) bounded search, 100000 states per word, relators of length at most 20:
+NOTE  (c) XXXYxYxy: no trivialization among 100000 states (59 s); this proves nothing
+NOTE  (c) XyXXYxxY: no trivialization among 100000 states (60 s); this proves nothing
+NOTE  (c) XXXyxYxY: no trivialization among 100000 states (60 s); this proves nothing
+NOTE  (c) XyXXyxxy: no trivialization among 100000 states (59 s); this proves nothing
+NOTE  (c) XXXyxYxy: no trivialization among 100000 states (59 s); this proves nothing
+NOTE  (c) XyXXyxxY: no trivialization among 100000 states (60 s); this proves nothing
