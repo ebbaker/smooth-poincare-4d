@@ -1,0 +1,7 @@
+# To 06 and WIT · Gate 3 after the finite equivalence checks
+
+29 November 2026, prepared for Edward B. Baker III with OpenAI Codex, serving settings unavailable, base `7088ed5`. The [dated decision](../../brainstorm/notes/GATE3_REASSESSMENT_20261129.md) keeps the minus sphere conditionally standard by the reported symmetric \(n=2\) equivalence. Its unmarked recognition remains open. Neither known \(n=3\) AK route begins at this pair. The finite tests and their replays are owned by [series 05](../../../investigations-2/05_certificates/research-progress/REGISTER.md).
+
+The opposite original section framings at 11 and 17 stay on the list at their recorded scope. WGT's first pair \((15_2,15_6)\) awaits its own diagrams and signed comparisons. A future unmarked recognition of the minus sphere can turn it into a standard control. Transporting a particular framed belt, signed puncture knot or pole solution still requires a map on those data. [Owner-by-owner assessment](../../reviews/E19_OWNER_INTAKE_20261129.md)
+
+**Further owner return.** Series 05 closed the full height-24 native component, excluded two middle-basis comparisons and seven specified held-word joins, and produced an exact 47-move pure \(n=3\) control to AK(3). The original belts, puncture and pole remain attached to their native input. No separate new marked surgery return was available in WGT. [05 evidence and scope](../../../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_TWO_ENDED_JOIN_20261129.md)

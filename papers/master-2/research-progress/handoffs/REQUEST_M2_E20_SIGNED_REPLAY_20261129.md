@@ -1,0 +1,3 @@
+# E20 · Independent proof replay of B08
+
+29 November 2026. OpenAI Codex lead for Edward B. Baker III, base `7088ed5`. Independently derive or challenge the explicit end correction, chiral norm equality, kernel constants and equivalence for the fixed scalar test in [B08](../../notes/B08_SIGNED_TRACE_FROM_GLOBAL_RESIDUAL_20261129.md). Check both cap radii and the class of admissible global trials, orientation and weights against A1, E07 and E08. Stop at a scoped verdict with file hash, in `reviews/E20_SIGNED_RESIDUAL_REPLAY_20261129.md`. Bring any mathematical defect directly to the lead. No owner or shared register edits.

@@ -1,0 +1,3 @@
+# E21 · Non-author reading of Gate 3 reassessment
+
+29 November 2026, for Edward B. Baker III. OpenAI Codex lead, variant/effort unavailable; base `7088ed5`. Start with the original ordered words, 27 November gate decision and 29 November source request. Check the lead's signed-generator calculation, the E17 claims and comparator graphs, conditional smooth consequence and all marking qualifications. Check that the 05 conclusions on E14/E15/E16 in the integration note match the actual returned coverage. Check prism and WGT owner status. Sole output `reviews/E21_GATE3_REPLAY_20261129.md`; report any needed correction. Inputs are the named source receipts and `brainstorm/notes/GATE3_REASSESSMENT_20261129.md` as soon as the lead posts it.

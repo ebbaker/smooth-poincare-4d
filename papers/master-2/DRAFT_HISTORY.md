@@ -28,3 +28,18 @@ For Edward B. Baker III, OpenAI Codex lead (serving variant and effort unavailab
 ## 29 November 2026 · Research planning
 
 Adopted the [counterexample revisions](brainstorm/notes/COUNTEREXAMPLE_PROGRAM_REVISIONS_20261128.md), qualified Gate 3 and recorded receipt of the [B08 atlas](../investigations-2/01_chiral_transfer_and_pole_forms/research-progress/handoffs/TO_MASTER2_B08_MARKED_ATLAS_20261127.md). The [continuation](continuation-notes/GATE3_AND_POLE_PROGRAM_20261129.md) routes the distinct certificate, invariant and geometric decisions. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+## 29 November 2026 · Symmetric minus and the signed cap trace
+
+For Edward B. Baker III, Codex lead on `7088ed5`, exact serving variant/effort unavailable, bounded Sol 6.2/ultra dispatches.
+
+- B09/E17/E19/E21 matched the reported source to the exact symmetric word, checked the current candidates and integrated the replayed 05 components. The 60 possible terminal AK images through height 22 miss the component. [Gate decision](brainstorm/notes/GATE3_REASSESSMENT_20261129.md) · [05 addendum and return](../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_N2_REASSESSMENT_20261129.md)
+- B08/E18/E20 derived and replayed the finite-energy end correction, exact global chiral error and signed native-cap comparison on the original metric. E22 replayed the explicit first-column tail and the obstruction for separated insertions. [Analytic result](notes/B08_SIGNED_TRACE_FROM_GLOBAL_RESIDUAL_20261129.md) · [First column](notes/B08_FIRST_COLUMN_TAIL_20261129.md) · [Closing note](continuation-notes/CLOSING_GATE3_B08_20261129.md)
+
+## 29 November 2026 · Coupled first-column trial and two-ended Gate 3 tests
+
+The [signed cap calculation](notes/B08_COUPLED_NATIVE_CAP_20261129.md) evaluates the first globally coupled trial on the marked exterior, proves a boundary-integral obstruction for arbitrary cap modifications with two fixed exterior data, and returns the result to 01. The exterior obstruction holds for every allowed radius and net with the covering error charged. Series 05 exhausted the height-24 native component, compared 407 target-side basis classes, replayed a positive 47-move control, and checked seven held-word joins. [05 owner return](../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_TWO_ENDED_JOIN_20261129.md) · [Closing and continuation](continuation-notes/COUPLED_TRIAL_AND_AK_JOIN_20261129.md)
+
+## 29 November 2026 · Exterior periods and higher native moves
+
+For Edward B. Baker III with OpenAI Codex assistance on 7088ed5, lead serving variant and effort unavailable. B08 tested a changed first-column exterior over the full real plane of two amplitudes. It gives a necessary latitude-by-latitude annular balance for general angular dependence and excludes every trial in the selected family. B09 integrated the interleaved searches, the higher excursion from a checked native ledger, and height-independent obstructions to 319 designated joins. [B08 proof](notes/B08_EXTERIOR_FLUX_AND_SCALAR_CUTOFF_20261129.md) · [05 owner return](../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_NATIVE_PEAKS_20261129.md) · [Closing](continuation-notes/EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md)

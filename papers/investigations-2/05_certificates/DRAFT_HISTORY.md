@@ -32,3 +32,20 @@ Scientific content was imported, not produced by setup tasks: the status of the 
 ## 29 November 2026 · Research planning
 
 Set the [specific $n=2$ equivalence](../../master-2/research-progress/handoffs/TO_CERT_N2_EQUIVALENCE_20261129.md) as the first certificate priority. The scoped request separates the unmarked consequence from transport of the native geometry. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+## 29 November 2026 · Signed endpoint and basis-change checks
+
+For Edward B. Baker III, Codex lead on `7088ed5`, exact serving variant/effort unavailable, bounded Sol 6.2/ultra dispatches.
+
+- B04/E14 compared the cyclically normalized symmetric and AK endpoints at height 18. E16 included all independent conjugate products. E15 independently reproduced the complete components through height 22. [Ordinary targets and heights](notes/E16_N2_CONJUGACY_HEIGHT.md) · [Replay](reviews/E15_N2_ENDPOINT_AND_HEIGHT_REPLAY_20261129.md)
+- E17/E18 checked every final change of free basis at cyclic height at most 22. The 60 canonical AK targets are disjoint from the 21,900-state component. [Computational return and import](research-progress/handoffs/TO_MASTER2_N2_REASSESSMENT_20261129.md)
+
+## 29 November 2026 · Two-ended and quotient comparisons
+
+The complete height-24 component from the symmetric source and height-18 component from AK have disjoint free-basis orbits. A separate held-word comparison found seven target paths, with their partners distinguished from the native partner in one explicit permutation quotient. [Owner return and replays](research-progress/handoffs/TO_MASTER2_TWO_ENDED_JOIN_20261129.md)
+
+A separate 47-move ledger from the signed \(n=3\) seed was checked against the exact ordered AK endpoint. [Control and native comparison](notes/E23_K3_POSITIVE_CONTROL_20261129.md)
+
+## 29 November 2026 · Basis reductions between products and one-relator quotients
+
+For Edward B. Baker III, OpenAI Codex lead on 7088ed5, precise serving settings unavailable. CERT-E25–E31 compared the directed native and AK graphs, tested a higher excursion from the Carreras native ledger, and evaluated 319 designated shared-relator joins. A class-two calculation modulo 29 and an explicit pair of two-by-two matrices modulo 43 each separate the last pair that survived degree-nine permutation tests. Every one of the 31 signed held classes has trivial outer stabilizer. [Owner return and replays](research-progress/handoffs/TO_MASTER2_NATIVE_PEAKS_20261129.md)

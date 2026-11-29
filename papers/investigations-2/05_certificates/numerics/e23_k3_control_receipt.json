@@ -1,0 +1,593 @@
+{
+  "task": "SP4-CERT-E23",
+  "input_revision": "7088ed5 + CERT-E16–E20",
+  "seed_input": [
+    "XyyyxYYYY",
+    "XYxxY"
+  ],
+  "ak_input": [
+    "xyxYXY",
+    "xxxYYYY"
+  ],
+  "p1_input": [
+    "XyyxYYY",
+    "YxxyXXX"
+  ],
+  "control_search": {
+    "height": 22,
+    "status": "exact_seed_hit",
+    "discovered": 2979,
+    "expanded": 1941,
+    "frontier": 1038,
+    "emissions": 85333,
+    "discovered_state_fnv1a64": "377105c52befcbe0",
+    "elapsed_seconds_from_sweep_start": 0.164815
+  },
+  "ak_to_seed_canonical_path": [
+    {
+      "from": [
+        "XXXyyyy",
+        "XYXyxy"
+      ],
+      "unchanged_index": 0,
+      "R": "XYXyxy",
+      "S": "YYYYxxx",
+      "g": "",
+      "cyclic_product": "YXyxYYYxx",
+      "to": [
+        "XXXyyyy",
+        "XXyyyXYxy"
+      ]
+    },
+    {
+      "from": [
+        "XXXyyyy",
+        "XXyyyXYxy"
+      ],
+      "unchanged_index": 1,
+      "R": "XXXyyyy",
+      "S": "YXyxYYYxx",
+      "g": "",
+      "cyclic_product": "XyyyXyxYYY",
+      "to": [
+        "XXyyyXYxy",
+        "XYxYYYxyyy"
+      ]
+    },
+    {
+      "from": [
+        "XXyyyXYxy",
+        "XYxYYYxyyy"
+      ],
+      "unchanged_index": 1,
+      "R": "XYxyXXyyy",
+      "S": "YYYxyyyXYx",
+      "g": "",
+      "cyclic_product": "YxyXyyyXY",
+      "to": [
+        "XYYxyXyyy",
+        "XYxYYYxyyy"
+      ]
+    },
+    {
+      "from": [
+        "XYYxyXyyy",
+        "XYxYYYxyyy"
+      ],
+      "unchanged_index": 1,
+      "R": "XYYxyXyyy",
+      "S": "YYYxyyyXYx",
+      "g": "",
+      "cyclic_product": "YYxyyyyXY",
+      "to": [
+        "XYYYxyyyy",
+        "XYxYYYxyyy"
+      ]
+    },
+    {
+      "from": [
+        "XYYYxyyyy",
+        "XYxYYYxyyy"
+      ],
+      "unchanged_index": 0,
+      "R": "XYxYYYxyyy",
+      "S": "YYYXyyyxY",
+      "g": "",
+      "cyclic_product": "XYxxY",
+      "to": [
+        "XXyxy",
+        "XYYYxyyyy"
+      ]
+    }
+  ],
+  "seed_component": {
+    "height": 18,
+    "status": "exhausted",
+    "discovered": 292,
+    "expanded": 292,
+    "frontier": 0,
+    "emissions": 8218,
+    "discovered_state_fnv1a64": "7f0d09dc526fbd77",
+    "elapsed_seconds_from_sweep_start": 0.182015
+  },
+  "p1_component": {
+    "height": 24,
+    "status": "exhausted",
+    "discovered": 141740,
+    "expanded": 141740,
+    "frontier": 0,
+    "emissions": 5294768,
+    "discovered_state_fnv1a64": "680675a618ecc017",
+    "elapsed_seconds_from_sweep_start": 24.2468
+  },
+  "distinct_seed_keys": 136,
+  "p1_state_keys_compared": 141740,
+  "matching_p1_states": 0,
+  "shared_keys": 0,
+  "first_witness": null,
+  "elementary_k3_to_ak": {
+    "generators": [
+      "x",
+      "y"
+    ],
+    "kind": "pure rank-two Andrews–Curtis",
+    "start": [
+      "XyyyxYYYY",
+      "XYxxY"
+    ],
+    "end": [
+      "xyxYXY",
+      "xxxYYYY"
+    ],
+    "steps": [
+      {
+        "move": "invert",
+        "relator_index": 0,
+        "after": [
+          "yyyyXYYYx",
+          "XYxxY"
+        ]
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "yyyXYYYxy",
+          "XYxxY"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "yyXYYYxyy",
+          "XYxxY"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "yXYYYxyyy",
+          "XYxxY"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "right_multiply",
+        "relator_index": 1,
+        "after": [
+          "yXYYYxyyy",
+          "XYxYYYxyyy"
+        ],
+        "argument": 0
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "XYYYxyyyy",
+          "XYxYYYxyyy"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "YYYxyyyyX",
+          "XYxYYYxyyy"
+        ],
+        "argument": "x"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "YYxyyyyXY",
+          "XYxYYYxyyy"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "XYYxyyyyXYx",
+          "XYxYYYxyyy"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "invert",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "YYYXyyyXyx"
+        ]
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "YYXyyyXyxY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "YXyyyXyxYY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "XyyyXyxYYY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "yyyXyxYYYX"
+        ],
+        "argument": "x"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "yyXyxYYYXy"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "yXyxYYYXyy"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYYxyyyyXYx",
+          "XyxYYYXyyy"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "right_multiply",
+        "relator_index": 0,
+        "after": [
+          "XYYxyXyyy",
+          "XyxYYYXyyy"
+        ],
+        "argument": 1
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "YYxyXyyyX",
+          "XyxYYYXyyy"
+        ],
+        "argument": "x"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "YxyXyyyXY",
+          "XyxYYYXyyy"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "XYxyXyyyXYx",
+          "XyxYYYXyyy"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "right_multiply",
+        "relator_index": 0,
+        "after": [
+          "XYxyXXyyy",
+          "XyxYYYXyyy"
+        ],
+        "argument": 1
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "yxYYYXyyyX"
+        ],
+        "argument": "x"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "xYYYXyyyXy"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "YYYXyyyXyx"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "YYXyyyXyxY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "YXyyyXyxYY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "XyyyXyxYYY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "XXyyyXyxYYYx"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "XYxyXXyyy",
+          "XXXyyyXyxYYYxx"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "YxyXXyyyX",
+          "XXXyyyXyxYYYxx"
+        ],
+        "argument": "x"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "xyXXyyyXY",
+          "XXXyyyXyxYYYxx"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "yXXyyyXYx",
+          "XXXyyyXyxYYYxx"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "XXyyyXYxy",
+          "XXXyyyXyxYYYxx"
+        ],
+        "argument": "Y"
+      },
+      {
+        "move": "right_multiply",
+        "relator_index": 1,
+        "after": [
+          "XXyyyXYxy",
+          "XXXyyyy"
+        ],
+        "argument": 0
+      },
+      {
+        "move": "invert",
+        "relator_index": 0,
+        "after": [
+          "YXyxYYYxx",
+          "XXXyyyy"
+        ]
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "XYXyxYYYxxx",
+          "XXXyyyy"
+        ],
+        "argument": "X"
+      },
+      {
+        "move": "right_multiply",
+        "relator_index": 0,
+        "after": [
+          "XYXyxy",
+          "XXXyyyy"
+        ],
+        "argument": 1
+      },
+      {
+        "move": "invert",
+        "relator_index": 0,
+        "after": [
+          "YXYxyx",
+          "XXXyyyy"
+        ]
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "XYxyxY",
+          "XXXyyyy"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "YxyxYX",
+          "XXXyyyy"
+        ],
+        "argument": "x"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 0,
+        "after": [
+          "xyxYXY",
+          "XXXyyyy"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "invert",
+        "relator_index": 1,
+        "after": [
+          "xyxYXY",
+          "YYYYxxx"
+        ]
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "xyxYXY",
+          "YYYxxxY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "xyxYXY",
+          "YYxxxYY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "xyxYXY",
+          "YxxxYYY"
+        ],
+        "argument": "y"
+      },
+      {
+        "move": "conjugate",
+        "relator_index": 1,
+        "after": [
+          "xyxYXY",
+          "xxxYYYY"
+        ],
+        "argument": "y"
+      }
+    ],
+    "reverse_product_step_ranges_zero_based_half_open": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        18
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        22,
+        35
+      ],
+      [
+        35,
+        38
+      ]
+    ],
+    "move_counts": {
+      "invert": 5,
+      "conjugate": 37,
+      "right_multiply": 5
+    },
+    "canonical_path_peak": 19,
+    "based_peak_total": 23,
+    "based_peak_single": 14
+  }
+}
