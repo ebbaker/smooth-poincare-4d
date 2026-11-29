@@ -4,6 +4,8 @@
 
 The [field-theory source map](../03_field_theory/references/README.md) and [action source map](../04_twistor_action/references/README.md) link the existing passage records and bibliography owners.
 
+Added 28 November 2026 by Claude (Anthropic, `claude-fable-5-2`, Cowork session) at the author's request. The [source receipt](../../../../references/claude/SOURCE_NOTES_COUNTEREXAMPLE_REVIEW_20261128.md) of the [Claude review](../reviews/claude/REVIEW_07_COUNTEREXAMPLE_TESTS_20261128.md) of this investigation and of its [companion note](../brainstorm/notes/claude/SMOOTH_INVARIANTS_FILTER_AND_CONSTRUCTIONS_20261128.md) lists the sources those two documents use, the level at which each was read, and the records of this index on which they rely. It adds one statement to the record of Shehper et al., §3.3: four of the six unsolved presentations of length 14 are reported there as verified equivalent to $\operatorname{AK}(3)$, without move sequences, and one of the four is $\operatorname{MS}(2,x^{-2}y^{-1}x^2y)$, which is $P$ with $y$ inverted. That reading was made through a summarizing reader.
+
 ## External primary sources
 
 | Source and inspection level | Passage and precise use |

@@ -1,5 +1,7 @@
 # Shared reference catalog
 
+The [counterexample-review source receipt](claude/SOURCE_NOTES_COUNTEREXAMPLE_REVIEW_20261128.md) records the sources of the 28 November [review of sub-investigation 07](../papers/investigations-2/07_counterexample_tests/reviews/claude/REVIEW_07_COUNTEREXAMPLE_TESTS_20261128.md) of the second series and of its [companion note on smooth invariants](../papers/investigations-2/07_counterexample_tests/brainstorm/notes/claude/SMOOTH_INVARIANTS_FILTER_AND_CONSTRUCTIONS_20261128.md), with the level at which each was read. Its twenty-four new entries are at the end of [references.bib](references.bib); thirteen of them are pointers whose data are from memory.
+
 The [frameworks and prism source receipt](claude/SOURCE_NOTES_FRAMEWORKS_AND_PRISM_20261127.md) records the sources of the master's prism section, the literature of the 27 November program assessment, and the published theorems on which the proposed second framework would rest, with the level at which each was read.
 
 The [direct-entry and folded-height source receipt](SOURCE_NOTES_DIRECT_ENTRY_20261126.md) records the primary theorems and their limits for the [positive entry investigation](../papers/investigations-1/07_positive_subcritical_entry/README.md) and the [folded-height test](../papers/investigations-1/04_hypersurface_immersions/research-plan/PLAN.md#folded-heights).
