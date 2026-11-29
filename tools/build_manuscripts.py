@@ -105,6 +105,12 @@ MANUSCRIPTS = {
     '07_counterexample_tests/04_twistor_action': (
         'investigations-2', 'the_quartic_twistor_action.tex'
     ),
+    '08_last_circle_proof': (
+        'investigations-2', 'last_circle_and_smooth_recognition.tex'
+    ),
+    '09_embedded_surface_disproof': (
+        'investigations-2', 'embedded_surfaces_and_exotic_spheres.tex'
+    ),
     '01_generalized_isothermal_coordinates': ('initial-investigations', 'generalized_isothermal_wave_metrics.tex'),
     '02_chiral_descent_and_double_copy': ('initial-investigations', 'chiral_connection_descent_and_double_copy.tex'),
 }

@@ -68,6 +68,48 @@ and integration; one packet is not the session limit. Each helper gets a
 fixed request and disjoint outputs. Only the designated lead updates shared
 registers. Do not launch numerics as a side effect of folder creation.
 
+## Open-ended research and self-play
+
+When the author gives a lead broad authority, put the full mathematical
+question and its quantifiers in the overview and in the activation prompt.
+Once activated, the lead may pursue the question for arbitrarily many rounds
+and resumed sessions. The lead may change methods, test examples, consult
+adjacent work, derive new lemmas, add B tasks, and issue bounded E packets
+within that question. The initial task list is a starting point. Keep the
+scope of a helper's calculation finite even when the investigation has no
+time or attempt quota. Preserve the author's selected model and effort.
+
+For an investigation using **self-play**, set up the first contest between
+mathematical approaches in the plan. Use the sole register to remember what
+the contest decided and what could reverse that decision.
+
+| Role | Work to record |
+| --- | --- |
+| Proposer | State one exact claim, the route from it to the objective, the first unproved implication, and a test that could falsify it. |
+| Challenger | Attack the same claim on the same input. Look for a lost hypothesis, a change of marking or quantifier, a sharp control, or a countermodel. Develop the strongest viable competing approach and a test that could distinguish the two. |
+| Lead | Choose the next test by its bearing on the endpoint, ability to discriminate, and cost. Record the prediction for each route before seeing the result. Freeze the bounded work, then use its evidence to retain, revise, replace, or retire a claim at the scope tested. |
+| Independent reader | Reconstruct a prospective milestone from the source hypotheses and proof or certificate. Identify shared inputs. A proposer and challenger played by the same model can expose an error; that exchange alone supplies no independent replay. |
+
+Seed the register with competing proposals, their strongest challenges,
+the first discriminating test, its possible outcomes, and readiness. For
+each executed round retain its dated ID, exact claim and inputs, predictions,
+evidence links, surviving scope, decision, next task and reopening condition.
+Keep failed attempts visible. If both routes fail, use the failed premise to
+design a third route or a sharper obstruction. Revisit a retired attempt when
+new mathematics or new input can change its outcome. Inherited status and
+proposed outcomes stay distinct from the results of an executed round.
+
+State what counts as a significant milestone for the branch, such as a
+replayed geometric implication, a certificate on a specified input, or a
+checked obstruction that rules out a mechanism and identifies a new
+dependency. Integrate and report these milestones as they occur. Continue
+through useful ready work within the activation. An execution limit calls
+for a resumable handoff with the current contest and next move. An exhausted
+route calls for comparison with the alternatives. A change of the author's
+scientific objective remains the author's decision.
+
+Added 29 November 2026 for Edward B. Baker III with OpenAI Codex assistance.
+
 ## One register per task family
 
 The branch register owns its tasks; the parent links it rather than copying

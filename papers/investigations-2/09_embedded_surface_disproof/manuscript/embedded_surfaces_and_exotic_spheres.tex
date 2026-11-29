@@ -1,0 +1,406 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{criterion}[proposition]{Criterion}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\B}{B^4}
+\newcommand{\std}{S^4}
+\newcommand{\slas}{s_{\rm las}}
+\newcommand{\wex}{\textup{07/01}}
+\title{Embedded surfaces as witnesses for exotic homotopy four-spheres}
+\author{Drafted for Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A low-genus surface can distinguish closed smooth four-manifolds
+even when the comparison is made entirely at a three-sphere boundary.
+We describe two ways to use this fact. A slice disk for one specified
+knot in the ordinary four-ball would give a companion knot a disk in
+a homotopy ball in which it has smaller genus than in the ordinary
+ball. Alternatively, a properly embedded surface in the coordinate
+puncture of a given homotopy sphere could give the genus discrepancy
+directly. We derive the closed implication, the constraints imposed
+by the two original surgery belts in the minus Miller--Schupp example,
+and the signed relation to a closed filtration invariant. The smooth
+disk and the distinguishing embedded surface remain open construction
+problems.
+\end{abstract}
+
+\section{A boundary comparison that survives closing}
+
+Let \(M\) be a closed connected oriented smooth manifold homotopy
+equivalent to \(\std\). Choose a closed coordinate ball \(D\) in an
+orientation-preserving chart and put \(W=M\setminus\operatorname{int}D\).
+The outward-first boundary orientation of \(W\) is opposite to that
+of \(D\). Compose the chart on \(\partial D\) with the fixed reflection
+of one coordinate to identify \(\partial W\) with the positive \(S^3\).
+Use the resulting signed oriented knot types throughout. Surfaces are
+smooth, connected, oriented and properly embedded with product collars
+at the prescribed knot. Write \(g_W(K)\) for their minimum genus and
+\(g_4(K)\) for the same quantity in the ordinary oriented \(\B\).
+The disk case of this strategy is discussed by Freedman, Gompf,
+Morrison and Walker \cite{FGMW}.
+
+\begin{proposition}[Coordinate-puncture comparison]\label{prop:puncture}
+For every such \(M\) and \(K\), \(g_W(K)\le g_4(K)\). If \(M\) is
+diffeomorphic to \(\std\), equality holds for every \(K\). In
+particular, it is sufficient to exhibit an integer \(b\), a surface
+\(F\subset W\) with \(\partial F=K\), and an independently justified
+ordinary-ball bound
+\[
+                    g(F)< b\le g_4(K).
+\]
+\end{proposition}
+\begin{proof}
+Take a standard-ball surface for \(K\) and a small interior ball
+disjoint from it. Straighten and center the latter by a diffeomorphism
+fixed near the outer boundary. The surface lies in the complementary
+spherical shell, which fits into the collar of \(\partial W\) with its
+given outer marking. This proves the upper bound and also shows the
+minimum is over a nonempty family.
+
+If \(M\cong\std\), choose the diffeomorphism to preserve orientation
+by composing with a reflection of \(\std\) if necessary. Under this
+map \(D\) is a parametrized coordinate ball in \(\std\). Shrinking
+the embedding in its source chart, then rescaling the small germ
+in a target chart, isotopes it to a small linear coordinate ball.
+The rescaled germs extend smoothly to the derivative at scale zero.
+An orientation-preserving linear map can in turn be joined to a
+positive similarity. Ambient isotopy extension realizes this
+straightening, with the boundary parametrization carried along.
+The complement is the ordinary ball with the corresponding outward
+mark. This uses the given embedding of an entire ball, so no theorem
+unknotting an arbitrary separating \(S^3\subset\std\) is required.
+\end{proof}
+
+The proof locates the two obligations in a proposed witness. A lower
+bound for \(g_4(K)\) must be for the identical boundary knot. If the
+same lower bound is known in every integral homology ball at the
+proposed genus, it rules out \(F\) in \(W\) as well. A disk obstruction
+by itself can leave a positive-genus target available. A strict
+discrepancy is sufficient to disprove smooth Poincar\'e. Whether
+every hypothetical exotic sphere would have such a discrepancy is
+a separate question.
+
+\section{An ordinary-ball disk with a closed consequence}
+
+Write \(Y_K=S^3_0(K)\) for surgery in the Seifert zero framing.
+Dunfield and Gong identify a knot \(K_0=16n68278\) and a companion
+\(K'\) with the same oriented zero surgery. Their Theorem~5.14 and
+Table~11 use the nonzero reduced concordance invariant
+\(\widetilde s_c(K')\in\Z^2\) to obstruct a smooth disk for \(K'\)
+in \(\B\) \cite{DG,DLS}. The published comparison is for the
+\(r=+1\) row. The companion and the disk target have different
+roles in its proof.
+
+\begin{criterion}[Dunfield--Gong, specialized]\label{crit:dg}
+If \(K_0\) bounds a smooth proper disk in the ordinary \(\B\), then
+there exists a smooth homotopy four-sphere \(M_D\) and a coordinate
+puncture \(W_D\) with \(g_{W_D}(K')=0<g_4(K')\).
+\end{criterion}
+\begin{proof}
+Given a disk \(D_0\) with \(\partial D_0=K_0\), let
+\(A=\B\setminus\operatorname{int}\nu D_0\) with corners rounded.
+A parallel disk supplies the zero framing, so \(\partial A=Y_{K_0}\).
+The disk exterior has integral homology that of \(S^1\), and
+\(H_1(A)\) is generated by a meridian \(\mu_0\). Restoring the
+disk neighborhood kills \(\mu_0\) normally in \(\pi_1(A)\) and
+gives the simply connected \(\B\). Both assertions also follow
+directly from the decomposition along \(D^2\times S^1\).
+
+Let \(T'\) be \(S^3\times I\) with the zero-framed two-handle on
+\(K'\times\{1\}\). Glue its zero-surgery end to \(\partial A\) by
+the published surgery identification, with the boundary orientation
+for gluing. Viewed from that end, \(T'\) attaches a dual two-handle
+on the meridian \(\mu'\) in \(Y_{K'}\), leaving boundary \(S^3\).
+The inclusion \(H_1(Y_{K_0})\to H_1(A)\) identifies the meridian
+generators. The image of \(\mu'\) therefore kills a generator of
+\(H_1(A)\), with coefficient \(\pm1\), so the resulting \(W_D\) is
+acyclic. For simple connectivity, \(\mu'\) normally generates
+\(\pi_1(Y_{K'})\), a quotient of the knot group. Its transported
+normal closure in the boundary thus contains \(\mu_0\). The latter
+normally generates \(\pi_1(A)\), so the dual attachment also kills
+\(\pi_1(A)\). Hence \(W_D\) is a homotopy ball.
+
+The core of the two-handle of \(T'\), extended by a product annulus
+through its collar, gives a smooth disk for \(K'\) in \(W_D\).
+Cap the boundary by an ordinary ball. Van Kampen and
+Mayer--Vietoris give a simply connected integral homology sphere
+\(M_D\), hence a homotopy sphere. The smooth ball just added is a
+parametrized puncture (or shrink it within its collar).
+Proposition~\ref{prop:puncture} and the ordinary nonsliceness of
+\(K'\) give the conclusion.
+\end{proof}
+
+The resulting sphere depends on the construction. There is no
+identification in this argument with the minus Miller--Schupp sphere.
+The signed input of \wex\ fixes the one-knot planar diagram separately
+from the three-component surgery-link diagram. Its recorded comparison
+keeps original cusp one and transports the meridian and preferred
+longitude by \(-I\), reversing knot traversal while preserving ambient
+orientation \cite{WEX}. A terminal disk movie can therefore be matched
+to a precise knot and then to the prescribed zero-surgery row.
+
+\section{What a disk movie must realize}
+
+Give \(\B\) its outward radial coordinate. A generic embedded disk
+has ordinary Morse births, oriented band saddles, and maxima, joined
+in regular slabs by isotopies of oriented links. The local models,
+framed band rectangles disjoint from the other tracks, and collared
+birth and death disks specify an embedded surface when glued in
+their actual height order. The integer counts alone determine
+\(\chi=b-h+d\), where \(b,h,d\) count births, saddles, and deaths.
+For a connected oriented surface with one outgoing knot,
+\(\chi=1\) proves that the resulting surface is a disk.
+
+A single outward minimum forces an unknot boundary, even with several
+saddles and maxima. Indeed, remove the small disk just above that
+minimum. The annulus remaining becomes a ribbon concordance from
+the terminal knot to the unknot when time is reversed. Zemke's
+monotonicity gives \(g_3(K)\leq g_3(U)=0\)
+\cite[Theorem~1.5]{Zemke}. Thus an actual movie for \(K_0\) must
+have at least two minima.
+
+The first class examined in \wex\ has two births \(B\), two saddles,
+and one maximum \(X\). Link component count forces one saddle to
+merge two circles (\(M\)) and one to split a circle (\(S\)). The
+two born surface components must be joined by that merge. Collapsing
+each regular circle to a point gives a connected graph with four leaves
+(two births, the maximum, and the outgoing knot) and two trivalent
+vertices, hence a tree. If the merge comes first, the split connects
+it to both upper leaves. If the split comes first, one output
+connects to the merge and the maximum can be attached to either
+saddle. Ordering the vertices gives the following possibilities.
+\[
+\begin{array}{c|l}
+\text{geometric incidence} & \text{permitted strict event orders}\\ \hline
+M\ \text{below}\ S & BBMSX\\
+S\ \text{below}\ M,\ X\ \text{off}\ S
+ & BBSMX,\ BBSXM,\ BSBMX,\ BSBXM,\ BSXBM\\
+S\ \text{below}\ M,\ X\ \text{off}\ M & BBSMX,\ BSBMX
+\end{array}
+\]
+Thus identical event words may describe different incidence.
+For \(BSBXM\) and \(BSXBM\), the prefix of the singly born component
+through the maximum has unknot boundary by the one-minimum result.
+The second born circle, when already present at the cut just above
+\(X\), stays split there. Replacing the lower unknot or unlink by
+ordinary disjoint birth disks gives a maximum-free disk with the
+same boundary \cite{WEX}. The replacement concerns those two orders.
+
+For the remaining orders an abstract cancellation on the tree does
+not exhibit a cancellation of embedded handles. To certify a proposed
+disk one must exhibit the band cores and twists, the feet on the
+specified oriented links, and their clearance from the other tracks,
+as well as the split cap for each maximum. A terminal isotopy must
+carry the resulting knot to the checked signed input. These data
+suffice to replay the movie one regular slab at a time. A finite
+search omitting some band isotopy classes can exclude only its stated
+class. Even exhaustion of the displayed event orders at a fixed
+complexity would leave disks with other Morse data open.
+
+\section{A genus saving in a specified surgery sphere}
+
+The native construction supplies the ambient \(M\) before seeking
+a surface. In the minus Miller--Schupp example of \wex, start with
+\(Y=\#^2(S^1\times S^3)\) and the original framed circle surgeries
+on the ordered words
+\[
+            r=x^{-1}y^2xy^{-3},\qquad
+            s=x^{-1}yx^2y^{-1}x^{-2}.
+\]
+The cap replacing a tube \(S^1\times D^3\) is \(D^2\times S^2\),
+with belt \(Q_i=\{0\}\times S^2\). Keep the original attaching
+identifications and the outward mark on the north coordinate
+puncture, whose radius is \(1/16\). The exterior, the two caps
+and this chart determine a smooth pair \((W,K)\). A change of
+presentation that identifies the closed sphere can transport a
+surface only after its markings have been tracked.
+
+\begin{proposition}[Two-belt inequality, \wex]\label{prop:belt}
+For a proper embedded oriented surface \(F\) in this puncture,
+transverse to both original belts, let \(N_i=\#(F\cap Q_i)\).
+For each belt separately,
+\[
+                  g_4(K)\le g(F)+\tfrac12 N_i .
+\]
+Consequently \(g(F)\le g_4(K)-k\), with \(k>0\), requires at least
+\(k\) positive and \(k\) negative intersections with each belt.
+\end{proposition}
+\begin{proof}
+The relative homology class of \(F\) vanishes in
+\(H_2(W,\partial W;\Z)\). Each belt therefore has zero algebraic
+intersection with \(F\). Pair opposite signs by disjoint arcs on
+one belt. Remove the paired small meridional disks of \(F\) and
+join each pair of resulting circles by the oriented normal-circle
+tube along its arc. Shrinking the tubes preserves disjointness and
+the outer knot. The new embedded surface misses this belt and has
+genus \(g(F)+N_i/2\).
+
+The specific marked transfer in \wex\ sends a surface missing this
+belt to an ordinary ball while preserving the other cap and the
+signed puncture. To see what uses the example, the complement of a
+belt inside its cap is identified with a punctured copy of the
+original tube by its actual gluing coordinates. An auxiliary circle
+in the resulting singly surgered manifold can be chosen off the
+surface. For the retained relator \(r\) take the auxiliary class
+\(x\), and for \(s\) take \(y\). In the opposite surgery order, first
+surgering the corresponding product core leaves \(S^1\times S^3\).
+The retained attaching circle represents the inverse surviving
+generator, as one sees by setting \(x=1\) in \(r\) or \(y=1\) in
+\(s\). The marked transfer identifies it with a reversed product
+core and checks its framing extends over the complementary
+\(S^1\times D^3\). Its surgery gives \(\partial(D^2\times D^3)\).
+The surface survives the auxiliary surgery, hence has an ordinary
+ball realization of the stated genus. Applying this argument to each
+choice of belt proves the inequalities.
+\end{proof}
+
+This filter acts before the difficult exterior construction. For
+instance, in the four-section ansatz take one positive and one
+negative full section of each cap. A connector in the exterior
+then has five prescribed boundary circles. Gluing in the four
+sections preserves its genus and leaves the signed knot \(K\) as
+its only boundary. With rooted paths \(h_j\) to the four seams and
+signed relator words \(t_j\), the boundary product in the exterior
+free group is \(G=\prod_{j=1}^4h_jt_jh_j^{-1}\). Cutting the
+connector to a polygon makes \(G^{-1}\) a product of its genus
+many commutators, since the outer chart knot represents the
+identity in that group. Conversely a commutator factorization fills
+the polygon by a map with the prescribed boundary. Relative
+general position yields an immersion with isolated transverse
+double points. Thus the commutator length of \(G\) computes the
+minimum immersed genus for the specified collars and paths
+\cite{WEX}; an embedded surface requires geometric control of
+the self-intersections. For a one-unit saving with the four
+sections, the belt counts meet Proposition~\ref{prop:belt} exactly.
+Even \(G=1\) and these counts leave the embedded disk problem open.
+
+\section{Choosing a lower bound that distinguishes fillings}
+
+Let \(K\) have Seifert zero framing in the outward chart, and write
+\(\slas(M;0)\) for the rational closed zero-class Lee filtration
+invariant of Ren and Willis. An unfiltered rank loses the
+information contained in its filtration. The signed specialization
+in series~06 \cite{INV} is
+\begin{align}
+ 2 g_W(K)&\ge s_{\Q}(K)+\slas(M;0),\label{eq:splus}\\
+ 2 g_W(K)&\ge -s_{\Q}(K)+\slas(-M;0).\label{eq:sminus}
+\end{align}
+Indeed \(H_1(W)=H_2(W)=0\) gives a unique relative class lifting
+the oriented boundary. Its square is zero in the Seifert framing,
+by capping with a pushed-in Seifert surface. The interior connected
+sum \((M,\varnothing)\#(\B,K)\) identifies the filtered term as
+\(\slas(M;0)+1+s_{\Q}(K)\) by Ren and Willis
+\cite[Theorem~4.11(1),(4)]{RW}. Their oriented surface inequality
+subtracts one for the single boundary component
+\cite[Corollary~4.15]{RW}. This gives \eqref{eq:splus}. Applying it in
+the other orientation with the oriented mirror knot gives
+\eqref{eq:sminus}. Connected summing the zero-framed unknot in the
+ball with \(\std\) preserves its filtration, which forces
+\(\slas(\std;0)=0\).
+
+An embedded surface with \(2g(F)<s_{\Q}(K)\) would force a
+strictly negative closed filtration by \eqref{eq:splus}. A
+calculation that determines a genuinely different closed value
+would itself distinguish the sphere. A strict saving against a
+different ordinary genus bound can be invisible to this invariant.
+
+Two controls constrain the choice of experiments. First, the
+specified positive-clasp double \(D_+(T_{2,3},2)\) has a collar
+surface of genus one and fails the disk test in every integral
+homology ball under consideration. The exclusion uses its double
+branched cover and the failure of the correction terms to vanish
+on an extending metabolizer coset. Thus placing a genus-one
+surface for this knot through both belts calibrates the
+construction at equality \cite{INV}. Second, at the two
+\emph{opposite original} prism framings of orders \(11\) and
+\(17\), the relevant spheres are Gluck twists of \(\std\).
+The signed projective stabilizations are standard. Zero-class
+additivity applied to the negative stabilization and to the
+orientation reverse of the positive one, together with
+\(\slas(\overline{\mathbb{CP}}^{\,2};0)=0\)
+\cite[Proposition~1.14]{RW}, forces both closed oriented scalars
+to vanish \cite{INV}. Equations~\eqref{eq:splus}--\eqref{eq:sminus}
+already give the ordinary Rasmussen bound in both punctures.
+The smooth types of those two closings remain open in this comparison.
+
+\section{Outstanding constructions}
+
+For \(16n68278\) the next mathematical object is an embedded
+movie whose outgoing oriented diagram can be identified with the
+input of Criterion~\ref{crit:dg}. The incidence calculation
+narrows a small class in which one can try to realize such a
+movie. A nonsliceness theorem for this particular knot would
+retire that implication and leave Proposition~\ref{prop:puncture}
+available on other inputs.
+
+For a chosen homotopy sphere, one can specify a signed knot,
+ordinary lower bound and target genus before building its exterior
+surface. A viable native construction must improve on the collar
+upper bound and accommodate both belts whenever
+Proposition~\ref{prop:belt} applies. A clasp resolution that adds
+a handle uses up one unit of the proposed genus saving. An
+independent reading of a putative witness must recover the ambient
+chart, the joined collars, the final embedded genus and the ordinary
+comparison with the same signs.
+
+A third possibility is to compute \(\slas(M;0)\) on a surgery where
+the stabilization argument used above does not already prescribe
+it. The proposed pair \(15_2,15_6\) and the known meridian surgery
+on the common four-manifold with group \(BS(2,3)\) supply a
+comparison once their marked four-dimensional exteriors and cap
+maps are specified. A relative class contributes only if its
+filtration can be followed through every closing relation. The
+named-spheres investigation keeps these handles and the positive
+recognition tests for the native minus presentation separate. A
+verified unmarked identification with \(\std\) would retire that
+closed input while leaving the independent ordinary-ball knot
+problem untouched.
+
+\paragraph{Evidence and provenance.}
+Initial synthesis for Edward B. Baker III with OpenAI Codex
+assistance, from checkout \texttt{6949662ad1be} and the second
+master's first numbered brainstorm. The exact serving configuration
+was unavailable. The branch inherits the mathematical readings of
+the geometry and invariants investigations \cite{WEX,INV}.
+The conditional constructions above retain the evidence levels of
+their cited inputs. Both existential premises remain open in this draft.
+
+\begin{thebibliography}{9}
+\bibitem{FGMW} M.~Freedman, R.~Gompf, S.~Morrison and K.~Walker,
+\textit{Man and machine thinking about the smooth four-dimensional
+Poincar\'e conjecture}, Quantum Topol.\ 1 (2010), 171--208.
+\bibitem{DG} N.~M.~Dunfield and S.~Gong,
+\textit{Ribbon concordances and slice obstructions: experiments and examples},
+\href{https://arxiv.org/pdf/2512.21825}{arXiv:2512.21825},
+Theorem~5.14 and Table~11.
+\bibitem{DLS} N.~M.~Dunfield, R.~Lipshitz and D.~Sch\"utz,
+\textit{Local equivalence and refinements of Rasmussen's \(s\)-invariant},
+\href{https://arxiv.org/pdf/2312.09114}{arXiv:2312.09114},
+Proposition~6.28.
+\bibitem{WEX} E.~B.~Baker III, working manuscript prepared for the author,
+\href{run:../07_counterexample_tests/01_examples/marked_surfaces_and_signed_knot_tests.pdf}
+{\textit{Marked surfaces in a presentation-sphere puncture and a signed
+standard-ball knot test}}, series~2, investigation~07/01 (2026),
+especially the signed peripheral match and the two-belt transfer.
+\bibitem{Zemke} I.~Zemke, \textit{Knot Floer homology obstructs ribbon
+concordance}, \href{https://doi.org/10.4007/annals.2019.190.3.5}{Ann. of Math.\
+190 (2019), 931--947}, Theorem~1.5.
+\bibitem{INV} E.~B.~Baker III, working manuscript prepared for the author,
+\href{run:../06_invariants_and_candidates/smooth_sphere_invariant_comparisons.pdf}
+{\textit{Smooth-sphere invariant comparisons}}, series~2, investigation~06
+(2026), sections on signed puncture genus, prism filtrations, and the
+genus-one control.
+\bibitem{RW} Q.~Ren and M.~Willis,
+\textit{Khovanov homology and exotic 4-manifolds},
+\href{https://arxiv.org/html/2402.10452v3}{arXiv:2402.10452v3},
+Proposition~1.14, Theorem~4.11 and Corollary~4.15.
+\end{thebibliography}
+\end{document}

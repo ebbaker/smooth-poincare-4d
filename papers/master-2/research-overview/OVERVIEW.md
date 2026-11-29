@@ -1,6 +1,10 @@
 # Research overview — second master
 
-27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. The [register](../research-progress/REGISTER.md) alone owns live status. This overview fixes the setting and the conventions for the seven investigations of the [second series](../../investigations-2/README.md), which cite it instead of repeating it.
+27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. The [register](../research-progress/REGISTER.md) alone owns live status. This overview fixes the setting and the conventions for the investigations of the [second series](../../investigations-2/README.md), which cite it instead of repeating it.
+
+## Two investigations aimed at deciding the conjecture
+
+Following the [29 November comparison of proof and counterexample routes](../brainstorm/notes/01_MOST_PROMISING_ROUTES_TO_SPC4_20261129.md), [08](../../investigations-2/08_last_circle_proof/research-overview/OVERVIEW.md) takes responsibility for a complete universal implication, from the prepared twisted circle to an end-preserving zero-free form. [09](../../investigations-2/09_embedded_surface_disproof/research-overview/OVERVIEW.md) seeks one smooth embedded witness, together with the independent comparison that distinguishes a closed homotopy sphere. The [named spheres child of 08](../../investigations-2/08_last_circle_proof/01_named_spheres_and_variants/research-overview/OVERVIEW.md) tracks individual smooth identifications and their markings for either investigation. Each can use the earlier owners' proofs and certificates at their recorded scope. The second master continues to own the three gate decisions.
 
 ## Pole-form recognition and counterexample tests · 29 November 2026
 

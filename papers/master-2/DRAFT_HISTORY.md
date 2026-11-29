@@ -47,3 +47,7 @@ For Edward B. Baker III with OpenAI Codex assistance on 7088ed5, lead serving va
 ## 29 November 2026 · Manuscript review through `2056b01fbdb8`
 
 The [revised draft](manuscript/self_dual_pole_forms_and_smooth_poincare.tex) integrates the replayed all-class minimum zero count, exact chiral error and signed shell test, and the fixed-end scaling of the single-circle period. The weighted pole proof, cap chamber calculation and component-area argument are developed in the text. The marked Fourier family appears in a supporting appendix.
+
+## 29 November 2026 · Proof, disproof and named-sphere investigations
+
+The [numbered assessment](brainstorm/notes/01_MOST_PROMISING_ROUTES_TO_SPC4_20261129.md) led to two research programs on the manuscript baseline `6949662ad1be`. [08](../investigations-2/08_last_circle_proof/README.md) takes up universal recognition and houses the [named-sphere comparisons](../investigations-2/08_last_circle_proof/01_named_spheres_and_variants/README.md). [09](../investigations-2/09_embedded_surface_disproof/README.md) takes up a constructive disproof. Each parent has an initial analytical draft. All three families have independent plans, registers and activation prompts for open-ended work. This entry records their setup.

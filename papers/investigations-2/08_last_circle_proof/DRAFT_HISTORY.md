@@ -1,0 +1,3 @@
+# Draft history
+
+- **29 November 2026.** Prepared for Edward B. Baker III with OpenAI Codex assistance on the reviewed manuscripts at 6949662ad1be. Exact serving variant and effort unavailable. Opened SP4-LCP as a universal proof investigation and commissioned its [initial manuscript](manuscript/last_circle_and_smooth_recognition.tex). The [opening choice](brainstorm/notes/01_OPENING_20261129.md) separates signed meridional degree, collar regularity, a framed embedded disk and cap-relative removal. The [plan](research-plan/PLAN.md) and [sole register](research-progress/REGISTER.md) provide construction, challenge, adjudication and independent replay over an open-ended horizon. All scientific tasks begin at activation.

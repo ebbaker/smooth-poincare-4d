@@ -26,6 +26,8 @@ The [master manuscript and research program](papers/master/README.md) study fixe
 | `investigations-2` | [05 — Certificates](papers/investigations-2/05_certificates/README.md) | Finite certificates for named spheres and the ledger of imports |
 | `investigations-2` | [06 — Invariants and candidate spheres](papers/investigations-2/06_invariants_and_candidates/README.md) | Excluded invariants and candidate counterexamples |
 | `investigations-2` | [07 — Counterexample tests](papers/investigations-2/07_counterexample_tests/README.md) | Signed geometric witnesses, smooth invariants and [marked weight-element surgeries](papers/investigations-2/07_counterexample_tests/05_weight_element_surgeries/README.md) |
+| `investigations-2` | [08 — A proof through the last twisted circle](papers/investigations-2/08_last_circle_proof/README.md) | Universal recognition from a zero-free pole form, with a child for [named spheres and variants](papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/README.md). |
+| `investigations-2` | [09 — A disproof through embedded surfaces](papers/investigations-2/09_embedded_surface_disproof/README.md) | Construct a smooth disk or a signed genus comparison that distinguishes a closed homotopy sphere. |
 | `initial-investigations` | [01 — Generalized isothermal coordinates](papers/initial-investigations/01_generalized_isothermal_coordinates/README.md) | Earlier coordinate and reconstruction study |
 | `initial-investigations` | [02 — Chiral descent and double copy](papers/initial-investigations/02_chiral_descent_and_double_copy/README.md) | Earlier descent and double-copy study |
 

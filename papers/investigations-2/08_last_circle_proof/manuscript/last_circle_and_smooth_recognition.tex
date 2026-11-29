@@ -1,0 +1,402 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{corollary}[proposition]{Corollary}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\PD}{\operatorname{PD}}
+\newcommand{\master}{\href{../master-2/self_dual_pole_forms_and_smooth_poincare.pdf}{second master}}
+\newcommand{\linesdraft}{\href{../03_lines_and_broken_fibrations/marked_caps_and_the_last_zero_circle.pdf}{marked-cap manuscript}}
+\title{The last twisted zero circle and smooth recognition\\of a homotopy four-sphere}
+\author{Drafted for Edward B. Baker III}
+\date{Initial manuscript, 29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A smooth homotopy four-sphere admits a closed self-dual form on its
+puncture, with prescribed behavior at infinity and at most one transverse
+zero circle after the conformal class is chosen. A zero-free form gives
+smooth recognition. In the remaining case a projective cap carries a
+positive current whose meridional degree is one. We derive the constraints
+on its components and formulate a geometric question about the choice of
+that current. A strict upper bound on its largest boundary density excess
+would give a smooth collar all along the circle. The density gap also
+makes this a finite family of tests at one scale on one current. We
+identify the additional disk, framing and extension problems required to
+turn a collar into a proof, and a direct pole-form criterion that would
+bypass these problems.
+\end{abstract}
+
+\section{What a proof on every smooth type requires}
+
+Let \(M\) be closed, connected, smooth, oriented and homotopy equivalent
+to \(S^4\). Fix \(p\in M\), put \(X=M\setminus\{p\}\), and use smooth
+Riemannian conformal classes \(c\). A pole form is a smooth closed
+\(c\)-self-dual two-form \(\omega\) on \(X\) with compact-metric norm
+\(O(d(p,\cdot)^{-4})\). In a positive orthonormal normal chart \(y\) at the
+pole, write \(x=y/|y|^2\). Inversion reverses orientation. A nonzero
+leading coefficient \(u\in\Lambda^-_p\) in the \(y\)-frame gives a
+constant form \(\beta_u\) in the inverted frame, self-dual for the
+orientation inherited from \(X\). This convention fixes the sign of
+the symplectic end.
+
+The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pdf}{pole-form manuscript}
+and the \master{} give two replayed project results. At every \(c,p\),
+prescription of \(u\) is a linear isomorphism onto the space of pole
+forms. Secondly, a single choice \(c,p,u\ne0\) for which
+\(\omega_{c,p,u}\) never vanishes on \(X\) gives \(M\cong S^4\)
+smoothly. Indeed, its square is the positive density
+\(|\omega|^2 dV\). At infinity the lower-order term admits a decaying
+primitive whose cutoff straightens the form to \(\beta_u\) with a
+uniformly small error on the transition annulus. The relative product
+splitting of Gromov \cite[\S2.4.A$'_1$--A$'_2$, p.~337]{Gromov1985PseudoHolomorphic}
+applied after a product cap yields a smooth identification on the
+puncture agreeing with a similarity at infinity. Its inverse and the
+identification itself extend smoothly in the inverted charts. On the
+standard sphere, constant forms on the stereographic chart give the
+converse. Thus universal recognition requires
+\begin{equation}\label{eq:quant}
+ \forall M\quad \exists(c,p,[u])\quad
+ \forall q\in X,\quad \omega_{c,p,u}(q)\ne0 .
+\end{equation}
+At each \(q\), a separate choice of \(u\) would give a weaker assertion.
+
+The first construction already works on every smooth type. Gerig
+\cite[Theorem~1.6 and Appendix~A]{Gerig2021Homotopy} constructs an exact
+near-symplectic form on the puncture with a standard end. The zero set of a
+transverse form with that end is a compact union of circles. Its normal derivative at
+a zero identifies the normal three-space with a wedge-positive plane of
+two-forms. While at least two circles remain, Perutz's local saddle merger
+\cite[Theorem~1.4 and \S4]{Perutz2006ZeroSets} joins them along an embedded
+arc in the core, fixing the form beyond a ball. The iteration preserves
+the end coefficient. To read its endpoint as a pole form one is free to
+choose a new conformal class. Relative to a reference Hodge splitting,
+positive planes containing the endpoint form \(\theta\) are graphs of
+contractions \(B\) satisfying \(B\theta^+=\theta^-\). This is an affine
+constraint inside a convex ball. Local smooth planes, obtained at a
+zero using the positive normal derivative, can therefore be patched
+while keeping the Euclidean choice on the end. The resulting class
+extends over the original marked point by inversion. The details at the
+zero jet appear in the \master.
+
+Consequently the minimum number of zero components over transverse triples,
+including zero-free triples, is zero on the standard type and would be one
+on any other type. In particular, finding a single circle on a given
+sphere is compatible with standardness. For the one-circle construction
+we retain the pole, its straightened constant end, and the mark of the
+coordinate ball. In using a prescribed Taubes tube below we work with a
+\emph{prepared} pair of form and adapted metric. Any preparation used in
+a universal argument must be available on the original smooth type and
+respect the marked end. Transversality by itself specifies only the
+first derivative along the zero locus.
+
+\section{A current in the complement of the projective line}
+
+Collapse the Hopf circles on a large sphere in the standard end. The
+unchanged compact core and the projective cap form the oriented connected
+sum \(Y=M\#\CP^2\). Denote its actual positive projective line by \(L\),
+the capped closed form by \(\bar\omega\), and its unique zero circle by
+\(Z\). Near \(L\) we keep the integrable positive cap. If
+\(h=\PD[L]\), then \(h^2[Y]=1\), \(b_1(Y)=0\), \(b^+(Y)=1\),
+and \([\bar\omega]=A_L h\) with \(A_L>0\). Perutz's parity theorem
+\cite[Theorem~1.8]{Perutz2006ZeroSets} gives an even number of untwisted
+circles on \(Y\). Hence the single circle has a nonorientable negative
+eigenline in its normal splitting. This is the twist used below.
+
+Here are the signs in the construction of the current. The determinant
+class \(3h\) has expected dimension \((9-2\chi(Y)-3\tau(Y))/4=0\).
+For the chamber chosen by \(-\bar\omega\), the complex-oriented line
+has class \(-[L]\). Its tangent and normal complex degrees are \(2\)
+and \(1\), so the canonical class pairs as \(-3\) with that line.
+The relative class formula of Taubes
+\cite[Theorem~2.2 and \S7(f)]{Taubes1999SelfDualHarmonic} would assign
+intersection \((-3-3)/2=-3\) to a positive current if this chamber
+were nonzero. The marked integrable cap lets one displace the line
+slightly. All isolated intersections are positive, and a line component
+itself meets a displacement positively. This rules out the negative
+intersection. The wall jump has magnitude one by Li--Liu
+\cite[Proposition~1.1]{LiLiu1995Wall}. In the opposite chamber the same
+calculation with \(+[L]\) gives \((3-3)/2=0\). The resulting positive
+finite-energy current \(C\) is disjoint from \(L\). Closed-invariant
+existence supplies solutions on regular perturbations in this chamber.
+At each fixed large parameter one passes to the prescribed perturbation
+by compactness before taking a subsequence with the parameter tending
+to infinity. The \linesdraft{} gives the marked hypotheses and the
+solution-to-current passage.
+
+Let \(V=Y\setminus L\). Stretching its outer collar identifies \(V\)
+smoothly with \(X\). Thus \(H^1(V;\R)=H^2(V;\R)=0\). Choose
+\(d\alpha=\bar\omega\) on \(V\) and orient \(Z\) by the convention that
+the total meridional degree of the exterior truncation of \(C\) is \(+1\).
+This follows from the relative class formula. The determinant extends
+over a normal ball and the canonical class has degree two on its
+oriented meridian. The primitive period \(P=\int_Z\alpha\) is independent
+of the primitive.
+
+\begin{proposition}[Area of a component]\label{prop:component}
+For a nonconstant irreducible component \(S\) with exterior boundary
+degree \(n_S\), its symplectic area is \(n_S P\). Thus \(P>0\), and \(C\)
+has a single component of weight one.
+\end{proposition}
+\begin{proof}
+For any small regular tube radius, project the boundary of the
+\emph{exterior} part of the normalization to \(Z\). Its oriented degree is
+an integer independent of radius by Stokes. In the tube a radial homotopy
+primitive \(b\) of \(\bar\omega\) is \(O(N^2)\), with \(N\) the distance
+to \(Z\), since the form vanishes to first order. Write
+\(\alpha=b+P\pi^*\lambda+df\) there with \(\int_Z\lambda=1\).
+Cut off the integral of \(d\alpha\) on \(S\) at radius \(\epsilon\).
+The exact term integrates to zero. The term from the derivative of
+the cutoff times \(b\) is bounded by a constant times the symplectic
+area in \(\epsilon<N<2\epsilon\), since \(\bar\omega\) has comass
+comparable to \(N\) and attains it on the tangent planes. The error
+tends to zero by finite energy. The remaining term is \(n_S P\).
+There is no outer boundary term because the current avoids a
+neighborhood of the marked line. Positivity gives \(n_SP>0\) for
+every component. The weighted sum of their degrees is \(+1\),
+forcing the conclusion.
+\end{proof}
+
+Proposition~\ref{prop:component} bounds the number of global components.
+To see the flexibility of their area, start on \(X\) with constant end
+\(\beta_u\). Choose a diffeomorphism \(F_\lambda\), \(\lambda\ge1\),
+equal to the identity on a core containing \(Z\) and equal to
+\(x\mapsto\lambda x\) sufficiently far out, with monotone radial interpolation.
+It extends across \(p\) as \(y\mapsto y/\lambda\). The form \(\lambda^{-2}F_\lambda^*\omega\)
+has the same numerical \(\beta_u\) and the same circle. Integration on
+a spanning two-chain inside the fixed core gives \(P_\lambda=P/\lambda^2\).
+The conformal class may vary. A bound by \(P\) alone across these data
+cannot force the circle to disappear.
+
+\section{A gap at the worst point of one current}
+
+Fix the prepared capped form, its integrable region around \(L\), and
+an exact tube of radius \(R_0\) around \(Z\). Only the tube is lifted
+to the orientation double cover of the distinguished normal line. Use
+coordinates \((t,x,y,z)\) with period \(2\ell\) in \(t\), where \(\ell\)
+is the base circle length. With \(\rho^2=x^2+y^2\), the local model is
+\[
+ f=\rho^2/2-z^2,\quad h_0=z\rho^2,\quad \phi=\arg(x+iy),\qquad
+ \bar\omega=dt\wedge df+d\phi\wedge dh_0 .
+\]
+The deck transformation takes \((t,x,y,z)\) to
+\((t+\ell,x,-y,-z)\). The expression for \(\bar\omega\) extends smoothly
+over \(\rho=0\). Its adapted metric and almost complex structure in the
+tube are part of the fixed data.
+
+Write \(\mathcal A\) for the pairs consisting of a smooth adapted metric
+agreeing with these tube and cap data and a current obtained by the
+marked chamber construction for that metric. This family is nonempty.
+There need be no preferred current for a given metric. For one
+\((g,C)\in\mathcal A\), take a smooth nonincreasing cutoff \(\chi\),
+one on \([0,1]\) and zero on \([2,\infty)\). At a lift of \(v\in Z\)
+let \(r_v\) be the Euclidean model distance and define
+\[
+ b_\chi=3\int_0^\infty\chi(a)a^2\,da,\qquad
+ D_s^C(v)=\frac{\int_C\chi(r_v/s)\bar\omega}{b_\chi s^3},
+ \qquad 2s<\min(R_0,\ell/2).
+\]
+The support projects injectively, so either lift gives the same value.
+On a homogeneous equatorial half-plane the form is \(a\,dt\wedge da\)
+in the radial parameter \(a\). Its sharp unit half-ball energy is
+\(\int_0^1 2a\sqrt{1-a^2}\,da=2/3\). The normalized cutoff retains
+this value. An axial half-plane costs \(4/3\) and contributes the
+opposite meridional sign.
+
+The tangent classification and regularity theorem of
+\href{https://arxiv.org/pdf/math/9901142}{Taubes}
+(Theorem~1.8, Propositions~2.1, 3.2, 4.1, 7.1 and \S\S6--9)
+apply to this exact pair. The \master{} and its independent density
+replay give
+\begin{equation}\label{eq:tangent}
+ D_0^C(v)=\lim_{s\downarrow0}D_s^C(v)
+       =\tfrac23+2q+\sum_i\delta_i,\qquad \delta_i>1/50 .
+\end{equation}
+Indeed, if \(p_e\) and \(q\) are the total equatorial and axial
+multiplicities, the signed degree is \(p_e-q=1\). Each remaining
+cone has zero signed degree and unit-ball energy \(\delta_i\). The bound
+\(1/50\) comes from a lower bound for the weighted length of its unit
+link in this model. A single equatorial tangent at every point gives
+an analytic half-sheet at every point by Taubes's regularity criterion.
+These graphs glue over the double cover, and their common radial
+parameter \(\rho\) is fixed by the deck action. Their descent is an
+embedded annular boundary collar of the full current. A smooth collar
+conversely has \(D_0^C=2/3\) everywhere.
+
+An explicit local test explains the supremum over the circle. To the
+positive \(x\)-ray sheet add the cone \(t=t_0,\ \rho^2=2z^2,\ z>0\)
+and its deck image. The cone has zero projected boundary degree and
+positive energy. After descent there is one equatorial sheet at every
+regular base point, and a larger density at \(t_0\). Extension of this
+tube example as part of the globally irreducible current remains open.
+A cap-relative choice of exterior metric excludes regular axial germs,
+giving one equatorial sheet outside a finite exceptional set, by the
+localized perturbation in
+\href{https://intlpress.com/site/pub/files/_fulltext/journals/ajm/1999/0003/0001/AJM-1999-0003-0001-a011.pdf}{Taubes},
+Proposition~2.11 and Lemma~6.1, as applied in the \master.
+The example tests exactly the information still missing there.
+
+\begin{proposition}[Selection of an exterior]\label{prop:selection}
+For the fixed prepared data put
+\[
+ \delta_*=\inf_{(g,C)\in\mathcal A}
+       \sup_{v\in Z}\bigl(D_0^C(v)-2/3\bigr).
+\]
+There exists a pair \((g,C)\in\mathcal A\) for which \(C\) has an
+embedded boundary collar if and only if
+\(\delta_*<1/50\). In this event \(\delta_*=0\).
+\end{proposition}
+\begin{proof}
+A collared current has zero excess everywhere. Conversely, the strict
+infimum inequality selects one pair whose supremum is less than the gap.
+Equation~\eqref{eq:tangent} excludes axial tangents and cones at every
+point of that same current. The regularity and descent just described
+give the collar. The strict comparison requires no attainment of
+the infimum over metrics.
+\end{proof}
+
+A pointwise infimum over currents could select a different current at
+each point. Proposition~\ref{prop:selection} instead permits the
+following finite-scale test. Put \(k=\|\chi'\|_\infty\).
+At fixed \(s\), moving a center by \(a\) changes its cutoff by at most
+\(ka/s\). Since the total positive measure is \(P\),
+\[
+ |D_s^C(v)-D_s^C(w)|\le \frac{kP\,d_Z(v,w)}{b_\chi s^4}.
+\]
+For one net of covering radius \(a\) and upper bounds \(U_j\) for
+\(D_s^C(v_j)\), the sufficient inequality is
+\begin{equation}\label{eq:net}
+ \max_j U_j+\frac{kPa}{b_\chi s^4}<\frac23+\frac1{50}.
+\end{equation}
+Monotonicity gives \(D_0^C\le D_s^C\). Conversely, along decreasing
+scales the continuous functions \(D_s^C\) decrease to \(2/3\) on a
+collared current. Compactness of \(Z\) gives uniform convergence, so
+some scale and sufficiently fine net meet \eqref{eq:net} with exact
+samples.
+
+For estimates using Seiberg--Witten convergence one must first test
+away from \(Z\). A deck-invariant model primitive is
+\(b_0=-f\,dt-z(x\,dy-y\,dx)\), with \(|b_0|\le N^2\),
+\(N=(\rho^2+z^2)^{1/2}\).
+With a normal cutoff \(\eta_\epsilon\) vanishing through \(N=\epsilon\)
+and one beyond \(2\epsilon\), integrate by parts using
+\(db_0=\bar\omega\). Replacing the exact sample by
+\(-C(\eta_\epsilon\,d\chi(r_{v_j}/s)\wedge b_0)/(b_\chi s^3)\)
+costs at most \(2k\epsilon P/(b_\chi s^4)\). On the omitted tube
+\(|b_0|/|\bar\omega|_{\mathrm{comass}}\le N\le2\epsilon\).
+Thus an upper bound for the displayed pairing needs the combined
+allowance \(kP(a+2\epsilon)/(b_\chi s^4)\) and its own approximation
+error. All pairings must come from one current or one common convergent
+subsequence. Weak convergence gives a limit on these tests. A certified
+error at a specified finite parameter requires a quantitative estimate.
+The tests are generally nonclosed and their values depend on the
+connection. For the universal route one needs the strict upper estimate in
+Proposition~\ref{prop:selection} for at least one preparation on each
+smooth type entering the one-circle case. A bound for all preparations
+would be stronger. Neither bound has been obtained.
+
+\section{From an annulus to a relative modification}
+
+A normal meridian supplies a restriction even on constructions which vary
+the Hodge star. On a normal three-disk choose a trivialization of the
+original \(\Lambda^+\). The normalized boundary value of the positive
+projection of the transverse form is a map \(S^2\to S^2\) of degree
+\(\pm1\), by the invertible normal derivative. Every everywhere-positive
+replacement \(\theta\) on this disk would satisfy
+\(|\theta^+|^2-|\theta^-|^2>0\) in the \emph{original} splitting,
+since this difference measures the signed square. If the ambient
+two-form agreed on the meridian, \(\theta^+/|\theta^+|\) would extend
+the boundary map across the disk. Its degree would have to vanish.
+Thus any successful relative construction must use a region that
+allows change of this meridional data. Agreement on the distant
+projective cap still permits such a change.
+
+An embedded collar provides a boundary condition for the following
+open steps. First one must show that the normalization closes by \(Z\)
+to a disk, or produce another spanning disk with the required boundary
+germ. Genus zero and the absence of interior intersections or branch
+singularities require separate information. Next one must compare the
+disk's normal bundle along its boundary with the twisting and the
+framing required by the proposed modification. A relative normal Euler
+number is defined only after prescribing a boundary framing. The
+undecorated disk type does not specify it. Finally one needs a closed
+positive replacement agreeing on the outer collar of its support.
+Positivity, smooth gluing and the absence of newly created zeros on that
+whole region are mathematical conditions on the replacement.
+
+\begin{corollary}[Conditional route to smooth recognition]
+Assume every smooth homotopy four-sphere either admits a zero-free pole
+form or admits a prepared one-circle input for which the following
+construction succeeds. A selected current has the full collar, a smooth
+embedded spanning disk realizes the required germ and framing, and a
+modification using those data produces a smooth closed positive two-form
+on the capped manifold agreeing with \(\bar\omega\) on the original
+projective cap and its attaching collar. Then every such sphere is
+diffeomorphic to \(S^4\).
+\end{corollary}
+\begin{proof}
+Remove the unchanged cap and restore the original marked Euclidean end.
+The new closed form is positive everywhere and has the original
+nonzero constant end. On the complement choose a smooth compatible
+conformal class equal to the Euclidean class on the far end, using the
+positive-plane construction of Section~1. This class compactifies
+smoothly at \(p\), and its zero-free pole form gives recognition.
+\end{proof}
+
+\section{An independent route to a positive result}
+
+A direct construction on the puncture can circumvent the disk problem.
+Fix one coefficient \(u\) and choose a global trial primitive \(A\)
+with the prescribed corrected end. Suppose the true form is
+\(\omega_u=d(A+a)\) with the decay of the weighted pole solution,
+in particular \(\int_{r=T}a\wedge da\to0\) and \(da\in L^2\).
+Stokes applied to \(da\wedge da\) gives equality of the two chiral
+\(L^2\) norms of \(da\), hence
+\[
+ \|\omega_u-P^+dA\|_{2}=\|P^-dA\|_{2}.
+\]
+The residual includes the compact core and the entire corrected tail.
+On a conformally Euclidean chart a component of the self-dual closed
+form in a constant self-dual direction is harmonic. Its local radial
+average equals its center value. Testing the trial against that kernel
+and paying its \(L^2\) norm times the residual gives a rigorous signed
+lower bound. On the boundary of a compact subdomain a uniform positive
+bound extends across the interior by the minimum principle. A cover may
+use different target projections, while every subdomain must use the same
+source coefficient \(u\). General charts need their own verified local
+estimates. The \master{} proves the end and covering error estimates.
+The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pdf}{marked atlas}
+gives an individual test and identifies the exterior matching conditions
+that have defeated the trials so far.
+
+There are consequently two ways for a bound to contribute to a proof.
+A density estimate must see where a \emph{selected current}
+places its area near every point of the last circle. A pole estimate
+must see where a \emph{selected residue} gives a nonvanishing form on
+the entire puncture. The former still needs relative disk geometry.
+The latter bypasses it if a construction supplies a complete cover
+on every smooth type. A successful named example would test the
+estimates or recognize that individual sphere. Universality would then
+require control of the geometry as the smooth presentation varies.
+
+\paragraph{Scope and provenance.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance on
+29 November 2026 from the reviewed working manuscripts based on
+\texttt{2056b01fbdb8} and the numbered strategy note in the working tree
+at \texttt{6949662ad1be}. Exact serving variant and effort unavailable.
+The pole, cap, component and fixed-current density statements retain
+their owners' mathematical replay status. Proposition~\ref{prop:selection}
+rearranges the quantifiers of that density criterion. A strict upper estimate
+for a suitable preparation on each smooth type is open.
+The \href{../07_counterexample_tests/02_invariants/genus_pole_and_centered_twistor_tests.pdf}{pole and genus comparisons}
+give the dilation controls. The branch reference index links the
+primary readings, detailed arguments and independent replays.
+
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}
