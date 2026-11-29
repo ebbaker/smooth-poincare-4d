@@ -48,3 +48,25 @@ The [register](../research-progress/REGISTER.md) adjudicates the completed round
 With an exact positive match, replay the embedded collars, cap and terminal transport, then return the closed implication to 08/01 and the master. A certificate ruling out one band class changes the chosen geometry; the other route proceeds independently.
 
 B10, E13 and E14 test the entire integer full-twist family: first constrain the two-bridge summand by determinant and genus, then specialize the normalized Jones skein on the fixed band in both possible handedness conventions. Return only necessary surviving indices to B08 and require an independent reading of the arithmetic and the one-full-turn parameter.
+
+## Current horizon after the mixed-band test
+
+| Decision | Active input and exit condition |
+| --- | --- |
+| B11, E18/E20/E21 | Closed for local connected sums at one lower fusion. Reopen only on a different summand hypothesis or a different fusion budget. The square knot is the positive control. |
+| B12, E22/E26/E27 | The explicit upper movie now ends on the zero-framed prime satellite. Test lower bands with a genuinely nonperipheral excursion into the companion exterior. |
+| B13, E28/E29 | Place a proper exterior arc with fixed endpoint whiskers, and check its nonperipheral class against the signed diagram. Freeze interior feet, paths and framing before testing component knots. A single exterior excursion leaves one full-twist choice for zero linking; both unknot certificates and a splitting certificate are still required. |
+| B14, E17/E25 | The signed source torsion order is either one or two. The rank test in E17 decides which case when its complex is available. Keep the independent genus-one surface from the signed crossing-change pair; investigate its opposite double points only with both Whitney arcs, the disk framing and interior intersections identified. |
+| B09, E12/E19/E23/E24 | Require an asymmetric native genus-one construction or an obstruction on both possible coordinate axes. The framing trace identity is enforced on the corresponding product placement. A negative result for a symmetric or shallow disk leaves an arbitrary deep mixed disk open. |
+
+The B13 parallel-access trial is complete. Its common finger retracts to a companion meridian in the complement of the pushed input. At zero linking, filling on that component excludes the unlink. Retain the E28 exterior arc and change both the foot separation and the inside routes. The restart fixes two marked diagram intervals and calls for the relative link to be determined before testing a slope. [Geometric exclusion](../reviews/E31_LOWER_SURGERY_REPLAY.md) · [Restart](../continuation-notes/CLOSING_PRIME_SATELLITE_20261129.md)
+
+## After the two-switch link calculation
+
+The two-minimum budget survives both exact Floer torsion tests. B15 and B19 retire the tested near-edge cup and two-switch product returns with their original mouth and foot conventions. The next ordinary trial moves a lower stem to the remote returning edge of the upper band, freezes the pushed input and verifies the entire new pair. The independent Whitney route must control self-intersections of a framed immersed disk on the specified arcs. B16 keeps the asymmetric native compression and the boundary-bearing cover's finite-character restrictions active. [Signed starting data and restart](../continuation-notes/CLOSING_TWO_SWITCH_LINK_20261129.md)
+
+## After the remote returning-edge comparison
+
+B20, E51–52/E57 and E61–64 test the full links and the held input. B21, E53/E55–56 test simultaneous native characters and a compression of the actual source. B22, E54/E58/E65–66 test the primary Whitney class and secondary disks on the fixed collar. B23, E59–60 treat integer repetitions in the two marked single-stem balls. The [sole register](../research-progress/REGISTER.md#remote-returning-edge-and-native-compression-29-november) owns their adjudications.
+
+B24 changes the upper edge reached by a second independent stem. Freeze its two feet, sides, crossing with the upper rectangle and clearance from the first stem. After each deletion control, test the two first-turn signs on the same under-bridge input. The native reserve needs a new surface source satisfying the homology test. The independent Whitney reserve starts at the primary/secondary intersections of the actual marked tower. The [closing](../continuation-notes/CLOSING_REMOTE_STEM_20261129.md) gives the geometric choices and competing predictions.

@@ -1,0 +1,90 @@
+# NSV-E58 · Independent replay of the full inner-rim azimuthal test
+
+29 November 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Fixed non-author E review on checkout 7d7a0b949290. Actual serving model and effort are unavailable. The compact oriented smooth Riemannian background is \(Y\) with only the second cradle restored at \(3/16\), with both original coordinate framings, reflected pole and unit residue \(u_1\). The four cut orientations and compact product metric are as in [E51](E51_INTERFACE_REPLAY.md). Inputs are the [E58 request](../research-progress/handoffs/REQUEST_R17_R18_20261129.md) (SHA-256 prefix 6da7789d7925), the [B19 test family](../notes/B19_CURVATURE_MOMENTS_AND_RIMS.md) (5a88a98db39e), and the [R34 challenger](../notes/B20_AZIMUTHAL_TRANSMISSION.md) (e94c178fd079). This is a direct reconstruction of the second R34 test and its estimates.
+
+Both averaged inner traces of the test primitive vanish as one-forms. The test therefore annihilates every azimuth-invariant tangential curvature on both inner cuts, including arbitrary invariant sphere components. Independently estimated on the actual domain its squared norm is below \(6450\). If the first and outer cut curvatures are flat, the normalized restored field requires the signed sum of the mean-free inner measurements to be exactly \(-\pi^2/2\), and an approximation with \(e^2<F_o/44799\) requires this sum to be below \(-3.15\).
+
+## Test and azimuthal projection
+
+Write \(q=(X,V)\) for the planar coordinates, \(Z=\cos\phi\) on the unit sphere, \(k=\sqrt2\), \(a=17/64\), and \(c_\pm=(\pm1,0)\). Set \(r_\pm=|q-c_\pm|\), \(\theta_\pm=\arg(q-c_\pm)\), \(f_\pm=K_0(kr_\pm)\), and
+\[
+ d=kK_1(2k),\qquad
+ \psi=\partial_X f_+-\partial_X f_- -d\cosh(kV),\qquad
+ \psi_0=\psi(0)=2kK_1(k)-d .
+\]
+The functions \(f_\pm\) solve \(\Delta_{\rm div}\,f_\pm=k^2 f_\pm\) off their centers, where \(\Delta_{\rm div}=\partial_X^2+\partial_V^2\). The radial equation follows by integrating the derivative of \(\sinh t\,e^{-x\cosh t}\) in the positive-real Bessel integral. Differentiating under the integral yields \(K_0'=-K_1\). The centers are outside the domain, so \(\psi\) is smooth on a neighborhood of \(D\), with \(\Delta_{\rm div}\,\psi=k^2\psi\). Positivity and strict decrease of \(K_1\) follow from its integral and already give \(\psi_0>0\). [DLMF 10.32.9](https://dlmf.nist.gov/10.32.E9) · [DLMF 10.29.3](https://dlmf.nist.gov/10.29.E3)
+
+About either center the corresponding self term of \(\partial_X f_+-\partial_X f_-\) is \(\pm (-kK_1(kr))\cos\theta\) and has mean zero at every radius. At \(c_+\), the regular cross term \(-\partial_X f_-\) has value \(kK_1(2k)=d\). At \(c_-\), the regular cross term \(+\partial_X f_+\) has the same value. Since \(V=0\) at both centers, subtracting \(d\cosh(kV)\) makes the respective regular remainder zero there. This remainder solves the modified Helmholtz equation smoothly on the disk about that center of radius \(2\), open at radius \(2\). Its circular mean \(m\) satisfies \((rm')'=k^2rm\), and \(m(0)=m'(0)=0\). The integral equation bounds \(\sup_{[0,r]}|m|\) by \(k^2r^2/4\) times itself for small \(r\), and ordinary uniqueness from any positive radius extends zero to \(r<2\). Differentiation of the means then gives
+\[
+ \int_0^{2\pi}\psi(c_\pm+r(\cos\theta,\sin\theta))\,d\theta
+ =\int_0^{2\pi}\partial_r\psi(c_\pm+r(\cos\theta,\sin\theta))\,d\theta=0
+ \quad(0<r<2).
+\]
+
+Use the product-oriented \(\omega_\pm=(dX\wedge dV\pm dA_{S^2})/\sqrt2\) and
+\[
+ \xi=\frac{\iota_{\nabla(\psi Z)}\omega_+}{k^2\psi_0}
+ =\frac{Z*_P d\psi+\psi *_S dZ}{\sqrt2\, k^2\psi_0},\qquad
+ \beta=d\xi .
+\]
+The factor stars satisfy \(\iota_{\nabla u}dA=*du\). Differentiation and \(\Delta_{S,\rm div}Z=-k^2Z\) give diagonal part \((\psi Z/\psi_0)\omega_-\) and mixed part \((d\psi\wedge *_S dZ-(*_P d\psi)\wedge dZ)/(\sqrt2\,k^2\psi_0)\). The latter is ASD, as seen by placing \(d\psi,dZ\) along the first and third axes in a positive orthonormal product coframe. The two parts are orthogonal. At the pole \(Z=1\) and \(dZ=0\), so \(\beta(p)=u_1\) in compact coordinates.
+
+On an inner cut \(\Gamma_\pm=\{r_\pm=a\}\times S^2\), the planar summand of \(j_\pm^*\xi\) is \(Za\,\partial_{r_\pm}\psi\,d\theta_\pm/(\sqrt2\,k^2\psi_0)\); the sphere summand is \(\psi *_S dZ/(\sqrt2\,k^2\psi_0)\). Their averages by rotations of the respective circle vanish by the two identities above. Let \(\overline T_\pm\) be the average of a tangential curvature \(T_\pm\) under pullback by these rotations, including both mixed and pure sphere components. Rotation preserves the boundary orientation, which is clockwise planar followed by positive sphere. Therefore
+\[
+ \int_{\Gamma_\pm} T_\pm\wedge j_\pm^*\xi
+   =\int_{\Gamma_\pm}(T_\pm-\overline T_\pm)\wedge j_\pm^*\xi .
+\]
+This proves the assertion for all smooth azimuth-invariant tangential curvatures. The proof does not require that the tangential curvature be generated by a primitive proportional to \(d\theta_\pm\). The test depends only on the boundary curvature and the fixed residue, regardless of the corrections made in the smooth interior.
+
+## Elementary norm enclosure
+
+Write the planar energy of \(u\) on a planar set \(S\) as
+\[
+ E_S(u)=\int_S (u^2+|\nabla u|^2/k^2)\,dX\,dV .
+\]
+The squared pointwise mixed norm before dividing by \(k^4\psi_0^2\) is \(|d\psi|^2|dZ|^2\). Integrating over the full sphere gives \(\int Z^2=4\pi/3\) and \(\int |dZ|^2=k^2(4\pi/3)\). Enlarging \(D\) to \(F_{1/64}\times S^2\) thus gives
+\[
+ N^2:=\|\beta\|_{L^2(D)}^2\le\frac{4\pi}{3\psi_0^2} E_{F_{1/64}}(\psi).
+\]
+The norm in this estimate is computed with the compact metric. The two-form \(L^2\) norm is unchanged by the four-dimensional conformal blow-up.
+
+For a single dipole \(\partial_XK_0(kr)=h(r)\cos\theta\), \(h(r)=-kK_1(kr)\). Integrating by parts for the modified Helmholtz equation on the full single-hole exterior gives \((\pi a/k^2) h(a)(-h'(a))\), where the inner normal is \(-\partial_r\) and the term at infinity vanishes by exponential decay. The radial equation gives \(h'(a)=k^2K_0(ka)+(k/a)K_1(ka)\), so with \(s=ka\) the single-dipole energy is
+\[
+ E_{\rm dip}=\pi K_1(s)\big(sK_0(s)+K_1(s)\big).
+\]
+The normalized energy of \(\cosh(kV)\) has density \(\cosh(2kV)\). On the square \([-4,4]^2\) its integral is \(8\sinh(8k)/k\). On the disk of radius \(4\) a sharper bound follows from the chord integral. On \(0\le v\le4\), \(\sqrt{16-v^2}\le\sqrt{8(4-v)}\) and \(\sqrt{16-v^2}\le4\). Thus
+\[
+ E_{\rm disk}(\cosh(kV))
+   =4\int_0^4\sqrt{16-v^2}\cosh(2kv)\,dv
+   \le \frac{2\sqrt{2\pi}}{(2k)^{3/2}}e^{8k}+\frac4k .
+\]
+For the increasing exponential substitute \(u=4-v\) and extend \(\int u^{1/2}e^{-2ku}\,du\) to infinity. For the decreasing exponential use \(\sqrt{16-v^2}\le4\) and extend from \(4\) to infinity. This bound uses the entire disk and so includes the physical product domain irrespective of the excluded holes and tube.
+
+Here are elementary enclosures for the Bessel factors. Put \(H(x)=e^{-x}\sqrt{\pi/(2x)}\). The integral for \(K_0\) and \(\cosh t\ge1+t^2/2\) give \(K_0(x)\le H(x)\). Substitution \(w=\sinh t\) gives \(K_1(x)=\int_0^\infty e^{-x\sqrt{1+w^2}}\,dw\le1/x\). Integrating the Bessel integral by parts after substituting \(y=\cosh t\) gives
+\[
+ K_1(x)=x e^{-x}\int_0^\infty e^{-xt}\sqrt{2t}\sqrt{1+t/2}\,dt .
+\]
+For \(w\ge0\), \(1+w/2-w^2/8\le\sqrt{1+w}\le1+w/2\) by Taylor's formula with remainder. The elementary Gaussian moments in the last integral give
+\[
+ H(x)\left(1+\frac{3}{8x}-\frac{15}{128x^2}\right)
+ \le K_1(x)\le H(x)\left(1+\frac{3}{8x}\right).
+\]
+With \(1.4142<k<1.4143\), \(s>.3756\), and \(3.14159<\pi<22/7\), these imply \(K_1(k)>.309\), \(d<.071\), and \(\psi_0>.8\). In particular \(K_1(k)>1.0538\cdot1.2065/4.114>.309\), and \(d<1.4143\cdot.746\cdot1.133/16.91<.071\). Also \(K_0(s)<.688\cdot2.046<1.41\), giving \(E_{\rm dip}<\pi(1.41+1/.3756^2)<27\). The disk bound is \(<1.055\cdot82000+4/1.4142<87000\). All exponential comparisons here follow by truncating \(e^x\) at degree \(80\) for the rational endpoints \(x\) and adding \(x^{81}/[81!(1-x/82)]\) to bound the upper tail. The other comparisons follow by squaring positive rationals.
+
+The triangle inequality for the square root of the planar energy gives
+\[
+ N^2 \le \frac{4\pi}{3\psi_0^2}
+ \big(2\sqrt{E_{\rm dip}}+d\sqrt{E_{\rm disk}(\cosh(kV))}\big)^2
+ < \frac{4(22/7)}{3(.8)^2}\big(2(5.2)+.071(295)\big)^2<6450.
+\]
+
+## Exact angular accuracy condition
+
+For any compatible primitive \(A\) with finite residual \(e\), set \(T_\Gamma=j_\Gamma^*dA\). Stokes on each closed cut replaces \(\int_\Gamma A\wedge\beta\) by \(\int_\Gamma T_\Gamma\wedge j_\Gamma^*\xi\). With all four orientations from \(D\), let \(\mathcal M(A)\) be the sum of the two inner mean-free pairings above and the full outer and first-tube pairings. The verified signed residue and \(\beta(p)=u_1\) give
+\[
+ |\mathcal M(A)+\pi^2/2|\le N e,\qquad \mathcal M(A_Y)=-\pi^2/2 .
+\]
+Thus \(e^2<F_o/44799\) requires \(|\mathcal M(A)+\pi^2/2|<N\sqrt{F_o/44799}\). If the first and outer tangential curvatures vanish, this condition is an inequality solely on the two inner mean-free pairings. Using \(F_o<22\), their signed sum must be less than \(-\pi^2/2+\sqrt{6450\cdot22/44799}<-3.15\). Cauchy–Schwarz then bounds the product of the combined \(L^2\) norms of the mean-free curvature traces and the test traces from below by \(\pi^2/2-N\sqrt{F_o/44799}\). In the fully invariant case \(\mathcal M(A)=0\) and \(e^2>\pi^4/(4\cdot6450)>.00377\). [Signed residue reconstruction](E51_INTERFACE_REPLAY.md#pole-residue-and-stokes-identity) · [Flux bound \(F_o<22\)](../notes/B11_WIDER_PHYSICAL_FACE.md)
+
+The trial matching the two-center radial family in E55 has invariant inner curvature and flat first and outer tangential curvature, so it is excluded even after any compatible interior change preserving those curvature traces. Nonzero first-tube or outer curvature contributes to the four-cut sum, as can inner curvature with nonzero azimuthal modes. This controls the accuracy of the restored field and leaves the true native filling ratio open. [Two physical inner-rim extensions](../notes/E55_TWO_RIM_EXTENSION.md)
+

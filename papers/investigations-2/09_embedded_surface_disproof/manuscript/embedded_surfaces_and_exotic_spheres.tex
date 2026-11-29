@@ -27,12 +27,23 @@ ball. Alternatively, a properly embedded surface in the coordinate
 puncture of a given homotopy sphere could give the genus discrepancy
 directly. We derive the closed implication, the constraints imposed
 by the two original surgery belts in the minus Miller--Schupp example,
-and the signed relation to a closed filtration invariant. For the signed \(16n68278\), a normalized disk movie must pass through
+and the signed relation to a closed filtration invariant. For the signed \(16n68278\), a normalized two-minimum, one-maximum disk movie must pass through
 a ribbon knot with at least thirteen crossings and two Maslov parities at a
-specified Alexander grade. A family of connected-sum movies fails the
-single-band test for every integer twist except two possible indices. On the native side
-the double of the signed Whitehead probe under connected sum has genus
-one or two in the puncture and genus two in the ordinary ball.
+specified Alexander grade. A band-sum and branched-cover argument excludes every nontrivial
+connected sum with this knot from the one-fusion lower problem.
+A winding-one pattern gives a prime ribbon successor with a specified cap.
+A two-switch band yields individually slice output knots of linking number
+zero whose branched double cover excludes disjoint slice disks.
+For a different band passing around a returning edge of the upper ribbon,
+both signed zero-linking outputs have branched-cover first homology
+\(\Z/232\). Their long components have determinants 379 and 2557.
+Two signed crossing changes bound the ordinary genus by one. The published
+knot Floer complex gives one-variable and full chain torsion orders one.
+For the native doubled Whitehead probe a genus-one witness would force
+a specific rank-two intersection form and an order-three boundary
+image on just one marked summand. Its branched filling would need at least
+three generators in mod-three first homology. This excludes every single
+framed nonseparating compression of the displayed native genus-two surface.
 Both distinguishing surface constructions remain open.
 \end{abstract}
 
@@ -342,7 +353,7 @@ Bleiler and Eudave-Mu\~noz for a single fusion of the split unlink
 \(6_1\). A lower band disjoint from the decomposing sphere leaves
 a nontrivial connected summand in one output component. Reversing
 the elementary connected-sum neck produces \(K\sqcup 6_1\).
-A band interacting with both sides in a different way remains open.
+Proposition~\ref{prop:composite} below also excludes every band interacting with both sides.
 
 \begin{proposition}[Twist indices for a lower fusion]\label{prop:twist}
 In the corrected family, a one-fusion lower half for \(K\#R_n\) requires
@@ -386,6 +397,467 @@ is an integral power of four, giving \(n=-1\). This allows both
 handedness conventions and uses the same parameter as the Seifert
 matrix. Equality in the Jones test supplies no band at either index.
 \end{proof}
+
+\subsection{Why a connected-sum successor cannot close with one band}
+
+\begin{proposition}\label{prop:composite}
+A nontrivial composite knot that is a one-band fusion of the
+two-component unlink has exactly two prime factors. The determinants
+of those factors, in some order, are \(d,e\) with \(1<d\mid e\).
+In particular if \(K\) is a nontrivial prime knot of determinant one,
+no \(K\#R\) with \(R\) nontrivial can close the lower half with one band.
+\end{proposition}
+
+\begin{proof}
+Apply Eudave-Mu\~noz's decomposing-sphere theorem to the fusion band
+\cite[Theorem~2]{EM}. The sphere may move. A decomposing sphere
+disjoint from the band would retain a nontrivial local knot on one
+component of the unlink. Thus there is a decomposing sphere meeting the
+fusion band in a core. In the reverse split, this is a transverse cut
+across the rectangle between its two free sides. Write \(p,q\) for the
+old knot punctures and \(s_-,s_+\) for the two new punctures.
+
+The double cover of the unlink is \(S^1\times S^2\). The four-point
+sphere lifts to a separating torus with complementary tangle covers
+\(X_1,X_2\). Both sides have a common filling slope \(\alpha\).
+Indeed, on the sphere join \(s_-,s_+\) by the seam of the band, and
+join \(p,q\) by an arc in its disk complement. Pushing these arcs
+into either capping ball gives a trivial tangle. Sliding across the
+corresponding half-rectangle restores the knotted arc of that
+summand. Thus \(X_i(\alpha)\) is the double branched cover of the
+\(i\)-th summand, a rational homology sphere.
+
+Both \(X_i\) are irreducible. A nonseparating sphere would survive
+the filling. A separating sphere cuts off a piece away from the
+torus boundary. If this piece is not a ball, capping it gives a
+nontrivial closed summand of \(S^1\times S^2\), hence
+\(S^1\times S^2\) itself by primeness. Its first homology would
+also survive the filling. Since \(\pi_1(S^1\times S^2)=\Z\), the
+torus has a compressing disk on one side by the loop theorem.
+Compressing the torus and using irreducibility on that side shows
+that it is a solid torus \(V\). Denote its meridian by \(\mu\), and
+the other side by \(X\). Its filled partner \(V(\alpha)\) is a lens
+space of order \(d=\Delta(\mu,\alpha)\). Order one would give
+\(S^3\) as the double branched cover of a nontrivial knot, contrary
+to the order-two Smith theorem \cite{Wald}. Hence \(d\) is odd and at least three.
+
+The filling \(X(\mu)=S^1\times S^2\) has first Betti number one,
+and \(X(\alpha)\) has finite first homology. It follows that
+\(H_1(X)=\Z\oplus T_0\) with \(T_0\) finite, and that \(\mu\)
+maps to zero in the free quotient. For a complementary slope
+\(\lambda\) write \(h>0\) for the absolute value of its image there.
+Filling along \(\alpha\) therefore gives order
+\(e=d h |T_0|\). Finally, if \(X(\alpha)\) were reducible, the two
+reducing slopes on the irreducible \(X\) would have distance at most
+two by Wu \cite{Wu}. Their distance is \(d\ge3\).
+Both filled summands are irreducible. A nontrivial knot sum has
+reducible double branched cover, since the splitting sphere lifts
+and each nontrivial knot factor has cover different from \(S^3\).
+Thus these two knots are the prime factors.
+\end{proof}
+
+For the corrected stevedore upper half the determinants are \(1,9\).
+Both numerical exceptions in Proposition~\ref{prop:twist} are now
+excluded. The same proof covers every nontrivial local summand, any
+orientation and every placement of the lower band. The trivial
+local summand leaves the separate question whether \(K\) itself has a
+one-fusion ribbon disk. The square knot, with determinants \(3,3\),
+is a positive control for the divisibility. On the marked
+\(K\#6_1\) diagram an explicit mixed strip with feet on arcs
+13 and 7 already produces components of determinants \(3,3\),
+so its failure is visible before applying the general proposition.
+
+\paragraph{An independent bound on the original knot.}
+Switch rows 1 and 7 of the signed 16-crossing diagram.
+The switches have opposite signs. The switched diagram reduces by
+18 planar Reidemeister moves to the crossingless unknot
+\cite{ESDnew}. Hence \(u(K)\le2\). An immersion from the two
+crossing changes has one double point of each sign. Tubing off
+the pair gives \(g_4(K)\le1\) \cite[Theorem~5.3]{Livingston}.
+Torsion in the one-variable minus complex has positive order since
+\(K\) is nontrivial; the crossing-change maps give
+\(\operatorname{Ord}_v(K)\le u(K)\) \cite{AE}.
+The following computation decides the order and fixes the full signed
+ranks used in the midpoint comparison.
+
+\begin{proposition}
+For the specified orientation and hand of \(K\), both the one-variable
+torsion order and the two-variable chain torsion order are one.
+The Seifert genus is three. In Alexander gradings \(-3,\ldots,3\) the
+nonzero rows of \(\widehat{HFK}(K;\mathbb F_2)\), indexed by
+\(\delta=A-M\), are
+\[
+\begin{array}{c|rrrrrrr}
+ &-3&-2&-1&0&1&2&3\\ \hline
+0&2&7&10&11&10&7&2\\
+-1&2&7&10&10&10&7&2 .
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+The one-based record 68,278 of block zero in Hanselman's nonalternating
+16-crossing census has distinguished arc \([0]\). On each of its two
+diagonals it has respectively \(2,3,2,3,2\) simple figure eights
+centered at heights \(-2,-1,0,1,2\) \cite{HanselmanData}.
+A figure eight contributes one generator at each adjacent height and
+two at its center. The distinguished arc adds the remaining generator
+at \((A,M)=(0,0)\). The reflected row would require a generator at
+\((A,\delta)=(-3,1)\). On the literal signed diagram with marked edge
+19 there is no Kauffman state in that grading among the 1,767 states,
+using the local grading rules of Ozsv\'ath and Szab\'o \cite[Theorem~1.2]{OSalt}.
+The signed state enumeration is recorded in \cite{ESDnew}.
+The top Alexander height detects Seifert genus \cite{OSgenus}.
+
+Over \(R=\mathbb F_2[u,v]\), the straight arc and these simple figure
+eights determine the full complex by Hanselman
+\cite[Corollary~12.6]{HanselmanCurves}. It consists of a free generator
+and 24 graded copies of the four-generator square with differential
+\[
+ d a=u b+v c,\quad d b=v e,\quad d c=u e,\quad d e=0 .
+\]
+Setting \(u=0\) gives
+\(\mathbb F_2[v]\oplus(\mathbb F_2[v]/(v))^{48}\) in homology,
+up to gradings. On each square multiplication by \(u\) has chain
+homotopy \(b\mapsto a,\ e\mapsto c\), zero elsewhere.
+Interchanging \(b,c\) gives the homotopy for \(v\).
+For either variable \(w\), projection onto the free factor multiplied
+by \(w\) and inclusion back into the complex therefore have both
+composites homotopic to multiplication by \(w\). The one-variable
+lower bound proves equality in the two-variable chain definition
+\cite[Section~7]{JMZ}.
+\end{proof}
+
+Consequently the torsion bound requires at least two radial minima for
+a slice disk, for every number of maxima. Two minima satisfy this test.
+Every ribbon successor contains the displayed bigraded vector space
+by the split injection \cite{Zemke}. Moreover the ordinary rational-surgery
+correction terms of this knot agree with unknot surgery for every
+nonzero rational slope in the matched meridian and Seifert-longitude
+labels. Indeed only the isolated free generator contributes to the
+infinite tower in each plus truncation. Its two exponents are
+\(V_s=\max(0,-s)\) and \(H_s=\max(0,s)\). For \(p,q>0\) and
+\(0\le i<p\) both corrections in Ni and Wu's formula vanish
+\cite[Proposition~1.6]{NiWu}. Negative slopes follow by matching the
+labels on the positive surgeries of the reflected knots and reversing
+orientation. Involutive correction terms require additional data.
+
+\paragraph{The opposite double points.}
+Realize the two changes simultaneously and cap the inner unknot by
+the standard disk. In the increasing traversal the preimage visits are
+\(1,4\) at the first crossing and \(10,29\) at the second. The
+same-level Whitney arcs run from 4 to 10 and from 29 to 1. After
+rounding their corners the Whitney circle is an unknot of linking
+number \(+1\) with each of the other two smoothing components.
+Its projection-up parallel therefore represents \(m^2\) in the
+immersed-disk exterior, whose group is generated freely by the
+meridian \(m\) \cite[Lemma~6.2]{COP}. Two negative meridional turns
+of the collar make the pushed circle null-homotopic on those same
+arcs. Filling it in the exterior yields an immersed Whitney disk.
+Its twisting is even by \(\Delta_K(-1)=1\) and
+\cite[Theorem~1.9]{COP}. Local interior twists make it framed while
+allowing self-intersections. An embedded Whitney disk with disjoint
+interior would give the missing cancellation.
+
+On this fixed collar one can also make every signed Wall coefficient
+of the Whitney disk vanish. Put \(R=\Z[t^{\pm1}]\),
+\(\bar t=t^{-1}\), and \(z=(1-t)(1-t^{-1})\).
+The two accessory spheres filled on the cap side form a basis of
+\(\pi_2\) of the immersed-disk exterior. In that basis its form is
+\(zA\), where \(A=\left(\begin{smallmatrix}a&b\\ \bar b&d\end{smallmatrix}\right)\)
+is Hermitian, \(A\equiv\operatorname{diag}(1,-1)\pmod z\), and
+\(\det A=-1\) by the signed Alexander polynomial and augmentation
+\cite[Theorems~1.4, 3.2 and Lemma~6.2]{COP}. For a relative immersion
+\(D\) on the prescribed collar, let \(v\) represent its Whitney sphere.
+Write \(P(D)\) for the equivariant intersection of \(D\) with its
+Whitney pushoff. The four lifted copies in the sphere give
+\(v^*Av=zP(D)\). Tubing into a based sphere of class \(\alpha\)
+changes \(v\) by \(z\alpha\), as is seen by pairing against each
+accessory sphere \cite[Lemma~4.6 and Section~4.8]{COP}.
+
+Both coordinates of \(v\) augment to \(\pm1\), since the sphere uses
+each of the two Clifford tori once. Modulo \(z\), each coordinate is
+therefore represented by a signed monomial \(u_\pm\). Set
+\(w=(u_+-bu_-,au_-)^T\). Then \(w\equiv v\bmod z\), and with
+\(N(x)=x\bar x\) the determinant identity gives
+\[
+ a\,\xi^*A\xi=N(ax+by)-N(y),\qquad \xi=(x,y)^T .
+\]
+At \(w\) both norms on the right are \(N(a)\). Tubing by
+\((w-v)/z\) therefore gives \(P=0\). Its coefficients away from the
+identity are the signed counts of the corresponding double points.
+The identity coefficient is the relative normal Euler number plus twice
+the signed count at the identity. Interior cusps set the Euler number
+to zero while preserving \(P\), so the identity count vanishes too.
+This construction can change the relative homotopy class.
+
+Pair opposite self-intersections of this disk with the same deck label,
+exchanging preimages when necessary. The joining arcs can be chosen
+disjoint in the interior of its disk domain. Each resulting Whitney
+circle lifts closed and bounds an immersed disk in the exterior of
+the original sheets. A boundary twist into the order-one disk frames
+each such secondary disk. It introduces an intersection of order
+four. The secondary disks have order three, their interiors miss
+the base disk, and intersections among them have order six.
+The opposite signs of the two base double points give relative Euler
+number zero for the Seifert framing.
+Thus these disks give a framed order-four Whitney tower on the
+original immersion with its prescribed collar
+\cite[Proposition~2.1.3]{Wallgeometry}\cite[Section~2]{CSTtower}.
+An embedded primary Whitney disk would still be needed for the
+smooth cancellation.
+
+\subsection{A prime ribbon successor with a specified upper cap}
+
+Use an unknotted solid torus with axis \(A\), oriented core \(x\) and
+a separately born unknot \(y\) in a small ball off the core. Fuse
+\(y\) to \(x\) using a strip whose based core, traversed from the
+birth foot, first goes around the axis meridian \(a\) and then the
+birth meridian \(y\). The second turn is made by an ambient rotation
+of a departing arc about its foot. Insert the first turn earlier
+on this arc by a detour along a disk pierced only by the axis.
+Transport the strip framing during the construction. Filling the
+axis allows the disk detour to be retracted and then the foot
+rotation undone, reducing the fusion to the planar fusion.
+The resulting pattern \(P\) therefore satisfies \(P(U)=U\).
+Its winding number is one by the oriented saddle.
+The complete band and both cancellations are specified in \cite{ESDnew}.
+
+To see that this operation changes the knot in the solid torus,
+retain the axis throughout the movie. One exterior 1-handle and
+one exterior 2-handle add \(y\) and the meridian relation to the
+Hopf-link group. The trace group has presentation
+\[
+ \langle a,x,y\mid [a,x],\quad y=(ay)x(ay)^{-1}\rangle .
+\]
+It maps onto the symmetric group on three letters by
+\(a=x=(12),\ y=(23)\). From the outgoing end the exterior has
+only handles of indices two and three, so its group surjects onto
+this nonabelian group. If \(P\) were a core, the outgoing link would
+be Hopf, whose group is abelian. Moreover geometric wrapping one
+would make \(P\) a locally knotted core by cutting along a meridian
+disk. Its knot on filling is the unknot. Thus the local knot would
+be trivial. By parity its geometric wrapping is at least three.
+
+Embed the solid torus as the Seifert-zero-framed neighborhood of
+the original signed \(K\). This gives an actual ribbon concordance
+to \(J=P(K)\), with one birth and one fusion. Reversing it retains
+the independently specified maximum ball. The peripheral torus
+is incompressible on the outside by nontriviality of \(K\), and on
+the inside by positive wrapping. If \(J\) were composite, put a
+twice-punctured decomposing sphere in minimal position with this
+torus. Its annulus is incompressible. Any remaining intersection
+circle must be essential on both surfaces. An innermost one on the
+sphere cuts off a disk meeting \(J\) once on the solid-torus side,
+contradicting wrapping at least three. A sphere entirely inside
+the torus would exhibit a local knot of \(P\), contradicting
+\(P(U)=U\). Hence \(J\) is prime. Its determinant is one by the
+winding-one satellite Alexander formula. Schubert's bridge
+inequality gives \(b(J)\ge3b(K)\ge9\), since a nontrivial two-bridge
+knot has determinant greater than one \cite{SchubertSatellite}.
+A lower band contained in the companion solid torus cannot unlink
+it: the output windings sum to one, and a nonzero-winding satellite
+of this companion has positive Seifert genus. This upper movie
+therefore leads to a lower-band problem in the companion exterior.
+
+\paragraph{A lower strip with two crossings of the companion torus.}
+Choose adjacent feet on a short interval of \(J\) and run the two inside
+paths along opposite sides of an embedded rectangle to the arc-1
+boundary patch. Outside the companion torus follow the two sides of a
+thin strip to a meridian \(O\) at arc 3 and go once around it. This is
+a genuine exterior excursion. With the signed diagram's upper
+whiskers, the arc-3 meridian fails to commute with the peripheral
+meridian in an explicit quotient onto \(A_5\) \cite{ESDnew}.
+Choose the input parallel \(J'\) of the saddle pair of pants on the
+side disjoint from the access strip. Its boundaries are \(J',C_0,C_1\),
+where \(C_0\) follows the short foot interval. Shrinking the strip
+takes \(C_0\) to \(O\) in the complement of \(J'\). A full twist can be
+localized away from \(J'\) and straightened on this one edge when the
+other edge is forgotten. Thus \(C_0\) is unknotted at every twist and
+\(\lvert\operatorname{lk}(C_0,J')\rvert=1\). Each full twist changes
+\(\operatorname{lk}(C_0,C_1)\) by one with a fixed sign.
+
+At the unique zero-linking twist, orienting the pair of pants with
+boundary \(J'-C_0-C_1\) gives its surface slope on \(C_0\) as
+\(\lambda+f\mu\), where
+\[
+ f=\operatorname{lk}(C_0,J')-\operatorname{lk}(C_0,C_1)=\pm1.
+\]
+Filling along this slope caps the pair of pants to an embedded annulus
+from \(C_1\) to \(J'\). The relative isotopy to the literal meridian
+identifies the filled sphere by a meridian-disk twist preserving the
+companion solid torus. The image of \(J'\) still has winding one about
+the nontrivial companion. If the two outputs formed a split unlink,
+a spanning disk in the split ball for \(C_1\) would survive this
+filling. The annulus would then unknot the image of \(J'\), which is
+impossible. This excludes every integer framing on the stated paths.
+For other paths the isotopy of \(C_0\) to \(O\) relative to \(J'\)
+requires its own proof.
+
+\subsection{Separated feet on the prime satellite}
+
+Keep a clean core interval from the foot on arc 1 to the foot on arc
+13. The upper birth ball and core foot lie just beyond that interval.
+Return the arc-13 track along a parallel of the interval and let the
+arc-1 track run directly to the exterior mouth. First keep the
+arc-3 exterior meridian excursion and orient it positively on the
+complementary, long output. The unthreaded short output retracts to
+the negative meridian relative to the pushed input. Now thread the
+arc-13 track once about the near free edge of the upper strip,
+immediately beyond the foot. The short output is still unknotted.
+Its linking with the fixed input changes from \(-1\) to \(-1+s\) for
+threading sign \(s=\pm1\). Thus the former relative meridian
+identification no longer applies. After forgetting the short output,
+a local cup bounds a disk through the twisted two parallel strands.
+It identifies the individual long knot with that of the unthreaded
+control. This uses the near edge and the specified product collar.
+
+For the long knot, first omit the stationary upper birth and fusion.
+One obtains a bare knot \(B\) with four additional crossings, two of
+the stem with arc 9 and two of the meridian with arc 3. A Fox minor
+and an independent region calculation give \(\det B=121\).
+Reinstating the upper operations gives a ribbon concordance from
+\(B\) to the long knot \(C\), so already \(121\mid\det C\)
+\cite[Theorem~1.1]{FP}. Full twists of the lower band straighten on
+either component individually. Hence the zero-linking choice still has
+a nontrivial long component. The opposite placement with a reflected
+access corridor gives bare determinant 123. Reversing a single list
+of crossing visits does not realize that placement.
+
+For the exact determinant, let \(A\) denote the based upper detour along
+the original preferred longitude and let \(k=\operatorname{lk}(A,B)\).
+The birth and fusion add one relative one-handle and one relative
+two-handle to the exterior of \(B\). In the new meridian \(y\), the
+Fox derivative of the relator \(yAyx^{-1}y^{-1}A^{-1}\) abelianizes to
+\[
+ p_k(t)=1+t^k(t-1).
+\]
+Reversing the exterior handles gives the conjugate differential.
+The two pair sequences over \(\Z[t^{\pm1}]\) give
+\(\Delta_C=\Delta_B p_k(t)p_k(t^{-1})\) up to units. The single
+meridional insertion has \(k=1\) in the positive long mouth and
+\(k=-1\) in the separately marked reverse placement, as its spanning
+disk meets the original longitude once. The long determinants are
+therefore \(1089\) and \(1107\), respectively. The latter is
+\(3^3\cdot41\) and fails the square-determinant condition for
+sliceness.
+
+\paragraph{Two crossing changes on the lower band.}
+Replace the single exterior excursion by two local ones on the
+forward parallel of the clean interval. In disjoint charts at rows
+1 and 7 move the parallel of the original over strand below every
+strand in the under tube, keeping the core itself fixed. Place the
+upper foot and the disjoint birth ball in the complementary arc-17
+chart. Before the upper fusion, the long component is the unknot by
+the signed crossing-change certificate. The short component is also
+unknotted: it is a band sum of meridians at arcs 4 and 29, and the
+arc-29 spanning disk and the joining band supply an isotopy to the
+arc-4 meridian after forgetting the other component. The two turns
+contribute oppositely to linking, so the product framing has
+zero linking. The exponent \(k\) for the long knot is zero and
+\(p_0=t\). Its displayed ribbon disk after the upper fusion
+has Alexander-polynomial-one boundary and cyclic exterior group:
+in the bare unknot group the exponent-zero element \(A\) is trivial.
+
+The marked pair before the upper fusion has 52 crossings.
+An integral Fox presentation and an independent Dehn-region
+presentation give
+\[
+              |H_1(\Sigma_2(L_*);\Z)|=112 .
+\]
+The controls with neither, only the first, and only the second turn
+have determinants \(0,246,26\) and linking numbers \(0,1,-1\).
+If a two-component link bounded two disjoint disks in the ordinary
+ball, the double cover branched over their union would have
+\(b_1=1\) and \(b_3=0\): this follows from the mod-two branched
+chain sequence and Euler characteristic. The pair sequence and
+duality would then force positive first Betti number on its boundary.
+Thus the two unknots of \(L_*\) cannot be sliced disjointly.
+The upper birth and fusion, disjoint from the other component,
+give a link concordance, so the actual two outputs likewise have
+no disjoint slice disks. This obstruction concerns the link with
+both components present.
+
+There is an integral comparison for the placed upper concordance.
+Choose its upper longitude loop disjoint from the lower saddle.
+The oriented pair of pants shows that the \emph{total} linking
+of this longitude with the two bare outputs is zero. Sending both
+meridians to \(t\) in the preceding relative exterior chains gives
+the unit \(p_0=t\). The two relative complexes remain contractible
+after imposing \(t^n=1\). Filling the branch neighborhoods, which
+are products along both annuli, proves that the resulting cobordism
+of \(n\)-fold cyclic branched covers is an integral homology
+cobordism at every degree. In particular the order 112 also holds
+for the actual upper pair in this placement.
+
+Allow both feet to vary in the gaps between the 32 traversal visits.
+Keep a single directed interval, two product parallels on one side,
+one moving visit at each of the same two switched crossings, and
+crossing-free foot caps. The product framing gives zero linking for
+every such band. A turn at a row of sign \(s\) changes the linking by
+\(s\) whether its partner lies inside the interval or outside it.
+The two row signs cancel. Every other integer full twist changes the
+linking. The 561 allowable ordered gap/length pairs give 2,924 marked
+tuples after sides and moving strands are specified. Independent Fox
+and checkerboard calculations give order 112 in 1,430 cases and order
+432 in 1,494. Every pair therefore fails the disjoint-disk test.
+Of these markings 1,272 leave room for the fixed arc-17 upper foot.
+For the other bare trials the upper interpretation places the birth
+and fusion on a surviving complementary subarc and carries that cap.
+These counts enumerate marked product returns and may count isotopic
+links more than once \cite{ESDnew}.
+
+\paragraph{The remote returning edge.}
+Restore the long-positive arc-3 mouth and the upper core foot just
+beyond lower arc 13. Run the new stem backwards on the inside of the
+clean interval, beyond the returning free upper edge. Its transverse
+bridge passes below the core and both free edges at arc 13. At arc 3
+its small signed meridian meets only the returning edge and its held
+push, just past the original meridian disk. The rim crosses the upper
+rectangle once. Closing the detour by its old attaching interval
+links the boundary of that rectangle by \(\pm1\). The original
+disjoint-band comparison therefore cannot be used with these marks.
+
+Write \(\sigma\) for the signed change in the short component's
+linking with the held input. In the transported reference framing
+this linking is \(-1+\sigma\), and the mutual linking after \(n\)
+positive exterior full twists is \(-1+\sigma+n\). The short knot
+is unknotted by sliding across the finger disk after forgetting the
+other curves. At the unique zero-linking twist \(n=1-\sigma\) the
+full computations give
+\[
+\begin{array}{c|r|r|r|r}
+\sigma & n & \det C_1 & |H_1(\Sigma_2(C_0\cup C_1);\Z)|&
+              |H_1(\Sigma_2(C_0\cup J');\Z)|\\ \hline
+-1&2&379&232&2124\\
++1&0&2557&232&2088
+\end{array}
+\]
+Here \(J'\) is kept on the prescribed side of the arc-1 mouth.
+Use the spatial graph on the two feet with edges the clean arc,
+the complementary arc of the upper knot and the lower-band track.
+For the full output pair duplicate the lower track, reverse the
+near edge and insert the exterior framing correction. For the
+short component with \(J'\) duplicate the clean arc with its
+prescribed relative framing. The signed projections, Fox minors
+and reduced Goeritz computations are given in \cite{ESDnew}.
+The full output groups are cyclic since each cover is a filling
+of a knot exterior in the integral homology sphere \(\Sigma_2(J)\).
+Their finiteness excludes a splitting sphere. Each long determinant
+is nonsquare, so Fox and Milnor also exclude an individual slice disk
+\cite[Theorem~2]{FoxMilnor}.
+
+The same stem gives an infinite exclusion. Forget the short output
+and repeat a pure full twist in the two-string ball of either tip
+placement. Its two-fold branched filling slopes are affine in the
+twist integer \(k\). Equivalently the Fox action of a half twist
+is \(I+N\) with \(N^2=0\) and rank one. The long determinant is
+\(\lvert1089+ck\rvert\), calibrated separately at \(k=0,1\).
+The first placement allows \(\lvert c\rvert=710,1468\), the second
+\(\lvert c\rvert=1468,3646\). None divides \(1088\) or \(1090\).
+Every such long knot is nontrivial, including at the exterior framing
+that restores zero mutual linking. Square determinants occur elsewhere
+in the families, so the nonsliceness conclusion at the two first
+turns has a narrower scope.
 
 \section{A genus saving in a specified surgery sphere}
 
@@ -551,23 +1023,198 @@ It would give a genus-one surface missing the second belt, in
 contradiction with Proposition~\ref{prop:belt}. For a curve in a
 single genus-one summand, a compressing disk disjoint also from
 the disk that reverses the boundary sum would give an embedded disk
-for \(D\). These support conditions isolate the unverified geometric
-step in the candidate.
+for \(D\). The covering argument below removes the support restriction
+for this particular genus-two source.
+
+\paragraph{The covering form of a hypothetical genus-one surface.}
+Suppose \(F\) realizes genus one for \(L\) in any smooth integral
+homology ball with the prescribed boundary. Put \(V=\Sigma_2(W,F)\).
+In the two marked surgery meridians the boundary linking form is
+\(-\tfrac29\operatorname{diag}(1,1)\) on \(G=(\Z/9)^2\).
+Then the free intersection form and boundary image satisfy
+\[
+ Q_V\cong\begin{pmatrix}0&3\\3&-2\end{pmatrix},\qquad
+ \operatorname{im}\bigl(G\to H_1(V;\Z)\bigr)\cong\Z/3.
+\]
+Exactly one marked factor contributes to the image. In particular
+a diffeomorphism exchanging the two factors, even up to units,
+cannot extend as a symmetry of this branched pair.
+
+Here are the ingredients. The mod-two transfer and the signature
+of the branched cover give rank two and signature zero. The
+meridian character divided by two on the exterior cover shows
+that its spin obstruction remains zero after branching.
+Set \(C=\partial\operatorname{Tor}H_2(V,\partial V;\Z)\).
+The exact sequence and duality give
+\(C\subset C^\perp=\ker(G\to H_1(V))\) and discriminant
+\((C^\perp/C,\ell)\cong(\operatorname{coker}Q_V,-Q_V^{-1})\)
+\cite[Lemma~3.1]{Lee}. Isotropy modulo three forces \(C\subset3G\).
+If \(C=0\), the Smith form forces \(Q_V\) to be nine times an even
+unimodular indefinite binary form. This is the hyperbolic plane
+scaled by nine, whose discriminant has an isotropic element of order
+nine. The marked boundary has no such element.
+
+For any character in \(C\) the genus-one bound on the absolute
+Casson--Gordon signature is four. Gilmer's exterior argument uses
+the integral meridian, the homology of the surface exterior and a
+primitive kernel curve on the punctured torus. These hold in the
+marked integral homology ball. The required subquotient and the
+extension argument are detailed in \cite{ESDnew,Gilmer,Lee}.
+The slice stevedore pattern contributes zero on its order-three
+characters. In the satellite formula the two lifts of the infection
+axis give opposite generators and both trefoil signatures at the
+primitive cube roots have the same sign and absolute value two
+\cite{Litherland}. For \(D\#D\), a character supported on both
+coordinates therefore has absolute value eight and cannot extend.
+Either coordinate axis in \(3G\) meets the bound exactly. Thus
+\(C\) is one axis of order three. Its discriminant quotient is
+cyclic of order nine with generator value \(-2/9\).
+A primitive isotropic vector for the indefinite even binary form of
+determinant \(-9\) gives a matrix with entries \(0,3,3,2a\).
+The discriminant fixes \(a=-1\bmod 3\), giving the stated form.
+The boundary image follows from \(C^\perp=\ker(G\to H_1(V))\).
+An exchange of the factors would move the intrinsic subgroup \(C\).
+
+There is also a surface-level test on the original two-belt
+representative. In its chosen product collar a mixed curve with
+primitive slopes \((x_i,y_i)\) on the two Whitehead plumbings has
+self-linking \(q=\sum_i(y_i-x_i)(x_i+2y_i)\).
+Let \(A\) be its annular trace to the boundary. For an embedded
+framed compression disk \(\Delta\), straighten its rim using the
+zero meridian winding and cap it by \(A\). Intersect this capped
+chain with its width-parallel copy. The two disk parts and the two
+annuli are separately disjoint, and the two cross terms agree,
+giving \(q=2\Delta\mathbin{\cdot}A\) \cite{ESDnew}.
+In particular the paired companion cores of self-linking four
+require at least two positive trace intersections. This constraint
+allows a disk to enter the deep part of the puncture.
+
+\paragraph{Finite characters on the surviving axis.}
+Let \(V\) be the hypothetical genus-one branched filling in the
+original marking. For either surviving boundary character \(\chi\)
+and any extension \(\psi\) of order \(3^e\), put
+\(a=\dim H_1(V;\mathbb C_\psi)\). In the marked orientation the
+finite intersection form has indices \((a,a+3)\) and \(a\ge1\).
+In particular
+\[
+ \dim_{\mathbb F_3}H_1(V;\mathbb F_3)\ge2,\qquad
+ \operatorname{Tor}_3 H_2(V;\mathbb Z)\ne0 .
+\]
+
+Indeed, for the outward \(+9/2\) surgery the finite defect, defined
+as twisted signature minus ordinary signature, is \(-3\). The
+lens term contributes \(+1\) and the two right-handed trefoil terms
+contribute \(-4\) \cite[Proposition~4.30]{Toffoli}. The other
+boundary factor carries the trivial character. The boundary with
+these coefficients is acyclic. The trace of zero surgery on the
+lifted branch knot carries a negative one-dimensional form: in the
+uninfected stevedore comparison the finite defect is \(+1\) and
+the zero-surgery end bounds an acyclic meridian-cover ribbon-disk
+exterior. The ribbon-group calculation uses the corrected disk
+\cite{FTcorr}. The marked winding-zero infections induce
+degree-one maps preserving the twisted forms, since the inserted
+trefoil exteriors are acyclic at the nontrivial cube roots and
+ordinary homology solid tori on the other factor
+\cite{ESDnew,Litherland}. The covering involution acts by minus
+one on the finite odd first homology of \(V\), so \(\psi\) is trivial
+on the fixed branch surface. Cap that surface by the core of the
+zero-framed handle. Its twisted self-pairing vanishes and its
+projection to the trace is nonzero. Its projection to \(V\) must
+therefore have positive square. Twisted duality and \(\chi(V)=3\)
+give rank \(3+2a\), yielding the indices above. Finally specialize
+the cellular matrices at \(1-\zeta_{3^e}\). Their ranks can only
+decrease, and degree-zero homology gains one dimension. Thus
+\(a+1\le\dim H_1(V;\mathbb F_3)\). The order ratio from the
+pair exact sequence gives the asserted torsion in degree two.
+In particular a branched filling with cyclic 3-primary first
+homology cannot support the proposed witness. A cyclic cover of the
+filling has positive first Betti number, so its fundamental group
+has a subgroup of finite index mapping onto \(\Z\).
+If a local two-knot adds a closed rational homology four-sphere summand to
+the filling, extend the character trivially on that summand. The
+twisted Mayer--Vietoris sequence leaves the required first homology
+on the piece carrying the marked boundary. Either marked axis
+remains possible in the larger class.
+
+\paragraph{Using all extending characters.}
+In fact \(r=\dim_{\mathbb F_3}H_1(V;\mathbb F_3)\ge3\).
+Let \(A\) be the 3-primary abelianization, \(D\subset A\) the
+order-three boundary image, and \(B=A/D\). Over the local ring
+\(\Z_{(3)}[A]\) contract a maximal tree and cancel unit pivots from
+the second to the first cellular chains. There is one vertex and
+\(r\) remaining one-cells. At every character detecting \(D\)
+the first differential has rank one. If \(r=2\), the nonzero
+twisted first homology proved above forces the second differential
+to vanish at every such character. Thus every entry has coefficients
+constant on \(D\)-cosets, by Fourier inversion. Write the matrix
+as the norm transfer of a matrix \(M\) over \(\Z_{(3)}[B]\).
+The injectivity of the transfer on coset coefficients and the chain
+identity imply that the columns of \(M\) are cycles in the \(B\)-cover.
+
+Let \(L_A,L_B\) be the kernels of the corresponding quotient maps
+from the base one-cycles \(\Z_{(3)}^r\). The augmentation of the
+second matrix has image \(L_A\), whereas the columns of \(M\)
+augment into \(L_B\). Norm transfer multiplies their augmentations
+by three. Hence \(L_A\subseteq3L_B\). This contradicts
+\([L_B:L_A]=3\) and \([L_B:3L_B]=9\).
+The argument also works on the boundary-bearing piece of an interior
+connected sum with closed rational homology four-spheres, by extending
+each detecting character trivially across the other summands.
+
+\paragraph{The marked genus-two source.}
+The portion of the exhibited surface passing through both native caps
+is a disk on the boundary of the explicitly tethered three-ball.
+Truncating this ball at the reflected puncture leaves as its other face
+the disk \(u_4=0,\ u_3\ge3/8\). The latitude annulus and that face
+can be pushed to the planar cap for the collar surface. This isotopy
+computes the topology of the covering pair and can pass through both
+belts. It identifies the branch surface with a pushed-in genus-two
+Seifert surface in a collar ball. Its local cover has one 0-handle
+and four 2-handles \cite[Section~2]{AKsurfaces}. The two copies of
+the rest of the simply connected puncture attach along balls.
+Consequently the starting cover has trivial first homology.
+
+A smooth framed nonseparating compression lifts to a five-dimensional
+cobordism with one index-three handle. At its branch critical point
+write the height as \(q_2(x)+\operatorname{Re}z\) with \(q_2\) an
+index-two quadratic form in three variables. In the covering
+coordinate \(z=w^2\) the extra quadratic form has one negative
+direction. The reversed cobordism kills at most one generator by its
+single index-two handle. Thus a compressed genus-one cover from this
+source would have cyclic first homology, contradicting the preceding
+bound on either marked axis. In particular the mixed slopes \((1,1)\)
+and \((2,1)\) cannot have an embedded framed compressor anywhere in
+the puncture. Their signed annulus requirement is \(-2\).
+
+For a path of internal additions of orientable tubes and nonseparating
+compressions, each compression can raise the mod-three first Betti
+number by at most one, and adding a tube cannot raise it. Any such
+path to a putative genus-one witness needs at least three compressions
+and two tube additions. A common stabilization therefore has genus
+at least four. A genus-one surface constructed independently in this
+puncture remains possible.
 
 \section{Outstanding constructions}
 
 For \(16n68278\) the next mathematical object is an embedded
 movie whose outgoing oriented diagram can be identified with the
-input of Criterion~\ref{crit:dg}. The corrected \(K\#6_1\) construction fixes the entire upper half.
-The immediate lower problem asks for a framed split band meeting the
-decomposing sphere and producing a two-component unlink. A nonsliceness theorem for this particular knot would
+input of Criterion~\ref{crit:dg}. The prime pattern successor fixes the upper half. The separated-interval
+tests exclude the chosen single-meridian strips and the product returns
+that implement the two crossing changes. Repeated turns at the same
+remote free edge also leave a nontrivial long component. A lower
+strip using a second independently routed meridian still needs a
+joint link test with the same upper cap. The signed
+two-change surface gives a separate approach through cancellation of
+its opposite double points. A nonsliceness theorem for this particular knot would
 retire that implication and leave Proposition~\ref{prop:puncture}
 available on other inputs.
 
 For a chosen homotopy sphere, one can specify a signed knot,
 ordinary lower bound and target genus before building its exterior
-surface. A viable native construction must improve on the collar
-upper bound and accommodate both belts whenever
+surface. For the positive double sum, a genus-two source for a
+single successful compression would need mod-three first Betti
+number at least two in its branched cover. A viable native
+construction must improve on the collar upper bound and accommodate both belts whenever
 Proposition~\ref{prop:belt} applies. A clasp resolution that adds
 a handle uses up one unit of the proposed genus saving. An
 independent reading of a putative witness must recover the ambient
@@ -596,7 +1243,10 @@ the geometry and invariants investigations \cite{WEX,INV}.
 The conditional constructions above retain the evidence levels of
 their cited inputs. The 29 November additions use checkout \texttt{fe5ddadc2805},
 the signed computational receipts and the branch's non-author readings.
-They give obstructions to specified constructions and leave sliceness open.
+The returning-edge, fixed-collar and native compression calculations
+use checkout \texttt{7d7a0b949290} with the marked working-tree inputs
+identified in the register. They give obstructions to specified
+constructions and leave sliceness open.
 
 \begin{thebibliography}{99}
 \bibitem{FGMW} M.~Freedman, R.~Gompf, S.~Morrison and K.~Walker,
@@ -645,6 +1295,40 @@ series~2, investigation~09, E07 state sums and E04a skein replay (29 November 20
 \href{https://arxiv.org/abs/math/0212011}{arXiv:math/0212011v2}, Theorem~2.
 \bibitem{Kauffman} L.~H.~Kauffman,
 \href{https://doi.org/10.1016/0040-9383(87)90009-7}{Topology 26 (1987), 395--407}.
+\bibitem{EM} M.~Eudave-Mu\~noz,
+\href{https://doi.org/10.1090/S0002-9947-1992-1112545-X}{Trans. Amer. Math. Soc.\ 330 (1992), 463--501}.
+See also K.~Miyazaki, \href{https://arxiv.org/abs/1903.11266}{arXiv:1903.11266}, Theorem~2 and core conventions.
+\bibitem{Wald} F.~Waldhausen,
+\href{https://doi.org/10.1016/0040-9383(69)90033-0}{Topology 8 (1969), 81--91}.
+\bibitem{Wu} Y.-Q.~Wu,
+\href{https://homepage.math.uiowa.edu/~wu/papers/p08.pdf}{Topology Appl.\ 43 (1992), 213--218}.
+\bibitem{ESDnew} E.~B.~Baker III, research notes prepared for the author,
+series 2, investigation 09 (2026), E11--E12, E17--E66, with the scopes and separate readings in the sole register.
+The signed planar data, band constructions, branched-cover calculations and replays accompany this draft.
+\bibitem{Livingston} C.~Livingston,
+\href{https://msp.org/agt/2002/2-2/agt-v2-n2-p14-p.pdf}{Algebr. Geom. Topol.\ 2 (2002), 1051--1060}, Theorem~5.3.
+\bibitem{AE} A.~Alishahi and E.~Eftekhary,
+\href{https://arxiv.org/abs/1810.05125}{arXiv:1810.05125}, Corollary~1.2.
+\bibitem{HanselmanData} J.~Hanselman,
+\href{https://web.math.princeton.edu/~jh66/software.html}{immersed-curve census and format},
+nonalternating 16-crossing block 0, entry 68,278.
+\bibitem{HanselmanCurves} J.~Hanselman,
+\href{https://arxiv.org/abs/2305.16271}{arXiv:2305.16271}, Section~12.2.
+\bibitem{NiWu} Y.~Ni and Z.~Wu,
+\href{https://arxiv.org/abs/1009.4720}{arXiv:1009.4720v2}, Proposition~1.6.
+\bibitem{COP} J.~C.~Cha, K.~E.~Orr and M.~Powell,
+\href{https://doi.org/10.1007/s00209-019-02293-x}{Math. Z.\ 294 (2020), 519--553}.
+\bibitem{Wallgeometry} R.~Schneiderman,
+\href{https://arxiv.org/abs/math/0202024}{Algebr. Geom. Topol.\ 3 (2003), 921--968}.
+\bibitem{CSTtower} J.~Conant, R.~Schneiderman and P.~Teichner,
+\href{https://arxiv.org/abs/1202.3463}{arXiv:1202.3463v2}.
+\bibitem{SchubertSatellite} H.~Schubert,
+\href{https://geodesic.mathdoc.fr/item/MZ_1954__61_169462/}{Math. Z.\ 61 (1954), 245--288}.
+See also J.~Schultens, \href{https://doi.org/10.1017/S0305004103006832}{Math. Proc. Cambridge Philos. Soc.\ 135 (2003), 539--544}.
+\bibitem{FP} S.~Friedl and M.~Powell,
+\href{https://arxiv.org/abs/1907.09031}{arXiv:1907.09031}, Theorem~1.1.
+\bibitem{FoxMilnor} R.~H.~Fox and J.~W.~Milnor,
+\href{https://doi.org/10.18910/7307}{Osaka J. Math.\ 3 (1966), 257--267}, Theorem~2.
 \bibitem{INV} E.~B.~Baker III, working manuscript prepared for the author,
 \href{run:../06_invariants_and_candidates/smooth_sphere_invariant_comparisons.pdf}
 {\textit{Smooth-sphere invariant comparisons}}, series~2, investigation~06
@@ -660,5 +1344,15 @@ Proposition~1.14, Theorem~4.11 and Corollary~4.15.
 \href{https://arxiv.org/abs/math/0110170}{Adv. Math.\ 173 (2003), 179--261}.
 \bibitem{OwensStrle} B.~Owens and S.~Strle,
 \href{https://www.maths.ed.ac.uk/~v1ranick/papers/owens.pdf}{Adv. Math.\ 200 (2006), 196--216}.
+\bibitem{Lee} S.-J.~Lee,
+\href{https://borowiecki.dev/pdf/2610.40183}{arXiv:2610.40183v2}, Lemma~3.1 and Proposition~3.8.
+\bibitem{Gilmer} P.~Gilmer,
+\href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gilmer.pdf}{Invent. Math.\ 66 (1982), 191--197}, Theorem~1 and Lemma~2.
+\bibitem{Litherland} R.~A.~Litherland,
+\href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/litherland2.pdf}{Contemp. Math.\ 35 (1984), 327--362}, Theorem~2 and Appendix~B.
+\bibitem{Toffoli} E.~Toffoli,
+\href{https://doi.org/10.1017/S0013091522000153}{Proc. Edinb. Math. Soc.\ 65 (2022), 404--440}.
+\bibitem{AKsurfaces} S.~Akbulut and R.~Kirby,
+\href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/akbukirb.pdf}{Math. Ann.\ 252 (1980), 111--131}, Section~2.
 \end{thebibliography}
 \end{document}

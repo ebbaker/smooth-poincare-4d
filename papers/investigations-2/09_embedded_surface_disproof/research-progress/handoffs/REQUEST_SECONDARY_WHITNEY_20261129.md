@@ -1,0 +1,7 @@
+# Secondary Whitney disks on the fixed marked collar
+
+29 November 2026, America/New_York. For Edward B. Baker III, with OpenAI Codex. The selected lead retains B22. Source checkout 7d7a0b949290 with [E54](../../notes/E54_WHITNEY_SELF_INTERSECTIONS.md), SHA-256 f4e3e3305f2c3d97, and [E58](../../reviews/E58_WHITNEY_REPLAY.md), 365193d8121c23a5. [Register](../REGISTER.md).
+
+E65, lead-only notes/E65_SECONDARY_WHITNEY_DISKS.md. On a self-transverse Wall-zero framed Whitney disk on the adjusted E39 collar, pair all its double points of opposite sign at identical labels in the cyclic exterior. Choose disjoint arcs in its domain, check the corner normal framing, and make immersed secondary disks in the exterior relative to those arcs. Track the orders of every remaining intersection after boundary twists into the order-one disk. Decide whether this is a framed Whitney tower of order four on the original base immersion, without a smooth Whitney cancellation.
+
+E66, independent GPT-6.2 Sol/ultra reader, reviews/E66_SECONDARY_TOWER_REPLAY.md. Reconstruct from E39, E54/E58 and the standard primary order conventions. Challenge existence of disjoint pairing circles with the fixed outer rim, invertible labels, the framing operation and the possible low-order interactions with the base. Record exactly which surfaces can still intersect. No global raising theorem for unmarked representatives. No commits.

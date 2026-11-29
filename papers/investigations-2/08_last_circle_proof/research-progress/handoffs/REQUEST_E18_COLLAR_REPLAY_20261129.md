@@ -1,0 +1,3 @@
+# Frozen E18 · independent assessment of the boundary deformation
+
+29 November 2026, Codex lead for Edward B. Baker III. Base fe5ddadc2805 with E09 and B11. In a genuine embedded outward collar of the disk ball on the original puncture, consider the fixed three-sphere primitives α+tβ, dα=ι_Xv, β(X)=1, dβ=ι_Yv. Verify the stable all-invariant-measure threshold and the nonstable quadratic bound on the entire changing set of characteristic measures using the inner finite-time primitive and actual width. Test signs/width and give a simple genuine moving-kernel example or limiting counterexample to relying on volume alone. Only reviews/E18_COLLAR_REPLAY_20261129.md. Bounded Sol 6.2/ultra, non-author of B11 and E15.

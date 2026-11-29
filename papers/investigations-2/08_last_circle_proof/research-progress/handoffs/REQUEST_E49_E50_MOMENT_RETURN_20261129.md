@@ -1,0 +1,6 @@
+# E49 and E50 · symmetry and a gauge-independent returning orbit
+
+29 November 2026. For Edward B. Baker III. Bounded Sol 6.2/ultra. Use the [E48 actual collar, width, angle lift and both end germs](../../reviews/E48_PHASE_REPLAY_20261129.md), its unchanged finite symplectic continuation, and [round 27](../REGISTER.md). Keep this separate from the marked Gerig input and native chamber.
+
+- E49 derive the moment-return obstruction for every admissible smooth height \(h(x,\theta+\varphi)\), allowing any exact gauge and non-Morse extrema. Check the full characteristic at the critical orbit, orientation and an explicit negative action bound from the strict phase pair. Optionally characterize the rational weights for which the same argument works using this one pair. Write only reviews/E49_MOMENT_RETURN_20261129.md.
+- E50 independently replay the obstruction in intrinsic symplectic coordinates from contraction with the circle generator. Inspect end signs, isotropy, width and possible degeneracy. Test a genuine two-angle alternative \(h=l(x)+1/16+\rho(x)(\cos\theta+\cos\varphi)/40\) on the same E48 strip. Determine whether it too keeps an unwanted periodic orbit or admit a precise unresolved alternative. A bound for all graphs with both angular modes requires separate proof. Write only reviews/E50_MOMENT_REPLAY_20261129.md.

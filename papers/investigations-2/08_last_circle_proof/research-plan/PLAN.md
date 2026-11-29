@@ -52,3 +52,27 @@ The [first milestone](../research-progress/REGISTER.md#adjudication-at-the-first
 | LCP-B10 · next | Design a ball in the simply connected core whose smooth parametrization is carried through an ambient isotopy. Identify a geometric modification large enough at both obstructing equatorial orbits. Use the explicit shifted Gerig ball in the closing as the first asymmetric control. Keep the genuine geometry of the interpolating annulus separate from either exact region. |
 | LCP-E13 · reserved | After B10 specifies one raw form, ball and parameters, derive the characteristic field and a certified negative invariant measure or uniform positive finite-time average. Charge chart, trajectory, quadrature and covering errors. A numerically positive sample is insufficient. |
 | LCP-E14 · reserved | Independently reconstruct the resulting certificate or scoped failure. If a closed orbit survives, identify the geometric change that could remove it. If the action remains ambiguous, test a positive endpoint with the forced full-rank mixed block and the exact seam, or use the whole-tube exterior pairing on an actual current. |
+
+## Horizon after the controlled death and critical-rim tests
+
+Rounds 7–16 finished B10–B20. Read the [adjudicated register](../research-progress/REGISTER.md#second-research-milestone--adjudication) and [B21 handoff](../continuation-notes/CRITICAL_RIM_AND_CONTROLLED_DEATH_20261129.md). For recognition a marginally nonnegative boundary with a controlled zero-action set now suffices. For a controlled path from the given interior, a full closed birth core in an extending ball chart suffices in any neighborhood. A framed smooth disk supplies neither condition.
+
+| Task | Frozen condition or decision |
+| --- | --- |
+| LCP-B21 · next universal decision | Start on the actual critical rim. Select a nonsymmetric boundary move and check whether it keeps or recovers a marginal return with an outward variation. Compare one signed return potential and its global excursions, retaining the same ball parametrization and one global primitive. A negative invariant measure on the moved sphere asks for a changed geometry. |
+| LCP-E30, E31 · reserved | Freeze one local return map, action cocycle, domain, time and error budget. E30 checks a chosen correction and its overlap, E31 independently reconstructs its implication. Additional final invariant measures and global excursions require a distinct frozen test and an actual exterior bound. |
+| Alternative · original-interior deformation | Match a disk-sized patch carrying the full birth core, or propose an actual closed path with a uniform shell margin. Retain the sign and framing of the original circle through the proposed zero trace. [E24](../reviews/E24_SHELL_TRANSFER_REPLAY_20261129.md) and [E26](../reviews/E26_THIN_DEATH_REPLAY_20261129.md) specify different sufficient checks. |
+| Alternative · current or one pole direction | Produce a strict same-current exterior bound, or use a complete signed pole cover with the original coefficient. Named comparisons retain their original markings and remain with NSV. Compare what the universal existence premise gains before promoting either alternative. |
+
+The production of a suitable enclosing boundary on arbitrary type is open. Continue independently of named searches. Record competing predictions, changes of geometric assumptions and a non-author assessment at each promotion.
+
+## After the translated marginal return
+
+B21–B30 determined the least invariant mean on the actual translated critical spheres, the price of repairing negative trace, and an ordered-phase test for variable-height toric graphs. See the [adjudication](../research-progress/REGISTER.md#third-research-milestone--adjudication) for the inputs, independent returns and strict margins. On arbitrary smooth type the leading need is an explicit qualifying enclosing ball on its original positive exterior.
+
+| Next decision | Discriminating test |
+| --- | --- |
+| B31, graph and global primitive | On the exact E48 strip a reversed pair forbids every allowed toric graph. Move an actual angular mode and compute the physical characteristic, its signed cocycle, and a bound covering all invariant measures or a gauge-independent obstruction. Preserve both end germs and finite width. Reserve E49/E50 until these data are fixed. |
+| B32, arbitrary input | Derive a finite sufficient collar construction via signed height transport, or transfer an explicit graph to a specified smooth enclosing ball with its full pullback error. Compare with the measured comass/width test, a full birth-core identification, and E03 on one selected current. Use [B31's starting data and alternatives](../continuation-notes/TRANSLATED_RIM_AND_SHARP_REPAIR_20261129.md). |
+
+B31–B33 followed those dependencies to a stronger conclusion. Two separated action tori rule out every graph in the adverse strip. Widening the strip through the exact threshold produces a positive graph. B34 now changes the angular availability of width and tests a deformed Lagrangian torus against an actual positive construction on the new geometry. In parallel seek either sufficient measured trace data or a realizable closed birth core on an arbitrary marked enclosing ball. E56/E57 are reserved until shape, action-section hypotheses, displacement and errors are fixed. [All-graphs result and next trial](../continuation-notes/TRANSLATED_RIM_AND_SHARP_REPAIR_20261129.md).

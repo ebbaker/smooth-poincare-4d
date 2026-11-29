@@ -10,4 +10,6 @@ Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict nat
 
 The lead owns the end-to-end disproof and can change avenues after activation under the [series working rules](../README.md#working-rules).
 
-The activated work gives a [13-crossing lower bound for any ribbon successor](notes/B06_MIDPOINT_BOUND.md), [two remaining twist indices for a one-band lower half](notes/B10_TWIST_SPECIALIZATION.md) and a [native genus interval](notes/E02_NATIVE_DOUBLE_SUM.md). The [current closing](continuation-notes/CLOSING_MIDPOINT_20261129.md) gives the next signed tests.
+Every nontrivial connected sum with the signed knot is excluded as a one-fusion midpoint. The new upper movie has a [prime satellite midpoint](reviews/E26_AXIS_PATTERN_REPLAY.md). The independent [native genus test](reviews/E23_NATIVE_FORM_REPLAY.md) prescribes the signed rank-two covering form. [Prime-satellite closing](continuation-notes/CLOSING_PRIME_SATELLITE_20261129.md) · [Composite obstruction](reviews/E20_ONE_CROSSING_REPLAY.md)
+
+The [current closing](continuation-notes/CLOSING_REMOTE_STEM_20261129.md) records the two nonsplit links on the remote returning edge, the rank-three native obstruction to every single compression of the displayed source, and the framed order-four tower on the original opposite-switch immersion. The [two-switch closing](continuation-notes/CLOSING_TWO_SWITCH_LINK_20261129.md) retains the exact signed Floer calculation and product-return coverage.

@@ -231,3 +231,19 @@ The [cut geometry and chirality passage record](../papers/investigations-1/08_cu
 | `FineYao2018Hypersymplectic` | Fine–Yao, arXiv:1704.07620v2. The compact domain and bounded-scalar-curvature extension statement in the abstract and the publication metadata were checked on 29 November. The [fixed-end noncompact question](../papers/master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md) remains a research proposal. [Primary record](https://arxiv.org/abs/1704.07620v2) |
 
 The [last-circle source ledger](../papers/investigations-2/08_last_circle_proof/references/README.md#contact-boundaries-and-framed-disks) records the primary passages on framed isotopy, characteristic action, monopole Floer cobordism maps and tight contact spheres used in the 29 November LCP results.
+
+## Embedded-surface disproof investigation
+
+29 November 2026. The [signed-source passage record](../papers/investigations-2/09_embedded_surface_disproof/references/README.md#source-passages-for-the-resumed-mixed-band-round) gives the hypotheses and inspection level for the split-link sphere theorem, reducible filling slopes, signed crossing changes, satellite pattern and genus-one branched cover. The bibliography records the exact papers; the branch record distinguishes the original abstract and coordinate transcription from the full primary proofs actually read.
+
+The [LCP second-milestone source ledger](../papers/investigations-2/08_last_circle_proof/references/README.md#birth-cores-and-stable-collars) records the Taubes matching formulas, Gerig's marking and the Cieliebak–Volkov stable collar and annulus obstruction.
+
+The [separated-route source record](../papers/investigations-2/09_embedded_surface_disproof/references/README.md#separated-routes-exact-torsion-and-finite-characters) identifies the actual Hanselman entry for 16n68278, the full-complex lifting theorem, and the signed finite-character and immersed-disk inputs.
+
+The [translated-boundary reading record](../papers/investigations-2/08_last_circle_proof/references/README.md#translated-boundaries-and-collar-realization) gives the actual Gerig–Taubes matching, the sign of Moser transport the Altschuler–Wu confoliation hypotheses, and Hofer’s compactly supported cotangent intersection theorem used for the enclosing-ball argument.
+
+The [NSV reading record](../papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/references/README.md#finite-quotients-of-the-simultaneous-lift) identifies Kelley's single-factor finite-quotient theorem, Moldavanskii's original finite-residual result and the precise Freiheitssatz used for the infinite middle quotient. The two-source fiber product and its finite-list consequence are derived at the marked presentation in NSV.
+
+For the fixed-basis width criterion, [the original Collins passage and the consuming assumptions](../papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/reviews/E69_MAGNUS_WIDTH_REPLAY.md) distinguish an ordinary intersection of adjacent Magnus subgroups from the exceptional extra cyclic factor.
+
+The [ESD remote-stem reading record](../papers/investigations-2/09_embedded_surface_disproof/references/README.md#remote-bands-branched-compression-and-secondary-whitney-disks) identifies the slice determinant condition, checkerboard presentation, branch-handle index and fixed-collar Whitney order conventions used in the 29 November comparison.

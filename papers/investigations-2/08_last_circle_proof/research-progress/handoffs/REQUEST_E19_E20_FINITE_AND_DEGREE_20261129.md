@@ -1,0 +1,6 @@
+# E19/E20 · independent checks at the finite matching parameter and at arbitrary amplitude
+
+29 November 2026 for Edward B. Baker III. Base fe5ddadc2805 plus the LCP B10/E12 papers, finite GPT-6.2 Sol/ultra.
+
+* E19. Derive from scratch the topological positive-sector mixed degree on each W-fiber when a smooth positive form equals the full original Gerig form near the spherical seam. Use λ>√2, allow mixed nontransverse zeros, show d_+=1,d_-=0. Consequence at Z=0: some mixed-zero point must have positive pure W coefficient despite negative original density there, hence every compactly supported correction with unchanged W-plane pullback on that disk fails, including all amplitudes and cutoff choices of radial primitives of constant mixed two-forms. See whether this also removes all mixed-slope requirements from the bounded-size obstruction. Output reviews/E19_DEGREE_REPLAY_20261129.md only.
+* E20. Independently check E13's fully specified constants for λ≥100 on the original shifted matching, exact angular equations, isolating box or periodic graph map, action error, orientation and periods. Verify from the written E13 note once ready; report corrections. Output reviews/E20_FINITE_RETURN_REPLAY_20261129.md only. No credit for λ≥100 until this finite certificate replays.

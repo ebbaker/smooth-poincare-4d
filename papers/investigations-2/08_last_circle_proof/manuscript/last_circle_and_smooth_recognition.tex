@@ -30,7 +30,17 @@ makes this a finite family of tests at one scale on one current. We
 show that a single exterior area measurement detects the entire collar.
 Independently, positive characteristic action on a smooth four-ball
 enclosing the zero circle gives a cap-relative positive replacement.
-Two short negative-action orbits obstruct small changes of the thin tube.
+For a nonsymmetric translation of the critical Gerig sphere, one
+continued periodic orbit gives the least action mean on the entire
+boundary. We compute the radius adjustment restoring zero action and
+the sharp leading cost of a contact perturbation. A measured collar
+realizes such perturbations on the original smooth ball. On a separate
+toric collar we find the exact width threshold for a positive boundary
+among all admissible angular graphs, using a pair of Lagrangian tori
+to obstruct every smaller width. Where the
+full closed birth core is given, a separate exact deformation removes
+the original circle through one controlled death inside every
+neighborhood of that core.
 \end{abstract}
 
 \section{What a proof on every smooth type requires}
@@ -592,6 +602,887 @@ replacement would have to mix the two planes with full rank somewhere.
 This use of the actual standard-sphere form neither selects a chamber
 current nor excludes a larger support.
 
+\section{How much of a birth model suffices?}
+
+Use physical coordinates \(q=|z|^2+|w|^2\),
+\(\sigma=dA_z+dA_w=d\alpha\), with \(\alpha\) the standard radial
+primitive. Taubes's local birth and its reverse are given by
+\cite[\S2, (2.2)--(2.5)]{Taubes2006VanishingCircles}
+\[
+ \mu_G=(q-2|w|^2-\epsilon)\sigma
+       -\Im\bigl((R_Gw-\bar z\bar w)\,dz\wedge dw\bigr).
+\]
+In Gerig's matched example the actual form is \(\kappa\mu_G\) on
+\(q\le2\epsilon\), with \(\kappa=T^{-1}>0\).
+We hold the positive scale, smooth compactifying pole, its oriented
+chart \(y=\operatorname{diag}(1,1,1,-1)x/|x|^2\) in the physical
+Cartesian end, and signed residue \(dy_1\wedge dy_2-dy_3\wedge dy_4\)
+fixed. The marked projective cap lies beyond the entire construction. The question is
+where the support of a relative construction can end.
+
+\subsection{The shifted boundary and a necessary correction inside the core}
+
+Put \((z,w)=\sqrt\epsilon(Z,W)\), \(s=5/4\), \(d=1/8\),
+\(\lambda=R_G/\sqrt\epsilon\), \(\mu=1/\lambda\), and
+\(\rho^2=s^2-d^2=99/64\). The smooth ball
+\(|Z|^2+|W-d|^2\le s^2\) contains the zero circle and lies strictly
+inside the raw core. For every genuine matching with \(\lambda\ge100\)
+its boundary has a simple positive characteristic of strictly negative
+action. Here the characteristic time is defined by outward Euclidean
+surface volume. To describe the return write
+\(Z=r e^{i\theta}\), \(r^2=\rho^2+2d\Re W-|W|^2\),
+\(a_0=\rho^2-1\), \(a=a_0+2d\Re W-2|W|^2\).
+Contracting the scaled self-dual form with the unit normal and using
+fast time (physical speed divided by \(\kappa R_G\)) gives
+\begin{align*}
+ \dot W&=s^{-1}\{-ir e^{-i\theta}\bar W+
+           i\mu[(r^2+a)W-ad]\},\\
+ \dot\theta&=\mu s^{-1}(a_0+3d\Re W-3|W|^2)
+       +(sr)^{-1}\Re[e^{i\theta}(W^2-dW)] .
+\end{align*}
+The normal linearization of the fast field along \(W=0\) at \(\mu=0\)
+has eigenvalues \(\pm\rho/s\); its two real eigendirections each turn by a
+half-turn in a circuit. Balancing the normal forcing gives a periodic
+graph with first term \(\mu h=-\mu a_0d e^{-i\theta}/\rho\).
+The tilt contributes to its angular drift,
+\(\dot\theta=\mu c_*+O(\mu^2)\), \(c_*=a_0s/\rho^2=175/396\).
+For the finite estimate, rotate to these eigendirections and write
+\(W=\mu(h+P b)\), with \(P\) the rotating orthogonal frame.
+The angular equation for \(b\) has constant diagonal part
+\(L\,{\rm diag}(1,-1)\), \(L=\rho/(sc_*\mu)\), on antiperiodic
+functions. The two decaying half-line Green integrals give an inverse
+of norm at most \(2/L\). The bounds from the displayed field give
+\(\|I_LF(b)\|\le 3\|b\|/10+5\mu\) on \(\|b\|\le1/10\).
+This continuous compact map has a fixed point
+\cite{Laugesen2020LinearAnalysis}. On its graph
+\(|W|\le\mu/5,\ |dW/d\theta|\le30\mu,\ \dot\theta>\mu/3\);
+one angular period gives an actual return. The complete coefficient
+bounds and their independent reconstruction are in branch notes E13,
+E14 and E20.
+
+The planar primitive period is
+\(\pi\rho^2(\rho^2/2-1)=-2871\pi/8192\). Use
+\(\Im(W^2dZ)/(2\mu)\) for the large mixed primitive, which vanishes
+quadratically on the planar circle. The ribbon to the graph and this
+mixed term contribute at most \(24\pi\mu/5\) and \(3\pi\mu/25\) to
+the absolute error in scaled units. In particular
+\[
+ \mathcal A<-\kappa\epsilon^2\pi/4,\qquad
+ \mathcal T=(792\pi/175+O(\mu))/(\kappa\sqrt\epsilon).
+\]
+The invariant probability on that orbit rules out a uniform positive
+time average at any time.
+
+There is also a restriction on nonsymmetric replacements confined to
+the original \(q\le2\epsilon\) seam. In normalized complex coordinates
+write their square coefficient as \(ab+|A|^2-|D|^2\), where \(a,b\)
+are the two pure area coefficients and \(A,D\) multiply the
+\(dZ\wedge dW,dZ\wedge d\bar W\) mixed blocks in the
+\(-\Im\) convention. At \(A=0\) a positive endpoint has \(a,b\)
+of the same strict sign. On each \(W\)-disk over \(|Z|<\sqrt2\),
+the Brouwer degrees of \(A\) in the two sign regions are therefore
+locally constant in \(Z\), by compactness and excision around the compact
+zero sets. The boundary values are \(\lambda W-\bar Z\bar W\), nonzero
+for \(W\ne0\). Near the base rim the entire disk lies in the unchanged
+seam collar, and the two degrees are \(1,0\). In particular on the
+central \(W\)-disk both pure coefficients must be positive at some
+mixed zero. Originally both equal \(-1-|W|^2\) there. The radial
+primitive of a constant purely mixed two-form pulls back to zero on
+that disk; multiplying such primitives by arbitrary cutoffs and
+amplitudes cannot meet this condition. This argument leaves the general
+fixed-seam filling question open.
+
+\subsection{Moving the boundary of a known ball}
+
+One can also deform a parametrized enclosing ball while keeping the
+ambient form fixed. For a smooth nested outward collar \(F_t\) of its
+boundary \(H\) in the cap-free symplectic exterior, put
+\(B_t=\int_0^t F_u^*(\iota_{\dot F_u}\omega)\,du\).
+Cartan's formula gives \(F_t^*\alpha=\alpha_0+B_t+dS_t\), with
+\(\alpha_0=F_0^*\alpha\). For a fixed positive volume \(v\) on \(H\)
+the final characteristic is determined by
+\(\iota_{K_t}v=d_H(\alpha_0+B_t)\).
+The finite-time criterion of Proposition~\ref{prop:contact-ball}
+asks for one \(f\) with \((\alpha_0+B_t+df)(K_t)>0\).
+It thereby tests all final invariant probabilities, including ones
+that did not arise by continuation of any initial periodic orbit.
+
+For example, suppose the actual pullback is \(d(\alpha_0+t\beta)\),
+\(\iota_Xv=d\alpha_0,\ \beta(X)>0,\ d\beta=b\,d\alpha_0\).
+On the embedded interval \(1+tb>0\) we have \(K_t=(1+tb)X\).
+Writing \(\mathcal M_X\) for the invariant probabilities of \(X\),
+the exact threshold there is
+\[
+  t>\max_{\nu\in\mathcal M_X}
+       \frac{-\int\alpha_0(X)\,d\nu}{\int\beta(X)\,d\nu}.
+\]
+Indeed each final invariant probability comes uniquely from reweighting
+\(\nu\) by \((1+tb)^{-1}\) and normalizing. Equality gives a measure of
+zero action. Stable collars and the invariant-annulus obstruction are
+described by Cieliebak and Volkov
+\cite[(2) and \S2.5, Obstruction~1]{CieliebakVolkov2015Stable}. An outward collar may
+have finite available width, and it may have a moving kernel. On the
+matched Gerig control a smooth fold of the boundary in an outer Hopf
+chart gives an invariant annulus whose two ends both have positive
+boundary orientation along the characteristic line. Stokes excludes
+a stabilizer. An actual nested extension to an outer round level still
+recovers positive Hopf action for every final invariant measure
+(E15, E18). This construction uses the available standard ball on that
+control.
+
+There is a quantitative limitation on using the chamber current to pay
+for this motion. Fix the same actual \(C\), pole, cap and exact twisted
+tube as in \eqref{eq:whole-tube}. Write \(P=\int_Z\alpha\) and
+\(D_R\ge0\) for the sharp interior excess on \(N<R<R_{\rm exact}\).
+The inclusive exterior mass is \(A_{\ge R}=P-\ell R^2/2-D_R\).
+Either positively oriented short equatorial orbit on that tube has
+action \(a_0=\ell R^2/2-P\). If a swept cylinder ends on an orbit of
+action \(a_1\), its signed area is \(a_1-a_0=A_{\ge R}+D_R+a_1\).
+Domination by the entire sharp exterior mass would thus force
+\(a_1\le-D_R\). This is a restriction on that proposed domination.
+The soft exterior statistic in \eqref{eq:whole-tube} includes its
+transition region and has a different budget.
+
+\subsection{The actual matching annulus}
+
+In the genuine first shell the original form is
+\(\Omega=\kappa(\mu_G+d(B\alpha))\), with \(B=\beta(q/(2\epsilon))\)
+zero through \(q=2\epsilon\) and one from \(q=4\epsilon\)
+\cite[\S2, (2.5)--(2.7)]{Taubes2006VanishingCircles}.
+The relative path \(\Omega+t\kappa d((1-B)\alpha)\), \(0\le t\le1\),
+agrees with the original form beyond the first plateau. Its core has
+\(w=0,\ |z|^2=\epsilon-t\) as its zero locus until the circle dies.
+For completeness set \(b=t+(1-t)B\),
+\(A=q-2|w|^2-\epsilon+b,\ c=q\partial_q b,\ M=R_Gw-\bar z\bar w\).
+The square divided by \(2\kappa^2dV\) is
+\[
+ A(A+c)+|M|^2 .
+\]
+Indeed \(dq\wedge\alpha\) has complex type \((1,1)\) and rank one
+as a Hermitian form; it wedges to zero with the mixed block. If
+\(A\ge0\), possible equality requires \(M=0\), hence \(w=0\), where
+\(A>0\) on the shell. If \(A<0\), let \(p=-A|_{t=0}>0\) and
+\(x=-A\le p\). For \(c_0=qB'\ge2p\),
+\(x^2-cx\ge p^2-c_0p\), so initial shell positivity suffices. For
+\(c_0<2p\), the loss is at most \(c_0^2/4<p^2\);
+\(p\le2|w|^2\le4\sqrt\epsilon |w|\) and
+\(|M|\ge98\sqrt\epsilon |w|\) on the shell. This proves positivity
+at every intermediate time for the original fixed cutoff and genuine
+matching. It uses no independent upper bound on its slope.
+
+\subsection{Arbitrarily thin enlargement of the closed core}
+
+\begin{proposition}\label{prop:thin-death}
+Suppose a smooth closed form on an oriented four-manifold equals
+\(\kappa\mu_G\) throughout the closed coordinate ball \(q\le2\epsilon\),
+where \(\epsilon,\kappa>0\) and \(R_G/\sqrt\epsilon\ge100\).
+The chart extends smoothly across its rim, and the form has positive
+square away from its indicated circle. In every neighborhood of this
+closed ball there is a smooth compactly supported exact deformation
+with one transverse twisted circle up to one standard death, and a
+positive endpoint. The manifold and the form on the complement are fixed.
+\end{proposition}
+
+\begin{proof}
+For \(0<a<\epsilon/16\) put \(k=\epsilon+a\), \(\eta=a/8\).
+Convolve the scalar positive-part function with an even smooth
+probability density supported in \([-\eta,\eta]\) and evaluate it at
+\(k-q/2\), giving \(h(q)\). Thus \(h\ge k-q/2,\ -1/2\le h'\le0\),
+and \(h=0\) for \(q\ge 2(k+\eta)\). Choose a smooth increasing
+step \(\zeta\), zero through 0, positive between 0 and 1, and one
+from 1. For \(0\le s\le k+2\eta\) put
+\[
+ u_s(q)=\int_0^{h(q)}\zeta((s-v)/\eta)\,dv,\qquad
+ \Omega_s=\Omega+\kappa d(u_s\alpha).
+\]
+Initially \(u_s=0\), finally \(u_s=h\). Write \(j=|w|^2\),
+\(U=q-\epsilon+u_s,\ V=U+qu_s'\).
+For the polynomial continuation of the core the square coefficient is
+\[
+ D=(U-2j)(V-2j)+|M|^2
+   =UV+\bigl(|M|^2-2j(U+V)\bigr)+4j^2.
+\]
+If \(h<s\), \(u_s\ge h-\eta\) and \(u_s'\ge-1/2\);
+hence \(U\ge q/2+a-\eta,\ V\ge a-\eta\).
+Throughout the support, \(U,V\le3\epsilon\) and
+\(|M|\ge98\sqrt\epsilon |w|\), giving \(D\ge UV>0\) in this region.
+Where \(h\ge s\), \(u_s=g(s)=\int_0^s\zeta(v/\eta)\,dv\) is
+spatially constant. The exact polynomial is the original birth with
+parameter \(\epsilon-g(s)\). Its possible zero has \(w=0\) and
+\(q=\epsilon-g(s)\ge0\), where \(h-s\ge a-\eta>0\).
+Thus it lies strictly in this constant region. The normal \(w\)-map
+has real determinant \(R_G^2-|z|^2>0\); the radial \(z\)-derivative
+gives the third spatial direction before death. At \(g(s)=\epsilon\)
+the spatial derivative has rank two, the time derivative supplies the
+third direction, and the zero surface has time a nondegenerate maximum.
+The twist persists from the initial circle.
+
+On \(2\epsilon\le q\le 2(k+\eta)\) we have \(U\ge\epsilon\) and
+\(V\ge7a/8\) in both regions. Thus \(D\ge7\epsilon a/8\).
+In Euclidean operator norm the normalized polynomial form along this
+path is bounded by \(L=12\epsilon+2R_G\sqrt\epsilon\)
+by the preceding formulas for the Hermitian and mixed blocks.
+Its least singular value is at least \(7\epsilon a/(8L)\) since \(D\)
+is the product of its two skew singular values. In the same Cartesian
+frame, write \(E=\kappa^{-1}\Omega-\mu_G\). Along each ray \(E\)
+and \(\partial_qE\) vanish at \(q=2\epsilon\) by smooth agreement on
+the closed core. Fix a compact outer chart collar and let \(M_2\) bound
+\(\|\partial_q^2E\|\) there. Its error on the used strip is at most
+\(81 M_2 a^2/32\). Choose its width \(9a/4\) in the \(q\) coordinate
+inside the given neighborhood, and \(81 M_2aL<14\epsilon\).
+The error is then less than half the least singular value.
+The segment from the polynomial tensor to the actual tensor stays
+nondegenerate and positively oriented. Beyond the strip the original
+form is unchanged. The perturbation is smooth at both seams. This is a path of closed
+forms, with the positive, transverse local model up to the death.
+The endpoint admits a compatible Riemannian conformal class keeping
+the original end germ, as in the pole recognition argument.
+\end{proof}
+
+\begin{corollary}\label{cor:critical-rim}
+Let an orientation-preserving parametrized smooth four-ball contain
+all zeros of the original form, with a positive symplectic neighborhood
+of its boundary and exterior. Suppose the parametrization on its rim
+identifies the \emph{tangential two-form} with
+\(\kappa\mu_G|_{T\{q=2\epsilon\}}\) at the parameters of
+Proposition~\ref{prop:thin-death}. Then every neighborhood of the ball
+supports a positive closed replacement relative to the exterior.
+On the marked puncture take the neighborhood disjoint from the cap
+and apply the pole recognition criterion.
+\end{corollary}
+
+\begin{proof}
+Extend the given smooth ball coordinates across its boundary. Along the
+rim the model and original forms have the same tangential restriction
+\(\tau\). For an outward coordinate \(l\), write their values as
+\(\tau+dl\wedge\beta_i\). Each \(\beta_i\wedge\tau\) is positive.
+Their convex interpolation stays symplectic on a common two-sided strip
+by compactness. Integrating the normal contraction of their closed
+difference from \(l=0\) gives a primitive vanishing there as a full
+covector. The relative Moser flow fixes the rim pointwise. Cutting off
+its vector field away from a smaller strip extends the chart adjustment
+on the original smooth ball. In the adjusted coordinates the actual
+form agrees with the model on an open collar. Fill the inside with
+\(\kappa\mu_G\), leaving the actual exterior in place, then apply
+Proposition~\ref{prop:thin-death} to this auxiliary form. Its controlled
+death starts at that auxiliary filling. The original and final forms
+are joined by a compactly supported exact change on the slightly
+enlarged smooth ball. The interior zeros along a path from the
+\emph{original} form have not been determined.
+\end{proof}
+
+The model equator on the critical rim has zero primitive period, so the
+strict action criterion fails there. The enlargement allows this different
+boundary criterion to succeed. On an arbitrary smooth type, existence
+of a parametrized enclosing ball carrying the specified boundary
+two-form remains open. The condition asks for tangential equality
+after a smooth identification. A matching orbit period, first normal
+jet or separately framed disk alone does not give it.
+
+\subsection{An outward perturbation of a boundary with zero action}
+
+There is a weaker boundary hypothesis which dispenses with identification
+with a particular model. It also tests the invariant measures that could
+appear after moving the sphere.
+
+\begin{proposition}\label{prop:outward-repair}
+On the marked puncture let \(H\) be the outward boundary of a
+smoothly parametrized cap-free ball containing all zeros in its interior.
+Assume the given closed form is positive on a two-sided neighborhood
+of \(H\) and throughout the exterior. With a smooth positive volume \(v\), let \(\iota_Xv=\omega|_H\). Suppose \(d\alpha_0=\omega|_H\)
+and \(g_0=\alpha_0(X)\ge0\). If \(\alpha_0\) vanishes as a covector
+wherever \(g_0=0\), each sufficiently small strictly outward level of a
+fixed smooth embedded collar admits a positive primitive. The same
+conclusion holds if the ergodic invariant probabilities of zero mean
+action are supported on finitely many nondegenerate periodic orbits.
+In either case there is a cap-relative positive endpoint.
+\end{proposition}
+
+\begin{proof}
+Use the notation for collar transport above and put
+\(\beta_t=F_t^*(\iota_{\dot F_t}\omega)\),
+\(g_t=(\alpha_0+B_t)(K_t)\).
+At a point with \(\alpha_0=0\),
+\(\dot g_0=\beta_0(X)>0\), by the sign of the ambient symplectic
+volume on an outward vector followed by the oriented tangent space.
+Compactness gives a neighborhood of the zero set with a uniform
+positive derivative at small times; on its complement \(g_0\) has a
+positive minimum. Thus \(g_t>0\) everywhere for small \(t>0\).
+
+More generally assume \(\int\dot g_0\,d\nu>0\) for every \(X\)-invariant
+probability with zero action. If final invariant probabilities with
+nonpositive means existed along \(t_j\downarrow0\), a weak limit would
+be \(X\)-invariant, by testing \(K_{t_j}f\) against them. Uniform
+convergence and \(g_0\ge0\) make its mean zero. The uniform Taylor
+expansion \(g_{t_j}=g_0+t_j\dot g_0+O(t_j^2)\) and pointwise
+\(g_0\ge0\) then force a positive mean for large \(j\).
+The finite-time criterion provides a positive primitive on each such
+level. For a nondegenerate closed zero-action orbit, the transverse
+return map continues it smoothly to nearby levels. The derivative of
+its action is \(\int_\gamma\beta_0>0\); the change in the curve is
+tangent to \(H\) and pairs to zero with the characteristic direction.
+On the original orbit \(g_0=0\) and \(dg_0=0\) since \(g_0\ge0\).
+Differentiating its time integral on the continued orbit therefore gives
+the original period times the mean of \(\dot g_0\) on that orbit.
+Ergodic decomposition proves the stated finite-orbit case.
+\end{proof}
+
+On the normalized polynomial sphere \(Q=|Z|^2+|W|^2\), put \(j=|W|^2\)
+and \(N=\bar Z\bar W,\ L_1=\lambda W\).
+The radial primitive \(\alpha_{\rm rad}\) contracts the constant, linear
+and quadratic parts with the Euler field, with weights \(1/2,1/3,1/4\).
+In the outward Euclidean normalization the self-dual coefficient
+pairing gives
+\[
+ \frac{\alpha_{\rm rad}(X)}{\sqrt Q}
+ =\frac{(Q-1-2j)(Q-2-2j)}4+
+   \Re\big((L_1-N)\overline{(L_1/3-N/4)}\big).
+\]
+The right side is at least
+\[
+ \frac{(Q-1)(Q-2)}4+
+ j\left(\lambda^2/3-7\lambda\sqrt Q/12-(2Q-3)/2\right).
+\]
+For \(2\le Q\le9/4,\ \lambda\ge100\) the coefficient of \(j\) is
+strictly positive. On the critical sphere \(Q=2\) equality occurs
+only at \(W=0\), where the entire radial primitive vanishes.
+Proposition~\ref{prop:outward-repair} applies on the actual matched
+control for every sufficiently small outward collar lying below the
+cap. On the genuine first matching shell the restriction to a round
+level eliminates \(dB\wedge\alpha\), while the primitive acquires
+\(b\alpha_{\rm std}\) in scaled units, \(b=\beta(Q/2)/\epsilon\).
+The additional contribution to the bracket above is
+\(b[(3Q-4)/4-3j/2]+b^2/2\ge-9j^2/8\).
+Using \(\Re[(L_1-N)\overline{(L_1/3-N/4)}]\ge\lambda^2j/4\)
+leaves a nonnegative remainder at least
+\((\lambda^2/4-33/32)j\) beyond the pure planar constant.
+With outward physical Euclidean surface volume and this primitive,
+the pointwise evaluation, and hence every invariant mean, is at least
+\[
+ c_Q=\kappa^2\epsilon^{5/2}\sqrt Q\,(Q-1)(Q-2)/4>0
+ \qquad (2<Q\le9/4).
+\]
+The factor follows from \(\kappa\epsilon^2\) for the primitive and
+\(\kappa\sqrt\epsilon\) for the field in scaled coordinates.
+For a prescribed primitive differing on the sphere by \(df\), its
+time-\(T\) average is at least \(c_Q-\operatorname{osc}(f)/T\).
+Thus the zero-period orbit on the critical sphere and the strictly
+negative one on the shifted sphere give different outcomes under
+boundary deformation. A smoothly parametrized enclosing sphere with
+a suitable nonnegative primitive on every smooth type is an open
+existence problem.
+
+\section{A marginal return and the whole boundary}\label{sec:marginal-return}
+
+We now move the critical boundary itself, leaving the entire matched
+form in its original coordinates. The issue is whether correcting the
+primitive near a single periodic orbit can also control trajectories
+which repeatedly leave that neighborhood.
+
+\subsection{Translating and tuning the actual Gerig rim}
+
+Use the scaled balls \(|Z|^2+|W-d|^2\le2+h\), with real \(d\).
+A cutoff of the affine translation and dilation near the original
+sphere carries its smooth parametrization, with support disjoint from
+the zero circle and cap. Write \(Q=|Z|^2+|W|^2\),
+\(b(Q)=\epsilon^{-1}\beta(Q/2)\). On this boundary
+\(Q=2+h+2d\Re W-d^2\). The matching term is the full
+\(d(b\alpha_{\rm std})\); its derivative contributes on the translated
+surface. Indeed, writing \(u=\Re W\), the restriction is
+\[
+ (db\wedge\alpha_{\rm std})|_H=2d\,b'(Q)\,du\wedge(\alpha_{\rm std}|_H).
+\]
+Flatness of \(b\) at the original rim leaves its terms in
+the exact flow while removing them from the centered Taylor jets.
+
+Put \(k=\sqrt2\lambda,\ \Gamma=(k^2-49/4)^{1/2}\).
+The base angular speed is \(1/\sqrt2\) in scaled time. Dividing the
+transverse equation by that speed gives the first variation
+\[
+ W'=3iW-ik e^{-i\theta}\bar W-id .
+\]
+In the frame \(W=e^{-i\theta/2}Y\) the homogeneous equation has real
+rates \(\pm\Gamma\). The frame changes sign after one circuit, so
+the return multipliers are \(-\exp(\pm2\pi\Gamma)\). In particular
+the return has a unique local smooth continuation. Its periodic
+angular graph satisfies
+\[
+ W=d(p+q e^{-i\theta})+O(|dh|+|d|^3),\qquad
+ p=-4/(k^2-12),\quad q=-k/(k^2-12).
+\]
+Indeed \(3p-kq=1,\ 4q-kp=0\). Reflection exchanges \(d\) and \(-d\)
+and the centered orbit persists as \(h\) varies. These facts give the
+stated parity and the \(C^1\) angular remainder.
+
+Let \(A(d,h)\) be the simple positively oriented orbit's action divided
+by \(\kappa\epsilon^2\), and put \(a_\lambda=1-p\).
+For a change of \(d\), the difference between the orbit velocity in
+parameter space and the constant translation vector is tangent to the
+sphere. Its pairing with the characteristic vanishes. Thus
+\(A_d=\oint\iota_{\partial_{\Re W}}\omega\) in normalized units.
+Substitution of the graph at \(h=0\) yields
+\(A_{dd}(0,0)=2\pi(kq-2p)=2\pi(p-1)\). On the centered equator
+the original planar period has \(A_h(0,0)=\pi\). Consequently
+\begin{equation}\label{eq:tuned-action}
+ A(d,h)=\pi(h-a_\lambda d^2)+O(h^2+|h|d^2+d^4),\qquad
+ h_*(d)=a_\lambda d^2+O(d^4).
+\end{equation}
+The second expression is the unique local even choice giving zero
+action. At fixed radius the orbit has negative action and stays on
+the raw side for small \(d\ne0\). At the tuned radius its value of
+\(Q-2\) divided by \(d^2\) tends in \(C^1\) to \(p+2q\cos\theta\).
+This has two simple zeros. The actual orbit crosses the matching seam
+twice. Its physical mean action is \(\kappa\epsilon^2 A/\mathcal T\)
+with \(\mathcal T(0,0)=2\pi\sqrt2/(\kappa\sqrt\epsilon)\).
+
+These estimates hold for each fixed genuine matching with
+\(\lambda\ge100\). The periodic Green inverse of the rotating
+linearization has sup norm at most \(2k/\Gamma^2<1/70\).
+On the compact coordinate box
+\(|W|+|d|+|h|\le1/32\), shrinking first to keep angular speed
+\(\ge3/(4\sqrt2)\), the derivatives through order four of the
+angular field and action integrand bound the displayed remainder.
+Notes E30--E33 give these bounds, the overlap allowances below and
+a positive input-dependent choice of \(d\). No common numeric
+translation size is assumed for different cutoffs.
+
+\subsection{One primitive for all excursions}
+
+\begin{proposition}\label{prop:orbit-minimum}
+On a closed three-manifold let smooth primitives \(\alpha_b\) and
+nonvanishing fields \(K_b\) vary smoothly, with
+\(\iota_{K_b}d\alpha_b=0\) and \(d\alpha_b\) of rank two. Suppose
+\(g_0=\alpha_0(K_0)\) has minimum zero exactly on one simple
+nondegenerate periodic orbit, with positive transverse Hessian.
+For all sufficiently small \(b\), the least invariant mean of
+\(\alpha_b(K_b)\) is the mean \(c_b\) of the continued orbit.
+A single smooth exact correction makes this a pointwise minimum
+on the whole manifold.
+\end{proposition}
+
+\begin{proof}
+Along the continued orbit there is a unique invariant covector \(\tau\)
+with \(\tau(K_b)=1\). Indeed, after normalization on the flow direction,
+the remaining linear equation for the return uses the invertible
+transverse operator \(I-DP\). Put \(\ell=c_b\tau-\alpha_b\) there.
+Since its integral around the orbit is zero, its tangential component
+has a periodic primitive. Extend that primitive as an affine function
+in normal tube coordinates with the prescribed normal derivatives
+of \(\ell\); a cutoff equal to one on a smaller tube yields a single
+smooth function \(f_b\) on the manifold. At baseline
+\(\mathcal L_{K_0}\alpha_0=d g_0=0\) along the minimizing orbit.
+Its covector is invariant and annihilates \(K_0\), hence vanishes
+by nondegeneracy. The extension can therefore have \(f_0=0\).
+
+Along the continued orbit \(\widehat\alpha_b=\alpha_b+df_b=c_b\tau\);
+Cartan's formula gives \(d(\widehat\alpha_b(K_b))=0\) there.
+Smooth dependence preserves a strictly positive transverse Hessian
+on a fixed smaller moving tube. The compact complement has a strictly
+positive baseline gap, which absorbs the entire cutoff error for small
+\(b\). More explicitly, with normal coordinate \(y\) one obtains for
+some \(a,m>0\) the lower bounds \(c_b+a|y|^2/2\) in the tube and
+\(c_b+m/2\) outside. For a trajectory of length \(T\) let \(E\) be
+its times outside. Thus
+\[
+ \int_0^T(\alpha_b(K_b)-c_b)\,dt
+ \ge \tfrac a2\int_{[0,T]\setminus E}|y|^2dt
+        +\tfrac m2|E|-\operatorname{osc}(f_b).
+\]
+The last term is paid once. On a section return with actual flight
+time \(T(x)\), the correction to the return potential is exactly
+\(f_b(Px)-f_b(x)\). Invariant probabilities annihilate \(K_b f_b\).
+Equality forces support on the continued orbit, whose time
+probability attains it.
+\end{proof}
+
+The critical Gerig rim has
+\(g_0\ge\kappa^2\epsilon^{5/2}\sqrt2
+(\lambda^2/4-3/4)|W|^2\) in physical time by the preceding
+calculation. The proposition thus applies to the whole translated
+sphere. At \(h=h_*(d)\) the corrected covector vanishes on the
+marginal orbit. Just above this radius every invariant mean is
+strictly positive. The resulting filling gives a relative positive
+endpoint. The deformation of the original interior with one
+controlled death still uses Proposition~\ref{prop:thin-death}.
+
+\section{Measuring a change of enclosing ball}\label{sec:boundary-distance}
+
+A boundary test can use a trial on the unit round \(S^3\) even if the
+initial characteristic dynamics are unknown. For an oriented,
+smoothly parametrized enclosing ball let \(\tau\) be the pulled-back
+tangential two-form, and put
+\[
+ \Delta(\tau)=\inf_{\ell\wedge d\ell>0}
+          \|d\ell-\tau\|_{\infty,\mathrm{comass}} .
+\]
+The metric and parametrization enter this number. The contact
+inequality uses the orientation induced by the ball.
+
+\begin{proposition}\label{prop:collar-distance}
+Suppose an actual marked two-sided symplectic collar is parametrized
+by \(S^3\times[-w,w]\), \(w>0\), increasing outward, disjoint
+from the zeros, cap and pole. Let \(m_*>0\) be the minimum least
+singular value of its form in \(dt^2+g_{\rm round}\).
+If
+\begin{equation}\label{eq:collar-budget}
+ \Delta(\tau)<m_*\sin\bigl(\min\{\pi w/4,\pi/2\}\bigr),
+\end{equation}
+a compactly supported smooth isotopy in this collar produces an
+enclosing ball of outward contact type in the original form.
+\end{proposition}
+
+\begin{proof}
+Every smooth closed two-form \(e\) on the unit round sphere has a smooth
+primitive \(u\) with \(\|u\|_\infty\le(4/\pi)\|e\|_\infty\).
+To see this, take geodesic homotopy from a pole at distance \(r\)
+from the evaluation point. A transverse Jacobi field on the radial
+segment has norm ratio \(\sin s/\sin r\). Integrating gives
+\((1-\cos r)/\sin r=\tan(r/2)\). The normalized radial measure of poles
+is \(2\sin^2r\,dr/\pi\), giving \(4/\pi\) on averaging. The primitive
+from one pole is locally integrable at its antipode. The boundary
+term on excising a radius-\(\rho\) ball is \(O(\rho)\), so its
+distributional exterior derivative there is still \(e\). The averaged
+operator commutes with rotations; differentiating in the rotation
+directions transfers derivatives to the smooth input and gives a
+smooth primitive.
+
+Take \(e=d\ell-\tau\). For a cutoff \(\chi(t)=1\) near zero and zero
+near the collar ends, put \(\sigma=\chi\pi^*u\). The perturbation
+has comass at most
+\(\|e\|_\infty C_\chi\), where
+\(C_\chi=\max_t\sqrt{\chi^2+(4\chi'/\pi)^2}\), by the orthogonal
+horizontal and normal components. The infimum of \(C_\chi\) over
+such cutoffs is \(1/\sin(\min\{\pi w/4,\pi/2\})\). Indeed a profile
+descending from 1 to 0 at cost \(C\) needs width at least
+\((4/\pi)\arcsin(1/C)\); smooth flat cutoffs approach the limiting
+sine profile within any larger budget. Strictness in
+\eqref{eq:collar-budget} suffices.
+The straight path \(\Omega+s\,d\sigma\) stays positive on the collar
+by the singular-value bound. The compactly supported Moser field
+solving \(\iota_{V_s}(\Omega+s\,d\sigma)=-\sigma\) gives
+\(\phi_1^*(\Omega+d\sigma)=\Omega\)
+\cite[\S7.2]{CannasDaSilva2006Lectures}.
+The actual new ball is \(\phi_1^{-1}(B)\). Its boundary restriction
+pulls back to \(d\ell\); any primitive discrepancy is exact on \(S^3\).
+Its positive primitive yields the claimed coorientation. All original
+zeros stay enclosed.
+\end{proof}
+
+\subsection{Sharp cost of the translated orbit}
+
+Use the common parametrization
+\(F_{d,h}(\xi)=\sqrt{2+h}\,\xi+(0,d)\) on the unit sphere.
+Divide the pulled-back forms by \(\kappa\epsilon^2\). With these
+conventions, at fixed radius \(h=0\) the distance satisfies
+\begin{equation}\label{eq:sharp-translation}
+ \Delta(\tau_{d,0})=\frac{a_\lambda}{2}d^2+o(d^2).
+\end{equation}
+The following proof also describes what is required of an arbitrary
+smooth competitor.
+
+Let \(L(e)\) be the period of a primitive of \(e\) on the oriented
+limiting unit great circle \(\gamma=\{W=0\}\). A totally geodesic
+spanning hemisphere has area \(2\pi\), hence \(\|L\|\le2\pi\).
+The smooth one-forms
+\[
+ u_\eta=\bigl(\sqrt{1+\eta^2}-\sqrt{|W|^2+\eta^2}\bigr)d\arg Z
+ \quad(\eta>0)
+\]
+have \(\|du_\eta\|_\infty\le1\) and periods tending to \(2\pi\).
+They are smooth at \(Z=0\) by rationalizing the prefactor. Thus
+\(\|L\|=2\pi\). For a fixed \(\eta\), add \(s\,du_\eta\) to
+\(\tau_{d,0}\). The orbit's first action variation in \(s\) at the
+centered input is \(L(du_\eta)\), since its tangent annihilates
+\(\tau_{0,0}\). Choose
+\(s=(\pi a_\lambda/L(du_\eta)+\zeta)d^2\) for fixed \(\zeta>0\).
+By Proposition~\ref{prop:orbit-minimum} this gives a positive
+primitive on the whole sphere for small \(d\ne0\). Sending \(d\) to
+zero first and then the slack and smoothing to zero gives the upper
+bound in \eqref{eq:sharp-translation}.
+
+For the lower bound let \(e=d\ell-\tau_{d,0}\) have sup comass
+\(\delta\). Fix the unit volume form to compare the two characteristic
+fields. In the angular orbit chart, their forward ODEs differ by
+\(O(\delta)\); the reference equation has a uniform local Lipschitz
+bound. Gr\"onwall gives \(O(\delta)\) closeness of the section maps
+over one circuit. On a section disk of radius \(C\delta\) about the
+reference orbit the displacement of its return is bounded below on
+the boundary by a uniform positive multiple of \(C\delta\), by
+nondegeneracy. For sufficiently large fixed \(C\) its nonzero local
+degree persists. The perturbed return has a fixed point there and
+its entire angular graph is \(O(\delta)\)-close in \(C^1\), by the ODE
+itself. This uses no derivative bound on \(e\).
+
+The ribbon between those two graphs has width and variation of its
+angular tangent \(O(\delta)\). Its integral of the reference form is
+\(O(\delta^2)\), since the reference angular tangent lies in its kernel.
+The limiting hemisphere, a ribbon of area \(O(|d|)\) to the reference
+orbit, and the new ribbon give a spanning chain for the competitor.
+Positive contact requires a positive period on its orbit. Hence
+\[
+ 0<-\pi a_\lambda d^2+O(d^4)
+       +(2\pi+O(|d|+\delta))\delta+O(\delta^2).
+\]
+The upper construction permits restricting to near minimizers with
+\(\delta=O(d^2)\). This proves the matching lower bound. Physical
+pulled-back comass costs multiply by \(\kappa\epsilon^2\).
+The radius in \eqref{eq:tuned-action} and the cost in
+\eqref{eq:sharp-translation} measure different changes.
+
+\subsection{Several simultaneous deficits}
+
+For a smooth family of three-sphere forms \(\tau_t\), suppose the
+baseline primitive is nonnegative on its characteristic and has
+positive transverse Hessian along finitely many disjoint simple
+nondegenerate orbits comprising its zero-evaluation set. Write
+\(A_i(t)=a_i t+o(t)\) for their continued signed actions, and let \(L_i(e)\)
+be the baseline periods of a primitive of the smooth closed form \(e\).
+Then
+\[
+ \lim_{t\downarrow0}\frac{\Delta(\tau_t)}t
+   =\inf_{L_i(e)\ge-a_i\ \forall i}\|e\|_\infty
+   =\max_{\substack{p_i\ge0\\\|\sum_i p_i L_i\|\le1}}
+                -\sum_i p_i a_i .
+\]
+For the lower bound the ribbon argument above gives each new period as
+\(A_i(t)+L_i(e)+O(\|e\|^2+t\|e\|)\). For the upper bound choose a
+fixed smooth feasible direction and add arbitrarily small strict
+slack by differentials of disjoint cutoff angle forms at the orbits.
+The proof of Proposition~\ref{prop:orbit-minimum} uses disjoint
+corrections and one positive complement margin. Separation in the
+finite-dimensional quotient by the period map gives the dual
+formula; the local angle forms give surjectivity.
+For example the two positively oriented coordinate Hopf circles on
+the unit round sphere have joint period norm
+\[
+ \|pL_Z+qL_W\|=2\pi\int_0^{\pi/2}
+          (p^2\cos^2s+q^2\sin^2s)^{1/2}\,ds .
+\]
+Indeed torus averaging preserves periods and the comass bound. A
+primitive in the angles of \(Z=\cos s\,e^{i\theta}\),
+\(W=\sin s\,e^{i\varphi}\) has coefficients \(f,g\), with derivative
+norm \(\big((f'/\cos s)^2+(g'/\sin s)^2\big)^{1/2}\) after the
+irrelevant radial component is discarded. Pointwise maximization
+and smooth cutoff approximation at the axes give the formula.
+Equal positive gains \(G\) therefore cost \(2G/\pi^2\), versus
+\(G/(2\pi)\) for a single circle. This illustrates the norm in the
+period problem. It does not identify those two circles as marginal
+orbits on an additional prepared input.
+
+\subsection{Changing the height over different parts of a boundary}
+
+A finite-dimensional trial fits an outward Hopf primitive by restricting
+a constant self-dual form from the unit ball. Its three coefficients form
+an orthonormal frame after restriction to the round sphere, so the best
+derivative fit is the radius of the smallest Euclidean ball enclosing the
+three coefficient functions of the given trace. At the critical Gerig rim
+the antipodal \(W\)-axis coefficients are \((-6,\pm2\sqrt2\lambda,0)\)
+in the units of \eqref{eq:sharp-translation}. The fit error is at least
+\(2\sqrt2\lambda\), although \(\Delta=0\) there. A wider class of trials
+is essential.
+
+Consider a separate exact annulus on the unit \(S^3\). Write
+\(x=|W|^2,\ \theta=\arg Z,\ \varphi=\arg W\) and set
+\[
+ \beta=(1-x)d\theta+x\,d\varphi,\qquad
+ \alpha_k=\beta+\tfrac{k}{2}\bigl(x^2d\varphi-(1-x)^2d\theta\bigr).
+\]
+These forms extend smoothly across the axes. Let \(v=\beta\wedge d\beta\).
+At the initial boundary the oriented field is
+\((1+kx)\partial_\theta+(1-k+kx)\partial_\varphi\).
+Its \(\beta\)-evaluation is one and its \(\alpha_k\)-evaluation is
+\(a+kax+k^2x^2/2\), \(a=1-k/2\). The helicity is
+\(4\pi^2(1-k^2/12)\). At \(k=5/2\) it is positive while the axial
+orbit has mean \(-1/4\). The actual least mean \(-9/32\) is attained on
+the torus \(x=1/10\), foliated by periodic orbits. At \(k=2\) the
+critical axial return has identity linearization and the evaluation is
+\(2|W|^4\). Nearby torus means rule out a quadratic lower bound in
+any exact gauge.
+
+The full exterior derivative of \(\alpha_k+t\beta\) has half-square
+\((1+t)dt\wedge v\). At \(k=5/2\) a constant positive contact level
+requires \(t>1/4\). Restrict the available collar to
+\(0\le t<w(x)=1/16+3(1-x)^8/8\). Its smallest width is \(1/16\).
+On a graph with \(b=1+t(x)\) the coefficient of the contact volume
+relative to \(v\) is
+\[
+ Q=(b-k/2)(b+kx)+k^2x^2/2-\tfrac{k}{2}x(1-x)t'(x).
+\]
+Indeed if the two angular coefficients on the graph are \(F,G\),
+then \(Q=F G'-G F'\). Taking \(t=1/32+3(1-x)^8/8\) gives
+\(Q(1/4)<0\). Raising that graph by \(1/64\) gives \(Q>1/200\)
+everywhere and leaves \(1/64\) headroom everywhere. For an exact
+check put \(y=1-x\). For the second graph
+\[
+ 4096Q=9849-23520y+12800y^2+20496y^8-19200y^9+576y^{16}.
+\]
+The nodal minimum on \(y=i/256,\ 0\le i\le256\), is attained at
+\(i=190\); the interpolation error in \(Q\) is at most \(21/32768\)
+from \(\|Q''\|_\infty\le336\). Substitution gives the strict bound.
+Every trajectory on the repaired graph has positive evaluation.
+
+More generally consider an identified smooth toric collar with angular
+primitive \(F(x,t)d\theta+G(x,t)d\varphi\). Fix admissible positive
+graph germs at the axes. On a compact middle interval \([a,b]\) between
+the germs assume \(F+iG\ne0\) and its phase has a single real lift
+with nonvanishing height derivative throughout the permitted strip.
+Let \(L(x)<U(x)\) be the phase limits at its two height boundaries and
+let \(A,B\) be the seam phases of the prescribed germs, strictly inside
+the limits. There exists a smooth, strictly interior height graph
+agreeing with these germs and carrying a positive contact primitive
+if and only if
+\[
+ A<B,\qquad A<U(y),\quad L(x)<B,\quad L(x)<U(y)
+       \qquad(a\le x\le y\le b).
+\]
+The univariate inequalities apply on the entire interval. Along a graph
+\(F G'-G F'=|F+iG|^2\,(\arg(F+iG))'\). When the determinant is
+nonpositive on a principal torus, its invariant Haar probability
+obstructs positivity by any exact change of primitive. This gives
+necessity. For sufficiency trim slightly into both germs, leaving
+strict slack by compactness. Subtract a small positive linear slope
+from the phase and the barriers, and reserve a small inward margin
+at both barriers. The running maximum of the lower barrier and the
+initial value lies below the running future minimum of the upper barrier
+and the final value. Both envelopes are nondecreasing. Their convex
+interpolation with an increasing weight from zero to one is
+nondecreasing, joins the prescribed values, and stays between them.
+Restoring the slope, adjoining the smooth end germs, and smoothing the
+two corners inside the slack gives a smooth function with positive
+derivative. A cutoff splice inside each smooth germ preserves its
+derivative for sufficiently small mollification. Inverting the
+height-to-phase map gives the graph. A measured strict phase gap can be
+checked on a finite mesh with allowances for both barrier derivatives.
+
+A successful model graph also supplies a test on an originally
+nonsymmetric boundary. In its common unit round parametrization let
+the model primitive \(\ell\) satisfy
+\(\ell\wedge d\ell\ge m\,dv_{\rm round}\). If the actual trace differs
+from \(d\ell\) by at most \(e\) in comass, add the round primitive of
+that difference from Proposition~\ref{prop:collar-distance}.
+The actual primitive then has positive evaluation whenever
+\[
+  (\|\ell\|_\infty+(4/\pi)\|d\ell\|_\infty)e+(4/\pi)e^2<m .
+\]
+All width, embedding and exterior conditions refer to the original
+marked ball. In particular the separate annulus by itself supplies
+neither that ball on an arbitrary smooth type nor an identification
+of its interior birth germ.
+
+\subsection{An obstruction allowing every angular shape and primitive}
+\label{sec:radial-gap}
+
+Keep \(k=5/2\) on this auxiliary exact annulus. Set \(a=1/16,\ b=3/4\),
+\(u=16(x-3/8)\), and let \(\rho=\exp(1-1/(1-u^2))\) for \(|u|<1\),
+zero elsewhere. Take the lower and upper accessible heights
+\[
+ l(x)=3/8+(13/8)\rho(x),\qquad U_c(x)=l(x)+1/8+c,\qquad c\ge0.
+\]
+Prescribe height \(7/16\) on the end pieces through \(a,b\) and as
+germs across those seams. All admissible heights lie strictly between
+their walls. At \(c=0\) the positive end germs satisfy the single-seam
+conditions. The lower phase at \(x=1/4\) has tangent \(29/27\), and the
+upper one at \(x=3/8\) has tangent \(333/355\). Their order is reversed.
+For every graph invariant under
+\(\partial_\theta-\partial_\varphi\) the moment
+\(J=F-G\) has a negative interior minimum on this part of the graph.
+Indeed \(J>0\) at the left seam and at \(3/8\), whereas \(J<-1/32\)
+at \(1/4\). At a minimum the characteristic is
+\((1+t)(\partial_\theta-\partial_\varphi)/(1-2x)\), using
+\(F_tG_x-G_tF_x=1+t\). This free simple orbit has signed action
+\(<-\pi/16\) in every gauge. Even the particular shape
+\(l+1/16+\rho(\cos\theta+\cos\varphi)/40\), with two independent
+angular modes, has a negative closed orbit. Notes E50 and E53
+give the reversible half-return and strict trapping estimates.
+
+The stronger obstruction below covers arbitrary angular dependence
+and smooth primitives with nonnegative as well as positive evaluation.
+Its input is a pair of \emph{whole} Lagrangian tori. Above \(t=1/4\),
+use \(P=F=(1-x)(1+t-5(1-x)/4)\) and
+\(Q=G=x(1+t+5x/4)\) as the actions. The map to \(\mathbb C^2\) is
+\[
+ (Z,W)\longmapsto
+ \bigl(\sqrt{2(t-1/4+5x/4)}\,Z,\quad
+       \sqrt{2(1+t+5x/4)}\,W\bigr).
+\]
+It pulls the standard primitive back to \(P\,d\theta+Q\,d\varphi\)
+and extends smoothly across both axes. Indeed \(S=P+Q=t-1/4+5x/2\)
+and \(Q=Sx+5x(1-x)/4\) has derivative \(1+t>0\) at fixed \(S\)
+in this chart. A constant level such as \(t=5/16\) is star-shaped
+in these coordinates, since its contact determinant is positive. Fill
+below it by its standard bounded domain and attach the region up to
+the specified graph. This auxiliary filling realizes exactly the
+tangential two-form of the graph.
+
+At \(x=3/8,\ t=53/32\), the entire torus \(P=Q=75/64\) is inside
+the domain \(D\) of every graph in the strip at \(c=0\).
+At \(x=1/4,\ t=9/16\), its homothetic torus \(P=Q=15/32\)
+is outside the closed domain. Their action ratio is \(2/5\).
+Suppose a boundary primitive has nonnegative evaluation. It is the
+canonical primitive plus \(df\) since the graph is a three-sphere.
+Cut \(f\) to zero near the axes on the constant end germs. There the
+canonical evaluation is positive and the characteristic preserves \(x\),
+so the cutoff evaluation is a convex combination of the two evaluations.
+Extend the resulting function by a compactly supported smooth \(F_0\)
+away from the axes. In the positive quadrant of \(T^*T^2\), the Liouville
+field defined by the canonical primitive plus \(dF_0\) is radial
+dilation plus a compactly supported Hamiltonian field. Its outward
+component is nonnegative on the graph. Its negative flow \(\Phi_s\)
+preserves the closed domain for \(s\ge0\): for a smooth outward defining
+function the positive part satisfies the boundary differential
+inequality \(\dot r_+\le C r_+\) on a collar. Outside the support of
+the correction the flow is pure radial contraction and preserves the axes.
+
+Write \(D_s\) for fiber dilation by \(e^s\).
+For each finite \(s\), \(D_s\Phi_s\) is a compactly supported Hamiltonian
+isotopy from the identity as \(s\) varies. In the convention
+\(\iota_{X_H}d\lambda=dH\), its Hamiltonian is
+\(-e^s F_0\circ D_{-s}\). Its support stays in a compact subset of
+the open quadrant on each bounded time interval and extends by zero
+to \(T^*T^2\). At \(s=\log(5/2)\) the image of the larger constant
+section lies in \(D_s(D)\), whereas the section itself is disjoint
+from \(D_s(D)\). After translation by a constant covector this
+contradicts the Hamiltonian intersection theorem for the zero section
+of \(T^*T^2\) \cite[\S I.1, Thm.~2]{Hofer1985LagrangianEmbeddings}.
+Thus even a weakly outward primitive is impossible throughout this
+class. The absence of a strictly positive primitive also implies that
+some invariant probability has nonpositive mean by the finite-time
+criterion. This conclusion supplies no period for that probability.
+
+There is an exact converse when the accessible upper wall increases
+by \(c\). For \(a\le x\le y\le b\), let
+\[
+ s_y=\frac{G(y,l(y))}{F(y,l(y))+G(y,l(y))},\qquad
+ t(x;s)=\frac{5x(1-x)}{4(s-x)}+\frac14-\frac52x .
+\]
+Here \(s_y>y\). Along the ray \(Q/(P+Q)=s_y\) the sum of actions
+is \(5x(1-x)/(4(s_y-x))\), strictly increasing for \(0<x<s_y<1\).
+Set
+\[
+ c_*=\max_{a\le x\le y\le b}\{t(x;s_y)-l(x)-1/8\}.
+\]
+The height-to-phase map is strictly decreasing. When \(c>c_*\) all
+ordered pairs pass, and the separate end inequalities continue to
+hold since the upper wall only increased. The smooth phase construction
+therefore gives a positive toric graph with both end germs. If
+\(0\le c\le c_*\), a maximizing pair has \(x<y\), since the diagonal
+gives \(-1/8\). The full torus on the lower wall at \(y\) lies
+inside every admissible domain. The same ray at \(x\) lies at or above
+the upper wall and misses the closed domain. Both tori lie in the
+genuine chart \(t>1/4\); the smaller action section is at \(x\).
+The contraction proof excludes every admissible graph, including
+angle-dependent graphs and every smooth nonnegative primitive.
+Equality is excluded because the height constraints are strict.
+A directed rational enclosure of the displayed maximum gives
+\(0.71462<c_*<0.71522\). In particular \(c=0.710\) fails and
+\(c=0.716\) succeeds. On both finite tests the affine model can be
+kept through \(t=3\) before the smooth taper to the standard exterior.
+The enclosure in E55 bounds each \(x\)-cell by its actual bump range
+and the smallest later ray parameter over all admissible \(y\)-cells.
+This decides a change of enclosing geometry for this specified family.
+Finding an appropriate marked collar on an arbitrary puncture is
+still necessary to use the positive construction there.
+
 \section{An independent route to a positive result}
 
 A direct construction on the puncture can circumvent the disk problem.
@@ -618,7 +1509,17 @@ The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pd
 gives an individual test and identifies the exterior matching conditions
 that have defeated the trials so far.
 
-The three approaches now have different outstanding premises. A bound
+For an endpoint, Proposition~\ref{prop:outward-repair} asks for a
+suitable nonnegative primitive on one enclosing ball.
+Proposition~\ref{prop:collar-distance} instead accepts an approximate
+contact differential and a measured two-sided collar. A signed test
+reduces to finitely many periods near the specified nondegenerate
+minima. Producing a ball with a verified margin on arbitrary smooth
+type remains open.
+Corollary~\ref{cor:critical-rim}
+requires a marked boundary two-form on a smoothly parametrized ball.
+Proposition~\ref{prop:thin-death} additionally models its whole interior
+to control the path from the given form. A bound
 on \eqref{eq:whole-tube} selects a collared current. Using that current
 for removal still requires interior geometry and a relative construction.
 Proposition~\ref{prop:contact-ball} gives a positive endpoint directly
@@ -644,7 +1545,14 @@ primary readings, detailed arguments and independent replays.
 
 The 29 November revision at base \texttt{fe5ddadc2805} adds the
 whole-tube estimate, relative smooth disk criterion and contact-boundary
-argument. The dated LCP register identifies the independent mathematical
+argument. A second revision at \texttt{7d7a0b949290} adds the shifted
+return, fixed-core degree, controlled relative death and boundary-only
+filling, and outward perturbation of a nonnegative primitive.
+The third revision on the same working base adds
+Sections~\ref{sec:marginal-return} and~\ref{sec:boundary-distance},
+including the whole-boundary correction, the first-order cost for
+several periods, and the variable-width graph and Lagrangian
+obstruction in Section~\ref{sec:radial-gap}. The dated LCP register identifies the independent mathematical
 replays and the hypotheses still open on arbitrary inputs.
 
 \bibliographystyle{unsrturl}
