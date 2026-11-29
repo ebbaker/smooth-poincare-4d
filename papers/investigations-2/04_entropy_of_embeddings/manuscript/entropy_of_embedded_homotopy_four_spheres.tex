@@ -1,0 +1,273 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Entropy of Embedded Homotopy Four-Spheres}
+\author{Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Every smooth homotopy four-sphere embeds in Euclidean five-space. The
+inclusive entropy threshold $4/e$ recognizes a single embedded image,
+and the corresponding infimum criterion is strict. Product limits of
+thin two-cell neighborhoods meet or exceed this threshold. Flattened
+ellipsoids and oscillatory shears distinguish entropy from total
+absolute curvature and its index-two part on the same image.
+\end{abstract}
+
+\section{Embeddings and the recognition threshold}
+
+Let $M$ be a smooth closed connected homotopy four-sphere. For an image
+$\Sigma=F(M)\subset\mathbb R^5$ of a smooth embedding, use Euclidean
+four-area with multiplicity one and set
+\[
+ \begin{aligned}
+ F_{a,t}(\Sigma)&=(4\pi t)^{-2}\int_\Sigma e^{-|x-a|^2/(4t)}\,d\mathcal H^4(x),\\
+ \lambda(\Sigma)&=\sup_{a\in\mathbb R^5, t>0} F_{a,t}(\Sigma), \qquad I_{\rm ent}(M)=\inf_F\lambda(F(M)).
+ \end{aligned}
+\]
+The Gaussian test in dimension $n$ has normalizing factor $(4\pi t)^{-n/2}$.
+Translations and positive dilations leave entropy invariant by a change
+of center and scale.
+
+\begin{proposition}[Embedding and its bounded side]
+The embedding space in this infimum is nonempty. For every embedding,
+the closure of its bounded complementary component is diffeomorphic to
+$B^5$ if and only if $M$ is diffeomorphic to $S^4$.
+\end{proposition}
+\begin{proof}
+Kervaire's Theorem 3 gives a smooth contractible five-manifold $C$ with
+boundary $M$ \cite{kervaire}. The rounded product $C\times[-1,1]$ is a
+contractible smooth six-manifold $D$ with boundary the double of $C$.
+Its boundary is simply connected by van Kampen, using the two copies of
+$C$ and a connected collar of $M$. Remove an interior coordinate
+six-ball. The complement is simply connected, again by van Kampen
+using the new spherical boundary, and each boundary inclusion is a
+homology equivalence. For the inner boundary this follows by excision
+and the homology sequence of the pair, and for the outer boundary by
+Poincar\'e--Lefschetz duality. The inclusions are homotopy equivalences
+by the simply connected Whitehead theorem. The smooth simply connected
+$h$-cobordism theorem in cobordism dimension six gives a product
+\cite[Theorem 1.1]{smale}, so regluing the coordinate ball to its inner
+end gives $D\cong B^6$. The seam $M\times\{0\}$ in $\partial D\cong S^5$
+misses a point. Stereographic projection gives the claimed embedding.
+For the bounded-side criterion apply the ambient-dimension-five smooth
+Sch\"onflies corollary to the compactified image of a smooth embedding
+of the \emph{standard} $S^4$ in $S^5$ \cite[Corollary (1.3)]{schoenflies}.
+The converse follows by taking the boundary of a smooth five-ball.
+\end{proof}
+
+\begin{theorem}[Recognition for a homotopy sphere]
+Writing $c_*=4/e$, one has
+\[
+ M\cong S^4\quad\Longleftrightarrow\quad
+ \exists F:\lambda(F(M))\le c_*\quad\Longleftrightarrow\quad
+ I_{\rm ent}(M)<c_*.
+\]
+Moreover, $I_{\rm ent}(S^4)=32/(3e^2)$, attained by a round sphere.
+A smooth type with $I_{\rm ent}=c_*$ would have an unattained infimum.
+\end{theorem}
+\begin{proof}
+Use Chodosh--Mantoulidis--Schulze \cite[Corollary 1.5 in v2]{cms}
+for a closed connected smooth embedded hypersurface of dimension four.
+At $\lambda\le\lambda(S^3)$ it is smoothly isotopic to a round sphere.
+At $\lambda\le\lambda(S^2)$ it is smoothly isotopic to a standard
+handlebody boundary. The handlebody here is five-dimensional, a
+boundary connected sum of $B^4\times S^1$ with a five-ball; the
+definition in the pinned text has indices one too small for an
+$n$-dimensional hypersurface. In particular each one-handle adds a
+$\mathbb Z$ summand to the first homology of the four-dimensional
+boundary, so the homotopy sphere has no one-handles. The recognition
+statement allows an initial smooth perturbation in the flow
+construction. Its conclusion concerns the original smooth type.
+
+For the round $S^n(\sqrt{2n})$ the centered Gaussian at time one
+maximizes the entropy by the compact shrinker maximum
+\cite[Lemma 7.10 and proof]{cm}. Integration gives
+$\lambda(S^n)=|S^n|(n/(2\pi e))^{n/2}$. Thus $\lambda(S^2)=4/e$
+and $\lambda(S^4)=32/(3e^2)<4/e$. The standard type therefore has
+an embedding strictly below $c_*$. An infimum strictly below $c_*$
+supplies an individual embedding below it. Bernstein--Wang's sharp
+hypersurface inequality \cite[Theorem 1.1 in v2]{bw} applies to smooth
+closed hypersurfaces in dimensions two through six, with equality
+precisely for round spheres up to translation and scaling. This
+identifies the standard value. If an image attained an infimum of
+$c_*$, recognition would give the standard type, whose infimum is
+strictly smaller.
+\end{proof}
+
+The corresponding generic-flow statement at $\lambda\le2$ concerns
+arbitrarily small smooth normal graph perturbations and all flows in
+the class specified by Corollary 1.19 of \cite{cms}. This consists of unit-regular, cyclic integral Brakke flows initialized by the graph and weakly approximable by flows from disjoint closed embedded hypersurfaces converging smoothly to it. Every selected graph has a nonempty such class. The round
+cylindrical tangents in dimension four have factors $S^j$ with
+$j=1,2,3,4$ and Euclidean factors of dimension $4-j$. The argument for
+the recognition threshold uses the global isotopy conclusion. At the inclusive endpoint the input graph can be chosen of entropy strictly below the two-axis cylinder threshold, so only spherical and one-axis neck singularities remain. Daniels--Holgate surgery applies to a closed smoothly embedded initial hypersurface with a unit-regular cyclic integral Brakke flow having only multiplicity-one spherical and neck singularities \cite[Theorems 1.2, 5.5 and 5.9]{dh}. The isotopy across the surgery description is the CMS conclusion. Local surgery at a nondegenerate
+higher-cylinder singularity and almost-flow constructions under
+initial strict mean convexity allow different hypotheses. The primary
+literature search dated 27 November 2026 left the recognition band for
+arbitrary embeddings at the stated threshold.
+
+\section{Two-cell regions and the global Gaussian test}
+
+Suppose an image contains the product
+$B_R^2(0)\times S^2_\epsilon(0)\subset\mathbb R^2\times\mathbb R^3$
+in an orthogonal affine splitting. At center zero and
+$t=\epsilon^2/4$, its contribution is
+\[
+ (\pi\epsilon^2)^{-2}
+ \pi\epsilon^2(1-e^{-R^2/\epsilon^2})
+ \cdot4\pi\epsilon^2e^{-1}
+ = \frac4e(1-e^{-R^2/\epsilon^2}).
+\]
+All other contributions are nonnegative. For two disjoint such patches
+over the same tangential disk with normal centers $3\epsilon$ apart,
+the second normal sphere lies within $4\epsilon$ of the first center.
+If $R\ge4\epsilon$, the total test is at least
+\[
+ \frac4e(1-e^{-16})(1+e^{-15})>4/e,
+\]
+since $e>1+e^{-15}$. This excludes the specified placement for an
+image in the recognition band.
+
+More generally, suppose rescaled images contain patches converging
+smoothly with multiplicity one on compact subsets to
+$\mathbb R^2\times\Gamma$, with $\Gamma\subset\mathbb R^3$ a fixed
+smooth closed embedded surface. For each chosen center and time,
+restrict the limiting Gaussian first to a compact subset, pass to
+the lower limit, and exhaust the product. Rescaling preserves entropy,
+and positivity allows discarded pieces of each image. The two planar
+coordinates integrate to one in the normalized Gaussian, so taking
+the supremum over centers and times gives
+\[
+ \liminf_j\lambda(\Sigma_j)\ge\lambda(\Gamma)\ge4/e .
+\]
+The second inequality is \cite[Theorem 1.1 in v2]{bw} in dimension two
+and is strict for fixed nonround $\Gamma$. For a round normal sphere
+over a $k$-cell, $0\le k\le 2$, the complete orthogonal product has
+entropy $\lambda(S^{4-k})$ by the same factorization and its centered
+optimal time is $\epsilon^2/(2(4-k))$.
+
+For $A_a(r)=\mathcal H^4(\Sigma\cap B_r(a))$, layer integration gives
+\[
+ F_{a,t}(\Sigma)=(4\pi t)^{-2}\int_0^\infty
+ \frac{r}{2t}e^{-r^2/(4t)}A_a(r)\,dr.
+\]
+This follows by writing the Gaussian as the integral of its negative
+radial derivative and interchanging nonnegative integrals. Thus an
+all-center area-ratio bound $A_a(r)\le c_*|B_1^4|r^4$ suffices.
+The bound is stronger than the Gaussian test: a centered ball just
+enclosing the unit round sphere gives ratio tending to $16/3$.
+Even an exact product over $B_R^2$ with $R\ge\epsilon$ has at least
+$4\pi^2\epsilon^4$ in the radius-$\sqrt2\epsilon$ ball, twice the
+four-ball comparison area.
+
+The minus Miller--Schupp presentation provides framed attaching maps
+and an abstract thickening with boundary. The results above impose
+conditions on Euclidean images, including relative placement of
+patches. The open named test requires one embedding of the full
+boundary with $F_{a,t}\le4/e$ for every center and positive time.
+The thin two-cell limit consumes the entire budget already in a
+regular region when the normal cross section is round.
+
+\section{Entropy and two curvature integrals on the same image}
+
+For an oriented embedded hypersurface, let $A$ denote its shape
+operator. Define
+\[
+ \tau(\Sigma)=\frac{2}{|S^4|}\int_\Sigma|\det A|\,d\mathcal H^4,qquad
+ I_2(\Sigma)=\int_{\operatorname{sig}A=(2,2)}\det A\,d\mathcal H^4 .
+\]
+Both quantities are invariant under reversal of the normal. The
+factor two in $\tau$ accounts for the two normal signs in the height
+count. On an embedded closed sphere the outward Gauss map assumes
+every direction at a support plane, so the area formula gives
+$\tau\ge2$.
+
+\begin{proposition}
+There is a strictly convex embedded standard sphere with $\tau=2$
+and $I_2=0$ whose entropy is greater than $4/e$. There are embeddings
+of the standard sphere whose entropies tend to $32/(3e^2)$ and for
+which both $\tau$ and $I_2$ tend to infinity.
+\end{proposition}
+\begin{proof}
+Consider the ellipsoid $E_L=\{(y,z):|y|^2/L^2+L^2z^2=1\}$,
+$L>1$. For $Q=\operatorname{diag}(L^{-2}I_4,L^2)$
+the Gauss map sends $x$ to $Qx/|Qx|$, with inverse
+$u\mapsto Q^{-1}u/\sqrt{u^TQ^{-1}u}$. Its Jacobian is $|\det A|$.
+Convexity and this diffeomorphism give the stated curvature values.
+Both graphical sheets over $B_L^4$ have height of magnitude at most
+$L^{-1}$ and volume element at least $dy$. Radial integration gives
+\[
+ \lambda(E_L)\ge F_{0,1}(E_L)\ge
+ 2e^{-1/(4L^2)}\big[1-(1+L^2/4)e^{-L^2/4}\big].
+\]
+This tends to two from below as an estimate. At $L=4$ it exceeds
+$4/e$ using $e^{-1/64}>63/64$, $e^4>32$, and $e>5/2$.
+
+For the reverse test shear the unit sphere by the global
+diffeomorphism
+$\Phi_k(y,z)=(y,z+u_k(y))$,
+$u_k(y)=k^{-3/2}\sum_{i=1}^4\cos(ky_i)$.
+Both $\Phi_k$ and its inverse have Lipschitz constant at most
+$K_k=1+2/\sqrt{k}$. For any such $K$-bilipschitz ambient map and
+every center $a=\Phi(b)$, the Gaussian distance bound and the
+four-dimensional area distortion give
+\[
+ F_{a,t}(\Phi\Sigma)\le K^8F_{b,K^2t}(\Sigma),\qquad
+ K^{-8}\lambda(\Sigma)\le\lambda(\Phi\Sigma)\le K^8\lambda(\Sigma).
+\]
+The second inequality pair uses the inverse as well, hence controls
+all centers and scales. It shows convergence to the spherical value.
+
+On a fixed cube contained in $B_{1/2}^4$ the sheared upper
+hemisphere is the graph of $v=\sqrt{1-|y|^2}+u_k(y)$. Where the first
+two cosines exceed $1/2$ and the last two are below $-1/2$,
+$D^2u_k$ has two eigenvalues of each sign, all of magnitude at least
+$\sqrt{k}/2$. The Hessian of the sphere graph is bounded, so by the
+minimax characterization the inertia persists and all eigenvalues of
+$D^2v$ have magnitude at least $\sqrt{k}/4$ for large $k$.
+Counting entire periods in each coordinate gives this region a uniform
+positive four-volume. The graph metric is $I+Dv\otimes Dv$ and its
+second fundamental form is $D^2v/\sqrt{1+|Dv|^2}$. The resulting
+absolute Gauss--Kronecker density is
+$|\det D^2v|(1+|Dv|^2)^{-5/2}\,dy$.
+With uniformly bounded slopes and signature $(2,2)$ its integral
+over the region is bounded below by a positive multiple of $k^2$.
+This proves both divergences.
+\end{proof}
+
+Thus entropy ceilings above the round value give no uniform bound
+on either curvature integral on the given image. Universal strict
+entropy entry, if it held, would be equivalent to smooth Poincar\'e.
+
+\paragraph{Evidence and provenance.}
+Drafted for Edward B. Baker III with OpenAI Codex assistance at
+baseline \texttt{2056b01}, 29 November 2026. Exact serving variant
+and effort are unavailable. The mathematical inputs are ENT-E01,
+ENT-E02, ENT-B01 and ENT-B02, with the independent ENT-E05--E07
+replays and prescribed model and versions kept in their branch
+records. The comparison proofs have written replays. This edition
+records their results without extending their verification status.
+
+\begin{thebibliography}{9}
+\bibitem{kervaire} M. Kervaire, \emph{Smooth homology spheres and their
+fundamental groups}, Trans. Amer. Math. Soc. 144 (1969), 67--72.
+\bibitem{smale} S. Smale, \emph{On the structure of manifolds},
+Amer. J. Math. 84 (1962), 387--399.
+\bibitem{schoenflies} S. Smale, \emph{Differentiable and combinatorial structures on manifolds}, Ann. of Math. 74 (1961), 498--502.
+\bibitem{cms} O. Chodosh, C. Mantoulidis and F. Schulze,
+\emph{Mean curvature flow with generic low-entropy initial data II},
+\href{https://arxiv.org/html/2309.03856v2}{arXiv:2309.03856v2}.
+\bibitem{dh} J. M. Daniels-Holgate, \emph{Approximation of mean curvature flow with generic singularities by smooth flows with surgery}, Adv. Math. 410 (2022), 108715.
+\bibitem{cm} T. H. Colding and W. P. Minicozzi II,
+\emph{Generic mean curvature flow I: generic singularities},
+Ann. of Math. 175 (2012), 755--833.
+\bibitem{bw} J. Bernstein and L. Wang, \emph{A sharp lower bound for
+the entropy of closed hypersurfaces up to dimension six},
+\href{https://arxiv.org/abs/1406.2966v2}{arXiv:1406.2966v2}.
+\end{thebibliography}
+\end{document}

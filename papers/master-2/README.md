@@ -7,7 +7,7 @@ The second master asks one question. Does every smooth homotopy four-sphere $M$ 
 | [Research overview](research-overview/OVERVIEW.md) | The frame, the fixed setting and conventions shared by the second series, what is inherited with its evidence level, the route and its three gates. |
 | [Research plan](research-plan/PLAN.md) | The integration and gate tasks of the family `SP4-M2`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-M2` and its active gate decisions. The table below links the second-series registers. |
-| [Manuscript](manuscript/README.md) | Working draft with A1 and the conditional recognition theorem A2. [self_dual_pole_forms_and_smooth_poincare.tex](manuscript/self_dual_pole_forms_and_smooth_poincare.tex). |
+| [Manuscript](manuscript/README.md) | Pole-space and recognition theorems, the minimum transverse zero count, signed residual test and the boundary collar of the marked current. [self_dual_pole_forms_and_smooth_poincare.tex](manuscript/self_dual_pole_forms_and_smooth_poincare.tex). |
 | [Gate 3 and B08 continuation](continuation-notes/EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) · [Gate 2 continuation](continuation-notes/TWISTED_CIRCLE_20261127.md) | The bounded $n=2$ searches, the open marked surgery comparison, and the signed cap trace test for the original atlas. The Gate 2 note retains the separate marked-current and local-energy problem. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels and dated research milestones. |
 

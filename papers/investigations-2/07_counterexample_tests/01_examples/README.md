@@ -5,3 +5,5 @@ SP4-WEX asks whether a checkable disk for a named knot in standard \(B^4\), or a
 Use the [plan](research-plan/PLAN.md), the sole [progress register](research-progress/REGISTER.md) and the [dated continuation prompt](continuation-notes/CONTINUATION_20261127.md). The [parent](../README.md) integrates results. The [invariants child](../02_invariants/README.md) receives the exact boundary markings and certified genus upper bounds. [Sources and inputs](references/README.md) · [Milestones](DRAFT_HISTORY.md)
 
 The [29 November continuation](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#examples) starts from the signed $16n68278$ diagram and the classified two-birth movies. The [earlier geometric return](../continuation-notes/BASED_ROUTES_20261127.md) records the embedded native controls and the immersed four-section connector.
+
+[Manuscript](manuscript/README.md)

@@ -6,6 +6,7 @@
 
 | Start here | What it supplies |
 | --- | --- |
+| [Manuscript](manuscript/README.md) | The draft develops fixed-pole incidence, transverse-circle parity, flat transfer and its radial subtraction, and continuum certificates for the original profiles. The all-direction bound for original profile A includes the complete phase argument and finite box check. |
 | [Research overview](research-overview/OVERVIEW.md) | The objective, what is inherited with its evidence level, what still needs a global extension, and the place of this investigation in the route. |
 | [Research plan](research-plan/PLAN.md) | The bounded tasks of the family `SP4-ZERO`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-ZERO`. |
@@ -15,6 +16,6 @@
 
 **Ownership.** Owns the computation of pole forms on the standard sphere, the experiment behind gate 1 of the [second master](../../master-2/research-overview/OVERVIEW.md#the-route-and-its-gates), and the local and structural theory of the degeneracy set. It does not own the proofs of A1 and A2 ([01](../01_chiral_transfer_and_pole_forms/README.md)) or the pseudoholomorphic and fibration side of the zero set ([03](../03_lines_and_broken_fibrations/README.md)).
 
-**27 November 2026 return.** The [gate table for the second master](research-progress/handoffs/TO_MASTER2_GATE1_20261127.md) gives the two chiral energies, the Yamabe sign and continuum zero tests for two smooth deformations at a fixed marked pole. The [incidence argument](brainstorm/notes/B02_INCIDENCE.md) describes what closedness forces at the boundary of the directions with zeros. The [closing note](continuation-notes/CLOSING_20261127.md) identifies the surviving compact-core question. The [register](research-progress/REGISTER.md) owns status and independent readings.
+**27 November 2026 return.** The [gate table for the second master](research-progress/handoffs/TO_MASTER2_GATE1_20261127.md) gives the two chiral energies, the Yamabe sign and continuum zero tests for two smooth deformations at a fixed marked pole. The [incidence argument](brainstorm/notes/B02_INCIDENCE.md) describes what closedness forces at the boundary of the directions with zeros. The [closing note](continuation-notes/CLOSING_20261127.md) records the compact-core question as it stood at that return. The [independently replayed bound](../../master-2/notes/UNIFORM_POLE_BOUND_PROFILE_A_20261127.md) subsequently certifies the entire negative parameter segment of profile A at the same marked pole. The all-class bridge remains open. The [register](research-progress/REGISTER.md) owns status and independent readings.
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`.

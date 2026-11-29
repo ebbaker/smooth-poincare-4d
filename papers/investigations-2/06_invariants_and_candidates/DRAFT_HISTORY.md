@@ -23,3 +23,7 @@ Scientific content was imported, not produced by setup tasks. It comes from sect
 ## 29 November 2026 · Research planning
 
 Adopted the [signed closed-filtration comparison](../07_counterexample_tests/research-progress/handoffs/TO_06_FILTERED_SURGERY_COMPARISON_20261129.md) under INV-B03. A meridian normalization can proceed independently of the new marked diagram. The earlier B01 decision is retained. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+## 29 November 2026 · Manuscript integration
+
+Prepared the [working draft](manuscript/smooth_sphere_invariant_comparisons.tex) for Edward B. Baker III with OpenAI Codex assistance from `841d606..2056b01`. Exact editorial serving variant and effort unavailable. The draft derives the signed filtration bound and standard meridian scalar from the cited additivity and zero-framed unknot normalization. It also integrates the replayed rational prism comparisons, the exact satellite genus calculation and the scope of the negative-plane import.

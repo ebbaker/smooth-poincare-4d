@@ -49,3 +49,7 @@ A separate 47-move ledger from the signed \(n=3\) seed was checked against the e
 ## 29 November 2026 · Basis reductions between products and one-relator quotients
 
 For Edward B. Baker III, OpenAI Codex lead on 7088ed5, precise serving settings unavailable. CERT-E25–E31 compared the directed native and AK graphs, tested a higher excursion from the Carreras native ledger, and evaluated 319 designated shared-relator joins. A class-two calculation modulo 29 and an explicit pair of two-by-two matrices modulo 43 each separate the last pair that survived degree-nine permutation tests. Every one of the 31 signed held classes has trivial outer stabilizer. [Owner return and replays](research-progress/handoffs/TO_MASTER2_NATIVE_PEAKS_20261129.md)
+
+## 29 November 2026 · Manuscript integration
+
+Prepared the [working draft](manuscript/marked_prism_and_presentation_certificates.tex) for Edward B. Baker III with OpenAI Codex assistance from `841d606..2056b01`. Exact editorial serving variant and effort unavailable. The draft gives the framed prism transfers and word reductions, the marked presentation thickening, the exact basis comparison and the held-relator obstruction. The checks retain the directed search bounds and the distinction between the two (n=2) endpoints and the separate (n=3) control.

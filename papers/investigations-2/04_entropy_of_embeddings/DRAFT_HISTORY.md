@@ -19,3 +19,5 @@ For Edward B. Baker III with OpenAI Codex assistance, baseline 6a422ce7814f. Exa
 - ENT-E06. Integrated the [two-normal curvature replay](reviews/E06_CURVATURE_REPLAY.md) and sent the result to first-series 04.
 - ENT-E07. Integrated the [independent embedding replay](reviews/E07_EMBEDDING_REPLAY.md). Sent formal statement and ledger requests and closed the five continuation components in the [register](research-progress/REGISTER.md).
 - CERT [acknowledged](../05_certificates/research-progress/handoffs/TO_01_02_03_04_SOURCE_ACCEPTANCE_20261127.md) the natural-language thresholds, actual flow class and embedding notes. The shared bibliography write and Lean acceptance remain with their owners.
+
+- 29 November 2026. Integrated the branch’s recorded analytical results in the [working manuscript](manuscript/entropy_of_embedded_homotopy_four_spheres.tex) on baseline `2056b01`. Drafted for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort were unavailable.

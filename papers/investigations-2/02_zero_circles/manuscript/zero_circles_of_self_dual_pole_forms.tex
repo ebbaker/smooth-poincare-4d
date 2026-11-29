@@ -1,0 +1,524 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\setlength{\emergencystretch}{1em}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Zero Sets of Self-Dual Pole Forms}
+\author{Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A compact incidence space records the directions of normalized pole
+forms with a zero. Its boundary consists of directions with degenerate
+spatial zeros, whose possible first jets are constrained by closedness.
+On the standard four-sphere a flat transfer equation and finite
+rational enclosures certify the marked infinity pole of two original
+nonsymmetric profiles, including all coefficient directions over the
+full negative parameter segment of profile A.
+\end{abstract}
+
+\section{Incidence at a fixed pole}
+
+Let $M$ be a smooth closed connected oriented homotopy four-sphere,
+$c$ a smooth Riemannian conformal class and $p\in M$. Use the normalized
+pole existence and recognition theorems A1 and A2 of investigation 01.
+The pole space has a fixed three-dimensional real coefficient space
+$U$ with norm from the leading constant in an oriented inverted chart.
+Write $X=M\setminus\{p\}$ and $A(q):U\to\Lambda^+_q$ for evaluation.
+The three leading expansions in A1 give one compact core outside
+which $A$ is injective, uniformly for all unit $u$.
+
+\begin{proposition}
+Define $H=\{q:\operatorname{rank}A(q)<3\}$ and
+$\mathcal I=\{(q,\ell):A(q)\ell=0,\ \ell\in\mathbb P(U)\}$.
+Then $\mathcal I$ and its direction image $D$ are compact.
+The fibre over $q\in H$ is its full projective kernel. Every spatial
+zero over $\partial D$ has derivative rank zero or two.
+At a rank-two evaluation with $d\det A\ne0$, the kernel map
+$\kappa$ is smooth on the local hypersurface $H$ and satisfies
+\[
+ \operatorname{rank}d\kappa_q=\operatorname{rank}D_q\omega_u-1
+ \quad(0\ne u\in\ker A(q)).
+\]
+\end{proposition}
+\begin{proof}
+Incidence is a closed subset of the product of the compact core and
+the projective coefficient plane. Its complement in the direction
+plane consists of zero-free directions. At any zero with surjective
+spatial derivative, solve the three equations on a transverse
+three-disk by the implicit function theorem for nearby directions.
+Such a direction lies in the interior of $D$. At a zero a rank-one
+derivative would be $\alpha\otimes\beta$ for a covector $\alpha$
+and a nonzero self-dual form $\beta$. Alternation then gives
+$\alpha\wedge\beta=0$, impossible since $\beta$ is nondegenerate.
+This proves the boundary statement.
+
+At a rank-two point choose frames putting $A(q)$ in
+$\operatorname{diag}(1,1,0)$. The derivative of its determinant
+is the cokernel component of $L=D_q\omega_u$, up to nonzero scale.
+If it is nonzero, $T_qH$ is the kernel of this component, so
+$L(T_qH)$ has dimension $\operatorname{rank}L-1$. A normalized local
+generator $u(q')$ of the kernel is smooth by the nonzero minor.
+Differentiating $A(q')u(q')=0$ along $H$ gives $A\,du=-L|_{T_qH}$.
+The induced map from $U/\ker A$ to $\operatorname{im}A$ is an
+isomorphism, proving the identity.
+\end{proof}
+
+At a rank-one point split off an invertible scalar minor $a$ and put
+$B=F-ca^{-1}b$ for the remaining $2\times2$ Schur complement, where
+$A=\left(\begin{smallmatrix}a&b\\c&F\end{smallmatrix}\right)$.
+If $dB$ is invertible, the four entries give coordinates and $H$ is
+the cone $\det B=0$. Incidence near the apex is
+$\{(B,\ell'):B\ell'=0\}$, locally the rank-two vector bundle
+$\operatorname{Hom}(\mathbb R^2/\ell',\mathbb R^2)$ over $\mathbb{RP}^1$.
+The true direction is $[(-a^{-1}bu',u')]$ with $u'\in\ell'$.
+Its spatial dependence matters: at the apex the direction
+differential has tangent equation $Lv+A\dot u=0$, and the induced
+$L$ on the cokernel is $dB(\cdot)u'$. The coordinate model alone
+does not determine the rank of the direction projection.
+
+If all zeros of all directions are transverse, $D$ is both open and
+closed and hence empty or all of $\mathbb{RP}^2$. If all zeros of
+one direction are transverse, its zeros form finitely many circles
+by compactness and the implicit function theorem. On a hypothetical
+exotic sphere A2 forces $D=\mathbb{RP}^2$ at every marked pair
+$(c,p)$. This forces surjectivity of the single-valued kernel map
+when all ranks on $H$ are two. Refuting the bridge on the standard
+sphere would require one positive subcritical class for which
+every pole and every projective direction has a zero. A transverse
+three-disk with nonzero local degree can certify zero persistence
+in a controlled parameter neighborhood. An all-pole refutation
+would require covering the entire compact marked direction bundle.
+
+\section{Structure of a transverse zero circle}
+
+In an oriented orthonormal frame along a zero arc, write $s$ for
+unit tangent coordinate and $x_i$ for normals. The first jet is
+$\sum L_{ij}x_j\beta_i$, with
+$\beta_i=ds\wedge dx_i+dx_j\wedge dx_k$ for cyclic $(i,j,k)$.
+Alternation gives the symmetry and zero trace of $L$.
+Transversality makes it invertible. Orient the tangent so that
+$\det L<0$; the single negative eigenline then defines parity.
+The full oriented normal bundle is trivial over a circle, while the
+negative line may be trivial (even) or M\"obius (odd).
+Honda's flat models \cite[Theorems 6--7]{honda} use
+$x_1\beta_1+x_2\beta_2-2x_3\beta_3$ modulo pure translation or
+translation composed with $(x_1,x_2,x_3)\mapsto(x_1,-x_2,-x_3)$.
+The normal-form deformation in that source has fixed zero set
+and absolute class. Perutz's supported deformation on a zero arc
+gives a smooth coordinate model at its endpoint
+\cite[Lemma 3.1]{perutz}. At an initial transverse zero the
+ratio of positive eigenvalues can obstruct smooth equivalence.
+Indeed an oriented tangent map between the germs preserves
+the positive plane of the first jet and hence is $cQ$ with $c>0$
+and $Q$ orthogonal. Then the normal operators transform by
+$c^3Q_N^{-1}LQ_N$, by the two covector factors and the derivative
+argument. The realizable diagonal jets $(1,2,-3)$ and $(1,1,-2)$
+have distinct positive eigenvalue ratios.
+
+To apply Perutz's closed parity theorem \cite[Theorem 1.8]{perutz},
+straighten the A1 end by cutting off its decaying primitive. The
+correction on an end annulus of radius $R$ is $O(R^{-2})$ and
+preserves positive square for large $R$. Replace an oriented
+Darboux ball in $S^2\times S^2$ by the retained core along their
+common collar, with opposite induced boundary orientations. A ball
+with collar fits inside a product of area disks. The form on the
+cap is symplectic and the original transverse jets are unchanged.
+The core has $H^1=H^2=0$ over $\mathbb R$. Mayer--Vietoris and the
+two product spheres give $b_1=0$, $b^+=1$. The number of even circles
+is therefore even. In particular a single transverse zero circle
+is twisted. The parity theorem is conditional on the transverse
+hypothesis. The closed harmonic-family metric genericity theorem
+\cite[Proposition 1 and Corollary 2]{lebrun} assumes $b^+\ge1$
+and normalized cohomology classes. Its Fredholm projection does
+not give genericity for singular pole forms on a homotopy sphere.
+
+\paragraph{One-parameter local models.}
+In the birth and saddle normal forms of \cite[\S2.1--2.2]{perutz},
+use $0<\epsilon\le1/2$ and the open unit ball. The three spanning
+forms of the birth have wedge matrix after division by twice the
+oriented volume with diagonal $1,1+\epsilon x_3,1$ and sole
+off-diagonal coefficient $-\epsilon x_1/2$ in the first two entries.
+For the saddle the sign of $\epsilon x_3$ is reversed. The leading
+two-by-two determinant is at least $1-1/2-1/16=7/16$ in either
+case, so the span is positive. Closedness follows by cancellation
+of the derivatives of the quadratic coefficient with the linear
+terms in $x_4$. The zero surface in space and parameter is
+$x_2=x_4=0$, $t=x_1^2+x_3^2$ for the birth and
+$t=x_1^2-x_3^2$ for the saddle. At the critical point the spatial
+derivative has rank two and the parameter derivative supplies
+the third direction. The restriction of the parameter to these
+surfaces has Morse index zero and one respectively.
+
+The displayed birth varies the boundary data of its ball.
+For a supported endpoint insertion even from an initially
+symplectic form, Taubes's Proposition 2.1 uses a Darboux chart
+disjoint from the original zeros \cite{birth}. Its inner
+model in complex coordinates has the isolated zero-circle
+equations $w=0$, $|z|^2=\epsilon$. Along the circle the derivative
+of $|z|^2$ is nonzero and the real-linear map
+$w\mapsto zw-R\bar w$ is invertible for $R>|z|$, yielding
+transversality. The annular cutoffs give equality to the original
+form near the chart boundary. The difference is exact by
+$H_c^2(\mathbb R^4)=0$. Perutz's relative saddle
+\cite[Theorem 1.4]{perutz} joins arcs in one or two circles
+and may split from $n\ge1$ or merge from $n\ge2$. Closedness and the marked end can be retained through these supported
+changes, with the realizing conformal structure allowed to
+change. The local saddle alone leaves a positive circle count.
+
+\section{The flat transfer and its continuum fixed point}
+
+Use oriented Euclidean coordinates $(x_0,y_1,y_2,y_3)$ on the
+punctured standard sphere, with an orientation-correcting reflection
+after inversion from a positive chart. In the orthonormal bases
+$E_i^\pm=(dx^{0i}\pm dx^{jk})/\sqrt2$ for cyclic $(i,j,k)$,
+let $C_\pm(\xi)$ have columns $\sqrt2\,\iota_\xi E_i^\pm$.
+A closed Fourier symbol has equal contracted plus and minus parts.
+Both scaled contractions identify their chiral space isometrically
+with $\xi^\perp$ for $|\xi|=1$. Thus the multiplier of flat transfer is
+$T(\xi)=C_+^{\mathsf T}C_-/|\xi|^2$ for $\xi\ne0$,
+whose numerator at $\xi=(a,b,c,d)$ is
+\[
+ N(\xi)=\begin{pmatrix}
+ a^2+b^2-c^2-d^2&2(bc-ad)&2(bd+ac)\\
+ 2(bc+ad)&a^2-b^2+c^2-d^2&2(cd-ab)\\
+ 2(bd-ac)&2(cd+ab)&a^2-b^2-c^2+d^2
+ \end{pmatrix}.
+\]
+It is even, orthogonal and has determinant one by continuity
+from $e_0$. It equals minus the pullback from anti-self-dual to
+self-dual two-forms by reflection in $\xi^\perp$. In the convention
+$\widehat{\partial_i f}=i\xi_i\hat f$, differentiating
+$1/(4\pi^2|x|^2)$ by $-N(\partial)$ gives the kernel
+$-2T(x)/(\pi^2|x|^4)$ away from the origin, since the trace of each
+quadratic coefficient in $N$ is zero. An integer polynomial check
+uses seven tensor nodes per variable for identities of degree at
+most six after clearing denominators.
+
+If the positive space is the graph of a smooth compactly supported
+map $\mu:\Lambda^+_0\to\Lambda^-_0$ with $\|\mu\|_\infty<1$,
+then the normalized form with constant leading coefficient $u$
+has components $(u+T\psi,\psi)$, where
+\[
+       (I-\mu T)\psi=\mu u.
+\]
+The Fourier isometry gives an $L^2$ Neumann inverse, and the
+equation gives compact support of $\psi$. To obtain regularity,
+a difference quotient satisfies
+$(I-\mu(\cdot+h)T)D_h\psi=(D_h\mu)(u+T\psi)$.
+Uniform inversion bounds one weak derivative. Iteration on
+derivatives, using the product rule and commutation with
+translations, gives smoothness. The off-support kernel then
+gives $T\psi=O(r^{-4})$. This is the physical A1 solution by
+its leading coefficient and uniqueness. Alternatively the
+difference between the A1 plus remainder and $T\psi$ is smooth
+flat closed self-dual, hence coefficientwise harmonic, and
+vanishes by decay.
+
+\paragraph{Radial comparison.}
+Set $z=(1+r^2)^{-1}$, $A=1+\varepsilon z(1-z)$, $\varepsilon>-4$,
+and $\sigma_i=r^{-2}\iota_x(\sqrt2 E_i^+)$, so
+$d\sigma_i=2\sigma_j\wedge\sigma_k$. For
+$dr^2+r^2(A^2\sigma_1^2+\sigma_2^2+\sigma_3^2)$ the graph is
+$T(x)^{\mathsf T}\operatorname{diag}(m,-m,-m)$ with
+$m=(A-1)/(A+1)$. The normalized forms are
+$d(f_i\sigma_i)/(2\sqrt2)$. The chiral equation gives
+$f_i'=2\alpha_i f_i/r$, $\alpha=(A,A^{-1},A^{-1})$, so
+\[
+ f_1/r^2=e^{-\varepsilon z},\qquad
+ f_2/r^2=f_3/r^2=\exp\!\left(\varepsilon\int_0^z
+       \frac{dv}{1+\varepsilon v(1-v)}\right).
+\]
+The Cartesian plus and minus matrices are
+$\operatorname{diag}(f_i(1+\alpha_i)/(2r^2))$ and
+$T^{\mathsf T}\operatorname{diag}(f_i(\alpha_i-1)/(2r^2))$.
+The plus entries are positive with regular limiting values, so
+the triple is everywhere independent at this pole. For
+$\varepsilon\ne0$ the original minus correction has norm of order
+$r^{-2}$ in each nonzero direction. Its squared radial integral
+diverges logarithmically. Writing
+$f_i=r^2+c_i+O(r^{-2})$, $c=(-\varepsilon,\varepsilon,\varepsilon)$,
+subtract $\beta_i=d(\chi c_i\sigma_i)/(2\sqrt2)$ with $\chi=1$
+near infinity and zero near the origin. The closed remainder is
+$O(r^{-4})$ and its minus part obeys the corrected equation
+$(I-\mu T)\zeta_i=\mu(E_i^++\beta_i^+)-\beta_i^-$ in $L^2$.
+The periodic calculation of the original graph assigns a
+constant-mode constraint and samples only on prescribed grids.
+It does not implement this continuum subtraction.
+
+\section{The two marked profiles and geometric membership}
+
+Let
+\[
+ h(s)=\begin{cases}
+ 1-3s^2/2+3|s|^3/4 & |s|\le1,\\
+ (2-|s|)^3/4 & 1<|s|\le2,\\
+ 0 & |s|>2,
+ \end{cases}
+\]
+and let $\rho$ be the probability density proportional to
+$\exp[-1/(1-(64s)^2)]$ on $|s|<1/64$ and zero elsewhere.
+Write $P(x)=\prod_{k=0}^3 h(x_k)$ and
+$F(x)=\sum_jw_j\prod_{k=0}^3 (h*\rho)(x_k-c_{j,k})$,
+where the centers are $0,e_0/2,2e_1/3,3e_2/4,4e_3/5$.
+Profile A uses weights $(16,8,4,2,1)/31$ and B uses
+$(16,-8,4,-2,1)/31$. The metric is
+$g_t=a^2dx_0^2+|dy|^2$ with $a=(1+tF)/(1-tF)$.
+For $|t|<1$ it is smooth, positive and Euclidean near infinity.
+Its compact conformal representative is $\Omega^2g_t$ with
+$\Omega=2/(1+|x|^2)$. Its graph is $\mu=tF I_3$ and its unit
+chiral coefficients are $(1-tF)V_tu$ where $V_tu=u+T\psi$.
+
+In the Fourier integral norm $\|F\|_{A}=\int|\widehat F|$,
+$\|F\|_{A}\le b$ with
+$b^2=\sum_{i,j}w_iw_j P(c_i-c_j)$.
+Indeed $h$ is $3/2$ times the fourth convolution of the centered
+unit interval indicator. The resulting probability Fourier measure
+of $P$ is nonnegative, and Cauchy--Schwarz on its translation
+polynomial gives the formula after discarding the bounded mollifier
+factor. The fractions are $b_A^2=4403963/6150400$ and
+$b_B^2=54360023/276768000$. Put $v=|t|b$.
+The Fourier integral norm is submultiplicative and $T$ is
+contractive there, so $\|V_t-I\|_{A}\le v/(1-v)$.
+For any unit column, Fourier inversion and the physical coframe give
+\[
+ \inf_{x,|u|=1}|\omega_{t,u}(x)|_{g_t}
+ \ \ge\ d\max(0,(1-2v)/(1-v)),\qquad d=1-v,
+\]
+and $d=1$ for A with $t\le0$. The infimum is at most the limiting
+value one. This certifies B on $[-5/16,3/4]$ and A on
+$(-1/(2b_A),5/16]$. For the negative A endpoint the same kernel
+estimate controls the exterior of the compact region at distance
+less than $5/4$ from $\operatorname{supp}F$:
+$\|\psi\|_1\le |t|(\|F\|_1+\|F\|_2\|\psi\|_2)<6$ by
+$\|\psi\|_2\le |t|\|F\|_2/(1-v)$,
+$\|F\|_1\le(3/2)^4$, $\|F\|_2\le(151/140)^2$ and
+$v<16/25$. Thus the norm there is at least
+$1-12/(\pi^2(5/4)^4)>49/100$. The next section supplies a global
+bound on this same class and parameter segment.
+
+In the coframe $(a\,dx_0,dy)$ the connection forms are
+$\omega_{0i}=a_i\,dx_0$, $\omega_{ij}=0$. With sphere-positive
+curvature, $R_{0i0j}=-a_{ij}/a$ are the only independent
+components and $R_g=-2\Delta_y a/a$. The two chiral Weyl blocks
+are $-(D_y^2a)_0/(2a)$. For Hilbert--Schmidt Weyl energy $e$
+of either chirality, normalized by $T_*=4\pi^2$,
+\[
+ \frac e{T_*}=\frac{1}{16\pi^2}
+       \int_{\mathbb R^4}\frac{|(D_y^2a)_0|^2}{a}\,dx .
+\]
+This integral is conformally invariant under compactification.
+Talenti's Euclidean inequality \cite[\S0, (1)--(2)]{talenti}
+gives $\|z\|_4^2\le S^2\|Dz\|_2^2$ with $S^2=\sqrt6/(8\pi)$.
+The Yamabe numerator is
+\[
+ Q_g(z)=\int\big(6a^{-1}|\partial_0z|^2+6a|D_yz|^2
+                        -2(\Delta_y a)z^2\big)dx .
+\]
+For $m_0\le1/a$, $m_1\le a$ and $m=\min(m_0,m_1)$,
+$Q_g(z)\ge(6m/S^2-2\| (\Delta_y a)_+\|_2)\|z\|_4^2$.
+A second estimate integrates the scalar term by parts and uses
+$\ell a|D_yz|^2+4zD_ya\cdot D_yz\ge-4P_az^2/\ell$ with
+$P_a=|D_ya|^2/a$, $0<\ell<6$. Rescale each coordinate by the
+square root of its constant gradient coefficient and apply
+Talenti to obtain
+\[
+ Q_g(z)\ge
+ \left(\frac{(6m_0((6-\ell)m_1)^3)^{1/4}}{S^2}
+       -\frac4\ell\|P_a\|_2\right)\|z\|_4^2 .
+\]
+In either estimate a positive coefficient $K$ gives
+$Y(c)\ge\sqrt{m_0}K$. Conformal covariance identifies compact
+test functions away from the pole using $z=\Omega f$.
+Cutting off in a compact radius-$\delta$ ball costs
+$O(\delta^2)$ in squared gradient norm and gives density for the
+compact Yamabe quotient.
+
+For the moderate amplitudes, integrate the spline polynomials
+to obtain $\int h^2=151/140$, $\int(h')^2=3/2$, $\int(h'')^2=6$,
+$\int h^4=122559/160160$, $\int(h')^4=1233/1120$.
+Tensor products and averaging give $\|D_y^2F\|_2<7$ and
+$\||D_yF|^2\|_2<9/4$. With $s=|t|$, $m=(1-v)/(1+v)$,
+and the above $d$, the chain rule gives
+$\|D_y^2a\|_2\le D=14s/d^2+9s^2/d^3$.
+Thus $e/T_*\le D^2/(16\pi^2m)$ and $Q_g(z)$ is bounded below
+by $(6m/S^2-2D)\|z\|_4^2$ by integration by parts in the transverse
+coordinates. These bounds certify positive subcritical classes
+on $[-33/64,5/16]$ for A and $[-5/16,5/16]$ for B.
+
+For the two stress endpoints, use $32^4$ equal Cartesian cells
+in $[-3,3]^4$ containing the support of all nonflat integrands.
+On an axis cell $[l,r]$, each $(h*\rho)^{(j)}(x-c)$
+for $j=0,1,2$ is enclosed by the extrema of $h^{(j)}$ on
+$[l-c-1/64,r-c+1/64]$. Evaluate the endpoints and included
+knots $-2,-1,-2/3,0,2/3,1,2$. Tensor products and signed sums
+give intervals for $F,F_i,F_{ij}$. Enclose
+$a_i=2tF_i/(1-tF)^2$ and
+$a_{ij}=2tF_{ij}/(1-tF)^2+4t^2F_iF_j/(1-tF)^3$.
+For the trace-free Hessian use
+$\frac13\sum_{i<j}(a_{ii}-a_{jj})^2+2\sum_{i<j}a_{ij}^2$.
+Outward interval products, reciprocals and square roots, and
+exact cell volumes, enclose the energy,
+$\int(\Delta_y a)_+^2$, $\int P_a^2$, and $m_0,m_1$.
+At unit $2^{-20}$ the verifier gives the following bounds,
+using the gradient estimate with $\ell=24/7$ for A and the
+direct Laplacian estimate for B:
+\[
+\begin{array}{c|c|c|c}
+ &t & e/T_* & Y\\ \hline
+ A&-3/4 &[0.00590,1.00731]&>2.21\\
+ B& 3/4 &[0.00183,1.30521]&>4.45 .
+\end{array}
+\]
+The original $16^4$ enclosure was inconclusive at each endpoint.
+The $17$ and $25$ point periodic grids give separate diagnostics;
+e.g. the finest sampled A endpoint minimum is $0.938061107$,
+with no continuum precision implied by the discrete residual.
+
+\section{A uniform all-direction bound for profile A}
+
+\begin{theorem}
+For the original profile A and $-3/4\le t\le0$, the physically
+normalized pole evaluation at the marked infinity point has
+smallest singular value at least $1/100$ at every spatial point
+off the pole.
+\end{theorem}
+\begin{proof}
+Let $\nu$ be the probability Fourier measure of the unmollified
+$P$. Its independent coordinate density is
+$(3/(4\pi))\operatorname{sinc}^4(\xi_i/2)$.
+For fixed $x$ write
+\[
+ H_x(\xi)=e^{ix\cdot\xi}\sum_j w_j e^{-ic_j\cdot\xi}
+            \prod_k\int \cos(\xi_k z)\rho(z)\,dz .
+\]
+Put $f=\mathbb EH_x=F(x)$ and $m=\mathbb EH_x^2$. The latter
+is the sum over pairs $i,j$ with weights $w_iw_j$ of the
+tensor $h*\rho*\rho$ at $2x-c_i-c_j$. Both $f,m$ are nonnegative,
+and $m\le\mathbb E|H_x|^2\le b_A^2$. The $n$th term in
+$u^{\mathsf T}(V_t-I)u$ is
+\[
+ t^n\mathbb E\left[
+   \Re\!\prod_{j=1}^n H_x(X_j)\,
+   u^{\mathsf T}T(S_n)\cdots T(S_1)u\right],
+ \qquad S_j=X_1+\cdots+X_j,
+\]
+with independent increments $X_j\sim\nu$. This is the Fourier
+Neumann series, whose order of partial sums follows by convolution.
+Simultaneous sign reversal conjugates the scalar product and leaves
+the transfer matrices invariant. Absolute convergence follows
+from $sb_A<1$, where $s=|t|$.
+
+Sign changes and exchangeability give $\mathbb ET(X_1)=0$.
+For a real unit $u$, $G=u^{\mathsf T}T(X_1)u$ is
+$2(q_0^2+(u\cdot q_{1:3})^2)-1$, with
+$q=X_1/|X_1|$. Put $\beta=\mathbb E q_0^2q_1^2$.
+Expanding by sign changes and using
+$4\mathbb E q_0^4+12\beta=1$ gives
+\[
+ \mathbb EG^2=8\beta+(1-24\beta)\sum u_i^4 .
+\]
+Since $1/3\le\sum u_i^4\le1$, it suffices to show
+$\beta>1/80$ for the bound $\mathbb EG^2\le4/5$.
+The absolute-frequency density on $[0,4]$ is bounded below
+by $(21/44)(1-z^2/24)^4$, by $\pi<22/7$ and
+$\sin y\ge y-y^3/6$ on $[0,2]$. On bin $[(i-1)/4,i/4]$
+the mass is at least $p_i=21(384-i^2)^4/(176\cdot384^4)$.
+On the four-dimensional bin $(i,j,k,l)$ the moment integrand
+is at least $(i-1)^2(j-1)^2/(i^2+j^2+k^2+l^2)^2$.
+Floor each product with $p_ip_jp_kp_l$ at scale $10^{12}$ and
+sum over indices $1$ through $16$ to obtain the rational lower
+bound $12645096577/10^{12}>1/80$.
+
+At $n=1$ center $\Re H_x$ by $f$ and apply Cauchy--Schwarz
+using this angular bound. For $n\ge2$, exchange $X_1,X_2$.
+The scalar factor and all sums after $S_1$ stay fixed, hence
+the first vector is averaged to
+$(T(X_1)+T(X_2))u/2$ in the expectation. Its mean squared
+norm is $1/2$ by independence, orthogonality and zero mean.
+On the other factor, independence gives
+$\mathbb E(\Re\prod H_x(X_j))^2\le(b_A^{2n}+m^n)/2$.
+Transporting the first vector by the remaining orthogonal
+matrices and applying Cauchy--Schwarz thus bounds each term
+by $(sb_A)^n\sqrt{1+(m/b_A^2)^n}/2$. Since $m/b_A^2\le1$,
+summing yields
+\[
+ |u^{\mathsf T}(V_t-I)u|
+ \le R_s(x):=
+ s\sqrt{\tfrac45((b_A^2+m)/2-f^2)}
+ +\frac{s^2}{2(1-sb_A)}\sqrt{b_A^4+m^2}.
+\]
+Both coefficients increase in $s$ up to $3/4$.
+
+For a box of center $z$ and half-width $w$, lower-bound $f$
+by replacing each spline factor by
+$h(|z_k-c_{i,k}|+w+1/64)$.
+Upper-bound $m$ using
+$h((|2z_k-c_{i,k}-c_{j,k}|-2w-1/32)_+)$.
+The probability convolution and radial monotonicity of $h$
+justify these bounds for the original mollifier. Outside
+$[-2,2]^4$ at least one argument of every $m$ term exceeds
+$2+1/32$ in absolute value, so $m=0$ and $f\ge0$.
+
+The full spatial check can be specified in integer arithmetic.
+At scale $Q=10^6$ put $B=\lceil Qb_A^2\rceil$,
+$B_u=\lceil\sqrt{QB}\rceil$. With $F_l/Q$ the downward-rounded
+lower bound for $f$ and $M_u/Q$ the upward-rounded $m$ bound
+capped by $B/Q$, the two contributions to $Q R_{3/4}$ are
+bounded by the integer ceilings of
+\[
+ \sqrt{\frac{9[Q(B+M_u)-2F_l^2]}{40}},\qquad
+ \sqrt{\frac{81Q^2(B^2+M_u^2)}{64(4Q-3B_u)^2}} .
+\]
+Start with $[-2,2]^4$ and split a rejected box into all sixteen
+children whenever the sum exceeds $990000$. Rational spline
+evaluation is exact on dyadic box endpoints, all centers
+and $1/64$-offsets. With coordinate denominator $7680$ the
+independent replay tests $427489$ boxes. The accepted leaf
+counts at depths 2 through 9 are
+$240,152,1176,6018,23434,72138,170589,127024$.
+Their normalized four-volumes sum to the root volume.
+The exterior bound is $952599/Q$, using $F_l=M_u=0$.
+Hence the uniform upper bound is $99/100$.
+Finally $|V_tu|\ge u^{\mathsf T}V_tu\ge1/100$ and
+$1-tF\ge1$, which gives the asserted physical margin.
+\end{proof}
+
+The theorem and the B estimate cover all original sampled
+classes at their fixed pole. The marked normalized conformal
+class of spherical pullbacks provides a different limitation:
+the flow of a compactly supported vector field
+$\chi x_0\partial_0$ fixing the end yields derivative
+$\operatorname{diag}(e^\tau,1,1,1)$ at the origin for
+$\chi=1$ there. The pullback metric is conformally flat, yet
+its pointwise graph norm at the origin approaches one and
+bounds its Fourier norm from below. The pulled-back constant
+forms are the actual marked pole triple by uniqueness.
+Consequently chiral Weyl energy alone gives no fixed-chart
+graph-smallness estimate of the form used above. The
+all-class existential-pole bridge remains open.
+
+\paragraph{Evidence and provenance.}
+Drafted for Edward B. Baker III with OpenAI Codex assistance,
+29 November 2026, baseline \texttt{2056b01}. Exact serving
+variant and effort are unavailable. ZERO-E01--E03, ZERO-E05
+and ZERO-B01--B03 give the derivations and written replays.
+The producer's \texttt{check\_marked\_direction.py} and the
+independent Master 2 E10 replay give the outward-rounded
+spatial certificate and its coverage check. The finite
+geometry certificate is
+\texttt{e05\_stress\_geometry.py}.
+Floating periodic diagnostics retain their sampled scope.
+
+\begin{thebibliography}{9}
+\bibitem{honda} K. Honda, \emph{Local properties of self-dual harmonic 2-forms on a 4-manifold}, J. Reine Angew. Math. 577 (2004), 105--116.
+\bibitem{perutz} T. Perutz, \emph{Zero-sets of near-symplectic forms}, J. Symplectic Geom. 4 (2006), 237--257.
+\bibitem{birth} C. H. Taubes, \emph{A proof of a theorem of Luttinger and Simpson about the number of vanishing circles of a near-symplectic form on a 4-dimensional manifold}, Math. Res. Lett. 13 (2006), 557--570.
+\bibitem{lebrun} C. LeBrun, \emph{Yamabe constants and the perturbed Seiberg--Witten equations}, Comm. Anal. Geom. 5 (1997), 535--553.
+\bibitem{talenti} G. Talenti, \emph{Best constant in Sobolev inequality}, Ann. Mat. Pura Appl. 110 (1976), 353--372.
+\end{thebibliography}
+\end{document}

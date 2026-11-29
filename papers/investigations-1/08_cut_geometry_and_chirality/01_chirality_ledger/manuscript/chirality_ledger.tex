@@ -1,0 +1,112 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\curl}{curl}
+\DeclareMathOperator{\sym}{sym}
+\title{Signed Weyl Energy and the Geometry of a Marked Cut}
+\author{Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The odd-signature eta invariant and the trace-free second fundamental form give an exact signed Weyl-energy balance for a separating hypersurface. We quantify its stability near a marked spherical link, determine the two homogeneous eta functions on the same quaternionic quotient, and identify the regularity needed for rigidity at equality.
+\end{abstract}
+
+\section{The balance and its deficit}
+
+Use smooth oriented Riemannian four-manifolds, the curvature sign for which the round sphere has curvature operator $I$, and Hilbert--Schmidt norms on $\Lambda^\pm$. Let $E_\pm(U)=\int_U|W^\pm|^2dV$. Orient $Y=\partial V$ outward first, put $B(X,Z)=g(\nabla_X\nu,Z)$ and $S=B-(\tr B)h/3$, and use
+\[
+ (\curl S)_{il}=\varepsilon_l{}^{jk}\nabla_j S_{ik},\qquad
+ \mathcal T=\int_Y\langle S,\curl S\rangle d\mu_h .
+\]
+Write $\eta$ for the signed even-form eta invariant of APS I, Theorem 4.14, without a kernel term \cite{APS1975SpectralI}. The product-collar formula is $\tau=\int p_1/3-\eta$. In a Gaussian collar compare the actual Levi-Civita connection with the intrinsic connection plus a trivial normal line. Their difference $\theta$ is off diagonal with entries $S_i$ and $-S_i$ if the trace of $B$ is omitted. In the Pontryagin transgression the linear and cubic traces vanish. The quadratic trace is $-2\sum_i B_i\wedge (d^\nabla B)_i$, whose pairing is unchanged by removing the trace of $B$, by symmetry. Since $p_1=-\tr(\Omega\wedge\Omega)/(8\pi^2)=(|W^+|^2-|W^-|^2)dV/(4\pi^2)$, Stokes gives
+\begin{equation}\label{eq:ledger}
+ E_+(V)-E_-(V)=12\pi^2(\tau(V)+\eta(Y,h))+\mathcal T .
+\end{equation}
+With $\mathcal E_{ij}=W_{i\nu j\nu}$ and $\mathcal H_{ij}=\varepsilon_i{}^{kl}W_{klj\nu}/2$, the bases formed from $e^i\wedge\nu^\flat$ and their Hodge duals give $W^\pm\leftrightarrow \mathcal E\mp\mathcal H$. Codazzi gives $\mathcal H=\sym(\curl S)$, since the mean curvature and mixed Schouten terms contribute only to the antisymmetric part. Thus $|W^+|^2-|W^-|^2=-4\langle\mathcal E,\mathcal H\rangle$. Under $g\mapsto e^{2u}g$, both $S$ and $\mathcal H$ as covariant two-tensors have weights $1$ and $0$, respectively. The product $J=\|S\|_3\|\mathcal H\|_{3/2}$ and the transgression are conformally invariant. H\"older gives $|\mathcal T|\le J$.
+
+If $M=V\cup_Y V'$ is an oriented homotopy sphere, the intersection forms of the pieces have signature zero by computing intersections in $M$, and $E_+(M)=E_-(M)=e$. Put $D=12\pi^2\eta+\mathcal T$. For $D\ge0$ the exact deficit is $e-|D|=E_-(V)+E_+(V')$; for $D\le0$ the signs exchange. In particular
+\begin{equation}\label{eq:budget}
+ e\ge |D|\ge12\pi^2|\eta|-J.
+\end{equation}
+For a marked cylinder with metric $N^2ds^2+h_s$ in coordinates transported normally, orient the slices by increasing $s$. The signature is zero, so differentiation of \eqref{eq:ledger} gives
+\[
+ (12\pi^2\eta(h_s)+\mathcal T_s)'=-4\int_{Y_s}N\langle\mathcal E,\mathcal H\rangle d\mu_{h_s}.
+\]
+The two endpoint signs are opposite in the integrated formula.
+
+\section{Intrinsic variation and quantitative transfer}
+
+Put $D_0=\nabla^{h_0}$, $A=\nabla^h-D_0$, and let $\Omega_0$ be its reference curvature. The product-ended cylinder form of APS (equivalently APS II, \S4) gives \cite{APS1975SpectralI,APS1975SpectralII}
+\[
+ \eta(h)-\eta(h_0)=-\frac1{24\pi^2}\int_Y\tr
+ \left(2A\wedge\Omega_0+A\wedge d_0 A+\tfrac23 A\wedge A\wedge A\right).
+\]
+Indeed replace the cylinder connection by $D_0+\chi(s)A$ plus a trivial line. The normal curvature part is $ds\wedge\chi' A$ and the tangential part is $\Omega_0+\chi d_0A+\chi^2A^2$. Boundary restrictions agree, and integration gives the formula as an equality in $\mathbb R$. With $P=\mathrm{Ric}_h-R_hh/4$ and $Y_{ij}=\varepsilon_i{}^{kl}\nabla_kP_{lj}$, differentiation gives
+\[
+ 12\pi^2\dot\eta=\int \langle \dot h,Y\rangle d\mu_h.
+\]
+For the sign, insert $\Omega^j{}_i=e^j\wedge P_i+P^j\wedge e_i$ into $-\int\tr(\dot D\wedge\Omega)$. Torsion symmetry removes the first term. In the second term insert $\dot D^i{}_{kj}=(\nabla_k\dot h_{ji}+\nabla_j\dot h_{ki}-\nabla_i\dot h_{kj})/2$ and integrate by parts. The middle summand vanishes and the outer two give the displayed Cotton pairing. In particular eta depends only on the oriented conformal class, also by APS II.
+
+For a fixed marking by the unit round quotient $h_0$ of order $q$, let $\delta=\max_{0\le j\le2}\sup|(D_0)^j(h-h_0)|_{h_0}\le1/2$. Then
+\begin{equation}\label{eq:eta}
+ |\eta(h)-\eta(h_0)|\le K_q\delta^2,\qquad K_q=\frac{3\sqrt2+\sqrt3}{2q}.
+\end{equation}
+The linear trace is zero pointwise because $\Omega_0{}^j{}_i=e^j\wedge e^i$ and $A$ is symmetric in its lower indices. The metric connection formula and $\|h^{-1}\|\le(1-\delta)^{-1}$ give $|A|\le3\delta$ and $|D_0A|\le6\delta$. The quadratic trace is bounded by $\sqrt2|A||D_0A|$, and the cubic trace by $6\prod_{i=1}^3|A_i|\le2|A|^3/\sqrt3$. Substitute these in the integral and use $\operatorname{Vol}(h_0)=2\pi^2/q$.
+
+For two fixed physical end windows $C^2$-close to the same round product, the intrinsic estimate applies at both faces. The Hessian formula $B=|ds|^{-1}\nabla^2s|_{TY}$ controls $S$ and its tangential derivative by the ambient $C^2$ error, so each $\mathcal T_i$ is quadratic. At an exactly round product splice both errors vanish on the altered face. For fixed-face ambient $C^1$ convergence to a round product with a uniform pointwise curvature bound, $B^\circ\to0$ and $\mathcal H$ stays bounded. The intrinsic relative transgression also tends to zero, since $A\to0$ and the tangential curvature formula controls $d_0A=\Omega-\Omega_0-A^2$ by Gauss. These are face hypotheses. A strip or spinor estimate lacking a compatible metric marking and control of these two endpoint terms does not imply the comparison \cite{Baker2026MarkedNecks,Baker2026BourAttainment,Baker2026DiracTransmission}.
+
+There are also two useful trace estimates for smooth comparisons below the $C^2$ threshold. In a uniformly elliptic marked window, strong ambient $W^{2,2}$ convergence gives strong $W^{1,2}$ comparison of the adapted connection and second fundamental form: second derivatives are compared in $L^2$, and products of first derivatives in $L^2$ using $W^{1,2}\hookrightarrow L^4$ in four dimensions. On a fixed interior face take their $H^{1/2}$ traces. Quadratic transgression terms are paired by $H^{1/2}$--$H^{-1/2}$ duality; cubic terms use $H^{1/2}\hookrightarrow L^3$ on the face. This gives separate convergence of the two signed terms for an umbilic reference face. If only $C^0$ and $L^4$ first-jet convergence with bounded ambient $L^2$ curvature on fixed windows is given, Fubini selects nearby faces where the first jets are $L^4$-small and the curvature $L^2$-bounded. On these slices Gauss bounds the intrinsic curvature in $L^{3/2}$ and Codazzi bounds $\mathcal H$ in the same norm. Pairing with $A$ and $B^\circ$ in $L^3$ gives the two separate limits. Moving the faces requires room off the marks and compatible bulk estimates for the resulting collar.
+
+For a low-cost splice that retains the original metric at a raw face and is exactly round product at its other face, the two individual splice energies bound $|12\pi^2(\eta(h_{\mathrm{raw}})-\eta(h_0))+\mathcal T_{\mathrm{raw}}|$ by \eqref{eq:ledger}. This transfers the combined error whenever their sum tends to zero. It gives no separate trace bounds on the raw metric. For the differentiated ALE comparisons the smooth criterion applies with width fixed, then large radius, then large source index, and at removable normal punctures with width fixed, then small radius, then large source index \cite{Baker2026MarkedNecks,Baker2026BourAttainment}.
+
+In units $T=4\pi^2$, \eqref{eq:budget} gives
+\[
+ e/T\ge3\left(|\eta(h_0)|-K_q\delta^2-J/(12\pi^2)\right).
+\]
+A margin $|\eta(h_0)|-2/3>0$ excludes a whole neighborhood from $e<2T$ whenever the sum of the two errors is at most that margin. At threshold the estimate excludes the exact datum with $J=0$. The analogous threshold is $1/3$ for $e<T$.
+
+\section{Signed model calculations}
+
+For a round $S^3/\Gamma$ the spectral projection onto invariants and the APS II fixed-point calculation give
+\[
+ \eta=-q^{-1}\sum_{\gamma\ne1}\cot(\theta_{1,\gamma}/2)\cot(\theta_{2,\gamma}/2),
+\]
+where the angles use an oriented splitting of the ambient four-space \cite[Proposition 2.12]{APS1975SpectralII}. In quaternion orientation $(1,i,j,k)$ left multiplication has angles $(\theta,\theta)$, and right multiplication $(\theta,-\theta)$. Cyclic left actions have eta $-(q-1)(q-2)/(3q)$ by the cotangent multiplication identity. The six imaginary elements of $Q_8$ contribute one each and the central involution contributes zero, giving $-3/4$. For the binary tetrahedral group the eight elements of real part $1/2$ and eight of real part $-1/2$ add $24+8/3$, giving $-49/36$.
+
+A rational homology sphere occurring as a separating cut of an integral homology four-sphere has $H_1(Y;\mathbb Z)\cong A\oplus A$ for a finite abelian group $A$. Indeed Mayer--Vietoris gives $H_2(V)=H_2(V')=0$ and $H_1(Y)\cong H_1(V)\oplus H_1(V')$. The kernel of projection to $H_1(V)$ is $H_2(V,Y)\cong H^2(V)\cong\operatorname{Ext}(H_1(V),\mathbb Z)$ by the pair sequence, duality and universal coefficients. This eliminates all nontrivial cyclic examples as actual cuts and also the binary tetrahedral example, whose abelianization is $C_3$.
+
+On the fixed left quotient $Q_8\backslash S^3$ take squared axis lengths $A,B,C$. For a left-invariant lift, right translations diagonalize the datum by a diffeomorphism of the quotient. A right-invariant lift must be invariant under the adjoint action of $Q_8$, which makes the same three fixed axes orthogonal. Write $s_i$ for the elementary symmetric polynomials in the squared lengths. Then
+\begin{equation}\label{eq:q8}
+ \eta_{L,R}=-\tfrac34\mp\frac{s_1^3-4s_1s_2+9s_3}{12s_3}.
+\end{equation}
+To derive this, with $d\sigma_i=-2\sigma_j\wedge\sigma_k$ cyclically, the intrinsic connection has entries $f_i\sigma_i$, where $f_i=(2A_i-s_1)/\sqrt{A_jA_k}$. The two Chern--Simons traces are $4\sum f_i^2\sigma_{123}$ and $6\prod f_i\sigma_{123}$. The product-ended cylinder therefore contributes $-(\sum f_i^2+\prod f_i-2)/24$. Expansion gives the correction in \eqref{eq:q8}; reversing the Maurer--Cartan sign reverses this correction while the round offset belongs to the same quotient. For $A\ge B\ge C$, the numerator is $(A-B)^2(A+B-C)+C(A-C)(B-C)$. It is nonnegative and vanishes only at the round ratios. The entire left-invariant cone fails the umbilic entering threshold. The right-invariant lengths $(1,1,t)$ have eta $-3/4+(t^2-1)^2/12$ and scalar curvature $8-2t^2$, so $\sqrt2<t<2$ satisfies both the strict eta threshold and positive scalar curvature.
+
+An actual calibration comes from conjugation orbits in the unit sphere of trace-free real symmetric $3\times3$ matrices. At $D=\mathrm{diag}(d_1,d_2,d_3)$ with distinct ordered entries, the axis rotating the $(j,k)$ plane has squared length $8(d_j-d_k)^2$ and the orbit is $S^3/Q_8$. The longest axis length equals the sum of the other two, so $s_1^2=4s_2$ and eta is zero by \eqref{eq:q8} after inversion. Its scalar curvature $2(4s_2-s_1^2)/s_3$ is zero. The two exceptional $\mathbb{RP}^2$ orbits occur where successive eigenvalues agree. Their disk-bundle normal circles are the rotations in the two corresponding repeated-eigenvalue planes. At the balanced principal orbit these are the two short axes of the length triple proportional to $(1,1,2)$.
+
+For a signed nonumbilic check, complex-oriented Fubini--Study space with holomorphic sectional curvature four has smooth balls of radius $0<r<\pi/2$ with $a=\sin r$, $b=a\cos r$ in the polar metric $dr^2+a^2(\sigma_1^2+\sigma_2^2)+b^2\sigma_3^2$. Here $d\sigma_i=+2\sigma_j\wedge\sigma_k$ and the slice orientation is positive. The Hopf quotient of the unit $S^5$ gives these coefficients by subtracting $\sin^4r\,\sigma_3^2$ from the pullback sphere metric. For $x=\sin^2r$, the volume of the ball is $\pi^2x^2/2$. The complex space form has $R=24$, $W^+$ eigenvalues $(4,-2,-2)$, and $W^-=0$, so $E_+=12\pi^2x^2$. The intrinsic Berger change from round is $\eta=2(1-b^2/a^2)^2/3=2x^2/3$, obtained by the same Cartan traces on the oriented cover. The shape eigenvalue gap is $q_b=b'/b-a'/a=-\tan r$. Cartan's equation gives the extrinsic pairing $2q_b^2 b/a^2$, hence $\mathcal T=4\pi^2q_b^2b^2=4\pi^2x^2$. Thus the positive transgression sign is fixed independently of its use in the ledger. Orientation reversal exchanges $E_+$ and $E_-$ and negates both boundary terms.
+
+\section{Rigidity and the threshold of regularity}
+
+\begin{theorem}
+A smooth metric on a connected oriented four-manifold that is half-flat on opposite sides of a separating hypersurface with opposite vanishing blocks is conformally flat. This also holds for a $C^3$ metric that is smooth up to the cut on each side.
+\end{theorem}
+\begin{proof}
+On either open side, compactly supported variations of the Weyl functional agree up to a factor with those of the squared norm of the vanishing block, by the signature transgression. Thus the Bach tensor vanishes there. In the $C^3$ case the fourth distributional derivatives are bounded and given by the piecewise fourth derivatives, so the Bach equation also holds across the cut. The determinant-normalized metric in conformal harmonic coordinates is real analytic by Lassas--Liimatainen, Proposition 3.5 and Theorem 3.7(c) \cite{LassasLiimatainen2019ConformalHarmonic}; the piecewise smooth $C^3$ hypotheses give local $C^{3,\alpha}$ regularity for $0<\alpha<1$. The chiral projections are analytic in those coordinates. For either sign the set of points with a vanishing neighborhood is open and closed by analytic continuation in connected charts. Both blocks vanish. On a closed simply connected manifold the conformal developing map is a covering of the round sphere, hence a diffeomorphism \cite{SchoenYau1988Conformal}.
+\end{proof}
+In particular equality in the first inequality of \eqref{eq:budget} on a smooth homotopy sphere gives the round conformal class.
+
+The regularity qualification is realized by the reflected Pedersen ball \cite[Chapter I, \S7, (7.14)]{Baker2026LedgerPedersen}. Conformally compactify and choose unit normal length $t$ with the boundary at $0$. The tangential metric is $\sigma_1^2+\sigma_2^2+q(\rho(t))\sigma_3^2$, with
+\[
+ q(\rho)=\frac{1+k\rho^4}{(1+k\rho^2)^2},\qquad \rho' = \rho\sqrt{1+k\rho^4},\qquad k>0 .
+\]
+At $\rho=1$, $h'(0)=0$ and $h'''(0^-)=48k(1+k)^{-5/2}\sigma_3^2$. Reflecting produces a $C^{2,1}$ double with opposite vanishing blocks. The trace-free third-jet jump gives a nonzero jump of $\partial_tW_{itjt}=-\tfrac14(h''')^{\circ}_{ij}$ at the seam, hence a nonzero distributional Bach surface term. Its umbilic eta has magnitude $\tfrac23(k/(1+k))^2$, so the piece energies realize equality in the ledger with $e=8\pi^2(k/(1+k))^2$. Analytic germ existence for prescribed analytic conformal Cauchy data and local near-round whole-ball filling criteria are separate inputs \cite[Theorem 3.6.1]{LeBrun1980ComplexGeodesics}\cite[Theorems 0.4--0.5]{Biquard2002Autoduales}. The weak example supplies neither a smooth equality geometry nor a positive closed smoothing with controlled energy.
+
+\paragraph{Provenance.} Prepared for Edward B. Baker III with OpenAI Codex assistance. Editorial input range \texttt{841d606..2056b01}. Actual serving model and reasoning effort for this editorial pass were unavailable. The component derivations and source-passage checks are recorded under the chirality-ledger register \cite{Baker2026MarkedCutCalculations}.
+\bibliographystyle{unsrturl}
+\bibliography{references,ledger_sources}
+\end{document}

@@ -11,7 +11,7 @@
 \newtheorem{corollary}[proposition]{Corollary}
 \title{Chiral transfer and pole forms\\on smooth homotopy four-spheres}
 \author{Edward B. Baker III}
-\date{27 November 2026}
+\date{29 November 2026}
 \begin{document}
 \maketitle
 
@@ -1143,6 +1143,438 @@ independent review used bounded \texttt{gpt-6.2-sol} helpers requested
 at ultra effort; the exact serving variant and effort of the lead were
 unavailable. The companion computations have the limited scope stated
 above.
+
+\section{The original marked handle atlas and its signed cap test}
+\label{sec:marked-atlas-signed-cap}
+
+Work on the same oriented smooth four-dimensional boundary of the
+coordinate-framed minus Miller--Schupp thickening throughout this section.
+It has the original two inverse-facing framed tubular identifications,
+rounded exterior, connection metric on the first cap, and product
+metric on the second. The marked pole is the north pole of the sphere
+over the planar origin. Use the orthonormal coefficient basis there and
+the blown-up representative $h$ of the original radius-one metric.
+For the true evaluation field write $Lu=\Omega_u=d\alpha_u$, with
+the A1 global primitive on $X=M\setminus\{p\}$.
+
+\subsection{The signed atlas and the compact core}
+
+Write $(q,N)$ for the planar and unit-sphere coordinates on the product
+face of the rounded boundary. There the attaching maps and their inverse
+on the two disjoint latitude bands are
+\[
+ \begin{split}
+ \Phi_i(t,w)&=(c_i(t)+\epsilon(w_1,w_2),
+                      P(\phi_i+\epsilon w_3,2\pi t)),\\
+ t&=\arg(N_1+iN_2)/(2\pi),\\
+ w&=\epsilon^{-1}(q-c_i(t),\arccos N_3-\phi_i),\\
+ \epsilon&=1/16,\qquad(\phi_1,\phi_2)=(\pi/3,2\pi/3),
+ \end{split}
+\]
+where $P(\phi,\theta)=(\sin\phi\cos\theta,\sin\phi\sin\theta,\cos\phi)$.
+The seven-slot planar runs $c_i$ successively follow the signed
+generators in $(x^{-1},y,y,x,y^{-1},y^{-1},y^{-1})$ and
+$(x^{-1},y,x,x,y^{-1},x^{-1},x^{-1})$, with a common smooth flat
+step at each joint. The generators are
+$(-1+\cos(2\pi v),\sin(2\pi v))$ and
+$(1-\cos(2\pi v),-\sin(2\pi v))$. The inverse uses longitude and is
+therefore smooth through planar repetitions and stationary slot
+joins. With $m(t)=(\cos(2\pi t),\sin(2\pi t))$ and $n\in S^2$,
+use $((1+s)m(t),n)$ on the cap at $s\le0$ and
+$\Phi_i(t,(1+s)n)$ on the exterior at $s\ge0$.
+On the exterior $s=|w|-1$, $n=w/|w|$.
+The orientation on the signed collar is $ds\wedge dt\wedge dA_n$.
+In particular outward-first cap and exterior boundary orientations
+at zero are opposite; a restored cradle has the cap sign.
+
+For the compact cover take six compact sphere charts
+$\{\pm n_k\ge1/2\}$ and four lifted compact longitude intervals
+$[j/4-1/6,j/4+1/6]$. The cap cores $|\zeta|\le15/16$ contribute
+12 Cartesian pieces and $|s|\le1/8$ contributes 48 signed pieces
+on the two seams. These include the actual tensor transition
+between product and exterior metrics for $1/16\le s\le1/8$.
+The sphere face contributes six pieces, the three planar boundary
+side faces 12, and the rounded joins 144. At each join let $B,D$
+be distances inward from the planar and spherical faces, with
+corner radius $\delta=1/128$. For the frozen rounding function
+$\psi(v)=\exp[-v/(1-v)]$ on $0\le v<1$, zero for $v\ge1$, the
+join is $\psi(B/\delta)+\psi(D/\delta)=1$. At least one distance is
+$\ge\delta\log 2/(1+\log 2)$, so each graph over that distance is
+smooth by explicit inversion, flat at its face join. Together with
+the marked normal annulus there are 223 compact pieces. The charts
+overlap the common end region $R\le r\le2R$ for the sufficiently
+large end radius $R\ge32$. Let $C_i=\sup_{r\ge16}r^2|Lu_i-\beta_{u_i}|_{\rm E}$, finite by
+A1, and take $R=\max(32,\sqrt{2(\sum_i C_i^2)^{1/2}})$.
+The metric satisfies $h\le I$ there, so the physical covariant
+two-form norm bounds the Euclidean norm from below. Cauchy--Schwarz
+on the three remainders gives $|Lu|_h\ge1/2$ for every unit $u$
+on $r\ge R$. The coverage proof uses this sufficient radius, whose
+column constants are unevaluated.
+
+On each overlap, write $J$ for the coordinate Jacobian and $E_j,E_k$
+for oriented orthonormal coframe matrices. Then
+$Q_{jk}=E_k J E_j^{-1}\in SO(4)$, the raw two-form matrices transform
+by $B_j=J^{\mathsf T}B_kJ$, and the oriented self-dual components
+transform by the induced chiral representation. This rotates the
+target only. Every estimate in the cover uses the same input
+coefficient in the pole frame.
+
+\subsection{Periods, traces, and a scalar norm obstruction}
+
+Exactness gives $\int_{\{z\}\times S^2}\Omega_u=0$ on every complete
+cap fibre. The tangential restriction there is its area form times
+the scalar projection onto the self-dual part of that area form,
+up to a positive factor. Consequently this scalar projection
+vanishes somewhere on every complete fibre; no strictly positive
+comparison in that line can cover the fibre. On the second product
+cap, averaging the field over sphere rotations gives an invariant
+self-dual form. Such an invariant form has only the planar
+and sphere volume coefficients paired by the star, and the zero
+fibre periods force both to vanish. These conclusions constrain
+particular projections, with the full vector field still unknown.
+
+For either original cap $C$, or the second cap continued through
+$s=1/16$, write $\tau_u=\iota_C^*\Omega_u$ on $\partial C$.
+The polarized Stokes identity is
+\[
+ G_C(u,v)=\int_C\Omega_u\wedge\Omega_v
+ =\int_C\langle\Omega_u,\Omega_v\rangle_h dV_h
+ =\int_{\partial C}\lambda_u\wedge\tau_v,
+ \qquad d\lambda_u=\tau_u .
+\]
+Changing the boundary primitive by a closed form leaves the last
+integral fixed because $\tau_v$ is exact. If the energy of a column
+vanishes, it vanishes on the open cap. Unique continuation for
+harmonic forms on connected $X$ of
+Aronszajn, Krzywicki and Szarski\footnote{N. Aronszajn, A. Krzywicki
+and J. Szarski, \emph{A unique continuation theorem for exterior
+differential forms on Riemannian manifolds}, Ark. Mat. 4 (1962),
+417--453, Theorem 1. The smooth connected puncture and its closed
+and coclosed field meet the Lipschitz metric, first derivative
+and infinite-order vanishing hypotheses.}
+then gives vanishing everywhere and $u=0$ by the pole coefficient.
+Thus $G_C$ is positive definite and the three traces are independent
+as boundary \emph{fields}. The increase in $G_C$ under the stated
+enlargement is positive definite by the same argument on the collar.
+
+These summary data do not determine a pointwise lower margin.
+In the second-cap conformal Euclidean chart used below, take a constant
+unit self-dual basis $B_1,B_2,B_3$. In oriented complex coordinates
+$z_1,z_2$, the three real forms
+\[
+ \Re((z_1-a)dz_1\wedge dz_2),\quad
+ \Re(i(z_1-a)dz_1\wedge dz_2),\quad
+ \Re((z_2-b_*)dz_1\wedge dz_2)
+\]
+are exact, self-dual, independent as fields, and all vanish at the
+chosen interior point $(a,b_*)$. Exactness follows by integrating the
+linear coefficient in the matching holomorphic coordinate. Both triples
+have zero fibre periods. For either triple, if its positive definite
+Gram matrix is $H$, multiplying its column matrix on the right by
+$H^{-1/2}S^{1/2}$ matches any prescribed positive definite $S$ on
+the chosen cap domain. The evaluation zero or zero-free property
+is preserved by that invertible change. This is a local comparison
+of matching periods and energy matrices. Imposing equality of the
+full tangential traces would instead force equality throughout
+the cap by applying the Stokes identity to the difference.
+
+A second obstruction concerns the separated primitive trial.
+Write $D_h=(d_h^*,\sqrt2P_h^-d)$. If $A_c$ is compactly
+supported and its source $f_c=\sqrt2P_h^-dA_c$ is disjoint
+from the end source $f_e$, use solving weight $-1/2$ and source
+norm $\|f\|^2=\sum_{j=0}^3\int_X\varpi^{2j-1}|\nabla_h^jf|_h^2dV_h$,
+with $\varpi=r$ on $r\ge16$. This is $W^{3,2}_{-3/2}$.
+The A1 inverse gives
+$\big(dD_h^{-1}(0,f_c)\big)|_K=dA_c|_K$ on each compact cap piece
+$K$. Indeed solve away $d_h^*A_c$ by an exact gauge; equivalently,
+the difference of the derivatives is a decaying closed self-dual
+form, which vanishes by A1. In a squared weighted derivative norm
+the sources split into a sum of squares. The scalar operator norm
+of restriction of $dD_h^{-1}$ to $K$ times $\|f_e+f_c\|$
+is then at least $\sup_K|dA_c|_h$. Comparing this error estimate
+to the minimum of an inserted local trial cannot give a strictly
+positive margin on $K$. For the flat unit inserted form on the
+enlarged cap $D_{17/16}$, the trial extrema are $e^{-17/8}$ and
+$e^{17/8}$, since $|F^*\beta|_h=b^2$ and the Cayley height
+has extrema at the two real diameter endpoints in the disk.
+The cutoff end source is nonzero for every nonzero $u$, as one
+sees along the raw $x_3$ axis where one metric direction is shortened
+by $\operatorname{sinc}(1/r)<1$. Its projection acts diagonally
+with three nonzero entries on the three leading columns there.
+Disjoint support makes the scalar allowance strictly larger than
+the trial maximum. The signs in the global response are
+discarded by this estimate.
+
+\subsection{A finite-energy global comparison}
+
+In the marked end write $x=r\theta$ and use the physical flat
+star $*_0$, whose orientation is the reverse of the raw inverted
+coordinates. For $v=(0,0,-\theta_4,\theta_3)$ the marked sphere's
+angular eigenvalue in the physical metric is
+$\operatorname{sinc}^2(\sqrt{\theta_3^2+\theta_4^2}/r)$.
+The inversion reflection fixes $v$, giving
+\[
+ h=I-r^{-2}v\otimes v/3+O_\infty(r^{-4}),\qquad
+ P_h^-\beta_u=r^{-2}q(\theta)+O_\infty(r^{-4}),
+ \quad
+ q=*_0\left(\frac{|v|^2}{12}\beta_u-\frac16v^\flat
+                                    \wedge\iota_v\beta_u\right).
+\]
+Here $\beta_u$ is the flat leading form. Differentiation of the star
+for a metric perturbation $H$ gives
+$*_0((\operatorname{tr}H)\beta_u/2-H^{[2]}\beta_u)$, with
+$H^{[2]}$ acting in both slots, and differentiating the projector
+identity shows $q$ is flat anti-self-dual. Its coefficientwise
+quadratic dependence on $\theta$ has only a mean $\bar q$ and
+spherical degree two. Set
+\[
+ \lambda_u=\tfrac12\iota_{x\cdot\partial_x}\beta_u,\qquad
+ a=D_0^*(0,B),\qquad
+ B=\frac{\bar q}{\sqrt2}\log r-\frac{\sqrt2}{8}(q-\bar q).
+\]
+The nonnegative scalar Laplacian sends $\log r$ to $-2/r^2$ and
+$q-\bar q$ to $8(q-\bar q)/r^2$. Thus $D_0D_0^*=\Delta_0$
+gives $P_0^-da=-q/r^2$ and
+$P_h^-d(\lambda_u+a)=O_\infty(r^{-4})$.
+
+For a smooth global trial $A$ equal to this corrected primitive
+sufficiently far out, put $Q=P_h^+dA$ and $E=\|P_h^-dA\|_2$.
+Then
+\begin{equation}\label{eq:marked-exact-error}
+                   \|Lu-Q\|_{L^2(X,h)}=E .
+\end{equation}
+In fact solve $D_h b=(0,-\sqrt2P_h^-dA)$ at weight $-3/2$,
+which is allowed by A1 and the order $-4$ source. The annular
+bounds are $b=O_\infty(r^{-3/2})$, $db=O_\infty(r^{-5/2})$.
+The form $d(A+b)$ is the A1 field by uniqueness. Stokes gives
+$\int db\wedge db=0$ since the boundary term at radius $T$ is
+$O(T^{-1})$. Thus the two chiral norms of $db$ are equal and
+give \eqref{eq:marked-exact-error}. Adding a cutoff of $b$
+through $T$ gives admissible trials with $E\to0$: the omitted
+$L^2$ derivative tail tends to zero and the cutoff derivative
+term is $O(T^{-1/2})$ in $L^2$.
+
+For the first column in raw inverted coordinates take
+$C=(dx^{12}+dx^{34})/\sqrt2$, $\beta_{u_1}=(dx^{12}-dx^{34})/\sqrt2$.
+Set $p_0=\theta_3^2+\theta_4^2$,
+$w=p_0/r^2$, and $\sigma=\operatorname{sinc}(\sqrt w)$.
+Then
+\[
+ P_h^-\beta_{u_1}
+ =\frac{(1-\sigma^{-1})dx^{12}+(\sigma-1)dx^{34}}{2\sqrt2},
+ \qquad q=-p_0C/12 .
+\]
+The correction is $a=\sqrt2d_0^*(fC)$ with
+$f=-\log r/(24\sqrt2)+\sqrt2(p_0-1/2)/96$.
+Writing $P$ for projection to the $34$-plane and
+$v_0=(P-p_0I)\theta$ gives
+$r^2\nabla^2p_0=2(P-p_0I)-4(v_0\otimes\theta+\theta\otimes v_0)$.
+Since $|v_0|\le1/2$, the Hessian bound is $6/r^2$, and hence
+$|da|_{\rm E}\le1/(3r^2)$. For $r\ge16$ the sine bounds
+$1-w/6\le\sigma\le1-w/6+w^2/120$ give
+$|P_h^-\beta_{u_1}-q/r^2|_{\rm E}\le w^2/40$ and
+$\|P_h^--P_0^-\|\le w/10$. Using $|\cdot|_h\le(6/5)|\cdot|_{\rm E}$
+shows $|P_h^-d(\lambda_{u_1}+a)|_h\le(7/100)r^{-4}$.
+The volume is at most the Euclidean volume there. The squared
+tail residual beyond $T\ge16$ is at most
+$49\pi^2/(20000T^4)$ whenever the trial agrees with that primitive
+there. The compact part must be added to this bound before
+taking the square root.
+
+\subsection{Signed moments on the native cap}
+
+On the second cap and the product germ across $s=0$ put
+$w=\tanh((1+s)/2)e^{2\pi it}$ and
+$\xi+ib=i(1+w)/(1-w)$ on the signed polar chart, with the
+smooth radial extension in Cartesian disk coordinates at the center. Take the oriented Euclidean chart
+$Z=(\xi,bn)$, in which $h=b^{-2}g_{\rm E}$.
+A hyperbolic radius $a$ corresponds to
+\[
+ D_a=\{(\xi,Y):\xi^2+(|Y|-\cosh a)^2<\sinh^2 a\}.
+\]
+The physical shell is $S=D_{17/16}\setminus\overline D_{15/16}$
+and the seam is $\Gamma=\partial D_1$. Every Euclidean ball of radius
+$d=e^{-1}-e^{-17/16}$ centered on $\Gamma$ lies in the shell:
+the map $(\xi,Y)\mapsto(\xi,|Y|)$ is 1-Lipschitz and the nested
+profile circles have separation at least the difference of
+their radii minus that of their centers. The field $Lu$ is
+Euclidean closed and self-dual in this chart, so its projection
+onto any fixed unit flat self-dual form $\gamma$ is harmonic.
+In particular its minimum propagates from either boundary
+$\partial D_a$ to the interior. On the outer boundary one may
+compute that scalar as $2b^{-4}\langle\tau_u,\tau_\gamma\rangle_{h_\partial}$,
+since the normal part of a self-dual form is determined by its
+boundary tangential part and has equal norm. A positive lower
+bound there gives a physical norm margin on $D_{17/16}$ after
+multiplication by $e^{-17/8}$.
+
+For a finite $\eta$-net $\{z_j\}\subset\Gamma$ and $0<\ell<d$,
+let $k_\ell(v)=12(1-|v|^2/\ell^2)_+^2/(\pi^2\ell^4)$.
+Radial integration gives unit integral,
+$\|k_\ell\|_2=\sqrt{24/5}/(\pi\ell^2)=c_0$ and
+$\|\partial_e k_\ell\|_2=\sqrt{96/5}/(\pi\ell^3)=c_1$ for
+every unit $e$. Define
+\[
+  t_j=\int_S k_\ell(z-z_j)\langle Q,\gamma\rangle_{\rm E}\,d^4z,
+  \qquad H_S=\|Q\|_{L^2(S)} .
+\]
+Harmonic spherical means give the exact kernel average of the
+true scalar at any seam point. Substitution of $Q$ costs at most
+$c_0E$ by \eqref{eq:marked-exact-error} and conformal invariance of
+two-form energy. Translating the kernel of $Q$ to the nearest sample
+costs at most $\eta c_1H_S$, by the fundamental theorem of calculus
+in $L^2(\mathbb R^4)$. Endpoint balls both lie in the physical shell.
+This proves
+\[
+  \min_\Gamma\langle Lu,\gamma\rangle_{\rm E}
+       \ \ge\ \min_j t_j-c_0E-\eta c_1H_S .
+\]
+A positive bracket gives a physical norm lower bound on the whole
+original cap equal to the bracket times $e^{-2}$, since $b\ge e^{-1}$
+there. For fixed $u,\gamma$, if the true seam minimum is positive
+then such a positive bracket exists among these trials and nets:
+use the approximants with $E\to0$ and refine the net, keeping one
+admissible $\ell$. This is an existence statement for enclosures.
+For a separated trial with $A_e=0$ on the shell and disjoint
+chiral defects of $A_e$ and $A_c$, Stokes gives
+$\|P_h^+dA_c\|_2=\|P_h^-dA_c\|_2\le E$. Every $|t_j|\le c_0E$,
+so this new test also fails for that separated class.
+
+\subsection{First-column exterior balance}
+
+On the retained planar--sphere face use polar $(\rho,\alpha)$
+and sphere $(\phi,\vartheta)$. For any trial let $a(\rho,\phi)$
+and $b_1(\rho,\phi)$ be the normalized two-angle averages of
+$A(\partial_\alpha)$ and $A(\partial_\vartheta)$. On an annulus
+$A_0\le\rho\le B_0$ of the product face and latitude interval $I$,
+put $m=(B_0^2-A_0^2)/2$ and
+\[
+ J(\phi)=a(B_0,\phi)-a(A_0,\phi)
+       -\int_{A_0}^{B_0}\frac{\rho}{\sin\phi}\,
+                                 \partial_\phi b_1(\rho,\phi)\,d\rho .
+\]
+The average negative-chiral diagonal coefficient is
+$(a_\rho/\rho-(b_1)_\phi/\sin\phi)/\sqrt2$ because angle derivatives
+integrate to zero. Cauchy--Schwarz in the angles and in
+$\rho\,d\rho$ gives the squared defect bound
+\begin{equation}\label{eq:annular-balance}
+ E_{\rm ann}^2\ge\frac{2\pi^2}{m}\int_I |J(\phi)|^2\sin\phi\,d\phi .
+\end{equation}
+It is invariant under single-valued exact gauge, and $J=0$ on
+every nested annulus of this kind for a primitive of the true field.
+
+There is also a necessary capacity bound on the boundary integral.
+Take the second cap $U_s$ through either original exterior mark
+$s=1/8$ or $3/16$ and retain its marked tangential primitive up
+to exact gauge. Stokes gives
+$\mathcal F_s=\int_{\partial U_s} A\wedge dA
+=\int_{U_s}(|Q|_h^2-|P_h^-dA|_h^2)dV_h$.
+For each admissible $\ell$, the seam contains 44,800 disjoint
+sample balls. Indeed use seven profile angles $j\pi/12$, $3\le j\le9$,
+each on a sphere of radius $b>2$. A maximal chord-$1/20$-separated
+set on each sphere has at least 6,400 points by the cap-area
+covering bound, and different slices are more than $1/5$ apart.
+The allowed radius satisfies $d<1/40$. Positivity of a charged
+bracket for any finite net implies that the trial moment at
+\emph{each} seam point exceeds $c_0E$, by the trial translation
+bound with its net allowance. Each disjoint ball would then have
+more than $E^2$ of $Q$-energy. Thus
+\[
+                   \mathcal F_s>44799E^2 .
+\]
+This necessary test applies also to arbitrary interior fillings
+with the same outer primitive up to gauge. The chordal
+first-column trial with $D=\rho^2+2(1-\cos\phi)$ and
+$K=\rho^2d\alpha-\sin^2\phi\,d\vartheta$ has exterior
+$\chi K/(2\sqrt2D^2)$ with the original planar cutoff $\chi$.
+At the native outer mark its flux has magnitude $<3$ by
+integration on the restored cradle. On
+$3/32\le\rho\le1/8$, $1/12\le\phi\le1/8$ the diagonal ASD
+coefficient is $-(1-\cos\phi)\rho^2/(2D^3)$, forcing
+$E^2>10^{-4}$. The flux required above exceeds $4.4799$,
+excluding the stated combination of exterior data for every
+admissible radius and net. The explicit interior trial equal to a
+unit flat Cayley primitive throughout $D_{17/16}$ gives trial
+moments one and has $Q$-energy
+$V(17/16)$ on that domain, where
+$V(a)=4\pi^2\sinh^2 a(\cosh^2 a+\sinh^2 a/4)$.
+This is obtained by integrating $4\pi b^2\,d\xi\,db$ over the
+profile disk. The native-mark flux bound therefore forces
+$E^2>V(17/16)-3$, independently of quadrature or tail improvements.
+
+A two-parameter extension uses the same $K,D$, $f=-1/(4\sqrt2D)$,
+$d^c g=\rho g_\rho d\alpha-\sin\phi\,g_\phi d\vartheta$ and
+\[
+ A_{\lambda,\tau}=\chi d^cf+\lambda f d^c\chi+\tau M,\qquad
+ \chi=1-S(8\rho-1),\quad M=(1-S(8\rho-4))K/(2\sqrt2)
+\]
+on the exterior, with the original smooth flat step $S$.
+The correction $\lambda=1$ cancels the mixed defect, since it
+makes the first two terms $d^c(\chi f)$. Nevertheless the
+annular balance fails for small mode amplitudes. On
+$A_0=1/8$, $B_0=1/4$, $1/2\le\phi\le5/8$, the mean diagonal
+coefficient without the mode is at most $-512/507$: the integral
+of $\rho$ times that coefficient is
+\[
+ -\frac{A_0^2}{4D(A_0,\phi)^2}
+ +\frac12\int_{A_0}^{B_0}
+          \frac{\rho\chi[\rho^2\cos\phi-2(1-\cos\phi)]}{D^3}\,d\rho .
+\]
+The second term is nonpositive and $D(A_0,\phi)\le13/32$.
+The $\lambda$ term affects only the planar endpoint difference,
+where it vanishes. The mode adds $\tau(1+\cos\phi)/2$ to the
+mean. For $|\tau|\le1/4$ this patch alone costs $E^2>1/50$
+using \eqref{eq:annular-balance}. The disjoint mode patch
+$1/3\le\rho\le1/2$, $1/2\le\phi\le3/4$ costs more than
+$\tau^2/8$ for $\tau\ne0$ by direct integration of that
+diagonal coefficient. On the first cutoff band the
+mixed coefficient is
+$-(1-\lambda)\chi'\sin\phi/(4D^2)$; its squared integral
+over $1/8\le\rho\le1/4$, $1/2\le\phi\le3/4$ exceeds
+$(1-\lambda)^2/8$ for $\lambda\ne1$.
+Indeed $\int_{1/8}^{1/4}\rho(\chi')^2d\rho\ge1$ by
+Cauchy--Schwarz and the unit drop of $\chi$ over the band.
+The bounds $\sin\phi>2/5$, $D\le5/8$ and the angular volume
+factor $4\pi^2\rho\sin\phi$ give a coefficient larger than
+$2048\pi^2/78125>1/8$.
+
+The flux bound on either restored cradle follows from its
+volume $<11/1000$, $D>11/4$, $|d(\chi d^cf)|<4$ and
+$|dM|<12$. The derivative $T_0=d(f\rho\chi'd\alpha)$ is
+decomposable, so $T_0\wedge T_0=0$, and $|T_0|<220$ by
+$|\chi'|<24$, $|\chi''|\le3072$ and differentiation of $f$.
+Thus
+\[
+ |\mathcal F_s|<\frac{11}{1000}\left[
+        (4+12|\tau|)^2+440|\lambda|(4+12|\tau|)\right].
+\]
+For $|\lambda|\le2$ this is below 69 if $|\tau|\le1/4$,
+and below $1094\tau^2$ otherwise, both less than the
+required $44799E^2$ by the two patch estimates.
+For $|\lambda|>2$, the mixed and mode patches give
+$E^2>\lambda^2/32+\tau^2/8$ and the displayed flux bound
+is at most $40(\lambda^2+\tau^2)$. Thus every exterior in
+this prescribed family fails the signed estimator, even with
+an arbitrary interior filling retaining its tangential primitive.
+Equation \eqref{eq:annular-balance} applies to a broader class
+than those trials.
+
+The actual seam sign for $u_1$ remains undetermined. Even a
+positive native-cap test would still require margins for that
+same coefficient on the other cap, both bands, the strip
+through the outer interface, the rounded and remaining exterior,
+and the end overlap.
+
+\paragraph{Evidence and provenance.}
+This section was drafted for Edward B. Baker III with OpenAI Codex
+assistance on 29 November 2026 at baseline \texttt{2056b01}.
+Exact serving variant and effort are unavailable. The atlas and
+cap results use POLE-E07--E08 and their independent replays.
+The finite-energy formula, first-column scope and annular balance
+use the Master 2 B08 handoffs and E20, E22 and E25--E30 replays.
+The source files retain the full boundary marking and numerical
+inequality inputs. These are scoped analytical results on the
+fixed specimen.
 
 \section{Outstanding challenges}
 \label{sec:open}

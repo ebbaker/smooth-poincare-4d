@@ -1,0 +1,439 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Marked Projective Caps and the Last Zero Circle}
+\author{Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compactify a standard-ended near-symplectic punctured homotopy
+four-sphere by a marked projective line of square one. Seiberg--Witten
+chambers and cap intersection produce a relative holomorphic current
+that avoids the line. With a single transverse zero circle, exactness
+on the line complement determines the total area and forces
+multiplicity one on one global irreducible component. Relative
+regularity of its boundary and removal of the circle are separate
+problems. We specify the markings retained by the available pencil
+and fibration constructions.
+\end{abstract}
+
+\section{A positive projective cap}
+
+Let $M$ be a smooth closed connected oriented homotopy four-sphere,
+$X=M\setminus\{p\}$, and $\omega$ a smooth closed two-form, positive
+symplectic off a compact transverse near-symplectic zero set. At each
+zero the derivative has image a positive three-plane for the wedge
+pairing and is an isomorphism from the normal space of the zero
+circle. Assume a marked inverted chart at $p$ in which
+$\omega=\omega_0+\beta$ with $\omega_0$ nonzero constant and self-dual
+in the limiting oriented Euclidean metric and $|\beta|=O(r^{-2})$.
+An exactly standard positive end is also allowed.
+
+\begin{proposition}
+There is a smooth closed near-symplectic pair
+$(Y,\bar\omega)$ on $Y=M\#\mathbb{CP}^2$ that agrees with the
+original form on the prescribed compact core and has a marked
+projective line $L_\infty$ with square $+1$. The cap preserves the
+zero set and its transverse first jets. There is an adapted
+Riemannian metric equal to a scaled Fubini--Study metric near
+$L_\infty$, for which $\bar\omega$ is self-dual and harmonic.
+\end{proposition}
+\begin{proof}
+In polar coordinates on the end write
+$\beta=dr\wedge\gamma_r+\delta_r$. Closedness gives
+$\partial_r\delta_r=d_{S^3}\gamma_r$ and $d_{S^3}\delta_r=0$.
+The decay implies $|\gamma_r|_{S^3}=O(r^{-1})$. On one sphere choose
+$u$ with $d_{S^3}u=\delta_{r_0}$, using $H^2(S^3;\mathbb R)=0$.
+Then $b(r)=u+\int_{r_0}^r\gamma_s\,ds$ gives $db=\beta$ and
+$|b|_{\rm Eucl}=O((1+\log r)/r)$. Replace the end by
+$\omega_0+d(\chi b)$, with $\chi$ equal to one at $r\le R$ and zero
+at $r\ge2R$. The correction is $O((1+\log R)/R^2)$ in the changing
+annulus, so the form stays positive there for large $R$, also during
+the linear interpolation of the cutoff.
+
+Use an oriented linear symplectic identification to write the
+constant form as $\sum_{j=1}^2 du_j\wedge dv_j$ in complex
+coordinates $z_j=u_j+iv_j$. With a self-dual leading form this
+identification is a similarity for the physically oriented flat
+end. The raw inversion from positive compact coordinates reverses
+orientation, so these complex coordinates include the appropriate
+reflection. For $R_c>s$ in the now-standard end, the map
+\[
+ z\longmapsto[z_1:z_2:\sqrt{R_c^2-|z|^2}]
+\]
+identifies the model open ball with the affine chart of
+$\mathbb{CP}^2$. At radius $R_c$ the diagonal Hopf circles collapse
+to $L_\infty$. Smoothness at the line uses the projective charts.
+Equivalently take the diagonal circle quotient of
+$|z|^2+|w|^2=R_c^2$ in $\mathbb C^3$, the interior cut model of
+\cite[\S1.1]{lerman}. The section $w>0$ pulls the product symplectic
+form back to the standard form in $z$. In affine coordinates
+$v=z/\sqrt{R_c^2-|z|^2}$, its primitive is
+\[
+ \frac{R_c^2}{2}\frac{\operatorname{Im}\sum_j\bar v_j,dv_j}{1+|v|^2}.
+\]
+Its derivative is $R_c^2(i/2)\partial\bar\partial\log(1+|v|^2)$
+and extends over the line, since changing projective charts changes
+the logarithmic potential by the logarithm of the squared modulus
+of a nonvanishing holomorphic coordinate. Integrating over a line
+gives $\pi R_c^2$, and the intersection with a nearby projective
+line is one positive transverse point.
+
+Glue the projective model $|z|\ge s$ to the original core on an
+open standard collar. The omitted balls at $p$ and in the affine
+chart have an orientation-reversing angular identification given
+by the reflected linear normalization and radial inversion. For a
+general linear normalization $A$, its sphere map is
+$\theta\mapsto A\theta/|A\theta|$ and the omitted linking surface is
+star-shaped. The polar decomposition of $A$ interpolates the
+positive symmetric factor to the identity in a collar and leaves
+a linear reflection near the center, yielding the oriented
+connected-sum marking. The construction uses the prescribed core
+and does not replace it by a standard ball.
+
+For the metric, the near-symplectic local metric exists by
+\cite[Lemma 2.1]{perutz}; retain the input metric near the zeros
+when available. With respect to a fixed reference splitting, positive
+three-planes are graphs of strict contractions $A:\Lambda^+\to
+\Lambda^-$. Containment of $\bar\omega$ imposes the affine condition
+$A\bar\omega^+=\bar\omega^-$. In the symplectic region there are
+local choices by symplectic frames. A partition of unity preserves
+the two conditions and both prescribed germs. These planes specify
+an oriented conformal metric via the stabilizer
+$\mathbb R_{>0}SO(4)$ of the Euclidean positive plane. Choose the
+volume form to keep the desired local metrics. Closedness and
+self-duality then give harmonicity.
+\end{proof}
+
+Let $H=[L_\infty]$, $h=\operatorname{PD}(H)$ and
+$a=\int_{L_\infty}\bar\omega=\pi R_c^2$. The connected-sum
+decomposition gives $\pi_1(Y)=0$, $H_2(Y;\mathbb Z)=\mathbb ZH$,
+$H\cdot H=1$ and $(b_1,b^+,b^-,\chi,\sigma)=(0,1,0,3,1)$.
+In particular $[\bar\omega]=ah$ and $Y$ is smoothly minimal,
+since no integral class has square $-1$. The complement
+$V=Y\setminus L_\infty$ is diffeomorphic to $X$: its finite open
+radial collar can be stretched to the original infinite end.
+Hence $H^1(V;\mathbb R)=H^2(V;\mathbb R)=0$.
+
+\section{Chambers and cap intersection}
+
+By the Wu relation $w_2(Y)=h\bmod 2$, so the spin$^c$ structures
+are indexed by odd $k$, with determinant class $kh$ and
+expected dimension $d(k)=(k^2-9)/4$. Let $h_g$ denote the
+self-dual harmonic representative of $h$, with $\|h_g\|_2=1$.
+Use homology orientation given by its positive ray and the
+determinant equation $F_A^+=q(\Psi)+i\mu$.
+At a reducible, $iF_A/(2\pi)$ represents $kh$ and its
+self-dual part is $-\mu/(2\pi)$, so the wall functional is
+\[
+ W_k(g,\mu)=2\pi k+\int_Y h_g\wedge\mu .
+\]
+Its negative and positive sides are $C_-$ and $C_+$.
+For $d(k)\ge0$ count on $U^{d(k)/2}$ in the closed invariant,
+with $\deg U=2$. There are no degree-one insertions.
+
+\begin{theorem}
+For positive odd $k\ge3$, the mod-two values on $(C_-,C_+)$ are
+$(1,0)$, and for negative odd $k\le-3$ they are $(0,1)$.
+For $k=\pm1$ both vanish.
+\end{theorem}
+\begin{proof}[Proof using the marked cap]
+Li--Liu \cite[Proposition 1.1]{liliu} gives a jump of magnitude one
+across a transverse wall for $b_1=0$, $b^+=1$, $d=2m\ge0$,
+evaluated on $U^m$. For either sign $\epsilon$, Taubes's ray
+for $\epsilon\bar\omega$ has $\mu=-r\epsilon\bar\omega/4$.
+Since $\bar\omega=ah_g$ in the adapted metric, this gives
+$W_k=2\pi k-r\epsilon a/4$. Thus $\epsilon=+1$ selects $C_-$
+and $\epsilon=-1$ selects $C_+$ for large $r$.
+
+If the selected invariant is nonzero, regular nearby perturbations
+on the same side of the wall have solutions. At fixed metric
+and each fixed sufficiently large $r$, use compactness over
+perturbations \cite[Lemma 5]{km} to obtain a solution for the
+exact perturbation. Taubes \cite[Definition 1.1, (2.4), (2.9),
+Theorem 2.2 and \S7(f)]{taubes} then gives a properly normalized
+finite-energy positive integral $J_\epsilon$-holomorphic current
+$T$ off the zero set, with total meridional pairing $+1$ per circle
+in his orientation. Its relative class satisfies
+$2[T]=\operatorname{PD}(c_1(\det S^+\otimes K_\epsilon))$ off the
+zero set, where $K_\epsilon$ is the canonical bundle there.
+On the cap $J_\epsilon=\epsilon J_{\rm std}$. The line with its
+$\epsilon$ orientation represents $\epsilon H$, and its complex
+tangent and normal degrees are 2 and 1. Thus
+\[
+ T\cdot(\epsilon L_\infty)=(\epsilon k-3)/2 .
+\]
+This number is nonnegative. Displace the line within a compact
+integrable neighborhood away from the zeros. The proper
+normalization meets only finitely many components there, so choose
+a displacement different from any line component of $T$.
+If a branch were shared with a line, analytic continuation on the
+normalization would give a line component. The remaining
+intersections are isolated with multiplicities equal to the
+vanishing orders of the local defining linear equation. For
+$\epsilon=-1$ the argument uses conjugate coordinates and
+reverses the complex orientations of both curves. The displaced line
+is homologous to the marked line off the zeros.
+
+Therefore $C_-$ vanishes for $k<3$ and $C_+$ vanishes for $k>-3$.
+Wall crossing gives the other entry for $|k|\ge3$.
+The generic moduli spaces in negative dimension are empty.
+\end{proof}
+
+\paragraph{A proof on the oriented connected sum alone.}
+Remove a coordinate ball from Fubini--Study $\mathbb{CP}^2$
+and use the Gromov--Lawson positive-scalar-curvature cylindrical
+puncture \cite[proof of Theorem A]{gl}, away from the line.
+Give the other compact summand a matching collar and let the
+round neck of radius $\rho$ have length $T$. For an unperturbed
+solution set $u=|\Psi|^2$ and $\Delta=d^*d$.
+The Weitzenb\"ock inequality \cite[Lemma 2]{km} yields
+$\Delta u+su/2+u^2/2\le0$. The scalar lower bound gives $u\le B$
+uniformly in $T$. On the neck, comparison with
+$B(e^{-\sqrt3 t/\rho}+e^{-\sqrt3 (T-t)/\rho})$ bounds
+$\int_{\rm neck}u^2$, and the maximum principle on the positive
+cap up to the midpoint bounds its spinor norm squared by
+$2Be^{-\sqrt3T/(2\rho)}$.
+
+For a hypothetical sequence of unbounded neck lengths,
+$f_T=iF_{A_T}/(2\pi)$ has uniformly bounded self-dual curvature
+in $L^2$ by the spinor estimate and uniformly bounded full norm by
+$k^2=\|f_T^+\|_2^2-\|f_T^-\|_2^2$. Restrict to the complete
+projective side with zero extension beyond the moving midpoint
+to take a weak $L^2$ limit. It is distributionally closed by
+testing on fixed compact subsets and anti-self-dual by the
+spinor bound there. Its pairing with a fixed compactly supported
+Thom representative of the line remains $k$. Conformal
+compactification of the round cylinder preserves the star and
+two-form $L^2$ norm. A radius-$\delta$ cutoff with derivative
+$L^2$ norm $O(\delta)$ proves distributional closedness over the
+added point. The form is also coclosed, hence is a smooth
+anti-self-dual harmonic form on $\mathbb{CP}^2$. This contradicts
+$b^-=0$ and $k\ne0$. For each $k$, the unperturbed space is
+therefore empty at sufficiently large fixed $T$. The same holds
+in a small perturbation ball by fixed-metric properness, and
+that ball lies in $C_{\operatorname{sgn}(k)}$. Wall crossing
+now gives the same table.
+
+\section{The current in the line complement}
+
+For $k=3$ with $\epsilon=+1$, the nonzero chamber invariant
+yields a current $T_0$ with $T_0\cdot L_\infty=0$. A line component
+would contribute positively against a displaced line. After it
+is excluded, any intersection with the original line would
+contribute a positive local multiplicity. The support is
+closed off the zeros by properness, so it misses an open
+neighborhood of the compact line. Thus its closure is compact
+in $V$.
+
+\begin{proposition}[Area and components for a single circle]
+Assume there is exactly one transverse zero circle $Z$. Choose
+$d\alpha=\bar\omega$ on $V$ and an orientation of $Z$.
+Then $T_0$ consists of one global irreducible component with weight
+one, absolute algebraic boundary degree one, and energy
+$\big|\int_Z\alpha\big|$.
+\end{proposition}
+\begin{proof}
+Consider a nonconstant proper normalization $S$ of any component
+with finite $\bar\omega$-area and compact closure in $V$.
+For a small tube with radius $\rho$ and projection $\pi$ to $Z$,
+let $dt$ be a one-form with integral one on $Z$. The boundary of
+$S_{\rho\ge r}$ projects to $Z$ with integer degree $n_S$ for any
+small regular value $r$ of $\rho|_S$. Stokes for $\pi^*dt$ on
+compact annuli gives independence of $r$. With the exterior
+boundary orientation it equals the meridian pairing up to one
+overall sign, by intersecting the boundary loops with the
+normal-sphere fibre over a regular point of $Z$.
+
+Contract the normal fibres by $(t,y)\mapsto(t,uy)$. The homotopy
+primitive $b$ for $\bar\omega$ has $|b|=O(\rho^2)$, since the
+velocity is $O(\rho)$ and the form at $(t,uy)$ is $O(u\rho)$.
+As the tube retracts onto $Z$,
+$\alpha=b+P\pi^*dt+df$, where $P=\int_Z\alpha$ is independent
+of the primitive because $H^1(V;\mathbb R)=0$.
+Transversality gives $|\bar\omega|_g\asymp\rho$, and on a complex
+line the area factor is $|\bar\omega|_g/\sqrt2$.
+With a cutoff $\chi$ rising from zero between $\varepsilon$ and
+$2\varepsilon$, Stokes on $S$ gives
+$\int_S\chi\bar\omega=-\int_S d\chi\wedge\alpha$.
+The $df$ term is zero by Stokes on the cutoff annulus. The $b$
+term is bounded by a constant times the $\bar\omega$-area of
+that annulus, which tends to zero by finite energy. Regular
+level integration of $\pi^*dt$, with the exterior orientation,
+gives $n_S P$. Thus $\int_S\bar\omega=n_S P>0$.
+For the positive integral current all $n_S$ are nonzero with
+the same sign, and their weighted sum is $\pm1$. This sum can
+be evaluated at a fixed transverse meridian off the zeros,
+where the intersections are finite by properness.
+It forces one component and weight one. The algebraic degree
+permits multiple geometric ends and singularities.
+\end{proof}
+
+At $k=5$ the class has line intersection one and the same
+boundary generator. The exact sequence of $(Y,Z)$ shows that
+classes with that boundary differ by $\mathbb ZH$. Thus
+$T_0+L_\infty$ is already a positive, disconnected representative
+of the $k=5$ class for this $J$. The nonzero count on $U^2$
+is a closed invariant. The Taubes import gives a current and
+its relative class. Gerig's point-insertion result assumes
+untwisted zero circles \cite{taming,gerig}. The extension in those sources permits noncontractible twisted circles. Here $\pi_1(Y)=0$, so the original circle is contractible. The source's exterior exceptional-class inequality is vacuous by positive definiteness; the twist is the failed hypothesis. If an allowed modified form is produced, index $d(5)=4$ and zero loop insertions give two generic point constraints on its own completion. No verified transfer of those currents across a modification is available for the original circle.
+
+\section{Moving zeros and the relative obstruction}
+
+Perutz's supported one-saddle move connects two zero arcs via
+an embedded connecting arc disjoint in its interior from the
+zero set \cite[Theorem 1.4 and \S4]{perutz}. In the punctured
+core an embedded letter-H neighborhood can be chosen disjoint
+from the cap. Standardizing the arcs and inserting the model
+in a boundary-stationary collar merges two components, or
+splits one, while keeping the marked end and the absolute
+class. Finitely many mergers take a positive component count
+to one. Taubes's separate ball-supported birth endpoint
+\cite[Proposition 2.1]{birth} allows passage from count zero
+to a positive count, with a compactly supported exact
+difference by $H_c^2(\mathbb R^4)=0$. These are moves on closed
+forms with a realizing conformal metric at the near-symplectic
+endpoints. Fixing the original conformal class would impose a
+separate equation.
+
+By Perutz's parity theorem \cite[Theorem 1.8]{perutz},
+the number of zero circles with trivial negative eigenline is
+$1+b_1+b^+$ modulo two. On $Y$ it is even. A single transverse
+circle has the twisted negative line. The parity permits zero
+circles and does not specify the output types of a prescribed
+split. The merger decreases a count of at least two. Reversing
+an already matched birth is a local endpoint construction.
+For a given last twisted circle the required exterior
+matching is a separate premise. The argument uses the
+boundary-stationary support of the merger theorem and the
+separate birth source. In the printed Perutz model the support
+rectangle has a shorter second side than used in the proof,
+and the separate even-pair construction needs full
+four-ball boundary agreement beyond its three-dimensional
+product ansatz.
+
+There is a local obstruction to removing the circle by changing the
+form only in a small normal tube while fixing its boundary germ.
+On a transverse normal three-disk, trivialize the original
+$\Lambda^+$. The normalized direction of $\bar\omega$ on its
+meridian sphere has degree $\pm1$ by the invertible normal
+derivative. A positive nondegenerate replacement $\eta$ has
+$|\eta^+|>|\eta^-|$ in the original metric. If its full ambient
+two-form agrees at the sphere, its normalized positive projection
+extends the same boundary direction over the disk, which would
+give degree zero. A modification on a larger region can change the
+original meridians. The global irreducible component above gives
+an algebraic degree and an area, while relative collar
+regularity of that component and a spanning disk are further inputs.
+
+\section{Fibration constructions and the marked line}
+
+The following implications are on the smooth capped $Y$.
+A broken Lefschetz fibration is abbreviated BLF. Its pencil
+version may have simple base points, which are blown up to
+exceptional sections.
+
+\begin{itemize}
+\item Auroux--Donaldson--Katzarkov \cite[Theorems 1--3 and
+\S7]{adk} give equivalence in existence with a positive-on-fibres
+class. Their prescribed-form theorem needs a standard zero
+model, integral class and prequantum holonomy $-1$ at each
+circle. Preparation can change the form. A degree $dH$
+pencil from this construction has $d^2$ simple base points
+by intersecting two regular fibres. The converse supplies a
+new adapted form, with separate absolute and relative
+cohomology data at the zero set.
+\item Gay--Kirby's square-zero fibre and section theorem
+\cite[Theorem 1.1 and Addendum]{gk} gives an achiral pencil
+with actual $L_\infty$ as a chosen regular fibre closure after
+one blowup and blowdown. Baykur's relative construction
+\cite[Theorem 1.2]{baykur} gives a positive pencil with that
+surface. The round locus of either construction is additional
+data. Lekili \cite[Theorems 6.1--6.2]{lekili} gives connected
+fibres in the adapted construction and allows moves between
+positive counts, with preparation, local changes and the
+specified base-point treatment.
+\item Baykur--Saeki \cite[Theorem 6.1 and Corollary 6.2]{bs}
+give a fibre-connected directed positive BLF on unblown $Y$
+with the given null-homologous twisted zero as round locus,
+by the parity just computed. Its closed regular fibre has
+square zero and therefore has zero homology class, by the
+definite intersection form. It cannot be symplectic for a
+closed form, since its integral would have to be positive.
+Their near-symplectic pencil construction
+\cite[Theorem 6.5 and Corollary 6.6]{bs} preserves the circle,
+its twist, the projectivized germ at a chosen base point, and
+the fibre class after normalizing $[\bar\omega/a]=h$.
+Its moves preserve the exceptional-section neighborhood and
+allow the input line representative to cease being a fibre.
+The conclusion for the given form is positive pairing with
+the fibre class. A new adapted form can be constructed.
+\end{itemize}
+
+If a simplified one-round pencil preserved both the chosen
+circle and actual $L_\infty$ as a regular fibre closure, the
+sphere fibre would be on the low side, so the higher genus
+would have to be $g=1$. On the specified one-point blowup
+$\widetilde Y$, the closed fibre is $H-E$ and the only possible
+square-minus-one classes are $\pm E$. They cannot be contained
+in a fibre because $E\cdot(H-E)=1$. Thus relative minimality
+holds. For one round component Euler characteristic is
+$6-4g+k$, with $k$ positive nodes \cite[Lemma 7]{baykureuler}.
+On $Y$ this gives $k=4g-3$, and on $\widetilde Y$, $k=4g-2$.
+Hayano's classification \cite[Main Theorem B and
+Corollary 4.11]{hayano} excludes genus one on the unblown
+simply connected positive definite $Y$. On $\widetilde Y$ a
+genus-one case has two nodes and the odd form selects the
+nontrivial sphere bundle over $S^2$. This is an unmarked
+classification of the closed total space.
+
+The balanced trisection conversion for a fibration with highest
+genus $g$, $k$ nodes and $\ell$ round components gives
+$(G,K)=(2g+k-\ell+2,2g-\ell)$ \cite[Theorem 7.1]{bs}.
+For the blown-up one-base-point pencil with $g=1$, this gives
+$(5,1)$. The reverse conversion from $(G,K)$ has highest
+genus $G+2$ and $3(G-K)+4$ Lefschetz points and may have
+multiple round components. The ordinary, round-free pencil
+conversion on an unblown space has
+$(G,K)=(2h+2b+k-1,2h+b-1)$ for fibre genus $h$ and $b$
+base points \cite[Theorem 3]{gay}; the ordinary standard
+line pencil gives $(1,0)$. The conversions to ordinary
+trisection diagrams have no distinguished cap chart or
+marked exceptional section. Simultaneous preservation of
+the original line and specified round circle is the open
+marked genus-one condition.
+
+\paragraph{Evidence and provenance.}
+Drafted for Edward B. Baker III with OpenAI Codex assistance,
+29 November 2026, baseline \texttt{2056b01}. Exact serving variant
+and effort are unavailable. LINE-B01 and the E01--E07 returns
+supply the source passages and input versions. The marked cap,
+both chamber computations, and the area and degree arguments
+have independent written replays. The fibration claims are
+applications of the cited imports under their marked hypotheses.
+
+\begin{thebibliography}{99}
+\bibitem{lerman} E. Lerman, \emph{Symplectic cuts}, Math. Res. Lett. 2 (1995), 247--258.
+\bibitem{perutz} T. Perutz, \emph{Zero-sets of near-symplectic forms}, J. Symplectic Geom. 4 (2006), 237--257, \href{https://arxiv.org/abs/math/0601320v2}{arXiv:math/0601320v2}.
+\bibitem{liliu} T.-J. Li and A.-K. Liu, \emph{General wall crossing formula}, Math. Res. Lett. 2 (1995), 797--810.
+\bibitem{km} P. B. Kronheimer and T. S. Mrowka, \emph{The genus of embedded surfaces in the projective plane}, Math. Res. Lett. 1 (1994), 797--808.
+\bibitem{taubes} C. H. Taubes, \emph{Seiberg--Witten invariants and pseudo-holomorphic subvarieties for self-dual, harmonic 2-forms}, Geom. Topol. 3 (1999), 167--210.
+\bibitem{gl} M. Gromov and H. B. Lawson Jr., \emph{The classification of simply connected manifolds of positive scalar curvature}, Ann. of Math. 111 (1980), 423--434.
+\bibitem{taming} C. Gerig, \emph{Taming the pseudoholomorphic beasts in} $\mathbb R\times(S^1\times S^2)$, Geom. Topol. 24 (2020), 1791--1839.
+\bibitem{gerig} C. Gerig, \emph{Seiberg--Witten and Gromov invariants for self-dual harmonic 2-forms}, Geom. Topol. 26 (2022), 3307--3365.
+\bibitem{birth} C. H. Taubes, \emph{A proof of a theorem of Luttinger and Simpson about the number of vanishing circles of a near-symplectic form on a 4-dimensional manifold}, Math. Res. Lett. 13 (2006), 557--570.
+\bibitem{adk} D. Auroux, S. K. Donaldson and L. Katzarkov, \emph{Singular Lefschetz pencils}, Geom. Topol. 9 (2005), 1043--1114.
+\bibitem{gk} D. T. Gay and R. Kirby, \emph{Constructing Lefschetz-type fibrations on four-manifolds}, Geom. Topol. 11 (2007), 2075--2115.
+\bibitem{baykur} R. I. Baykur, \emph{Existence of broken Lefschetz fibrations}, IMRN (2008), rnn101.
+\bibitem{lekili} Y. Lekili, \emph{Wrinkled fibrations on near-symplectic manifolds}, Geom. Topol. 13 (2009), 277--318.
+\bibitem{bs} R. I. Baykur and O. Saeki, \emph{Simplifying indefinite fibrations on 4-manifolds}, \href{https://arxiv.org/abs/1705.11169v2}{arXiv:1705.11169v2}.
+\bibitem{baykureuler} R. I. Baykur, \emph{Broken Lefschetz fibrations and smooth structures on 4-manifolds}, Geom. Topol. Monogr. 18 (2012), 9--34.
+\bibitem{hayano} K. Hayano, \emph{On genus-1 simplified broken Lefschetz fibrations}, Algebr. Geom. Topol. 11 (2011), 1267--1322.
+\bibitem{gay} D. T. Gay, \emph{Trisections of Lefschetz pencils}, Algebr. Geom. Topol. 16 (2016), 3523--3531.
+\end{thebibliography}
+\end{document}

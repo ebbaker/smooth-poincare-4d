@@ -79,7 +79,7 @@ E33 tests a positive-double Yamabe obstruction for arbitrary localized divergenc
 
 ## Dependent calculations on the marked groups and fillings
 
-B09 selected the order-twelve branched surgery calculation, genuine orbifold comparison and native monopole quotient. B10 uses the Hopf projection of the actual section and the two old singular strands. The [new packet receipt](../research-progress/handoffs/RETURNS_SECOND_20261127.md) pairs each ID with its scope, owner and return.
+B09 selected the order-twelve branched surgery calculation, genuine orbifold comparison and native monopole quotient. B10 uses the Hopf projection of the actual section and the two old singular strands. The [frozen requests](../research-progress/handoffs/README.md), [derivations](../notes/README.md) and [reviews](../reviews/README.md) give the surviving packet evidence.
 
 | IDs | Owner and input | Decision tested |
 | --- | --- | --- |
@@ -93,4 +93,4 @@ B09 selected the order-twelve branched surgery calculation, genuine orbifold com
 | E80–E82 | Lead B14 and independent bounded Sol/ultra readings on the recognized two-knot and its actual monodromy | Test a fibre-preserving boundary twist and a marked meridian presentation for a geometric odd-framing cancellation. |
 | E83 | Bounded Sol/ultra, exact nonumbilic SEAM collar from the smooth disk face | Apply the nested signed defect at the real incoming jet and locate the permitted core budget. |
 
-The conceptual choices are [B11](../brainstorm/notes/B11_SINGULAR_KNOT_DETERMINANT.md), [B12](../brainstorm/notes/B12_MARKED_GROUPS.md), [B13](../brainstorm/notes/B13_ORTHOGONAL_CABLING.md) and [B14](../brainstorm/notes/B14_FRAMED_MONODROMY.md). Every bounded request and return is located by the [second receipt](../research-progress/handoffs/RETURNS_SECOND_20261127.md). The working start point is the [resume note](../continuation-notes/RESUME_20261127.md).
+The conceptual choices are [B11](../brainstorm/notes/B11_SINGULAR_KNOT_DETERMINANT.md), [B12](../brainstorm/notes/B12_MARKED_GROUPS.md), [B13](../brainstorm/notes/B13_ORTHOGONAL_CABLING.md) and [B14](../brainstorm/notes/B14_FRAMED_MONODROMY.md). The historical second receipt is absent from the checkout. Consult the [frozen requests](../research-progress/handoffs/README.md) and [second source record](../references/SECOND_READING_20261127.md). The working start point is the [resume note](../continuation-notes/RESUME_20261127.md).

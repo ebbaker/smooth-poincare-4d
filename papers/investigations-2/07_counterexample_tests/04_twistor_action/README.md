@@ -4,6 +4,7 @@ What boundary relation does the classical Euclidean action \(S_g[\psi]=J_g(\psi)
 
 Prepared for Edward B. Baker III, 28 November 2026, America/New_York, with OpenAI Codex assistance. Actual serving variant and reasoning effort unavailable. Setup baseline `86b24d9f9c2d` with [identified working-tree inputs](references/README.md).
 
+- [Manuscript — The quartic twistor action with prescribed spinor traces](manuscript/the_quartic_twistor_action.tex)
 - [Opening brainstorm](brainstorm/notes/OPENING_20261128.md) · [Research overview](research-overview/OVERVIEW.md)
 - [Finite research plan](research-plan/PLAN.md) · [Sole SP4-TWA register](research-progress/REGISTER.md)
 - [Global minimum at the prescribed unequal traces](continuation-notes/CLOSING_B07_GLOBAL_MINIMUM_20261128.md) · [First-horizon results](continuation-notes/CLOSING_20261128.md) · [Original activation](continuation-notes/CONTINUATION_20261128.md) · [History](DRAFT_HISTORY.md)

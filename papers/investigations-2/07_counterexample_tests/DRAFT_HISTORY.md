@@ -29,3 +29,5 @@ See the [examples plan](01_examples/research-plan/PLAN.md) and [invariants plan]
 ## 29 November 2026 · Research planning
 
 Opened [SP4-WGT](05_weight_element_surgeries/README.md) and linked all five children. The [ownership table](research-progress/handoffs/SURGERY_AND_WITNESS_OWNERS_20261129.md) and [continuation](continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md) distinguish native recognition, an embedded genus saving and the independent ordinary-ball knot test. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+- **29 November 2026 · Manuscript integration.** The [two papers](manuscript/README.md) draw the sharp belt and based-surface comparisons, signed movie results, genus calibrations and fixed-marking analytic theorems together from the adopted program and replays. The conditional recognition, raw diagram provenance and embedded witness gaps are explicit. Editorial input `7088ed5` against `841d606`. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable.

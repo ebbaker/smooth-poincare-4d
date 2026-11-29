@@ -11,7 +11,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \title{Self-dual forms with a pole and the smooth\\four-dimensional Poincar\'e conjecture}
 \author{Edward B. Baker III}
-\date{Working draft, 27 November 2026}
+\date{Working draft, 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -25,14 +25,15 @@ kernel with source at a marked point \(p\) generates a three-dimensional
 space of closed self-dual two-forms on \(M\setminus\{p\}\). Each possible
 leading coefficient of the quartic pole occurs exactly once. If a member
 has no zero, modifying its distant end and applying Gromov's relative
-splitting theorem identifies \(M\) smoothly with \(S^4\). Both project
-theorems have independently replayed mathematical proofs. Whether every
+splitting theorem identifies \(M\) smoothly with \(S^4\). Whether every
 smooth homotopy four-sphere admits a class, point and coefficient with a
 zero-free pole form remains open and is equivalent to smooth Poincar\'e.
-For one compactly supported graph family on the standard sphere, we give
-a uniform positive lower bound on every normalized pole direction.
+Allowing the conformal class to vary, the minimum number of transverse zero
+circles is zero on the standard smooth sphere and would be one on every
+other smooth type. An identity for the error of an approximate pole form
+gives a signed test for nonvanishing on conformally flat domains.
 For a single twisted zero circle in a marked positive cap, we characterize
-a smooth boundary collar of the degree-one current by a local energy test.
+a smooth boundary collar of a current of meridional degree one by a local energy test.
 
 \end{abstract}
 
@@ -78,7 +79,7 @@ space of pole forms. Each nonzero member vanishes nowhere. They play the part of
 Riemann sphere, which has a double pole at infinity and no zeros, and
 whose primitive is the coordinate.
 
-\begin{proposition}[A1, replayed project theorem]\label{prop:pole}
+\begin{proposition}[Pole space]\label{prop:pole}
 For every smooth conformal class \(c\) on \(M\) and every \(p\in M\),
 the space \(\mathcal H_p(c)\) has dimension three. In oriented orthonormal normal coordinates
 \(y\) at \(p\) of a metric in \(c\), each of its elements has the form
@@ -103,45 +104,102 @@ Thus \(\eta_g/dV_g(p)\) is independent of the representative.
 Reversing orientation interchanges the points and takes the fibre adjoint,
 \(K_g^{-o}(p,q)=K_g^{o}(q,p)^*\).
 
-\begin{proof}[Proof of A1, in outline]
+\begin{proof}
 Set \(x=I(y)\), \(r=|x|\), and extend the end representative
 \(h=|y|^{-4}g\) positively on \(X\). Its Cartesian coefficients in
 \(x\) are Euclidean up to \(O_\infty(r^{-2})\).
-For \(D=(d_h^*,\sqrt2\,d_h^-)\) the only flat exceptional weights in
-\([-3,0]\) are the endpoints. After passing to \(rD\) on the log-radius
-cylinder, the weighted Fredholm theorem and nullspace stability of
-\href{https://www.numdam.org/item/ASNSP_1985_4_12_3_409_0/}
-{Lockhart and McOwen (Theorem 6.2 and Lemma 7.1)} apply.
-At weight \(-3/2\) the boundary term in the kernel energy identity
-vanishes. A kernel one-form is then the differential of a harmonic
-function tending to a constant, hence constant by the maximum principle.
-In the adjoint kernel the scalar vanishes
-by the maximum principle, and the remaining closed anti-self-dual form
-extends over \(p\) and vanishes since \(H^2(M)=0\).
-This gives invertibility throughout \((-3,0)\).
+For $D=(d_h^*,\sqrt2 P_h^-d)$ the identities $D^*D=\Delta_h$ on
+one-forms and $DD^*=\Delta_h$ on $\Lambda^0\oplus\Lambda_h^-$ follow
+from $d^2=0$ and anti-self-duality. In flat coefficient frames a
+homogeneous model solution of degree $q$ thus has harmonic components,
+so $q(q+2)=j(j+2)$ for a spherical harmonic of degree $j$. The only
+candidates in $[-3,0]$ are $-3,-2,0$. At $-2$ the codifferential
+of $r^{-2}$ times a constant covector forces the covector to vanish.
+The other two exponents occur for $d(r^{-2})$ and a constant covector.
 
-Cut off a linear primitive of the desired constant end form and solve for
-a correction at weight \(-1<\delta<0\). Convolution with the flat
-first-order fundamental kernel, of size \(O(r^{-3})\), sharpens the
-end bounds to \(a=O_\infty(r^{-1})\), \(da=O_\infty(r^{-2})\).
-For exhaustion, any form of the stipulated growth is bounded in \(x\).
-The flat Hodge--de Rham operator applied to it has size \(O_\infty(r^{-3})\)
-on the end. The same kernel estimate leaves a bounded entire harmonic
-remainder after cutting off and subtracting the convolution, hence a
-constant. Subtraction of the constructed solution with that coefficient
-leaves \(O(|y|^{-2})\) at the puncture. It extends distributionally as
-a closed self-dual form, hence smoothly by elliptic regularity, and
-\(H^2(M)=0\) gives uniqueness. The construction uses no curvature bound.
+Use $W^{k,2}_\delta$ with each $j$th derivative weighted by
+$r^{j-\delta}$ in $L^2(r^{-4}d^4x)$ for $0\le j\le k$ on the end.
+In the logarithmic radius variable $rD$ converges with all derivatives
+to a translation-invariant elliptic operator. The weighted Fredholm and
+stability theorems of
+Lockhart and McOwen \cite[Theorem~6.2 and Lemma~7.1]{LockhartMcOwen1985Elliptic} apply on $-3<\delta<0$.
+At the midpoint, a kernel one-form $a$ satisfies $a=O_\infty(r^{-3/2})$
+by uniform elliptic estimates on rescaled annuli. Since $da$ is
+self-dual, $\int_{r<T}|da|^2=\int_{r=T}a\wedge da=O(T^{-1})$.
+Thus $a=dF$ by $H^1(X)=0$. The bound on $dF$ gives a limit along
+each ray, and oscillation $O(r^{-1/2})$ over each radius sphere gives
+a common limit. The maximum principle for $\Delta_h F=0$ forces $a=0$.
+
+The dual target weight for the volume pairing is $-3-\delta$, again
+$-3/2$ at the midpoint. For an adjoint kernel element $(f,\zeta)$
+apply $d_h^*$ to $df+\sqrt2 d_h^*\zeta=0$. The decaying harmonic
+function $f$ vanishes. Thus the anti-self-dual form $\zeta$ is closed,
+with compact norm $O(|y|^{-5/2})$. More generally a closed chiral form
+of compact norm $O(|y|^{-b})$, $b<3$, is removable: cutting it off at
+$\epsilon$ gives a distributional closedness error $O(\epsilon^{3-b})$.
+Chirality gives coclosedness and elliptic regularity gives smoothness.
+As $H^2(M)=0$, such a form vanishes. The weighted operator
+$D:W^{1,2}_\delta\to L^2_{\delta-1}$ is therefore invertible at the
+midpoint and throughout $(-3,0)$ by stability.
+
+Given a constant end form $\beta$ self-dual in the inherited orientation,
+extend its linear primitive $A_0=\tfrac12\iota_{x\cdot\partial_x}\beta$
+by cutoff. Solve $Da=(0,-\sqrt2 P_h^-dA_0)$ at $-1<\delta<0$.
+The source is $O_\infty(r^{-2})$, so annular estimates first give
+$a=O_\infty(r^\delta)$ and then $D_0 a=O_\infty(r^{-2})$ in the flat
+end frames. For either flat first-order operator $D_0$ or $d+d_0^*$,
+a fundamental kernel is its adjoint applied to $(4\pi^2r^2)^{-1}$.
+Convolution of this $O(r^{-3})$ kernel with $O(r^{-k})$ smooth data,
+$k=2,3$, is $O(r^{1-k})$: split the integral at $|z|=r/2,2r$
+and use local integrability at $z=x$. Cutting off $a$ and subtracting
+the convolution leaves a bounded entire harmonic field tending to zero.
+Consequently $a=O_\infty(r^{-1})$, with derivatives again from rescaled
+interior estimates. The closed form $d(A_0+a)$ is self-dual and equals
+$\beta+O_\infty(r^{-2})$ at infinity.
+
+Conversely any form of the stated growth is bounded on the end. Its flat
+Hodge--de Rham derivative is $O_\infty(r^{-3})$ by comparison with the
+physical operator and the rescaled elliptic estimates. The same cutoff
+and convolution leave a bounded entire harmonic remainder, now a constant.
+The limiting constant is self-dual for the limiting star. Subtracting
+the solution constructed with this coefficient leaves $O(|y|^{-2})$
+in the compact metric, so the removable-singularity argument proves
+uniqueness and exhausts the space.
 \end{proof}
 
-\begin{proposition}[A2, replayed project theorem]\label{prop:recognition-pole}
+The kernel normalization can now be recovered from a single flux integral.
+In the positive compact normal chart put $b=\tfrac12|y|^{-4}\iota_y\eta$.
+This one-form is locally integrable and $db=I^*\eta$ off the origin.
+The angular mean of $R_y^*\eta=\eta-2n^\flat\wedge\iota_n\eta$
+vanishes, since the average of $n_i n_j$ is $\delta_{ij}/4$.
+Differentiating the truncation of $b$ outside a small ball therefore
+gives a spherical principal value and a point mass with coefficient
+$\tfrac12\int_{S^3}n^\flat\wedge\iota_n\eta\,dS=(\pi^2/2)\eta$.
+The $O(|y|^{-2})$ remainder extends as a closed distribution by the
+cutoff estimate in the proof. Consequently
+$F=\operatorname{pv}(\omega_\eta)+(\pi^2/2)\eta\delta_p^g$ is closed,
+where $\delta_p^g$ denotes point mass relative to $dV_g$.
+For a smooth self-dual test form $\tau=d^+B$,
+the reverse arrow in \eqref{eq:transfer} gives $d^-B=T_c^*\tau$.
+Testing $F$ against $dB$ by Stokes yields
+\[
+ \langle\operatorname{pv}(\omega_\eta),\tau\rangle
+   =\tfrac{\pi^2}{2}\langle\eta,(T_c^*\tau)(p)\rangle_g .
+\]
+The factor $2/\pi^2$ follows for the kernel column away from $p$.
+As the operator itself is conformally invariant, its kernel against
+source volume transforms by $e^{-4f(p)}$, accounting for the stated
+residue transformation. The adjoint reciprocity follows by exchanging
+the two chiralities in \eqref{eq:transfer}.
+
+\begin{proposition}[Recognition]\label{prop:recognition-pole}
 If some nonzero \(\omega\in\mathcal H_p(c)\) has no zero on \(X\), then
 \(M\) is diffeomorphic to \(S^4\).
 \end{proposition}
 
 \begin{proof}
 A nowhere-zero self-dual form is symplectic on \(X\). In the marked end
-write it as \(\beta+da\) using A1. Replace \(a\) by \(\chi_R a\), where
+write it as \(\beta+da\) using Proposition~\ref{prop:pole}. Replace \(a\) by \(\chi_R a\), where
 \(\chi_R=1\) up to \(R\), vanishes past \(2R\), and has derivative
 \(O(R^{-1})\). The annular error from the nonzero constant \(\beta\) is
 \(O(R^{-2})\), so the modified form stays symplectic. An orthogonal map
@@ -184,13 +242,11 @@ In a basis \(\omega_1,\omega_2,\omega_3\) of the pole space, the
 existence question asks for one fixed \(u\in S^2\) such that
 \(\sum_i u_i\omega_i(q)\ne0\) for every \(q\in X\).
 The class and pole may be chosen separately on each smooth type. Zero-freeness is open under smooth variation of the
-conformal class, pole and nonzero coefficient. On the standard sphere,
-an explicit \(U(2)\)-invariant family has invertible evaluation at every
-point away from its marked pole for all \(\varepsilon>-4\).
-The chiral-energy samples in \cite{Baker2026PoleFormsProposal} are
-numerical diagnostics.
+conformal class, pole and nonzero coefficient: the leading form bounds the
+exterior uniformly on nearby data, and invertibility in the weighted proof
+gives continuous evaluation on the compact core.
 
-There are two restrictions on near-symplectic methods. In a fixed
+In a fixed
 inverted smooth chart, a positive near-symplectic form that is exactly
 constant on the end is itself a pole form of a smooth compactifying
 class precisely when the constant is Euclidean self-dual for the
@@ -198,8 +254,7 @@ inherited orientation. A general positive constant allows modification
 far out while fixing the zero set. Conversely, near-symplecticity of a
 pole form requires rank three of its intrinsic derivative at every zero.
 This condition can fail on \(S^4\). Use
-\href{https://doi.org/10.4310/MRL.2006.v13.n4.a6}{Taubes's local birth
-(Proposition 2.1)} to obtain a transverse zero circle with unchanged
+Taubes's local birth \cite[Proposition~2.1]{Taubes2006VanishingCircles} to obtain a transverse zero circle with unchanged
 standard end. Join compact metrics realizing the zero-free and
 one-circle endpoints, fixing the end germ and coefficient.
 Smooth dependence and the uniform exterior estimate keep all zeros in
@@ -215,110 +270,251 @@ It gives a full fibre chart precisely at rank three. In an orthonormal
 source basis, that fibre map is conformal precisely when the Gram matrix
 at \(q\) is a positive scalar multiple of the identity.
 
-The first manuscript of the program
-\cite{Baker2026ChiralMaster} works with the energy
-\(\int_M|W^+|^2\,dV\) of that curvature and studies the classes below
-\(8\pi^2\). The two approaches meet in one question, which is open:
-whether every class \(c\) on the standard \(S^4\) satisfying
+Write $E_+(c)=\int_M|W^+|^2\,dV$, using the Hilbert--Schmidt norm of
+the self-dual Weyl curvature operator, and let $Y(c)$ be the Yamabe
+constant (the infimum of normalized total scalar curvature in $c$).
+The curvature approach \cite{Baker2026ChiralMaster} raises the open
+question whether every class \(c\) on the standard \(S^4\) satisfying
 \(Y(c)>0\) and \(E_+(c)<8\pi^2\) admits some pole and some
 zero-free direction.
 
-Six companion investigations concern the proofs of
-the two propositions, the zero set and its first computations, the
-pseudoholomorphic curves and broken fibrations attached to it, an
-independent criterion through the entropy of an embedding in
-\(\mathbb R^5\), finite certificates for named homotopy spheres, and
-the invariants that could detect a counterexample. Their registers
-record their mathematical and formal evidence separately.
 
-\section{A definite pole triple on a compactly supported graph}
+\section{The minimum number of zero circles}
 
-Use the oriented stereographic chart $x=(x_0,y)$ of the standard sphere
-with pole at infinity. In the orthonormal flat bases
-$E_i^\pm=(dx^{0i}\pm dx^{jk})/\sqrt2$, take the graph
-$\omega^-=tF\omega^+$, where
+Call a triple $(c,p,[u])$ transverse if its pole form is transverse to the
+zero section of $\Lambda^+_c$ on $X$. Empty zero sets are allowed.
+The leading term at infinity is nonzero, so a transverse zero set is a
+compact one-manifold. Its component count is unchanged by rescaling the
+residue or pulling back the marked data by an oriented diffeomorphism.
+
+\begin{theorem}\label{thm:last}
+Every oriented smooth homotopy four-sphere admits a transverse triple. For
+the minimum over all such triples one has
 \[
- g_t=a^2dx_0^2+|dy|^2,\qquad a=(1+tF)/(1-tF).
+ m(M)=\min_{c,p,[u]}\#\pi_0 Z(\omega_u)
+ =\begin{cases}0 & M\cong S^4\ \text{smoothly},\\
+                 1 & \text{otherwise}.\end{cases}
 \]
-The compact representative is $4g_t/(1+|x|^2)^2$.
-Define $h$ to be $3/2$ times the fourth convolution power of
-$\mathbf1_{[-1/2,1/2]}$, and $\rho$ the probability density
-proportional to $\exp[-1/(1-(64z)^2)]$ on $|z|<1/64$, zero elsewhere.
-Set $F(x)=\sum_{j=0}^4 w_j\prod_{k=0}^3(h*\rho)(x_k-c_{j,k})$.
-In order, the centres are $0,e_0/2,2e_1/3,3e_2/4,4e_3/5$ and the
-weights are $(16,8,4,2,1)/31$. The forms have unit Euclidean leading
-coefficient in the oriented end chart.
+In reducing a nonempty transverse zero set to one circle one may keep its
+pole, inverted coordinate chart and numerical leading coefficient.
+\end{theorem}
 
-\begin{proposition}[Marked profile A]\label{prop:marked-profile}
-For $-3/4\le t\le0$ every unit leading direction $u$ satisfies
-$|\omega_{t,u}(x)|_{g_t}\ge1/100$ at every $x\in\mathbb R^4$.
-At $t=-3/4$ this same conformal class has $Y>2.21$ and
-$0.00590\le E_+/(4\pi^2)\le1.00731$.
-\end{proposition}
+\begin{proof}
+Start with an oriented coordinate ball at $p$ and invert its coordinates.
+Compose with a reflection to give the resulting end its positive
+orientation. In this chart the standard contact form $\lambda$ on the
+unit three-sphere satisfies $\omega_{\rm st}=d(r^2\lambda)$.
+Gerig gives an exact near-symplectic form on the puncture with this
+standard end \cite[Theorem~1.6 and Appendix~A]{Gerig2021Homotopy}.
+Indeed, with $r=R e^{s/2}$ the cylindrical model $d(e^s\lambda)$ is a
+positive constant multiple of $\omega_{\rm st}$. The construction takes
+a transverse self-dual harmonic form on the core and straightens its
+distant end. In particular the image of its first derivative at a zero
+is a wedge-positive three-plane. For a supplied transverse pole form the
+cutoff in the proof of Proposition~\ref{prop:recognition-pole} gives
+the same starting conditions and preserves its own constant end $\beta$.
 
-\begin{proof}[Proof of the pole estimate]
-The flat plus field $V_tu$ equals $u+T\psi$, with minus field
-$\psi=tF(u+T\psi)$. Here $T(\xi)$ is the orthogonal symbol taking the
-minus component of a closed form to its plus component. The symbol is
-fixed by $\iota_\xi\omega^+=\iota_\xi\omega^-$.
-Let $X$ have the probability Fourier measure of $\prod_k h(x_k)$.
-For fixed $x$ let $H(X)$ be $e^{ix\cdot X}$ times the mollifier's
-characteristic function times $\sum_jw_j e^{-ic_j\cdot X}$. Write
-$f=\mathbb E H=F(x)$, $m=\mathbb E H^2$ and
-$b^2=4403963/6150400$. Positivity of the twice-mollified tensor spline
-and the translation second moment give $0\le m\le\mathbb E|H|^2\le b^2$.
-
-Put $s=|t|$. The series of successive Fourier graph corrections
-converges absolutely since $sb<1$. Write its $n$th term using independent
-frequency increments $X_1,\ldots,X_n$ and the multipliers at their
-partial sums. Exchanging $X_1,X_2$ in terms of order at least two replaces
-$T(X_1)u$ by $(T(X_1)+T(X_2))u/2$ and fixes every later partial sum.
-The squared norm of this average has expectation $1/2$ since
-$\mathbb E T(X)=0$. The real part of the product of the $n$ phase
-factors has second moment at most $(b^{2n}+m^n)/2$. At first order
-one can subtract $f$ from the real part of $H$. With the uniform
-angular bound $\mathbb E(u^{\mathsf T}T(X)u)^2\le4/5$,
-Cauchy--Schwarz and the geometric sum give
+If two circles remain, join them by an embedded arc in the connected
+interior of a compact truncation. Its interior misses the zero set by
+general position. Perutz's saddle surgery
+\cite[Theorem~1.4 and \S4]{Perutz2006ZeroSets} merges them inside a
+ball about the arc. The endpoint is near-symplectic with positive
+rank-three normal image, and agrees with the incoming form on a collar
+of the ball. To check strict positivity for the realization step, in the
+regular endpoint of Perutz's local model (8) write $f_i=\partial_i f$
+for the saddle function, $\delta,\varepsilon>0$ for its parameters
+and $c_0=\delta\varepsilon/2$. The wedge matrix of its three normal
+image generators, divided by $2\delta$ times the coordinate volume, is
 \[
- |u^{\mathsf T}(V_t-I)u|\le
- s\sqrt{\tfrac45\{(b^2+m)/2-f^2\}}+
- \frac{s^2\sqrt{b^4+m^2}}{2(1-sb)}.
+ \begin{pmatrix}1&0&\varepsilon f_1/4\\
+ 0&1&0\\ \varepsilon f_1/4&0&1+c_0 f_3\end{pmatrix}.
 \]
-For the angular bound it suffices that two distinct coordinate components
-$X^{(0)},X^{(1)}$ of one increment satisfy
-$\mathbb E[(X^{(0)}X^{(1)})^2/|X|^4]>1/80$, as follows by bounding its integral
-below on sixteen intervals per absolute coordinate.
-The remaining functions $f$ and $m$ admit pointwise enclosures on
-spatial boxes by monotonicity of $h$ and the support of $\rho$.
-At $s=3/4$ the integer certificate covers $[-2,2]^4$ and bounds the
-display by $99/100$. Outside, $m=0$ suffices. The right hand side
-increases with $s$ and $|\omega_{t,u}|_{g_t}=(1-tF)|V_tu|$, where
-$1-tF\ge1$. The analytic proof, rounding rules and executable certificate
-are in the second master's note \emph{A uniform lower bound for the pole
-triple on profile A}. The independent curvature and Yamabe enclosures
-are in the zero-circle investigation's E05 geometry certificate.
+Indeed the generators are $\delta\,dx^{12}+dx^{34}$,
+$\delta\,dx^{13}+dx^{42}$, and
+$-\delta\,dx^{14}-dx^{23}+c_0(f_1dx^{12}+f_3dx^{32})$.
+The uniform first-derivative bounds on $f$ permit both corrections to
+have magnitude below $1/4$. The matrix is positive definite. Away from
+the insertion the original positive jets persist. Iteration leaves one
+circle and preserves $\beta$ on the end.
+
+It remains to realize the resulting form $\theta$ on the original smooth
+compactification. Relative to any reference metric, a positive
+three-plane is the graph of a linear contraction $B:\Lambda^+\to\Lambda^-$
+of norm strictly less than one. Containment of $\theta$ is the linear
+constraint $B\theta^+=\theta^-$. Off the zeros the rank-one assignment
+$v\mapsto\langle v,\theta^+\rangle\theta^-/|\theta^+|^2$ suffices.
+At a zero choose a local splitting whose positive plane there is the image
+of $D\theta$. Take $z=\theta^+$ as the three transverse coordinates,
+in local frames, and write $\theta^-=b(t,z)$. Positivity gives
+$b(t,0)=0$. The map $B(t,z)=\int_0^1\partial_z b(t,sz)\,ds$ solves the
+constraint and has norm less than one in a neighborhood, since it vanishes
+at the chosen point. Express all these planes in a common reference
+splitting and average their graphs by a partition of unity, retaining
+the Euclidean plane on the far end. The resulting positive plane field
+specifies a conformal structure. Its flat end representative compactifies
+to the Euclidean metric in the original coordinates since inversion is
+conformal. Proposition~\ref{prop:pole} now identifies $\theta$ with the
+pole form of residue $\beta$. This proves existence and $m(M)\le1$.
+Proposition~\ref{prop:recognition-pole} and the round stereographic
+forms give precisely the asserted zero case.
 \end{proof}
 
-This resolves the previously undecided row of the marked experiment.
-The existence of a zero-free direction for an arbitrary positive
-subcritical class remains open.
+Producing one twisted circle on a candidate leaves both values of the
+minimum possible. To distinguish the two values requires either a zero-free
+triple or an obstruction applying to every allowed triple on that smooth type.
+
+\section{An exact error identity and a signed local test}
+
+Fix a pole direction $u$ once on $X$, and write $\omega=\omega_u$.
+Use an asymptotically Euclidean representative $h$ in the inverted chart.
+A smooth trial potential $A$ is compared with the same pole at infinity.
+The following formulation makes the decay needed for the comparison
+explicit. Write $P^\pm=(1\pm *_h)/2$.
+
+\begin{proposition}\label{prop:signed}
+Suppose $\omega=d(A+a)$, with $a=O(r^{-3/2})$, $da=O(r^{-5/2})$
+in end coordinates, and let $Q=P^+dA$. Then
+\begin{equation}\label{eq:exact-error}
+ \|\omega-Q\|_{L^2(X,h)}=\|P^-dA\|_{L^2(X,h)}=:E .
+\end{equation}
+Let $\overline\Omega$ be a compact domain in an oriented conformally
+Euclidean chart, and suppose the Euclidean $\ell$-balls centred at its boundary
+lie in a shell $S$ in that chart. For a constant Euclidean unit
+self-dual form $\gamma$ and a finite $\eta$-net $z_j$ of the boundary
+in the Euclidean metric, set
+\[
+ k(z)=\frac{12}{\pi^2\ell^4}(1-|z|^2/\ell^2)_+^2,\qquad
+ t_j=\int_S k(z-z_j)\langle Q,\gamma\rangle_{\rm E}\,d^4z .
+\]
+Then on $\overline\Omega$
+\begin{equation}\label{eq:signed}
+ \langle\omega,\gamma\rangle_{\rm E}\ \ge\
+ \min_j t_j-\frac{\sqrt{24/5}}{\pi\ell^2}E
+             -\eta\frac{\sqrt{96/5}}{\pi\ell^3}\|Q\|_{L^2(S,h)}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+On a truncation Stokes gives $\int da\wedge da=\int_{r=T}a\wedge da$.
+The boundary is $O(T^{-1})$, so the two chiral parts of $da$ have equal
+squared norms. Since $P^-da=-P^-dA$ and $P^+da=\omega-Q$ this proves
+\eqref{eq:exact-error}. In flat chart coordinates a closed self-dual
+two-form is coclosed, so $f=\langle\omega,\gamma\rangle_{\rm E}$ is
+harmonic. The radial kernel $k$ has mass one. Its average is $f$ at
+each boundary centre. Replacing the true form there by $Q$ costs at
+most $\|k\|_2 E$ by the conformal invariance of the middle-degree norm.
+Translate that trial kernel to the nearest net point, extending its
+trial scalar by zero off $S$. Cauchy--Schwarz bounds the translation
+error by $\eta\|\partial_e k\|_2\|Q\|_{L^2(S,h)}$, where $e$ is the
+unit translation direction. Radial integration (the mean of each squared
+coordinate on $S^3$ is $1/4$) gives the two constants in
+\eqref{eq:signed}. The harmonic minimum principle extends the boundary
+bound to the domain.
+\end{proof}
+
+The error is accessible without knowing $a$. For example, take a trial
+with the prescribed leading primitive, $P^-dA=O_\infty(r^{-4})$ on the
+end, and use the weighted inverse from Proposition~\ref{prop:pole} at
+weight $-3/2$ to solve
+$(d_h^*,\sqrt2 P^-d)a=(0,-\sqrt2 P^-dA)$. Uniqueness identifies its
+completed field with $\omega$. A raw linear primitive can have defect
+$O(r^{-2})$, whose squared radial integral diverges logarithmically.
+The decay or an equivalent end correction is essential.
+For an admissible trial, $A+\chi_T a$ has the same prescribed end and
+arbitrarily small residual: the omitted $da$ tail tends to zero and
+$\|d\chi_T\wedge a\|_2=O(T^{-1/2})$. Thus for fixed $u,\gamma,\ell$
+a positive true boundary minimum is equivalent to the existence of
+a positive right side in \eqref{eq:signed}, allowing these trials and
+arbitrarily fine nets. This equivalence uses the unknown correction only
+for the existence direction. A check on a given candidate must exhibit
+the moments and bound the global residual for the displayed trial.
+Different domains may use different target forms $\gamma$, but all must
+use the same $u$ to establish recognition.
+
+A compactly supported family on the standard sphere illustrates a second
+way to bound a fixed direction using the flat transfer multiplier.
+Appendix~\ref{sec:graph} records this example and its normalization.
 
 \section{The boundary of the current at a single twisted circle}
 
-Suppose the transverse input admits the prepared Taubes tube about a single
-twisted zero circle $Z$ after capping on $Y=M\#\mathbb{CP}^2$. Write
-$L_\infty$ for the actual square-one line, with its Kähler neighborhood.
-The determinant $3\,\mathrm{PD}[L_\infty]$ in the chamber of the capped
-form $\bar\omega$ supplies a finite-energy current $T$ disjoint from
-$L_\infty$ \cite[Theorem~2.2 and \S7(f)]{Taubes1999SelfDualHarmonic}.
-Here the chamber and the avoidance of the line use the positive-cap
-calculation in investigation~03. In Taubes's orientation the outward
-normal meridian pairs to $+1$ with $T$, since the canonical bundle has
-degree two there, the determinant extends across the normal ball, and
-$2[T]=\mathrm{PD}(c_1(\mathcal L\otimes K))$. If $d\alpha=\bar\omega$ on $Y\setminus L_\infty$,
-the area of each global component is its exterior boundary degree times
-$P=\int_Z\alpha$. Positivity and total degree one imply that $P>0$ and
-there is one component of weight one with area $P$.
+Take a transverse input with one twisted zero circle $Z$ and an exact
+Taubes tube there. Straighten only its distant end as above. In the
+inverted chart an orthogonal change, including the orientation correction,
+and a positive dilation put its constant form into standard symplectic
+coordinates $z\in\mathbb C^2$ on the end, retain the core and
+collapse the Hopf circles at $|z|=R$. The model
+$z\mapsto[z_1:z_2:\sqrt{R^2-|z|^2}]$ identifies the interior of the
+model ball with the affine chart of $\mathbb{CP}^2$; reduction of the
+standard form on $|z|^2+|w|^2=R^2$ gives the scaled Fubini--Study form.
+The two coordinate-ball collars give $Y=M\#\mathbb{CP}^2$, with its
+actual square-one line $L$, integrable cap and closed form $\bar\omega$.
+Choose an adapted metric equal to the cap metric near $L$ and the
+prepared model near $Z$, by the positive-plane construction above.
+Then $h_L=\mathrm{PD}[L]$ generates $H^2(Y;\mathbb Z)$,
+$b_1=0$, $b^+=1$, and $[\bar\omega]=\pi R^2 h_L$, by integration of the scaled
+Fubini--Study form on the marked line.
+
+For clarity, consider the determinant class $3h_L$ in the two
+Seiberg--Witten chambers. The expected dimension is
+$(9-2\chi(Y)-3\tau(Y))/4=0$.
+In the large-perturbation chamber for $-\bar\omega$, a nonzero invariant
+would give a positive finite-energy current with twice its relative
+class dual to $3h_L+c_1(K_-)$ off $Z$, by Taubes
+\cite[Theorem~2.2 and \S7(f)]{Taubes1999SelfDualHarmonic}.
+For this use of Taubes, at each sufficiently large fixed parameter,
+approximate the prescribed perturbation by regular perturbations within
+the same chamber. A nonzero invariant supplies solutions there, and
+fixed-metric Seiberg--Witten compactness gives a solution at the
+prescribed perturbation. Taking parameters to infinity gives the
+sequence in the theorem. Here $K_-$ is the canonical line for the almost complex structure
+of $-\bar\omega$. Pair with the complex-oriented line for this structure,
+which represents $-[L]$. Adjunction on that line gives
+$c_1(K_-)[-L]=-3$, so the intersection would be $(-3-3)/2=-3$.
+A nearby displaced complex line has nonnegative intersection, including
+with a component equal to $L$, by positivity in the integrable cap.
+One may choose the displacement distinct from all line components:
+properness away from $Z$ gives local finiteness near the compact line.
+Thus this chamber vanishes. The dimension-zero wall-crossing formula
+for $b_1=0,b^+=1$ gives magnitude one in the opposite chamber
+\cite[Proposition~1.1]{LiLiu1995Wall}. Applying Taubes there to
+$\bar\omega$ gives a positive current $T$ with intersection
+$(3-3)/2=0$ with $L$. A component equal to $L$ would meet a displacement
+positively. Every other actual intersection would also be positive.
+Hence $T$ avoids a neighborhood of $L$.
+
+Write $V=Y\setminus L$. Stretching its end identifies it smoothly
+with $X$, so $H^1(V)=H^2(V)=0$ over $\mathbb R$. Write
+$d\alpha=\bar\omega$ there. In Taubes's meridian convention the
+total exterior boundary degree is one: $c_1(K)$ has degree two on
+the oriented meridian and the determinant extends over the normal ball.
+If $n$ is the exterior boundary degree of a component, its area equals
+$nP$, where $P=\int_Z\alpha$ with the matching orientation.
+Indeed, on a radius-$\rho$ tube, fibre contraction gives a primitive
+$\beta=O(\rho^2)$ of $\bar\omega$. Thus
+$\alpha=\beta+P\,dt+df$, where $dt$ has integral one on the core.
+Apply Stokes with a cutoff across $\epsilon<\rho<2\epsilon$.
+The exact term contributes zero and the $\beta$ term is bounded by
+a constant times the area on this shrinking annulus, since
+$|\bar\omega|\asymp\rho$ on complex tangent planes in the adapted
+metric. Finite area makes that error vanish. The $dt$ term is $nP$
+by the degree of a regular slice, with the boundary orientation of the
+exterior. Every nonconstant component has positive area, so all degrees
+have one sign. Their positive-integer weighted sum is one. Thus $P>0$
+and the current has one component with weight one and area $P$.
+
+The value of $P$ for a marked form need not give a positive lower bound
+over forms on the same sphere. To see this directly, start with one
+transverse circle and a form equal to a constant $\beta$ on the marked
+end of $X$. Fix a compact core containing $Z$ and a spanning two-chain.
+Let $F_L$ be the identity there and $x\mapsto Lx$ sufficiently far out,
+$L\ge1$. An increasing radial interpolation makes $F_L$ a
+diffeomorphism; in the compactifying chart it equals $y\mapsto y/L$
+near $p$. The form $L^{-2}F_L^*\omega$ is self-dual for the pulled-back
+class and still equals $\beta$ on the end. A compact representative
+$L^2F_L^*g$ keeps the same normal coordinate scale there. The zero set is
+unchanged, whereas the primitive period on the core is $P/L^2$ by
+Stokes. This explains why a small period alone does not measure progress
+toward removing the last circle at fixed pole and numerical residue.
 
 \begin{proposition}[Local density and the marked collar]\label{prop:twisted-collar}
 Use the exact flat model on the normal double cover, with
@@ -400,6 +596,85 @@ marked current is open. Upper bounds for the required sample integrals
 on a general marked current, interior disk topology and a deformation
 removing the circle relative to the cap are further questions.
 
+\appendix
+\section{Supporting example: a definite pole triple on a compactly supported graph}\label{sec:graph}
+
+Use the oriented stereographic chart $x=(x_0,y)$ of the standard sphere
+with pole at infinity. In the orthonormal flat bases
+$E_i^\pm=(dx^{0i}\pm dx^{jk})/\sqrt2$, take the graph
+$\omega^-=tF\omega^+$, where
+\[
+ g_t=a^2dx_0^2+|dy|^2,\qquad a=(1+tF)/(1-tF).
+\]
+The compact representative is $4g_t/(1+|x|^2)^2$.
+Define $h$ to be $3/2$ times the fourth convolution power of
+$\mathbf1_{[-1/2,1/2]}$, and $\rho$ the probability density
+proportional to $\exp[-1/(1-(64z)^2)]$ on $|z|<1/64$, zero elsewhere.
+Set $F(x)=\sum_{j=0}^4 w_j\prod_{k=0}^3(h*\rho)(x_k-c_{j,k})$.
+In order, the centres are $0,e_0/2,2e_1/3,3e_2/4,4e_3/5$ and the
+weights are $(16,8,4,2,1)/31$. The forms have unit Euclidean leading
+coefficient in the oriented end chart.
+
+\begin{proposition}[Marked profile A]\label{prop:marked-profile}
+For $-3/4\le t\le0$ every unit leading direction $u$ satisfies
+$|\omega_{t,u}(x)|_{g_t}\ge1/100$ at every $x\in\mathbb R^4$.
+\end{proposition}
+
+\begin{proof}[Proof of the pole estimate]
+The flat plus field $V_tu$ equals $u+T\psi$, with minus field
+$\psi=tF(u+T\psi)$. Here $T(\xi)$ is the orthogonal symbol taking the
+minus component of a closed form to its plus component. The symbol is
+fixed by $\iota_\xi\omega^+=\iota_\xi\omega^-$.
+Let $X$ have the probability Fourier measure of $\prod_k h(x_k)$.
+For fixed $x$ let $H(X)$ be $e^{ix\cdot X}$ times the mollifier's
+characteristic function times $\sum_jw_j e^{-ic_j\cdot X}$. Write
+$f=\mathbb E H=F(x)$, $m=\mathbb E H^2$ and
+$b^2=4403963/6150400$. Positivity of the twice-mollified tensor spline
+and the translation second moment give $0\le m\le\mathbb E|H|^2\le b^2$.
+
+Put $s=|t|$. The series of successive Fourier graph corrections
+converges absolutely since $sb<1$. Write its $n$th term using independent
+frequency increments $X_1,\ldots,X_n$ and the multipliers at their
+partial sums. Exchanging $X_1,X_2$ in terms of order at least two replaces
+$T(X_1)u$ by $(T(X_1)+T(X_2))u/2$ and fixes every later partial sum.
+The squared norm of this average has expectation $1/2$ since
+$\mathbb E T(X)=0$. The real part of the product of the $n$ phase
+factors has second moment at most $(b^{2n}+m^n)/2$. At first order
+one can subtract $f$ from the real part of $H$. With the uniform
+angular bound $\mathbb E(u^{\mathsf T}T(X)u)^2\le4/5$,
+Cauchy--Schwarz and the geometric sum give
+\[
+ |u^{\mathsf T}(V_t-I)u|\le
+ s\sqrt{\tfrac45\{(b^2+m)/2-f^2\}}+
+ \frac{s^2\sqrt{b^4+m^2}}{2(1-sb)}.
+\]
+For the angular bound it suffices that two distinct coordinate components
+$X^{(0)},X^{(1)}$ of one increment satisfy
+$\mathbb E[(X^{(0)}X^{(1)})^2/|X|^4]>1/80$, as follows by bounding its integral
+below on sixteen intervals per absolute coordinate.
+The remaining functions $f$ and $m$ admit pointwise enclosures on
+spatial boxes by monotonicity of $h$ and the support of $\rho$.
+At $s=3/4$ the integer certificate covers $[-2,2]^4$ and bounds the
+display by $99/100$. Outside, $m=0$ suffices. The right hand side
+increases with $s$ and $|\omega_{t,u}|_{g_t}=(1-tF)|V_tu|$, where
+$1-tF\ge1$. For reproducibility the spline at distance $d\ge0$ is
+$1-3d^2/2+3d^3/4$ up to $d=1$ and $(2-d)_+^3/4$ thereafter. On a box
+of centre $z$ and half-width $w$, a lower bound for $f$ replaces each
+translated spline factor by $h(|z_k-c_{i,k}|+w+1/64)$. An upper bound
+for $m$ uses the pair weights $w_iw_j$ and replaces each factor by
+$h((|2z_k-c_{i,k}-c_{j,k}|-2w-2/64)_+)$. Starting with
+$[-2,2]^4$, bisect all four axes whenever the bound exceeds $99/100$.
+Rounding lower and upper inputs outward at $10^{-6}$, including square
+roots, gives respectively $240,152,1176,6018,23434,72138,170588,127040$
+accepted boxes at depths two through nine.
+\end{proof}
+
+Independent curvature and Yamabe estimates on the same example
+at $t=-3/4$ give $Y>2.21$ and
+$0.00590\le E_+/(4\pi^2)\le1.00731$.
+The existence of a zero-free direction for an arbitrary positive
+subcritical class remains open.
+
 \section*{Provenance and assistance}
 Edward B. Baker III developed this research with assistance from OpenAI
 and Anthropic language models. This draft was written for the author on
@@ -420,6 +695,12 @@ working tree with bounded independent OpenAI Codex calculations and
 integer certificate checks. It has a mathematical replay and awaits a
 formal proof. The marked collar criterion and local obstruction received
 independent mathematical replays in the same investigation.
+
+The 29 November revision, prepared for Edward B. Baker III with OpenAI
+Codex assistance at \texttt{2056b01fbdb8}, integrates the replayed
+minimum-count and signed-residual deductions and the positive-cap chamber
+and period arguments. The exact serving configuration was unavailable.
+The numerical profile is supporting evidence for a single marked family.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

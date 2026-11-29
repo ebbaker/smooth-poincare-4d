@@ -1,0 +1,407 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{proposition}{Proposition}[section]
+\newcommand{\rec}[2]{#2\footnote{\nolinkurl{#1}}}
+\newcommand{\CPb}{\overline{\mathbb{CP}^{\,2}}}
+\newcommand{\Las}{\mathcal S_0^2}
+\title{Closed invariants and signed genus comparisons for candidate four-spheres}
+\author{Drafted for Edward B. Baker III with OpenAI Codex assistance}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The opposite original framings of the two marked prism constructions have
+the classical rational skein lasagna modules and closed rational Lee
+filtrations of the standard sphere. We derive the closed zero-class
+filtered bound for signed puncture genus and give a separate genus-one
+comparison for the positive two-twisted Whitehead double of the
+right-handed trefoil. The minus presentation sphere and the proposed
+weight-element comparison have different outstanding geometric inputs.
+\end{abstract}
+
+\paragraph{Evidence.}
+The editorial input is the repository range \texttt{841d606..2056b01}.
+Exact editorial serving variant and
+reasoning effort are unavailable. The
+\rec{../research-progress/REGISTER.md}{invariant register} and
+\rec{../references/README.md}{source map} record the individual scope and
+the primary passages. Replayed project conclusions below use the
+non-author checks in those records. Repository paths in the
+footnotes are relative to this manuscript's source directory.
+
+\section{Closed scalars and classical rational modules}
+Use the smooth oriented category. Reutter's Corollary B(2) \cite{Reutter}
+applies to an ordinary oriented four-dimensional TFT over an algebraically
+closed field, with both Frobenius algebras $Z(S^3)$ and $Z(S^2\times S^1)$
+semisimple. It gives equality of closed scalars on simply connected closed
+four-manifolds related by an orientation-preserving homotopy equivalence.
+A homotopy equivalence from a smooth homotopy four-sphere to $S^4$ can be
+made orientation-preserving by composing with a reflection if necessary.
+Thus every such TFT yields the standard closed scalar on every smooth
+homotopy four-sphere.
+
+\subsection{The opposite original prism framings}
+For $d=11,17$ let $\Sigma_0(d)$ denote the original $a$-framed prism
+closing, and $\Sigma_1(d)$ the original closing in the one-turn
+framing $a+\mu$. The
+\rec{../../05_certificates/research-progress/handoffs/TO_MASTER2_PRISM_SWEEP_20261127.md}{marked recognition record}
+identifies $\Sigma_0(d)$ smoothly with $S^4$. With the exterior
+of the original section fixed, the difference between the cap
+attaching maps on $S^1\times S^2$ is
+$(t,p)\mapsto(t,R_{2\pi t}p)$. This is the Gluck twist around
+the belt $S=\{0\}\times S^2$ of the original cap $D^2\times S^2$.
+The belt has product normal bundle and zero homology class,
+both in the closed sphere and after removing a coordinate ball
+in the common exterior. The underlying smooth types of
+$\Sigma_1(11)$ and $\Sigma_1(17)$ remain open.
+
+\begin{proposition}[Replayed rational comparison]
+For both orders, the closed classical rational $\mathfrak{gl}_2$
+module $\Las(\Sigma_1(d);\mathbb Q)$ is $\mathbb Q$ in tridegree
+$(0,0,0)$ and zero elsewhere. Given any framed oriented link $L$ on
+the boundary of a coordinate puncture in the common exterior, the
+classical rational modules of the two punctures with $L$ are
+isomorphic. In the induced standard boundary chart their common value is
+$\operatorname{KhR}_2(S^3,L;\mathbb Q)$.
+\end{proposition}
+\begin{proof}
+Theorem 7.1 and Corollary 7.2 of Ren--Sullivan--Wedrich--Willis--Zhang
+\cite{RSWWZ} apply to a compact oriented four-manifold with a framed
+oriented boundary link and an interior null-homologous twisting sphere
+with trivial normal bundle. Their graded classical rational isomorphism
+compares the two gluings of this cap. For the closed standard value
+use Manolescu--Neithalath, Proposition 1.6 \cite{MN}, on the removal of
+an interior ball with empty link, and the degree-zero empty-link value
+of $B^4$. The marked puncture and boundary link are disjoint from the
+twist, and the original $a$-framed puncture is a standard ball in its
+induced boundary identification. Ren--Willis, Proposition 2.6 \cite{RW},
+identify its module with the framed link homology.
+\end{proof}
+
+For any smooth homotopy sphere $\Sigma$ with coordinate puncture $W$,
+$(W,L)$ is the interior connected sum of $(\Sigma,\varnothing)$ and
+$(B^4,L)$ in the chosen boundary chart. Ren--Willis, Propositions
+2.4 and 2.6 \cite{RW}, give the rational tensor product
+\[
+ \Las(W;L;\mathbb Q)\cong
+ \Las(\Sigma;\mathbb Q)\otimes_{\mathbb Q}
+           \operatorname{KhR}_2(S^3,L;\mathbb Q).
+\]
+A particular filling class or its cobordism map would give additional
+information. The isomorphisms here compare classical rational modules.
+Integral, other-field and higher-rank variants require separate inputs.
+
+\section{The rational Lee scalar and signed puncture genus}
+Let $W=\Sigma\setminus\operatorname{int}B^4$ for a coordinate ball in an
+oriented smooth homotopy sphere. Its boundary uses the outward
+orientation, identified with positive $S^3$ by a reflection of the
+removed ball's boundary. Let $K$ be a knot in this chart with
+Seifert framing zero and let $g_\Sigma(K)$ be the minimum genus of
+a smooth properly embedded connected oriented surface bounding
+this signed knot. Use the rational Rasmussen invariant $s_{\mathbb Q}$
+with $s_{\mathbb Q}(U)=0$ and write $s_{\rm las}(\Sigma;0)$
+for Ren--Willis's rational zero-class closed Lee scalar. By their
+Theorem 4.1 \cite{RW}, the closed empty-link Lee module has
+one generator since $H_2(\Sigma)=0$. The scalar records its
+quantum filtration degree.
+
+\begin{proposition}[Signed specialization]
+In the indicated chart,
+\begin{align*}
+ 2g_\Sigma(K)&\geq s_{\mathbb Q}(K)+s_{\rm las}(\Sigma;0),\\
+ 2g_\Sigma(K)&\geq -s_{\mathbb Q}(K)+s_{\rm las}(-\Sigma;0).
+\end{align*}
+The meridian comparator has $s_{\rm las}(S^4;0)=0$.
+\end{proposition}
+\begin{proof}
+The knot has a unique relative class $\alpha$ in $H_2(W,K)$ lifting
+its oriented boundary class, since $H_1(W)=H_2(W)=0$. Cap a
+representing surface with a pushed-in Seifert surface in the
+missing ball. The zero framing agrees with the Seifert push,
+so $\alpha^2$ equals the closed self-intersection of the capped
+surface in $\Sigma$, which is zero.
+
+Theorem 4.11(1) of Ren--Willis \cite{RW} gives
+$s(B^4;K)=1-s_{\mathbb Q}(-K)-w(K)$. Here $-K$ is the mirror
+with its knot orientation reversed and the framing term is
+$w(K)=0$. Thus the ball term equals $1+s_{\mathbb Q}(K)$.
+Part (4) of their theorem applies to the interior connected sum,
+giving $s(W;K;\alpha)=s_{\rm las}(\Sigma;0)+1+s_{\mathbb Q}(K)$.
+By Corollary 4.15,
+$2g(F)\geq s(W;K;\alpha)+\alpha^2-1$, the final term counting the
+one boundary component. This gives the first bound. Reverse the
+orientations of the ambient manifold and surface, and apply the
+first bound in the reflected chart on the other side. The boundary
+knot is then the oriented mirror with Rasmussen value
+$-s_{\mathbb Q}(K)$.
+
+To normalize, take the interior connected sum of
+$(S^4,\varnothing)$ and $(B^4,U)$ with $U$ zero-framed. It gives
+$(B^4,U)$ with its boundary marking. Both ball terms in Theorem
+4.11(4) equal 1 by part (1), which forces the additive closed
+term to be zero.
+\end{proof}
+
+A genus strictly below a positive Rasmussen bound thus forces
+$s_{\rm las}(\Sigma;0)<0$. For the opposite sign the corresponding
+closed orientation is $-\Sigma$. Vanishing of both closed
+oriented values restores the absolute Rasmussen bound. A negative
+value alone supplies no embedded surface. This is the signed
+source specialization recorded in the
+\rec{../../07_counterexample_tests/reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md}{28 November assessment}.
+
+\subsection{The prism filtrations}
+For a Gluck twist $X$ of $S^4$, the signed stabilization
+diffeomorphisms used by Manolescu--Marengon--Sarkar--Willis,
+Corollary 1.13 \cite{MMSW}, are
+\[
+ X\#\mathbb{CP}^2\cong\mathbb{CP}^2,\qquad
+ X\#\CPb\cong\CPb .
+\]
+Ren--Willis, Proposition 1.14 \cite{RW}, gives
+$s_{\rm las}(\CPb;0)=0$. Exact zero-class additivity for the
+negative stabilization, Theorem 4.11(4), now gives
+$s_{\rm las}(X;0)=0$. Apply it to the orientation reversal of
+the positive stabilization to get $s_{\rm las}(-X;0)=0$.
+This determines the full one-generator rational Lee filtration
+on the opposite original closings at eleven and seventeen.
+
+\subsection{Ordinary boundary link bounds in every characteristic}
+Let $L=\partial F$ be a nonempty oriented link in a coordinate
+puncture of one of the Gluck spheres. Assume $F$ is properly
+embedded, oriented, and has $c$ components, all with boundary.
+The stronger two-ended estimate from the
+\rec{../research-progress/handoffs/RETURN_INV_E04_20261127.md}{non-author reading}
+is
+\[
+ 1-2c+\chi(F)\leq s_{\mathbb F}(L)\leq 1-\chi(F)
+\]
+for each coefficient field $\mathbb F$. Remove one flat interior disk
+per component, choosing the small balls and a tree of thin connecting
+tubes disjoint from the rest of $F$. Their union rounds to a ball
+cutting out the split unlink $U_c$. The complement gives a
+cobordism $C$ from $U_c$ to $L$ with $\chi(C)=\chi(F)-c$.
+Each component meets both ends. The relative class is zero
+in the twice-punctured homology sphere and remains so after
+stabilization away from $C$.
+
+Apply Ren's Corollary 1.4 \cite{Ren} in the negative stabilization
+to get the upper estimate from $s_{\mathbb F}(U_c)=1-c$.
+Its relative class terms vanish. In the positive stabilization
+reverse the ambient and surface orientations and interchange ends.
+This presents the same oriented links in reverse order in the
+negative model. The incident-component hypothesis holds again,
+giving the lower estimate. Ren's theorem covers characteristic
+two for these $S^3$ boundary links. The resulting knot bound is
+$|s_{\mathbb F}(K)|\leq 2g(F)$, and disjoint bounding disks give
+$s_{\mathbb F}(L)=1-\#L$. With no stabilizations the same proof
+gives the standard ball bounds.
+
+\section{A genus-one control for the specified satellite}
+Let $J=D_+(T_{2,3},2)$ be the positive-clasp Whitehead double
+of the right-handed trefoil with two positive full twists relative
+to the Seifert longitude, in Hedden--Ording's Figure 1 \cite{HO}.
+Their Theorem 1.1 gives $s_{\mathbb Q}(J)=2$ and $\tau(J)=0$.
+The usual clasp and twisted-annulus plumbing gives a connected
+genus-one Seifert surface. Pushing it into a boundary collar gives
+a genus-one surface in every filling with this boundary marking.
+
+\begin{proposition}[Replayed genus control]
+The minimum smooth oriented genus of $J$ is one in every smooth
+oriented integral homology four-ball with boundary marked as $S^3$,
+including every marked coordinate puncture of a homotopy sphere.
+The same applies to the mirror by reversing orientation.
+\end{proposition}
+\begin{proof}
+Tange, Proposition 2 \cite{Tange}, gives the double branched cover
+as positive $9/2$ surgery on $T_{2,3}\#T_{2,3}^{r}$, where $r$
+reverses the knot orientation and preserves its chirality.
+Tange's Theorem 10 and Corollary 3 exclude a smooth rational
+homology ball for this $(p,n)=(1,2)$ case in his positive
+$T_{2,2p+1}$ family.
+
+For the direct correction-term check use Ni--Wu, Proposition 1.6
+and Remark 2.10 \cite{NiWu}. Let $j_i=\min(\lfloor i/2\rfloor,
+\lfloor(10-i)/2\rfloor)$ in the surgery labels $i=0,\ldots,8$.
+The companion sum has $V_0=V_1=1$ and $V_j=0$ for $j\geq2$ by
+Tange's computation. Subtract $2V_{j_i}$ from the lens term
+$(i-5)^2/18$ for odd $i$, and from $(i-5)^2/18-1/2$
+for even $i$. This gives
+\[
+ (-10/9,\,-10/9,\,-2,\,-16/9,\,-4/9,\,0,\,-4/9,\,-16/9,\,-2).
+\]
+A rational homology ball would have an extending coset of size
+three with every term zero, by Owens--Strle, Lemma 2.1 and
+Proposition 4.1 \cite{OS}. The spin coset $\{2,5,8\}$ has
+values $(-2,0,-2)$. In fact the list has only one zero.
+
+A proper disk $D$ for $J$ in an integral homology ball $W$ would
+give such a rational homology ball by double branching along
+$D$. Indeed, the exterior has meridian-generated $H_1=\mathbb Z$
+by the Thom isomorphism and pair sequence. Its mod-two meridian
+cover extends smoothly over the normal bundle of $D$ using
+$z\mapsto z^2$. In a compatible cell structure, transfer of the
+two lifts of each off-branch cell and projection give over
+$\mathbb F_2$ the exact sequence
+\[
+ 0\longrightarrow C_*(W,D)\longrightarrow
+ C_*(\widetilde W)\longrightarrow C_*(W)\longrightarrow0.
+\]
+Fixed faces cancel in the transfer, and each branch cell has a
+single lift mapping onto it. The relative complex is acyclic,
+so the branched cover is an $\mathbb F_2$-homology ball and
+hence a rational homology ball by the universal coefficient
+theorem and finite generation. This contradicts the boundary
+calculation. Thus the collar surface realizes the minimum
+genus. Reversal of the filling preserves the obstruction.
+\end{proof}
+
+A comparison of a geometric two-belt surface with this control
+requires its boundary to be identified with this precise signed
+satellite. The \rec{../notes/E08_TWO_BELT_KNOT.md}{knot proof record} and
+the \rec{../../07_counterexample_tests/reviews/E07_FILLING.md}{independent filling replay}
+fix the twists and source conventions.
+
+\section{Presentations and the remaining comparisons}
+The marked minus sphere $\Sigma_P$ comes from the two-generator
+five-dimensional presentation handlebody. Gay--Kirby, \S4.1 and
+Lemma 4.7 \cite{GK}, give its unmarked realization as the
+identity double of a lower four-dimensional handlebody. There
+are two one-handles, four two-handles, two three-handles and
+a final cap. The two dual attaching curves are zero-framed
+meridians. In this model the
+\rec{../notes/PRESENTATION_TESTS_20261127.md}{two presentation tests}
+have the following consequences.
+
+A curve meeting a one-handle belt transversely once represents
+a primitive word. Cutting at the belt reads it as $u a^{\pm1}v$
+with $u,v$ in the other generator, and substitution of this word
+for $a$ is invertible. A primitive rank-two quotient is cyclic.
+For the retained relation $x^{-1}y^2x=y^3$, set $x=D_{2/3}$,
+$y=T$ on $\mathbb Q$, with $D_\lambda(t)=\lambda t$ and $T(t)=t+1$.
+Then $D_{2/3}^{-1}T^2D_{2/3}=T^3$ and the two images do not
+commute. For the second relation in the form $yx^2y^{-1}=x^3$,
+take $x=T$, $y=D_{3/2}$, again noncommuting. Each of the two
+dual meridians represents the identity in the lower free group
+when the original curves are forgotten. Therefore none of these
+four unchanged curves can give an initial geometric cancellation.
+A handle slide can change the input.
+
+An oriented embedded trace $X_n(K)$ in an integral homology
+four-sphere has $n=0$. The closed surface obtained by capping
+a pushed-in Seifert surface by the two-handle core has normal
+Euler number $n$, measured from the Seifert framing. Its
+image represents zero in the sphere and has self-intersection
+zero. This excludes the $(-1)$-trace examples of
+Ren--Willis, Theorem 1.1 \cite{RW}, as embedded traces here.
+Their Theorem 1.4 gives classical module vanishing from an
+oriented embedding of $X_n(K)$ with $n\geq -TB(-K)$.
+In the zero-framed disk convention of Corollary 1.5, a
+marked disk for its own boundary knot $J$ with $TB(J)\geq0$
+would suffice. The current presentation handles provide no
+such trace or disk.
+
+A direct classical calculation would use the cables, braid and
+dotted-annulus relations, one-handle sums, and coequalizers of
+the upper attaching-sphere hemisphere maps in
+Manolescu--Walker--Wedrich, Theorems 3.7, 3.10, 4.7 and 4.23
+\cite{MWW}. The final four-handle acts by an isomorphism.
+A rank at one cable cutoff gives no survival proof in the
+full quotient. For the minus sphere the closed classical
+rational module and the closed Lee scalar remain undetermined.
+
+\subsection{Exact negative-plane comparison}
+For the classical rational empty-link module of $\CPb$, let
+$L_\alpha(t,q)$ be the homological and quantum series in
+skein degree $\alpha[\overline{\mathbb{CP}^1}]$. Write $A_n(t,q)$
+for the rational Khovanov Poincaré polynomial of $T(n,n-1)$
+in Ren--Yang's Theorem 1.4(1) \cite{RY}. Their Theorem 1.4(4),
+equations (2)--(3) and \S4.4, give
+\[
+\begin{aligned}
+ L_0(t,q)&=1+\sum_{r\geq1}
+ t^{-2r^2}q^{6r^2-4r+1}A_{2r}(t,q^{-1}),\\
+ L_1(t,q)&=\sum_{r\geq1}
+ t^{-2r^2+2r}q^{6r^2-10r+4}A_{2r-1}(t,q^{-1}),\\
+ L_\alpha(t,q)&=
+ t^{(\alpha^2-\epsilon)/2}q^{-(\alpha^2-\epsilon)/2}L_\epsilon(t,q),
+ \quad \epsilon\in\{0,1\},\quad\epsilon\equiv\alpha\bmod2.
+\end{aligned}
+\]
+The input is the $(-1)$-framed unknot two-handle formula.
+The transition maps of the symmetrized, mirrored cables are
+injective, and their successive cokernels give the displayed
+shifted terms. The formulas determine the trigraded
+dimensions of this factor. Ren--Willis, Proposition 6.17
+\cite{RW}, already gives the standard classical rational
+value for any oriented homotopy sphere satisfying
+$\Sigma\#k\CPb\cong\#^k\CPb$ by an oriented diffeomorphism.
+The geometric hypothesis for applying it to $\Sigma_P$
+remains open.
+
+\subsection{The initial weight-element comparison}
+The
+\rec{../../07_counterexample_tests/05_weight_element_surgeries/research-overview/OVERVIEW.md}{weight-element setup}
+selects the meridional surgery $\Sigma(x)\cong S^4$ in the common
+$N_1$, with $\pi_1N_1=\langle x,y\mid x^{-1}y^2x=y^3\rangle$,
+and the length-five words $g=x^{-3}y^{-1}xy^{-1}xy^{-1}$ and its
+reflection $y\mapsto y^{-1}$, indexed by $15_2,15_6$.
+The meridian scalar is zero by the signed proposition.
+A filtered comparison for a nonmeridional surgery depends on its
+marked diagram, including the exterior, cap, closing maps and transport
+of the puncture and signed knot. The
+\rec{../../07_counterexample_tests/05_weight_element_surgeries/research-progress/REGISTER.md}{surgery register}
+records these outstanding data. The prism Gluck isomorphism compares
+two gluings of a fixed exterior. The distinct weight circles may
+have different exteriors, which would need a separate comparison map.
+
+\begin{thebibliography}{99}
+\bibitem{GK} D.~T.~Gay and R.~Kirby, \emph{Constructing
+Lefschetz-type fibrations on four-manifolds}, Geom.\ Topol.\ 11
+(2007), 2075--2115.
+\href{https://doi.org/10.2140/gt.2007.11.2075}{doi:10.2140/gt.2007.11.2075}.
+\bibitem{HO} M.~Hedden and P.~Ording, \emph{The Ozsváth--Szabó
+and Rasmussen concordance invariants are not equal}, Amer.\ J.\
+Math.\ 130 (2008), 441--453.
+\href{https://arxiv.org/pdf/math/0512348}{arXiv:math/0512348}.
+\bibitem{MMSW} C.~Manolescu, M.~Marengon, S.~Sarkar and M.~Willis,
+\emph{A generalization of Rasmussen's invariant, with applications
+to surfaces in some four-manifolds},
+\href{https://arxiv.org/pdf/1910.08195v2}{arXiv:1910.08195v2}.
+\bibitem{MN} C.~Manolescu and I.~Neithalath, \emph{Skein
+lasagna modules for 2-handlebodies},
+\href{https://arxiv.org/pdf/2009.08520v2}{arXiv:2009.08520v2}.
+\bibitem{MWW} C.~Manolescu, K.~Walker and P.~Wedrich,
+\emph{Skein lasagna modules and handle decompositions},
+\href{https://arxiv.org/pdf/2206.04616v2}{arXiv:2206.04616v2}.
+\bibitem{NiWu} Y.~Ni and Z.~Wu, \emph{Cosmetic surgeries on
+knots in $S^3$}, J.\ Reine Angew.\ Math.\ 706 (2015), 1--17.
+\href{https://www.its.caltech.edu/~yini/Published/Cosmetic.pdf}{Author PDF}.
+\bibitem{OS} B.~Owens and S.~Strle, \emph{Rational homology spheres
+and the four-ball genus of knots}, Adv.\ Math.\ 200 (2006), 196--216.
+\href{https://www.maths.ed.ac.uk/~v1ranick/papers/owens.pdf}{Paper}.
+\bibitem{Ren} Q.~Ren, \emph{Lee filtration structure of torus
+links}, Geom.\ Topol.\ 28 (2024), 3935--3958.
+\href{https://arxiv.org/html/2305.16089v3}{arXiv:2305.16089v3}.
+\bibitem{RSWWZ} Q.~Ren, I.~Sullivan, P.~Wedrich, M.~Willis
+and M.~Zhang, \emph{Khovanov skein lasagna modules with
+$1$-dimensional inputs},
+\href{https://arxiv.org/pdf/2510.05273v1}{arXiv:2510.05273v1}.
+\bibitem{RW} Q.~Ren and M.~Willis, \emph{Khovanov homology
+and exotic 4-manifolds},
+\href{https://arxiv.org/html/2402.10452v3}{arXiv:2402.10452v3}.
+\bibitem{RY} Q.~Ren and H.~Yang, \emph{The
+Gorsky--Oblomkov--Rasmussen conjecture over $\mathbb Q$},
+\href{https://arxiv.org/html/2611.10885v1}{arXiv:2611.10885v1}.
+\bibitem{Reutter} D.~Reutter, \emph{Semisimple four-dimensional
+topological field theories cannot detect exotic smooth structure},
+J.\ Topol.\ 16 (2023), 542--566.
+\href{https://doi.org/10.1112/topo.12288}{doi:10.1112/topo.12288}.
+\bibitem{Tange} M.~Tange, \emph{Heegaard Floer homology of
+Matsumoto's manifolds}, Adv.\ Math.\ 320 (2017), 475--499.
+\href{https://arxiv.org/pdf/1504.08202v3}{arXiv:1504.08202v3}.
+\end{thebibliography}
+\end{document}
+

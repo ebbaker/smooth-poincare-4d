@@ -26,3 +26,5 @@
 ## 29 November 2026 · Research planning
 
 Adopted [genus-specific probe selection](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#relative-invariants), including the extending-structure filter and the signed closed bound. B09/E32 keep their spectral scope. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+- **29 November 2026 · Manuscript integration.** [Genus, pole-form and centered twistor tests](manuscript/genus_pole_and_centered_twistor_tests.tex) gives the signed genus calibrations, analytic reductions and quantitative bounds in their recorded domains. Editorial input `7088ed5` against `841d606`. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable.

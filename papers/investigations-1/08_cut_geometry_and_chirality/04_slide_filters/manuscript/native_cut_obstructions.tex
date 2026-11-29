@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tabularx}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Native Handle Cuts, Domination and Marked Disk Exteriors}
+\author{Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the native Gompf--Scharlemann--Thompson link, we identify the upper-side quotients that obstruct domination by positive-scalar-curvature three-manifolds. This gives a criterion for an actual reverse slide, and a marked realization of the native holonomies on two-knot exteriors. The cut criterion is independent of smooth recognition of the closed four-manifold.
+\end{abstract}
+
+\section{The attaching word and the actual cut}
+
+Write $Y_j=\#_j(S^1\times S^2)$ with $Y_0=S^3$ and let $H_j=\natural_j(S^1\times D^3)$. A closed connected oriented three-manifold is PSC-dominated if it receives a nonzero-degree map from a closed oriented three-manifold admitting positive scalar curvature. Use the native zero-framed GST link $Q\cup V_n=L_{n,1}\subset S^3$, $n\ge3$, where $Q$ is the square knot and $V_n=T_{n,n+1}\#\overline T_{n,n+1}$, with joint outlet $Y_2$. In the actual upper belt basis $x,y$ the two reverse words are
+\[
+ r=yxy(xyx)^{-1}\quad (V_n^*),\qquad s=x^{n+1}y^{-n}\quad(Q^*).
+\]
+The assignment follows the dual meridians through GST Figures 9--13 and the braid presentation for the single reverse cobordism to the square-knot cut \cite[\S\S7--8]{GompfScharlemannThompson2010}\cite[\S7, Lemma 7.1]{Scharlemann2012PropertyTwoRSlope}. Reverse surgery on one dual undoes the corresponding forward attachment. In particular
+\[
+\begin{array}{c|c|c|c}
+\text{first forward knot}&\text{intermediate cut}&\text{first reverse word}&\text{upper-side group}\\
+Q & S^3_0(Q)& r & G_r=\langle x,y\mid xyx=yxy\rangle\\
+V_n & S^3_0(V_n)& s & G_s=\langle x,y\mid x^{n+1}=y^n\rangle.
+\end{array}
+\]
+The lower side of each cut is the ordinary simply connected zero trace of its knot. The upper side is $H_2$ with one reverse 2-handle attached. Reading the upper side relative to its entire boundary uses handles of indices at least two. Thus $\pi_1$ of the cut surjects onto the corresponding one-relator group.
+
+\begin{theorem}\label{thm:native}
+For every $n\ge3$, neither of the two native cuts is PSC-dominated. In an actual unstabilized reverse successor of this two-component trace, a nonprimitive first reverse attaching word implies non-domination of its cut.
+\end{theorem}
+\begin{proof}
+The zero-matrix surgery lemma for the ordinary single zero trace implies that its PSC-dominated boundary is $Y_1$ \cite[zero-matrix surgery lemma]{Baker2026HandleCuts}. It uses the PSC domination classification and, after compressing the product factors in the simply connected trace, the obstruction to a nonempty signed Poincar\'e sum bounding a smooth contractible four-manifold \cite[Propositions 2.2 and 4.2]{ChodoshMaximoMukherjee2024Complete}. In the $r$ quotient put $p=xyx$, $q=xy$, so $p^2=q^3$, $x=q^{-1}p$, $y=p^{-1}q^2$. Killing the common central power yields $C_2*C_3$. Killing the analogous power in $G_s$ yields $C_{n+1}*C_n$. Neither group is a quotient of $\pi_1(Y_1)=\mathbb Z$. This proves both native assertions. Equivalently, both zero surgeries fiber over the circle with closed fibers of genus $2$ and $n(n-1)$, respectively. Their asphericity is incompatible with the PSC domination classification.
+
+For a physical reverse successor write $Y_2\xrightarrow{C}Z_C\xrightarrow{D}S^3$. Transport the actual dual framings and read it forward. The two-component surgery matrix is zero since its cokernel is $\mathbb Z^2$. Thus $Z_C$ is the ordinary zero surgery on $D^*$. If PSC-dominated it is $Y_1$ by the same lemma. The remaining forward surgery $C^*$ takes $Y_1$ to $Y_2$. The rank-increasing surgery theorem makes $C^*$ a zero-framed unknot in a ball \cite[Theorem 5.1]{MeierSchirmerZupan2016Trisections}. Its dual $C$ crosses the new nonseparating sphere once, hence represents a primitive element of $\pi_1(Y_2)$. Changing the upper marking by an automorphism preserves primitivity.
+\end{proof}
+
+The established word exclusions in the marked handle manuscript \cite[GST slide subsections]{Baker2026HandleCuts} now give the following geometric statements. At up to three reverse slides with arbitrary bands, at any length through the first switch, and at any length supported in the same neighborhood of the two original cores and joining arc, both cuts of every allowed geometric successor are excluded. At four slides the fixed component gives an excluded cut for every $n\ge3$. At $n=3$ the five fixed characters exclude the moving component in $224$ of $256$ signed direction histories with arbitrary bands. The other $32$ remain undecided by that test on the moving component. For the particular geometric three-band prefix recorded in the marked handle manuscript, its independent strict word estimate excludes both choices after every allowed fourth band from that prefix. For that fixed prefix write $p=sr$, $q=r(xyx)p(xyx)^{-1}$ and $h=pq^{-1}$. The evaluation $x=(3+4i)/5$, $y=(3+4j)/5$ gives real parts $A=595825212387/762939453125$, $B=2311596220746681/2384185791015625$ on $q,h$. The possible product real parts under arbitrary conjugators are between $AB-\sqrt{(1-A^2)(1-B^2)}$ and $AB+\sqrt{(1-A^2)(1-B^2)}$. The former is above $3/5$ by the rational lower pair $(39/50,969/1000)$ and positive squared margin $377/10^6$. The latter is less than one since $A\ne B$. Thus neither primitive target, of real part $3/5$ or $-2253/3125$, occurs in that test, and the evaluated updated relator cannot be the identity even in the projective image. Those estimates bound primitive conjugacy classes in free groups. A representation employed in that comparison is a representation of an actual upper side only if it kills that side's actual relator.
+
+\section{Marked flat holonomies and the disk double}
+
+At $n=3$, write $\xi=\rho(x)$, $\upsilon=\rho(y)$ as unit quaternions. The five evaluations of the marked computation are
+\[
+\begin{array}{c|c|c|c|c}
+ &\xi&\upsilon&\text{killed}&\operatorname{Re}\rho(\text{surviving})\\ \hline
+1 &(1-i)/\sqrt2 &(2+i+\sqrt{11}j)/4 &s&41\sqrt2/64\\
+2 &(6+5i+\sqrt{39}k)/10 &(6+5i-\sqrt{39}k)/10 &r&64893/78125\\
+3 &(1-i)/\sqrt2 &(16-i+\sqrt{767}j)/32 &s&20209\sqrt2/32768\\
+4 &(1-i)/\sqrt2 &(8-13i+\sqrt{23}j)/16 &s&2573\sqrt2/4096\\
+5 &(-17+10i+\sqrt{11}k)/20 &(-17+10i-\sqrt{11}k)/20 &r&-13854473/20000000
+\end{array}
+\]
+For rows 1, 3, 4, the half-angles give $\xi^4=\upsilon^3=-1$. For rows 2 and 5, $p=i$ and $q=\xi\upsilon=(5+6i+\sqrt{39}j)/10$ or $(10-17i+\sqrt{11}j)/20$, so $p^2=q^3=-1$ and the same expression for $x,y$ as in the braid presentation applies. Multiplication is $(a,U)(b,V)=(ab-U\cdot V,aV+bU+U\times V)$. The generator axes are distinct and the product scalar part is nonzero in each row, so $\xi\upsilon\ne \pm \upsilon\xi$. Thus the projected $SO(3)$ images also fail to commute. The two projected generator angles are different from $0$ and $\pi$, so the individual centralizers are rotations about distinct axes and their common centralizer is trivial.
+
+The two braid rows apply for all $n$. For the other three rows the distinct axes force $\xi^{n+1}$ and $\upsilon^n$ to be central if they coincide up to sign. This occurs precisely when $4\mid n+1$ and $3\mid n$. For $n=3+12t$ their powers have signs $(-1)^{1+3t}$ and $(-1)^{1+4t}$. These fixed lifts therefore factor exactly for $n\equiv3\pmod{24}$, and their projections for $n\equiv3\pmod{12}$.
+
+\begin{proposition}
+For each native $K=Q,V_n$, the proper slice disk in the marked GST ball doubles to a smooth two-sphere in standard $S^4$. Its one-tube exterior admits the corresponding native representation, with a normal meridian represented by the surviving reverse word up to inversion and conjugacy.
+\end{proposition}
+\begin{proof}
+GST \S8 identifies the slice disk with the corresponding handle core in the pictured ball \cite[p. 2334]{GompfScharlemannThompson2010}. On removing its normal handle, the complement $W$ is the marked upper piece in the native table. Its whole boundary is $Z_K=S^3_0(K)$. The knot exterior $E_K\subset Z_K$ surjects on $\pi_1Z_K$ because the solid-torus addition adds a slope relation, and $\pi_1Z_K\twoheadrightarrow\pi_1 W$ by the relative handles. Doubling the disk with matching product collars gives a smooth oriented sphere in standard $S^4$ with trivial normal bundle, since its self-intersection vanishes. The exterior is $W\cup_{E_K}\overline W$ with the reflected identification. Van Kampen gives $G*_{\pi_1E_K}G\cong G$ because the two maps are equal epimorphisms in the folding identification. Under it the small normal circle of the doubled disk is the meridian of the omitted core, namely the surviving reverse belt word. The actual tube boundary is $S^2\times S^1$. The group quotient and meridian calculation therefore give flat holonomies on a specified smooth exterior, with no Riemannian metric imposed.
+\end{proof}
+
+\section{Consequences for geometric cuts}
+
+A positive-Yamabe conformal class on a homotopy four-sphere with $E_+=E_-<8\pi^2$ in curvature-operator norms admits a smooth representative with $0<2\operatorname{Ric}<Rg$ by the integrated Schouten criterion \cite[Theorem A]{ChangGurskyYang2002PositiveRicci}\cite[Corollary 1.1]{GurskyViaclovsky2003FullyNonlinear}. For an umbilic cut Gauss gives $R_{Z}=R-2\operatorname{Ric}(\nu,\nu)+2H^2/3>0$. Thus each topological type excluded by Theorem~\ref{thm:native} and its successor corollaries is excluded as an umbilic cut of any such class. Independently, a compact smooth product band with that topology, $R_g\ge\rho>0$ and end distance $d$, obeys $\rho d^2<3\pi^2$ by scaling R\"ade's estimate at scalar curvature $12$ \cite[Corollary 2.25]{Raede2022Bands}. The joint outlet $Y_2$ admits PSC even though its free group has nonabelian images. The same cut-exclusion principle applies in the separately audited reducible-cut and doubled-tangle settings once the marked boundary type has been determined, using degree-one pinches to native excluded summands in the reducible examples and irreducibility with $b_1=2$ in the explicit doubled product \cite[terminal diagram audit]{Baker2026MarkedCutCalculations}. For the normalized mixed presentation the two successful domination tests are $S^3$ at winding one and $Y_2$ at winding zero; each uses the original closing and the corresponding marked recognition theorem \cite[two normalized mixed cuts]{Baker2026HandleCuts}. For a penultimate-level cancellation the working theorem assumes a simply connected lower sublevel and positive upper handle rank. For the terminal rank-three setup with an initial lower zero handle, the native two-handle cut has $b_1=2$. Domination forces $Y_2$ by the zero-matrix lemma and makes the added knot in $Y_1$ a disk-framed local unknot by rank-increasing surgery. Mere reducibility can yield a localization and one terminal cancellation even when domination fails, while the $Y_3$ joint outlet admits PSC. In the explicit doubled free three-strand product the native cuts double the exteriors of two retained strands. Their incompressible boundaries and irreducibility give irreducible doubles of $b_1=2$, which fail domination, although the product marking gives three actual cancellations. These are distinct uses of the geometric markings. The closed GST spheres themselves are smooth standard spheres by the generalized square knot theorem \cite[Theorem 1.1]{MeierZupan2022SquareKnots}.
+
+\paragraph{Provenance.} Prepared for Edward B. Baker III with OpenAI Codex assistance. Editorial inputs \texttt{841d606..2056b01}, including the primary-source checks, representation calculation and terminal diagram audit indexed in the slide-filter register. Actual editorial serving model and effort were unavailable. The cited word exclusions belong to the marked handle investigation.
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

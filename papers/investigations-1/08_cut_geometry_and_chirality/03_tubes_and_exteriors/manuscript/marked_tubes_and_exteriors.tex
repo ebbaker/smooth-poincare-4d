@@ -1,0 +1,485 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\Vol}{\operatorname{Vol}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\RP}{\mathbb{RP}}
+\title{Weyl energy and smooth recognition for marked one-tube fillings}
+\author{Edward B. Baker III\\[2pt]\small Working draft prepared with OpenAI assistance}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+At zero exterior Weyl energy a positive reflective double determines the marked smooth product exterior. A strict relative pinching condition identifies the peripheral group and the unmarked double at positive energy. Marked spherical mapping tori exhibit collapse with positive doubles and strictly positive energy approaching zero. A fixed metric path has an exact finite-length energy formula and an exact variational test for the sign of the double. On the marked order-seventeen prism exterior the even filling is standard, and the odd filling reduces to surgery on a specified section of an exchanged two-lens-space bundle. We also derive estimates for round sphere connection caps and for the quaternionic boundary of a projective-plane tube.
+\end{abstract}
+
+\section{Setting}
+
+All metrics are Riemannian and all manifolds and boundary markings are smooth unless a reflected or matched metric is explicitly taken in $C^{1,1}$. Orient each four-manifold and put
+\[
+ E_\pm(U)=\int_U |W^\pm|_{\HS}^2\,dV,\qquad
+ e_U=\tfrac12(E_+(U)+E_-(U)),\qquad T=4\pi^2 .
+\]
+The unit round sphere has curvature operator the identity. The Weyl energies use Hilbert--Schmidt norms on the real chiral three-spaces. A closed oriented homotopy four-sphere has $E_+=E_-$ by the signature formula. The strict closed wall is $E_\pm<2T$. The exterior test requires $e_X<2T/3$ and a positive Yamabe constant on the reflective double of the same exterior metric. For a smooth umbilic boundary, first conformally make it totally geodesic, then reflect. The doubled Yamabe constant is the infimum of the four-dimensional conformal Laplacian quotient on the matched-trace Sobolev space. The meridian is the $S^1$ factor in the marked boundary. The two framings differ by the nontrivial rotation loop of $S^2$ along this factor.
+
+The geometric inputs are the parent cut manuscript \cite{parent} and the derivations and checked source passages cited below. This editorial integration covers repository changes from \texttt{841d606} through \texttt{2056b01}. The latest commit changing this investigation was \texttt{48f3679}. Most proof packets used baseline \texttt{bc2c1bb} and were integrated again at \texttt{72068ce}. The actual serving model identifier and reasoning effort for this integration are unavailable.
+
+\section{Recognition of exteriors}
+
+\begin{theorem}\label{thm:zero}
+Let $X$ be compact, connected and oriented, with the rational homology of a circle and connected umbilic boundary $\Sigma\cong S^1\times S^2$. Assume the reflective double has positive Yamabe constant. If $e_X=0$, the smooth conformal pair is a quotient of a round half-cylinder by positive translation and a rotation of its hemisphere. In particular $X\cong S^1\times D^3$ as a manifold with boundary, and every smooth boundary identification with $D^2\times S^2$ gives the standard sphere.
+\end{theorem}
+\begin{proof}
+Vanishing Weyl implies vanishing Cotton. On a coordinate half-ball the standard tractor connection is flat and smooth up to the boundary \cite[equations (3.1)--(3.7)]{gover}. A parallel null tractor with initial components $(1,0,0)$ gives a positive scale $\sigma$ on a smaller half-ball. Its equations are
+\[
+ \nabla\sigma=\mu,\quad
+ \nabla_i\mu_j=-A_{ij}\sigma-\rho g_{ij},\quad
+ \nabla_i\rho=A_i{}^j\mu_j,\qquad 2\sigma\rho+|\mu|^2=0 .
+\]
+The Schouten tensor of $\sigma^{-2}g$ thus vanishes. The face in this flat chart is part of a sphere or plane by Euclidean Codazzi. Flatten it by a local M\"obius chart. The transition maps preserve the associated sphere or plane and extend by reflection. They give the double a smooth conformally flat structure in which the reflection is conformal. Pick a reflection-invariant smooth scale by averaging a smooth representative with its pullback. The conformal factor between totally geodesic gauges has zero normal derivative. The conformal Laplacian identity on each half therefore has zero boundary term and preserves the doubled quotient.
+
+The rational long exact sequence gives $H_1(\Sigma;\mathbb Q)\cong H_1(X;\mathbb Q)$. The double $D$ has $b_1=1$ and $\chi=0$. Closed Gauss--Bonnet with $W=0$ gives $\int |\Ric-Rg/4|^2=\int R^2/12$. By the equality case of Bour--Carron, Corollary 1.3(iii) and \S7.2 \cite{bour}, the simply connected conformal cover is the round cylinder $\mathbb R\times S^3$.
+
+In punctured Euclidean coordinates a conformal automorphism of the cylinder preserves $\{0,\infty\}$ in $S^4$. It acts by $(t,x)\mapsto(\epsilon t+c,Bx)$ with $B\in O(4)$. Lift the reflection fixing a chosen seam point. Its fixed hypersurface is a slice $S^3$ or $\mathbb R$ times a great equator. The slice would give a compact simply connected covering of $\Sigma$, contrary to $\pi_1(\Sigma)=\mathbb Z$. Distinct great equators meet, so all deck translates of the seam lift coincide. The lift is simply connected and gives $\pi_1(D)=\mathbb Z$. The line-projection kernel of the deck group is finite by proper discontinuity on a compact slice and hence trivial. The generator preserves both sides and, after choosing its sign, is $(t,x)\mapsto(t+\ell,Cx)$ with $\ell>0$ and $C\in SO(3)$ acting on the hemisphere. Untwist by a one-parameter rotation with endpoint $C$. Product gluing gives the rounded $\partial(D^2\times D^3)$. The generators of the boundary mapping class group, factor reversals and the rotation twist \cite[\S2, Proposition 2]{ding}, extend over $S^1\times D^3$.
+\end{proof}
+
+\begin{proposition}\label{prop:pinch}
+Under the same homology, seam and positivity assumptions define
+\[
+ {\cal P}=36\int_D\max\{\lambda_{\max}(W^+),\lambda_{\max}(W^-)\}^2\,dV.
+\]
+If ${\cal P}<Y_D^2$, the seam inclusion identifies $\pi_1(X)$ with the meridional $\mathbb Z$, and the unmarked double is diffeomorphic to $S^1\times S^3$. A noncyclic exterior therefore obeys
+\[
+ Y_D^2\le {\cal P}\le96e_X-48\int_X\min\{|W^+|_{\HS}^2,|W^-|_{\HS}^2\}\,dV .
+\]
+\end{proposition}
+\begin{proof}
+For trace-free symmetric $3$ by $3$ matrices, $\lambda_{\max}(B)^2\le(2/3)|B|_{\HS}^2$ by fixing that eigenvalue and minimizing the sum of the other squares. Reflection exchanges the chiralities, giving the upper bound. Smooth the weak double in a shrinking collar in $C^1\cap W^{2,2}$, so scalar curvatures and Weyl operators converge in $L^2$. The Yamabe numerator changes by $o(1)(\|du\|_2^2+\|u\|_4^2)$ with uniformly asymptotic denominators. Normalized near minimizers have bounded Dirichlet norm by the scalar $L^2$ bound. Thus strict pinching survives.
+
+Chen--Zhu's strict classification \cite[Theorem 1.4]{chenzhu} gives a connected sum of sphere and free cylinder quotient pieces in the orientable case. Each cylinder quotient has Euler characteristic zero, so $\chi(D)=0$ leaves exactly one such quotient. Its group is virtually cyclic \cite[proof of Corollary 1]{ctz}. If $G=\pi_1(X)$ and $H$ is the peripheral image, then $H\cong\mathbb Z$ by the rational sequence. Van Kampen gives $G*_H G$. For $g\in G\setminus H$, powers of $g_1g_2^{-1}$ represent distinct $H$-cosets by the amalgam normal form. Infinite subgroups of virtually cyclic groups have finite index. Hence $G=H$. The oriented cylinder quotient with group $\mathbb Z$ is the mapping torus of a rotation and is diffeomorphic to $S^1\times S^3$.
+\end{proof}
+
+In the smooth case with normally generating meridian, the equality classification also excludes equality in the lower bound for a noncyclic $G$, since the proper self-amalgam has exponential growth in that setting \cite{pinch}. Under strict pinching, surgery on the actual seam meridian identifies $M\#\overline M\cong S^4$ for either filling $M$. Indeed the meridian is primitive in the double and smoothly isotopic to its product generator by codimension-three general position. Surgery in the doubled boundary chart exhibits a separating three-sphere with the two filling complements as halves \cite{pinch}. Recognizing the individual halves as smooth balls remains open.
+
+\begin{example}[Positive-energy collapse]\label{ex:collapse}
+Suppose a round orientation-preserving isometry of an oriented spherical space form $Q$ fixes a point. Puncture an invariant ball. To build an invariant positive scalar-curvature metric $h$ on the punctured space $P$, bend the spherical radius $v$ by
+\[
+ (v')^2=(1-v^2)(1-a\chi(v)/v)
+\]
+with $\chi=1$ up to $b$, $\chi=0$ from $2b$ on, $|\chi'|\le C/b$, and $a<b/4$, $aC<b^3$ within the injectivity radius. This gives scalar curvature $6-4a\chi/v+2a(1-v^2)\chi'/v^2>0$. The increasing branch has $v'=0$ at $a$ and $v''\le(1-a^2)/(2a)$ near the splice. Attach a constant-radius interval and smooth preserving the strict inequality $2vv''+(v')^2<1$. This leaves a full product boundary collar.
+
+The mapping torus with base length $\ell$ has the required seam and smooth positive double. In a vertical Ricci eigenframe each Weyl block has diagonal entries $-(\rho_i-R_h/3)/2$. Thus
+\[
+ 0< e_X=E_+(X)=E_-(X)=\frac{\ell}{4}\int_P|\Ric_h^\circ|^2\,dV_h\longrightarrow0 .
+\]
+The product collar guarantees the strict inequality, and the constant test gives $Y_D=O(\sqrt{\ell})$. The group is $\pi_1(P)\rtimes_\alpha\mathbb Z$ for the based meridian action. Either filling has group $\pi_1(P)/\langle\!\langle \alpha(g)g^{-1}\rangle\!\rangle$. For an odd nontrivial lens group with inversion this quotient is trivial and each filling has Euler characteristic two. For identity monodromy the lens group survives. These examples distinguish absolute energies from the relative pinching condition \cite{collapse}.
+\end{example}
+
+\section{Fibered exteriors and their metrics}
+
+\begin{theorem}\label{thm:fibre}
+Let $\varphi$ be an orientation-preserving diffeomorphism of $P=Q\setminus\operatorname{int}B^3$ preserving its boundary, where $Q$ is a closed connected oriented three-manifold. The smooth double of the mapping torus admits a positive scalar-curvature metric if and only if $Q$ has no aspherical prime summand.
+\end{theorem}
+\begin{proof}
+A fiberwise collar gives a doubled bundle over $S^1$ with fiber $F=Q\#\overline Q$. For a positive scalar-curvature metric on the double minimize the primitive integral fiber class. The codimension-one minimizer consists of smooth oriented stable minimal components $S_i$ with multiplicities $m_i$ \cite[\S1, Theorem 1]{sy}. Stability and Gauss give
+\[
+ \int_{S_i}(2|du|^2+R_{S_i}u^2)\ge \int_{S_i}(R_D+|B|^2)u^2 .
+\]
+The three-dimensional conformal Laplacian has positive first eigenvalue on each $S_i$. Loops push into disjoint parallel collars and have zero pairing with the fiber class. Each inclusion lifts to the infinite cyclic cover $F\times\mathbb R$. The degrees $d_i$ to $F$ then obey $\sum_i m_id_i=1$. Rational inessentiality descends along nonzero degree by naturality of the classifying map on fundamental classes. In dimension three positive scalar curvature is equivalent to rational inessentiality and to absence of aspherical primes \cite[Theorem 5 and proof of Theorem 8]{kotschick}. This excludes any such prime of $Q$.
+
+Conversely, choose a positive scalar-curvature metric on $F$ and join it to the doubled monodromy pullback in the path-connected space of positive metrics \cite[Theorem 1.1]{bk}. Smooth the path and make it constant near the ends. Traversal over a sufficiently long circle has scalar curvature $R_{h_t}+O(L^{-2})>0$ by the formula below. The reflective existence argument uses instead a path of positive metrics on the punctured fiber with smoothly doubling boundary \cite[Theorem 1.3 and Remark 4.9]{cl,fibre}.
+\end{proof}
+
+The necessity applies to a weak positive doubled class by the preceding smoothing argument. The converse concerns metric existence. An irreducible $Q$ must be spherical. In the reducible case spherical and $S^1\times S^2$ primes are allowed. Rational circle homology of the exterior is a condition on the coinvariants of the monodromy on rational fiber homology, and permits nonzero rational first Betti number of the fiber.
+
+For $Q=G\backslash SU(2)$ with finite $G\subset SU(2)$ acting on one side, the generalized Smale theorem and evaluation at the puncture give a finite-order pointed round representative up to boundary rotation. Transitivity identifies the isometry evaluation fibration over the same $Q$, supplying surjectivity on pointed components via comparison of fibration sequences. The pointed round isotropy has finite representatives in every relevant component, given by the left normalizer quotient for noncyclic $G$ and by pointed isotropy in the round lens and sphere cases. Fixing the puncture ball leaves the rotation-loop ambiguity accounting for the two normal framings. For the finite punctured suspension both framings admit equivariant caps, since the integer rotation weight of the cap can change by a full boundary twist while keeping the finite return. Every homotopy-sphere closing in this class carries a smooth circle action and hence is standard \cite[Theorem 3.2]{gs,homogeneous}. Closed periodicity on the capped fiber alone does not give this marked result.
+
+\subsection{A fixed-path length formula}\label{sec:length}
+
+Let $h_t$ be a smooth reflection-invariant family on $DP$, for $0\le t\le1$, matching all monodromy jets and satisfying $R_{h_t}\ge r_0>0$. Orient the half by time followed by the fiber orientation. Put $g_L=L^2dt^2+h_t$, $K=\dot h_t/2$, $H=\tr_{h_t}K$ and $d\mu=dt\,dV_{h_t}$. Define
+\[
+ D_0=\Ric_{h_t}^\circ,\quad U=(-\dot K+HK)^\circ,\quad
+ M_{ij}=-\operatorname{sym}_{ij}(\epsilon_j{}^{kl}\nabla_kK_{li}),
+ \qquad Q=2\dot H+H^2+|K|^2 .
+\]
+The normal curvature is $L^{-2}(-\dot K+K^2)$ and the tangential contraction is $\Ric_{h_t}+L^{-2}(-HK+K^2)$. Taking traces gives $R_{g_L}=R_{h_t}-Q/L^2$. Half the trace-free difference gives the electric Weyl block, with cancellation of the two $K^2$ terms. Codazzi gives $M/L$ for the off-diagonal block in paired normal and tangential bivectors, since the contracted Schouten correction is skew. In the associated chiral bases $W^\pm=(-D_0+U/L^2)/2\pm M/L$. Integrating on the single exterior slab gives
+\[
+\begin{aligned}
+ e_X(L)&=AL+B/L+C/L^3,\\
+ A&=\tfrac14\int_X |D_0|^2\,d\mu,\quad
+ B=\int_X (|M|^2-\tfrac12\langle D_0,U\rangle)\,d\mu,\quad
+ C=\tfrac14\int_X |U|^2\,d\mu,\\
+ E_\pm(X;g_L)&=e_X(L)\pm\left[-\int_X\langle D_0,M\rangle\,d\mu
+             +L^{-2}\int_X\langle U,M\rangle\,d\mu\right].
+\end{aligned}
+\]
+In particular $B\ge-2\sqrt{AC}$ and $E_\pm(D;g_L)=2e_X(L)$.
+
+For real matched-trace $w\in H^1(D)$ set
+\[
+ S[w]=\int_D (6|d_xw|^2+R_{h_t}w^2)\,d\mu,\qquad
+ {\cal T}[w]=\int_D\big[6(\partial_tw+Hw/3)^2-|K^\circ|^2w^2\big]\,d\mu.
+\]
+Integration by parts with $\partial_t dV_{h_t}=H\,dV_{h_t}$ identifies the temporal form with $\int_D(6|\partial_tw|^2-Qw^2)$. The numerator is $LS+{\cal T}/L$. Define
+\[
+ q_Y=\max\left(0,\sup_{w\ne0}\frac{-{\cal T}[w]}{S[w]}\right),
+ \qquad q_R=\max\left(0,\max\frac{Q}{R_{h_t}}\right).
+\]
+Then $q_Y\le q_R$. For $L^2>q_Y$ the numerator controls vertical $H^1$, then the temporal derivative, so $Y_D>0$ by Sobolev. For $L^2<q_Y$ a negative test exists. At $L^2=q_Y>0$, a maximizing sequence with $S=1$ has numerator tending to zero and $L^2$ mass bounded below since $\int Qw^2$ is bounded below. Hence $Y_D=0$ there. Pointwise positivity holds exactly for $L^2>q_R$. A positive monodromy-invariant density $\nu$ gives the trial $w=(dV_{h_t}/d\nu)^{-1/3}$, hence $q_Y>0$ if $K^\circ$ is nonzero.
+
+For $A>0$ the derivative of $e_X$ has sign $AL^4-BL^2-3C$, so the constrained infimum uses
+\[
+ L^2=\max\left\{q_Y,\frac{B+\sqrt{B^2+12AC}}{2A}\right\},
+\]
+interpreted as an endpoint limit when appropriate. If $A=0$ then $B,C\ge0$ and the infimum is zero at infinite length, attained only when $B=C=0$. A certificate for the exterior wall is a length $x^{1/2}$ with $x>q_Y$ and $Ax^2+Bx+C<(2T/3)x^{3/2}$. The path is held fixed throughout \cite{length}.
+
+\section{The marked order-seventeen prism}\label{sec:prism}
+
+Let $Y=S^3/(Q_8\times C_{17})$ with the double action $q\mapsto u q z^{-r}$, $z=\exp(2\pi i/17)$, and take $J(q)=bqj^{-1}$, $b=(1+i+j+k)/2$. The capped monodromy has order six. Choose $p_0$ with $p_0jp_0^{-1}=(i+j+k)/\sqrt3$. In the convention $(t+1,q)\sim(t,Jq)$ the section is $[t,p_0e^{j\pi t/6}]$. The two surgeries on this section have trivial fundamental group, as killing the stable letter identifies $i,j,k$ and inverts $z$ of odd order, and Euler characteristic two. Removing the section's tube gives the punctured bundle. Choose rotational bends along the moving ball and a positive fiber path using the relative positive metric argument of Theorem~\ref{thm:fibre}. This gives a positive reflective double for some length. The marked displacement and exterior energy constraint concern that physical metric path separately.
+
+\subsection{Length obstructions for the round transport}
+
+Transport the bend using a rigid round transvection on the inner ball. On the outside use round pullbacks, so $D_0$ and $U$ have disjoint supports and $B\ge0$ in Section~\ref{sec:length}. On the last increasing segment of a radial bend $ds^2+f^2g_{S^2}$ with nonnegative scalar curvature, let $f=a$ at its last turning point and match the unit round germ at radius $r$. The radial mass $f(1-f'^2)$ has derivative $f'f^2R_h/2\ge0$ and gives $a\le\sin^3r$. The static coefficient there has
+\[
+ A\ \ge\ \frac{2\pi}{3}\int \big[f''+(1-f'^2)/f\big]^2\,ds
+ \ \ge\ \frac{\pi(1-a^2)^2}{2a}.
+\]
+Indeed $(1-f'^2)/f^2$ changes from $1/a^2$ to $1$ with derivative $-2f'[f''+(1-f'^2)/f]/f^2$, and $\int f'^2/f^4\,ds\le1/(3a^3)$.
+
+The localized scalar multiple of the transvection has a magnetic lower bound from the derivative of its radial cutoff, excluding all lengths in the embedded shell. With a gradient correction the magnetic argument alone no longer suffices. The electric coefficient then controls the acceleration and the transverse trace-free stress. It excludes steady co-moving extensions at rest at the two ends, and the explicit gradient-corrected through-running family excludes all embedded ratio-two shells even without resting ends. For arbitrary time-dependent divergence-free extensions on the embedded round shell, the temporal Yamabe form with spatial cutoff gives a lower bound for $L$ that, multiplied by $A$, already exceeds $2T/3$. These are distinct hypotheses on the transport \cite{prismmetric}. 
+
+The sharp static infimum with a radial lapse follows after division by the lapse squared, since it is stationary in the bend and constant in the round moving region. In the resulting optical radial metric put $dv=ds/f^2$, $y=f^{-2}$, and $q=1-y_{vv}/2$. For a totally geodesic inner face and outer unit round data at radius $r_0$, integration gives $\int q\,dv=V_0+\cot r_0$ for $V_0=\int dv$. Thus
+\[
+ A=\tfrac{2\pi}{3}\int q^2\,dv\ge\tfrac{2\pi}{3}(V_0+\cot r_0)^2/V_0
+ \ge\tfrac{8\pi}{3}\cot r_0 .
+\]
+The equality profile before the round splice is $f=a_*\cosh(s/a_*)$ with $a_*=\sin r_0/\sqrt{1+\cos^2r_0}$, $q=2$ and $V_0=\cot r_0$. Smoothing its first-jet match in a shrinking interval recovers the infimum with exact round outer germ. The stress and Yamabe comparisons still exclude the resting fixed-shape and time-dependent divergence-free round-shell families above in this optical geometry. Positive Yamabe sign of the physical double permits some turning radii that pointwise nonnegative spatial scalar curvature excludes. In the specified Berger collapse the stationary Ricci integral tends to zero linearly with the Hopf scale but the displacement is still $\pi/6$. The explicit volume-preserving localized transport and bent puncture require $L>2^{-10}$ for positive doubled Yamabe sign, where the fixed collar alone exceeds $2T/3$ \cite{optical}.
+
+For general global velocities on this round background, write $d=\pi/6$, $V=2\pi^2/136$, $q_t=dV_{h_t}/dV_{h_0}$, $\lambda=\log q_1$, and $Q_t=\log q_t-t\lambda$. Put $D=\|Q_t\|_\infty$, $G^2=\int|d_xQ_t|^2\,d\mu$ and $P^2=\int\lambda^2\,d\mu$ on the outer round half slab. For $r<1/10$ the static bound gives $A>(7/5)r^{-3}$. A sharp round strain estimate gives $\int|K^\circ|^2\,d\mu\ge5\pi r^3d^2$ from the demanded inner germ. Here the conformal Killing kernel on the quotient is the single round Killing direction $q i$, and the enforced local transvection is orthogonal to it on the ball. In the density trial use $w=b_0e^{-Q_t/3}$, with $b_0=1$ outside and the inverse radial optical factor inside. Its temporal square reduces to $(2/3)\lambda^2w^2$ since $H=\partial_t\log q_t$. The spatial test on the bend costs at most six times the old round ball volume, by conformal covariance and the totally geodesic inner face. Thus positivity requires
+\[
+ L^2(6V+2G^2/3)>5\pi d^2r^3e^{-4D/3}-2P^2/3 .
+\]
+For $D\le1$, $G^2\le1$, and $P^2\le r^3/2$, this gives $L^2>(145/384)r^3$. The product $AL$ exceeds $2T/3$. A smooth gradient flow fixing the puncture, composed with a volume-preserving correction, supplies examples with non-volume-preserving endpoint satisfying these distortion bounds by taking sufficiently small flow amplitude \cite{density}. The inequality permits a larger endpoint distortion or a different background.
+
+There are two related tests along the whole marked geodesic. For round toric shear, put $F=\cos r$, $G_0=\sin r$ on the actual period cell of area $2\pi^2$. Longitudinal and angular velocities $v,w$ contribute an electric diagonal proportional to $(-2,1,1)(F^2v_r^2+G_0^2w_r^2)/3$. Integrate its square and use H\"older against the fixed end displacement. The result is
+\[
+ C\ge\frac{\pi^2d^4}{3}
+       \left[\int_{r_0}^{R}(\cos^5 r\sin r)^{-1/3}\,dr\right]^{-3}.
+\]
+Together with the optical bound $A\ge(8\pi/3)\cot\rho$ and $\rho\le r_0<R\le\pi/34$, this gives $e_X>32$ at every $L$. For a fixed changed complement with a flat torus end, the lifted great-circle link proves the boundary incompressible. Its double has neither positive scalar curvature nor a flat metric. The long-end argument of \cite{torus} yields a compact negative trial on the infinite end, with half-line deficit
+$\kappa=-Q_N(u)-6\sum_{\mu_j>0}\sqrt{\mu_j}|b_j|^2>0$. Here $Q_N$ is the spatial quadratic form with gradient coefficient six, $\mu_j$ are flat torus eigenvalues and $b_j$ the boundary coefficients. Extending to zero at length $S$ by the harmonic modes gives the exact numerator
+\[
+ -\kappa+6|b_0|^2/S+
+   12\sum_{\mu_j>0}\frac{\sqrt{\mu_j}|b_j|^2}{e^{2S\sqrt{\mu_j}}-1}.
+\]
+It is negative for $S>6\|b\|^2/\kappa$. The static, reflected trial rules out a positive physical double with this fixed complement and a sufficiently long unchanged flat end. These estimates leave other metric paths on the marked exterior open.
+
+\subsection{The two smooth closings}
+
+The finite-order suspension has a regular torus over a curve $\ell$ and one old singular knot of order two. Choose a product chart $S^1_a\times D^2_\mu\times S^1_f$ on the regular torus with section $a$ at constant $f$. First surgery along $\ell$'s section compresses this torus to a two-sphere with trivial normal bundle. Surgery on that sphere produces a locally free circle manifold $W_s$ whose orbit filling slope is $\eta_s=a+s\mu$. The framed section surgery depends only on $s\bmod2$. The resulting orbit filling retains the old singular knot and has a regular new core \cite{prismtop}. In the underlying lens space $\ell$ is a Heegaard core. In the meridionally filled $S^3$ diagram its dual unknot $U$ has $\mu=-3a-\lambda_U$ and linking number three with the old knot. The ordinary filling for $s$ has order $p=|3s-1|$, and the old knot has a single lift to the ordinary $p$-fold cover.
+
+The tangle gives a short check of the marked fundamental groups. Write $F,L$ for the two surgery meridians and $b,c$ for the old strand meridians of square one. Put $b_1=LbL^{-1}$, $b_{\rm top}=Fb_1F^{-1}$ and $c_{\rm top}=FcF^{-1}$. The signed crossings give longitudes $\lambda_F=c^{-1}b^{-1}L^{-1}$ and $\lambda_L=b_1^{-1}F^{-1}$. Each commutes with its meridian. The peripheral relations are
+\[
+ F^3\lambda_F^{-2}=1,\qquad L^{s-1}\lambda_L=1,\qquad
+ (b b_{\rm top})^2(c_{\rm top}b_{\rm top})^{-3}=1.
+\]
+The last relation kills the $2d_2-3f$ translation in the outer pillowcase, with front paths matching the bottom and top strand labels. The longitude discrepancy between the native slope and the zero ball longitude is $\mu$: the transverse $\partial_v$ normal to the lifted crossing has winding one around its native Hopf push-off. Hence the ball longitude is $a+\mu$. These markings are needed for the two signs \cite{tangle}.
+
+For $s=0$ substitution gives $L=F^{-1}b$, $\lambda_F=cF$ and $F=1$, leaving $(cb)^3=1$ and $G_0=S_3$. For $s=1$, $F=b_1=q^2$ for $q=\lambda_F$, $L=qc$, $b=cq^2c$ and the outer translations are $(cq^2)^2,(cq^2)^{-1}$. The sole remaining relation is $(cq^2)^7=1$. Hence
+\[
+ G_1=\langle q,c\mid q^4=c^2=(cq^2)^7=1\rangle=C_4*_{C_2}D_{14},
+\]
+where $D_{14}$ has order fourteen. The smooth branch doubles over the single old knot after ordinary lifting have homology of order $3$ and $49$, with groups $C_3$ and $C_7*C_7$ respectively.
+
+\begin{theorem}\label{thm:even}
+The even marked closing of this exterior is diffeomorphic to $S^4$. Its belt sphere is a smooth fibered two-knot with punctured prism fiber. The odd closing is its Gluck twin and a homotopy sphere.
+\end{theorem}
+\begin{proof}
+The reverse circle $\delta$ after the sphere surgery generates $H_1(W_0)=\mathbb Z$. The principal orbit $h$ is central with degree two after orientation, and $\pi_1(W_0)/\langle h\rangle=S_3$. Its commutator subgroup intersects $\langle h\rangle$ trivially and maps onto $C_3$. Thus $\pi_1(W_0)=C_3\rtimes_{\rm inv}\mathbb Z$. All degree-one elements are conjugate, since squaring on $C_3$ is bijective. The order-two exceptional orbit has degree one and hence is isotopic to $\delta$ by codimension-three general position. Transport the actual framing in this isotopy. An equivariant cap exists in either reverse framing, with a unit change adding the isotropy order to the lifted rotation weight. This produces a smooth circle action on the original even homotopy sphere. The classification of closed simply connected smooth four-manifolds with a smooth circle action gives $S^4$ by its homology \cite[Theorem 3.2]{gs,prismtop}. The alternative original framing is the rotation twist of the same belt-sphere exterior. These initial framings are distinct from the two reverse framings in the proof.
+\end{proof}
+
+The filled coverings give separate checks. Killing $Q_8$ and reducing the base degree modulo two gives a quotient onto $D_{34}$. The reflection subgroup gives a degree-17 cover with section lift degrees $1,2,\ldots,2$, and its kernel gives the regular degree-34 cover with seventeen degree-two lifts. Surgery on a lift that projects once onto the new base has homogeneous $Q_8$ fiber and trivial meridian quotient, since the induced order-three action on $Q_8^{\rm ab}$ has no nonzero fixed vector and a perfect quotient of $Q_8$ is trivial. This first surgery is standard by the homogeneous recognition result. Remaining circles unlink by dimension-four general position. Degree two pulls either spin structure on the circle back to the nonbounding one in the pulled-back framing. Thus in the degree-17 cover, after surgery on the degree-one lift the other eight framings are nonextending. In the degree-34 cover changing by the mod-two class of its new base makes all seventeen framings extending. The completed branched total spaces are $\#_8(S^2\widetilde{\times}S^2)$ and $\#_{16}(S^2\times S^2)$ for either downstairs framing \cite{covers}.
+
+A different finite branched completion comes from lifting the regular torus surgery to 68 great circles. Its longitude and meridian are $12a+5\mu$ and $\mu$, so the lifted slope is $\lambda+(12s-5)\mu$. For oriented Hopf circles with axes $(u,v),(u',v')$, the linking sign is $\operatorname{sign}(v\cdot v'-u\cdot u')$ from the degree of normal projection. Grouping four tetrahedral values of $v$ and seventeen cyclic values of $u$, the integral surgery matrix has diagonal blocks $A_0=(12s-6)I+J_{17}$ and off-diagonal blocks $B_0=J_{17}-2D_0$, where $J_{17}$ is all ones and $D_0$ has ones at cyclic distance at most five. The rational determinant factors as $\det(A_0+3B_0)\det(A_0-B_0)^3$. The integral cokernels for $s=0,1$, computed by clearing unit pivots prime by prime in the full matrix, are respectively
+\[
+ \begin{split}
+ C_2^{64}\oplus C_{16}^2\oplus C_{64}\oplus C_3^{16}\oplus C_{4657}^6,\qquad
+ C_2^{64}\oplus C_{4}^2\oplus C_{32}\oplus C_3^{16}\oplus C_7^3\oplus C_{4079}^6 .
+ \end{split}
+\]
+These are for new core isotropy twelve in the quotient orbifold; the actual intermediate uses a regular core. The integral row sum one gives $6a=-2\mu$ downstairs before filling, hence abelianizations $C_2,C_4$ for the two regular-core fillings \cite{link}.
+
+\subsection{Odd marked routes and the actual reverse section}
+
+In the $S^3$ link diagram consisting of the old knot and $U$, the Fox matrix for the marked crossing has centered specialization $\Delta(-1,y)=7-5(y+y^{-1})$ \cite{alexander}. Pull the sign character of the lifted knot exterior back through the order-$p$ ordinary covering. Its induction splits into characters with $y^p=(-1)^s$ by the relation $(3s-1)a+s\lambda_U$ and $\lambda_U=3[\text{old meridian}]$ in homology. A complementary primitive slope gives the filled core character $w=(-1)^v y^u$, where $(3s-1)v-su=\pm1$. These core characters run over all $p$ roots of $-1$. Torsion gluing divides the product of the link exterior torsions by $\prod|w-1|=2$. The sign torsion of a smooth knot exterior equals half the order of first homology of its smooth branch double. Thus the latter order is exactly
+\[
+ \prod_{y^p=(-1)^s}|7-5(y+y^{-1})|.
+\]
+For even $s$ the $y=1$ factor has magnitude three. For odd $s$, write $p=2d$ and $\beta=(7+i\sqrt{51})/2$. The determinant equals $(\beta^d+\overline\beta^d)^2$. The recurrence with $u_0=2,u_1=7,u_{d+2}=7u_{d+1}-25u_d$ gives divisibility by seven for odd $d$. For $d=2m$ the trace powers $w_m=(-1)^m u_{2m}$ come from roots of sum one and product $625$. Expanding the logarithmic derivative of $1-z+625z^2$ gives
+\[
+ w_m-1=\sum_{k=1}^{\lfloor m/2\rfloor}(-625)^k\frac{m}{k}
+                    \binom{m-k-1}{k-1}.
+\]
+For $m\ge2$ the first term has $5$-valuation $4+\nu_5(m)$ and every later term has strictly higher valuation. Thus $w_m\ne1$, and $w_m\equiv1\bmod 5$ also excludes $-1$. The determinant-one case is $d=2$, equivalently $s=-1$ \cite{alexander}. At other odd slopes the order-four cover symmetry and linking form give a nontrivial repeated odd-primary homology summand, which excludes a finite spherical group for the smooth branch cover. At $s=-1$ the displayed tangle relations instead yield a quotient $\mathrm{PSL}_2(\mathbb F_{29})$ of order $12180$ even for the smooth branch double group. Finite spherical groups cannot have this simple quotient. Thus all odd integer slopes on the original marked torus give infinite orbit group. The sole possible odd-dihedral slope by abelianization is $s=0$.
+
+The genuine integer-framed cable calculation on the two specified regular companions leaves a single determinant-one odd candidate, the winding-seven $(7,2)$ cable of the orthogonal core. Its spin framing is odd and distance-one coefficient $15$ induces the slope $49a+15\mu$, equivalently $-4/15$ surgery on $U$. Its marked group surjects onto the full $\mathrm{PSL}_2(\mathbb F_{31})$ of order $14880$, so cyclic recognition again fails. Neither calculation ranges over arbitrary projected knot representatives \cite{cable}.
+
+The capped monodromy $J$ has no finite-order pointed representative on this prism. A finite smooth action on the closed spherical fiber is conjugate to a round isometric action \cite[Theorem E]{dl}. In the unpointed class of $J$ every round representative has factors with left real part $\pm1/2$ and right real part zero, also after multiplying by deck elements. A fixed point would require the two factors to be conjugate in $SU(2)$, which preserves the real part. The same argument for $J^{-1}$ excludes a periodic boundary-setwise punctured representative, since an invariant collar and the finite action on its two-sphere permit capping with a fixed ball center.
+
+A separate evaluation calculation identifies the relative ball-fixing components with $2O\times C_2$ and the full boundary rotation with the central $\delta=(-1,0)$ \cite{rotation}. Briefly, the kernel of the derivative evaluation on the identity component is generated by loops in the oriented frame bundle modulo the image of the identity isometries. In this prism the right round circle gives the cyclic direction of that image, while the remaining left normalizer lift and right component give the displayed finite group. For a fiber-preserving exterior diffeomorphism with base degree $\epsilon=\pm1$ and boundary parity $\omega$, divide its family of sphere maps by a collar isotopy lifting the boundary loop. Matching the endpoints at relative ball monodromy $m$ gives $gmg^{-1}=\delta^\omega m^\epsilon$. The left quaternion component of $m$ has nonzero real part $\pm1/2$. Conjugation and inversion preserve it and multiplication by $\delta$ reverses it. Thus $\omega=0$, excluding this fiber-preserving realization of the odd boundary twist.
+
+The actual positive meridian $t$ acts by the inverse cyclic permutation of $i,j,k$ and inverts $z$. With $u=(-i,z)$ the exterior group has the marked presentation
+\[
+ t u^2t^{-1}=u^{-2},\qquad
+ t^2u^{17}t^{-2}=u^{17}t u^{17}t^{-1}.
+\]
+Indeed put $v=u^2$, $x=u^{17}$, $y=txt^{-1}$, $c=v^{17}$. The relations give $x^2=c$, $y^2=c^{-1}$ and $(xy)^2=c$. They imply $yxy^{-1}=cx$ and then $c^2=1$. So $x,y$ generate a quaternion quotient, and $Z=u^4$ is central in the fiber, with $Z^{17}=1$ and inverted by $t$. Conversely $u=xZ^{-4}$, and the time action preserves the fiber subgroup of order at most $8\cdot17$. The known surjection to the geometric group has this same fiber order and respects the base degree, hence is a marked isomorphism. After adding $t$ as a relator, delete displayed $t^\epsilon$ from a word $Xt^\epsilon Y$ by multiplying by $Y^{-1}t^{-\epsilon}Y$ as a relator operation. The old relators reduce to $u^4,u^{-17}$. Four additions then give $u^{-1}$, and inversion and four further subtractions leave $(1,u,t)$. The calculation is valid in either framing. Smooth cancellation still requires framed embeddings of the actual attaching circles and bands, geometric belt intersections and the surplus three-handle attachment \cite{meridian}.
+
+The basic odd intermediate admits another description that records the reverse surgery geometrically. Its principal orbit has degree four in $H_1(W_1)=\mathbb Z$. Averaging a closed integral one-form over the circle action makes its evaluation on the action field constant, by Cartan's formula. That constant is four in period-one coordinates. Integration is a submersion to $S^1$ with connected fibers because its integral class is primitive. Quarter-period rotation gives the unpointed order-four return. In the regular replacement $S^1_\mu\times D^2\times S^1_f$ one can make an exact invariant adjustment so that the map is $\mu+4f$ near the core. In particular the inverse-surgery circle is a section in the actual product framing.
+
+This fiber is the smooth fourfold cyclic orbifold cover of the intermediate base. The inner tangle before the outer attachment has group $C_4*C_2$. Its index-four cover has two torus boundaries, with translations $d_2,f$ mapping to $r_0^2,r_0^{-1}$, where $r_0=cq^2$ has infinite order before attachment. Each primitive kernel is $\alpha=d_2+2f$. Compress along disjoint disks supplied by the loop theorem. The free group of the cover has rank two, and the compressed manifold becomes simply connected after capping the sphere boundaries. It follows that this inner region is an interior connected sum of two solid tori. On each torus the marked outer filling slope $2d_2-3f=2\alpha+7(-f)$ gives $+7/2$ unknot surgery. Therefore the oriented fiber is $L(7,2)\#L(7,2)$ and the unpointed return exchanges the two summands \cite{oddlens}.
+
+On $G_1$ the character to $C_4$ has $q\mapsto-1,c\mapsto2$. Its kernel is $C_7*C_7$ on $r_0=cq^2$ and $r_1=qr_0q^{-1}$. Conjugation by $q$ carries $(r_0,r_1)$ to $(r_1,r_0^{-1})$. The total group pulls this character back along the integral base degree. The actual section projects to $L=qc=r_1q^{-1}$ with
+\[
+ L^4=r_1r_0r_1^{-1}r_0^{-1}.
+\]
+The cyclically reduced commutator has infinite order. The fourfold product lift of the actual section has class $([r_1,r_0],1)$ and cannot be placed within one prime product or the suspended neck. Teragaito's cyclic permutation construction requires the corresponding punctured-lens decomposition \cite[Lemma 2]{teragaito}. A peripheral obstruction to the proposed knot-pair identification persists even if a diffeomorphism changes fibrations: a cable of a two-bridge $2$-twist spin has a nonzero central meridian power, and a common power survives connected-sum amalgamation. In the marked group above no nonzero meridian power is central, since a multiple of four would give a nonzero commutator power in the centerless free product. This excludes the listed knot-pair identification for the actual section. A proof of ambient standardness allowing a different knot pair remains open.
+
+\section{Round sphere connection caps}
+
+\subsection{Variation and the exact untwisted problem}
+
+In the normalization of \cite[\S6]{parent}, a circle-symmetric cap is
+\[
+ ds^2+a(s)^2d\psi^2+d\vartheta^2+
+       \sin^2\vartheta(d\phi+b(s)d\psi)^2,\qquad
+ K=-a''/a,\quad F=b'/a.
+\]
+The smooth pole has $a(0)=0$, $a'(0)=1$ with an odd extension of $a$, and $b$ smooth even with $b(0)=0$. The terminal data are $a(S)=A>0$, $a'(S)=f$, $F(S)=0$ and signed flux $\int_0^S aF\,ds=B$. Set $q=K+1-2F^2/3$. The mean energy divided by $\pi^2$ is $\int aQ\,ds$ with
+\[
+ Q=\tfrac43q^2+4F^2+\tfrac{16}{135}F^4+\tfrac23(F')^2,\qquad R=2(K+1)-F^2\sin^2\vartheta/2.
+\]
+Use $G=Q+\lambda F$ for flux multiplier $\lambda$ and $P=G_K=8q/3$. The derivatives of $aG$ in $a,a''$ are $G-KP,-P$. Hence the interior equations and conserved quantity for an admissible stationary profile are
+\[
+\begin{aligned}
+ P''&=G-KP,\qquad a''=-aK,\qquad b'=aF,\\
+ \tfrac43(aF')'&=a[(8-\tfrac{32}{9}q)F+\tfrac{64}{135}F^3+\lambda],\\
+ {\cal H}&=a'P'+a(KP+\tfrac43(F')^2-G).
+\end{aligned}
+\]
+The first variation boundary term is $P'\delta a-P\delta a'+(4/3)aF'\delta F$. Moving the seam while keeping its data fixed gives $-\mathcal H\delta S$. Pole regularity also forces $\mathcal H=0$. The cyclic $b$ formulation gives $Q_F-(aQ_{F'})'/a=-\lambda$. In the untwisted problem $2K''=1-K^2$, with first integral $(K')^2-K+K^3/3$ and zero Hamiltonian equivalent to $K'/a$ constant \cite{variation}.
+
+For $F=0$ put $x=\int_0^s a\,ds$, $X=x(S)$, $h=A^2$ and $y(x)=a(s)^2$. Then $y_x=2a'$, $y_{xx}=-2K$, and $y(0)=0$, $y_x(0)=2$, $y(X)=h$, $y_x(X)=2f$. At fixed $X$, the unique cubic $y_c$ with these traces minimizes $\int(1-y_{xx}/2)^2dx$ among clamped functions. In fact $y_{xx}-(y_c)_{xx}$ is orthogonal to $1,x$ by integration by parts, and $(y_c)_{xx}$ is affine. With $t=x/X$ the cubic is
+\[
+ y_c=h(3t^2-2t^3)+2Xt(1-t)^2-2fXt^2(1-t).
+\]
+It is positive on the open disk when $f\le0$, and more generally when $3h-2fX>-\sqrt{8Xh}$, by multiplying by $(1+r)^3$ where $r=(1-t)/t$. Near zero $y_c=2x+O(x^2)$ gives a smooth pole after $s=\int dx/\sqrt{y_c}$. The exact untwisted energy at this area is $(4\pi^2/3)J(X)$, with
+\[
+ J(X)=X+2(1-f)+\frac{4(1+f+f^2)}{X}
+         -\frac{6(1+f)h}{X^2}+\frac{3h^2}{X^3}.
+\]
+For $f\le0$ this diverges at both ends, so minimize by comparing all positive roots of
+\[
+ X^4-4(1+f+f^2)X^2+12(1+f)hX-9h^2=0.
+\]
+Stationarity with $p=-f\ge0$ gives $(3h/X-2(1-p))^2=X^2-4p$. The endpoint values of $q_c=1-(y_c)_{xx}/2$ are consequently positive at the pole and nonnegative at the seam, with strictness there for $p>0$. If the seam value vanishes for $p=0$, arbitrarily close areas have positive values up to the seam. The same infimum holds in the strictly positive-scalar cap class, with the prescribed $C^{1,1}$ seam matching.
+
+For $N$ constant-curvature cells the second projected moment has squared norm $(X^3-\sum h_i^3)/12$, where $h_i$ are the induced area-cell lengths. Conditional averaging subtracts the within-cell variance. Hence the fixed-area lower bound is obtained by replacing $3$ in
+\[
+ J(X)=X+2(1-f)+(1-f)^2/X+3(h-(1+f)X)^2/X^3
+\]
+by $3/(1-N^{-2})$. Equal-area cells attain the relaxed bound when the reconstructed cap is positive, and give a lower bound for equal proper-length cells. The hemisphere verifies the exact value $16\pi^2/3$. The other inspected proper-length stationary values agree with the original discretization, while the continuum values come from the polynomial above \cite{variation,area}.
+
+For a finite flat exterior $p=A$, writing $r=A/X$ gives
+\[
+ J(X)-6=X\big[(1+r+3r^2/2)^2+3r^3+3r^4/4\big]+4/X-4(1+r+3r^2/2)>0
+\]
+by arithmetic--geometric mean. Every such untwisted cap is supercritical. For spherical data $p=A\cos\theta$, compactness from $J(X)\ge X+2(1-f)+(1-f)^2/X$ and the simple limiting root $X=2$ give $X=2-p+O(A^2)$ as $A\downarrow0$. The minimum satisfies, uniformly for $0\le\theta\le\pi/2$,
+\[
+ e_{\rm cap,min}/\pi^2=8-2A^2\sin^2\theta+A^3\cos^3\theta+O(A^4).
+\]
+Thus fixed $\theta>0$ approaches from below and the flat limit from above. In the simultaneous small-$\theta$ limit the sign changes at $A/\theta^2=2$ to leading order. At fixed positive $A$ the small-$\theta$ limit is the finite flat minimum. At fixed exterior length the ratio $X/A$ tends to $3$ by the quartic and the energy grows as $(256/27)\pi^2 A$ \cite{area}.
+
+Allowing general $F$ with zero signed flux gives for $m=\int F^2dx$ and $D=1-f$ the lower bound
+\[
+ e_{\rm cap}/\pi^2\ge(16/3)D+(4/9)m+\frac{4}{3X}(X-D+2m/3)^2.
+\]
+Apply Cauchy--Schwarz to $K+1-2F^2/3$ and complete the square. Equality at the basic bound requires $F=0,K=1$ and holds for $h=1-f^2>0$ with $f\le0$. At fixed area the excess above the cubic value is
+\[
+ \frac43\int (q_0-q_c-\tfrac23F^2)^2dx+
+ \int\big[\tfrac{16}{9}(\tfrac94-q_c)F^2
+                   +\tfrac{16}{135}F^4+\tfrac23yF_x^2\big]dx,
+ \qquad q_0=1-y_{xx}/2.
+\]
+This follows from clamped orthogonality and extends cubic minimality to all twists when $q_c\le9/4$. On the thin limiting profile the quadratic twist term has weight $t(1-t)^2$ and potential $-2+8t$. The function $g=(1-t)^2$ solves its zero-mode equation. Integration by parts writes the form as $\int t(1-t)^2g^2((F/g)')^2dt$. Its sole null direction has nonzero flux. The quadratic calculation is on the limiting profile, whose terminal circle has collapsed \cite{area}.
+
+The cap integrand also completes its square directly to $16K/3+(4/3)(K-1-2F^2/3)^2+(4/9)F^2+(16/135)F^4+(2/3)(F')^2$. With flux $B$ this implies
+\[
+ e_{\rm cap}/\pi^2\ge \tfrac{16}{3}D+\tfrac{4B^2}{9X}+\tfrac{16B^4}{135 X^3}.
+\]
+Keeping the remaining square and re-expanding shows that a strict subcritical cap requires $X<6-2D$, $D<3/2$. In the spherical collar $D=1+\ell\cot\theta/(2\pi)$, so $\cot\theta<\pi/\ell$. In the flat collar the analogous necessary bound is $r/\ell>1/\pi$ \cite{capcheck}.
+
+The cap curvature and the divided gauge on the exterior collar alone do not give the global Yamabe sign. In the original spherical exterior gauge $g_0=dt^2+h_{\rm rd}$ the boundary value and derivative of a conformal factor extending $\csc r$ give, with $w=\csc\theta/u$,
+\[
+ Q_{u^2g_0}[w]=6\ell\csc^2\theta
+   \big(\Vol(S^3/\Gamma\setminus B_\theta)-4\pi\sin\theta\cos\theta\big).
+\]
+The quantity in parentheses is negative for the trefoil data below. This rules out a nonnegative scalar extension of that exterior collar jet. A closed sign criterion instead uses a positive cap supersolution with boundary logarithmic derivative at least $\cos\theta$, which cancels the negative exterior term by the ground-state identity \cite{capcheck}. The explicit matched factor below gives pointwise positivity after smoothing.
+
+\begin{example}[Certified trefoil cap]
+For $\theta=8\pi/25,\ \ell=16/5,\ \beta=1/2$, choose $S=2,\ x=s^2/4$, $a=s(1+ux+vx^2-x^3/10)$, with $u,v$ determined by $a(2)=\ell/(2\pi\sin\theta)$ and $a'(2)=-a(2)\cos\theta$. Choose $F=-c(1-x)$ with $c$ fixed by flux $-1/2$. The $2048$-cell rational interval enclosure gives $38411/5000\le e_{\rm cap}/\pi^2\le19281/2500<8$ and $R\ge819/625$. Rescale the cap by $w^2$ with $w=\sin\theta+\sin\theta\cos\theta(x-1)+3(x-1)^2/50$. Its seam first jet matches the original spherical product gauge and the enclosure gives $(-6\Delta+R)w\ge3951/10000$. Mollifying the matching radial profiles preserves the strict scalar lower bound and energy margin. Scalar curvature is linear in the second derivatives with uniformly convergent lower-jet coefficients and the seam has shrinking volume. This certifies one smooth positive subcritical control. The exterior and smooth recognition are the fixed two-twist-spun trefoil model \cite{trefoil}.
+\end{example}
+
+\subsection{A formula and bound for arbitrary round sphere connections}
+
+Consider a disk connection metric with round $S^2$ fibers of radius depending on the base. Conformally divide by the radius squared. For the resulting disk metric let $K$ be the curvature, $b=*F_A$ the connection curvature vector in angle norm, $z=|b|^2$, and $d\mu=dA/(2\pi)$. Put $X=\int d\mu$ and $D=\int K\,d\mu=1-(2\pi)^{-1}\oint k\,d\ell$ with the disk Gauss--Bonnet sign. At a point $p$ of the unit sphere the axial Weyl entry is $(K+1-|b\times p|^2)/3\mp b\cdot p$. The transverse diagonal entries equal minus half the axial entry. In geodesic base frame and local connection gauge with $A=0$ at the point, the off-diagonals contribute
+\[
+ \tfrac18\left[\sum_i|(D_i b)\times p|^2
+                  \mp2p\cdot(D_1 b\times D_2 b)\right]
+\]
+to the squared Weyl norm. The formula follows from the mixed curvature entries $-\langle(D_i b)\times p,e_\alpha\rangle/2$ projected to the paired chiral bivectors. Sphere averages of $(p\cdot\widehat b)^2$, $1-(p\cdot\widehat b)^2$ and its square are $1/3,2/3,8/15$. The odd cross terms integrate to zero and the derivative term averages to $(2/3)|D_A b|^2$ before its projection coefficient. In each sign the full identity is
+\[
+ E_\pm/\pi^2=\int[\tfrac43(K+1-\tfrac23z)^2+4z+
+                \tfrac{16}{135}z^2+\tfrac23|D_A b|^2]\,d\mu.
+\]
+The antipodal fiber isometry also exchanges chiralities. At an umbilic boundary the normalized second fundamental form is zero because its vertical restriction vanishes. More precisely its horizontal entry is $k$, its mixed entries are half the components of $b\times p$, and its vertical block is zero. Thus the umbilic condition forces $k=0$, $b=0$ on the boundary and $D=1$ by Gauss--Bonnet \cite{connection}.
+Lift the boundary transport in a disk-extending trivialization to $SU(2)$ and let $\delta$ be the endpoint distance from identity divided by $2\pi$ in the angle norm. Differentiating the holonomy of concentric loops in radial gauge expresses its speed by an integral of conjugated curvature along the loop. Integrating gives $\int |b|\,d\mu\ge\delta$. In a coefficient-$\beta$ marked boundary frame $\delta=\min_{n\in\mathbb Z}|\beta-2n|$. The odd twist changes the lift. Thus $\int z\ge\delta^2/X$ and $\int z^2\ge\delta^4/X^3$. Taking the tangent bound to the first square with slope $\lambda$ and using arithmetic--geometric mean on the $X$ and $1/X$ terms gives
+\[
+ E_\pm/\pi^2\ge
+ \lambda D+2\delta\sqrt{(\lambda-3\lambda^2/16)(4-2\lambda/3)},
+ \qquad 0\le\lambda\le16/3.
+\]
+This applies without circle symmetry to round-fiber connection caps. The corresponding signed exterior integral adds to each estimate. For $D=147/100$ and $\beta=-3/4$ the cap alone exceeds $8\pi^2$ at $\lambda=26/5$. The lift for $+1/4$ gives a different bound despite the same ordinary rotation angle. For the two marked disk doubles of the native generalized square-knot link, the peripheral relators are $yxy(xyx)^{-1}$ and $x^4y^{-3}$ in the other relator's quotient. The five quaternion evaluations give real parts $41\sqrt2/64$, $64893/78125$, $20209\sqrt2/32768$, $2573\sqrt2/4096$, and $-13854473/20000000$. Each real part $u$ gives lift distances $\arccos(u)/\pi$ and $1-\arccos(u)/\pi$. At $D=1$, use $\lambda=133/25$ in the preceding inequality. The last row has $u^2<1/2$, so both distances exceed $1/4$ and the cap threshold excludes either signed exterior cost of at least $53\pi^2/20$. This assumes the matched umbilic round-fiber germ. The two native disk-double exteriors independently have standard smooth fillings in both framings by the relative handlebody-bundle identification and extension of the boundary rotation \cite{connection,native}.
+
+In the Fuchsian compactification by an oriented three-disk bundle over a surface with boundary, the sphere and disk fibers give the boundary a free group of rank $b_1$ of the surface. Drilling a circle preserves the group. One cap kills one normal generator, so the resulting abelianization can vanish only in rank at most one. Nonabelian holonomy of the entire exterior is therefore excluded in this one-surgery homotopy-sphere construction. A representation trivial on a normally generating meridian is trivial. In the round join at a great collapsing $S^2$, the actual normalized cap has $a=\sinh s$, $K=-1$, $F=0$ and zero energy. Here $D<0$ and the curvatures of the cut are $\cot r,-\tan r,-\tan r$ in the original round metric. This nonumbilic control falls outside the recognition hypotheses \cite{connection}.
+
+\section{Quaternionic faces and the projective-plane tube}
+
+The normal disk bundle $W$ of a standard projective plane has boundary the left quotient $Q_8\backslash SU(2)$ with three normal-circle markings. For the marked $k$ axis the projection is $[g]\mapsto[g^{-1}kg]\in\RP^2$, and the circle in the principal orbit has period $\pi/2$, giving normal Euler magnitude two. A smooth gluing of two such standard bundles with equal transported peripheral kernels has fundamental group $C_2$ and is the identity double. Distinct kernels give the standard $S^4$. Indeed the boundary mapping classes act by signed permutations of the axes. The stabilizer of the collapsing kernel is realized by disk-bundle automorphisms. The remaining double coset is represented by the short-axis switch in the round matrix sphere: the conjugation action of $SO(3)$ on the unit sphere of trace-free symmetric $3$ by $3$ matrices has two singular plane orbits and a quaternionic principal link. Its two standard disk chambers meet by exactly this switch \cite{pair}. The conclusion assumes both pieces are the standard bundles.
+
+On a smooth locally conformally flat intrinsic quaternionic link, the developing map of the compact simply connected cover onto round $S^3$ is a conformal diffeomorphism. A finite M\"obius deck group is conjugate into $O(4)$ by its fixed point in the hyperbolic ball. Its central involution is $-I$ by freeness, and the two quaternion generators give anticommuting orthogonal complex structures $I,J$. The frame $v,Iv,Jv,IJv$ identifies the action with the standard one, up to orientation. The round APS defect is $|\eta|=3/4$. A conformally flat one-sided collar of an umbilic face forces this intrinsic type by flat charts and Codazzi. The strict homotopy-sphere chirality ledger requires $|\eta|<2/3$, so every collar of the whole face on each side has positive Weyl energy. The same obstruction applies to a regular Einstein collar with one Weyl block vanishing on the face. Contracted Codazzi gives constant principal curvature there, full Codazzi kills $W_{\nu abc}$, and the chiral blocks then agree in Hodge-paired normal and tangential bases. They both vanish and Gauss gives constant sectional curvature on the face \cite{quat,aps2}.
+
+For a biaxial cap with the varying axis the collapsing one, conformally normalize the equal horizontal lengths to one. The radial form is $ds^2+\sigma_1^2+\sigma_2^2+c(s)^2\sigma_3^2$, with $c(0)=0$, $c'(0)=4$, $c(S)=t$, $c'(S)=0$. The radial--axial and horizontal sectional terms are $-c''/c$ and $4-3c^2$. Codazzi contributes an axial cross term of magnitude $2|c'|$. The effective axial Weyl eigenvalue is $(4-4c^2-c''/c\pm6c')/3$ and the other two are minus half that entry. Put $v=\int_0^s c\,ds$, $z=c^2-1$. Since the orbit volume is $\pi^2 c/4$, the unordered signed energies become
+\[
+ \frac{1}{96}\int_0^{v(S)}(\ddot z\pm6\dot z+8z)^2\,dv
+ \quad\text{in units of }\pi^2 .
+\]
+The initial jet is $(-1,8)$ and the outer jet $(t^2-1,0)$. Multiply the minus-sign expression by $e^{-4v}$ and integrate the derivative of $e^{-4v}(\dot z-2z)$. Cauchy--Schwarz gives, with $V=v(S)$,
+\[
+ \max(E_+,E_-)/\pi^2
+ \ge \frac{(10+2(t^2-1)e^{-4V})^2}{12(1-e^{-8V})}>\frac{25}{3}
+ \quad\text{for }t\ge1 .
+\]
+For $0<t<1$ this Berger marking already fails the strict eta bound. Neither statement assumes positive scalar curvature of the cap. A Berger face on a different collapsing axis, or a path breaking the initial biaxiality, needs a different estimate \cite{quat}.
+
+\subsection{Short-axis comparison and the signed budget}
+
+Choose outward quaternion orientation and the face $(1,1,\sqrt3)$ with collapsing axis $i$. The actual oriented-base cover uses $\langle i\rangle\subset Q_8$, since the other coset reverses $g^{-1}ig$. The round lens eta is $-1/2$ upstairs and $-3/4$ downstairs. The change from the round to the Berger data doubles by the local variation, giving $\eta=1/6$ upstairs and $-5/12$ downstairs. The umbilic APS identity therefore gives $E_+-E_-=-5\pi^2$ below and $-10\pi^2$ above, with cover signature $-1$ and Euler number $-4$ \cite[Theorem (4.14)]{aps1}. The strict mean cap target $e_W<4\pi^2$ is equivalent to $E_+<3\pi^2/2$.
+
+Three strictly positive profiles test different approaches to the same face. A connection cap with initial $c=4s$ and a slow cylinder bending the other axis after a round collar spends at least $(457/48)\pi^2$ in the minus sign. The direct triaxial polynomial profile gives the verified mean range $[7.5423,7.5575]\pi^2$ and minus range $[10.0406,10.0592]\pi^2$. A separate cubic Hermite splice from the actual round matrix chamber has an interior transition segment with $E_-\ge(2503/200)\pi^2$. These positive-cap constructions give fixed competitors and each misses the strict closed wall even before accounting for the exterior \cite{short}.
+
+A positive Robin sign lifts, by the lifted positive Neumann eigenfunction after a conformal choice making the face totally geodesic. The lifted reflected double is the even $S^2$-bundle over $S^2$ and the positive-Yamabe chiral inequality gives $4e_W\ge(32/3)\pi^2$. Thus $E_+(W)\ge\pi^2/6$. The universal Yamabe estimate on this double gives a weaker bound. Gluing a positive cap of opposite Euler number does not improve this by the same two inequalities, since the comparison cap's plus energy is at least $31\pi^2/3$ upstairs. The switched downstairs pairing also does not identify the extending cover subgroups. The retained evidence encloses the mean infimum at $8/3\le\inf e_W/\pi^2\le 6.46666$; the upper bound is from a distinct triaxial profile. This interval leaves the threshold undecided \cite{short}.
+
+For the Fubini--Study conic shape family write $z=\sin2y$ for conic distance parameter $y$, with $0\le z\le1/2$. The three lengths are $(2z,\sqrt{2(1-z)},\sqrt{2(1+z)})$. A smooth bolt requires $v=y_r=1$ initially in radial arclength $r$. It is strictly short along the marked collapsing direction at the prescribed face, where $v=0$ is required for umbilicity. Set $u=v^2$. The Cartan equations on any advancing segment give the plus axial entry $V_1$ and transverse difference $J_1$
+\[
+ V_1=\tfrac23(v-1)(v-2)-\frac{2-z^2}{3z}u_z,\qquad
+ J_1=2(1-u)/z+u_z,\qquad
+ E_+/\pi^2\ \ge\int\frac{z(3V_1^2+J_1^2)}{4v}\,dz .
+\]
+Between the last speed one before the first stop and that stop at $z=b\le1/2$, the term independent of $u_z$ is nonnegative. Multiply the first identity by $3zv^{-1/2}/(2-z^2)$. The derivative term integrates to $-\int_1^0u^{-1/4}du=4/3$. Weighted Cauchy--Schwarz against the energy uses dual squared weight $12z/(2-z^2)^2$. It yields
+\[
+ E_+/\pi^2\ge\frac{16(2-b^2)}{27b^2}\ge112/27,\quad
+ E_-/\pi^2\ge247/27 .
+\]
+This includes arbitrary radial speeds in the prescribed shape range, with no scalar sign assumption. The speed $u=1-4z^2$ gives a smooth positive reflected control, with $R=56-152z^2$ and signed energies $(167/30,317/30)\pi^2$. The invariant complex-structure route on this disk has a bolt isotropy obstruction; on the oriented cover an invariant compatible complex structure cannot reach the exact umbilic short-axis face. Positive reflection also obstructs global conformally K\"ahler structures within the invariant conformal classes tested. The actual Atiyah--Hitchin quotient has the prescribed bolt topology and no conformally matching orbit. These are separate restrictions on special models \cite{special}.
+
+\subsection{A positive orbifold comparison and nested cuts}
+
+With physical outward coordinate $\rho$ and $x=\rho^2$, the half-flat collar compactifies by
+\[
+ \bar g=d\rho^2/F+\rho^2(\sigma_1^2+\sigma_2^2+F\sigma_3^2),
+ \qquad F=1+4x-2x^2 .
+\]
+Smoothness on the uniformizing ball follows from the tensor expression $g_{\rm Eucl}-(4-2\rho^2)\alpha^2/F+(4-2\rho^2)\beta^2$ for $\alpha=\langle X,dX\rangle$ and $\beta=\langle kX,dX\rangle$. It descends to $B^4/Q_8$. The conformal factor $f=(5/(1+4x))^{5/8}$ makes the outer face totally geodesic. Direct radial calculation gives
+\[
+ R_{f^2\bar g}=24f^{-2}\frac{1+(23/4)x+3x^2+(33/2)x^3}{(1+4x)^2}>0 .
+\]
+Reversing from cylinder to physical closing orientation puts all its energy $4\pi^2$ in the plus block. Using it as the oriented comparison complement instead puts all its energy in the minus block, and the orbifold inequalities tested give no improvement to the reflection bound \cite{orbifold}. An exact retained annulus through physical radius $\rho$ costs
+\[
+ E_+([\rho,1])=4\pi^2(1-\rho^2)^3(1+3\rho^2),\qquad E_-=0 .
+\]
+This is the integral of $96\pi^2\rho^3(1-\rho^2)^2\,d\rho$ and already exceeds the wall at $\rho=2/3$, with value $(3500/2187)\pi^2$. The strict bound persists for sufficiently small marked $C^2$ perturbations up to conformal change on the same annulus.
+
+The nonumbilic nested-cut ledger applies more generally. For a quaternionic separating cut of signature-zero inner piece, use the corrected defect $\xi=\eta+\mathcal T/(12\pi^2)$ from the outward first jet. Nonnegativity of the two signs on the inner and outer pieces gives a total plus-energy lower bound $12\pi^2(-5/12-\xi)_+$ when the outer terminal defect is $-5/12$. Thus $\xi\le-13/24$ is impossible under the strict cap wall. On the exact shorter collar let the cutting variable be $x=\rho^2$ and $b=\sqrt{1+4x-2x^2}$, with $b_s=4x(1-x)$ in outward arclength. The intrinsic defect is $-3/4+(b^2-1)^2/12$. The extrinsic term contributes $b_s^2/24$, since the sole nonzero principal curvature is $b_s/b$ and $de^k=2b\,e^i\wedge e^j$ tangentially. At $x=2/3$ one has $b=5/3,\ b_s=8/9,\ \xi=-49/108$. This collar costs $4\pi^2/9$, so the plus energy left for the matching core is strictly less than $19\pi^2/18$. For a deeper separating cut with defect $\xi_A$ and this interface defect $\xi_B$, the sum of forced plus contributions in units of $\pi^2$ is $12(\xi_A)_++12(\xi_B-\xi_A)_+$. This yields the necessary open interval $-13/24<\xi_A<19/216$.
+
+For invariant short-axis cores a stronger two-piece moment bound is available. Write $P=2\cosh(2u),\,d=2\sinh(2u)$ for the horizontal anisotropy variable $u$ and $\mathcal D=-y'-4y+2P$ for axial square $y$ in the normalized volume coordinate $v$. For $q=e^{-2(b-a)}$ on $[a,b]$ the weighted axial equation gives
+\[
+ M_{a,b}=\mathcal D(b)-q\mathcal D(a)+8q(P(b)-P(a))_+,\quad
+ E_+([a,b])/\pi^2\ge\frac{(M_{a,b})_+^2}{24(1-q^2)} .
+\]
+Indeed the exact integrated moment contains the square $4\int_a^b e^{2(v-b)}y(u'+d/y)^2dv$, which dominates the stated variation term, and the axial Hilbert--Schmidt weight gives the denominator by Cauchy--Schwarz. Taking the maximum with each signed-defect bound strengthens the two-piece restriction. At $x=201/400$ the collar and the whole-core axial moment already exceed $3/2$ in these units. At $x=3/5$ the allowance is $979/1250$ and the moment requires normalized core length $V>0.6757224\ldots$. These tests still leave a core with the exact $x=2/3$ data and positive joined Robin sign open \cite{nested}.
+
+\section{Remaining recognition and metric questions}
+
+At positive energy the relative pinching conclusion gives the marked peripheral group and the unmarked double. General smooth recognition from the absolute exterior budget remains open. The order-seventeen prism has a positive reflective double and known even smooth type, while its odd ambient type and an exterior metric meeting the absolute Weyl budget remain unresolved. On the short-axis projective-plane disk the signed defect and the nested moment give local tests; a smooth core meeting both the strict plus-energy allowance and the joined positive Robin condition remains to be produced or excluded.
+
+\begin{thebibliography}{99}
+\bibitem{parent} E. B. Baker III, \emph{Cuts of subcritical conformal classes}, repository working manuscript, \nolinkurl{../../manuscript/cuts_of_subcritical_conformal_classes.tex}.
+\bibitem{gover} A. R. Gover and P. Nurowski, Obstructions to conformally Einstein metrics in $n$ dimensions, J. Geom. Phys. 56 (2006), 450--484, equations (3.1)--(3.7), \href{https://arxiv.org/abs/math/0405304}{arXiv:math/0405304}.
+\bibitem{bour} V. Bour and G. Carron, Optimal integral pinching results, Ann. Sci. \'Ec. Norm. Sup\'er. (4) 48 (2015), 41--70, \href{https://doi.org/10.24033/asens.2238}{doi:10.24033/asens.2238}.
+\bibitem{ding} F. Ding and H. Geiges, The diffeotopy group of $S^1\times S^2$ via contact topology, Compos. Math. 146 (2010), 1096--1112, \href{https://arxiv.org/abs/0903.1488}{arXiv:0903.1488}.
+\bibitem{chenzhu} B.-L. Chen and X.-P. Zhu, A conformally invariant classification theorem in four dimensions, Comm. Anal. Geom. 22 (2014), 811--831, \href{https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1805784609151475713-1805784609151475713-dfd4e7a2ab88de50d337d60e7620a3c8.pdf}{published paper}.
+\bibitem{ctz} B.-L. Chen, S.-H. Tang and X.-P. Zhu, Complete classification of compact four-manifolds with positive isotropic curvature, J. Differential Geom. 91 (2012), 41--80, \href{https://archive.ymsc.tsinghua.edu.cn/pacm_download/21/926-JDG-91-1-a2-che.pdf}{published paper}.
+\bibitem{sy} R. Schoen and S.-T. Yau, On the structure of manifolds with positive scalar curvature, Manuscripta Math. 28 (1979), 159--183, \href{https://archive.ymsc.tsinghua.edu.cn/pacm_download/59/11170-Shing-Tung_Yau_358.pdf}{published paper}.
+\bibitem{kotschick} D. Kotschick, Geometric formality and non-negative scalar curvature, Pure Appl. Math. Q. 13 (2017), 437--451, \href{https://intlpress.com/site/pub/files/_fulltext/journals/pamq/2017/0013/0003/PAMQ-2017-0013-0003-a003.pdf}{published paper}.
+\bibitem{bk} R. H. Bamler and B. Kleiner, Ricci flow and contractibility of spaces of metrics, \href{https://arxiv.org/abs/1909.08710}{arXiv:1909.08710}.
+\bibitem{cl} A. Carlotto and C. Li, Constrained deformations of positive scalar curvature metrics, II, Comm. Pure Appl. Math. 77 (2024), 795--862, \href{https://doi.org/10.1002/cpa.22153}{doi:10.1002/cpa.22153}.
+\bibitem{dl} J. Dinkelbach and B. Leeb, Equivariant Ricci flow with surgery and applications to finite group actions on geometric 3-manifolds, Geom. Topol. 13 (2009), 1129--1173, \href{https://msp.org/gt/2009/13-2/gt-v13-n2-p15-p.pdf}{published paper}.
+\bibitem{gs} F. Galaz-Garc\'ia and C. Searle, Nonnegatively curved 5-manifolds with almost maximal symmetry rank, Geom. Topol. 18 (2014), 1397--1435, \href{https://msp.org/gt/2014/18-3/gt-v18-n3-p05-s.pdf#page=8}{Theorem 3.2}.
+\bibitem{teragaito} M. Teragaito, Fibered 2-knots and lens spaces, Osaka J. Math. 26 (1989), 57--63, \href{https://doi.org/10.18910/5691}{paper} and \href{https://doi.org/10.18910/12904}{addendum}.
+\bibitem{aps1} M. F. Atiyah, V. K. Patodi and I. M. Singer, Spectral asymmetry and Riemannian geometry I, Math. Proc. Cambridge Philos. Soc. 77 (1975), 43--69, \href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/aps001.pdf}{published paper}.
+\bibitem{aps2} M. F. Atiyah, V. K. Patodi and I. M. Singer, Spectral asymmetry and Riemannian geometry II, Math. Proc. Cambridge Philos. Soc. 78 (1975), 405--432, \href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/aps002.pdf}{published paper}.
+\bibitem{sung} C. Sung, The Weyl functional on 4-manifolds of positive Yamabe invariant, \href{https://arxiv.org/abs/2108.03808}{arXiv:2108.03808}, Theorem 1.4 and \S3.3.
+
+\bibitem{pinch} Repository derivation \nolinkurl{notes/RELATIVE_PINCHING.md}; checked equality endpoint and doubled surgery in \nolinkurl{reviews/E12_RELATIVE_PINCHING.md} and \nolinkurl{reviews/E09_EXTERIOR_REPLAY.md}.
+\bibitem{collapse} Repository derivation \nolinkurl{notes/E05_TWISTED_EXTERIORS.md}, including source passages for the periodic punctured actions.
+\bibitem{fibre} Repository derivation \nolinkurl{notes/E22_FIBER_OBSTRUCTION.md}; reflective converse in \nolinkurl{reviews/E23_FINAL_REPLAY.md}.
+\bibitem{homogeneous} Repository derivation \nolinkurl{notes/E24_HOMOGENEOUS_FIBERS.md}; checked isotropy and both cap weights in \nolinkurl{reviews/E25_HOMOGENEOUS_REPLAY.md}.
+\bibitem{length} Repository derivation \nolinkurl{notes/E26_LENGTH_TEST.md}; normalization and reflected sign in \nolinkurl{reviews/E27_LENGTH_REPLAY.md}.
+\bibitem{prismmetric} Repository derivations \nolinkurl{notes/MARKED_PRISM_17.md}, \nolinkurl{notes/E30_GRADIENT_PUNCTURE.md}, \nolinkurl{notes/E36_OPTICAL_BEND.md}, and checks in \nolinkurl{reviews/E29_MOVING_PUNCTURE.md}, \nolinkurl{reviews/E31_ELECTRIC_CAPACITY.md}, \nolinkurl{reviews/E32_GRADIENT_REPLAY.md}, \nolinkurl{reviews/E33_VOLUME_PRESERVING.md}.
+\bibitem{optical} Repository derivations \nolinkurl{notes/E36_OPTICAL_BEND.md} and \nolinkurl{notes/E37_BERGER_PRISM.md}, checked in \nolinkurl{reviews/E44_OPTICAL_BERGER.md}.
+\bibitem{density} Repository derivations \nolinkurl{notes/E34_GLOBAL_TRANSPORT.md} and \nolinkurl{notes/GLOBAL_DENSITY_PRISM.md}, checked in \nolinkurl{reviews/E47_DENSITY_REPLAY.md}.
+\bibitem{torus} Repository derivation \nolinkurl{notes/GLOBAL_TORUS_PRISM.md}, with \nolinkurl{reviews/E40_TORUS_REPLAY.md}, \nolinkurl{reviews/E45_TORUS_END.md} and \nolinkurl{reviews/E53_FINITE_TORUS.md}. For the incompressible surface obstruction see Gromov--Lawson, Publ. Math. IH\'ES 58 (1983), Theorem 8.4, \href{https://www.numdam.org/item/PMIHES_1983__58__83_0.pdf}{published paper}.
+\bibitem{prismtop} Repository derivation \nolinkurl{notes/ORDER_SEVENTEEN_FRAMINGS.md}; the marked two-stage surgery is reconstructed and independently read in \nolinkurl{reviews/E76_RECOGNITION_TRANSFER.md} and \nolinkurl{reviews/E79_EVEN_TRANSFER_REPLAY.md}.
+\bibitem{tangle} Repository derivations \nolinkurl{notes/MARKED_LENS_CORE.md}, \nolinkurl{notes/E70_EQUIVARIANT_SURGERY.md}, and \nolinkurl{notes/E72_ROTATION_PRESENTATION.md}. Exact peripheral words and exceptional projective quotient in \nolinkurl{reviews/E75_RATIONAL_TANGLE_GROUP.md}.
+\bibitem{covers} Repository derivation \nolinkurl{notes/E39_PRISM_FILLINGS.md}; blown-up puncture and framing hypotheses checked in \nolinkurl{reviews/E43_GLOBAL_TOPOLOGY.md}.
+\bibitem{link} Repository derivation \nolinkurl{notes/E48_LINK_SURGERY.md} and integer certificate \nolinkurl{numerics/e48_link_surgery.py}; covering and checks in \nolinkurl{reviews/E51_SURGERY_REPLAY.md}.
+\bibitem{alexander} Repository derivation \nolinkurl{notes/E68_CROSSING_ALEXANDER.md}; based induction, gluing and all-slope proof in \nolinkurl{reviews/E69_COVER_TORSION.md} and \nolinkurl{reviews/E74_ALL_SLOPES.md}. The gluing uses Turaev, \href{https://www.mathnet.ru/eng/rm1971}{Introduction to combinatorial torsions}, ray character normalization as stated in the repository derivation; the determinant convention follows Mayberry--Murasugi, \href{https://doi.org/10.1090/S0002-9947-1982-0648083-1}{\S11}.
+\bibitem{cable} Repository derivation \nolinkurl{notes/E77_ORTHOGONAL_CABLE.md} and scope audit \nolinkurl{reviews/E78_CABLE_REPLAY.md}.
+\bibitem{rotation} Repository derivation \nolinkurl{notes/E80_FIBRE_ROTATION.md} and \nolinkurl{reviews/E81_FIBRE_ROTATION_REPLAY.md}; the generalized Smale theorem used here is \cite[Theorem 1.3]{bk}.
+\bibitem{meridian} Repository derivation \nolinkurl{notes/E82_MERIDIAN_RELATORS.md}, including the marked comparison with Hillman, \emph{Optimal presentations for solvable 2-knot groups}, pp. 131--132.
+\bibitem{oddlens} Repository derivation \nolinkurl{notes/ODD_LENS_SUM_REDUCTION.md}, with \nolinkurl{notes/E84_ODD_INTERMEDIATE.md}, \nolinkurl{notes/E86_ODD_LENS_FACTORS.md}, and independent checks \nolinkurl{reviews/E85_ODD_INTERMEDIATE_REPLAY.md}, \nolinkurl{reviews/E87_ODD_LENS_TORSION.md}, \nolinkurl{reviews/E88_TERAGAITO_HYPOTHESES.md} and \nolinkurl{reviews/E89_CABLE_SOURCE_REPLAY.md}.
+\bibitem{variation} Repository derivation \nolinkurl{notes/E02_VARIATION.md}.
+\bibitem{area} Repository derivation \nolinkurl{notes/E06_AREA_MINIMUM.md}, checked in \nolinkurl{reviews/E08_CAP_REPLAY.md}.
+\bibitem{capcheck} Repository derivation and matched scalar check \nolinkurl{reviews/E04_PARENT_AND_BOUND.md}.
+\bibitem{trefoil} Repository derivation \nolinkurl{notes/E01_CAP.md}; exact enclosures in \nolinkurl{numerics/trefoil_certificate.py}, and source receipts in \nolinkurl{references/E04_SOURCES.md}.
+\bibitem{connection} Repository derivations \nolinkurl{notes/FRAMED_CONNECTION_BUDGET.md} and \nolinkurl{notes/SWEEPOUT_RETURN.md}; full connection check in \nolinkurl{reviews/E16_FULL_CONNECTION.md}.
+\bibitem{native} Repository derivation \nolinkurl{notes/E11_NATIVE_MERIDIANS.md}; framing and primary source audit in \nolinkurl{reviews/E13_NATIVE_READBACK.md}.
+\bibitem{pair} Repository derivation \nolinkurl{notes/E18_QUATERNIONIC_PAIR.md}, including the Price gluing classification comparison and smooth isometry-representative theorem.
+\bibitem{quat} Repository derivations \nolinkurl{notes/PROJECTIVE_CAP.md} and \nolinkurl{notes/PROJECTIVE_COLLAR.md}, checked in \nolinkurl{reviews/E07_PROJECTIVE.md}.
+\bibitem{short} Repository derivations \nolinkurl{notes/E14_SHORT_AXIS.md}, \nolinkurl{notes/E19_TRIAXIAL_CERTIFICATE.md}, \nolinkurl{notes/E21_FINITE_CHAMBER.md}, \nolinkurl{notes/E35_COVER_CAP.md}, and the triaxial comparison in \nolinkurl{../../02_seams_and_marked_cuts/notes/MARKED_FILLING_RESULT_20261127.md}. The chiral reflection estimate is \cite[Theorem 1.4(v)]{sung}.
+\bibitem{special} Repository derivations \nolinkurl{notes/E38_COMPLEX_CAP.md}, \nolinkurl{notes/E41_CONIC_SPEED.md}, and \nolinkurl{notes/E52_MONOPOLE_ORBIT.md}, with exact source passages in \nolinkurl{references/SECOND_READING_20261127.md}.
+\bibitem{orbifold} Repository derivation \nolinkurl{notes/E49_ORBIFOLD_CAP.md}, independently checked in \nolinkurl{reviews/E50_ORBIFOLD_CAP.md}, applies \cite[Theorem 1.4 and \S3.3]{sung}.
+\bibitem{nested} Repository calculations \nolinkurl{reviews/E55_RESOLUTION_REPLAY.md} and \nolinkurl{reviews/E83_SHORT_COLLAR_CUT.md}, using the corrected signature formula of \cite{parent,aps1}.
+\end{thebibliography}
+
+\end{document}

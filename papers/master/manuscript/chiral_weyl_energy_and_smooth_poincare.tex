@@ -13,7 +13,7 @@
 \DeclareMathOperator{\Rm}{Rm}
 \title{Chiral Weyl energy and the smooth\\four-dimensional Poincar\'e conjecture}
 \author{Edward B. Baker III}
-\date{Working manuscript, 27 November 2026}
+\date{Working manuscript, 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -35,9 +35,9 @@ reflection-invariant hypersurface shows that a circle surgery in a
 Fuchsian conformally flat exterior, with its tube over a hemisphere,
 costs at least \(16\pi^2/3\) in each sign unless a conformal class on
 \(S^2\times S^2\) contradicts a conjecture of Kobayashi.
-For the prescribed long-cuff Miller--Schupp metric of switching width
-\(1/16\), each closed chiral energy exceeds \(338\pi^2/25\), independently
-of the Yamabe sign. At an attained positive subcritical minimum, an
+For the prescribed long-cuff Miller--Schupp metrics with switching
+widths \(1/16\) and \(1/15\), each closed chiral energy exceeds
+\(8\pi^2\), independently of the Yamabe sign. At an attained positive subcritical minimum, an
 umbilic three-sphere with vanishing intrinsic Cotton tensor on one
 open patch suffices for recognition. A local rotational axis supplies
 such a cut. We also give recognition tests for marked handle diagrams.
@@ -224,7 +224,7 @@ the prescribed metric and cutoff jets.
 For the marked minus Miller--Schupp metric with cuff length
 \(L=2\operatorname{arcosh}5\) and both convex switches of width
 \(1/16\), the complete cost of each band in each chirality satisfies
-\(c>169\pi^2/25\). Thus \(e=2c>338\pi^2/25>8\pi^2\).
+\(c>17689\pi^2/2500\). Thus \(e=2c>17689\pi^2/1250>8\pi^2\).
 \end{proposition}
 \begin{proof}
 Put \(r=1+s\), \(x=16s-1\). Keep \(3/20\le x\le1/5\) and the first
@@ -254,11 +254,13 @@ at most \((1+.025(.85)^2)^3\) in this comparison. Primes now denote
 \(s\)-derivatives. Estimating the remaining curvature terms in normal
 coordinates for \(A\) and the target gives, on the entire subset,
 \[
- |D|\ge .12t''-9-11t'-.53(t')^2>130 .
+ |D|\ge .12t''-9-11t'-.53(t')^2>133 .
 \]
-The component estimates and a rational enclosure on fifty intervals
-of length \(1/1000\) in \(x\) are given in
-\cite{Baker2026LongCuffWidth}.
+The component estimates and the independent rational enclosure
+on forty intervals of length \(1/800\) in \(x\) are given in
+\cite{Baker2026LongCuffWidth}. The companion paper on the marked
+Miller--Schupp boundary gives the arithmetic and the simultaneous
+width-\(1/15\) estimate.
 
 The Schouten terms cancel in \(D\). Complementary Weyl sectional
 curvatures agree, so Cauchy--Schwarz on four diagonal chiral entries
@@ -268,7 +270,25 @@ The \(\bar g\)-volume is at least the \(A\)-volume, which exceeds
 conformally invariant. The two integrals on the \emph{complete} band
 are equal by its separate signature-zero closing. Thus each is at
 least half the combined integral on the subset, giving
-\(c>130^2\pi^2(1.28)/3200=169\pi^2/25\).
+\(c>133^2\pi^2(1.28)/3200=17689\pi^2/2500\).
+\end{proof}
+
+\begin{corollary}[A right-anchored wider switch]
+On the same long-cuff marking take the switch
+\(H(1+15(s-1/8))\) on both bands, with the same transverse scale
+and fixed end germs. Then both closed chiral costs exceed
+\((34656/3125)\pi^2>8\pi^2\).
+\end{corollary}
+\begin{proof}
+Keep the same normalized argument interval and letter portions.
+Its physical radial width is now \(1/300\) and its radii lie
+in \([641/600,643/600]\). The harmonic marking and adapted-frame
+contrast estimates on these radii give the same lower inequality
+for \(|D|\). Use factors \(15\) and \(225\) for the first and
+second derivatives in \(s\). The forty rational cells give the
+floor \(|D|>114\). The reference volume exceeds
+\(8\pi^2(32/25)/3000\) on each strip. Complete band balance,
+conformal invariance and the exchange give the closed estimate.
 \end{proof}
 
 \paragraph{A certified enclosure of the marked metric.}
@@ -374,6 +394,7 @@ and therefore a diffeomorphism \cite{Kuiper1949}.
 \end{proof}
 
 \input{recognition_gap}
+\input{first_band}
 \input{marked_cut}
 \input{attainment_on_the_original_sphere}
 \input{exact_closed_types}
@@ -410,6 +431,51 @@ Its derivation uses constant scalar curvature and Bach-flatness
 \cite[The reduced Ricci-flow test]{Baker2026FixedDescent}.
 The signed Cotton contraction is one obstruction to obtaining a
 contradiction from this test alone.
+
+\begin{proposition}[Quartic test at a least-Ricci-energy minimum]
+Suppose a volume-one positive Yamabe minimizing metric \(g\)
+has least \(D=\int|Z|^2\) among the volume-one Yamabe metrics
+of all attained positive classes on the original type. Let
+\(F=e\), \(\mathcal H=D^2F_g\), and \(\mathcal E\) be the set
+of all smooth metrics in those attained positive classes.
+If \(D>0\) and \(\mathcal H(Z,Z)=0\), the line \(g+tZ\), \(t>0\),
+has distance of order \(t\) from \(\mathcal E\) in the local
+\(L^2(g)\) metric and incurs strictly positive energy excess
+of order at most \(t^4\). In particular \(+Z\) cannot be the
+one-sided tangent of an exact minimizing family.
+For each smooth symmetric covariant tensor \(k\), put
+\(A=D^4F_g[Z,Z,Z,Z]\), \(B_k=D^3F_g[Z,Z,k]\). Then
+\[
+ A\ge0,\qquad 3B_k^2\le A\mathcal H(k,k).
+\]
+\end{proposition}
+\begin{proof}
+On the exact unit-volume Yamabe metrics, \eqref{eq:budgets} orders
+\(D\) by the positive Yamabe constant. Thus the normalized
+scalar action \(\mathcal S(q)=\operatorname{Vol}(q)^{-1/2}
+\int R_q\,dV_q\) is at least \(s=Y([g])\) on \(\mathcal E\), by
+the constant Yamabe test. Its first variation at \(g\) is
+\(-\int\langle Z,h\rangle\), so
+\(\mathcal S(g+tZ)=s-tD+O(t^2)\). On a fixed small convex
+\(C^2\) ball the first variation gives a uniform Lipschitz
+bound \(L\) in \(L^2(g)\) by bounded pointwise Ricci tensor,
+metric and volume. Hence the distance to exact metrics in
+that ball is bounded below by \(tD/(2L)\) and above by
+\(t\|Z\|_2\). This also excludes a local lower bound on the excess
+by any fixed positive constant times that distance to a power
+less than four along the line.
+
+The energy is minimal at zero for both signs of \(t\), so
+the null Hessian forces the cubic derivative on \(Z\) to
+vanish. Positivity of the class is open, and the scalar
+action shows that the energy is strictly above the infimum
+for small \(t>0\). Nonnegativity of the Hessian gives
+\(\mathcal H(Z,k)=0\). The energy increment on
+\(g+tZ+\tfrac12t^2 k\) has leading expression
+\(t^4(A+6B_k+3\mathcal H(k,k))/24+O(t^5)\).
+The quadratic in each real multiple of \(k\) must be
+nonnegative, giving the claimed inequalities.
+\end{proof}
 
 For a positive Einstein representative, \(Z=0\) and
 \(e=2T-Y^2/48\). There is a different test on transverse-traceless
@@ -476,9 +542,31 @@ and the cap form therefore have positive sum for nonzero trace.
 Each side bulk is positive since \(R>0\), and a nonzero cap function
 with zero trace has positive transformed Dirichlet integral.
 Compactness gives a positive closed first eigenvalue.
-The elementary alternative
-\(\|(H_U)_-\|_3\le3(2\pi^2)^{1/3}\) in one positive representative
-uses the sharp ball trace constant \cite[Theorem 1.1]{NgoNguyenPhan2020Trace}.
+For an elementary sufficient condition in any positive-scalar
+representative, the sharp Euclidean trace inequality
+\cite[Theorem 1.1]{NgoNguyenPhan2020Trace} gives
+\[
+ 6\langle f,P_1^h f\rangle_h
+   \ge 6(2\pi^2)^{1/3}\|f\|_{L^3(h)}^2 .
+\]
+It is applied to the harmonic extension of \(wf\) with
+the ball boundary term, and the cubic trace norm is
+preserved by the same conformal substitution.
+H\"older therefore pays the negative side Robin term if
+\(\|(H_U)_-\|_{L^3(h)}\le3(2\pi^2)^{1/3}\).
+At equality a nonzero side restriction still has positive
+bulk because \(R>0\), and a cap-only nonzero test has zero
+trace and strictly positive Dirichlet energy.
+Compact ground-state attainment makes the first eigenvalue
+strictly positive, including at this threshold. For the
+unit round latitude at distance \(0<a<\pi\) from a pole
+we have \(h=\sin^2a\,g_{S^3}\), \(H=\pm3\cot a\), and the
+larger negative-part norm is
+\(3(2\pi^2)^{1/3}|\cos a|\). At the equator the two round
+hemisphere charts, of Euclidean conformal factor
+\(4/(1+|z|^2)^2\), already give exact caps with empty
+smoothing strips, zero chiral costs and the joined form
+\(\int(6|df|^2+12f^2)dV\).
 
 The matched metric is \(C^{1,1}\) and the cap is Weyl-flat.
 Smoothing in a collar in \(C^1\cap W^{2,p}\), \(p>2\), preserves the
@@ -526,13 +614,35 @@ map of the compact simply connected cut is a covering of the round
 \(S^3\), hence a conformal diffeomorphism.
 Proposition~\ref{prop:trace-cap} now applies.
 \end{proof}
+There is also a local selection test for the cut. Put
+\(\Phi_j=\operatorname{tr}((W^+)^j)-\operatorname{tr}((W^-)^j)\)
+for \(j=2,3\). In an ambient representative let a compact
+connected component of the regular \(\Phi_2=0\) locus be
+diffeomorphic to \(S^3\). Its second fundamental form for
+normal \(\nabla\Phi_2/|\nabla\Phi_2|\) is the tangential Hessian
+divided by \(|\nabla\Phi_2|\). Suppose its trace-free part
+vanishes on one nonempty open patch. There, with
+\(J_{bc}=W_{\nu b\nu c}\), tangential Gauss gives the
+intrinsic Schouten tensor
+\(P^h_{bc}=P^g_{bc}-J_{bc}+\tfrac12\beta^2 h_{bc}\).
+Using \(d_\Sigma\beta=-P^g(\nu,\cdot)\) and \(W_{\nu abc}=0\),
+its Cotton tensor in tangential slots is
+\[
+ C^h_{abc}= C^g_{abc}-(\nabla^g_aW)_{\nu b\nu c}
+                       +(\nabla^g_bW)_{\nu a\nu c}.
+\]
+If this also vanishes on the patch, the regular zero
+hypersurface is analytic in each locally analytic ambient
+conformal representative. The trace-free second form and
+Cotton tensor then vanish throughout the connected component
+by analytic continuation and conformal invariance. The
+preceding corollary recognizes the whole attained class.
+
 Existence of the globally umbilic embedded sphere is a separate
 hypothesis on the attained metric. In fact a \(C^3\)-open,
 \(C^\infty\)-dense set of smooth metrics on a closed oriented
 four-manifold admits no immersed totally umbilic hypersurface patch.
-To see this, put \(\Phi_j=\operatorname{tr}((W^+)^j)
--\operatorname{tr}((W^-)^j)\) for \(j=2,3\).
-Along an umbilic patch, Codazzi and its trace cancel the mixed
+To see this, note that along an umbilic patch, Codazzi and its trace cancel the mixed
 Schouten terms in curvature. Thus \(W_{\nu abc}=0\) in an adapted
 frame. The two chiral Weyl blocks agree in the paired bases from
 \(\nu^\flat\wedge e^a\) and their Hodge images, so both \(\Phi_j\)
@@ -586,6 +696,33 @@ Rotating gives a smooth embedded sphere, with pole graphs
 arclength the induced metric is \(dt^2+d(t)^2g_{S^2}\);
 integrating \(d\theta/\sin\theta=dt/d(t)\) identifies its round
 conformal structure, smoothly through the two simple poles.
+The actual mean curvature of this cut also satisfies the
+inclusive cap test strictly in the globally pinched
+representative. Write that representative locally as
+\(w^2g_{\rm rot}\), where \(g_{\rm rot}\) is the symmetry average,
+and set \(w_0=w(0)\) at the reference axis point. The rescaled
+intrinsic metric \(k_\epsilon=(\epsilon w_0)^{-2}h_\epsilon\)
+is \((1+2\epsilon L)g_{S^3}+O_{C^2}(\epsilon^2)\) for a
+first spherical harmonic \(L\), by the second-order
+control on the graph and metric. Pullback by the
+time-\(\epsilon\) flow of \(\nabla L\) removes that term since
+\(\nabla^2L=-Lg_{S^3}\). The first variation of
+\(\int(R_k/6)^{3/2}\,dA_k\) vanishes at the round metric:
+its integrated scalar variation is
+\(-\tfrac12\int\operatorname{tr}\dot k\), canceled by the volume
+variation. Hence the integral at \(k_\epsilon\) equals
+\(2\pi^2+O(\epsilon^4)\). On this small compact tube the positive
+pinching margin \(S_\nu=R-2\Ric(\nu,\nu)\) has a positive uniform
+lower bound. The umbilic Gauss equation gives
+\[
+ \frac{1}{27}\int |H|^3\,dA_h
+ =\int_{S^3}
+   \left(\frac{R_{k_\epsilon}-(\epsilon w_0)^2S_\nu}{6}\right)^{3/2}
+       dA_{k_\epsilon}<2\pi^2
+\]
+for small \(\epsilon>0\), since the scalar correction decreases
+the integral by at least a positive constant times \(\epsilon^2\).
+The opposite outward normals give both required mean traces.
 Proposition~\ref{prop:trace-cap} applies.
 \end{proof}
 
@@ -662,6 +799,19 @@ investigation's notes and their two model replays, and replayed the
 group computation with a separate program filed with its brainstorm
 note of that date. Proposition~\ref{prop:even-prism} has no formal
 proof.
+
+The conformal normalization, finite-cover reduction and first-band
+comparison in Section~\ref{sec:first-band} follow the 27 November
+program assessment drafted for the author by Claude Fable 5.2 at
+reasoning effort max as configured. The published Chang--Gursky--Zhang
+and Richard--Seshadri results are used with their stated hypotheses.
+The 29 November manuscript integration used the first master and
+its supporting branches through \texttt{2056b01}, including the
+public E52--E54 arithmetic and its stated hypotheses. The two-switch
+derivation and Hopf trace forms are in the entry paper. The quartic
+and regular-zero tests depend on the least-\(D\) and umbilic-cut
+notes of 27 November, respectively. OpenAI Codex provided editorial
+assistance; the serving model and effort were unavailable.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

@@ -9,6 +9,7 @@
 | [Research overview](research-overview/OVERVIEW.md) | The objective, what is inherited from the parent with its evidence level, what still needs a global extension, and the place of this child in the route. |
 | [Research plan](research-plan/PLAN.md) | The bounded tasks of the family `SP4-CUT-LED`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-CUT-LED`. |
+| [Manuscript](manuscript/chirality_ledger.tex) | Signed energy, eta variation, marked end control, and smooth rigidity at equality. |
 | [Continuation](continuation-notes/CONTINUATION.md) | The end states of the whole sub-investigation, the routing table, how the work continues past the first tasks, and the launch prompt. |
 | [Parent](../README.md) | Conventions in the [parent overview](../research-overview/OVERVIEW.md), statements in the [parent manuscript](../manuscript/cuts_of_subcritical_conformal_classes.tex), the parent's own prompts in the [parent continuation note](../continuation-notes/CONTINUATION.md). |
 

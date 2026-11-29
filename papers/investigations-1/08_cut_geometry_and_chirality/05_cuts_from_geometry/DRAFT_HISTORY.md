@@ -1,5 +1,9 @@
 # Cuts from geometry • research history
 
+## 29 November 2026 · Working manuscript
+
+[Geometric Cuts and Fundamental-Class Width on Four-Spheres](manuscript/geometric_cuts_and_width.tex) integrates the analytical results on the branch from `841d606..2056b01`. Alignment with width, local and global cut tests, and the signed Berger obstruction. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual editorial serving model and reasoning effort were unavailable.
+
 27 November 2026, for Edward B. Baker III with OpenAI Codex. Inputs at bc2c1bb.
 
 - G1 and G2 launched on the product cap and three singular models. G6 found two named immersions in 04 and requested the missing general calibration data.

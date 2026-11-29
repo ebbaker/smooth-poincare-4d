@@ -9,3 +9,5 @@ Can a finite witness distinguish an oriented smooth homotopy four-sphere from th
 This child owns `SP4-WIN` invariant design and the comparison of certified bounds. [01 Examples](../01_examples/README.md) owns geometric witnesses. [Investigation 07](../README.md) integrates their results. Series 06 owns checks of established invariants on named candidates, and series 01 and 02 own the pole-form foundations. Setup dated 27 November 2026, America/New_York, for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Intake `6a422ce7814f` and dated working-tree returns.
 
 The [parent's geometric handoff](../continuation-notes/BASED_ROUTES_20261127.md) records the embedded genus controls, signed knot input, and measured pole marking. The [original continuation](continuation-notes/CONTINUATION_20261127.md) and [first activation closing](continuation-notes/CLOSING_20261127.md) retain their original scope.
+
+[Manuscript](manuscript/README.md)

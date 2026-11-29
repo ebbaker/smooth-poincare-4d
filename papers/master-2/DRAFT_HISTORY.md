@@ -43,3 +43,7 @@ The [signed cap calculation](notes/B08_COUPLED_NATIVE_CAP_20261129.md) evaluates
 ## 29 November 2026 · Exterior periods and higher native moves
 
 For Edward B. Baker III with OpenAI Codex assistance on 7088ed5, lead serving variant and effort unavailable. B08 tested a changed first-column exterior over the full real plane of two amplitudes. It gives a necessary latitude-by-latitude annular balance for general angular dependence and excludes every trial in the selected family. B09 integrated the interleaved searches, the higher excursion from a checked native ledger, and height-independent obstructions to 319 designated joins. [B08 proof](notes/B08_EXTERIOR_FLUX_AND_SCALAR_CUTOFF_20261129.md) · [05 owner return](../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_NATIVE_PEAKS_20261129.md) · [Closing](continuation-notes/EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md)
+
+## 29 November 2026 · Manuscript review through `2056b01fbdb8`
+
+The [revised draft](manuscript/self_dual_pole_forms_and_smooth_poincare.tex) integrates the replayed all-class minimum zero count, exact chiral error and signed shell test, and the fixed-end scaling of the single-circle period. The weighted pole proof, cap chamber calculation and component-area argument are developed in the text. The marked Fourier family appears in a supporting appendix.

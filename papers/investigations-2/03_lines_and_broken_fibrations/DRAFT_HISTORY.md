@@ -17,3 +17,5 @@ Scientific content was imported, not produced by setup tasks. It comes from sect
 - 27 November 2026 · [E07](reviews/LINE_E07_CAP_DEGREE_REPLAY.md). Replayed the two chamber proofs, exclusion of the line in degree zero, and the normal-tube obstruction.
 - 27 November 2026 · [B02](brainstorm/notes/LINE_B02_LAST_CIRCLE.md). Selected the boundary-regularity test after all four readings and B01 returned. Delivered the [Gate 2 handoff](research-progress/handoffs/TO_MASTER2_LAST_CIRCLE_20261127.md).
 - 27 November 2026 · [E08](research-progress/handoffs/LINE_E08_RETURN.md). Validated the shared bibliography patch with 18 additions and eight existing-key updates; its owner received the patch by handoff.
+
+- 29 November 2026. Integrated the branch’s recorded analytical results in the [working manuscript](manuscript/marked_caps_and_the_last_zero_circle.tex) on baseline `2056b01`. Drafted for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort were unavailable.

@@ -6,6 +6,7 @@
 
 | Start here | What it supplies |
 | --- | --- |
+| [Manuscript](manuscript/README.md) | The draft gives the positive marked cap, both chamber proofs, the cap-avoiding current and period formula, relative zero moves and the marking retained by the fibration constructions. |
 | [Research overview](research-overview/OVERVIEW.md) | The objective, what is inherited with its evidence level, what still needs a global extension, and the place of this investigation in the route. |
 | [Research plan](research-plan/PLAN.md) | The bounded tasks of the family `SP4-LINE`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-LINE`. |

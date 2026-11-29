@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}[section]
+\title{Relative fields at a twisted zero circle and a regulated point observable}
+\author{Edward B. Baker III}
+\date{Working draft, 29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A negative normal eigenline, a flat boundary bundle and a closed point
+operator give three different tests on the same marked four-manifold.
+We compute the eigenline from the first derivative of the form, identify
+which double covers extend through the exterior, and evaluate a cohomological
+point insertion after reassembling the filling. The cover pairing is the
+orientability indicator of the line. The point evaluation at every finite
+cutoff equals the variance assigned to a constant scalar. These formulas
+identify exactly which data the two observables can detect.
+\end{abstract}
+
+\section{The derivative distinguishes marked germs}
+Let $X$ be a smooth oriented homotopy four-sphere, $W$ the complement of
+an open coordinate ball and $T$ an oriented normal disk tube of a
+transverse zero circle. Its normal bundle over the circle is trivial
+as an oriented three-plane bundle; its marked real eigenline can be
+nonorientable. The sign is visible in a model on the standard filling.
+Write $(z,w)\in\mathbb C^2$ with complex orientation. In Gerig's
+construction \cite[Example~1.7]{Gerig2021Homotopy} the form on the
+tube of $(a e^{is},0)$, with $a=\sqrt\epsilon$, is a nonzero constant
+$\kappa$ times
+\[
+ (|z|^2-|w|^2-a^2)\omega_{\rm st}-
+ \operatorname{Im}((Rw-\bar z\bar w)dz\wedge dw).
+\]
+Both terms are Euclidean self-dual. In the frame
+$(T,n_1,n_2,n_3)=(i e^{is},-e^{is},1_w,i_w)$, contraction of its
+derivative with the unit tangent $T$ gives the symmetric normal matrix
+\[
+ \kappa\begin{pmatrix}
+ -2a&0&0\\0&a-R\cos s&R\sin s\\0&R\sin s&a+R\cos s
+ \end{pmatrix}.
+\]
+Indeed for $v=x_jn_j$ the derivatives of the two coefficients are
+$-2ax_1$ and $R(x_2+ix_3)-ae^{-is}(x_2-ix_3)$. The canonical
+tangent $-\operatorname{sgn}(\kappa)T$ gives positive eigenvalues
+$|\kappa|(2a,R-a)$ and negative eigenvalue $-|\kappa|(R+a)$.
+In the disk frame the negative axis is spanned by
+$\sin(s/2)n_2+\cos(s/2)n_3$. It undergoes a negative half-turn and
+changes sign after a circuit. Positive and negative half-turn paths lift
+to opposite elements over the terminal rotation in $\mathrm{Spin}(3)$,
+since their concatenated difference is a full normal turn. Pulling a spin
+structure along a passive frame change preserves the geometric structure;
+actively adding a full turn changes its longitudinal lift.
+
+At a transverse zero the derivative image is a positive three-plane
+in $\Lambda^2$, so it specifies the conformal structure there. A
+$C^1$ equivalence of form germs up to a continuous nonzero multiplier
+therefore acts conformally on their derivatives at the zero. The two
+positive eigenvalues, as an unordered pair up to common scale, are
+invariant. The two in the flat Honda germ are equal. In the chosen
+Gerig regime $R>3a$ they are unequal. This first-jet test already
+obstructs the proposed identification of the marked form germs on
+a standard smooth filling.
+
+\section{The smooth linear boundary problem}
+For the spin-induced spin$^c$ structure use the flat charge-one connection
+at the reducible and an auxiliary product metric at the seam $Y=\partial T$,
+with round sphere fibre. Write $u$ for inward distance, orient $Y$ by the
+outward normal first, and put $\alpha=fdu+b$. Then
+$K(\eta)=(du\wedge\eta-*_Y\eta)/\sqrt2$ identifies one-forms on the
+boundary with self-dual forms. Expanding $d\alpha$ in the normal direction
+identifies $(-d^*,\sqrt2 K^{-1}d^+)$ with $\partial_u+B$ where
+\[
+ B=\begin{pmatrix}0&-d_Y^*\\-d_Y&-*_Yd_Y\end{pmatrix},
+ \qquad B^2=\Delta_0\oplus\Delta_1.
+\]
+Thus its kernel is $i\mathbb R\oplus i\mathbb R\,ds$.
+The square of the spin boundary operator on the product cover is
+$-\partial_s^2+D_{S^2}^2$, strictly positive by the positive scalar
+curvature of the round sphere. Both computations descend under the
+isometric seam identification. The harmonic tangential mode measures
+holonomy modulo integral winding. The normal constant and the constant
+gauge stabilizer are different variables. On the opposite piece the
+normal reverses. Complementary spectral boundary conditions, allocating
+the kernel to one side, give the elliptic Fredholm problems on the compact
+pieces. A smooth field on their union must match its physical trace.
+The linear domain uses no coupling to the chosen eigenline.
+
+On the closed homotopy sphere the determinant line is trivial and the
+ordinary monopole virtual dimension is $-1$. A prescribed smooth
+self-dual curvature source still permits a reducible, since $d^+$ on the
+Coulomb slice is onto by $b^+=0$. For the ordinary circle-equivariant
+Bauer--Furuta class, the Picard torus is a point, the complex Dirac index
+is zero and the fixed real map is an isomorphism after constants are
+removed. With its natural orientation it has degree $+1$; the
+degree-zero fixed-point description gives the unit
+(\href{https://arxiv.org/abs/math/0204267}{Bauer, Proposition 2.3}).
+Translating the target by $s\eta$, $0\le s\le1$, for a fixed smooth
+source merely enlarges the bounded target ball by $\|\eta\|$, uniformly
+in $s$. The bounded-preimage homotopy therefore preserves the class
+(\href{https://arxiv.org/abs/math/0204340}{Bauer and Furuta, Theorem 2.6
+and Proposition 3.1}). Gerig's inner-neck curve comparison requires
+untwisted zero circles \cite[\S3 and Theorem~6.2]{Gerig2021Homotopy}.
+
+\section{What a finite cover can see}
+\begin{proposition}
+For any supplied interior tube $T$ and negative eigenline $L^-$ on
+the above puncture, the outer state of the flat $\mathbb Z/2$ theory
+with the seam projector onto the orientation cover of $L^-$ is
+$\mathbf1_{w_1(L^-)=0}$. With empty insertion the outer state is one.
+Capping the outer sphere multiplies either state by $1/2$.
+\end{proposition}
+\begin{proof}
+Order the seam classes by their longitudinal holonomy $0,1$.
+Restriction from the disk bundle to the sphere bundle induces an
+isomorphism on $H^1(-;\mathbb Z/2)$, since both fibrations have simply
+connected fibres. Every exterior cover can therefore be glued across
+$T$, and then across the outer ball. The closed sphere is simply
+connected, so the cover and its original exterior restriction are trivial.
+The tube state is $(1,1)$ and the exterior map is $(v_0,v_1)\mapsto v_0$.
+Indeed a seam bundle has two automorphisms, hence groupoid mass $1/2$,
+and the two gluing identifications for the extending class cancel that
+factor relative to the fixed outer boundary. The closed trivial class
+has two automorphisms. Inserting the projector onto the indicated
+component gives the formula.
+\end{proof}
+In the ordinary theory the local and fusion algebras are $\mathbb C$
+and $\mathbb C^2$ with coordinatewise multiplication. On the three-ended
+fusion bordism the holonomy along the common circle must agree on every
+end, and each extending class contributes one with relative normalization.
+These algebras are semisimple, in the sense of
+\cite[Definitions 2.1, 2.6]{Reutter2023Semisimple}. The twisted Gerig
+tube gives zero with the projector, while the empty insertion on the
+zero-free standard filling gives one. Both fillings have the same smooth
+type and can carry the same pole, inverted chart and numerical residue.
+The same extension argument on a named puncture is conditional only on
+supplying its marked tube. Its value contains no information about the
+genus of a surface bounded by a specified outer knot.
+
+\paragraph{The complex twistor differential.}
+For the canonical almost complex structure on $S(\Lambda^+)$,
+integrability in our orientation requires $W^+=0$
+\cite[Theorem~4.1, with orientation reversed]{AHS1978}.
+Where its Nijenhuis tensor is nonzero one can choose a scalar gauge
+parameter whose derivative pairs nontrivially with that tensor, so
+the ordinary projected $\bar\partial^2$ already fails on scalars.
+This happens on a smooth nonround standard-sphere control with
+$W^+(p)=\operatorname{diag}(-\epsilon/2,\epsilon/2,0)$.
+Classical twistor actions admitting a Nijenhuis term have different
+field equations. The following real spacetime complex can instead
+be defined directly on that same Riemannian metric.
+
+\section{A point class and the freedom in its scalar pairing}
+On the trivial abelian bundle write the cohomological differential as
+$QA=\psi$, $Q\psi=-d\phi$, $Q\phi=0$, $Q\chi=H$, $QH=0$.
+Here $\chi,H$ are self-dual, $\psi,\chi$ odd, and $Q^2$ is an infinitesimal
+gauge transformation. With $P_g=(1+*_g)/2$ and
+$K_g=1+\ell^4(W_g^+)^2$, take the gauge fermion
+\[
+ V_g=\int_X\chi\wedge(K_gP_g dA-H/2).
+\]
+Under a smooth metric variation transport the self-dual fields by
+$U_s=P_{g_s}|_{\Lambda^+_g}$. Then $Q$ commutes with differentiation
+and $\dot S=Q\dot V$ for $S=QV$. Explicitly, for
+$\widetilde K_s=U_s^{-1}K_{g_s}U_s$ the primitive is
+$\int\chi\wedge(\dot{\widetilde K}P_g+K_g P_g\dot P_g)dA$.
+Indeed $P\dot P P=0$ and the transported anti-self-dual variations wedge
+to zero with a self-dual form. The evaluation $I_p=\phi(p)^2$ is
+closed and is nonexact: at $A=\psi=\chi=H=0$, $\phi=c$ constant,
+every exact polynomial vanishes whereas $I_p=c^2$.
+
+Fix a finite smooth Coulomb cutoff on the reassembled closed manifold.
+The scalar gauge function has a real lift by simple connectivity.
+Solving the scalar Laplace equation modulo constants makes the connection
+coclosed. On that slice $K_gd^+$ is injective: $d^+u=0$ gives
+$\int du\wedge du=-\|du\|^2=0$, then $H^1(X)=0$ gives $u=0$.
+Choose an oriented orthonormal basis on a finite-dimensional subspace
+and its image, with matrix $M$ of positive determinant. Such a mode can
+genuinely cross the seam: in local coordinates take
+$u=d_g^*(\chi_0 q^1\,dq^1\wedge dq^2)$ with $\chi_0=1$ near the
+seam centre $q=0$. Its $dq^2$ coefficient there is $-g^{11}\ne0$.
+
+\begin{proposition}
+At any finite transverse and longitudinal cutoffs, the following normalized
+pairing annihilates exact polynomials and takes $I_p$ to $1/t$ for $t>0$.
+Its value is independent of the metric and both cutoffs.
+\end{proposition}
+\begin{proof}
+Use pairs $Qx=\theta$, $Q\chi=H$, $Q\zeta_j=-b_j$, and the residual
+constant $Qc=0$ (partners have zero differential). These are contractible
+pairs: the graded anticommutator of $Q$ with
+$x\partial_\theta+\chi\partial_H-\zeta\partial_b$ is the Euler
+operator counting all variables other than $c$, with sums over indices.
+Thus the polynomial cohomology is $\mathbb C[c]$. More explicitly
+$B=\sum b_j f_j(p)$ and $Z=\sum\zeta_j f_j(p)$ give
+$I_p-c^2=Q[-Z(2c+B)]$. Any positive real $b$-marginal with finite
+second moments and the Ward identity is supported at zero, since
+$b_j^2=Q(-\zeta_jb_j)$.
+
+Set $b=\zeta=0$, give the constant stabilizer mass one, and integrate
+over $H=Mx+iy$ with $x,y$ real. The even density and odd factor are
+$e^{-(|Mx|^2+|y|^2)/2}(2\pi)^{-N}\,dx\,dy$ and
+$e^{\chi M\theta}$. Their integrals are $(\det M)^{-1}$ and $\det M$.
+On the contour $Qy=iM\theta$, so $QH=0$. The even derivatives integrate
+to zero by Gaussian decay and the odd derivatives have zero Berezin
+integral. The product weight is $Q$-closed (it is the restriction of
+$e^{-H\cdot Mx+|H|^2_{\rm bil}/2+\chi M\theta}$ with the complex
+bilinear square). This proves the finite Ward identity. Assign the real
+constant $c$ the probability density
+$\sqrt{t/(2\pi)}e^{-tc^2/2}$. Its second moment gives $1/t$.
+\end{proof}
+For instance $Q[\chi_i(H+Mx)_j]$ has two terms whose averages both have
+magnitude $\delta_{ij}$ and opposite signs. The result persists at fixed
+$t$ through every cutoff. It diverges as $t\downarrow0$. A different
+constant-scalar law with the required moments still satisfies the Ward
+identity and changes the evaluation. An exterior-dependent relative
+monopole state on the twisted seam would require a further construction.
+
+\paragraph{Sources and scope.}
+Drafted for Edward B. Baker III with OpenAI Codex assistance, from the
+research and separate replays at repository revision \texttt{2056b01fbdb8}.
+Exact serving configuration unavailable. The regulated integral is a
+finite-dimensional calculation. Its comparison with the cover calculation
+uses the same smooth filling and signed outer cap.
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

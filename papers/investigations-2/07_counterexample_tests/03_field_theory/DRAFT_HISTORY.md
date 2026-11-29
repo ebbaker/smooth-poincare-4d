@@ -43,3 +43,7 @@
 ## 29 November 2026 · Research planning
 
 Adopted [FTI-B06](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#field-theory) for an exterior-dependent twisted boundary state. E14 depends on a defined comparison. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+## 29 November 2026 · First manuscript
+
+[Relative fields at a twisted zero circle](manuscript/marked_field_observables.tex). The draft derives the marked Gerig jet, the ordinary and projected cover pairings, and the cutoff-independent point value at a fixed scalar variance. Sources and independent mathematical replays through `2056b01fbdb8`.

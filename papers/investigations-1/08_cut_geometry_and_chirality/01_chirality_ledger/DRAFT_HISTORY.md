@@ -1,5 +1,9 @@
 # Chirality ledger milestones
 
+## 29 November 2026 · Working manuscript
+
+[Signed Weyl Energy and the Geometry of a Marked Cut](manuscript/chirality_ledger.tex) integrates the analytical results on the branch from `841d606..2056b01`. Signed energy, eta variation, marked end control, and smooth rigidity at equality. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual editorial serving model and reasoning effort were unavailable.
+
 27 November 2026. Research for Edward B. Baker III, assisted by OpenAI. Input checkout bc2c1bb.
 
 - 27 November — L1 first computation gives the positive sign on every regular projective ball. The L3 intrinsic variation and L5 three-axis test can now be compared in fixed orientations.

@@ -1,5 +1,11 @@
 # Draft history — cut geometry and chirality
 
+## 29 November 2026 · Child manuscript integration
+
+The five child manuscripts carry the component derivations and scoped results from the review of `841d606..2056b01`. The parent manuscript supplies the shared cut setting and the native-band criterion. [Signed Weyl Energy and the Geometry of a Marked Cut](01_chirality_ledger/manuscript/chirality_ledger.tex) · [Umbilic Seams, Capped Descent and Marked Fillings](02_seams_and_marked_cuts/manuscript/seams_and_marked_fillings.tex) · [Tubes and exteriors](03_tubes_and_exteriors/manuscript/marked_tubes_and_exteriors.tex) · [Native Handle Cuts, Domination and Marked Disk Exteriors](04_slide_filters/manuscript/native_cut_obstructions.tex) · [Geometric Cuts and Fundamental-Class Width on Four-Spheres](05_cuts_from_geometry/manuscript/geometric_cuts_and_width.tex).
+
+Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual editorial serving model and reasoning effort were unavailable.
+
 ## 27 November 2026 · Local bending on the physical marked band
 
 At the author's continuation, E08 derived a uniform slice estimate from measured charts, including a potential deficit, the exact lapse and a positive-slice proportion. Independent routes give explicit constants on the native split collar. A genuine nonumbilic perturbation there has exactly computed cubic bending below threshold on a nonzero amplitude interval. The shape and complementary groups of the measured minus Miller–Schupp equator exclude it as either marked native cut. Application to an untreated diagram remains dependent on the missing physical marking. [Estimate](notes/E08_FINITE_ATLAS_BAND_20261127.md) · [control](notes/E08_SPLIT_BENDING_20261127.md) · [next input](continuation-notes/AFTER_E08_20261127.md)

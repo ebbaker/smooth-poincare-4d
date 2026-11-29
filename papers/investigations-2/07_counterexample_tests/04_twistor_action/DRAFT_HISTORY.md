@@ -43,3 +43,7 @@ The E26 proof received one TeX spacing change after the replays so a quadratic p
 ## 29 November 2026 · Research planning
 
 Recorded the spin obstruction for the all-periodic torus and the [coordinate three-sphere pilot](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#exact-twistor-action). The periodic endpoint retains its own B10. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+## 29 November 2026 · First manuscript
+
+[The quartic twistor action with prescribed spinor traces](manuscript/the_quartic_twistor_action.tex). The draft derives the boundary covector, radial interval, Hessian crossing, polar compactness and amplitude duality for the fixed spin cylinder. It identifies the remaining unrestricted endpoint question. Sources and independent mathematical replays through `2056b01fbdb8`.

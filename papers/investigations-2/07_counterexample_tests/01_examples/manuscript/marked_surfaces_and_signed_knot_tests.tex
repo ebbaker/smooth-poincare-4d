@@ -1,0 +1,445 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\gfour}{g_4}
+\title{Marked surfaces in a presentation-sphere puncture\\
+       and a signed standard-ball knot test}
+\author{Drafted for Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the original two-belt marking of the minus Miller--Schupp homotopy
+four-sphere, we show that a properly embedded surface saving \(k\) units of
+ordinary four-ball genus meets each belt sphere at least \(2k\) times.
+With four signed full cap sections and prescribed rooted paths, a
+free-group word computes the minimum immersed genus exactly. Explicit
+embedded connectors calibrate the bound on slice knots. A separate
+test uses the signed knot \(16n68278\) in the ordinary four-ball. We
+exclude one-minimum disks and classify the incidence of the first
+two-minimum, two-saddle, one-maximum movie class.
+\end{abstract}
+
+\section{The two smooth comparisons}
+
+Write \(Y=\#^2(S^1\times S^3)\) with the original ordered words
+\[
+ r=x^{-1}y^2xy^{-3},\qquad s=x^{-1}yx^2y^{-1}x^{-2}.
+\]
+The minus sphere \(\Sigma_P\) is given by the original
+framed circle surgeries on \(Y\), with caps \(C_i=D^2\times S^2\) and
+belt spheres \(Q_i=\{0\}\times S^2\). We use the actual five-dimensional
+handle marking and its signed tube coordinates \cite{handle,chart}.
+Remove the north coordinate ball \(D\) of radius \(1/16\), giving
+\(W=\Sigma_P\setminus\operatorname{int}D\). The boundary mark is the north
+chart after reflection in the first coordinate. The reflection changes the
+orientation from the boundary of the removed ball to the outward-first
+orientation of \(W\). A knot \(K\) throughout the native comparison means
+its signed, oriented type in this marked \(S^3\). The native genus-zero
+test specializes the punctured-knot strategy of Freedman, Gompf,
+Morrison and Walker \cite{fgmw}.
+
+Let \(g_W(K)\) denote the minimum genus of a connected, orientable, properly
+embedded smooth surface in \(W\) with this product-collared boundary, and
+let \(\gfour(K)\) be the corresponding minimum in the standard \(B^4\).
+Every ordinary surface can be put into a collar on the native side: choose
+a small round ball in its interior complement, move it to the center by an
+interior isotopy, and place the resulting shell in the marked collar. Thus
+\(g_W(K)\leq\gfour(K)\). A strict inequality would distinguish the smooth
+types. If \(\Sigma_P\) were standard, the image of its coordinate
+ball could be shrunk and straightened into a round coordinate ball by an
+ambient isotopy, giving the signed standard-ball comparison. Two smooth
+chart germs at a point are compared by rescaling and then deforming their
+orientation-preserving linear map. Isotopy extension carries out the
+straightening on a sufficiently small closed ball. The collars between
+nested coordinate balls restore the original puncture.
+
+The separate standard-ball test is Dunfield--Gong's implication for
+\(16n68278\) \cite[Theorem 5.14 and Table 11]{dunfield}. A disk for that signed
+knot in \(B^4\) would yield an exotic homotopy sphere by their zero-surgery
+comparison. Its companion obstruction uses the reduced LEO refinement
+\(\widetilde s_c(K')\in\mathbb Z^2\) on the friend \(K'\). The table
+reports a nonzero pair, which obstructs sliceness in the standard ball
+\cite[Proposition 6.28]{dls}. Gluing the hypothetical disk exterior
+for \(K\) to the upside-down zero trace of \(K'\) gives the homotopy
+ball in Dunfield--Gong's proof. The trace supplies a disk for \(K'\)
+there, so the sphere obtained by capping this ball cannot be standard.
+The surgery implication itself does not identify this sphere with
+\(\Sigma_P\). For the initially considered reverse test,
+Oliveira-Smith proves that the distinct knot \(18nh00000601\) is smoothly
+slice in the standard ball \cite[Theorem 1.1 and Corollary 1.1.1]{oliveira}.
+
+\subsection{Standing of the presentation sphere}
+
+Inverting \(y\) in \(P\) takes its presentation to the symmetric
+presentation \(P_1=\langle x,y\mid x^{-1}y^2x=y^3,\,
+y^{-1}x^2y=x^3\rangle\). In the first relation invert both sides after
+substitution. The generator inversion identifies the unmarked
+thickenings. The original passage counts of \(r,s\) through the
+\(x,y\) one-handles are \((2,5),(5,2)\). Modulo two their matrix is
+invertible. Twisting a five-dimensional one-handle by the generator
+of \(\pi_1(SO(4))\) changes a two-handle framing by its passage count
+modulo two, realizing all four framing pairs on the unmarked
+thickening \cite{review}. The native surface tests keep the original
+framing and seam marking throughout.
+
+Shehper et al.\ report that \(P_1=\mathrm{MS}(2,x^{-2}y^{-1}x^2y)\)
+is Andrews--Curtis equivalent to \(\mathrm{AK}(3)\), without publishing
+the moves for this step \cite[Section 3.3]{shehper}. Carreras gives
+an explicit equivalence between \(P\) and \(P_1\), with 36 packaged
+moves, and certifies two links to \(\mathrm{AK}(3)\) starting from
+different presentations with \(n=3\) \cite[Theorem 1 and
+Corollary 5]{carreras}. The reported \(n=2\) link, if verified,
+would make \(\Sigma_P\) standard by Gompf's recognition of the
+five-dimensional Akbulut--Kirby thickenings \cite[Remark 13.5(ii)]{gabai}.
+The corresponding move sequence remains outstanding. Using such a
+recognition with the original marked belts or a signed surface
+additionally requires transport of those data.
+
+\section{Genus penalty at either original belt}
+
+\begin{theorem}\label{thm:belt}
+Let \(F\subset W\) be an oriented proper connected embedded surface with
+signed boundary \(K\), transverse to both original belts. Put
+\(N_i(F)=|F\cap Q_i|\). Then
+\[
+  \gfour(K)\le g(F)+\frac{N_i(F)}2 \quad (i=1,2),\qquad
+  \gfour(K)=\min_F\left(g(F)+\tfrac12\min\{N_1(F),N_2(F)\}\right).
+\]
+In particular a saving \(k=\gfour(K)-g(F)>0\) requires at least \(k\)
+intersections of each sign with each belt.
+\end{theorem}
+
+\begin{proof}
+Since \(H_2(W,\partial W;\mathbb Z)=0\), each belt has algebraic intersection
+zero with \(F\). Pair its positive and negative intersection points by
+disjoint embedded arcs on \(Q_i\). For example, successive arcs can be
+chosen in the connected complement of the previously drawn disjoint
+intervals and the remaining finite set of points. In a sufficiently small
+normal tube, straighten \(F\) to meridional disks near the crossings,
+remove the paired disks, and join the circles by the normal-circle
+annulus along each arc. Opposite signs give compatible orientations.
+The annuli are disjoint from the rest of \(F\) after shrinking the tube.
+Each replacement preserves the outer boundary, increases genus by one,
+and eliminates two intersections at belt \(i\).
+
+It remains to treat a surface missing \(Q_i\) with the entire other cap
+retained. The mark identifies the complement of the belt in its cap with a
+punctured tube by
+\((\rho e^{2\pi it},n)\mapsto\Phi_i(t,\rho n)\), \(0<\rho\leq1\).
+This realizes the surface in the puncture of the singly surgered \(Y\).
+An auxiliary circle can be put in the common exterior, representing \(x\)
+if the retained word is \(r\), and \(y\) if it is \(s\). In the marked
+sphere face the corresponding planar generator at polar colatitude
+\(1/2\) and longitude zero clears both original tubes and the north chart
+ball. Perturb this circle away from the surface and shrink its framed
+tube. Oriented free homotopies of embedded circles in dimension four can
+be perturbed to isotopies relative to embedded ends: the expected
+dimension of a fiberwise double point is \(1+1+1-4<0\), and the spatial
+derivative can be kept nonzero. Isotopy extension transports its framing.
+
+The auxiliary surgery and the retained surgery have disjoint supports.
+Do the auxiliary surgery first to identify the resulting closed
+manifold. Surgery on a product summand core leaves \(S^1\times S^3\).
+The retained curve then represents the inverse of its surviving
+generator, because killing \(x\) sends \(r\) to \(y^{-1}\), and killing
+\(y\) sends \(s\) to \(x^{-1}\). It is isotopic to the reversed core.
+In its product coordinates a change of framing acts on the tube boundary
+by \((t,n)\mapsto(t,A(t)n)\), which extends over the complementary
+\(S^1\times D^3\); the coordinate reversal extends there as well. The
+result of the last surgery is
+\(\partial(D^2\times D^3)\cong S^4\), after rounding. Doing the surgeries
+in the other order keeps the surface intact. The untouched signed
+coordinate ball identifies its complement with the ordinary \(B^4\),
+as above.
+
+Apply this transfer separately after each belt removal. The first
+inequalities follow. An ordinary minimum-genus surface in the outer
+collar misses both belts, which gives equality in the minimum formula.
+\end{proof}
+
+The same proof identifies two surgeries on a common manifold.
+Write \(N_1=Y[r]\), with group \(BS(2,3)\). Surgery on the meridian
+class \(x\) gives \(S^4\), and surgery on the class \(s\) gives
+\(\Sigma_P\). The classes are nonconjugate even allowing inversion.
+The cyclic HNN word for \(s\) has five stable letters and no pinch:
+the exponents \(1,-1\) between opposite stable-letter directions
+do not lie in the two respective associated subgroups. The
+meridian has stable length one. Cyclically reduced conjugate words
+of positive stable length have equal length, so the two circles
+cannot be identified by an ambient isotopy on \(N_1\) \cite{review}.
+The count refers to circle classes in this common manifold. A
+diffeomorphism of the resulting filled manifolds is a separate
+recognition problem.
+
+The two-cap construction uses an embedded three-ball in the north chart
+and two marked cap balls. Each latter ball is \(D^2\times I_i\) inside
+the cap, extended into a thin outside tube collar along a spherical arc.
+Two disjoint three-dimensional \(1\)-handles join the three balls in a
+chain, with the second tether on the specified meridional strip between
+the original latitude bands. After rounding the seams, their boundary
+is a two-sphere. Deleting its coordinate disk gives a proper latitude
+unknot disk in \(W\). It meets each belt in a signed pair: the two
+end disks of \(D^2\times I_i\) carry opposite boundary orientations.
+The one-cap control uses only the first tether. The coordinate formulas,
+attachment frames and roundings are given in \cite{onecap,twocap}.
+
+A product-collared knot sum with this latitude adds a Seifert surface
+without changing the belt points. In particular the signed positive
+two-twisted Whitehead double \(D_+(T_{2,3},2)\), with right-handed
+companion, gives genus one and two signed pairs. The cap-tree routes
+can also be transferred geometrically: cutting the leaf tether and
+replacing its cap ball in the outside meridian chart removes that leaf.
+Repeating the replacement leaves the collar surface \cite{tree}. The
+genus-one example remains genus one in every smooth oriented integral
+homology ball with this signed boundary. In the adopted convention its
+double branched cover is \(S^3_9(T_{2,3}\#T_{2,3})\), up to overall
+orientation reversal. The extending correction terms would have to
+vanish on a coset of the order-three subgroup in \(\mathbb Z/9\).
+The three cosets have value sets, with multiplicity,
+\[
+ \{-10/9,-16/9,-4/9\},\quad
+ \{-10/9,-4/9,-16/9\},\quad
+ \{-2,0,-2\}.
+\]
+Indeed the double cover of a disk in an integral homology ball is a
+mod-two homology ball by the relative transfer sequence for the branch
+disk. The correction-term computation and the surgery orientation
+conventions are recorded with the primary filling sources in
+\cite{filling}. This probe therefore supplies an embedded genus
+calibration in both ambients.
+
+\section{Four full sections and prescribed paths}
+
+Fix two full sections of opposite signs in each cap, and fix four
+rooted cut paths to the seam circles, including their order. Let \(X\)
+be the exterior of the two tubes and the coordinate ball in \(Y\).
+Its projection to the planar disk with two holes induces an isomorphism
+\(\pi_1(X)\cong F(x,y)\). In fact the tube restorations glue
+\(S^1\times D^3\) along \(S^1\times S^2\) by a fundamental-group
+isomorphism and the coordinate-ball restoration introduces no
+fundamental group. On \(Y\), the sphere face of the thickening projects
+to the planar base, and attaching its side faces introduces no new
+relations by the same calculation. Small seam displacements are
+homotopies in this base, so the four signed seam words are the two
+opposite copies of \(r,s\). The outer knot projects into a contractible
+coordinate disk.
+
+\begin{theorem}\label{thm:word}
+For ordered seam words \(t_j\) and projected rooted cuts \(h_j\), set
+\(G=\prod_{j=1}^4h_jt_jh_j^{-1}\). The minimum genus among proper smooth
+immersed exterior connectors with the prescribed collars and cuts and
+only transverse interior double points is \(\cl_{F(x,y)}(G)\). The
+embedded minimum \(g_{\mathrm{emb}}\) satisfies
+\[
+              \cl_{F(x,y)}(G)\leq g_{\mathrm{emb}}\leq\gfour(K)+2.
+\]
+\end{theorem}
+
+\begin{proof}
+Cutting a genus-\(g\) connector to a polygon expresses the inverse
+product of its based boundary loops as \(g\) commutators. The knot term
+is trivial. Conversely prescribe the five boundary collars and four cut
+classes on a genus-\(\cl(G)\) domain. A commutator factorization prescribes
+the handle loops; its polygon fills by nullhomotopy in the trimmed
+exterior. Smooth relative to the collars and perturb in the interior.
+The rank-drop locus for maps from dimension two to four has codimension
+three, transverse double points have dimension zero, and triple points
+have negative expected dimension. Relative general position thereby
+gives the stated immersion with the same collars, homotopy classes and
+domain genus \cite[Chapters 2--3]{hirsch}. The product collars let the
+four original cap sections attach smoothly.
+
+For an embedded connector begin with an ordinary least-genus surface
+in the outer collar and a product annulus between the two section
+rims in each original tube collar. Choose four pairwise disjoint arcs
+from feet near the root of the outer surface to feet near the seam rims,
+with projected classes adjusted by the short access paths at both
+ends. General position in the four-dimensional exterior keeps the
+arcs disjoint from the surfaces away from their feet. A smoothly
+varying oriented normal \(2\)-frame along each arc gives a solid
+\(D^2\times I\) tube with embedded side cylinder, matching the prescribed
+end disks. The frames can be joined because the oriented \(2\)-frame
+space in an oriented real \(3\)-space is connected. Excise the
+eight feet and insert the four side cylinders. The new connected
+surface has five boundary circles and Euler characteristic
+\(1-2\gfour(K)-8\), hence genus \(\gfour(K)+2\).
+The rooted cuts follow the spokes, tube longitudes and short rim arcs
+in their specified order. This gives the required classes.
+\end{proof}
+
+For \((t_1,t_2,t_3,t_4)=(r,r^{-1},s,s^{-1})\) and
+\((h_1,h_2,h_3,h_4)=(1,x^m,1,y^n)\), the product is
+\[
+               G=[r,x^m][s,y^n],\qquad [a,b]=aba^{-1}b^{-1}.
+\]
+Its integral Heisenberg image has central coordinate \(m-n\).
+Free reduction shows that it is trivial exactly at \((m,n)=(0,0)\):
+for \(mn\ne0\), the two words \([r,x^m]\) and \([s,y^n]^{-1}\)
+begin with different generator letters, and a lone nonzero winding gives
+a nontrivial commutator. At \((1,1)\) the commutator length is exactly two.
+To see the lower bound, write \(X_0=x^{-1}\), \(Y_0=y^{-1}\), denoted by
+capital \texttt{X}, \texttt{Y} in the spelling
+\[
+ \texttt{XyyxYYYxyyyXYYXyxxYXXyxxyXXYxY}.
+\]
+If this cyclic word filled a punctured torus in the rose, regular edge
+fibers would pair all inverse letters. The oriented thickening of the
+pairing graph has genus at most one and one boundary circuit. Cyclic
+reduction excludes vertices of valence one, and genus zero would force
+such a vertex. Suppressing valence-two vertices leaves at most three
+edges, because \(E-V=1\) and \(2E\ge3V\). Its single tour therefore
+has at most six cuts between paired inverse blocks. The four-letter
+windows starting at the zero-based offsets \(0,4,7,11,18,21,26\) have
+no inverse window in the cyclic word, as direct comparison shows.
+Their interior gap sets are disjoint, so they require at least seven
+cuts. The displayed product of two commutators gives the upper bound.
+
+When both paths to a cap are trivial, the two cuts can share a tube
+as parallel longitudes, reducing the constructed genus by one.
+For every slice knot the embedded minimum is zero at \((0,0)\), one
+when just one winding is nonzero, and two at \((1,1)\). A different
+tuple \((1,s,1,r)\) gives \(G=[r,s][s,r]=1\). It permits an immersed
+disk for every signed boundary knot in the chart, including the
+Whitehead control above. The remaining native disk problem requires
+an eligible boundary knot and an embedded connector.
+
+\section{Signed input and the first movie classes}
+
+The literal signed knot and the three-component surgery diagram have
+distinct planar-diagram inputs. Their frozen transport keeps original
+cusp \(1\) (arcs \(5\)--\(24\)) of the positively linked red sublink
+construction. The red filling is \((1,1)\) and the filling on cusp
+\(2\) is \((0,1)\). In the original meridian--longitude basis, the
+latter filling kills the red meridian in homology, so the untouched
+longitude is the preferred longitude. The recorded verified canonical
+comparison gives peripheral matrix \(-I\), preserving ambient
+orientation and reversing the knot traversal; it extends over the
+meridional solid torus. Keeping cusp \(2\) instead gives different
+certified canonical data. The finite signed diagram and peripheral
+arithmetic have been independently read. The raw archive checksums
+and a second run of its full verified canonicalization were outside
+that replay \cite{transport}. The elementary splice in component \(C\)
+uses arc \(25\) under the minimum-label convention.
+
+\begin{proposition}\label{prop:movies}
+For a smooth proper disk in the standard \(B^4\), a Morse radial movie
+with exactly one outward minimum has unknot boundary. With two births,
+two saddles, and one death, its possible strict event words are
+\[
+ \texttt{BBMSX},\quad \texttt{BBSMX},\quad \texttt{BBSXM},
+ \quad \texttt{BSBMX},\quad \texttt{BSBXM},\quad \texttt{BSXBM}.
+\]
+Here \(\mathrm{M}\) is a merge, \(\mathrm{S}\) is a split, and
+\(\mathrm{X}\) is a local maximum. The two words
+\(\texttt{BSBXM}\) and \(\texttt{BSXBM}\) admit a lower-prefix
+replacement giving a ribbon disk with the same boundary.
+\end{proposition}
+\begin{proof}
+Above the unique minimum, remove its standard bottom disk. The
+remaining annulus reverses to a ribbon concordance from \(K\) to the
+unknot, because no index-two critical point remains after reversal.
+Zemke's Seifert-genus inequality in this direction gives
+\(g_3(K)\leq g_3(U)=0\) \cite[Theorem 1.5]{zemke}.
+The fundamental-group proof uses Gordon's lemma for the same
+ribbon concordance. The unknot exterior group surjects onto the
+concordance exterior group and the \(K\) exterior group injects
+into it \cite[Lemma 3.1]{gordon}. The knot group is then cyclic,
+which also implies that \(K\) is the unknot.
+For the two-birth counts, orientability makes a band between distinct
+level circles a merge and a band on one circle a split. The terminal
+component count forces one of each, and the unique merge must join the
+two born sublevel components. The connected level graph has four
+univalent and two trivalent vertices and hence is a tree. If merge
+precedes split, its two lower leaves are births and the split carries
+the death and terminal boundary. If split precedes merge, its free
+upper leaf is one of the death and terminal boundary, and the other
+belongs to the merge. The other lower merge input is the second
+birth. The linear extensions give the six words above.
+
+For the two stated interleavings cut after the death and before the
+merge. The first component up to this level has one birth and boundary
+an unknot. In \(\texttt{BSBXM}\) a separate second unknot was born disjoint
+and split from the pre-existing link. This splitting persists through
+the subsequent regular isotopies and through the death of the third
+component after it is discarded. In \(\texttt{BSXBM}\) use the first
+cut before the second birth. Cap the resulting unlink with the usual
+birth disks and reattach the original upper collar. This gives the
+claimed replacement.
+\end{proof}
+
+The three decorated trees have planar realizations, and each
+birth--merge or split--death leaf admits intrinsic pruning on the
+abstract disk. An embedded cancellation also requires the framed band
+and cap to lie in a suitable cleared region. An obstruction can occur
+even for an unknot boundary: double the Friedl--Teichner one-band
+\(6_1\) disk and cut just below its last cap to obtain word
+\(\texttt{BBMSX}\). The boundary inclusion for the original ribbon disk
+surjects onto \(\langle a,c\mid aca^{-1}=c^2\rangle\)
+\cite[Figures 1.1 and 7.5, and Section 2]{friedl}. Van Kampen preserves
+this group on doubling and on deleting the final standard cap. Any
+ribbon disk of the unknot has cyclic exterior group, since a ribbon
+disk exterior has only handles of index at most two and its rounded
+boundary group is generated by the knot exterior. Thus an isotopy of
+this disk to a ribbon movie relative to the boundary is impossible.
+Conversely, inserting a local split--death pair on a terminal collar
+of the \(6_1\) ribbon disk gives word \(\texttt{BBMSX}\) with a
+nontrivial boundary, so eliminating a birth and merge while retaining
+its boundary would contradict the one-minimum result. The full
+incidence and these geometric controls were independently replayed
+\cite{incidence}. General standard-ball sliceness of \(16n68278\)
+remains open in this comparison.
+
+\paragraph{Sources and evidence.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact
+serving model and effort are unavailable. This draft incorporates the
+mathematical replays at repository input \texttt{7088ed5} since
+\texttt{841d606}, including the signed-source corrections. The
+project arguments above have mathematical readings. Lean verification
+remains pending. The cited published theorems are used as imports.
+
+\begin{thebibliography}{99}
+\bibitem{handle} Repository, \textit{Marked presentation handles}, CERT E06.
+\bibitem{chart} Repository, \textit{Puncture input}, WEX E02, and
+  \textit{Marked atlas}, POLE E07.
+\bibitem{fgmw} M. Freedman, R. Gompf, S. Morrison and K. Walker,
+  \textit{Man and machine thinking about the smooth 4-dimensional
+  Poincar\'e conjecture}, Quantum Topol. 1 (2010), 171--208.
+\bibitem{onecap} Repository, \textit{Native surface}, WEX E04.
+\bibitem{twocap} Repository, \textit{Two cap belts and the Whitehead boundary sum}, WEX E07.
+\bibitem{tree} Repository, independent reading WIT E07, \textit{Native tree}.
+\bibitem{filling} Repository, independent reading WIT E07, \textit{Filling},
+  with its Tange, Ni--Wu and Ozsv\'ath--Szab\'o source passages.
+\bibitem{dunfield} N. M. Dunfield and S. Gong,
+  \href{https://arxiv.org/abs/2512.21825v1}{arXiv:2512.21825v1}.
+\bibitem{dls} N. M. Dunfield, R. Lipshitz and D. Sch\"utz,
+  \href{https://arxiv.org/abs/2312.09114}{arXiv:2312.09114}.
+\bibitem{oliveira} T. Oliveira-Smith,
+  \href{https://arxiv.org/abs/2603.23717v1}{arXiv:2603.23717v1}.
+\bibitem{shehper} A. Shehper et al.,
+  \href{https://arxiv.org/abs/2408.15332v2}{arXiv:2408.15332v2}.
+\bibitem{carreras} J. Carreras,
+  \href{https://arxiv.org/abs/2607.23611v1}{arXiv:2607.23611v1}.
+\bibitem{gabai} D. Gabai,
+  \href{https://arxiv.org/abs/2212.02004v2}{arXiv:2212.02004v2}.
+\bibitem{review} Repository, \textit{Review of sub-investigation 07,
+  counterexample tests, and its four children}, 28 November 2026,
+  Sections 3.1 and 3.4, and the accompanying assessment.
+\bibitem{transport} Repository, \textit{Signed peripheral transport}, WEX E09,
+  and independent reading WIT E07, \textit{Transport}.
+\bibitem{hirsch} M. W. Hirsch, \textit{Differential Topology}, Springer, 1976.
+\bibitem{zemke} I. Zemke, \textit{Knot Floer homology obstructs ribbon
+  concordance}, Ann. of Math. 190 (2019), 931--947.
+\bibitem{gordon} C. McA. Gordon, \textit{Ribbon concordance of knots
+  in the 3-sphere}, Math. Ann. 257 (1981), 157--170.
+\bibitem{friedl} S. Friedl and P. Teichner, \textit{New topologically slice
+  knots}, Geom. Topol. 9 (2005), 2129--2158.
+\bibitem{incidence} Repository, \textit{Movie incidence}, WEX E10, and
+  independent reading WEX E11.
+\end{thebibliography}
+\end{document}

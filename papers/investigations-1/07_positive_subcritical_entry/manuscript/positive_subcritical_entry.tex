@@ -1,0 +1,647 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}[proposition]{Theorem}
+\DeclareMathOperator{\Ric}{Ric}
+\newcommand{\dV}{\,dV}
+\newcommand{\HS}{\mathrm{HS}}
+\title{Chiral energy and the conformal Laplacian\\on a marked Miller--Schupp boundary}
+\author{Edward B. Baker III}
+\date{Working draft, 29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study positive subcritical entry on the boundary of a specified
+five-dimensional Miller--Schupp handlebody. Two framed circle surgeries
+on a Weyl-flat exterior give a separate cost in each band. For the
+long-cuff harmonic marking, convex switches of widths \(1/16\) and
+\(1/15\) exceed the closed chiral bound \(8\pi^2\). A different family
+with the same attaching maps and fixed end germs realizes a positive
+original class with negative Yamabe sign on the three-cuff double.
+We derive the trace forms relating the original sign, the double and
+two individual Hopf doubles. The energy exclusions apply to the
+specified switches, whose lowest closed eigenvalues remain unknown.
+\end{abstract}
+
+\section{The marked family}
+
+Use the real Hilbert--Schmidt norms on \(\Lambda^\pm\), with
+\(E_\pm(g;U)=\int_U|W_g^\pm|_{\HS}^2\dV_g\).
+All four-metrics are smooth and Riemannian; the closed boundary \(M\)
+is connected and oriented. Signature zero gives equal closed costs
+\(e=E_+(M)=E_-(M)\). Put \(T=4\pi^2\). Entry requires both
+\(e<2T\) and positivity of the lowest eigenvalue of \(-6\Delta+R\),
+where \(\Delta=\operatorname{div}\nabla\). Its sign equals the Yamabe
+sign on a closed manifold \cite[\S2]{LeeParker1987Yamabe}.
+
+Let \(F=\overline D_4(0)\setminus(D_{1/4}(-1)\cup D_{1/4}(1))\).
+The letters \(x,y\) are the counterclockwise unit circles about
+\(-1,1\), starting at zero. Use the relators
+\[
+ r_1=x^{-1}y^2xy^{-3},\qquad r_2=x^{-1}yx^2y^{-1}x^{-2}.
+\]
+The presentation is trivial \cite[Corollary 3]{MillerSchupp1999TrivialGroup},
+and its exponent-sum rows are \((0,-1),(-1,0)\).
+Traverse the seven letters of each word in equal time slots using
+\(H(v)=j(v)/(j(v)+j(1-v))\), where \(j(v)=e^{-1/v}\) for \(v>0\)
+and \(j(v)=0\) otherwise. Invert a letter by reversing its loop.
+Write \(c_i(t)\) for the resulting smooth planar paths, \(\theta=2\pi t\),
+\(\phi_1=\pi/3\), \(\phi_2=2\pi/3\) and \(\delta=1/16\). On the product
+face of \(\partial(F\times D^3)\) the actual attaching charts are
+\[
+ \Phi_i(t,w)=
+  \bigl(c_i(t)+\delta(w_1,w_2),\,p_{S^2}(\phi_i+\delta w_3,\theta)\bigr),
+ \qquad |w|\le 5/4 .
+\]
+Here \(p_{S^2}\) uses polar angle and azimuth. The latitude intervals
+are disjoint. The inverse recovers \(t\) from longitude and then
+\(w\) from the planar and polar displacements, even at a letter pause.
+Attach two five-dimensional two-handles along the unit tubes. The
+spine is simply connected and acyclic, and the dual handles have
+index at least three. The resulting boundary is a homotopy sphere.
+Its four-dimensional surgery caps \(D^2\times S^2\) use the full
+\(\Phi_i|_{|w|=1}\) as their boundary marks.
+
+Give the planar pants the metric \(q_L\) pulled back by the harmonic
+diffeomorphism of the closed hyperbolic doubles in the marked class.
+The class matches the labeled cuffs, the three seams between cuffs
+and the distinguished hexagon. The target is the double of the
+hyperbolic pants from a right-angled hexagon with alternating lengths
+\(L/2\). The domain is the uniformized circular Schottky double.
+The harmonic map is unique in this homeomorphism class
+\cite[\S2]{Wolf1989Harmonic}. It intertwines the cuff and seam
+reflections. We use \(L=2\operatorname{arcosh}5\) for the two fixed
+switches. The retained compact exterior is \(q_L+\sigma\), where
+\(\sigma\) is the unit round two-sphere metric. At each of its three
+geodesic cuffs attach the original half funnel. In the unscaled
+coordinates its metric is
+\[
+  dR^2+\cosh^2R\,dt^2+\sigma,\qquad R\ge0,\quad t\bmod L .
+\]
+For compactification take an even-at-the-waist positive function equal
+to one near \(R=0\), and a constant times \(\operatorname{sech}R\) on
+the tail. Such a function can be taken superharmonic by prescribing
+\(-\cosh R\,w'(R)\) nondecreasing, zero near the waist and a constant
+times \(\tanh R\) on the tail. The metric \(w^2g\) closes smoothly
+along the remaining circle: for the exact \(\operatorname{sech}R\)
+factor the tail is \(dt^2\) times the corresponding constant scale
+plus a smooth round polar end. The scalar curvature is nonnegative
+and is positive on the tail. Fix these compactifications. The
+product pieces, both caps and their compactifications are Weyl-flat.
+
+Use \(s\in[0,1/8]\), \(r=1+s\) and \(p\in S^2\) in each band \(U_i\).
+With \(F_i=(h_L,\operatorname{id})\circ\Phi_i(t,rp)\), put
+\[
+  A=ds^2+\sinh^2r\,d\theta^2+\sigma,\qquad
+  B_i=F_i^*(g_{P_L}+\sigma).
+\]
+The cap is the radius-one hyperbolic disk times \(S^2\) with its
+increasing-radius germ \(A\). We allow any band matching the
+prescribed end jets and fixing the marking. The switches below are
+the smooth convex metrics \((1-a)A+aB_i\).
+
+\begin{proposition}[Separate complete band costs]
+Every such band has \(c_i=E_+(U_i)=E_-(U_i)>0\), and
+\(E_+(M)=E_-(M)=c_1+c_2\). For identical switch profiles in \(s\),
+the original assembly interchanges the bands isometrically and
+\(e=2c_1=2c_2\).
+\end{proposition}
+\begin{proof}
+Close the \(i\)-th band by performing its surgery alone on the
+original Weyl-flat \(\#_2(S^1\times S^3)\), keeping the untouched tube
+and the complete exterior. The surgery adds two to the Euler
+characteristic and kills the primitive \(i\)-th row in first
+homology. Its closure has \(\chi=0\), \(b_1=1\) and hence \(b_2=0\).
+The signature formula with the declared norm gives equality of the
+two band integrals. If they vanish, the entire single-surgery
+closure is locally conformally flat. Developing its conformally
+flat structure along the marked longitude would assign it the same
+holonomy from both ends. In the exterior that holonomy is loxodromic,
+coming from the nontrivial word in the hyperbolic pants group. In
+the hyperbolic cap the longitude is contractible and the holonomy
+is trivial. This is impossible.
+
+In the planar marking \(P(x,y)=(-x,y)\) is a symmetry of \(q_L\)
+by harmonic uniqueness. Under \(t\mapsto5/7-t\) it carries the first
+timed relator to the second, including its pauses. On the exterior
+sphere combine it with \((\phi,\theta)\mapsto(\pi-\phi,10\pi/7-\theta)\).
+The full tube map then takes \(rp\) to \(r(-p_1,p_2,-p_3)\).
+The change preserves \(s\), exchanges both cap germs, and extends
+over the exterior and funnels. Thus the two positive complete
+costs agree for identical switch profiles.
+\end{proof}
+
+\section{A lower bound on the two convex switches}\label{sec:cost}
+
+\begin{theorem}
+For \(a=H(16s-1)\) and \(a=H(1+15(s-1/8))\), respectively, the
+original closed costs satisfy
+\[
+ E_+(M)=E_-(M)>
+ \begin{cases}
+ (17689/1250)\pi^2,&\text{switch width }1/16,\\
+ (34656/3125)\pi^2,&\text{switch width }1/15.
+ \end{cases}
+\]
+Both lower bounds exceed \(8\pi^2\).
+\end{theorem}
+
+\begin{proof}
+In either profile call its argument \(v\), and let \(b=dv/ds\), equal
+to 16 or 15. Work on \(3/20\le v\le1/5\), the first and last
+twentieth of each letter, and the entire framed sphere. The conformal
+metric on this strip is \(\bar g=A+tB_i\) with
+\(t=e^{-1/v+1/(1-v)}<1/40\). The factor \((1-a)^{-1}\) used
+here has a smooth positive extension off the strip, where it can
+be chosen equal to one near the outer face.
+
+The estimates use Euclidean planar derivatives at the marked
+footprint. Every such point admits a Euclidean disk of radius
+\(87/128\) avoiding the cuffs and meeting at most one real seam.
+Its harmonic image lifts to at most two reflected target hexagons.
+The distance from their common seam foot is bounded by
+\(\operatorname{arcosh}(9/\sqrt2)\), by the vertex computation in
+\cite{Baker2026LongCuffWidth}. The distance-squared inequality
+\(\Delta d^2\ge2\operatorname{tr}_{\rm flat}q_L\) and the subharmonic
+Bochner energy \cite[\S3]{EellsSampson1964Harmonic} then give
+\(\|dh_L\|<\sqrt{28}\) by disk averaging. For the target-covariant
+Hessian \(S\) the commuted harmonic-map equation gives
+\(\Delta|S|^2\ge-12|dh_L|^2_{\mathrm{HS}}|S|^2\).
+On the disk of radius \(1/6\) centered at a footprint point the
+same distance estimate gives energy density below 50. The disk
+Green formula for that energy bounds the integral of \(|S|^2\)
+on radius \(1/12\) by \(50\pi/\log 2\). The subharmonic lift
+\(e^{\sqrt{600}z}|S|^2\) to a three-dimensional ball gives
+\(\|S\|<360\) at its center \cite{Baker2026LongCuffWidth}.
+
+Throughout both strips \(1.28<\sinh r<1.31\), \(\coth r<1.3\),
+and \(.82<\sin\phi<.91\). The flat timestep gives
+\(|\partial_\theta c_i|<.00002\) and
+\(|\partial_\theta^2 c_i|<.01\), by differentiating its odds and bounding
+\(e^{-1/v}v^{-k}\) on each end twentieth for \(k\le4\).
+For the map \(\mathcal W=(c_i,0)+\delta rp\), orthogonality of radial
+and spherical derivatives gives \(\|d\mathcal W\|_A<.068\).
+Its Hessian in \(A\) has the mixed radial--sphere term and the two
+pure terms \(p\coth r\,(\sinh r\,d\theta)^2\) and \(-rp\sigma\),
+multiplied by \(\delta\), in addition to the differentiated path.
+Their norms give \(\|\nabla d\mathcal W\|_A<.16\).
+The hyperbolic component of \(\nabla dF_i\) is bounded by
+\(360(.068)^2+\sqrt{28}(.16)\); its polar and unit azimuth components
+are bounded by \(.16+.5/(1.28)^2\) and \(1.3/1.28+2(.068)/1.28\).
+Consequently for \(J=dF_i\), \(H_F=\nabla dF_i\), one has
+\(\|J\|^2<28(.068)^2+(.91/1.28)^2<.85^2\) and \(\|H_F\|<3\).
+
+In a \(\bar g\)-orthonormal frame \((n,m,k,l)\) let \(n\) be normal to
+the slices and \(m,l\) maximal and minimal tangential relative
+\(B_i\)-eigenvectors. Write \(B=B_i\) and \(K_{vy}=R_{vyyv}(\bar g)\).
+In \(A\)-normal coordinates the lowered sectional curvature is the
+frozen contribution
+\[
+ R_A(v,y,y,v)+tR_{P_L\times S^2}(Jv,Jy,Jy,Jv)
+  +t(\langle H_{F,vv},H_{F,yy}\rangle-|H_{F,vy}|^2),
+\]
+plus the switch contributions
+\[
+ \begin{split}
+  & (\nabla dt)_{vy}B_{vy}
+     -\tfrac12\big((\nabla dt)_{vv}B_{yy}+(\nabla dt)_{yy}B_{vv}\big)\\
+  &+t_v(\langle Jv,H_{F,yy}\rangle-\langle Jy,H_{F,vy}\rangle)
+   +t_y(\langle Jy,H_{F,vv}\rangle-\langle Jv,H_{F,vy}\rangle)
+   +|G_{vy}|^2-\langle G_{vv},G_{yy}\rangle,
+ \end{split}
+\]
+where the last pairings use \(\bar g^{-1}\) and
+\[
+ G_{vy}=t\langle H_{F,vy},J(\cdot)\rangle+
+ \tfrac12(t_v B(y,\cdot)+t_yB(v,\cdot)-dt\,B_{vy}).
+\]
+This follows by differentiating the Gram expression for \(B\);
+third coordinate derivatives of \(F_i\) cancel in the lowered
+curvature. It also gives a first-jet calculation in the physical
+endpoint metrics \(A,B\), since the frozen second derivatives are
+replaced by endpoint curvature and Christoffel products.
+
+The coefficient of \(-t''\) in
+\(D=K_{nm}-K_{nl}-K_{km}+K_{kl}\) is
+\(\tfrac12|ds|_{\bar g}^2(B_{mm}-B_{ll})>.12\):
+the \(A\)-unit longitude has \(B>.39\) while the sphere plane has
+\(B<.13A\); changing to \(\bar g\) costs a factor at most
+\((1+.025(.85)^2)^3\). Min--max gives \(|Jk|,|Jl|\le.36\);
+the normal estimate \(|Jn|\le\sqrt{1+.025(.85)^2}\,\sqrt{28}\delta\)
+follows by moving \((1+tJ^*J)^{-1}\) across \(J\).
+The frozen four-plane sum has absolute bound \(8.11\) using
+\(\|H_F\|<4.5\) and endpoint sectional curvature at most one in
+absolute value. The rank-one identity
+\(\nabla ds=\coth r(\sinh r,d\theta)^2\) and the linear \(JH_F\)
+terms cost at most
+\([4(1.3)(.85)^2/2+4.5(2(.35)+.85+.36)]t'\).
+For \(nn,mm,kk,ll,nm,nl,km,kl\), the respective bounds
+\( |G_{vy}|\le.096+d_{vy}t'\) hold with
+\(d_{vy}=.36,.362,.065,.065,.510,.217,.153,.065\).
+They give a summed bound \(8(.096)^2+.345024t'+.516298(t')^2\).
+As \(t',t''\) are positive here, we obtain
+\[
+ |D|\ge 3t''/25-9-11t'-53(t')^2/100 .
+\]
+
+For completeness, on the forty cells
+\([a,a+1/800]\) with \(a=3/20+i/800\), write \(d=a+1/800\).
+An upper bound for \(t'\) is
+\(bt(d)(a^{-2}+(1-d)^{-2})\) and a lower bound for \(t''\) is
+\[
+ b^2t(a)\left[(d^{-2}+(1-a)^{-2})^2-2a^{-3}+2(1-a)^{-3}\right].
+\]
+The bracket is positive on each cell. For
+\(u=1/v-1/(1-v)\) use \(S_{20}=\sum_{k=0}^{20}u^k/k!\).
+The bounds on \(t(v)\) are \(1/S_{20}\) above and
+\((S_{20}+u^{21}/(21!(1-u/22)))^{-1}\) below.
+Substitution gives \(|D|>133\) for \(b=16\) and \(|D|>114\)
+for \(b=15\) on every closed cell. These arithmetic comparisons and
+the conditional integration have public Lean checks in
+\texttt{PauseStripCover} and \texttt{WidenedPauseStrip}.
+
+Schouten cancels, and the complementary Weyl diagonal planes
+agree. Writing the remaining contrast as a sum of four signed block
+entries gives \(D^2\le4(|W^+|_{\HS}^2+|W^-|_{\HS}^2)\).
+The \(\bar g\)-volume is strictly greater than the product of
+\(32/25\), radial length \(1/(20b)\), longitude \(2\pi/10\) and
+sphere area \(4\pi\), since \(\bar g\ge A\). Conformal invariance
+transfers the integrated Weyl measures. Complete band balance cuts the
+combined bound by two to obtain the individual bound in either
+chirality. Summing the two bands gives the displayed closed estimates.
+\end{proof}
+
+\section{Signs on the same filling}\label{sec:sign}
+
+Let \(V\) denote the core with the three funnels removed at their waists.
+Its identity double \(DV\) is smooth because the product factor at
+each waist is even. It has \(\chi=4\), signature zero, and
+\(b_1\ge2\) from the three boundary components in Mayer--Vietoris.
+Its two chiral charges are each \(2e\). For the individual Hopf
+comparison of band \(i\) use the cyclic hyperbolic quotient about
+the actual longitude, of translation length \(\ell_i\), and its
+product with the sphere. In axial coordinates multiplication
+by \(\operatorname{sech}^2R\) gives the product
+\(S^1_{\ell_i}\times S^3\), via
+\(y=\tanh R\,E+\operatorname{sech}R\,\omega\),
+where \(E\) is orthogonal to the three sphere coordinates.
+The lifted tube lies entirely in one open hemisphere. Reinstall
+its original band and cap there to form \(W_i\), extending the
+conformal multiplier smoothly across the band and taking it to be
+one near the cap. The longitude runs once around the product circle,
+so the outer tube is isotopic to a product tube by general position
+for the circle homotopy in dimension four. The remaining product
+collar attaches to the cap by the given framing, and
+\(W_i\cong D^2\times S^2\). Its identity double is \(S^2\times S^2\)
+with both energies \(2c_i\). Reflection and the simple positive
+ground state identify the doubled signs with the actual Neumann
+signs on \(V,W_i\).
+
+Put \(Q(f)=\int(6|df|^2+Rf^2)\dV\). In the unscaled funnels use
+\(\tau=\arctan(\sinh R)\). For period \(\ell\) and spherical degree
+\(j\) the outward response beyond \(R_0\) is
+\(-\operatorname{sech}R_0\,u'(\tau_0)\), where
+\[
+ u''-\big((2\pi m/\ell)^2+j(j+1)\sec^2\tau\big)u=0,quad
+ u(\tau_0)=1,\quad u=O((\pi/2-\tau)^{j+1}).
+\]
+In the Hopf half take only equator-even harmonics. The regular
+end condition follows by undoing the conformal factor at the
+collapsed sphere. Conformal covariance of the quadratic form
+\cite[(2.7)]{LeeParker1987Yamabe} cancels its artificial interface
+terms and leaves zero boundary term on the Hopf equator. Minimizing
+the one-dimensional positive energy and applying Cauchy--Schwarz
+gives the response floor
+\(\operatorname{sech}R_0/(\pi/2-\tau_0)\), sharp in the constant mode.
+In particular the three original waist operators \(\mathcal N_k\)
+are each bounded below by \(2/\pi\) in physical cuff measure.
+
+With \(P\) the compact retained marked exterior with both open tubes
+removed, the exterior transfer at the two outer traces \(\beta\) is
+\[
+ \mathcal E_a(\beta)=\inf_{u|_{\mathrm{tubes}}=\beta}
+ \left(\int_P |du|^2\dV
+   +a\sum_{k=1}^3 \langle u_k,\mathcal N_ku_k\rangle\right),
+ \qquad 0\le a\le1 .
+\]
+The original form uses \(a=1\) and \(V\) uses \(a=0\).
+For nonzero \(\beta\) the transfer is strictly increasing:
+equality at two parameters forces the minimizing harmonic extension
+to have zero trace at all cuffs, and the boundary equation forces
+zero normal derivative there. Uniqueness for harmonic functions
+then gives \(\beta=0\). The Hopf exterior instead minimizes Dirichlet
+energy on the actual lifted complement, with the two axial responses
+above and natural equator condition.
+
+When the Dirichlet first eigenvalue of each physical band is positive,
+minimization on the band and its cap gives the outward
+Dirichlet-to-Neumann form \(\mathcal B_i(\alpha_i,\beta_i)\), including
+the factor six and both cap and band responses. The exact reduced
+forms are \(\sum_i\mathcal B_i+6\mathcal E_a\) in the original and
+three-cuff cases, and \(\mathcal B_i+6\mathcal E_{H,i}\) in each
+Hopf case. Their infima on unit physical \(L^2\) traces have the
+corresponding strict or zero signs. This follows by subtracting
+the Dirichlet-positive zero-trace summands. A positive global form
+gives a coercive trace bound, and the ground state at zero has
+positive traces. A negative band Dirichlet eigenfunction can be
+extended by zero. If its Dirichlet eigenvalue is zero, the boundary
+point lemma gives strictly negative outward derivative. Pairing
+its zero extension with a positive test across a band face gives
+a negative first variation of \(Q\) and hence strict negativity on
+each assembly containing the band. On the symmetric profiles a
+single pair \((\alpha,\beta)\) and its isometric transport suffice
+for the original and three-cuff sign, by invariance of the positive
+ground state. The marking continues to couple tangential modes.
+
+\begin{proposition}[Comparison at nonnegative Neumann sign]
+For any smooth completion with the given germs,
+\(\lambda_1^N(V)\ge0\) implies \(\lambda_1(M)>0\) and \(e>2T\).
+If \(\lambda_1^N(W_i)\ge0\), then \(c_i>4T/3\).
+\end{proposition}
+\begin{proof}
+A nonpositive closed ground state is positive on all cuffs.
+Its restrictions contribute a nonnegative core numerator and a
+strictly positive sum of funnel responses. This proves the sign
+comparison, including the Neumann zero case.
+
+For positive doubled sign the Weyl gap gives \(c_i\ge4T/3\) on
+\(DW_i\) and \(e\ge2T\) on \(DV\). The hypotheses here are
+\(b_2^+>0\) on \(S^2\times S^2\) and \(b_1>0\) on \(DV\),
+respectively \cite{Gursky1998WeylFunctional,Fu2018FourManifolds}.
+The tensor norm squared used in the latter reference is four times
+the two-form block norm squared. The inequalities are strict:
+if the Bach tensor vanished in a band, its single-surgery closure
+would be Bach-flat everywhere. Vanishing Weyl curvature on the
+exterior would propagate to the whole smooth connected manifold
+\cite[Theorem 3.8]{LassasLiimatainen2019ConformalHarmonic},
+contradicting the longitude holonomy. A supported negative gradient
+variation thus strictly decreases \(c_i\), holds the two end germs
+fixed, and preserves a strict eigenvalue sign by openness. Apply
+it in both reflected copies to contradict equality. The same
+argument on the original assembly shows that an actual positive
+completion with \(e=2T\) gives strict entry after variation.
+
+At doubled Yamabe constant zero, Chern--Gauss--Bonnet gives
+\(c=8\pi^2+\tfrac18\int|\Ric_0|^2\dV\), with \(c=e\) or \(c_i\)
+and the actual scalar-flat representative. The Ricci term on a
+fixed retained loxodromic patch is strictly positive: a flat
+representative there would have Euclidean holonomy even though the
+longitude is conjugate to a nonunit dilation. Thus zero sign also
+gives the strict cost bounds.
+\end{proof}
+
+The last argument has a uniform near-zero variant on a fixed exterior.
+For positive harmonic scales normalized at a point on an open
+product patch, Harnack and interior estimates give a compact family
+on an interior neighborhood of the retained longitude. The infimum
+\(\kappa\) of its scale-invariant Ricci integral on a fixed compact
+neighborhood is positive, since zero would give a flat metric with
+loxodromic holonomy. If \(Y_j\to0\), a unit-volume Yamabe scale
+\(u_j\) satisfies \(-6\Delta u_j=Y_j u_j^3\) on the same patch and
+\(\int u_j^4\le1\). Testing with \(\zeta^2u_j^3\) and applying the
+four-dimensional Sobolev inequality to \(\zeta u_j^2\) absorbs the
+\(|Y_j|\)-term and gives a local \(L^8\) bound on \(u_j\). Interior
+estimates give local H\"older bounds, and point-normalization gives
+subsequential \(C^2\) convergence to a positive harmonic scale.
+Thus the local Ricci integral is at least \(\kappa/2\) when \(|Y|\)
+is sufficiently small. On the original sphere,
+\[
+ e=2T+\tfrac14\int|\Ric_0|^2\dV-Y^2/48
+\]
+gives \(e\ge2T+\kappa/16\) for \(|Y|\le\sqrt{3\kappa}\)
+within that neighborhood of zero. On each double the expression is
+\(c=8\pi^2+\tfrac18\int|\Ric_0|^2\dV-Y^2/96\), giving a margin
+\(\kappa/32\) with that double's own patch constant. Therefore
+\(e\le2T\) on this fixed original exterior forces \(Y(DV)\)
+below an exterior-dependent negative constant. Some \(c_i\le T\);
+its Hopf double has negative Yamabe sign by the proposition.
+Its Ricci term is strictly positive in a Yamabe metric, since an
+Einstein representative would be Bach-flat and hence Weyl-flat by
+continuation from the exterior. The doubled Euler identity then
+forces \(Y(DW_i)<-8\sqrt6\,\pi\). In the exchange-symmetric case
+both Hopf doubles satisfy this inequality.
+
+\section{Different signs with fixed end germs}
+
+There is a positive endpoint with all four signs positive and
+\(e\ge(32\pi^2/3)\cosh 1\). On a neighborhood of each presurgery
+circle in the scalar-flat product, a solution of
+\(\nabla^2f=f\Ric-(k/3)g\) has vanishing mixed Hessian. Locally it
+splits into functions on the two factors, and the two Ricci eigenvalues
+\(-1,1\) force both functions to be constant with \(f=k=0\).
+The local scalar deformation theorem
+\cite[Theorem 1.2]{CorvinoEichmairMiao2013Deformation} gives a smooth
+nonnegative scalar perturbation positive on an inner tube and with
+metric support in the original outer tube. Bend in the prescribed
+framing inside the positive region by the circle-surgery construction
+\cite[Theorem A]{GromovLawson1980Surgery}. Match the hyperbolic cap to
+a positive product cylinder by a rotational adapter, retaining the
+whole original outer germ. For the adapter base Gaussian curvature
+\(K\), the product's chiral density is \((K+1)^2/6\). The radial
+slopes change from \(\cosh1\) to zero, so integrating
+\((K+1)^2\ge4K\) over the base and unit sphere bounds each adapter
+by \((16\pi^2/3)\cosh1\) in either sign.
+These same bands give nonnegative scalar curvature with a positive
+open set on \(M,V\) and on each Hopf half. On a Hopf half use the
+positive superharmonic axial multiplier equal to one near the full
+band and a constant times \(\operatorname{sech}R\) on both tails.
+It has zero normal derivative along the equator.
+
+A finite compressed long-cuff switch gives negative Dirichlet
+tests supported strictly inside both bands and \(c_i\ge16\pi^2\)
+\cite{Baker2026ThreeFunnelComparison}. The width in this construction
+is chosen after bounding the remainder in the thin-layer Rayleigh
+test and the scaled cost \(\varepsilon^3E_\pm\). The limiting
+positive cost coefficient comes from the trace-free part of the
+normal-normal curvature across the changing tangential metric.
+The supported tests give all four negative signs, by conformal
+covariance in the Hopf gauges. Interpolating each band independently
+between these endpoints preserves the marked joins and realizes
+all nine ordered pairs of individual Hopf signs. The original and
+three-cuff ground states depend on both bands.
+
+For a common interpolation between the positive and negative
+endpoints let \(t_*\) be the first zero of \(\lambda_1(M)\) and take
+its positive ground state \(u_*\). The actual compactified funnels
+give a strictly positive numerator on its restrictions. Thus
+\(Q_V(u_*|_V)=-\sum_k Q_{F_k}(u_*|_{F_k})<0\).
+By continuity there is an interval immediately before \(t_*\) with
+\(Y(M)>0\) and \(Y(DV)<0\). Testing with \(u_*\) shows that the
+original Yamabe constant tends to zero there. The fixed-exterior
+margin gives \(e>2T\) near the crossing. This exhibits a genuine
+difference between the scalar comparisons on the same marking.
+
+\section{The remaining scalar integral at fixed width}
+
+For a radial profile \(\chi(s)\) on a symmetric pair, extend by its
+inner constant on each scalar-flat cap, its outer constant on
+the retained product, and the decaying constant mode on all three
+funnels. The exact closed numerator on this \(H^1\) test is
+\[
+ Q_M=2Q_{U_1}(\chi)+144L\chi(1/8)^2 .
+\]
+The corresponding \(V\)-numerator omits the last term. If \(N\)
+is the physical lapse, \(K\) the slice second form and \(k\) its
+trace, put
+\[
+ A_0=\int N^{-1}\,dA_h,\quad J_0=\int k\,dA_h,\quad
+ F_0=\int N(R_h+k^2-|K|^2)\,dA_h .
+\]
+Integrating the normal derivative of \(k\) in the scalar Gauss
+identity and the lapse Laplacian on the closed slices gives
+\[
+ Q_{U_1}(\chi)=\int_0^{1/8}
+  (6A_0(\chi')^2+4J_0\chi\chi'+F_0\chi^2)\,ds
+    +[ -2J_0\chi^2 ]_{0}^{1/8}.
+\]
+Tangential integration by parts in \(\int N R_h\,dA_h\) expresses
+this identity in first jets. In the original conformal coordinate
+on the pants these are obtained from
+\[
+ q_L=(e^u+|\Phi|^2e^{-u})|dz|^2+2\operatorname{Re}(\Phi\,dz^2),
+ \qquad \Delta u=2(e^u-|\Phi|^2e^{-u}) .
+\]
+The symmetric Hopf differential lies in the two-dimensional real
+span of the squares of the gradients of the equal-hole and
+opposite-hole harmonic measures. The two cuff-length equations
+fix its parameters. The outward normal derivative of \(u\) is
+\(-1/2\) at radius four and \(8\) at the two holes, by reflecting
+the holomorphic stretch across the boundary circles
+\cite[\S2]{Wolf1989Harmonic}. Maximum-principle comparison for the
+scalar equation and opposite signs on the four parameter faces
+produce a certified parameter rectangle. On the two physical
+band footprints the comparison gives error below \(.001765\)
+in the isotropic coefficient of \(q_L\), and below \(.125\)
+in its first-derivative norm \cite{Baker2026NativeMarking}.
+A separate analytic estimate controls the inverse of the
+native metric on both footprints. In the hyperboloid model let
+\(n\) be the unit spacelike normal to the target central gap.
+The reflected marked height \(v=-\langle h_L,n\rangle\) is
+nonnegative on the source corridor
+\(|x|\le1/4\), \(y\ge0\), \(x^2+y^2\le16\). It vanishes on the
+real gap and is at least one on the outer cuff. The latter
+follows by projecting \(n\) to the target cuff plane,
+which gives a future timelike vector of square \(-25/2\).
+The flat harmonic map equation is \(\Delta v=Ev\),
+\(E=|dh_L|^2\le59\) there by the same distance comparison on
+reflected disks of radius \(1/2\). On the corridor compare
+\(v\) with \(\cos(2\pi x)\sinh(10y)/\sinh40\); its Laplacian
+is \(100-4\pi^2>59\) times itself and its boundary values
+lie below those of \(v\). The maximum principle gives
+\(v_y(0,0)\ge10/\sinh40\). The analogous height comparison
+along the central gap gives
+\(|(h_L)_x(0,0)|\ge21\beta\), where
+\(\beta=[2\sqrt2\sinh(21(1-\sqrt5/12))]^{-1}\)
+\cite{Baker2026LongCuffWidth}. The reflections diagonalize
+\(q_L(0)\), so
+\[
+ m=\min((21\beta)^2,(10/\sinh40)^2),\qquad q_L(0)\ge mI .
+\]
+
+For squared stretches \(H_0=e^u\), \(L_0=|\Phi|^2/H_0\) put
+\(\mathcal T=1-L_0/H_0\) and \(D_0=\log(59/H_0)\).
+The harmonic Bochner identities give
+\(\Delta\log H_0=2(H_0-L_0)\) and
+\(\Delta\mathcal T\le4H_0\mathcal T\), the latter extending
+across zeros of \(\Phi\) by smoothness. On the disks of radius
+\(R=1/8\) centered at footprint points the energy is at
+most 59; in particular \(\Delta\mathcal T\le236\mathcal T\)
+and \(-236\le\Delta D_0\le0\), with \(D_0\ge0\).
+Set \(s_0=\min(1/32,m/16000)\).
+The derivative bound \(\|\partial q_L\|<4000\) near zero
+gives \(q_L\ge mI/2\) on the disk of radius \(s_0\), so
+\(\mathcal T\ge m/118\) there.
+If \(\mathcal T\ge t\) on a concentric disk of radius
+\(s<R\), the annular subsolution
+\(ts^2(r^{-2}-R^{-2})\) bounds it from below. Indeed
+\(\Delta r^{-2}=4r^{-4}\) and \(4>236R^2\). The first expansion
+to radius \(R/4\) gives
+\(t_0=(m/118)15(s_0/R)^2\). For \(s=R/4\), the bound on
+radius \(3R/4\) gives a factor \(7/144\) on every next
+inner disk with step at most \(R/2\).
+For \(D_0\) its harmonic extension from the circumference
+differs from it by at most \(59(R^2-|z|^2)\). The disk
+Poisson kernel on the half disk is at most three times
+its central value, giving the recurrence \(D_{j+1}\le3D_j+1\).
+
+Every footprint point is reached by a shorter arc of one
+literal unit circle followed by displacement at most
+\(9/128\), in at most 52 such steps. Hence the smallest
+physical eigenvalue on both footprints is at least
+\[
+ q_*=
+ \frac{59}{4}\exp\big[-3^{52}(\log(59/m)+1)\big]
+     \big[t_0(7/144)^{52}\big]^2>0 ,
+\]
+using \((\sqrt{H_0}-\sqrt{L_0})^2\ge H_0\mathcal T^2/4\).
+As one application of this coarse floor, let
+\(\Lambda=10^{10}/\min(q_*,1/4)\). In the baseline bands with
+reference product \(g_0=ds^2+d\theta^2+\sigma\), the marked
+map and its inverse show that the physical inverse norm is
+at most \(\Lambda\). Indeed the squared reference norm of
+\((s',\theta',p')\) is bounded by
+\([1+512(1+2500^2)]\) times
+\(|\delta(s'p+rp')+(\partial_\theta c_i,0)\theta'|^2
+ +|\theta'|^2\), and the outer coefficients have lower
+bound \(\min(q_*,1/4)\). Differentiating the same map and the
+given cutoff bounds the endpoint and interpolated norms
+by \(10^9\) and their first derivative norms by
+\(3\cdot10^{14}\) in \(g_0\). The all-lowered first-jet formula
+then gives \(|R_{ijkl}|\le10^{33}\Lambda^3\) in a physical
+orthonormal frame. For example the cutoff Hessian terms
+are below \(3\cdot10^{19}\) in the reference frame and the
+Christoffel products are bounded by
+\(4\Lambda(9\cdot10^{14}/2)^2\). The change to a physical
+four-slot frame costs at most \(16\Lambda^2\).
+Whole reference volume \(\pi^2\) gives physical volume
+below \(10^{19}\). Summing over 256 curvature components
+and taking one quarter of the ordered square bounds
+each complete chiral integral by \(10^{88}\Lambda^6\).
+These constants control the whole curvature ledger even
+though the lower bound is the one that resolves entry
+for the two fixed profiles.
+
+An example of a fixed scalar comparison is the width-\(1/16\)
+profile with knots
+\[
+ \begin{aligned}
+ 512s&=(0,48,52,54,56,58,59,60,61,62,64),\\
+ 1000\chi&=(1,4,28,68,153,340,514,765,974,1000,1000).
+ \end{aligned}
+\]
+In the original physical gauge let \(G=6\int_{\Sigma_s}|ds|^2
+\,dV/ds\) and \(V_0=\int_{\Sigma_s}R\,dV/ds\), integrating in the
+literal framed angles. Direct fitted quadrature gives a diagnostic
+numerator about \(-3474\) including the three funnels. The exact
+weights are \(2\int(\chi')^2=2554803/15625\) and
+\(2\int\chi^2=2246181/128000000\). Thus, for instance, upper
+errors of \(8\) in \(G\), \(8\cdot10^4\) in \(V_0\), and an upper
+quadrature error of \(600\) would suffice to certify negativity
+against an approximate total at most \(-3473\). The existing
+coefficient certificate does not establish these integrated error
+bounds. A narrower angular test can instead extend only through a
+retained tube annulus, whose positive cost is certified below
+\(3.882\); its band integral remains uncertified. Both fixed
+switches are excluded by the chiral estimate independently of
+these scalar tests. Other profiles and other entry constructions
+on this smooth type are open.
+
+\paragraph{Provenance.}
+Drafted for Edward B. Baker III with OpenAI Codex assistance from
+the 26--27 November 2026 branch derivations, master readbacks and
+formalization E52--E54 through revision \texttt{2056b01}. The
+manuscript assistance's serving model and effort were unavailable.
+The finite rational checks certify the arithmetic with the stated
+physical inputs; the smooth marking and curvature estimates come
+from the geometric derivations. The fitted scalar evaluations are
+diagnostic.
+
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

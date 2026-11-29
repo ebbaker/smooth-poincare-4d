@@ -1,5 +1,9 @@
 # Research milestones
 
+## 29 November 2026 · Working manuscript
+
+[Umbilic Seams, Capped Descent and Marked Fillings](manuscript/seams_and_marked_fillings.tex) integrates the analytical results on the branch from `841d606..2056b01`. Positive doubles, finite-cover and bending bounds, and the common-boundary filling criterion. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual editorial serving model and reasoning effort were unavailable.
+
 27 November 2026, for Edward B. Baker III. OpenAI Codex assistance. Working HEAD `bc2c1bbccc1d`.
 
 - S1/S2 activated with the exact marked-hypothesis comparison and general positive-double atlas. B02 fixed the Robin criterion and B01 the normalized cap trial. Next came the near-round cap estimate and uniform near-umbilicity calculation.

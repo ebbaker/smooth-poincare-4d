@@ -1,0 +1,528 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\numberwithin{equation}{section}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\RR}{\mathbb R}
+\title{The quartic twistor action with prescribed spinor traces}
+\author{Edward B. Baker III}
+\date{Working draft, 29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the conformally invariant action $\int |P\psi|^4/|\psi|^4$
+for positive half-spinors. On the flat spin cylinder of length two with
+unit periodic spatial directions and full boundary values $e^{\pm b}\sigma$,
+the radial field minimizes globally on a closed interval of slopes.
+Its radius $b_G$ satisfies $17\pi/6<b_G\le51\pi/16$. The upper endpoint
+of this bracket is the first crossing of the Dirichlet Hessian and is
+the exact threshold at prescribed pointwise norm. The radial field is
+still a strict local minimum there. We derive the separate roles of
+angular helicity, amplitude relaxation and compactness in polar variables.
+\end{abstract}
+
+\section{The action and its boundary covector}
+Let $M$ be an oriented Riemannian spin four-manifold. We use the real
+part of the Hermitian pairing, $c(X)^2=-|X|^2$, and positive chirality
+on which self-dual two-forms act. With $c$ also denoting Clifford
+contraction, put $P=\Pi\nabla$, $\Pi=I-c^*c/4$. For smooth commuting
+half-spinors write $r=|\psi|$, $q=P\psi$, and set
+\[
+ S(\psi)=J_g(\psi)^4=\int_{r>0}r^{-4}|q|^4\,dV_g.
+\]
+Under $g\mapsto f^2g$ the canonical unitary spin identification
+transports the field with weight $f^{1/2}$; the norm of $P\psi$ then
+has weight $f^{-1/2}$. The density is invariant. With
+$W=r^{-4}|q|^2q$, direct differentiation and integration by parts give
+\begin{equation}\label{eq:variation}
+ \tfrac14\delta S(\eta)=\int_M
+ (P^*W-r^{-6}|q|^4\psi,\eta)+\int_{\partial M}(W(\nu),\eta).
+\end{equation}
+Here and below integrals use the induced measures. Because $W\in\ker c$,
+$P^*W=-\operatorname{tr}\nabla W$. At a nonzero twistor field $q=0$,
+the action starts with the quartic term
+$\int |P\eta|^4/|\psi|^4$ if $r$ is bounded below.
+Its Hessian vanishes in every direction. At a fixed isolated transverse
+zero with fixed compatible first jet $\nabla_X\psi=X\cdot a$, $a\ne0$,
+one has $r\asymp\rho$, $q=O(\rho)$ and $W=O(\rho^{-1})$, where
+$\rho$ is distance to the zero. Along a smooth family fixing this jet
+$\eta=O(\rho^2)$. Differentiation of the density is locally dominated
+and the boundary term on a shrinking three-sphere tends to zero.
+This establishes \eqref{eq:variation} also for those variations.
+An incompatible invertible jet has a nonzero projected constant at the
+zero, giving a logarithmically divergent action.
+
+On a flat cylinder $[0,L]\times T^3$ of slice volume $V$, let $\sigma$
+be a unit parallel positive spinor. For $\psi=e^v\sigma$ depending on
+time alone the density integrated over a slice is $9V(v')^4/16$.
+Affine $v$ minimizes by strict convexity; it is stationary against
+all fixed-trace variations by \eqref{eq:variation}. For log end values
+$v_0,v_1$ the action generates the exact boundary relation
+\[
+ F(v_0,v_1)=\frac{9V(v_1-v_0)^4}{16L^3},\qquad
+ dF=(-p,p),\qquad p=\frac{9V}{4}\left(\frac{v_1-v_0}{L}\right)^3 .
+\]
+Adding adjacent cylinder actions and varying the intermediate trace
+matches these momenta and hence the slopes. The graph over the two
+positions is smooth even at equal ends, where solving for velocity as a
+function of momentum has only cube-root regularity. For comparison, the
+fixed unit-scale action $\tfrac12\int|P\psi|^2$ on the length-two unit
+product has generating function $3(a_+-a_-)^2/16$ in the ordinary
+amplitudes $a_\pm=e^{v_\pm}$. Its minimizer interpolates $a$ linearly,
+and the excess is $3\|d(\psi-\psi_{\rm lin})\|_2^2/8$, by the
+flat zero-trace identity.
+
+\paragraph{Smooth transmission.}
+For two supplied smooth stationary pieces on the flat product meeting
+in a nonvanishing trace, the first jets agree if the outward momenta
+cancel. Indeed the tangential jet is determined by the trace. With
+$A=\Pi(dt\otimes\cdot)$, one has $A^*A=3I/4$ and the normal momentum
+is the gradient of the strictly convex function
+$v\mapsto|Av+q_{\rm tan}|^4$ up to the common positive trace factor.
+At $q\ne0$ its Hessian in $v$ is positive definite, so the Euler equation
+determines each successive normal derivative. On the interior of a
+zero-defect seam patch the tangential equations
+$\partial_i\psi=c_i a$ imply $a$ is constant there: commute two
+derivatives and use the three tangential Clifford directions. The first
+jet therefore extends to an affine twistor field $T$. If the first
+possible normal difference from $T$ is $t^m h$, $m\ge2$, substitution
+in \eqref{eq:variation} has leading normal term proportional to
+$(3m-3)m^3 |h|^2h\,t^{3m-4}$. All tangential terms are higher order.
+Induction forces agreement of every jet with $T$. Continuity covers
+the boundaries of these patches and proves smooth transmission.
+
+At the nonzero slope $1/200$ the coercive Dirichlet Hessian below and
+constant-coefficient elliptic regularity give a bounded Dirichlet
+inverse from $H^3$ to $H^5$ with homogeneous trace. Tangential
+differentiation and solving for the second normal derivative prove the
+boundary estimate; lifting a general trace adds $H^{9/2}$ data at each
+end. The implicit-function theorem then gives a unique nearby critical
+field for nearby full traces, in the respective $H^5$ and $H^{9/2}$
+neighborhoods. The endpoint differential is the outward momentum.
+For the two halves of the product the matching middle trace is the
+restriction of the full solution. Conversely a matched pair is weakly
+stationary on the union. Testing its difference from the full solution
+and integrating the uniformly positive Hessian along their small
+first-jet segment proves equality. This gives local composition for
+nonradial traces, including those at the stated Sobolev regularity.
+
+\section{The radial interval and its first linear crossing}
+From now on $M=[-1,1]\times(\RR/\mathbb Z)^3$ has the oriented flat
+product metric, periodic spin lift and volume $D=2$. The end traces
+are $e^{-b}\sigma,e^b\sigma$. Admit smooth fields with at most
+finitely many transverse interior zeros with compatible jets. In a
+parallel quaternion frame these jets are $X\mapsto Xq_0$, $q_0\ne0$,
+with positive determinant. On the complement of small balls about the
+zeros the unit direction pulls back the normalized closed volume
+three-form of $S^3$. Its integral on both end faces vanishes, since
+the traces are constant. Each small linking three-sphere contributes
+degree $+1$. Stokes therefore excludes every zero in this full
+admissible class.
+
+The reference $\psi_b=e^{bt}\sigma$ has $S(\psi_b)=9b^4/8$. For
+$h=e^{-bt}\psi$, both traces equal $\sigma$. Define $X=Ah/|h|$ and
+$Y=Ph/|h|$. For $b>0$,
+\[
+ b^{-4}S(e^{bt}h)=\Phi_h(1/b),\qquad
+ \Phi_h(s)=\int|X+sY|^4,\qquad\Phi_h(0)=9/8 .
+\]
+For a nonconstant $h$ this polynomial is strictly convex and tends to
+infinity as $s\to\infty$. Indeed $Ph=0$ would force $h=\sigma$, by
+$\|P(h-\sigma)\|_2^2=3\|d(h-\sigma)\|_2^2/4$. Thus a fixed competitor
+can strictly improve the radial value exactly above a threshold, or
+at no positive slope. Intersecting the closed radial ranges and using
+$(t,x)\mapsto(-t,-x)$ gives a closed interval $[-b_G,b_G]$.
+In its interior equality occurs only for $h=\sigma$.
+
+\begin{proposition}\label{prop:hessian}
+The first positive slope where the radial Hessian has a kernel is
+$b_H=51\pi/16$. The kernel there has six real dimensions. For every
+$|b|>b_H$ there is a smooth strictly cheaper competitor, even with
+$|\psi|=e^{bt}$ prescribed throughout the interior.
+\end{proposition}
+\begin{proof}
+Identify $\sigma=1\in\HH$ and $c_0c_i=I_i$, the three imaginary
+quaternion units acting on the left. Use a conjugated perturbation
+$h=1+u+w$, $u$ real, $w$ imaginary, both of zero trace. Expanding
+$|(P+bA)h|^4/|h|^4$, the linear term integrates to zero. For the
+quadratic variation the first-order projected component is proportional to
+$3u_t-\operatorname{div}_x w$. The cross-gradient term is spatial
+helicity: $\sum I_i\partial_i w=-\operatorname{div}w+
+\operatorname{curl}w$. Integrating derivatives with zero trace gives
+\[
+ S''=\tfrac94 b^2(\|du\|_2^2+\|dw\|_2^2)
+ +\tfrac12 b^2\|3u_t-\operatorname{div}_x w\|_2^2
+ +\tfrac32 b^3\int w\cdot\operatorname{curl}_x w .
+\]
+At nonzero spatial frequency of length $k$, transverse curl has
+eigenvalues $\pm k$. A Dirichlet time mode $n$ contributes
+$(n\pi/2)^2$ to the squared gradient. The least resonant slope is
+$\min_{n,k}(3/2)(k^2+(n\pi/2)^2)/k$, attained for $n=1$, $k=2\pi$.
+The three pairs of opposite frequencies give six real eigenvectors.
+The longitudinal and scalar blocks retain their positive gradients
+for $b\ne0$. Above the crossing take
+$w=\cos(\pi t/2)(0,\cos(2\pi x_1),\operatorname{sgn}(b)\sin(2\pi x_1))$.
+The field $h=(1+\epsilon w)/|1+\epsilon w|$ has this tangent and the
+same negative second variation by stationarity. Small nonzero $\epsilon$
+gives the strict inequality.
+\end{proof}
+
+\section{Angular current and the global bound}
+Write $\psi=e^{bt+u}g$, $|g|=1$, with $u=0$ and $g=1$ on both ends.
+Put $C=3/4$, $Q=|P\psi|^2/|\psi|^2$, $K_i=-(c_i g,\mathcal Dg)$
+for the flat Dirac operator $\mathcal D$, and $H=\int K_0$,
+$d^2=\int |dg|^2$. The four $c_i g$ form a real orthonormal frame of
+negative spinors. Thus $|K|^2=|\mathcal Dg|^2$ and the integrated flat
+Dirichlet identity for $g-1$ gives $\|K\|_2^2=d^2$.
+For $T=\sum I_j\partial_j$ on a spatial slice,
+$H=\int(g-1,T(g-1))$. The Fourier eigenvalues are $\pm k$; the squared
+gradient includes $k^2+(n\pi/2)^2$. Hence
+\begin{equation}\label{eq:hel}
+ |H|\le d^2/B,\qquad B=\frac{(2\pi)^2+(\pi/2)^2}{2\pi}
+ =\frac{17\pi}{8}.
+\end{equation}
+Equality for a nonconstant unit field is impossible: the zero spatial
+mode would have to vanish in $g-1$, giving $\int_{T^3} g=1$ on every
+slice and therefore $g=1$ by the equality case in the unit ball.
+
+Expanding the projection gives
+$Q=C|b\,dt+du+K/3|^2+V$, $V=|Pg|^2-|K|^2/12\ge0$.
+Here $V$ is the squared norm of the component orthogonal to
+$\{\Pi(z\otimes g):z\in T^*M\}$.
+Let $G$ be the $L^2$ projection onto gradients of zero-end real functions.
+It kills $dt$, whence $\|GK\|_2^2\le d^2-H^2/D$.
+Since $\int|Pg|^2=Cd^2$, square completion gives
+\begin{align}
+ \Delta:=\int Q-DCb^2
+ &=C\|du+GK/3\|_2^2+Cd^2+bH/2-\|GK\|_2^2/12\notag\\
+ &\ge C\|du+GK/3\|_2^2+2d^2/3+bH/2+H^2/(12D).\label{eq:bound}
+\end{align}
+By Jensen, $S\ge (\int Q)^2/D$. If $|b|\le4B/3$, (\ref{eq:hel})
+and (\ref{eq:bound}) yield $S\ge9b^4/8$ with equality only for the
+radial field. With the prescribed norm $u=0$, the exact excess of the
+mean is $Cd^2+bH/2$. The strictness in (\ref{eq:hel}) gives radial
+uniqueness all the way to $3B/2=b_H$, proving sharpness in this class
+by Proposition~\ref{prop:hessian}.
+
+\begin{theorem}
+For the unrestricted smooth trace problem,
+$17\pi/6<b_G\le51\pi/16$. For each $|b|<b_G$ every minimizing
+sequence converges to $\psi_b$ strongly in physical $H^1$.
+At every fixed slope minimizing sequences have subsequential strong
+$W^{1,4}$ compactness in log amplitude and unit direction and strong $H^1$
+compactness of the physical fields; the limit minimizes in the
+relaxed polar class. The equality $b_G=b_H$ is open.
+\end{theorem}
+\begin{proof}
+We give first the compactness argument responsible for the strict lower
+endpoint. For $v=bt+u$ write the columns $m_i=\partial_i v+
+(\partial_i g)\bar g$. The right quaternion action commutes with $\Pi$,
+so $S=\int|\Pi m|^4$. A matrix in the kernel of $\Pi$ is $X\mapsto Xq$,
+of Frobenius norm $2|q|$ and determinant $|q|^4$. Expanding
+$\det(m)$ about this kernel component and applying Young's inequality
+to each mixed term gives $|m|^4\le C_1\det m+C_2|\Pi m|^4$.
+The determinant volume form is, up to constant and sign,
+$dv\wedge g^*\mathrm{vol}_{S^3}$. Its integral is zero by Stokes and
+the constant boundary direction. Thus bounded action controls
+$(dv,dg)$ in $L^4$.
+
+The weak polar limit has the prescribed traces. Smooth polar maps
+are dense strongly in this space: extend constantly across the faces,
+mollify, normalize the spherical component and dilate the time interval
+slightly to restore the traces. The mollified unit maps approach the
+sphere uniformly in distance by the vanishing mean oscillation bound
+on small balls, a consequence of Poincaré and absolute continuity of
+the $L^4$ gradient integral. Weak lower semicontinuity and recovery
+give a minimizer. Convergence of norms gives $\Pi m_n\to\Pi m$ in
+$L^4$. The minors of $m_n$ of orders $j=1,2,3$ converge weakly in
+$L^{4/j}$: write them as minors of $d(v_n,g_n)$ with bounded
+coefficients depending continuously on $g_n$, and integrate one
+differential at a time by parts. Mixed terms in $\int\det(m_n-m)$
+therefore converge, and both pure determinant integrals vanish.
+The matrix inequality applied to the difference gives $m_n\to m$
+strongly in $L^4$. This implies strong convergence of the derivatives
+of the polar pairs. Approximating $v$ by a smooth $v_0$ of the same
+trace and applying the homogeneous $H^1$--$L^4$ bound to
+$e^{2(v_n-v_0)}-1$ gives a uniform $L^8$ bound for $e^{v_n}$:
+the term $2C\|d(v_n-v_0)\|_4\|e^{2(v_n-v_0)}\|_4$ is absorbed for
+a sufficiently close approximation. Hence $e^{v_n}\to e^v$ strongly
+in $L^4$ and $d\psi_n=e^{v_n}m_ng_n$ converges in $L^2$.
+
+If $b_G<b_H$, transfer strictly cheaper fields at $b_n\downarrow b_G$
+to $b_G$ by adding $(b_G-b_n)t$ to the log amplitude. Their action
+changes by $o(1)$ and the sequence minimizes at $b_G$. Its relaxed
+limit cannot be radial. Indeed the term in $K$ linear in $dg$ with
+first factor $1$ pairs to zero with $du$ by Clifford antisymmetry.
+The remainder is bounded by $\sqrt3|g-1||dg|$. Thus the mean excess
+is bounded below by
+\[
+ C\|du\|_2^2+C(1-|b|/b_H)d^2-C'\|dg\|_4\,d\,\|du\|_2 ,
+\]
+using $\|g-1\|_4\le C''d$. This is nonnegative uniformly near a
+strictly subcrossing slope when $\|dg\|_4$ is small. Convergence to
+the radial limit would give that same smallness in the original cheaper
+fields. There must therefore be a second relaxed minimizer. At
+$4B/3$ the equality case of (\ref{eq:bound}) extends by strong polar
+density and excludes such a second minimizer. This proves the strict
+lower bound. Proposition~\ref{prop:hessian} gives the upper one.
+
+For the interior statement put $\theta=|b|/b_G\in(0,1)$.
+The uniform convexity inequality for the fourth power gives a deficit
+at least $\min(\theta,1-\theta)|x-y|^4/8$ in its two-point convex
+average (expand first at the midpoint). Take $x=X$, $y=X+b^{-1}Y$
+with the common trace variable used above; evaluate the intermediate
+point at the radial endpoint. This gives
+\[
+ S(e^{bt}h)-9b^4/8\ \ge\
+ \frac{\min(\theta,1-\theta)}{8\theta}S(h).
+\]
+At zero slope the excess equals $S(h)$. Now
+$\sqrt{3/4}\|dh\|_2=\|Ph\|_2\le S(h)^{1/4}\|h\|_4$ and
+$\|h\|_4\le D^{1/4}+C''\|dh\|_2$ by the trace Sobolev inequality.
+Absorption and Poincaré give the result for the whole sequence,
+uniformly on compact subintervals of the interior. For $b=1/200$,
+$e^{bt}(1+n^{-2}\sin(n\pi(t+1)/2))\sigma$ minimizes asymptotically
+but has unbounded $H^5$ norm. Local uniqueness for the $H^5$ Dirichlet
+problem has a different quantifier.
+\end{proof}
+
+There is also an explicit lower margin. Put $b_0=4B/3$ and
+$b_1=(b_0+b_H)/2$. A strict competitor at $b=b_0+\delta\le b_1$
+would satisfy $|H|<6D\delta$ by \eqref{eq:bound}. For the matrix
+$R_i=\partial_i u+(\partial_i g)\bar g$ put $A=\Pi(b\,dt\otimes1)$.
+The vector inequality
+$|A+Y|^4-|A|^4-4|A|^2(A,Y)\ge |Y|^4/3$
+gives $\|\Pi R\|_4^4<3Cb^3|H|$. In the determinant estimate one
+may use $|R|^4\le289\det R+512|\Pi R|^4$: split according as the
+kernel part $X\mapsto Xq$ satisfies $|q|\ge2|\Pi R|$, or the
+determinant is nonnegative, or the determinant is negative (in the
+last case $|q|\le|\Pi R|$). Hence
+$\|dg\|_4^4<18\cdot512\,CDb_1^3\delta$.
+Using the homogeneous scalar Sobolev bound
+$\|g-1\|_4\le\|dg\|_2$ for this product, the mixed term in the
+previous proof has coefficient at most $\sqrt3\|dg\|_4/2$.
+As $b_1/b_H=17/18$, $\|dg\|_4\le1/\sqrt6$ gives $\Delta\ge0$.
+Thus
+\[
+ b_G\ge b_0+\min\left\{\frac{b_H}{18},
+          \frac{1}{36\cdot18\cdot512\,CDb_1^3}\right\}.
+\]
+The product Sobolev bound and the constants in this estimate are derived
+in \nolinkurl{notes/E16_GLOBAL_SLOPE_BOUND.md} and
+\nolinkurl{reviews/E36_UNRESTRICTED_REPLAY.md}.
+
+\section{The six-dimensional crossing}
+Put $\omega_0=\pi/2$ and write the crossing kernel in the form
+$k=\cos(\omega_0 t)\sum_j |a_j|n_j(x_j)$, where each $n_j$ is the
+unit circular wave of negative curl of frequency $2\pi$ about axis
+$j$, with phase $\arg a_j$. The torus translations vary the phases
+independently. The integral of the cubic on this kernel vanishes by
+translation through half a period in all three directions. Let $H_b$
+denote the Hessian and $S^{(j)}$ the derivatives in the additive chart
+$\psi=e^{bt}(1+v)$. The quartic after relaxing the full complement is
+\[
+ q(k)=\inf_{z\perp\ker H_b}
+ \left\{\tfrac12 H_b[z,z]+\tfrac12 S^{(3)}[k,k,z]
+                  +\tfrac1{24}S^{(4)}[k,k,k,k]\right\}.
+\]
+The complement is the full zero-trace $H^1$ form domain orthogonal to
+the six modes in $L^2$. Its spectral gap gives a unique minimizer
+$z_k=O(\|k\|^2)$ in $H^1$. Translation and axis symmetries reduce the
+answer to $q(k)=A_4\sum |a_j|^4+C_4\sum_{j<l}|a_j a_l|^2$.
+The one-wave and two-wave coefficient computations in the companion
+derivation \nolinkurl{notes/E23_NULLSPACE_QUARTIC.md} give
+\[
+ A_4=\frac{12227}{6144}\omega_0^4,\qquad
+ C_4-2A_4\ \ge\ \frac{13414172353}{82903040}\omega_0^4 .
+\]
+In the one-wave sector all forcing of the correction lies in the
+scalar mean and solving its one-dimensional Dirichlet square gives
+$A_4/\omega_0^4=(19313/128-219529/1536)/4$. For two waves the forcing
+also has frequencies $e_j\pm e_l$. Relaxing their time boundary
+conditions to periodic ones lowers the quadratic minimum; hence a
+lower bound suffices for the mixed coefficient. In particular
+$q(k)\ge A_4\|k\|_2^4$. For $v=k+y$ completing the square in the
+complement controls $\|k\|_2^4+\|y\|_{H^1}^2$. Taylor expansion of
+the smooth first-jet integrand contributes at most
+$C\|v\|_{C^1}(\|k\|_2^4+\|y\|_{H^1}^2)$ beyond this term. Absorption
+gives a strict $C^1$-local minimum for all smooth fixed-trace variations
+at the crossing. Simultaneous time-space inversion gives the opposite
+crossing as well.
+
+\section{Eliminating the amplitude}
+For a smooth angular map $g$ set $p=b\,dt+K/3$, and retain
+$V=|Pg|^2-|K|^2/12$. Holding $g$ fixed gives a strictly convex
+Dirichlet problem in the zero-trace log amplitude. There is an attained
+dual formula
+\begin{equation}\label{eq:dual}
+ \inf_u S(e^{bt+u}g)=
+ \sup_{\operatorname{div}j=0}\int
+ \big(p\cdot j-3C^2r^4-2CVr^2+V^2\big),\qquad
+ 4Cr(Cr^2+V)=|j|.
+\end{equation}
+The flux lies in $L^{4/3}$ with distributional divergence zero in the
+interior. There is no prescribed normal flux since $u$ vanishes on the
+faces. Indeed the expression subtracted from $p\cdot j$ is the convex
+conjugate of $(C|z|^2+V)^2$ at $j$, obtained by optimizing along its
+ray. The primal minimizer exists uniquely in $W^{1,4}_0$ by coercivity,
+strict convexity and weak lower semicontinuity. Its first variation
+produces the maximizing flux $4C(C|p+du|^2+V)(p+du)$.
+Strong approximation of the amplitude gives the same infimum among
+smooth functions.
+
+\paragraph{Where a strict improvement could occur.}
+At $b=b_H$ the two terms in
+$S-DC^2b^4=2Cb^2\Delta+\int(Q-Cb^2)^2$ can compete. For example a
+small circular angular wave of amplitude $\epsilon\cos(\pi t/2)$,
+with the amplitude chosen to minimize the mean $\int Q$, has mean
+excess $-7\omega_0^2\epsilon^4/48+O(\epsilon^6)$ and action excess
+$48641\omega_0^4\epsilon^4/2048+O(\epsilon^6)$.
+For a cheaper field (\ref{eq:bound}) would imply $H<0$ and
+$-BH/d^2>8/9+H^2/(9Dd^2)$. The optimal helicity-to-energy ratio
+off the first negative space-time shell is at most $17/20$ of its
+maximum, by the same spectrum as in (\ref{eq:hel}). Hence more than
+$7/27$ of the angular gradient energy would lie on that shell. Also
+$\int|d_xg|^2\ge2\pi|H|$. Substitution into (\ref{eq:bound}) and
+optimization over $|H|$ imply
+\[
+ \int_{-1}^1\|\partial_t g\|_{L^2(T^3)}\,dt
+ <25\sqrt2\,\pi/32 .
+\]
+For example, the four successive pointwise quarter-circle arcs through
+$1,e^{I_1 2\pi x_1}I_2,e^{I_1 2\pi x_2}, I_2,1$ have total length
+$2\pi$, for every monotone smooth timing. Only the second arc covers the
+two independent spatial phases; integration of the normalized $S^3$
+volume there gives absolute relative degree one. The length excludes this
+path at all amplitudes; localization can reduce length in the same
+degree class.
+
+\paragraph{The first spatial shell at arbitrary amplitude.}
+Suppose the spatial spectrum on each slice consists of the constant
+and $T=-2\pi$ eigenspaces. Write
+$g=a+\sum_j e^{2\pi I_jx_j}p_j$. The two-dimensional real planes
+$\langle p_j,I_jp_j\rangle$ for nonzero $p_j$ are orthogonal by the
+mixed coefficients of $|g|^2=1$, and each is orthogonal to $a$.
+Two occupied planes would both be invariant under two different
+quaternion units, which is impossible in real dimension two. Thus
+there is at most one active axis on each slice, with possible
+switches through zero wave amplitude. Put
+$\sin\theta=(\sum|p_j|^2)^{1/2}$, $\cos\theta=|a|$.
+Averaging over the torus and completing the longitudinal gradient square
+bounds the squared quotient below by the circular-wave expression
+with angular velocity $\theta'$ and log amplitude the slice mean.
+In this comparison the discarded time derivative of the polarization
+has squared norm at least that of its longitudinal current, which
+absorbs the mixed term. The calculation including the switching times
+is in \nolinkurl{notes/B09_FIRST_SPATIAL_SHELL.md}.
+
+For the surviving circle write $x=\omega_0t$, $a_0=(b+u_t)/\omega_0$,
+$B_0=51/8$, $d_0=4/3$, $w=\sin^2\theta$ and $z=\sin\theta$. The
+normalized circular density is
+\[
+ q=Q/(C\omega_0^2)=(a_0-d_0w)^2+
+ (\theta_x-d_0\sin\theta\cos\theta)^2+(16-d_0^2)w .
+\]
+The time average of $a_0$ is $B_0$. The scalar Dirichlet estimate
+in \nolinkurl{notes/E26_FINITE_HELIX.md}, obtained by testing
+$q^2\ge2Lq-L^2$ with $L=B_0^2+5(w-\mathbb Ew)$ and completing the
+square in $a_0-B_0$, gives
+\[
+ \mathbb E q^2-B_0^4\ge
+ 2(B_0^2-5\mathbb Ew)\mathbb E(z_x^2-z^2)
+   +\tfrac{95}{32}\operatorname{Var}(w).
+\]
+The first term is nonnegative by time Dirichlet Poincaré. Equality
+forces $w=0$ by the end values, then $a_0=B_0$ by strict convexity.
+The original integrated identity with spatially constant $g$ fixes its
+phase and the entire log amplitude. The argument also holds for polar $W^{1,4}$
+pairs: each of the finitely many spatial coefficients lies in
+$W^{1,4}(-1,1)$ by projection of the weak time derivative, so the slice
+argument applies almost everywhere with the prescribed traces. Strict
+convex interpolation of the normalized action between inverse slope
+zero and $1/b_H$ then excludes a second shell-supported relaxed
+minimizer at any $0<b<b_H$. This verifies radial uniqueness
+throughout the stated angular shell even when the amplitude depends on
+all four coordinates.
+
+Two other reductions allow variable norm. For
+$h=a(t,x_2,x_3)+e^{I_1 kx_1}c(t,x_2,x_3)I_2$, $k=\pm2\pi$,
+$a,c\in\mathbb C_{I_1}$, the denominator is independent of $x_1$.
+The Dirac terms coupling the transverse rows to the other rows have
+zero $x_1$-mean by their frequencies and quaternionic orthogonality.
+Jensen and removal of the two scalar phases reduce each fixed
+$(x_2,x_3)$ to the circular inequality. For
+$h=a(t)+c(t)e^{2\pi I_1x_1}+d(t)I_2$ the denominator can depend
+on $x_1$; after shifting the phase the cross terms with phase
+velocities are odd in $x_1$. Integrating the square reduces the
+comparison to the three moduli and the two-parameter inequality
+certified in \nolinkurl{notes/E28_PHASE_WAVE.md}. Both statements
+use $h=1$ at the ends and give equality only at the radial field.
+Neither restriction controls all mixed spatial spectra. Formula
+\eqref{eq:dual} on those remaining angular maps is the open endpoint
+comparison.
+
+\section{The spin structure of a possible cut}
+The parallel-spinor comparison used the all-periodic spin structure.
+If $T^3$ embeds smoothly in an oriented integral homology four-sphere,
+it separates, and Mayer--Vietoris makes $H_2(T^3)\to
+H_2(V_1)\oplus H_2(V_2)$ surjective on the two sides. Every class on
+either side therefore comes from its boundary and has zero intersection
+with all absolute classes. Each compact spin side has signature zero.
+The Rokhlin invariant of the induced spin structure on its boundary is
+thus zero modulo sixteen. The all-periodic spin structure on the
+three-torus has invariant eight
+(\href{https://www.maths.ed.ac.uk/~v1ranick/papers/kirbmel3.pdf}{Kirby
+and Melvin, \S3}). Hence this spin-marked product cannot be inserted
+as such a separating torus collar. A coordinate $S^3$ cut has different
+boundary spin data and requires its own variational problem.
+
+\appendix
+\section{Two controls on the boundary action}
+For unequal constant-ray traces $a_\pm\sigma$ on a fixed flat product
+of length $L$, slice volume $V$, let $h$ interpolate the ordinary
+amplitudes linearly. Put $A=\|Ph\|_2$, $H=\|h\|_4$ and let
+$C_0$ satisfy $\|z\|_4\le C_0\|Pz\|_2$ for zero trace (Sobolev,
+time Poincaré and the flat Dirichlet identity). Integration against
+the parallel $Ph$ gives $\|P\psi\|_2^2=A^2+\|P(\psi-h)\|_2^2$.
+Hölder and Cauchy--Schwarz then give
+$J_g(\psi)\ge A/(H^2+C_0^2 A^2)^{1/2}$. For $a_\pm=e^{m\pm d/2}$,
+$A/H=(\sqrt3/2)V^{1/4}L^{-3/4}|d|(1+O(d^2))$. Hence the radial
+trial bounds the unrestricted infimum from above with deficit at most
+$O_{g,L}(d^6)$. After setting $m=0$, competitors below that trial
+obey $\|\psi-h\|_{H^1}=O(d^2)$, from the same orthogonal expansion.
+This small-data bound allows general fixed cylinder dimensions.
+
+One finite-dimensional consequence of the radial generating relation
+is a geometric cobordism. On the phase torus $(\RR/16\mathbb Z)^2$
+with form $dq\wedge dp$ take $K=9/4$ and
+$q_t=\cos\theta+(1+t)\sin\theta$, $p=K\sin^3\theta$.
+These are embedded circles for $0\le t\le2$: $p$ determines the sine,
+$q_t$ then determines the cosine, and the two derivatives never vanish
+simultaneously. For a smooth nondecreasing $\tau$ equal to $0$ and $2$
+near opposite strip ends the suspension
+\[
+ (s,\theta)\longmapsto
+ (s,1-\tau'(s)(3K/4)\sin^4\theta,q_{\tau(s)},p)
+\]
+is embedded and Lagrangian for $ds\wedge dy+dq\wedge dp$ because
+$\partial_tq_t\,dp=d[(3K/4)\sin^4\theta]$.
+A spanning disk of either end circle has positive area
+$K\int_0^{2\pi}\sin^4\theta\,d\theta=27\pi/16$ and Maslov index
+two by its tangent winding. The cylindrical extension retracts to
+its circle, and the ambient torus is aspherical, so the relative
+generator gives monotonicity constant $27\pi/32$. Its nonzero
+period already obstructs exactness in this phase chart.
+
+\paragraph{Provenance.}
+Drafted for Edward B. Baker III with OpenAI Codex assistance from the
+analytical notes and independent replays in this investigation through
+\texttt{2056b01fbdb8}; exact serving configuration unavailable. In
+particular the local quartic, global polar argument, endpoint shell
+estimate and length bound were checked separately. All thresholds in
+the main comparison are for the stated flat product, chirality and full
+boundary traces.
+\end{document}

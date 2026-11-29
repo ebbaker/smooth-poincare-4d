@@ -1,5 +1,7 @@
 # Research milestones
 
+- 29 November 2026. Integrated the analytical results through `2056b01` into [Weyl energy and smooth recognition for marked one-tube fillings](manuscript/marked_tubes_and_exteriors.tex), including the odd prism section in the two-lens-space bundle. The individual proofs and exact certificate inputs remain in the linked research records. Prepared for Edward B. Baker III with OpenAI assistance. Actual serving model and effort are unavailable.
+
 - 27 November 2026. Activated the one-tube investigation at bc2c1bb. The [equality route](brainstorm/notes/B01_EXTERIOR_ROUTES.md) and [marked cap decisions](brainstorm/notes/B02_MARKED_CAPS.md) fix the first comparisons.
 - 27 November 2026. The single trefoil cap passed a rational interval test. Checking the global scalar-curvature sign required matching back to the smooth round quotient exterior.
 - 27 November 2026. The untwisted area-coordinate calculation distinguished the continuum optimum from the 24-cell stationary values. The zero-energy double and small positive-energy examples led to separate tests of the marked closing.

@@ -14,3 +14,5 @@ Can a finite piece of smooth geometry distinguish a homotopy four-sphere from Sâ
 Start with the [overview](research-overview/OVERVIEW.md), [plan](research-plan/PLAN.md) and [29 November continuation](continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md). The [current ownership table](research-progress/handoffs/SURGERY_AND_WITNESS_OWNERS_20261129.md) gives the interfaces with series 05 and 06. The [weight-element activation prompt](05_weight_element_surgeries/continuation-notes/CONTINUATION_20261129.md) starts the new branch. The [opening brainstorm](brainstorm/notes/WITNESS_ROUTES_20261127.md) and [28 November split](research-progress/handoffs/SIBLING_CROSSWALK_20261128.md) record earlier decisions.
 
 The [27 November geometric return](continuation-notes/BASED_ROUTES_20261127.md) supplies the two-belt controls, signed knot input and measured pole marking. The [28 November assessment](reviews/ASSESSMENT_OF_CLAUDE_REVIEW_20261128.md) explains the reported $n=2$ certificate, the four additional table pairs and the spin obstruction for the periodic torus.
+
+[Manuscript](manuscript/README.md)

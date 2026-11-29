@@ -1,9 +1,10 @@
 # Positive subcritical entry on a smooth homotopy four-sphere
 
-The marked minus Miller–Schupp sphere has a positive closed cylindrical assembly whose adapters exceed budget. A negative retained equatorial class now excludes every short-cuff completion preserving its umbilic seam. The regular and long-cuff equators pass, while compressing controlled transitions between their native ends makes the closed sign negative and the chiral costs diverge. Entry on the finite-width trials remains open. [Direct assessment](reviews/DIRECT_TRANSITIONS_AND_EQUATOR_20261126.md)
+The marked minus Miller–Schupp sphere has a positive closed cylindrical assembly whose adapters exceed budget. A negative retained equatorial class now excludes every short-cuff completion preserving its umbilic seam. The regular and long-cuff equators pass, while compressing controlled transitions between their native ends makes the closed sign negative and the chiral costs diverge. The specified long-cuff switches of widths \(1/16\) and \(1/15\) exceed the chiral budget. The closed scalar signs for those switches and entry by a different metric remain open. [Direct assessment](reviews/DIRECT_TRANSITIONS_AND_EQUATOR_20261126.md)
 
 | Start here | What it supplies |
 | --- | --- |
+| [Working manuscript](manuscript/README.md) | The two finite-width exclusions, marked scalar forms and fixed-germ comparisons. |
 | [Research overview](research-overview/OVERVIEW.md) | Normalization, seam obstructions, competing constructions and their hypotheses. |
 | [Research plan](research-plan/PLAN.md) | The first selection, the assembly and its independent check, with a Gluck transfer in reserve. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-PSE` decisions and checks. |

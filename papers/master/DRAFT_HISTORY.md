@@ -111,3 +111,7 @@ Prepared for Edward B. Baker III by Claude (Anthropic, `claude-fable-5-2`, Cowor
 ## 29 November 2026 · Research planning
 
 Received the [half-PIC charge-one filling question](../master-2/research-progress/handoffs/TO_MASTER_HALF_PIC_INSTANTONS_20261129.md) for a bounded source and topology check in recognition. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+## 29 November 2026 · Scientific manuscript integration
+
+The master develops the `β` dictionary, finite-cover reduction, half-positive-isotropic representative, and attained-minimum tests. The first-series companions develop the two Miller–Schupp width exclusions, the marked native-cut comparisons, signed collar estimates and the physical Euler cap calculation. The integration uses the 27 November scientific and formalization results through `2056b01`. OpenAI Codex provided editorial assistance. Serving model and effort were unavailable. [Manuscript guide](manuscript/README.md)

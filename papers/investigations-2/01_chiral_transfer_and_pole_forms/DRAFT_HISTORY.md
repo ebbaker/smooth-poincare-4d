@@ -38,3 +38,5 @@ At the author's request, the investigation now owns [Chiral transfer and pole fo
 ## 29 November 2026 · Research planning
 
 Recorded the [fixed-end hypersymplectic triple pilot](../../master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md) as POLE-B05 within the existing investigation. Its quantitative test and any future branch depend on a specified deformation and end control. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+- 29 November 2026. Integrated the original marked atlas, cap traces, signed residual and first-column exterior tests in the [working manuscript](manuscript/chiral_transfer_and_pole_forms.tex) on baseline `2056b01`. Drafted for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort were unavailable.

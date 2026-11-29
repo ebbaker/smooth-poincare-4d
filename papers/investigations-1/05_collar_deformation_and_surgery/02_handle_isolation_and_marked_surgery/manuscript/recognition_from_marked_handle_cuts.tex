@@ -41,7 +41,7 @@
 
 \title{Smooth recognition from marked handle cuts}
 \author{Edward B. Baker III}
-\date{26 November 2026}
+\date{29 November 2026}
 
 \begin{document}
 \maketitle
@@ -2736,10 +2736,16 @@ s&64893/78125&2318687273/6103515625&220741/781250
 \]
 For reproducibility, choose the sign \((u,-v)\) with \(u,v>0\)
 and evaluate the Christoffel word
-\(\prod_{i=0}^{v-1}x^{\lfloor(i+1)u/v\rfloor-\lfloor iu/v\rfloor}Y\).
-The pairs \((u,v)\) in the two rows are respectively
-\((10,7),(4,3),(2,1),(6,5),(14,11)\) and
-\((5,3),(1,1),(7,5),(9,7),(11,9)\).
+\[
+ \prod_{i=0}^{v-1}x^{\lfloor(i+1)u/v\rfloor-\lfloor iu/v\rfloor}Y.
+\]
+The pairs \((u,v)\) for each first mover are
+\[
+\begin{aligned}
+ r:&\quad (10,7),(4,3),(2,1),(6,5),(14,11),\\
+ s:&\quad (5,3),(1,1),(7,5),(9,7),(11,9).
+\end{aligned}
+\]
 Both maxima are strictly below the indicated thresholds.
 
 For \(n\ge4\) use the unit-edge tree of the relevant free product.
@@ -2879,6 +2885,162 @@ closing and its inverse survive in this marking. The forward counts
 stay \((0,2,2)\) with zero births and zero cancellations. The
 free-homotopy representatives constructed above are used only in the
 sphere comparison.
+
+\subsection{The transported framed pair in the HMP cross-gluing}
+\label{sec:hmp-cross}
+
+Use the trefoil-on-the-phone Mazur fillings \(W,W'\) at parameter
+zero, glued by the Figure~3 dot exchange conjugated by the handle
+comparisons to the two original fillings
+\cite[Proposition 2.2 and Figures 1, 3 and 4]{HaydenMarkPiccirillo2021Mazur}.
+The closed cross-gluing \(W\cup(-W')\) is a homotopy sphere by
+contractibility of both pieces and the boundary gluing. Denote
+the outside dot by \(U\), the exchanged components by \(C,D\) and
+the other framed component by \(A\). The lower dots are \(U,C\)
+and the upper dots are \(U,D\). In the common zero-surgery chart
+retain the printed \(n-2=-2\) framing on \(A\). Reading the upper
+attachments backwards gives the disk-framed meridians \(\mu_C,\mu_A\);
+the old normal circle with its actual disk parameters becomes
+the filled core and its product disk after factor interchange
+\cite[Lemma 3.1]{HaydenMarkPiccirillo2021Mazur}.
+
+Take the order \(\mu_C,\mu_A,A,D\). The \(C,\mu_C\) pair cancels
+at the lower end, relative to a box about a regular arc of \(A\)
+away from the chosen cancellation support. This cancellation
+transports the entire \(A\)-tube and its framing, including any
+part meeting the support. The returned tube on the actual
+lower \(S^1\times S^2\) is denoted by \(T\). The \(D\)-solid
+torus survives the intervening comparisons in the common exterior
+with its product coordinates. The outgoing belt of \(D\) is
+its filled core. It meets the upper dotted-\(D\) belt sphere once
+geometrically and misses the \(U\)-belt. This allows upper
+cancellation. To specify the lower pair and the closing in
+this reduction, the following relative trace argument uses the
+full solid tori.
+
+The compact marked unit solid torus lies in an open extension of
+its attaching chart disjoint from the other closed attachments.
+An extension is obtained by continuing its outward radial vector
+field in a boundary collar. The tube lemma gives a uniform
+radius \(R>1\) in this clearance. Reparametrize the normal
+disk outside its unit disk to obtain a radius-two chart without
+changing the original attaching parameters. For example, for a
+smooth step \(\eta\) flat at zero and one, the radial diffeomorphism
+\[
+ w\longmapsto
+  \bigl(1+\eta((|w|^2-1)/(R^2-1))\bigr)w
+\]
+is the identity up to radius one and takes radius \(R\) to \(2R\).
+Precompose the enlarged chart by its inverse. Within the
+radius-two chart choose a monotone radial isotopy \(\Phi_t\)
+shrinking the whole radius-one tube to radius \(1/8\), supported
+away from radius two. At the isolated arc, take a transverse
+meridian with core radius \(1/4\), radial thickness at most
+\(1/16\), and sufficiently small longitudinal thickness. Its
+framing comes from the transverse disk and nearby parallel
+disks, each crossing the axis once. Its full tube \(b_1\)
+has radius strictly greater than \(1/8\) and below \(1/2\).
+The original meridian tube \(b_0=\Phi_1^{-1}b_1\), with the
+pulled-back disk framing, therefore lies in the full old annulus
+\(1<|w|<2\). This gives disjoint attachments already in the
+original marking. The transverse disk proves zero integral
+winding of the meridian core.
+
+The choice is a representative of the actual surgery dual:
+in the old \(A\)-filling \(D^2\times S^1\), continued across its
+attaching collar, the meridian tube is the product of its old
+normal circle with a small parametrized disk in the first
+factor. Shrink that disk in its parameters, isotope it to its
+derivative at its center, and move its center to the origin
+while matching the signed normal frame. The isotopy keeps
+the circle coordinate fixed and has support in the \(A\) filling
+with its collar. Thus it takes the entire disk-framed tube to
+a framed parallel of the surgery dual, including the inverse
+coordinates. This specifies a choice of auxiliary reverse
+meridian. A different preassigned thick meridian requires
+its own comparison.
+
+In a product collar \(X\times[0,1]\) before both attachments,
+use
+\[
+ K(x,s)=(\Phi_{\eta(3s-1)}x,s),\qquad
+ K^{-1}(x,s)=(\Phi_{\eta(3s-1)}^{-1}x,s).
+\]
+The inlet is fixed and the outlet agrees with \(\Phi_1\) on
+an open product germ. Use the identity in both attached handle
+coordinates. The resulting map transports both parametrized
+attaching germs. In local rim coordinates \(\sigma,u\) with
+\(\sigma\) the signed seam coordinate and \(u=|w|-1\), the
+unrounded domain is \(\min(\sigma,u)\le0\). Use the same smooth
+rounding in the transported charts, replacing the minimum by
+\((\sigma+u-\rho(\sigma-u))/2\), where \(\rho\) is an even
+smoothing of absolute value equal to it off a small interval.
+Its derivative in direction \((1,1)\) is one. The comparison
+and inverse are coordinate identities in these rounded
+charts. The outlet of the relative trace sends a belt
+parametrization \(o\) to \(e o\), with new closing \(qe^{-1}\),
+so its upper reverse remains \((qe^{-1})e o\tau=qo\tau\)
+under the factor interchange \(\tau\). This equality keeps
+the entire parametrized belt in either order.
+
+The surviving pair is the transported \(a=A,b=\mu_A\).
+The new lower group has one generator. Since the closed
+first homology is zero and \(b\) has winding zero, orient
+\(a\) to have winding one. Attach \(b\) first. It is a
+disk-framed unknot in a ball of the lower boundary, so its
+actual intermediate boundary is \(\#_2(S^1\times S^2)\).
+The orientation-preserving identity from this manifold
+with a positive-scalar-curvature metric has degree one.
+The closing in these coordinates is
+\(q=\partial\Xi_+\,\delta\,\partial J\), with inverse
+\((\partial J)^{-1}\delta^{-1}(\partial\Xi_+)^{-1}\), where
+\(J\) transports back across the lower cancellation,
+\(\delta\) is the comparison at the last \(D\), and \(\Xi_+\)
+is the upper cancellation. The collars carry opposite
+outward signs. The marked mixed recognition argument
+applies to this actual cut. This proves recognition for
+the specified boundary map.
+
+The formal relative-trace calculation verifies the two
+full tube germs, the stationary isotopy and its inverse,
+the old annulus, and the induced comparison on the handle
+adjunction. The Figure~3 lower and upper cancellations
+in the actual surgery chart supply separate geometric inputs.
+The smooth rounded comparison above uses the specified
+common transported smoothing.
+
+\subsection{The winding-one cut in a twisted cork double}
+\label{sec:akbulut-yasui-cut}
+
+In the Figure~1 twisted double \(W_1\cup_{f_1}(-W_1)\),
+Akbulut and Yasui identify the standard double and the
+meridian giving the cancellation
+\cite[Definitions 2.3 and 2.5 and Lemma 2.6]{AkbulutYasui2012Corks}.
+Write \(U\) for the lower dot and \(B\) for the framed
+component, with linking number one. Reading the other
+filling backwards in the common zero-surgery chart gives
+a disk-framed meridian \(a\) of \(U\) whose disk misses
+\(B\). Attach \(a\) first and slide \(B\) once over the
+oppositely oriented framed parallel of \(a\). The slide
+makes \(b\) of winding zero. On the actual first cut the
+parallel bounds the meridian disk of the new torus,
+so the slide isotopy there gives a full pending-tube
+comparison, with inverse. If \(L\) is the resulting outlet
+comparison and \(\gamma\) is the previous closing, take
+\(q=\gamma L^{-1}\). Then \(q\,o_b\tau=\gamma o_B\tau\)
+is the product core in the untouched upper dotted-\(B\)
+sector. Its geometric belt intersection is one, as is
+that of the lower \(a\). Both sides of the same native
+cut are balls by handle cancellation
+\cite[Theorem 5.4]{Milnor1965HCobordism}. The boundary
+comparison extends across a ball by the components
+theorem for diffeomorphisms of \(S^3\)
+\cite{Hatcher1983Smale}. Matching the two ball comparisons
+to round hemispheres makes this marked cut totally
+geodesic with scalar curvature six. The inverse lower
+boundary map supplies a degree-one source on the actual
+winding-one cut. This specifies the cut in the known
+standard twisted double.
 
 \section{Metric criteria on the given levels}\label{sec:bands}
 These criteria give PSC domination for the actual slice
@@ -3562,6 +3724,12 @@ hypothesis \cite{Baker2026MarkedHeights,Baker2026ChiralMaster,Baker2026CollarPro
 
 \begingroup
 \raggedright
+The marked HMP and Akbulut--Yasui sections were integrated
+on 29 November 2026 from the 27 November master derivations and
+formalization E52--E54 at \texttt{2056b01}. Editorial assistance
+was provided by OpenAI Codex. The serving model and effort were
+unavailable.
+
 \bibliographystyle{unsrturl}
 \bibliography{references}
 \endgroup

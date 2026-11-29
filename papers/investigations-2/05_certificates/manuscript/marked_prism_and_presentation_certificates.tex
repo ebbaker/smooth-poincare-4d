@@ -1,0 +1,752 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\word}[1]{\texttt{#1}}
+\newcommand{\rec}[2]{#2\footnote{\nolinkurl{#1}}}
+\title{Recognition certificates for marked prism closings and a presentation sphere}
+\author{Drafted for Edward B. Baker III with OpenAI Codex assistance}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The original section framing of the quaternionic prism constructions at cyclic
+orders eleven and seventeen gives the standard smooth four-sphere. We
+derive the orbit groups for the two section framings tested at each order and
+give the smooth transfer from the finite orbit groups. The opposite original
+framings have infinite intermediate orbit groups and their smooth types
+remain open. For the minus Miller--Schupp presentation sphere we describe
+the marked thickening and separate the reported connection to the
+Akbulut--Kirby presentation from exact bounded search and held-relator
+obstructions.
+\end{abstract}
+
+\paragraph{Evidence.}
+This editorial draft uses the certificate records and Master-2 intake at
+\word{2056b01}, within the audit range \word{841d606..2056b01}. Exact
+serving variant and reasoning effort of the editorial pass are unavailable.
+The prism results are replayed project theorems on their stated inputs.
+Finite search conclusions use separately checked certificates. The
+\rec{../research-progress/REGISTER.md}{certificate register} and the
+\rec{../notes/IMPORT_LEDGER.md}{import ledger} record the individual evidence
+and formal dependencies. Repository paths in the footnotes are
+relative to this manuscript's source directory.
+
+\section{The two marked prism sections}\label{sec:mark}
+Write $D_{2m}$ for the dihedral group of order $2m$, with the order-two
+degeneration at $m=1$. In the smooth oriented category, let
+$Y_d=S^3/(Q_8\times C_d)$, with the action $(A,z^r)q=Aqz^{-r}$
+and $z=e^{2\pi i/d}$, for $d=11,17$. Orient $S^3$ as the unit
+quaternion boundary. Put $n=(i+j+k)/\sqrt{3}$ and
+$J(q)=e^{n\pi/3}qj^{-1}$. The mapping torus $N_d$ has convention
+$[u+1,q]=[u,Jq]$, with an effective, locally free suspension circle
+action of period six. Fix $p_0jp_0^{-1}=n$ and
+$p_0ip_0^{-1}=(i-j)/\sqrt2$. Use the section
+$\gamma(u)=[u,p_0e^{j\pi u/6}]$.
+
+The orbit projection of $\gamma$ is the regular knot $\ell$ given by the
+image of $p_0e^{j\mathbb R}$ in $Y_d/\langle J\rangle$. Indeed, an
+intersection of that lifted circle with a deck translate would give
+$\cos(4\pi r/d)=n\cdot\operatorname{Ad}_A n$, with the right side $1$
+or $-1/3$. Twice the cosine is an algebraic integer, so equality requires
+the first case. The remaining stabilizer acts by translations along the
+circle, with the period of the effective translation $\pi/6$. In the
+native tube write
+\[
+ q=p_0(\cos r\,e^{jv}+\sin r\,e^{j\xi}i),\qquad
+ a:(\Delta v,\Delta \xi)=(\pi/6,-5\pi/6),\qquad
+ \mu:(0,2\pi).
+\]
+Here $a$ records the $J^{-1}$ identification and $\mu$ is positive.
+In the suspension take $v=\pi u/6$ and
+$\xi=(-5\pi/6+2\pi s)u+\arg w$ for the normal disk variable $w$,
+together with the suspension orbit coordinate $\sigma$. The section is
+$w=\sigma=0$. Increasing
+$s$ by one rotates its normal three-frame through a full turn about
+the orbit direction. This is the generator of $\pi_1(SO(3))$. We write $\Sigma_s(d)$ for
+the original section surgery in the framing so obtained.
+
+\subsection{Orbit filling and signed peripheral words}
+The following reconstruction uses the
+\rec{../notes/E02_PRISM17_MARKED_EXTERIOR.md}{order-seventeen marked exterior}
+and the \rec{../reviews/E07_MARKED_FAMILY.md}{two-order geometric replay}.
+In the even cover of the orbit quotient the generic Hopf period is
+$P=\pi/d$. With connection $\alpha=\langle q^{-1}dq,i\rangle$, the
+curvature on the unit angular Hopf base is $-\omega/2$. The base has
+degree-12 tetrahedral quotient. The curvature integral in fibre turns
+is $-d/6$. The two order-three cones have fractional fibre turn $2/3$,
+and the order-two corner has turn $1/2$. Choose the section with zero
+integer corrections at the order-three pair, using the fixed mirror
+interval and reflection. Stokes' theorem yields the corner integer
+$n_2=(d-11)/6$ and $k=2n_2+1=(d-8)/3$.
+
+The projected geodesic in this even cover has one double point with
+positive ordered tangent determinant and a clockwise order-three lobe.
+The lobe has area $\Omega=\arccos(1/3)-\pi/3$. The horizontal height
+increment in fibre turns is $2/3-\Omega/(2P)$. With
+$\vartheta=\arccos(1/\sqrt3)$ this is
+$d\vartheta/\pi-(d-2)/3$, strictly between zero and one half for
+$d=11,17$. For example,
+$15/16<\vartheta<31/32$ by the alternating cosine series, and
+$31/10<\pi<22/7$ bounds both comparisons. This fixes the crossing
+height order and permits interpolation to the equivariant lobe model
+\[
+ x=2\sin t,\qquad v=\sin 2t,\qquad \theta=-H\cos t,
+ \qquad 0<H<1/4.
+\]
+The mirrored half is given by $(x,v,\theta)\mapsto(-x,v,-\theta)$.
+The quotient transverse disk has coordinate
+$X+iY=\cosh(cx+2\pi i\theta)$, $c>0$. The two old strands are
+$X=\pm1,\ Y=0$. The regular knot $L$ projects to a simple oval in
+that disk and its ball push is in the $v$ direction. The second
+ordinary component $F$, the core of the exchanged product tori,
+is represented before quotient by $x=x_F,\ v=0$, $0<x_F<2$.
+It has the product fibre as its zero longitude.
+
+To read the $L$ framing, the positive Hopf push $qe^{i\epsilon}$ on
+the native tube has $\xi=v$. On the two-fold lift of the section this
+has class $2a+\mu$. In the $(x,v,\theta)$ model put
+$g^2=(x')^2+(v')^2$. The ball push modulo the tangent has components
+$(-v'\theta'/g^2,-x'/g)$ in the oriented normal frame whose first
+direction is $\partial_\theta$. These turn once positively: at
+$t=\pi/2,3\pi/2$ the second component changes sign and the first is
+respectively positive and negative. The ball longitude upstairs is
+$2a+2\mu$, giving
+\[
+ \mu_L=\mu,\qquad \lambda_L=a+\mu,\qquad
+ a+s\mu=(s-1)\mu_L+\lambda_L .
+\]
+For the ordinary filling, erasing the two old strands gives the
+negative Hopf link $F,L$. One reads its two negative crossings from
+the circles of radii $2,3/2$ centered at $0,1$ in the $(X,v)$ projection,
+with $v=Y$ on $F$ and $v=-Y$ on $L$. Then
+$\mu_F=-\lambda_L,\ \lambda_F=-\mu_L$. The $F$ meridian after filling
+is $3\mu_F-2\lambda_F=2\mu_L-3\lambda_L$, so the two meridian vectors
+have determinant $3s-1$. The ordinary manifolds at $s=0,1$ are
+$S^3$ and $L(2,1)=\mathbb{RP}^3$, respectively. The equation
+$|3s-1|=1$ singles out $s=0$ among the integer slopes.
+
+The outer pillowcase has translation basis $(d_2,f)$ in the section and
+positive fibre directions. Its solid-torus angular coordinates in
+turns, in terms of $(x_0,\theta)$, are
+\[
+ ((k+1)x_0/2+\theta,\ kx_0+2\theta).
+\]
+The determinant is one and the second coordinate vanishes on the
+primitive meridian $2d_2-kf$. The half-turns of the front rectangle
+at $(0,0),(0,1/2),(1/2,0),(1/2,1/2)$ have based meridians
+$b_T,c_T,b,c$. Their products give $d_2=bb_T$ and $f=c_Tb_T$.
+The apparent swap of bottom ends between the two orders follows from
+the first angular coordinate at $x_0=1/2$. The translations and one
+half-turn generate the filled corner orbifold group, with the meridian
+as the sole new relation.
+
+With all meridians positive and the front paths from $Y>0$, the
+ordered over-meridians under $F,L$, the old plus strand and the old
+minus strand are respectively $(c,b,L),(b_1,F),(L,F),(F)$.
+Each crossing has sign $-1$. The longitude collects inverse letters,
+and each outgoing under-meridian is conjugated by the inverse of
+its longitude contribution. This gives
+\[
+\begin{gathered}
+ b_1=LbL^{-1},\qquad b_T=Fb_1F^{-1},\qquad c_T=FcF^{-1},\\
+ \lambda_F=c^{-1}b^{-1}L^{-1},\qquad \lambda_L=b_1^{-1}F^{-1},\\
+ G_s(d)=\langle F,L,b,c\mid b^2=c^2=1,\ [F,\lambda_F]=[L,\lambda_L]=1,\\
+ \hspace{37mm}F^3=\lambda_F^2,\ (bb_T)^2(c_Tb_T)^{-k}=1,\
+ L^{s-1}\lambda_L=1\rangle .
+\end{gathered}
+\]
+The new dual core is regular. The only cone relations in this
+presentation are on the two old strand meridians.
+
+\subsection{Exact group reductions}
+At $s=0$ the last relation gives $L=F^{-1}b$. Then $b_T=b$ and
+$\lambda_F=cF$. Commutation gives $[F,c]=1$, so
+$F^3=(cF)^2=F^2$ and $F=1$. Conversely $F=1,L=b$ satisfy the
+original presentation when $b,c$ are involutions with $(cb)^k=1$.
+Therefore $G_0(d)=D_{2k}$. The powers of $r=cb$ and their products
+with $c$ give at most $2k$ normal forms. For $k=1$ the nontrivial
+involution survives, and for $k=3$ the two generators map onto the
+adjacent transpositions of $S_3$.
+
+At $s=1$, $\lambda_L=1$ implies $F=b_1$ with $F^2=1$. Write
+$q=\lambda_F$ so that $F=q^2$, $q^4=1$. The longitude formulas
+give $L=qc,\ b=cq^2c,\ b_T=q^2,\ c_T=q^2cq^2$. Thus
+$bb_T=(cq^2)^2,\ c_Tb_T=(cq^2)^{-1}$. The substitutions in reverse
+satisfy the original relations, including $F^3=\lambda_F^2$ and
+both peripheral commutators. The resulting group is
+\[
+ G_1(d)=\langle q,c\mid q^4=c^2=(cq^2)^{4+k}=1\rangle
+       =C_4*_{C_2}D_{2(4+k)} .
+\]
+Here the shared involution is $q^2$. It has index two in $C_4$ and
+index $4+k$ in the dihedral factor. The normal form theorem for
+amalgamated products gives an infinite sequence $(qc)^j$ with
+distinct reduced lengths. The abelianization has $c=-2q$ by
+oddness of $4+k$ and is $C_4$.
+
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+$d$ & $G_0(d)$ & $G_1(d)$ & $G_0(d)^{\rm ab}$ & $G_1(d)^{\rm ab}$\\
+\midrule
+11 & $C_2$ & $C_4*_{C_2}D_{10}$ & $C_2$ & $C_4$\\
+17 & $S_3$ & $C_4*_{C_2}D_{14}$ & $C_2$ & $C_4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Killing the old meridians gives ordinary groups $1$ at $s=0$
+and $C_2$ at $s=1$. The original signed actions and finite checks accompany the
+\rec{../notes/E03_MARKED_SWEEP.md}{four-filling record}. The order-eleven
+group supplies a counterexample to a universal $S_3$ rule for this actual
+longitude.
+
+\section{From the finite orbit groups to smooth recognition}
+\begin{theorem}[Replayed project theorem]
+For $d=11,17$, both $\Sigma_s(d)$, $s=0,1$, are smooth oriented
+homotopy spheres, and $\Sigma_0(d)$ is orientation-preservingly
+diffeomorphic to $S^4$.
+\end{theorem}
+
+\begin{proof}
+The stable letter of the actual mapping torus is the section. Its
+action cycles the quaternion units and inverts $C_d$. Circle
+surgery kills the normal closure of the stable letter, in either
+framing. The common quaternion image then satisfies $i^2=i$,
+and $z=z^{-1}$ kills the odd cyclic factor. The resulting manifold
+is simply connected with Euler characteristic two. Oriented duality,
+Hurewicz and Whitehead give a homotopy sphere.
+
+For the $a$ framing work first with corners in the regular product
+tube $S^1_a\times I\times D^2_w$, with $I$ a small orbit interval.
+Let $I'$ be its complementary orbit interval. After section surgery
+the pieces
+$S^1_a\times I'\times D^2_w$ and
+$D^2_a\times\partial I\times D^2_w$ make an embedded
+$S^2\times D^2_w$. Sphere surgery replaces this piece by
+$(D^2_a\times I')\times S^1_w$. It joins the remaining local piece
+$D^2_a\times I\times S^1_w$ to give
+$S^1_\sigma\times D^2_a\times S^1_w$ with the inherited outer marking.
+The intermediate manifold $W$ has a locally free effective action
+by rotation in $\sigma$ on this product. The reverse circle $\delta$
+is the core of the inserted $D^3\times S^1_w$, with its product
+framing. The old order-two orbit $e$ survives and the new core is
+regular. This product argument also constructs the intermediate
+for the opposite original framing using the corresponding longitude.
+
+Let $U$ be the complement of the sphere tube in the homotopy
+sphere. The pair sequence and the Thom isomorphism identify
+$H_1(U;\mathbb Z)$ with $\mathbb Z$ generated by the sphere meridian.
+Gluing $D^3\times S^1_w$ gives $H_1(W;\mathbb Z)=\mathbb Z$
+generated by $\delta$. The principal orbit $h$ is central by the
+action cylinder. The Borel fibration for the action gives
+$\pi_1(W)/\langle h\rangle=G_0(d)$. With coherent basing,
+$e^2=h^{\pm1}$ by the local order-two slice.
+
+At $d=11$ the quotient by the central subgroup is cyclic, so
+$\pi_1(W)$ is abelian: lifts of one generator and the central
+subgroup generate it. Thus $\pi_1(W)=\mathbb Z$, with $h$ of degree
+$\pm2$ and $e$ primitive. At $d=17$ the quotient is $S_3$.
+Abelianizing gives $|\deg h|=2$. Therefore
+$[\pi_1(W),\pi_1(W)]$ maps isomorphically onto $A_3$: its intersection
+with $\langle h\rangle$ is trivial by degree. A degree-one lift
+splits the degree map and acts on $A_3$ by inversion. In
+$C_3\rtimes_{\mathrm{inv}}\mathbb Z$, conjugating a degree-one
+element by $v^j$ for $v$ generating $C_3$ changes its first coordinate
+by $2j$ modulo three. Hence all degree-one elements are conjugate.
+In both cases orient $e$ to represent the free homotopy class of
+$\delta$.
+
+A smooth free homotopy of parametrized circles in a smooth
+four-manifold can be made an isotopy relative to the ends. The
+distinct-point equal-time parameter domain has dimension three and
+the coincidence diagonal has codimension four. The vanishing
+vertical derivative condition has codimension four on a
+two-dimensional domain. Isotopy extension then carries the
+specified inverse framing onto $e$. In oriented slice coordinates
+the action has the form
+$(z,y)\mapsto(u^m z,R_{j\arg u}y)$, with $|m|=2$ and $j$ odd,
+where $R$ rotates the normal disk about its fixed axis. A full
+axial turn of the framing changes $j$ by $\pm m$ and represents the
+other normal framing class. In either class the rotation action
+extends over $D^2\times S^2$ by the same formula on the two factors.
+A principal orbit in the complement gives effectivity. The recovered
+closed smooth simply connected four-manifold has this action and
+$b_2=0$. Galaz-García--Searle, Theorem 3.2 \cite{GGS}, give its
+diffeomorphism type as a connected sum with factors
+$S^4,\ \pm\mathbb{CP}^2,\ S^2\times S^2$. Additivity of $b_2$
+leaves $S^4$. If necessary compose with a reflection to preserve
+orientation.
+\end{proof}
+
+The two inverse framings used in the slice argument are framings
+of $\delta$ in $W$. For the original framing $a+\mu$, the marked
+intermediate instead has the infinite orbit group computed above.
+The proof gives no recognition conclusion for that original framing.
+The \rec{../reviews/E10_ELEVEN_TRANSFER.md}{eleven replay} and
+\rec{../notes/E04_EVEN_PRISM_CERTIFICATE.md}{seventeen transfer} retain the
+actual inverse attachment. Teragaito's earlier PL existence result
+\cite[pp.~117--118]{Teragaito} has an order-eleven fibre, with no
+identification there of the marked geodesic and its original framing.
+
+\subsection{The original order-seven comparison}
+Jabłonowski's v2 preprint \cite[\S\S7.4, 8.3]{Jablonowski} uses the
+clasp-belt longitude at $s=0$ and one negative meridian turn at $s=-1$.
+Use the original positive meridians $a_7,b_7,c_7$ of $J,W',\ell_A$,
+abbreviated to $a,b,c$ in this paragraph. Remark 8.12 uses
+\[
+ u=b^{-1}ab,\quad d=c^{-1}ac,\quad w=c^{-1}a^{-1}bac,\quad v=uwu^{-1},
+\]
+with $d=vuv^{-1}$, $b=wvw^{-1}$, $c=b^{-1}aca^{-1}b$. The
+fillings impose $a^3bv^{-1}c^{-1}=1$ and $c^sa^{-1}b=1$.
+The cone relation is $b^2=1$. At $s=0$ one has $b=a$,
+$u=a,\ w=d$, and the $J$ filling gives $c=v$, an involution.
+The definition of $v$ then gives $aca=cac$. In reverse, these two
+involutions and the braid relation satisfy the original equations
+with $b=a$. The reduced group is $S_3$ by the dihedral normal
+forms and the adjacent transpositions. At $s=-1$, first omit
+$b^2=1$. Here $b=ac$, $u=d$, $w=b$ and $b=wvw^{-1}$ gives $v=b$.
+The $J$ filling gives $c=a^3$ and therefore $b=a^4$. These
+substitutions also solve all the original equations, giving an
+infinite cyclic cone-free group, \emph{with positive old meridian
+$a_7^4$}. Restoring the cone relation gives $C_8$. The two full
+reductions and the independent coset enumerations are recorded in
+\rec{../notes/E12_ORDER_SEVEN_PRIMARY_REPLAY.md}{E12} and
+\rec{../research-progress/handoffs/RETURN_CERT_E13_20261127.md}{E13}.
+The source recognizes both original four-dimensional outputs as
+standard, with the two slopes compared to an unordered pair of named
+outputs. The positive and negative single turns give the same relative
+three-framing class. Their integer orbit slopes still differ.
+At order seventeen the tube investigation gives an infinite
+orbit group at every odd integer slope, including $a-\mu$,
+whose abelianization is $C_8$.
+\rec{../../../investigations-1/08_cut_geometry_and_chirality/03_tubes_and_exteriors/notes/ORDER_SEVENTEEN_FRAMINGS.md}{Order-seventeen slope comparison}.
+
+
+\section{The marked minus presentation sphere}
+Write capitals for inverses in $F_2=\langle x,y\rangle$. The input is
+\[
+ P=(\word{XyyxYYY},\word{XyxxYXX}).
+\]
+It presents a perfect group because its exponent rows have determinant
+$-1$. The first relator is $x^{-1}y^2x=y^3$. Miller--Schupp,
+Theorem 1 \cite{MS}, applies to the two generators and the coprime
+positive powers $2,3$ in this relation, so the group is trivial.
+
+In the marked five-dimensional model the zero- and one-handles form
+$V=F\times D^3$, with $F$ a planar disk of radius four with disks of
+radius $1/4$ removed at $(-1,0),(1,0)$. Positive travel across
+upper strips from right to left reads $x,y$. The planar based
+paths $L_x(v)=(-1+\cos(2\pi v),\sin(2\pi v))$ and
+$L_y(v)=(1-\cos(2\pi v),-\sin(2\pi v))$ meet the respective strip
+once, miss the other, and begin at $(0,0)$. For $i=1,2$ let $c_i(t)$
+traverse the seven signed letters of row $i$ in equal slots,
+using smooth monotone time with flat endpoints in each. For
+$p(\phi,\theta)=(\sin\phi\cos\theta,\sin\phi\sin\theta,\cos\phi)$
+the framed attaching tubes are
+\[
+ \Phi_i(t,u,v,w)=
+ \left(c_i(t)+\tfrac1{16}(u,v),
+ p\bigl(\phi_i+\tfrac1{16}w,2\pi t\bigr)\right),
+ \qquad (\phi_1,\phi_2)=(\pi/3,2\pi/3).
+\]
+These are disjoint embedded charts through normal radius $5/4$.
+Indeed their latitude bands are disjoint, longitude recovers $t$,
+and subtracting $c_i(t)$ and $\phi_i$ gives the normal coordinates.
+The least distance from either hole center is at least $1-5/64$
+and the largest radius from the outer center is at most $2+5/64$.
+The charts therefore avoid the corner rounding. The transverse frame
+is fixed by these normal coordinates. In the outward oriented
+boundary the seam from each cap $D^2\times S^2$ is
+$(e^{2\pi it},p)\mapsto\Phi_i(t,p)$, with the direction of the
+normal collar given by positive radial displacement on the exterior.
+The cap and exterior have opposite boundary orientations. Its
+belt is $\{0\}\times S^2$. The inverse surgery removes this cap
+and uses the same seam map to restore $S^1\times D^3$. The
+inverse coordinates are the longitude, latitude difference and
+planar difference above. The
+\rec{../notes/E06_PRESENTATION_HANDLES.md}{framed handle record} contains
+the full orientation and spin signs and the checked coordinate tables.
+
+The handlebody retracts to the presentation complex. It is simply
+connected and has trivial reduced homology, using the unimodular
+cellular boundary map in degree two, hence is contractible. Its
+boundary is the specified smooth oriented sphere $\Sigma_P$ by the
+marked model. Gay--Kirby, \S4.1 and Lemma 4.7 \cite{GK}, give the
+unmarked uniqueness of the smooth five-dimensional presentation
+thickening and identify its boundary with the smooth identity
+double of a four-dimensional lower handle realization. A
+presentation equivalence used below compares unmarked thickenings.
+A relative comparison would also need a transport of the two
+attaching charts, the two belts, and any exterior ball and pole
+selected from the original model.
+
+\subsection{Endpoints and bounded fixed-generator moves}
+Under $y\mapsto y^{-1}$ the native pair becomes
+$(\word{XYYxyyy},\word{XYxxyXX})$. Invert the first word and
+rotate its first three letters to the end. Rotate the initial
+letter of the second word to the end. This gives
+\[
+ P_1=(\word{XyyxYYY},\word{YxxyXXX}),\qquad
+ A_{\rm AK}=(\word{xyxYXY},\word{xxxYYYY})
+\]
+where $A_{\rm AK}$ is the ordered Akbulut--Kirby target
+$\mathrm{AK}(3)$. There is also a fixed-generator native-to-symmetric
+move ledger in Carreras, Theorem 1 \cite{Carreras}. Shehper et al.,
+\S3.3 \cite{Shehper}, report the symmetric $n=2$ equivalence to
+$\mathrm{AK}(3)$. Their second relator in the $x^{-1}w$ convention
+is \word{XXXYxxy}, a rotation of \word{YxxyXXX}. The
+\rec{../../../master-2/reviews/E17_N2_SOURCE_AUDIT_20261129.md}{source audit}
+locates this claim and distinguishes Carreras's exact $n=3$ paths
+from the reported $n=2$ link assumed in his Corollary 5. An exact
+elementary path to the target would identify the corresponding
+five-dimensional thickenings by the handle moves, and then give
+the unmarked $\Sigma_P\cong S^4$ using Gompf's recognition of the
+AK thickening \cite{Gompf}, recorded in Gabai's Remark
+13.5(ii) \cite{Gabai}. A moves-only certificate from $P_1$ to the
+AK endpoint is still outstanding in the cited records.
+
+A based certificate keeps the ordered freely reduced relators
+and the exact typed elementary operations. For example the
+\rec{../notes/E05_BOUNDED_AC_BALL.md}{four-move trial} from $P$
+allows inversion, a right product with the other relator or its
+inverse, one-letter conjugation and at most one stabilization
+operation, with total freely reduced length at most 16 at each
+vertex. Keeping the spent stabilization budget in the state,
+breadth-first layers have $1,11,52,163,401$ states. All legal
+successors are expanded per layer, and no ordered goal $(x,y)$
+occurs. These bounds specify the whole exclusion, including the
+absence of a stabilization followed by its inverse within the
+single-operation budget.
+
+In a group-order certificate a transitive action on $N$ ordered
+rows proves a lower bound of $N$. An upper bound requires,
+for each row and signed generator, an identity in the presented
+group from that row's word times the generator to the next row's
+word. Induction on input word length then gives completeness of
+the $N$ representatives. The framed-diagram certificate also
+requires disjoint handle attachments, their framings and both
+gluing directions. The
+\rec{../reviews/E09_FORMAT_HANDLE_REPLAY.md}{format replay}
+checks these three finite formats on the original trials, including
+the supported prism action and the explicit presentation
+attachments above.
+
+\subsection{The cyclic graph and basis joins}
+For the remaining calculations a state is the unordered pair of
+signed relator conjugacy classes. Choose the least rotation among
+each cyclic word and its inverse and then sort the two words.
+Cyclic height is their total cyclically reduced length. An edge
+multiplies one signed representative by an arbitrary independent
+signed conjugate of the other and takes the resulting canonical
+pair. This graph keeps the generator basis fixed.
+
+\begin{lemma}[Exact bounded adjacency]
+For a vertex of height at most $H$, the outgoing edges at height
+at most $H$ are obtained by the following enumeration. Try each
+choice of unchanged class and all signed rotations $R,S$ of the
+changed and unchanged class. Include the cyclic reductions of $RS$
+that fit the height bound. Also include $RgSg^{-1}$ for nonempty
+reduced connectors $g$ with all four cyclic junctions reduced
+and $2|g|\leq H-|R|-2|S|$.
+\end{lemma}
+\begin{proof}
+Exponent rows remain unimodular under the moves, so the two
+chosen factors are nontrivial and act on the free Cayley tree
+with axes. Simultaneous conjugation from a common vertex of the
+axes makes them signed rotations. For disjoint axes choose the
+endpoints of the shortest bridge as their respective basepoints.
+Conjugating the product from the first endpoint gives $RgSg^{-1}$.
+The bridge leaves both axes by off-axis edges, which is precisely
+the reduction condition at the four junctions, and the output
+height is $|R|+2|S|+2|g|$. Both enumerated products are allowed
+multiplications. In either case the inverse edge multiplies
+by the inverse of the chosen representative of the unchanged
+class. In the disjoint case it is also seen by rotating
+$RgSg^{-1}$ to $g^{-1}RgS$ and using $S^{-1}$, so the full graph
+is the undirected closure of the signed-rotation product graph.
+\end{proof}
+
+For a rank-two basis change use Nielsen's kernel theorem
+in the formulation of Kassel--Reutenauer \cite[proof of Prop.~1.12,
+Thm.~3.2 and Cor.~3.3]{KR}. The substitution with exponent rows
+$M$ takes the ordered relator matrix $B$ to $BM$.
+For each signed order of a relator pair, lift $B^{-1}$ by the
+Euclidean Nielsen operations and choose the least rotation of
+each resulting ordered cyclic word. The least of these normalized
+pairs over the eight signed orders is an exact basis-orbit key.
+Indeed two lifts of a unimodular matrix differ by an inner
+automorphism and act identically on conjugacy classes. A
+substitution relating pairs with rows $B,B'$ has matrix $B^{-1}B'$,
+so the two normalizations agree on cyclic classes. Conversely,
+an equal key composes the left normalization with the inverse
+of the right one, with the chosen signed orders, to give a
+relating substitution.
+
+At height 22 an independent terminal check uses instead
+the AK rows $A=((1,-1),(3,-4))$. Every possible image matrix $B$ in
+the bound is integral unimodular with $\sum |B_{ij}|\leq22$, and
+its substitution matrix is uniquely $A^{-1}B$. Among 2,376 such
+matrices 120 lifts give actual cyclic height at most 22,
+representing 60 distinct canonical target images. The complete
+$P_1$ component misses them. The
+\rec{../notes/E17_AK_TERMINAL_ORBIT_20261129.md}{terminal list} and
+\rec{../reviews/E18_AK_TERMINAL_BASIS_REPLAY_20261129.md}{independent replay}
+record the lifts and their exact words.
+
+The exhaustive finite comparisons below use the exact adjacency
+lemma or the indicated directed modification. Closure and
+nonintersection are checked on the state sets. Counts summarize
+the certificates.
+\begin{center}
+\small
+\begin{tabular}{@{}p{.39\linewidth}p{.54\linewidth}@{}}
+\toprule
+Bounded graph or middle step & Certificate outcome\\
+\midrule
+Signed-rotation outgoing graph at height 18 &
+99 vertices from $P_1$ and 2,128 from AK.\\
+Full conjugate-product graph from $P_1$ at heights 18, 20, 22 &
+99, 945, 21,900 vertices. No signed-generator target, and at 22 no
+arbitrary terminal basis image of AK.\\
+Full graph with one arbitrary middle basis change &
+Complete native height-24 component with 141,740 states misses the
+AK height-18 component's 299 basis-orbit keys from 2,128 states.\\
+Directed interleaving, native height 26 and AK height 24 &
+The two complete directed searches yield 226,549 and 157,146
+disjoint exact middle basis keys.\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the directed interleaving test, signed generator changes and
+the four right Nielsen twists are used in the reduction after
+each product. Traverse the equal-height plateau, restart at the
+first strict shortening, and otherwise take the least plateau
+representative. Emit products from every retained equal-height
+plateau representative and enforce the height bound before
+the reduction following a product. This rule does not enumerate
+every interleaving of generator changes and products. The
+\rec{../reviews/E27_INTERLEAVED_AND_HELD_REPLAY_20261129.md}{independent replay}
+compares full sets and rechecks based ledgers. The earlier
+\rec{../notes/E16_N2_CONJUGACY_HEIGHT.md}{capped sweep} at height
+24 was subsequently completed under the rule of the full
+conjugate-product graph by
+\rec{../notes/E19_TWO_ENDED_BASIS_20261129.md}{the two-ended comparison}.
+In the separate $\mathrm{MS}(3,w)$ control
+\[
+ K_3=(\word{XyyyxYYYY},\word{XYxxY}),
+\]
+five canonical products expand to exactly 47 ordered
+fixed-generator elementary moves to $A_{\rm AK}$, with cyclic
+peak 19 and based peak 23. In reverse, from the canonical AK
+pair, the successive pairs after each cyclic product are
+\[
+\begin{array}{c@{\quad}ll}
+1&\word{XXXyyyy}&\word{XXyyyXYxy}\\
+2&\word{XXyyyXYxy}&\word{XYxYYYxyyy}\\
+3&\word{XYYxyXyyy}&\word{XYxYYYxyyy}\\
+4&\word{XYYYxyyyy}&\word{XYxYYYxyyy}\\
+5&\word{XXyxy}&\word{XYYYxyyyy}.
+\end{array}
+\]
+Each step uses an empty connector. Inverting the product step
+and expanding the cyclic rebasings into single-letter
+conjugations gives the ordered ledger with five right products,
+five inversions and 37 conjugations. The height-18 component of $K_3$ has
+292 states and 136 orbit keys, of which 28 occur in the AK
+component's 299 keys. The combined 407 keys miss the complete
+native height-24 component. The full elementary ledger and its
+\rec{../reviews/E24_SEED_REPLAY_20261129.md}{non-author replay}
+start at $K_3$.
+
+\subsection{Obstructions with a designated relator held}
+\begin{lemma}
+Let $(h,u)$ and $(h,v)$ be pairs in $F_2$. Suppose every basis
+automorphism preserving the signed cyclic class of $h$ is inner.
+If the images of $u,v$ are not conjugate up to inversion in
+$F_2/\langle\!\langle h\rangle\!\rangle$, then no sequence between
+the pairs can keep the designated relator (up to signed conjugacy
+and simultaneous basis changes) and only change its partner by
+relator moves.
+\end{lemma}
+\begin{proof}
+A product of the partner with a conjugate of $h^{\pm1}$ preserves
+its image in the held quotient. Relator conjugation and inversion
+preserve its signed conjugacy class. A simultaneous substitution
+carries this quotient to the quotient by the substituted held
+word. The composite around a sequence with the prescribed
+endpoints must preserve the signed cyclic class of $h$. It is
+inner by hypothesis, so it preserves the partner's signed
+conjugacy class in the original quotient.
+\end{proof}
+
+To bound the stabilizer of each held word in the comparison,
+normalize its primitive exponent row to $(0,1)$ by Nielsen
+operations. A matrix stabilizing the signed class has rows
+$(\varepsilon,k),(0,\delta)$ with $\varepsilon,\delta=\pm1$,
+so use the lift $x\mapsto x^\varepsilon y^k$, $y\mapsto y^\delta$.
+For consecutive $x$-letters with signs $s,s'$, their gap $y^r$
+takes exponent $\delta r+k(s+s')/2$. Opposite-sign gaps were
+nonzero and remain so. Equal signs leave an uncancelled pair
+of $x$-letters even if a gap vanishes. Thus the $x$-count
+persists in cyclic reduction. If $L_y$ is the original total
+$y$-count, a same-sign gap bounds $|k|\leq L_y+|r|$ for every
+length-preserving lift. Each of the 31 words in the
+\rec{../notes/E29_ALL_HELD_STABILIZERS_20261129.md}{stabilizer table}
+has such a gap. Taking the shortest gives bounds 5, 7 or 9
+and a total of 1,876 lifts to check. Only the identity matrix
+survives in each case.
+
+In the first held-word test the signed cyclic class of the native
+Baumslag--Solitar relator is absent, up to arbitrary basis change,
+from the first 80,000 discoveries at AK cyclic height 22.
+That traversal checked all 40 possible held words within the
+length bound and expanded 68,748 vertices completely. A different
+shared word, \word{XXXYxyyxYY}, occurs next to seven AK partners.
+In a concrete quotient in $S_5$ killing this word, the native
+partner is a 3-cycle and the seven tested AK partners are all
+5-cycles. The stabilizer calculation also holds for this class.
+The \rec{../notes/E20_AK_HELD_RELATOR_JOIN_20261129.md}{first comparison}
+records the exact approaches and the signed quotient.
+
+The 31 held classes arise from the exact radius-two native ball
+at cyclic height 26 and the first $10^5$ discoveries from each
+of AK and $K_3$ at each height 24, 26 and 28. Those discovery
+prefixes yield 319 distinct triples with a shared word after
+accounting for duplicates. In 276 triples both relator classes
+have already changed on the native approach. For 318 triples,
+the \rec{../notes/E26_HIGHER_HELD_JOINS_20261129.md}{endpoint ledgers}
+give a permutation quotient killing the shared word with the
+two partners of distinct cycle types. For the last triple take
+\[
+ (h,u,v)=(\word{XXXYxxxYXXyxxxyyyXY},
+          \word{XXXYxxy},\word{XXyxy}).
+\]
+Send $x,y$ to $X_0,Y_0$ in $\mathrm{SL}_2(\mathbb F_{43})$ with
+\[
+ X_0=\begin{pmatrix}0&42\\1&17\end{pmatrix},\qquad
+ Y_0=\begin{pmatrix}1&37\\6&8\end{pmatrix}.
+\]
+Multiplying in written order with inverses for capital letters
+gives $h=I$ and
+\[
+ u=\begin{pmatrix}5&37\\1&42\end{pmatrix},\qquad
+ v=\begin{pmatrix}8&18\\16&20\end{pmatrix}.
+\]
+Their traces are 4 and 28 modulo 43, and in
+$\mathrm{SL}_2$ both inversion and conjugation preserve trace.
+An independent witness starts with $y_i=x^iyx^{-i}$,
+$t=x^{-1}$, and $a,b,c,d=y_{-2},y_{-1},y_0,y_1$ in
+order. Then
+$h=y_{-3}^{-1}c^{-1}ad^3c^{-1}$, $u=y_{-3}^{-1}bt$ and $v=abt$.
+Take the class-two group
+$N=\mathbb F_{29}^4\times\mathbb F_{29}$, with
+$(z,s)(w,r)=(z+w,s+r+B(z,w)/2)$ and alternating form $B$
+whose upper entries are $(1,8,5,1,8,1)$ in the ordered
+coordinate basis $a,b,c,d$. The automorphism $T$ sends those
+basis units to $c^{-1}ad^3c^{-1},a,b,c$, respectively. In
+coordinates it is $T(z,s)=(Fz,s+22z_1)$ with
+\[
+ F=\begin{pmatrix}
+ 1&1&0&0\\0&0&1&0\\-2&0&0&1\\3&0&0&0
+ \end{pmatrix},\qquad F^{\mathsf T}BF=B .
+\]
+In $N\rtimes_T\mathbb Z$ put $x=t^{-1}$, $y=c$. Therefore
+$h$ dies and $u,v$ are $Ut,Vt$ with
+$U=((28,1,2,26),3)$ and $V=((1,1,0,0),15)$.
+Inversion changes the $t$-exponent, so it cannot match the
+two partners. A conjugator of exponent $k$ can be multiplied
+on the right by $(Ut)^{-k}$ to reduce it to $C=(w,s)\in N$.
+The conjugacy equation $CU=VT(C)$ first requires
+$(I-F)w=V_{\rm hor}-U_{\rm hor}$, with unique solution
+$w=(26,27,27,23)$. The central coordinates in the same
+equation are $s+3$ and $s+8$, which are unequal.
+The \rec{../notes/E28_LAST_HELD_WORD_20261129.md}{class-two derivation}
+also gives a finite realization, and its
+\rec{../reviews/E28_HELD_CLASS_TWO_REPLAY_20261129.md}{replay} checks both
+witnesses. Thus the middle step is excluded for all 319 comparisons
+at arbitrary height as long as the designated class is tracked.
+
+\subsection{A higher native excursion}
+The signed native prefix through step eight of Carreras's ledger
+reaches $(\word{XYXYxyyXXY},\word{xxyXXXY})$ in 12 based
+operations from $P_1$. Write $C_{i,w}$ for conjugation
+$r_i\mapsto wr_iw^{-1}$ and $P_i$ for right multiplication
+of relator $i$ by the other relator. The operations, in order, are
+\[
+\begin{gathered}
+C_{1,x},\ C_{2,y},\ C_{2,X},\ P_1,\ C_{2,x},\ C_{1,x},\
+C_{1,Y},\ C_{1,X},\\
+P_1,\ C_{1,Y},\ C_{1,X},\ P_1 .
+\end{gathered}
+\]
+The
+\rec{../notes/E30_CARRERAS_NATIVE_PEAK_20261129.md}{peak test} uses one
+conjugate product through raw cyclic height 36 and another
+which returns to height at most 26 after a peak of 27--36.
+It finds 56,700 distinct first-product states and 535 two-product
+returns. Of these, 56 return keys are new to the directed native
+height-26 search. None of the first or return keys meets the
+157,146 target keys. The
+\rec{../notes/E31_LOW_RETURN_RADIUS_TWO_20261129.md}{next two layers}
+from all 56 low return roots at height 26 add 5 and 190 states.
+The 195 additional keys already occur in the native directed
+set. One exact path reaches the ordered pair
+\[
+ (\word{XXXXXyxxxYxYXYXYxyy},\word{XXXYxxy})
+\]
+at cyclic height 26 after visiting height 29. The ordered ledger
+has 66 classical fixed-generator moves and based peak 32.
+For example the one interchange in the original ledger expands
+as $I_1,P_2,I_2,P_1,I_1,P_2$, with $I_i$ inversion. Applied in the given order
+it takes $(a,b)$ to $(b,a)$, by free reduction. The
+\rec{../numerics/e31_ordered_classical_ledger.json}{full ordered ledger}
+certifies the native witness.
+
+The finite bounds and held-relator hypotheses specify the
+comparison classes covered here. A native path that changes the
+designated relator again, or uses a higher excursion than those
+searched, remains an open possibility. Recognition of the minus
+sphere via $\mathrm{AK}(3)$ still depends on the missing
+$n=2$ path. Marked recognition then requires its own geometric
+transport.
+
+\begin{thebibliography}{99}
+\bibitem{Carreras} J.~Carreras, \emph{Machine-checkable equivalence
+certificates at the length-14 Andrews--Curtis frontier},
+\href{https://arxiv.org/abs/2607.23611v1}{arXiv:2607.23611v1}.
+\bibitem{Gabai} D.~Gabai, \emph{3-Spheres in the 4-Sphere and
+Pseudo-Isotopies of $S^1\times S^3$},
+\href{https://arxiv.org/pdf/2212.02004v2}{arXiv:2212.02004v2}.
+\bibitem{GK} D.~T.~Gay and R.~Kirby, \emph{Constructing
+Lefschetz-type fibrations on four-manifolds}, Geom.\ Topol.\ 11
+(2007), 2075--2115.
+\href{https://doi.org/10.2140/gt.2007.11.2075}{doi:10.2140/gt.2007.11.2075}.
+\bibitem{GGS} F.~Galaz-García and C.~Searle, \emph{Nonnegatively
+curved 5-manifolds with almost maximal symmetry rank}, Geom.\
+Topol.\ 18 (2014), 1397--1435.
+\href{https://doi.org/10.2140/gt.2014.18.1397}{doi:10.2140/gt.2014.18.1397}.
+\bibitem{Gompf} R.~E.~Gompf, \emph{Killing the Akbulut--Kirby
+4-sphere, with relevance to the Andrews--Curtis and Schoenflies
+problems}, Topology 30 (1991), 97--115.
+\bibitem{Jablonowski} M.~Jab{\l}onowski, \emph{Fibred realizations
+of the prism quandle $P_7$ in the standard four-sphere},
+\href{https://arxiv.org/abs/2609.29839v2}{arXiv:2609.29839v2}.
+\bibitem{KR} C.~Kassel and C.~Reutenauer, \emph{Sturmian morphisms,
+the braid group $B_4$, Christoffel words and bases of $F_2$},
+Ann.\ Mat.\ Pura Appl.\ 186 (2007), 317--339.
+\href{https://arxiv.org/pdf/math/0507219}{arXiv:math/0507219}.
+\bibitem{MS} C.~F.~Miller III and P.~E.~Schupp, \emph{Some
+presentations of the trivial group}, Contemp.\ Math.\ 250
+(1999), 113--115.
+\href{https://doi.org/10.1090/conm/250/03848}{doi:10.1090/conm/250/03848}.
+\bibitem{Shehper} A.~Shehper et al., \emph{What makes math problems
+hard for reinforcement learning: a case study},
+\href{https://arxiv.org/html/2408.15332v2}{arXiv:2408.15332v2}.
+\bibitem{Teragaito} M.~Teragaito, \emph{Twisting symmetry-spins of
+2-bridge knots}, Kobe J.\ Math.\ 6 (1989), 117--126.
+\href{https://doi.org/10.24546/E0003707}{doi:10.24546/E0003707}.
+\end{thebibliography}
+\end{document}

@@ -25,3 +25,6 @@ The [critical integral estimate](critical_radial_defect.tex) selects a physical 
 At the physical intermediate scale, a full buffered band with bounded sectional curvature, bounded rescaled volume and vanishing full curvature integral supplies a proper flat comparison and compact embeddings. The Jacobian or full signed radial-defect estimate must hold at this scale. The terminal polar throat calculation tests loss of inner protection. [Proof checks and reading copies](../../../../../master/research-progress/handoffs/E69_E72_CHARGED_FLOW_20261125.md)
 
 The [critical annulus proof](critical_annulus.tex) now appears with the anchored marking and both complete-side estimates. The [Bour companion](../../../../06_bour_flow_and_fixed_type_attainment/manuscript/README.md) uses the spherical-link obstruction, smooth cap and closed critical gap to recover the original smooth type.
+
+
+The [signed end-control section](signed_collar_end_control.tex) gives the two-face APS comparison, its exact cut deficit, and the marked smooth, weak-splice and Sobolev comparisons that can transfer a one-chirality bound. [Derivation and end audit](../../../../08_cut_geometry_and_chirality/research-progress/handoffs/TO_03_SIGNED_COLLARS_20261127.md)

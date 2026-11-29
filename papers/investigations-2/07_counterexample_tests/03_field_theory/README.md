@@ -8,6 +8,7 @@ survive changing the frame and gluing back the tube. The investigation
 also compares spacetime twists, low-energy twistor constructions and a
 possible off-shell field theory on nonround metrics.
 
+- [Manuscript — Relative fields at a twisted zero circle](manuscript/marked_field_observables.tex)
 - [Opening brainstorm](brainstorm/notes/FIELD_THEORY_START_20261128.md)
 - [Research overview](research-overview/OVERVIEW.md) and [plan](research-plan/PLAN.md)
 - [SP4-FTI sole progress register](research-progress/REGISTER.md)

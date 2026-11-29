@@ -1,0 +1,147 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\Vol}{Vol}
+\title{Umbilic Seams, Capped Descent and Marked Fillings}
+\author{Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We characterize the whole-side signs used in reflection and capping, derive the topological and finite-cover restrictions on positive doubles, and give a strict criterion in terms of two fillings of a common marked boundary metric. The quantitative cap and bending estimates also apply to nonumbilic cuts. Explicit lens and quaternionic models test the global filling condition.
+\end{abstract}
+
+\section{Signs and smooth approximation}
+
+Let $M$ be a smooth oriented homotopy four-sphere. In curvature-operator Hilbert--Schmidt norms put $e_U=(E_+(U)+E_-(U))/2$, $T=4\pi^2$, and $e=e_M=E_+(M)=E_-(M)$. An entering class is positive Yamabe and has $e<2T$. The integrated Schouten criterion gives a smooth conformal gauge with $0<2\Ric<Rg$ \cite[Theorem A]{ChangGurskyYang2002PositiveRicci}. We use the trace convention $H=\operatorname{tr}B$ and the outward normal.
+
+For a compact smooth side $U$, let
+\[
+ Q_U(u)=\int_U(6|du|^2+Ru^2)dV+2\int_{\partial U}Hu^2dA.
+\]
+It is the form of $-6\Delta+R$ with $3\partial_\nu u+Hu=0$. Under $g\mapsto w^2g$, the two operators $-6\Delta+R$ and $6\partial_\nu+2H$ transform on $u$ to $w^{-3}L_g(wu)$ and $w^{-2}(6\partial_\nu+2H)(wu)$. Thus $Q_{w^2g}(u)=Q_g(wu)$. Its first eigenvalue has invariant sign. A trace estimate $\|u|_{\partial U}\|_2^2\le\epsilon\|du\|_2^2+C_\epsilon\|u\|_2^2$ gives a gradient bound with a lower-order error. Together with a positive eigenvalue this gives coercivity in $H^1$.
+
+At an umbilic cut choose the normal derivative of $\log w$ to make $H=0$, so $B=0$. The reflected metric on $DU$ is $dt^2+h(|t|)$ with $h'(0)=0$, of class $C^{2,1}$. The closed form is the sum of its side forms, and even extension of side competitors proves equality of the first doubled and side eigenvalues in this gauge. The sign of that eigenvalue is the Yamabe sign of the reflected class, by Sobolev embedding and the null or negative test if applicable \cite{LeeParker1987Yamabe}. We call an umbilic cut with positive forms on both sides a seam with positive doubles. For general smooth pieces with matched first jets the assembled metric is $C^{1,1}$. Approximation in $C^1\cap W^{2,p}$ for finite $p$ gives convergence of both Weyl integrals. The scalar forms converge with error $o(1)\|u\|_{H^1}^2$ by the $L^2$ scalar estimate and $H^1\hookrightarrow L^4$. The Yamabe constants converge: under unit $L^4$ normalization near minimizers have a uniform Dirichlet bound by ellipticity and the bounded $L^2$ scalar norm, while fixed test functions give the opposite semicontinuity. This transfers a strict sign. On a fixed seam with $B=0$, one may instead productize near the seam by replacing $h_s$ with $h_0+\chi(s/\epsilon)(h_s-h_0)$, where $\chi$ is zero near zero and one past two. The difference is $O(s^2)$ with first derivative $O(s)$, so the curvature change stays bounded in a layer of vanishing volume and the cut stays totally geodesic.
+
+\section{Restrictions from the reflected class}
+
+For a connected seam $Y$, Gauss gives $R_Y=R-2\Ric(\nu,\nu)+2H^2/3>0$ in the entering gauge. Thus $Y$ is a connected sum of spherical space forms and $k$ factors $S^1\times S^2$ by the PSC classification \cite[\S8.2(a)]{Perelman2003Surgery}. Put $a=b_1(V)$ for $M=V\cup_Y V'$. Mayer--Vietoris gives $H_j(Y)=H_j(V)\oplus H_j(V')$ in degrees one and two, with $H_3(V)=H_3(V')=0$. The exact sequence of $(V,Y)$ and duality identify the kernel of $H_1(Y)\to H_1(V)$ with $H^2(V)$, since $H_2(Y)\to H_2(V)$ is onto. Thus $(b_1,b_2,\chi)$ is $(a,k-a,1+k-2a)$ on $V$ and $(k-a,a,1-k+2a)$ on $V'$. The intersection forms vanish. On each double $b_1(DU)=b_1(U)$, $b_2(DU)=2b_2(U)$, $\chi(DU)=2\chi(U)$, and $\tau(DU)=0$.
+
+The torsion linking form on $Y$ is hyperbolic. The two kernels of restriction to side homology are complementary by Mayer--Vietoris. To see isotropy, the dual of a torsion element in the kernel on $U$ extends to a torsion class in $H^2(U;\mathbb Z)$ by the pair sequence and injectivity of restriction on the free quotient. Lift this class by the Bockstein to $H^1(U;\mathbb Q/\mathbb Z)$ and pair with a second kernel element, whose pushforward vanishes. Nonsingularity pairs the two kernels perfectly. Each side has the same abstract torsion group $A$ and $\operatorname{Tor}H_1(Y)\cong A\oplus A$. A nontrivial cyclic summand as the entire torsion group fails this test, even in the presence of free factors. Square order alone is insufficient, as on $\mathbb{RP}^3\#(-\mathbb{RP}^3)$, which has only one isotropic line.
+
+Both doubled chiral energies tend to $2e_U$. With positive doubles, the Gursky inequalities in the operator norm on smooth closed positive Yamabe classes give
+\[
+ e_U\ge T\chi(U)\quad(b_1(U)>0),\qquad
+ e_U\ge \tfrac23 T\chi(U)\quad(b_2(U)>0)
+\]
+after smooth approximation \cite[Theorems 1.3--1.4]{Sung2021Weyl}. For $k\ge2$ and $0<a<k$ the first estimate on both sides gives $e\ge2T$. At an extreme $a=0$ or $k$ the second estimate on the side with $b_2=k$ gives $e\ge(2/3)(k+1)T$. Hence strict entry requires either two rational homology balls ($k=0$), or $k=1$ and an ordered pair $(d,c)$ with Euler characteristics $(2,0)$ and
+\[
+ e_d\ge 4T/3,\qquad e_c<2T/3.
+\]
+At $e=2T$ and $k\ge2$, an interior pair requires nonnegative Euler characteristics and $e_U=T\chi(U)$ on both. At the extreme the only possible row is $k=2$, $\chi=3,-1$ and energies $2T,0$. A positive-Euler interior side would attain smooth $b_1$ equality, which by the smooth classification is conformally cylindrical and has zero Weyl energy, a contradiction. In the extreme row smooth equality in the spherical Yamabe upper bound would yield the round conformal class on a double with $\chi=6$. These two rigidity deductions assume smooth reflected classes \cite[Theorem 1.2 and Lemma 2.1]{Sung2021Weyl}.
+
+For any sign of the reflected Yamabe constant the closed Euler formula on volume-one smooth Yamabe representatives gives
+\[
+ e_U\ge T\chi(U)-Y(DU)^2/96.
+\]
+Indeed $16\pi^2\chi(U)=4e_U+Y(DU)^2/24-\tfrac12\int|\Ric_0|^2$ with the energy and Yamabe terms interpreted in the smooth limit and the nonpositive Ricci term dropped before taking that limit. Thus below $T\chi(U)$ a nonpositive sign requires $Y(DU)\le-\sqrt{96(T\chi(U)-e_U)}$.
+
+\begin{proposition}[Cover bound]
+If the double has positive Yamabe sign and a connected cover of degree $n$, then $e_U\ge T(\chi(U)-1/n)$. If $e_U<T\chi(U)$, its group is finite, equals $\pi_1(U)$, and is generated by the image of $\pi_1(Y)$.
+\end{proposition}
+\begin{proof}
+Pull back smooth positive approximants and their positive scalar representatives. Apply the preceding Gauss--Bonnet estimate on the cover, using multiplication of Euler characteristic and Weyl energies by $n$ and $Y\le Y(S^4)=8\sqrt6\pi$. Under the strict hypothesis, the integrated Schouten quantity of the smooth double is positive and the Chang--Gursky--Yang positive-Ricci conclusion implies finiteness \cite[Corollary C]{ChangGurskyYang2002PositiveRicci}. Van Kampen writes the group as $P*_I P$ with $P=\pi_1(U)$ and $I$ the boundary image, since the two maps have the same kernel. A proper $I$ gives alternating reduced words of arbitrary length. Finiteness implies $I=P$.
+\end{proof}
+
+For $k=0$ a nontrivial finite cover has $b_2^+>0$, since $\chi=2n>2$ and the signature remains zero, giving also $e_U\ge2T/3$. At least one side has finite group under strict entry. With nonzero side torsion both sides satisfy $e_U\ge\max(2/3,1-1/|A|)T$. A single spherical prime embedded in an integral homology four-sphere has group $1,Q_8$ or $I^*$ \cite[Theorem 5.2]{Hillman2024LocallyFlat}. The Poincar\'e sphere cannot bound an integral homology ball. In a PSC integral homology-sphere seam with nonempty prime family, correction term additivity and vanishing for homology-ball boundaries require equal counts of the two orientations of the Poincar\'e sphere \cite{OzsvathSzabo2003Graded}\cite[Proposition 4.2 proof]{ChodoshMaximoMukherjee2024Complete}. Any finite side group is nontrivial, or else the side is contractible and its PSC boundary must be $S^3$ by the latter proposition. It is a quotient of the free product of the binary icosahedral factors. A factor with nontrivial image contributes a subgroup of order $60$ or $120$ by the simplicity of $A_5$ and the perfectness of $I^*$. A finite group of order below $120$ would therefore be $A_5$. This is impossible: the acyclic side implies $H_2(\pi_1 U;\mathbb Z)=0$ by attaching cells in dimensions at least three, whereas the nonsplit central extension of the perfect group $A_5$ implies nonzero $H_2(A_5;\mathbb Z)$ by universal coefficients. Each finite side therefore costs at least $119T/120$, and each infinite side at least $T$. The residual integral family lies in $119T/60\le e<2T$.
+
+For $k=1$, the group of $d$ has finite order $n$ and
+\[
+ e_d\ge\max(4/3,2-1/n)T,\qquad e_c<\min(2/3,1/n)T.
+\]
+At the rich-side endpoint $e_d=4T/3$ one has $n=1$ even for reflected regularity. If the reflected rich class is smooth, equality in both chiral bounds gives K\"ahler--Einstein structures with both orientations. Conformally related Einstein metrics here are homothetic, since a nonconstant scale solves the Obata equation and would give the sphere. Their commuting parallel structures split the universal cover into equal round two-spheres. The double has Euler characteristic four, hence is the product, and its orientation-reversing reflected involution with a hypersurface fixed set acts as great-circle reflection on one factor. This gives the pure $S^1\times S^2$ endpoint with a half-product rich side. In the rational-ball row a side with $e_U<T/2$ has smooth standard double by strict pinching \cite[Theorem A]{ChangGurskyYang2003}. At $e_U=T/2$ the cover bound forces simple connectivity, and the smooth equality theorem recognizes the double if the reflected class is smooth. For reflected $C^{2,1}$ regularity only the homotopy type follows here. In particular standardness of a double does not identify the smooth half.
+
+\section{Spherical caps and quantitative descent}
+
+At a marked spherical cut choose a boundary gauge $h=\gamma+a$ and $H=0$, with $\gamma$ unit round and with forward shape $b=B^\circ$. On the round hemisphere $g_0=ds^2+\cos^2s\,\gamma$ in inward distance set $q_\pm=\chi(s)(a\pm2sb)$, with $\chi=1$ on $[0,1/4]$, zero on $[1/2,\infty)$ and smooth. These give the opposite outward first-jet matches on $g_\pm=g_0+q_\pm$. Put $D_\pm=\max_{0\le j\le2}\sup|\nabla_0^jq_\pm|_0$. If $D_\pm\le1/100$, the cap is positive definite with $R\ge8$ and
+\[
+ c_\pm=e(g_\pm;B^4)\le3750\pi^2D_\pm^2.
+\]
+For $d=D_\pm\le1/2$ the metric connection formula gives $|\nabla^g-\nabla_0|_0\le3d$ and its first derivative at most $3d+6d^2$. In the curvature expansion this gives $|R^g-R^0|_0\le21d$ as a type $(1,3)$ tensor. Subtract the constant-section-one tensor of $g$ instead of that of $g_0$, adding at most $4d$. Conversion to the $g$ norm costs at most four, so the residual covariant curvature is at most $100d$. Scalar contraction is at most $400d$, and orthogonal Weyl projection has norm at most $100d$. The pointwise half-sum is one eighth of the squared covariant Weyl norm. Volume at most $3\pi^2$ gives the estimate. The quadratic leading cap cost is $\tfrac18\int|\Pi_0 C'_0(q_\pm)|^2dV_0$, where $C$ is this covariant curvature residual, $C'_0$ its first variation, and $\Pi_0$ the round Weyl projection. This follows from $C_0=0$ and the smooth dependence on second metric jets.
+
+Write $X_i=V_i\cup D_i$ for a capped side with matched jets, $C_{i,\pm}$ for its cap's signed chiral energies, $e_i=e_{V_i}$ and $c_i=(C_{i,+}+C_{i,-})/2$. Each $X_i$ is a smooth homotopy sphere by van Kampen and Mayer--Vietoris. If the two side forms are nonnegative, then each cap produces positive Yamabe sign. In fact the cap has strictly positive form, and any closed first eigenfunction at zero would vanish on the cap and have zero trace on the seam. A nonzero nonnegative side null eigenfunction has positive boundary trace by the boundary point lemma and the Robin condition. This excludes the zero eigenvalue. More generally the capped signs can be established directly. Smooth approximants have both chiral energies converging to $q_i=e_i+c_i=E_\pm(V_i)+C_{i,\pm}$ by the signature identity. Positive capped sign and $q_i<T$ imply $X_i\cong S^4$ by strict sphere pinching \cite[Theorem A]{ChangGurskyYang2003}. The connected-sum identification $M\cong X_1\#X_2$ respects the marking, since an $S^3$ diffeomorphism extends across the standard ball \cite{Cerf1968Gamma4}. Both positive signs and $e+c_1+c_2<2T$ recognize a capped side. If both $q_i<T$, the ambient sphere is standard. At a nonpositive capped Yamabe sign, the Euler formula on smooth approximants gives $q_i\ge2T-Y(X_i)^2/48$. Thus $q_i<2T$ would require $Y(X_i)\le-\sqrt{48(2T-q_i)}$ if its sign were nonpositive.
+
+Let $I(M)$ be the infimum of $e$ over smooth positive-Yamabe classes on the fixed smooth type. If $X_i$ is recognized and $X_j$ has positive capped sign, then $I(M)\le q_j$ on $M\cong X_j$. For $e\le I(M)+\delta$ subtraction gives
+\[
+ e_i\le c_j+\delta,\qquad E_\pm(V_i)\le C_{j,\pm}+\delta .
+\]
+The opposite cap is the price of the replacement. A round totally geodesic cut has zero-cost hemispheres. At a smooth attained minimum with both signs positive and such a free cut, the removed side is Weyl-flat. Simply connected flat conformal development extends across the boundary in flat half-charts, where an umbilic hypersurface is spherical or planar. Its image lies on one round $S^3$ by connectedness, and the boundary develops diffeomorphically by compactness and the covering property. Reflecting the second copy of the development gives a covering of $S^4$, so the side develops to a closed round ball. The smooth minimizer is Bach-flat because Yamabe positivity is open and the signed integral is fixed topologically. Bach-flat conformal harmonic regularity continues the vanishing Weyl tensor across the connected manifold, so the entire class is round \cite[Theorem 3.8]{LassasLiimatainen2019ConformalHarmonic}. The signed ledger on the free cut by itself supplies no positive capped sign. A sufficient condition is that in a smooth gauge with $R>0$ the two parts of the trace mean curvature have $L^3$ norms at most $3(2\pi^2)^{1/3}$. The sharp conformally flat ball Robin estimate bounds the cap form by $6(2\pi^2)^{1/3}\|u|_Y\|_3^2$ \cite[Theorem 1.1]{NgoNguyenPhan2020Trace}. This absorbs the adverse term on each side by H\"older, and the strictly positive side bulk and the cap Dirichlet energy for zero trace exclude a null eigenfunction. Exact equality of the piecewise energy and its limiting smooth value does not imply exact gluing of second jets. For instance adding $t^2\chi(t)k$ with $k$ trace-free and nonzero to a round equatorial collar retains the free first jet but changes the electric Weyl tensor by $-k/2$ at the cut.
+
+A uniform lower bound for the Yamabe quotient before bending holds for all cuts in one entering class. Fix a smooth isometric embedding $F:(M,g)\to\mathbb R^{3+m}$, $m\ge2$, of one entering gauge, using Nash \cite{Nash1956Embedding}. Put $p=\min(R-2\Ric(\nu,\nu))>0$ over unit vectors and $K=\max|\operatorname{tr}_L\mathrm{II}_F|$ over tangent three-planes. With $\omega_j$ the Euclidean unit ball volume, let $b_m=3((m+3)\omega_{m+3}/(m\omega_m))^{1/3}$. Brendle's Euclidean submanifold inequality on the embedded cut applied to $u^4$, followed by Cauchy--Schwarz, gives $b_m^2\|u\|_6^2\le\int(16|du|^2+|\mathcal H_E|^2u^2)$ \cite[Theorem 1]{Brendle2021Isoperimetric}. The ambient and intrinsic parts of $\mathcal H_E$ are orthogonal, so $|\mathcal H_E|^2\le H^2+K^2$. Comparing coefficients in the Gauss identity and using H\"older yields
+\[
+ Y(Y,[h])\ge \frac{b_m^2}{\max(2,K^2/p)}-\|B^\circ\|_3^2 .
+\]
+The bending norm is conformally invariant and the constant is chosen once per fixed class. No bound here supplies an embedded copy of a specified native cut with small bending. When such a copy has the topology of a native cut excluded by PSC domination, its bending must meet the reverse inequality \cite[marked cut certificates]{Baker2026MarkedCutCalculations}.
+
+\section{A shared boundary metric and two marked filling problems}
+
+Fix the actual gluing $M=V\cup_\phi V'$. For a smooth boundary conformal metric $[h]$, define $F_U(h)$ as the infimum of $e_U$ for smooth metrics inducing $h$, with $B=0$ and strictly positive Robin form, and take $+\infty$ for an empty class. A boundary conformal factor extends with zero normal derivative, so the infimum depends only on $[h]$. The exact strict realization criterion is
+\[
+ \inf_{[h]}\big(F_V(h)+F_{V'}(\phi_*h)\big)<2T.
+\]
+An entering seam with positive doubles gives both positive fillings in a totally geodesic gauge. Conversely choose two fillings of the same actual marked boundary with strict energy slack. Their forms add on trace-matched pairs. Productization with shrinking collars preserves both positive signs, positivity of the union, and the strict budget. This is an equivalence for a fixed marked realization problem. Intrinsic positivity alone gives an arbitrarily short collar: the even metric $ds^2+h+s^2(\Ric_h-R_hh/2)$ has $B=0$ and $\Ric_g=R_hg/2$ at the cut, by Gauss and Codazzi. Its Weyl costs are $O(\epsilon)$ on width $\epsilon$. The two loose ends still need fillings.
+
+\paragraph{Quaternionic marking.}
+Use the standard projective-plane normal disk $W$ with short meridian $i$ on $Q_8\backslash S^3$ and boundary right-invariant lengths $(1,1,\sqrt3)$. The actual closing switches $i,j$ and negates $k$ by conjugation by $(i+j)/\sqrt2$. The two inclusion kernels are $\langle i\rangle$ and $\langle j\rangle$, and the split is the two chambers of the round matrix sphere with the balanced orbit. This realizes standard $S^4$ topologically. With boundary umbilicity, $\eta=-5/12$ and relative signature zero imply $E_-/\pi^2=b+5$ for $b=E_+/\pi^2$ in the outward orientation. The strict realization test is $F_W(h)<T$, equivalently $b<3/2$ on one positive marked filling. The double-cover lower bound gives $F_W/\pi^2\ge8/3$.
+
+There are analytical restrictions on diagonal invariant competitors. Define $y=\ell_i^2/(\ell_j\ell_k)$, $dv=\ell_i\,ds/(\ell_j\ell_k)$, and $u=\frac12\log(\ell_k/\ell_j)$. For $c=\cosh(2u)$ and $D=\partial_v$, the axial entry satisfies
+\[
+ 6\lambda_i=-(D+2)(D+4)(y-1)+8(c-1)+16\sinh^2(2u)/y+4y u_v^2+12c_v,
+ \qquad b\ge\tfrac1{96}\int(6\lambda_i)^2dv .
+\]
+The bolt has $y(0)=0$, $y'(0)=8$. The causal kernel $K(v)=(e^{-2v}-e^{-4v})/2$ and its derivative are nonnegative through $\frac12\log 2$. In variation of constants integrate $K*c_v$ by parts using $K(0)=0,c(0)=1,c\ge1$. It follows that at $v_0=\frac12\log(8/5)$,
+\[
+ y(v_0)\ge69/64-\sqrt{96b(207/131072)}.
+\]
+The weighted moment bound of the same equation gives $\int dv>0.38381065$ for strict $b<3/2$, so this orbit exists and $y(v_0)>0.60124242$. The all-length bound for $y\le3/5$ is $b\ge867/575$ by combining the kernel estimate with the short-interval moment inequality \cite[short-axis obstructions]{Baker2026MarkedCutCalculations}.
+
+For a round umbilic interior orbit and an outer collar with equal short lengths throughout, conformally set these lengths to one and write $y=1+z$ for the squared long length with $dv=\sqrt y\,ds$. The outer cost is $\int|(D+2)(D+4)z|^2/96$ in units of $\pi^2$. The initial jets are $z=z'=0$ and the final jets at $v=0$ are $z=2,z'=0$. Extend the initial zero jets by zero to the half-line. The extremal is $z_*=4e^{2v}-2e^{4v}$ since $L^*Lz_*=0$ for $L=(D+2)(D+4)$. Integrating the cross term by parts gives energy $4+\|L(z-z_*)\|_2^2/96$. Equality cannot hold on a finite interval. A positive approximating family uses the short-axis bolt profile $1+2e^{-2v}-3e^{-4v}$, switching the distinguished axis in a product region made by cutting off the exponentially round tails. Its inward bolt slope is four in arclength, and $R/2=4-y-y''/2$ stays positive on both profiles. An even Taylor replacement near the outer face preserves positivity and makes the two reflected doubles smooth. The resulting infimum is $4\pi^2$ in the smaller block for the restricted class.
+
+For a general triaxial outer collar with distinguished axis $k$ and $z=y-1$, put $p_*(v)=e^{2v}-e^{4v}$ and $L=(D+2)(D+4)$. Let $v_a<0$ be the incoming orbit and $I=\int_{v_a}^0 p_*^2\,dv<1/24$. The axial residual is $6\lambda_k=-Lz+H$ where $H=8(c-1)+4(d^2/y+y u'^2)+12c'$ and $d=2\sinh(2u)$. Since $L^*p_*=0$, integration by parts gives $\int p_*Lz=4-[p_*z'+(6p_*-p_*')z]_{v_a}$. Completing a square in $H$ and integrating the remaining $4c'$ term gives
+\[
+ \int_{v_a}^0p_*H\,dv=-4p_*(v_a)(c(v_a)-1)+\mathcal A,\qquad
+ \mathcal A=\int_{v_a}^0\big(8e^{4v}(c-1)+4p_*y(u'+d/y)^2\big)\,dv .
+\]
+Write $\widetilde B=[p_*z'+(6p_*-p_*')z-4p_*(c-1)]_{v_a}$. Cauchy--Schwarz gives $b\ge(4-\widetilde B-\mathcal A)^2/(96I)$ regardless of the inner filling. Thus a round umbilic incoming orbit requires $\mathcal A>4-\sqrt6$ for the strict target, with the stronger bound $4-12\sqrt I$ on a fixed interval.
+
+This estimate also gives a uniform terminal-annulus exclusion. Write $l=-v_a$, $t_*=e^{-2l}$, $J=\int_{-l}^0 p_*H\,dv$ and $B=[p_*z'+(6p_*-p_*')z]_{-l}$. Assume $39/100\le t_*\le2/5$, $23/10\le y(-l)\le47/20$, $17/10\le y'(-l)\le9/5$, and $J\le1/20$. Since $p_*\le1/4$ and $6p_*-p_*'=4t_*-2t_*^2$ at the incoming orbit, $B\le1089/500$ and $4-B-J\ge443/250$. Also $I=(1-t_*)^3(1+3t_*)/24\le I(39/100)<21/1000$. The smaller block on the annulus is therefore greater than $(31/20)\pi^2$ by the dual bound. The test allows anisotropic perturbations preserving its jet and moment bounds.
+
+The stored triaxial profile gives $b\in[3.94998,3.96666]$. Its strictly positive Neumann form follows from the ground-state identity with $\varphi=1+x^6-3x^8/4$. The certified bound before rescaling the face is
+\[
+ (-6\Delta+R)\varphi/\varphi\ge2.69985 .
+\] Thus $F_W/\pi^2\le6.46666$, above the strict target four. The final eighth of this profile alone costs $b\ge1.87399$, so changing only the core while retaining this annulus cannot reach the target, even for a non-invariant replacement. The exact outer profile restricted to $e^{2v}\in[2/3,1]$ spends $4\pi^2/9$ in the smaller block and prescribes inner lengths $(1,1,5/3)$ and length derivatives $(0,0,8/9)$. Such an inner core has only $19\pi^2/18$ available. The certified bounds and exact reductions apply to the corresponding profiles \cite[short-axis interval and terminal-annulus calculations]{Baker2026MarkedCutCalculations}.
+
+\paragraph{The marked lens comparison.}
+The doubled punctured $L(3,1)$ obtained from the two-twist-spun trefoil enters the rational-ball row topologically \cite[main theorem]{Zeeman1965Twisting}. Both groups are $C_3$ and the two page inclusions into the two sides give rows $(1,1)$ and $(1,-1)$ up to signs and labels. In the round punctured-lens product model the page transformations that induce opposite signs send the marked Hopf pole to its opposite. Transport along each connector must therefore have combined rotation angle at least $\pi$. For a fixed-axis connection on each unit-round $S^2$ fibre over a constant-curvature half-disk $D_i$ this gives $\sum_i|\int_{D_i} f_i|\ge\pi$, where $f_i$ is the curvature coefficient. Umbilicity on the diameter and the flat attaching arc jet give $f_i=0$ on the boundary. Writing $c_i>0$ for the base curvature and $A_i=\pi a_i/c_i$ for its area, jet matching gives $1+1/\sqrt{4c_i+1}<a_i<2$. Orthogonal projection of the submersion curvature operator and integration over the unit sphere fibres give in each sign
+\[
+ E_\pm(D_i)=\frac\pi3\int_{D_i}
+ \left(2(c_i+1)^2+\frac23(5-4c_i)f_i^2+\frac{16}{15}f_i^4+|\nabla f_i|^2\right)dA .
+\]
+The constant, quadratic and quartic terms arise from the chiral diagonals, using fibre averages $2/3$ and $8/15$ for the squared and fourth powers of the Killing field length. The differentiated mixed-curvature entries give the gradient term. Coarea with spherical perimeter $L^2\ge4\pi s-c_is^2$ yields $|\int f_i|^2\le \pi a_i^2\int|\nabla f_i|^2/(2c_i^2(4-a_i))$. To see the resulting budget let $x=|\int f|/\pi$ on one cap and $P=a(c+1)^2/(6c)$. For $0<c\le3$, the energy divided by $T$ is at least $P+Qx^2$, where
+\[
+ Q=\begin{cases}
+ c^2(4-a)/(6a^2)+c(5-4c)/(18a),&c\le5/4,\\
+ c(5-c)(4-a)/(18a^2),&5/4\le c\le3 .
+ \end{cases}
+\]
+For the first row use $\int f^2\ge(\int f)^2/A$. For the second use the hemisphere Dirichlet estimate $\int|df|^2\ge2c\int f^2$ to absorb the negative potential. Completing the square gives $P+Qx^2\ge P-1/(100Q)+x/5$. The rational subinterval bounds with $a>1+1/\sqrt{4c+1}$ give $P-1/(100Q)\ge451/500$ \cite[lens flux exact sign verification]{Baker2026MarkedCutCalculations}. For $3\le c\le5$ the same Dirichlet estimate allows the lower bound $P>551/500$. For $c\ge5$, absorbing the residual negative quadratic by the quartic leaves $2(c+1)^2-5(c-5)^2/48\ge91c^2/48+4c+2$ in the integrand, which again yields more than $551/500$ after normalization. Thus every cap costs at least $451T/500+(T/5)\min(x,1)$. The marked flux constraint implies the two truncated fluxes sum to at least one. The total is at least $(501/250)T$ in either sign, including unequal constant curvatures. The estimate concerns the fixed-axis, constant-curvature construction and persists under curvature-convergent smoothing of its fixed members.
+
+\paragraph{Provenance.} Prepared for Edward B. Baker III with OpenAI Codex assistance. Editorial input range \texttt{841d606..2056b01}. Actual editorial serving model and effort were unavailable. The seam register indexes the proofs, primary-source passage receipts and interval inputs underlying the estimates.
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

@@ -14,7 +14,7 @@
 \newcommand{\dV}{\,dV}
 \title{Attainment of subcritical chiral Weyl energy\\on a fixed smooth homotopy four-sphere}
 \author{Edward B. Baker III}
-\date{Working draft, 26 November 2026}
+\date{Working draft, 29 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -244,14 +244,56 @@ Let \(k\) be the number of ends. The embedded connected core with its
 each sphere separates in \(M\), and the incidence graph is a tree.
 Mayer--Vietoris and van Kampen show that every capped piece is simply
 connected with \(H_2=0\), hence a homotopy sphere. Removing \(k\) balls
-from the central capped piece gives \(\chi(X)=2-k\). In Gauss--Bonnet
-each outgoing Euclidean end contributes \(8\pi^2\), by convergence of
-the rescaled boundary metric and second fundamental form to those of
-the round unit sphere \cite[\S7]{TianViaclovsky2005ALE}. Hence
+from the central capped piece gives \(\chi(X)=2-k\).
+The Euler contribution can be calculated using closed metrics on
+that one capped carrier. Splice each ALE annulus to the Euclidean
+metric by a radial cutoff on a fixed doubled annulus after dilation
+by its inner radius. The rescaled metric is uniformly elliptic and
+differs from the flat metric by \(O(r^{-\beta})\) in \(C^2\) for
+some \(\beta>0\), including the cutoff region. The first and second
+chart derivatives of the error bound its rescaled curvature by
+\(O(r^{-\beta})\). Its normalized volume is bounded. Thus the
+integral of each quadratic curvature density over the splice is
+\(O(r^{-2\beta})\), also in the unscaled metric. Use the outer flat
+buffer as the cap seam, with its increasing Euclidean radius.
+
+For the cap at flat radius \(r\), take an oriented radial
+stereographic mark and extend the Euclidean metric by
+\(\lambda(\rho)^2(d\rho^2+\rho^2\sigma_3)\) on \(\rho\ge r\),
+where \(\sigma_3\) is unit round and \(\lambda\) equals one to a
+larger radius. Use \(\lambda(\rho)=2r^2/(r^2+\rho^2)\) near
+infinity, with any smooth positive interpolation. The tail is
+round and smooth at the added pole by inversion. Set \(ds=\lambda\,d\rho\)
+and \(f(s)=\rho\lambda(\rho)\). The radial coordinate has a smooth
+inverse away from the pole. On the round tail \(L-s=2r\arctan(r/\rho)\) and
+\(f=r\sin((L-s)/r)\) for the terminal arclength \(L\).
+Hence \(f'=1\) at the flat entrance and \(f'=-1\) at the pole.
+The angular integral of the physical volume is \(2\pi^2 f^3ds\).
+In an orthonormal frame with radial first vector the sectional
+curvatures of radial and tangential planes are \(-f''/f\) and
+\((1-(f')^2)/f^2\). With these two values \(K_r,K_t\), the
+Gauss--Bonnet density \(|W^+|^2+|W^-|^2+R^2/24-|\Ric_0|^2/2\)
+equals \(6K_rK_t\): the metric is conformally flat, its scalar
+curvature is \(6(K_r+K_t)\), and \(|\Ric_0|^2=3(K_r-K_t)^2\).
+It follows that the full cap contributes
+\[
+ \int_{s(r)}^L -12\pi^2 f''(1-(f')^2)\,ds
+ =-12\pi^2[f'-(f')^3/3]_{s(r)}^L=16\pi^2 .
+\]
+In particular this calculation uses the smooth transition as well
+as its round tail. Its replacement of the Euclidean outgoing
+boundary correction agrees with \cite[\S7]{TianViaclovsky2005ALE}.
+
+Apply closed Gauss--Bonnet to the capped core, whose Euler
+characteristic is two. In the exhaustion limit the splice errors
+vanish, the cap integral on each end remains \(16\pi^2\), and the
+original scalar-flat integrals converge. Thus
 \[
  D_X=2\big(E_+(h)+E_-(h)\big)+32\pi^2(k-1).
 \]
-The bound \(D_X\le d_*\) forces \(k=1\).
+The bound \(D_X\le d_*\) forces \(k=1\). The construction uses the
+whole connected core with all its disjoint end buffers in the same
+comparison domain, and the spherical link calculation precedes it.
 
 On that end choose a positive harmonic function
 \(a=r^{-2}(1+O(r^{-\beta}))\), with the expansion differentiated
@@ -325,6 +367,31 @@ mass at fixed \(s\) is \(e_{\rm src}-e_X+E_\pm(N;B_s)\) for each
 sign, by subtraction on the original closed metric. Only after this
 limit do we let \(s\downarrow0\).
 \end{proof}
+
+\paragraph{Euler budget with other carriers.}
+The normalizations above also give a comparison for a closed
+oriented four-manifold of Euler characteristic \(\chi\) in a
+unit-volume Yamabe gauge, with
+\(\bar e=(E_++E_-)/2\):
+\[
+ D=4\bar e-16\pi^2\chi+Y^2/12
+   \le4\bar e-16\pi^2(\chi-2)
+\]
+for a positive class. On a complete scalar-flat ALE manifold
+with finite charges and differentiated end decay, the boundary
+terms on the full truncation instead give
+\[
+ D_X=4\bar e(X)+16\pi^2
+       \left(\sum_j|\Gamma_j|^{-1}-\chi(X)\right)
+ \qquad\cite[\S7]{TianViaclovsky2005ALE}.
+\]
+For example, the scalar-flat conformally flat metric
+\((1+|x|^{-2})^2 g_{\mathrm{Eucl}}\) on
+\(\mathbb R^4\setminus\{0\}\) has two Euclidean ends and
+\(\chi(X)=0\), hence \(D_X=32\pi^2\).
+The general budget depends on both the end groups and the topology
+of the whole core. The original-type attainment theorem uses the
+trivial-link and marked capping arguments for a homotopy sphere.
 
 \paragraph{Restriction on fixed-flow bubbling.}
 If one of the late original flows has a noncompact model, the marked
@@ -438,6 +505,14 @@ the project's marked-neck working results. The present theorem leaves
 the construction of positive subcritical entry on an arbitrary type
 and the exclusion of an attained nonround minimum on a nonstandard type
 open.
+
+The 29 November editorial revision includes the physical buffered
+cap calculation from the master end audit and formalization E52--E54
+at \texttt{2056b01}. The public Euclidean-cap proof checks the polar
+measure and the warped curvature integral. Application to a nonflat
+flow limit uses the analytic truncation and marked topology in
+Lemma~\ref{lem:mark}. This revision was prepared with OpenAI Codex
+assistance; serving model and effort were unavailable.
 
 \bibliographystyle{unsrt}
 \bibliography{references}

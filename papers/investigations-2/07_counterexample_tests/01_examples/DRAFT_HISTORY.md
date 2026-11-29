@@ -10,3 +10,5 @@
 ## 29 November 2026 · Research planning
 
 Set the next geometric effort to one classified [signed two-birth movie](../continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md#examples) for $16n68278$. The bands and caps remain to be constructed. Planning update for Edward B. Baker III with OpenAI Codex at `57fe917a5a72`. Exact serving variant and effort unavailable.
+
+- **29 November 2026 · Manuscript integration.** [Marked surfaces and signed knot tests](manuscript/marked_surfaces_and_signed_knot_tests.tex) integrates the calibrated native geometry, exact prescribed-path immersed calculation, signed transport and first movie-class results, including the 28 November review's candidate-standing qualification. Editorial input `7088ed5` against `841d606`. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable.

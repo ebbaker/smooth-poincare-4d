@@ -1,0 +1,638 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.10in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\vol}{\operatorname{Vol}}
+\title{Genus, pole-form and centered twistor tests\\
+       on smooth homotopy four-spheres}
+\author{Drafted for Edward B. Baker III}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compare three ways of retaining smooth geometric information on a
+homotopy four-sphere. The oriented punctured genus profile has exact
+calibrations that persist over integral homology-ball fillings. The
+minimum transverse pole-circle count is zero on the standard sphere
+and one on any hypothetical exotic sphere. The area of bad pole
+directions and the period of a zero circle depend on the marking.
+The critical angular residue of a positive half-spinor pencil gives
+a conformal-roundness criterion after centering at a fixed metric.
+We quantify its gap on a perturbed standard sphere and identify
+which optimizations lose that gap.
+\end{abstract}
+
+\section{The signed punctured genus profile}
+
+Let \(M\) be a closed connected oriented smooth homotopy four-sphere.
+Delete a coordinate ball and use the outward-oriented \(S^3\) mark
+on its complement \(W\), reflecting the positive chart on the removed
+ball. For an oriented knot \(K\) write \(g_W(K)\) for its minimum
+connected, proper, smoothly embedded oriented genus in \(W\).
+Coordinate-ball shrinking and isotopy identify the profiles obtained
+from different positive charts, after transporting the signed knots.
+The standard profile is \(g_4\). The infimum of such profiles over all
+smooth types is the exotic slice genus of Cochran--Harvey
+\cite[Definition 3.8]{cochranharvey}. A smooth homotopy sphere
+puncture is a topological ball by Freedman's relative theorem,
+and conversely a smooth topological ball with marked standard
+boundary caps to a homotopy sphere. For the fixed-ambient
+predecessor, Manolescu--Marengon--Piccirillo distinguish an
+indefinite exotic pair at the null-homologous trefoil threshold
+\cite[Corollary 1.4]{relgenus}.
+
+For a Seifert-zero-framed knot the rational closed lasagna invariant
+gives the bound
+\[
+              2g_W(K)\ \geq\ s_{\mathbb Q}(K)+s_{\rm las}(M;0).
+\]
+Indeed the pair is the interior connected sum of \((M,\varnothing)\)
+and \((B^4,K)\). Ren--Willis's additivity uses the term
+\(s_{\mathbb Q}(K)+1\) for this framing, their genus inequality removes
+the one boundary component, and the relative self-intersection is zero
+\cite[Theorem 4.11(1),(4) and Corollary 4.15]{renwillis}. A strict
+saving against \(s_{\mathbb Q}(K)/2>0\) forces a negative closed term.
+Mirroring the knot and reversing \(M\) gives the other sign.
+The usual absolute Rasmussen bound holds throughout the profile
+when the closed values vanish in both orientations. The standard
+value \(s_{\rm las}(S^4;0)=0\) follows by connected summing
+\((B^4,U)\) with \(S^4\) and comparing the finite unknot value.
+The corrected gauge invariant \(s^\sharp\) is distinct from
+\(s_{\mathbb Q}\). The latter vanishes for knots slice in a Gluck
+twist of \(S^4\) \cite{kronheimer,gluck}.
+
+Three signed knots have genus one in every smooth oriented integral
+homology ball with this marked boundary. A genus-one collar surface
+supplies the upper bound in each case.
+\begin{itemize}
+\item The right-handed trefoil has its standard genus-one Seifert surface.
+  The Ozsv\'ath--Szab\'o genus inequality on a filling with
+  \(b_1=b_2^+=0\) reduces to \(\tau(K)\le g\) here because
+  \(H_2(W,\partial W)=0\), and \(\tau(T_{2,3})=1\)
+  \cite[Theorem 1.1 and Corollary 1.7]{ozsvath}.
+\item For the positive clasped \(D_+(T_{2,3},2)\) in the Hedden--Ording
+  convention, use the companion annulus and clasp band. The surgery
+  description of the double branched cover and the extending
+  correction-term test exclude any disk. In particular the correction
+  terms need to vanish in the extending coset, which has order three
+  inside \(\mathbb Z/9\) here \cite{whitehead}.
+\item For the oriented Conway knot of Piccirillo's Figure 1, left, a
+  crossing-change cobordism to the unknot has genus one. Piccirillo's
+  theorem excludes genus zero in the standard ball \cite{piccirillo}.
+  The fourfold branched cover of this knot represents a nonzero smooth
+  rational homology-cobordism class by Golla--Pinz\'on-Caicedo
+  \cite[Theorem 1.2]{golla}. It therefore excludes a disk even in the
+  admitted homology balls, as follows.
+\end{itemize}
+The disk exterior in an integral homology ball has meridional
+\(H_1=\mathbb Z\) by the normal disk bundle and Mayer--Vietoris.
+The reduction modulo four gives the cyclic exterior cover, which
+extends smoothly over the normal disks by ramification. Factor this
+branched cover as two branched double covers along disks. For each
+double cover \(V'\to V\) with branch disk \(D\) the relative
+transfer and projection give an exact sequence over \(\mathbb F_2\),
+\[
+  0\longrightarrow C_*(V,D)
+    \longrightarrow C_*(V')\longrightarrow C_*(V)\longrightarrow0 .
+\]
+In an adapted cell structure the kernel is the sum of the two lifts
+of each unbranched cell. The two boundary terms on each fixed face
+cancel. The first term is acyclic for a disk in a mod-two homology
+ball. Both successive covers are therefore mod-two homology balls,
+and the fourfold cover is a rational homology ball. This contradicts
+the nonzero cobordism class. Changing the overall orientation
+negates that class. Reversing knot traversal changes the character
+by a unit.
+
+In the original minus puncture the explicit two-cap latitude disk
+can be joined to the Conway genus-one cobordism. The resulting
+embedded surface still has one positive and one negative transverse
+point on each belt. The four prescribed cap paths can instead give
+an immersed planar connector for the same Conway knot. The
+fourfold obstruction rules out every embedded disk, independently
+of the paths \cite{witness}. A disk obstruction for a future signed
+probe is only the genus-zero comparison. Any proposed positive-genus
+saving needs a filling bound at its actual proposed genus.
+
+\section{Transverse pole circles at a specified end}
+
+Let \(p\in M\) and use an oriented compact normal chart \(y\).
+For a smooth Riemannian conformal class \(c\), the normalized pole
+construction assigns a closed self-dual form \(\omega_{c,p,u}\) on
+\(M\setminus\{p\}\) to \(u\in\Lambda^-_{c,p}\). The inversion
+\(x=y/|y|^2\) reverses coordinate orientation. In the inherited
+orientation at the end the constant leading coefficient \(\beta\)
+is Euclidean self-dual, with the numerical coefficients of \(u\)
+in the \(y\)-frame. The normalized expansion is
+\(\omega=\beta+da\), \(a=O_\infty(r^{-1})\), \(r=|x|\).
+Scaling \(u\) by a nonzero real number preserves the zero set and
+transversality. We use the pole existence, uniqueness, marked
+realization and zero-free recognition results of \cite{pole}.
+
+\begin{theorem}\label{thm:count}
+On every smooth oriented homotopy four-sphere the domain of transverse
+pole forms, allowing the empty zero set, is nonempty. The minimum
+number of zero circles over smooth conformal classes, poles and
+nonzero projective residues is zero on the standard smooth sphere
+and one on any hypothetical exotic smooth sphere.
+\end{theorem}
+
+\begin{proof}
+Gerig's standard-ended existence theorem on the puncture applies to
+the completion of the chosen chart ball \cite[Theorem 1.6 and
+Appendix A]{gerig}. With the orientation corrected by a Euclidean
+reflection, its growing end model is \(d(r^2\lambda)\), where
+\(\lambda\) is the standard contact form on the unit round \(S^3\).
+For \(r=R e^t\) the product coordinate uses \(e^{2t}\). Equivalently
+use \(s=2t\) and axial term \(ds^2/4\).
+On the core the supplied transverse self-dual form has
+wedge-positive rank-three spatial jets at its zeros. On the distant
+tail the form agrees with a nonzero constant. The marked realization
+chooses a smooth compatible positive three-plane field on the
+puncture and a compact representative flat in \(y\) near \(p\).
+Uniqueness identifies the result as a normalized pole form on the
+original compactification.
+
+For a given admissible pole form with more than one circle, first
+make the end exact by replacing \(a\) by \(\chi_R a\), with
+\(\chi_R=1\) through \(r=R\), \(\chi_R=0\) from \(2R\) on and
+\(|d\chi_R|=O(R^{-1})\). The modification is \(O(R^{-2})\) in
+the flat norm on the transition, where the wedge square stays
+positive for large \(R\). All zeros and jets stay in the original
+core. Apply Perutz's relative merger to two distinct circles inside
+a compact truncation \cite[Theorem 1.4 and Sections 3--4]{perutz}.
+The regular endpoint is used after the singular saddle slice.
+In the local endpoint model, dividing its spatial-jet wedge matrix
+by \(2\delta\,dx^{1234}\) gives diagonal entries
+\(1,1,1+\delta\varepsilon f_3/2\) and off-diagonal pair
+\((1,3),(3,1)\) equal to \(\varepsilon f_1/4\).
+The bounded first derivatives of the model function \(f\) give
+strict positivity for small \(\varepsilon\). The relative construction
+retains the prescribed tail and the unchanged jets elsewhere.
+Iterate and apply marked realization to the last regular form.
+This changes the compact conformal class and preserves the pole,
+inverted chart and numerical leading coefficient.
+
+An empty zero set gives smooth recognition by the zero-free theorem.
+The round class supplies an empty zero set by flat stereographic
+constants. These implications determine the minimum.
+\end{proof}
+
+The fixed-end existence test has the same existential content when
+one prescribes a nonzero end residue of the required chirality in a
+specified oriented chart and allows the conformal class to vary.
+For a standard type straighten the given local chart germ into a
+round compactification and choose the round flat-ended representative.
+For any type an exact-ended zero-free form with the prescribed
+data suffices for recognition. The theorem supplies no deformation
+deleting the last transverse circle at a fixed conformal class.
+
+\subsection{Projective bad-direction area}
+
+For fixed \(c,p\), let \(D(c,p)\) consist of the projective residue
+directions with a zero. This is the projection of a compact
+incidence set, since the differentiated pole expansion is uniform
+on the unit residue sphere and excludes zeros near the pole.
+Use the rotational probability measure \(\mu\) on
+\(\mathbb RP^2\). The round marking has \(\mu(D)=0\).
+An inserted transverse zero gives a normal three-disk with nonzero
+boundary degree. In a flat trivialization write \(m>0\) for the
+minimum boundary norm of the inserted pole at unit residue \(u_0\),
+and \(A\) for the supremum boundary evaluation operator norm on
+\(u_0^\perp\). For direction \(\cos\theta\,u_0+\sin\theta\,v\),
+\(|v|=1\), the degree persists if \(\tan\theta<m/A\).
+Integration over this projective angular cap yields
+\[
+                  \mu(D)\ \geq\ 1-\frac{A}{\sqrt{A^2+m^2}} .
+\]
+
+For the quantitative comparison write the positive plane as the
+graph of \(G:\Lambda^+\to\Lambda^-\) in the positive Euclidean
+coordinates of the punctured standard sphere, with
+\(\|G\|_\infty\le b<1\) and support in \(B_L\).
+The Fourier closure symbol expresses a decaying positive coefficient
+as \(\mathcal T v\) for its negative coefficient \(v\); the graph of
+this symbol has isometric positive and negative projections.
+Consequently \(v=G(\eta+\mathcal T v)\) for constant residue
+\(\eta\) in the end frame, and \(\|\mathcal T\|_{2\to2}=1\).
+The contraction gives \(\|v\|_2\le\|G\eta\|_2/(1-b)\).
+On an \(\ell\)-ball about a boundary point of the flat disk, the
+correction is Euclidean harmonic. The mean-value estimate and
+\(\vol(B^4_L)^{1/2}=\pi L^2/\sqrt 2\) give
+\[
+               A\le 1+\frac{b}{1-b}(L/\ell)^2 .
+\]
+For the frozen insertion the corrected Taubes matching gives
+\(b\le1-2^{-64}\), \(L/\ell=2^9\) and \(m\ge2^{-44}\);
+one may use \(A\le2^{83}\) \cite{area,taubes}. The boundary
+estimate then gives \(\mu(D)\ge2^{-256}\) on this standard
+marking. Taking the infimum over all markings gives zero on the
+standard type and one on any hypothetical exotic type: every
+direction of every class would have a zero there by recognition.
+
+\subsection{Primitive period of one circle}
+
+An exact-ended one-circle pole \(\omega=d\alpha\) has signed
+period \(P=\int_Z\alpha\) for an oriented zero circle \(Z\).
+On the punctured homotopy sphere \(H^1=H^2=0\), so this is
+independent of the primitive and equals the flux through a
+compact spanning two-chain. In Gerig's standard-sphere example,
+write \(z,w\) for positive complex coordinates and take the
+counterclockwise orientation on \(w=0,\ |z|^2=\epsilon\).
+The core restricts to
+\(\kappa(|z|^2-\epsilon)\,d(\Re z)\wedge d(\Im z)\) on the
+coordinate disk, where \(\kappa>0\) is the matching multiplier.
+Stokes and polar integration give
+\[
+                        P=-\kappa\pi\epsilon^2/2 .
+\]
+The standard round pole at the same point, inverted chart and
+numerical residue is zero-free \cite[Example 1.7]{gerig}.
+
+Choose a smooth increasing radial transition \(F_L\) which is
+the identity on the core and equals \(x\mapsto Lx\) far out,
+\(L\ge1\). It extends across the original pole by \(y\mapsto
+L^{-1}y\). If \(\bar F_L\) is the extension, then
+\[
+   \omega_L=L^{-2}F_L^*\omega,\qquad
+   g_L=L^2\bar F_L^*g .
+\]
+The compact metric has the same normal chart and frame at the
+pole. Pullback and conformal invariance of the star on two-forms
+preserve self-duality. The factor compensates the outer dilation
+of the constant two-form, so the numerical residue is unchanged.
+The core is fixed and the transverse zero jet is multiplied by
+\(L^{-2}\). Hence \(P_L=L^{-2}P\) with the identical circle
+for each finite \(L\). The period has infimum zero in absolute
+value at fixed end data, and the limiting infimum supplies no
+circle deletion.
+
+\section{Angular residue of a generating spinor pencil}
+
+Fix a smooth Riemannian metric \(g\) on \(M\). Let \(S^+\) be
+the right quaternionic positive half-spin line and use
+\(P_Xs=\nabla_Xs+c(X)Ds/4\). An ordered generating pair of
+smooth sections defines \(E_x:\HH^2\to S_x^+\) and
+\(B_xu=P_g(Eu)(x)\) for constant \(u\). Put \(m=\|E_x\|>0\),
+\(f(x)=\ker E_x\in\HH\mathbb P^1=S^4\) with unit round
+metric, and let \(k\) be a unit lift of \(f(x)\). Define
+\[
+             R_g(E)=\int_M\frac{|B_xk|^4}{m^4}\,dV_g .
+\]
+It is invariant under common smooth positive rescaling of the
+generators and under conformal spinor transport at fixed parameter
+metric. The derivative of a common multiplier drops out at incidence.
+The quotient line of the projective tautological bundle pulls
+back to \(S^+\), whose Chern number in the fixed convention is
+\(-1\). Thus \(f\) has degree \(-1\) in the right-complex projective
+orientation and is surjective.
+
+There is an exact fiber calculation for the critical quotient
+integral on \(|Eu|>\varepsilon m\), with unit \(u\) uniformly
+distributed in \(\HH^2\). Take \(e\) unit orthogonal to \(k\),
+put \(A=|Be|^2\), \(C=|Bk|^2\), \(D_0=|\langle
+Be,Bk\rangle_{\HH}|^2\), and \(\delta=\varepsilon^2\).
+The squared normal coefficient \(t\) has density \(6t(1-t)\).
+Averaging the two independent unit quaternionic phases gives
+\(t^2 A^2+(1-t)^2C^2+t(1-t)(2AC+D_0)\) for the fourth
+power of the numerator. After division by \(m^4t^2\), integrate
+from \(\delta\) to one. The fiber integral is
+\[
+ \frac6{m^4}\left[
+ A^2\!\left(\frac16-\frac{\delta^2}{2}+\frac{\delta^3}{3}\right)
+ + C^2\!\left(-\log\delta-\frac{11}{6}+3\delta
+                -\frac{3\delta^2}{2}+\frac{\delta^3}{3}\right)
+ +(2AC+D_0)\frac{(1-\delta)^3}{3}\right].
+\]
+The integrated logarithmic coefficient is \(12R_g(E)\).
+The untruncated mean is finite precisely when \(B_xk=0\) for every
+\(x\).
+
+At a zero of the residue, \(B=TE\), with
+\(T=B E^*/m^2\) smooth. The pencil solves one equation
+\(\nabla_Xs=c(X)h+T_Xs\), \(h=-Ds/4\). Commuting two derivatives
+expresses \(c_j\nabla_i h-c_i\nabla_j h\) linearly in \(s,h\).
+The symbol \((b_i)\mapsto(c_jb_i-c_i b_j)\) is injective:
+the equations for three distinct indices and the Clifford
+relations force each \(b_i=0\). A smooth left inverse therefore
+recovers \(\nabla h\), and ordinary uniqueness along paths
+excludes \(s=h=0\) at a point for a nonzero member. Differentiating
+\(E_xk(x)=0\) then identifies \(df\) at incidence with the
+Clifford similarity \(X\mapsto-c(X)h\) after rescaling by the
+fiber norm and the projective length normalization. Thus an attained
+zero yields a conformal local diffeomorphism, hence a global one
+by compactness and simple connectivity of \(S^4\). The transported
+exact round pencil gives the converse. More generally the strict
+condition \(\|X\mapsto P_X(Ek)(x)\|_{\rm op}<|D(Ek)(x)|/4\)
+at every point suffices for a smooth diffeomorphism by the same
+kernel differential and covering argument.
+
+Without centering the infimum of \(R_g\) is zero for every fixed
+metric. In a normal spin frame use a field with its only zero
+at \(p\) of the form \(s(x)=c_p(x)a\), and pair it with
+\(\lambda t\) for a compactly supported cutoff of a constant spinor
+\(t\), nonzero near \(p\). The one-zero extension uses the
+prescribed chiral Euler number \cite{dirac}.
+The incidence ratio is bounded near \(p\) by
+\(C\lambda r/(r^2+\lambda^2)\), since \(|Ps|=O(r)\).
+The fourth-power integral is \(O(\lambda^4(1+|\log\lambda|))\).
+The pair can be made \(L^2\)-orthonormal by a common multiplier:
+make the chart density radially symmetric on the support of
+\(t\), use oddness for the cross term, and add a radial weight
+on \(r<\lambda/2\) to equalize the two squared norms.
+This leaves \(R_g\) unchanged and exhibits concentration.
+
+\section{Centering and a fixed-metric gap}
+
+Write
+\(b(g)=\inf\sqrt{R_g(E)}\) over quaternionic \(L^2(g)\)-orthonormal
+generating pairs with \(\int f\,dV_g=0\). This centering is at the
+physical compact metric. The domain is nonempty. For any smooth
+surjective \(f\), the function \(\int e^{a\cdot f}\,dV_g\)
+is coercive on \(\mathbb R^5\) by compactness of the direction
+sphere and surjectivity. Its minimum supplies a positive smooth
+density \(w\) with \(\int f w\,dV_g=0\), normalized to total
+mass \(\vol(g)\). Moser's volume-form isotopy \cite{moser}
+gives a map \(\phi\) with \(\phi_*dV_g=w\,dV_g\).
+Transporting spinors along the isotopy produces a pair with kernel
+map \(f\circ\phi\). For a centered pair, common division by \(m\)
+and multiplication by \(\sqrt{2/\vol(g)}\) imposes the Gram
+condition: \(E^*E/m^2=I-\operatorname{pr}_{f(x)}\), and the
+traceless part of the projector is linear in the five Hopf
+coordinates.
+
+\begin{theorem}\label{thm:gap}
+For every smooth Riemannian metric on a closed oriented smooth
+homotopy four-sphere,
+\[
+  b(g)=0\quad\Longleftrightarrow\quad
+       (M,[g]) \text{ is conformally diffeomorphic to round } S^4 .
+\]
+In that case the zero is attained. On a fixed non-conformally-round
+class the gap is uniformly positive on every nonempty family of
+representatives whose normalized volumes are uniformly absolutely
+continuous relative to one smooth representative's volume.
+\end{theorem}
+
+\begin{proof}
+Write \(df=S+N\) in orthonormal frames, using the incidence derivative,
+where \(S\) is the Clifford similarity of one orientation sign
+\(\sigma\) or zero, and \(N\) is Hilbert--Schmidt orthogonal to
+\(S\) with \(|N|=2|Bk|/m\). The factor two is the unit-radius
+Hopf normalization. The nonnegative determinant deficit
+\(F(A)=|A|^4-16\sigma\det A\) and its first derivative vanish at
+\(S\). Taylor expansion on \(S+tN\) gives
+\(F(df)\le102|df|^2|N|^2\): the second derivative of the norm
+term is bounded by \(12|df|^2|N|^2\), while the determinant has
+twelve ordered two-column replacements. Set \(V_0=8\pi^2/3\) and
+\(H=(\int |df|^4\,dV_g)^{1/2}\). Degree and Cauchy--Schwarz give
+\[
+   H^2\le16V_0+408H\sqrt R,\qquad
+   0\le\int F(df)\,dV_g\le408H\sqrt R .
+\]
+
+For a vanishing-residue sequence on one class, transport the
+pencils to \(g\), retaining kernel maps and residues. The
+\(H\) estimate gives a weak \(W^{1,4}(M,\mathbb R^5)\) subsequence
+with strong \(L^2\) and almost-everywhere limit \(f\in S^4\).
+If \(f\) were constant, then the integrals of \(|f_j-f|\) against
+the normalized centering measures would tend to zero. Indeed
+\(\{|f_j-f|>\eta\}\) has vanishing \(g\)-volume, and uniform
+absolute continuity bounds its mass, while on its complement
+the integrand is at most \(\eta\). Centering contradicts a
+constant of unit length.
+
+In coordinates with metric matrix \(G\), write \(z'=z/\max(1,|z|)\).
+The nonnegative density on derivative matrices \(D\) is
+\[
+ (\det G)^{1/2}|D G^{-1/2}|^4
+       -16\sigma\det[z',D_1,D_2,D_3,D_4] .
+\]
+For fixed \(x,z\) the first term is convex in \(D\) and the
+second is a combination of maximal minors, hence a null
+Lagrangian under fixed-boundary gradient variations. This
+gives quasiconvexity. Localize by a nonnegative smooth
+partition of unity. The nonnegative integrals have weak
+sequential lower semicontinuity by Acerbi--Fusco
+\cite[Theorem II.4]{acerbi}; their continuous densities have
+fourth-power growth. At sphere-valued maps they sum to the
+signed deficit. The limit has zero deficit, so \(df\) is
+a similarity of one sign or zero almost everywhere.
+After a target reflection if needed, the nonconstant map has
+finite distortion. Goldstein--Haj{\l}asz--Pakzad
+\cite[Theorem 4]{goldstein} give a continuous representative,
+and the Riemannian \(1\)-quasiregular regularity theorem
+\cite[Theorem 4.4]{salo} gives a smooth conformal local
+diffeomorphism. The compact connected source covers the
+simply connected target and is conformally round.
+
+On a conformally round metric the exact round kernel map can
+be centered by a conformal transformation of the target.
+The corresponding conformal source diffeomorphism lifts to the
+spinors. Common smooth normalization gives a centered
+orthonormal exact-zero pencil. This proves attainment as well as
+the two gap assertions.
+\end{proof}
+
+In the zero-gap case the energy estimate and degree also give
+strong \(L^4\) derivative convergence along the extracted
+subsequence, by convergence of norms and uniform convexity.
+For a quantitative bound, put \(L=\lambda_1(g)\sqrt{\vol(g)}\).
+The Rayleigh inequalities for the five centered coordinates give
+\(\int|df|^2\ge\lambda_1\vol(g)\), hence \(H\ge L\).
+Dividing the determinant bound by \(H\) and using the monotonicity
+of \(H-16V_0/H\) gives
+\[
+                     b(g)\ge\frac{(L^2-16V_0)_+}{408L}.
+\]
+Uniformly bounded normalized densities in \(L^p\), \(p>1\), satisfy
+the compactness hypothesis by H\"older. Dropping volume-density
+control gives \(\inf_{h\in[g]}b(h)=0\) even at prescribed total
+volume: for each uncentered concentrating pair above, use the
+positive density that centers its kernel map, with representative
+\(h=w^{1/2}g\), then impose the Gram condition. Conformal transport
+preserves the residue. The supremum of \(b(g)\) over metrics is
+infinite on each smooth type, by the scalar estimate and the
+large-eigenvalue metrics of Colbois--Dodziuk \cite{colbois}.
+
+\subsection{A quantitative standard-sphere control below the scalar threshold}
+
+Use the fixed compact stereographic metric
+\[
+ g_\eta=\rho^2\delta+\eta\chi(|y|)(y^1)^2
+             \big((dy^2)^2-(dy^3)^2\big),
+ \qquad a=2^{-256},\quad |\eta|\le a^4 .
+\]
+The two reciprocal volume caps in \(\rho\), and the cutoff
+\(\chi=1\) on \(|y|\le a/2\), zero from \(a\) on, are fixed
+by the metric specification in \cite{effective}.
+At \(\eta=a^4\) the Weyl operator in the positive chirality
+at the origin has diagonal
+\((-\eta/2,\eta/2,0)\). Yet a scalar Rayleigh comparison gives
+\(\lambda_1(g_\eta)\sqrt{\vol(g_\eta)}<4\sqrt{V_0}\) at this
+amplitude, where the earlier spectral bound is zero.
+
+The effective argument compares the auxiliary conformal metric
+\(\gamma=(\Omega/\rho)^2 g_\eta=q+h\) with the unit round
+\(q=\Omega^2\delta\), \(\Omega=2/(1+|y|^2)\). The metric
+perturbation is tracefree and supported in the \(a\)-cap.
+The signed determinant estimate transfers to a round fourth-energy
+excess, and projection to round first harmonics gives
+\(\int|df-d(Ox)|_q^2\,dV_q/V_0\le 2^{40}a^{12}\)
+for \(O\in O(5)\) under the contradictory small-residue
+assumption \(R^{1/4}\le2^{-40}a^7\) at \(\eta=a^4\).
+The round comparison uses the frozen density estimate relative
+to the physical centering measure. A fixed transverse tracefree
+tensor \(T\) in the cap has a signed pairing with \(h\) at least
+\(2^{-16}a^{10}\). Its pairing with the linearized pullback
+of the target metric vanishes by trace and divergence, leaving
+a quadratic error in \(df-d(Ox)\). The remaining Gram error
+from \(N\) is controlled on the small cap: applying
+H\"older with exponents \(2,4,4\) to \(|df|\,|N|\,1_{\rm cap}\)
+gains \(a^3\). Together the bounds give
+\[
+    2^{-16}a^{10}\le 2^{49}a^{12}+2^{17}a^3 R^{1/4},
+\]
+contradicting the proposed small residue at the chosen \(a\).
+For the upper bound use a conformally moved round pencil whose
+kernel map is centered in the physical measure, then the pointwise
+unitary spin-bundle comparison to \(\gamma\). At incidence the
+derivative of the bundle comparison multiplies the zero section
+value, so the twistor error costs \(O(|\eta|a^2)\) only in the
+cap. The explicit lift has
+\(R\le32\pi^2\eta^4 a^{12}\). Normalizing and varying the signed
+amplitude in the frozen profiles gives the calibrated bounds
+\[
+ 2^{-80}\eta^2a^6\ \le b(g_\eta)\le\
+          4\sqrt2\,\pi\,\eta^2 a^6,
+ \qquad
+ 2^{-3664}\ \le b(g_{a^4})\le4\sqrt2\,\pi\,2^{-3584}.
+\]
+The later proposed intrinsic spectral comparison still requires a
+separated five-mode cluster and certified point and derivative
+estimates on a full metric cover.
+
+\section{Insertions and transport on the controls}
+
+The fixed spin line restricted to a framed point has trivial
+characteristic class on the parameter space. For the evaluation
+bundle \(\operatorname{Hom}_{\HH}(T,S^+_x)\), with \(T\) the
+tautological right line over \(\HH\mathbb P^1\), the Euler insertion
+has number \(+1\) in the right-complex orientation, while \(c_2(T)\)
+has number \(-1\). In a quaternionic affine chart the section
+given by first-coordinate projection has one positive transverse
+zero; conjugation identifying its Hom line with \(T\) reverses
+the real orientation. The evaluating zero incidence in
+\(M\times\HH\mathbb P^1\) is the graph of \(f\), with Euler
+class \(-u_M+u_{\HH\mathbb P^1}\).
+This number holds for every generating pair. The parameter space
+of exact twistor solutions instead disappears on the non-conformally
+round standard perturbation.
+
+For a marked pair of based loops the trace of the chiral holonomy
+commutator can take \(2,0,-2\) in the positive spin representation,
+and a conformal metric change can change it on fixed loops.
+For the closed chiral bundle the full \(\mathrm{SU}(2)\) holonomy
+occurs for every metric on each of these smooth types. A connected
+proper subgroup would preserve an adjoint line and give an abelian
+reduction, with vanishing second Chern number since \(H^2(M)=0\).
+Removing an ordinary point from the closed metric leaves the
+same holonomy group, by simple connectivity, smooth dependence on
+loop approximations and curvature limits. In the scale
+\(|\psi|^{-4}g\) from an admissible one-zero positive spinor,
+abelian holonomy gives a nonzero parallel self-dual form.
+Its compact norm is \(O(r^{-4})\) in normal distance to the
+pole. Pole uniqueness and zero-free recognition then apply.
+Both abelian and full holonomy in this singular scale occur on
+the standard smooth sphere \cite{transport}.
+
+The ordinary closed Bauer--Furuta class has unit value on the
+homotopy spheres here, by the smooth-source homotopy of the
+monopole map in this domain. The ordinary Dolbeault operator on
+the perturbed almost-complex twistor model lacks the complex
+property required by the holomorphic construction. The marked
+twisted-circle boundary theory is a proposed relative replacement
+whose exterior state and gluing still require construction
+\cite{field}. These comparisons leave the signed native genus
+test, a choice-independent pole obstruction on a candidate and
+a relative exterior-dependent invariant open.
+
+\paragraph{Sources and evidence.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance.
+Exact serving model and effort are unavailable. Repository input
+\texttt{7088ed5}, compared with \texttt{841d606}. The project
+deductions have mathematical replays at the scopes stated here.
+Lean verification remains pending. Published and preprint
+theorems are used with the stated hypotheses.
+
+\begin{thebibliography}{99}
+\bibitem{cochranharvey} T. D. Cochran and S. Harvey,
+  \textit{The geometry of the knot concordance space}, Algebr. Geom.
+  Topol. 18 (2018), 2509--2540.
+\bibitem{renwillis} Q. Ren and M. Willis,
+  \href{https://arxiv.org/abs/2402.10452v3}{arXiv:2402.10452v3}.
+\bibitem{relgenus} C. Manolescu, M. Marengon and L. Piccirillo,
+  \textit{Relative genus bounds in indefinite four-manifolds},
+  Math. Ann. 390 (2024), 1481--1506.
+\bibitem{kronheimer} P. B. Kronheimer and T. S. Mrowka,
+  \textit{Gauge theory and Rasmussen's invariant}, with corrigendum,
+  \href{https://arxiv.org/abs/1110.1297}{arXiv:1110.1297}.
+\bibitem{gluck} C. Manolescu, M. Marengon, S. Sarkar and M. Willis,
+  \href{https://arxiv.org/abs/1910.08195}{arXiv:1910.08195},
+  Corollary 1.13.
+\bibitem{ozsvath} P. Ozsv\'ath and Z. Szab\'o,
+  \textit{Knot Floer homology and the four-ball genus}, Geom. Topol.
+  7 (2003), 615--639.
+\bibitem{whitehead} Repository, WIT E07, \textit{Filling},
+  with the Tange, Ni--Wu and Ozsv\'ath--Szab\'o source passages.
+\bibitem{piccirillo} L. Piccirillo, \textit{The Conway knot is not
+  slice}, Ann. of Math. 191 (2020), 581--591.
+\bibitem{golla} M. Golla and J. Pinz\'on-Caicedo,
+  \href{https://arxiv.org/abs/2609.22378v1}{arXiv:2609.22378v1}.
+\bibitem{witness} Repository, WIN E33 and E35,
+  \textit{Signed Conway geometry, standard and filling comparisons}.
+\bibitem{pole} Repository, POLE A1, A2 and E04,
+  \textit{Chiral transfer and pole forms}, with the marked realization
+  and recognition replays.
+\bibitem{gerig} C. Gerig, \textit{No homotopy 4-sphere invariants
+  using \(\mathrm{ECH}=\mathrm{SWF}\)}, Algebr. Geom. Topol. 21 (2021),
+  2543--2569.
+\bibitem{perutz} T. Perutz, \textit{Zero-sets of near-symplectic
+  forms}, J. Symplectic Geom. 4, 237--257.
+\bibitem{taubes} C. H. Taubes, \textit{A proof of a theorem of
+  Luttinger and Simpson about the number of vanishing circles of
+  a near-symplectic form on a 4-dimensional manifold},
+  Math. Res. Lett. 13 (2006), 557--570,
+  Proposition 2.1 and Section 2.
+\bibitem{area} Repository, WIN E03, E05 and E06,
+  \textit{Projective incidence, fixed area and numerical marking},
+  with the corrected shell formulas and WIT E07 reading.
+\bibitem{dirac} Repository, DIR E06 and E07, \textit{One prescribed
+  spinor zero and relative twistor error}.
+\bibitem{moser} J. Moser, \textit{On the volume elements on a
+  manifold}, Trans. Amer. Math. Soc. 120 (1965), 286--294.
+\bibitem{acerbi} E. Acerbi and N. Fusco, \textit{Semicontinuity
+  problems in the calculus of variations}, Arch. Ration. Mech.
+  Anal. 86 (1984), 125--145.
+\bibitem{goldstein} P. Goldstein, P. Haj{\l}asz and M. R. Pakzad,
+  \textit{Finite distortion Sobolev mappings between manifolds are
+  continuous}, Int. Math. Res. Not. (2019), 4370--4391.
+\bibitem{salo} T. Liimatainen and M. Salo,
+  \textit{\(n\)-harmonic coordinates and the regularity of conformal
+  mappings}, Math. Res. Lett. 21 (2014), 341--361.
+\bibitem{colbois} B. Colbois and J. Dodziuk, \textit{Riemannian metrics
+  with large \(\lambda_1\)}, Proc. Amer. Math. Soc. 122 (1994), 905--906.
+\bibitem{effective} Repository, WIN B08, \textit{Fixed metric
+  specification, effective lower and amplitude bounds}, and
+  E29--E31 replays.
+\bibitem{transport} Repository, WIN E09 \textit{Insertion and
+  transport replays}, with E11--E15.
+\bibitem{field} Repository, WIN, \textit{Twistor-string actions
+  and monopole maps}, with its independent Dolbeault and
+  Bauer--Furuta readings.
+\end{thebibliography}
+\end{document}

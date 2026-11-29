@@ -13,3 +13,8 @@ Fixed the two framed Miller–Schupp tubes, constructed both the inverse-facing 
 ## 26 November 2026 · Direct transitions and the equatorial obstruction
 
 Fixed the planar harmonic marking and both direct bands. Excluded short cuffs by the retained seam and controlled thin paths by a closed Rayleigh witness and two signed Weyl estimates. The regular and long-cuff exteriors pass the equatorial test. Derived a gap around zero Yamabe constant and descent at positive equality. [Assessment and independent readings](reviews/DIRECT_TRANSITIONS_AND_EQUATOR_20261126.md)
+
+
+## 29 November 2026 · Fixed-width working manuscript
+
+The [working manuscript](manuscript/README.md) assembles the two finite-width cost bounds, three-cuff and Hopf sign results, and the native harmonic and scalar comparisons. It uses the 27 November master and public E52–E54 derivations through `2056b01`. OpenAI Codex provided editorial assistance. Serving model and effort were unavailable.

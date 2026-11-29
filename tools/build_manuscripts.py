@@ -57,6 +57,54 @@ MANUSCRIPTS = {
     '08_cut_geometry_and_chirality': (
         'investigations-1', 'cuts_of_subcritical_conformal_classes.tex'
     ),
+    '07_positive_subcritical_entry': (
+        'investigations-1', 'positive_subcritical_entry.tex'
+    ),
+    '08_cut_geometry_and_chirality/01_chirality_ledger': (
+        'investigations-1', 'chirality_ledger.tex'
+    ),
+    '08_cut_geometry_and_chirality/02_seams_and_marked_cuts': (
+        'investigations-1', 'seams_and_marked_fillings.tex'
+    ),
+    '08_cut_geometry_and_chirality/03_tubes_and_exteriors': (
+        'investigations-1', 'marked_tubes_and_exteriors.tex'
+    ),
+    '08_cut_geometry_and_chirality/04_slide_filters': (
+        'investigations-1', 'native_cut_obstructions.tex'
+    ),
+    '08_cut_geometry_and_chirality/05_cuts_from_geometry': (
+        'investigations-1', 'geometric_cuts_and_width.tex'
+    ),
+    '01_chiral_transfer_and_pole_forms': (
+        'investigations-2', 'chiral_transfer_and_pole_forms.tex'
+    ),
+    '02_zero_circles': (
+        'investigations-2', 'zero_circles_of_self_dual_pole_forms.tex'
+    ),
+    '03_lines_and_broken_fibrations': (
+        'investigations-2', 'marked_caps_and_the_last_zero_circle.tex'
+    ),
+    '04_entropy_of_embeddings': (
+        'investigations-2', 'entropy_of_embedded_homotopy_four_spheres.tex'
+    ),
+    '05_certificates': (
+        'investigations-2', 'marked_prism_and_presentation_certificates.tex'
+    ),
+    '06_invariants_and_candidates': (
+        'investigations-2', 'smooth_sphere_invariant_comparisons.tex'
+    ),
+    '07_counterexample_tests/01_examples': (
+        'investigations-2', 'marked_surfaces_and_signed_knot_tests.tex'
+    ),
+    '07_counterexample_tests/02_invariants': (
+        'investigations-2', 'genus_pole_and_centered_twistor_tests.tex'
+    ),
+    '07_counterexample_tests/03_field_theory': (
+        'investigations-2', 'marked_field_observables.tex'
+    ),
+    '07_counterexample_tests/04_twistor_action': (
+        'investigations-2', 'the_quartic_twistor_action.tex'
+    ),
     '01_generalized_isothermal_coordinates': ('initial-investigations', 'generalized_isothermal_wave_metrics.tex'),
     '02_chiral_descent_and_double_copy': ('initial-investigations', 'chiral_connection_descent_and_double_copy.tex'),
 }

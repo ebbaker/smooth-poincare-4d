@@ -20,3 +20,5 @@ python3 papers/investigations-2/01_chiral_transfer_and_pole_forms/manuscript/bui
 ```
 
 The build requires Python 3 and a TeX distribution with `latexmk` and BibTeX. It uses the [shared bibliography](../../../../references/references.bib) and takes any still-missing cited records from the [checked bibliography patch](../../05_certificates/references/SHARED_BIBLIOGRAPHY_20261127.patch) for this build. Accepted canonical records take precedence. [Primary source inspections](../references/README.md) · [Independent manuscript reading](../reviews/MANUSCRIPT_READING_20261127.md)
+
+Section on the original marked handle atlas adds the signed collar and finite-energy comparison, local trace limitations, and the first-column annular and flux obstructions. [Atlas replay and cap evidence](../notes/E08_MARKED_RESULT.md) · [Signed comparison](../../../master-2/research-progress/handoffs/TO_POLE_B08_SIGNED_RESIDUAL_20261129.md) · [Exterior balances](../../../master-2/research-progress/handoffs/TO_POLE_ANNULAR_BALANCE_20261129.md)
