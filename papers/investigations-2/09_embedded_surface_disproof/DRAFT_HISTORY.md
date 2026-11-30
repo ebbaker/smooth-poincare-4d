@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 through move 13.** A marked 17-operation word carries both closed feet through the prescribed central III and reaches 71 crossings. The disk keeps its seven punctures. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE13_20261130.md)
+
 **30 November 2026 · Signed #75 through move 12.** Nine elementary isotopies carry the marked link to 63 crossings. The two births place first the trefoil and then the upper saddle below the pure strand. The closed type and the lower-strip placement remain open. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE12_20261130.md)
 
 **30 November 2026 · Signed #75 through move 11.** The interior mixed III exposed the negative curl. Removing it gave 59 crossings while preserving the twelve ports, seven signed disk intersections, both feet and their intervals. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE11_20261130.md)

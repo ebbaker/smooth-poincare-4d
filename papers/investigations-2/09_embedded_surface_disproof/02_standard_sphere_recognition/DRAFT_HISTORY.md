@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · The second foot in the thirteenth triangle.** A mixed II deletion maps the entire second foot interval into the middle third of its joined strand. Independent replay follows it through the final central III at 71 crossings. Both birth-free shortcuts at 36 fail the foot test. [Word and replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE13_20261130.md)
+
 - **30 November 2026 · The twelfth saved triangle.** Independent replay checks the nine-operation word, including the transport of puncture 3 off its marked side and both complete lower attaching intervals. A signed side count forces both observed upper-saddle heights for a two-corner route. [Marked geometry and height count](../research-progress/handoffs/RETURN_SSR_E03_MOVE12_20261130.md)
 
 - **30 November 2026 · Negative curl on the surviving cap component.** Two local moves give a simple projection of $I_1$ at 59 crossings and the exact 56-dart saved move-11 projection. The framing of each attaching circle persists through the change of $I_1$ writhe. [Signed and marked replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE11_20261130.md)
