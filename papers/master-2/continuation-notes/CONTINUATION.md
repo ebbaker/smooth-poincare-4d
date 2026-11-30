@@ -1,6 +1,6 @@
 # Continuation — second master
 
-Continue from the [30 November scalar transposition milestone and pasteable prompt](../../../formalization/investigations-2/continuation-notes/SCALAR_TRANSPOSITION_20261130.md). The next formal target is the represented primal chart system. The handoff also records the rounded-joint and move-8 returns. The [preceding handoff](SCALAR_WEAK_ENTRY_AND_MASTER_STATUS_20261130.md) and [exterior-period and native-peak handoff](EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) preserve the earlier work.
+Continue from the [30 November represented primal chart milestone and pasteable prompt](../../../formalization/investigations-2/continuation-notes/PRIMAL_CHART_SYSTEM_20261130.md). The next formal target is compact Hodge regularity for the integrable weak negative field. The handoff records the outgoing-scatter and move-9 owner returns. The [preceding handoff](SCALAR_WEAK_ENTRY_AND_MASTER_STATUS_20261130.md) and [exterior-period and native-peak handoff](EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) preserve the earlier work.
 
 **Earlier continuation (27 November).** The [twisted-circle energy test](TWISTED_CIRCLE_20261127.md) gives the next marked-current measurements. The [preceding handoff](RESUME_20261127.md) contains the uniform marked pole bound and earlier gate decisions. The original activation record follows.
 

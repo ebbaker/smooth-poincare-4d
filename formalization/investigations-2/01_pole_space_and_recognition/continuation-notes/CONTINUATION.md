@@ -1,6 +1,6 @@
 # First formalization decision
 
-**Current handoff, 30 November 2026.** Continue from the [adjoint scalar transposition milestone](../../continuation-notes/SCALAR_TRANSPOSITION_20261130.md) with the primal chart system. The earlier prompt below records the setup.
+**Current handoff, 30 November 2026.** Continue from the [represented primal chart milestone](../../continuation-notes/PRIMAL_CHART_SYSTEM_20261130.md) with compact Hodge regularity of the integrable negative form. The earlier prompt below records the setup.
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Source checkout `1abe9c8`. This route awaits activation.
 

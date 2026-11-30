@@ -92,3 +92,11 @@ Reconciled the [overview](research-overview/OVERVIEW.md), [plan](research-plan/P
 ## 30 November 2026 · Formal return on the physical adjoint scalar
 
 For Edward B. Baker III with OpenAI Codex assistance, input `01ac1ed919b0`, actual serving settings unavailable. The scientific register records the Lean proof of first-order regularity, smooth representation and marked a.e. vanishing for the original mixed midpoint scalar. The conditional real inverse now consumes this result. [Formal return](../../formalization/investigations-2/numerics/SCALAR_TRANSPOSITION_VERIFICATION_20261130.md)
+
+## 30 November 2026 · Represented primal chart system received from M2F
+
+For Edward B. Baker III with OpenAI Codex assistance on input 2fe7e3148bd4. Actual serving settings unavailable. The real-weight chart theorem gives a smooth germ of the lowered primal value for the original Green tests. The marked inverse uses both punctured regularity theorems. The compact Hodge, annular, de Rham and separate weighted inputs remain explicit. [Formal receipt](../../formalization/investigations-2/numerics/PRIMAL_CHART_SYSTEM_VERIFICATION_20261130.md)
+
+## 30 November 2026 · Least boundary action and relative filling
+
+For Edward B. Baker III with OpenAI Codex assistance, from the revised investigation 08 manuscript at working base `2fe7e3148bd4`. Section 3 of the [master manuscript](manuscript/self_dual_pole_forms_and_smooth_poincare.tex) derives the whole-boundary action criterion, gives a measured collar width sufficient to realize a positive boundary, and computes the first-order contact correction for several marginal closed orbits. It identifies the relative zero-free filling when the inside is a known smooth ball. Sections 5–6 sharpen the fixed-current exterior test and distinguish the geometric data needed for removal. The marked constructions are supporting evidence in Appendix B. [Investigation 08](../investigations-2/08_last_circle_proof/manuscript/last_circle_and_smooth_recognition.tex) · [Independent period-cost proof](../investigations-2/08_last_circle_proof/reviews/E41_MULTIPLE_PERIODS_20261129.md) · [Closed-return replay](../investigations-2/08_last_circle_proof/reviews/OUTGOING_SCATTER_ORBIT_REPLAY_20261130.md)

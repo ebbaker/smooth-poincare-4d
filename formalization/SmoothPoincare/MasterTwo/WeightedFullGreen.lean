@@ -190,13 +190,53 @@ private theorem chartFlat_smooth (g : SmoothRiemannianMetric I M) (x₀ : M) (u 
       (chartLift_smooth x₀ u) (chartLift_smooth x₀ (greenBasis i))
   exact (contMDiffAt_totalSpace.mp htotal).2
 
+/-- The signed volume coefficient in a fibre, with the normalization used in
+the physical Green transpose. -/
+def poleVolumeCoefficientAt (t : PoleFibreScale) :
+    (PoleModel [⋀^Fin 4]→L[ℝ] ℝ) →ₗ[ℝ] ℝ :=
+  topCoefficient t
+
+theorem poleVolumeCoefficientAt_wedge_two_two (t : PoleFibreScale) (a b : PoleTwoForm) :
+    poleVolumeCoefficientAt t
+      (ContinuousAlternatingMap.wedgeProduct a b (ContinuousLinearMap.mul ℝ ℝ)) =
+      t.formWedge a b :=
+  topCoefficient_wedge t a b
+
+/-- The order-zero signed Hodge map used after differentiating a negative test. -/
+def signedThreeFormCovectorAt (g : SmoothRiemannianMetric I M) (t : PoleFibreScale) (x : M) :
+    (PoleModel [⋀^Fin 3]→L[ℝ] ℝ) →ₗ[ℝ] (PoleModel [⋀^Fin 1]→L[ℝ] ℝ) where
+  toFun γ :=
+    let c := (topCoefficient t).comp
+      ((ContinuousAlternatingMap.wedgeProductL (M := PoleModel) (m := 1) (n := 3)
+        (ContinuousLinearMap.mul ℝ ℝ)).flip γ).toLinearMap
+    let L := oneFormEquiv.toLinearIsometry.toContinuousLinearMap.comp (g.inner x)
+    oneFormEquiv (-(c.comp L.toLinearMap)).toContinuousLinearMap
+  map_add' a b := by
+    ext v
+    change -topCoefficient t (ContinuousAlternatingMap.wedgeProduct (flatForm g x (v 0))
+      (a + b) (ContinuousLinearMap.mul ℝ ℝ)) = _
+    change _ = -topCoefficient t (ContinuousAlternatingMap.wedgeProduct
+      (flatForm g x (v 0)) a (ContinuousLinearMap.mul ℝ ℝ)) - topCoefficient t
+        (ContinuousAlternatingMap.wedgeProduct (flatForm g x (v 0)) b (ContinuousLinearMap.mul ℝ ℝ))
+    simp only [← ContinuousAlternatingMap.wedge_productL_apply, map_add, neg_add_rev]
+    ring
+  map_smul' c a := by
+    ext v
+    change -topCoefficient t (ContinuousAlternatingMap.wedgeProduct (flatForm g x (v 0))
+      (c • a) (ContinuousLinearMap.mul ℝ ℝ)) = _
+    change _ = c * -topCoefficient t (ContinuousAlternatingMap.wedgeProduct
+      (flatForm g x (v 0)) a (ContinuousLinearMap.mul ℝ ℝ))
+    simp only [← ContinuousAlternatingMap.wedge_productL_apply, map_smul, smul_eq_mul, mul_neg]
+
+theorem signedThreeFormCovectorAt_apply (g : SmoothRiemannianMetric I M) (t : PoleFibreScale)
+    (x : M) (γ : PoleModel [⋀^Fin 3]→L[ℝ] ℝ) (u : TangentSpace I x) :
+    signedThreeFormCovectorAt g t x γ (fun _ => u) = -poleVolumeCoefficientAt t
+      (ContinuousAlternatingMap.wedgeProduct (oneFormEquiv (g.inner x u)) γ
+        (ContinuousLinearMap.mul ℝ ℝ)) := rfl
+
 private def signedThreeFormCovector (g : SmoothRiemannianMetric I M) (t : M → PoleFibreScale)
     (γ : DifferentialForm I M 3) (x : M) : Form 1 :=
-  let c := (topCoefficient (t x)).comp
-    ((ContinuousAlternatingMap.wedgeProductL (M := PoleModel) (m := 1) (n := 3)
-      (ContinuousLinearMap.mul ℝ ℝ)).flip (γ x)).toLinearMap
-  let L := oneFormEquiv.toLinearIsometry.toContinuousLinearMap.comp (g.inner x)
-  oneFormEquiv (-(c.comp L.toLinearMap)).toContinuousLinearMap
+  signedThreeFormCovectorAt g (t x) x (γ x)
 
 private theorem signedThreeFormCovector_apply (g : SmoothRiemannianMetric I M)
     (t : M → PoleFibreScale) (γ : DifferentialForm I M 3) (x : M)
@@ -305,6 +345,10 @@ private theorem signedThreeFormCovector_smooth (g : SmoothRiemannianMetric I M) 
     topCoefficient_chart_eq t ν₀ hν₀ _ hx, DifferentialForm.wedge_product_compContinuousLinearMap,
     ← formChart_eq]
   rfl
+
+/-- View the alternating tensor in a tangent fibre as a model alternating map. -/
+abbrev poleFormValue {k : ℕ} (a : DifferentialForm I M k) (x : M) :
+    PoleModel [⋀^Fin k]→L[ℝ] ℝ := a x
 
 private def formValue {k : ℕ} (a : DifferentialForm I M k) (x : M) : Form k := a x
 
@@ -638,6 +682,13 @@ def markedNegativeCodifferential (β : DifferentialForm I (poleOpen p) 2) :
   ⟨signedThreeFormCovector h physicalScale β.exteriorDerivative,
     signedThreeFormCovector_smooth h physicalScale (physicalTopForm e) (physicalTopForm_eq d e) _⟩
 
+set_option maxRecDepth 1200 in
+theorem markedNegativeCodifferential_apply (β : DifferentialForm I (poleOpen p) 2)
+    (x : poleOpen p) :
+    poleFormValue (markedNegativeCodifferential d e β) x =
+      signedThreeFormCovectorAt h ((d.scale x.val).conformal (e.logFactor x)) x
+        (poleFormValue β.exteriorDerivative x) := rfl
+
 omit [I.Boundaryless] in
 private theorem sharp_pair (a b : DifferentialForm I (poleOpen p) 1) (x : poleOpen p) :
     (h).inner x (polePotentialSharp I h a x) (polePotentialSharp I h b x) =
@@ -717,6 +768,21 @@ def markedFullTranspose (v : poleGaugeTargetTests I d) : poleGaugeTests I (p := 
     h2.of_isClosed_subset (isClosed_tsupport _) (markedNegativeCodifferential_support d e v.val.2)
   rw [mem_poleGaugeTests]
   exact hs.add (hb.smul_left (f := fun _ => Real.sqrt 2))
+
+theorem markedFullTranspose_apply (v : poleGaugeTargetTests I d) (x : poleOpen p) :
+    poleFormValue (markedFullTranspose d e v).val x =
+      (ContinuousAlternatingMap.ofSubsingletonLIE (𝕜 := ℝ) (E := PoleModel)
+        (F := ℝ) (0 : Fin 1)) (mfderiv I 𝓘(ℝ) v.val.1 x) +
+        Real.sqrt 2 • poleFormValue (markedNegativeCodifferential d e v.val.2) x := by
+  change formValue (markedScalarDifferential v.val.1) x + _ = _
+  congr 1
+  ext u
+  have hu : u = fun _ => u 0 := funext fun i => congrArg u (Subsingleton.elim i 0)
+  rw [hu]
+  have hscalar := DifferentialForm.exteriorDerivative_ofFunction_apply v.val.1
+    v.val.1.contMDiff x (u 0)
+  rw [mvfderiv_real_eq_mfderiv] at hscalar
+  exact hscalar
 
 /-- Locality of the two-row transpose on the very same compact target test. -/
 theorem markedFullTranspose_tsupport_subset (v : poleGaugeTargetTests I d) :

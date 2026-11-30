@@ -1,6 +1,6 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 30 November 2026.** Continue from the [adjoint scalar transposition milestone](SCALAR_TRANSPOSITION_20261130.md) with the primal chart system. The earlier prompt below records the setup.
+**Current handoff, 30 November 2026.** Continue from the [represented primal chart milestone](PRIMAL_CHART_SYSTEM_20261130.md) with compact Hodge regularity. The earlier prompt below records the setup.
 
 ## Original setup handoff
 

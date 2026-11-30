@@ -32,19 +32,24 @@ For a two-point chamber current, a limiting pencil sphere separates the
 component carrying the boundary degree from the component carrying the
 cap degree. The full oriented trace of the former on one tube boundary
 measures its excess exactly.
-If an enclosing three-sphere has positive characteristic action for
-all invariant measures, its exterior compactifies to a smooth ball
-at the pole. Under a cylindrical choice of almost complex structure,
-the chamber current stays on the inner side of this sphere. Thus an
-enclosing ball with this action property exists precisely on the
-standard smooth type. We bound the least action from a trial loop and
-its complement. On each prepared one-circle input we construct a
-disk-attached ball and two successive outward deformations. The first
-places a negative periodic torus and the zero-mean latitude of the old
-boundary in the enlarged interior. The second reaches the disk joint and makes two
-previously periodic rotations irrational. Their invariant means remain
-negative, and a nearby torus recovers the original winding with strictly
-negative closed action. On the explicit birth model the Hamiltonian
+If every invariant probability of the characteristic flow on an
+enclosing three-sphere has positive mean action, its exterior
+compactifies to a smooth ball at the pole. For a cylindrical choice of
+almost complex structure, the chamber current stays on the inner side.
+If the inside is also a known smooth ball, the form can be replaced there and the original
+sphere is standard. We bound the least mean action on a tube about a
+trial loop and on its complement, then vary the boundary of a disk-attached ball
+on the fixed marked puncture. Two periodic tori acquire irrational
+rotations, but a nearby closed orbit recovers the original winding with
+negative action. A further pulse changes latitude along trajectories.
+We give finite margins for detecting a negative periodic orbit on a section disk.
+A subsequent deformation sends trajectories through the rounded disk
+attachment and moves the periodic orbit outside that disk. Changing its
+outgoing passage raises the closed action quadratically in the angular
+shift. Both the continued orbit and a second orbit displaced in phase
+still have negative action. Existence of a ball with positive least
+action on each smooth type remains open.
+On the explicit birth model the Hamiltonian
 circle action determines the local holomorphic leaves. Their ends
 illustrate how opposite winding numbers can occur at a twisted zero.
 We distinguish the data giving a positive replacement from those
@@ -113,6 +118,32 @@ coordinate ball. In using a prescribed Taubes tube below we work with a
 a universal argument must be available on the original smooth type and
 respect the marked end. Transversality by itself specifies only the
 first derivative along the zero locus.
+
+\paragraph{Strategy.}
+We pursue two geometric constructions around the last twisted circle.
+The first seeks a surface ending on the circle and enough control of its
+interior and framing to remove the zero while preserving the marked end.
+The other encloses the entire circle in a parametrized smooth four-ball.
+On its boundary the two-form singles out an oriented line at each point.
+The outward boundary volume fixes a speed along these lines and hence
+a characteristic flow. If a trajectory
+closes, integrate a primitive of the two-form around it and divide by
+its period to get its mean action. For more general motion, integrate
+the instantaneous action against an invariant probability. The question is
+whether the ball can be chosen so that every such mean is positive.
+Proposition~\ref{prop:contact-ball} then gives a zero-free replacement
+inside the ball, agreeing with the original form on its exterior.
+This would recognize the original smooth sphere.
+
+The two directions of the boundary test have different quantifiers.
+One closed characteristic with nonpositive circulation obstructs a
+candidate, since its normalized time measure is invariant. To certify
+a candidate one must also cover invariant measures on trajectories
+that never close. The constructions in Section~\ref{sec:least-boundary-action}
+start from an embedded ball with known inside, vary its boundary, and
+track what happens to the negative closed characteristics. Section~\ref{lcp:joint}
+exhibits a changed ball on which the return has no fixed point in
+the chosen section disk, yet a negative periodic orbit closes outside it.
 
 \section{A current in the complement of the projective line}
 
@@ -1382,6 +1413,643 @@ negative self-transition. This probability on the actual boundary
 settles its least-action test independently of the trace elsewhere.
 \end{proof}
 
+\subsection{An azimuthal pulse and a hyperbolic return}
+\label{lcp:pulse}
+
+The negative tori in Proposition~\ref{prop:base-window} have constant
+height. Varying the boundary with azimuth allows the height to change
+during each visit. We compute the full return to determine whether a
+negative orbit survives this motion.
+
+Keep the marked puncture, product metric, ambient form and primitive
+\eqref{eq:tube-period-primitive} from Section~\ref{sec:adverse-latitudes},
+and the collar \(C\), bump \(B\) and radial cutoff \(\chi\) from
+Section~\ref{sec:base-window}. Write \(h=h_0\). On the normal double cover
+the deck transformation sends \((t,\phi,h)\) to
+\((t+\ell,-\phi,-h)\). For \(r=R,L\), write \(W(t,h)\) for the corresponding
+right side of \eqref{eq:base-window-graph}, continued to a slightly
+larger open \(h\)-interval, called the guard, about each closed band.
+Choose disjoint guards with closures in larger intervals in
+\(0<q<1/\sqrt3\) on which the collar field is still \((1+|h|/L^3)\partial_f\) for \(|s|\le s_c/2\),
+and \(\chi=1\) on the starting sheet. Such enlargements exist by
+compactness of the closed bands in the prescribed field neighborhoods.
+Let \(d>0\) be the smaller distance in \(h\) from the two closed bands
+to their respective guard complements.
+
+\begin{proposition}[A negative hyperbolic orbit with a height excursion]
+\label{lcp:pulse:result}
+There is a smooth outward deformation \(V_2\subset V_3\cong D^4\)
+that moves an open patch of the rounded joint. At each entrance
+height in either old band, the full two-visit return has height
+displacements of both signs as the entrance angle varies.
+On the \(L\)-band, a simple hyperbolic orbit of winding \((-1,-n)\)
+leaves its entrance height in each visit and returns to it at exit.
+Its closed action is less than \(-535P/512\).
+\end{proposition}
+\begin{proof}
+Choose the first \(\lambda=R^2 2^{-i}\), \(i\ge1\), satisfying
+\(5\lambda<s_c/4\), \(4\lambda I<d\), and \(4\lambda I\le P/16\).
+Set \(k=\lambda I\). On a lift of the window centered at \(c\) put
+\(e=c+w\), \(w=\ell/8\), and
+\[
+ \begin{aligned}
+ S(t,h)&=\int_e^t W(v,h)\,dv, & \psi&=\phi+S_h(t,h),\\
+ u_c(t)&=(t-c)/w, & Q&=3+\cos(2\psi)+u_c(t)\sin(2\psi).
+ \end{aligned}
+\]
+On the positive guards prescribe \(f=F=W+\lambda BQ\), using the
+deck pullback on the negative guards. To realize the graph, take
+a deck-invariant cutoff \(\theta\) equal to one on the guards and
+supported in the larger exact intervals on the old sheets. Add
+\[
+ \lambda B\left(3(1-\theta)\chi+
+             \frac{\theta Q}{1+|h|/L^3}\right)
+\]
+to the old \(V_2\) height \(s_2=\epsilon B\chi\) in \(C\).
+The angular term extends by zero with the cutoff, and \(B\) is flat at
+the window ends. As \(3-\sqrt2\le Q\le3+\sqrt2\) on the window, the
+addition is nonnegative, is less than \(5\lambda\), and is positive
+precisely on the old set \(B\chi>0\). It therefore reaches the same
+open joint patch. The total height is less than \(s_c/2\).
+For an addition \(u(x)\) of this size, the time-one flow of
+\(u(x)\zeta(s)\partial_s\) in \(C\), with \(\zeta=1\) on
+\(|s|\le s_c/2\) and supported in \(|s|<s_c\), carries the old ball
+to the enlarged ball. This collar is disjoint from the disk, the core
+and the protected cap. The prescribed field realizes \(F\) exactly
+on the guards.
+
+On a guarded graph the compact side has smaller \(f\). For
+\(D=\rho^2+4z^2\), the metric in the exact tube
+\cite[\S1, (1.10)--(1.11)]{Taubes1998Structure}
+gives the squared lengths \(1,D,\rho^{-2},\rho^2D\) of the orthogonal
+covectors \(dt,df,d\phi,dh\). The ambient volume is
+\(D^{-1}dt\wedge df\wedge d\phi\wedge dh\). Contracting it with the
+unit normal in the direction of \(d(f-F)\) and then using
+\(\iota_K\nu=\omega|_{\partial V_3}\) gives
+\begin{equation}\label{lcp:pulse:clock}
+ \nu=-J_F\,dt\wedge d\phi\wedge dh,\qquad
+ J_F=\frac{\sqrt{D+F_t^2+\rho^{-2}F_\phi^2+\rho^2D F_h^2}}{D},
+ \qquad K=\frac{-\partial_t+F_h\partial_\phi-F_\phi\partial_h}{J_F}.
+\end{equation}
+All metric quantities here are evaluated at the graph. In particular,
+physical time advances toward decreasing \(t\), and
+\(d\phi/dt=-F_h,\ dh/dt=F_\phi\).
+
+Extend \(S\) to the next entrance \(e-\ell\) using \(W\) also in the
+gap after the pulse. The identity
+\(\psi'=-F_h+W_h+S_{hh}F_\phi=0\) holds throughout the half turn
+because the added term is a function of \(t,\psi\). Writing
+\(\psi_0=\phi(e)\), the height change along the visit is
+\[
+ h(t)-h(e)=2\lambda\int_e^t B(v)
+       [-\sin(2\psi_0)+u_c(v)\cos(2\psi_0)]\,dv .
+\]
+The even pulse has integral \(I/2\) per visit, and \(Bu_c\) is odd.
+The next-entrance map, in physical angles, is therefore
+\begin{equation}\label{lcp:pulse:half-map}
+ h'=h+k\sin(2\phi),\qquad
+ \phi'=\phi+g_r(h'),\qquad
+ g_r(h)=\int_{e-\ell}^e W_h(v,h)\,dv=-\pi(m_r(q)-\eta).
+\end{equation}
+On the left in \eqref{lcp:pulse:half-map} primes denote endpoints.
+Through the two visits the total height variation is at most
+\(2\sqrt2 k<d\), by integrating \(|F_\phi|\) up to a hypothetical
+first guard exit. Thus both visits and gaps exist in the same guard
+for every starting height in either closed band.
+
+For fixed \(h\) the full displacement is
+\(k[\sin(2\phi)+\sin(2\phi+2g_r(h'))]\).
+For \(s=\sin(2\phi)\in\sigma[1/2,1]\), \(\sigma=\pm1\), its average
+over the two phase choices with opposite cosines is
+\(2ks\cos^2 g_r(h+ks)\). As
+\[
+ g_r'(h)=-\frac{3\ell(1+3q^2)}{r^4(1-3q^2)^3},
+\]
+the range of \(g_r(h+ks)\) has length at least \(3\ell k/(2r^4)\).
+The spacing of successive zeros of \(\cos\) gives, for some phase,
+\[
+ \sigma\,\Delta h\ \ge\
+ k\sin^2\!\left(\min\left\{\frac{3\ell k}{4r^4},\frac{\pi}{2}\right\}\right)>0 .
+\]
+
+On the \(L\)-band let \(h_*=L^3q_*(1-q_*^2)\) be the resonant
+height \(m_L(q_*)=n+\eta\) already found in
+Proposition~\ref{prop:base-window}, with \(1/4<q_*<2/7\).
+Starting at \(\phi=\pi/2\), each half turn preserves this entrance
+height and gives angular gain \(-\pi n\). In either open visit,
+\(h(t)-h_*=-2\lambda\int_e^t Bu_c\,dv>0\). Indeed the integral of
+\(Bu_c\) over the full window is zero, with positive sign before
+the center in decreasing \(t\) and negative sign thereafter.
+The maximum occurs at \(c\), with
+\(\lambda w/4<h(c)-h_*<\lambda w\) by the plateau and \(B\le1\).
+The decreasing double base closes with \(\Delta\phi=-2\pi n\).
+As the entire path stays on \(h>0\), the one-base deck shift cannot
+give an earlier closing. The half derivative in \((h,\phi)\) is
+\(\left(\begin{smallmatrix}1&-2k\\ g_L'(h_*)&1-2k g_L'(h_*)\end{smallmatrix}\right)\)
+at both entrances. It has determinant one and trace greater than two,
+so its square is hyperbolic.
+
+For any graph of this phase-dependent form let \(Q_F=F-W\).
+On a half itinerary the ambient primitive satisfies
+\begin{equation}\label{lcp:pulse:phase-action}
+ (a-F)dt-h\,d\phi=(a-Q_F)dt-h\,d\psi+d(hS_h-S).
+\end{equation}
+The potential starts at zero and ends, at outgoing height \(H\), at
+\(E_r(H)=\int_{e-\ell}^e (W-HW_h)(v,H)\,dv\). On the resonant
+orbit \(H=h_*\), \(d\psi=0\) and \(Q_F=2\lambda B\).
+Summing both half actions gives
+\begin{equation}\label{lcp:pulse:center-action}
+ \mathcal A_0(0)=-2P+\ell L^2\frac{1+3q_*^4}{1-3q_*^2}
+                  +\epsilon I+2k<-\frac{535P}{512}.
+\end{equation}
+The bound uses \(q_*^2<1/12\), \(L^2\le81a/128\),
+\(\epsilon I\le P/16\), and \(2k\le P/32\).
+The positive finite physical period is the integral of \(J_F\)
+along the decreasing double base with measure \(|dt|\).
+Normalized physical time on the orbit is an invariant probability
+with mean equal to the closed action divided by that period.
+This bounds the least mean on the whole new boundary from above.
+\end{proof}
+
+\subsection{A quantitative section disk and a finite outward change}
+\label{lcp:disk}
+
+Hyperbolicity gives persistence under sufficiently small smooth changes.
+To test a specified finite change we need two bounds, one to keep a
+fixed point in a disk of the entrance section and one to keep its
+closed action negative.
+
+On the positive \(L\)-band write \(J_0=[h_-,h_+]\) for the old
+heights and \(J_h=[h_--4k,h_++4k]\), which lies strictly in the guard.
+On the universal angle lift use the centered coordinates
+\[
+ x=(h-h_*)/L^3,\qquad y=\phi-\pi/2+i\pi n
+\]
+at entrance \(i=0,1,2\) in decreasing base time.
+Set \(b=k/L^3\), \(g=g_L\) and \(G(x)=g(h_*+L^3x)+\pi n\).
+The integer \(n\) makes the half map identical at the two entrances. In these coordinates it is
+\begin{equation}\label{lcp:disk:map}
+ T(x,y)=(X,y+G(X)),\qquad X=x-b\sin(2y),\qquad R_0=T^2 .
+\end{equation}
+A zero of the lifted displacement \(R_0-\mathrm{Id}\) closes
+with angular change \(-2\pi n\). For \(\xi=(x,y)\), let \(j(\xi)\)
+be the raw half action in the fixed primitive
+\eqref{eq:tube-period-primitive}. By \eqref{lcp:pulse:phase-action},
+writing \(E=E_L\),
+\begin{equation}\label{lcp:disk:half-action}
+ j(\xi)=-P+E(h_*+L^3X)+\frac{k}{2}(3-\cos(2y)),\qquad
+ \mathcal A_0=j+j\circ T,\qquad E'(h)=-h g'(h).
+\end{equation}
+These are integrals over the actual segments including the gaps.
+At a fixed point in the closing lift the full integral is a closed action.
+
+\begin{proposition}[Return and action estimates on a closed section disk]
+\label{lcp:disk:result}
+There is an explicit \(r_d>0\) such that on \(D_{r_d}=\{|\xi|\le r_d\}\)
+the reference return has its only fixed point at the center.
+On the boundary circle its lifted displacement winds once negatively
+and has norm at least \(3mr_d/4\), for \(m>0\) defined below.
+The raw action on the entire disk satisfies
+\(\mathcal A_0<-519P/512\). A nonzero outward sine addition on the same
+collar gives a full return with the same winding, moves the old center,
+and has a simple hyperbolic orbit with action less than \(-533P/512\).
+\end{proposition}
+\begin{proof}
+Use Euclidean norms on the section and put
+\[
+ p=\max_{J_h}|L^3 g'|,\qquad s=\max_{J_h}|L^6 g''|,
+ \qquad h_M=\max_{J_h}|h|.
+\]
+If \(q_J\) is the latitude of \(h_++4k\) on the continued round
+\(L\)-sheet, the maxima are
+\[
+ p=\frac{3\ell}{L}\frac{1+3q_J^2}{(1-3q_J^2)^3},\qquad
+ s=\frac{3\ell}{L}\frac{24q_J+36q_J^3}{(1-3q_J^2)^5},
+ \qquad h_M=h_++4k .
+\]
+They follow by differentiation and monotonicity on \(0<q<1/\sqrt3\).
+With \(v=G'(0)<0\), set
+\[
+ M=DT(0)=\begin{pmatrix}1&-2b\\ v&1-2bv\end{pmatrix},\qquad
+ A=M^2-\mathrm{Id},\qquad m=\frac{|\det A|}{\|A\|_F}>0 .
+\]
+Here \(\det A=4-(2-2bv)^2<0\), and \(m\) bounds the least
+singular value of \(A\) from below. The kick and drift shears have
+first derivative bounds \(1+2b,1+p\) and bilinear second derivative
+bounds \(4b,s\), respectively. The chain rule gives
+\[
+ C_1=(1+p)(1+2b),\qquad H_{\rm half}=4b(1+p)+s(1+2b)^2,\qquad
+ H_2=H_{\rm half}(C_1^2+C_1)
+\]
+as bounds on \(\|DT\|,\|D^2T\|,\|D^2R_0\|\), respectively,
+along all reference paths starting in \(J_0\). All kicked heights
+lie in \(J_h\). Equation~\eqref{lcp:disk:half-action} likewise gives
+\(\|Dj\|\le V_j=h_Mp(1+2b)+k\) and
+\(\|D\mathcal A_0\|\le V=(1+C_1)V_j\).
+Set
+\begin{equation}\label{lcp:disk:radius}
+ r_d=\min\left\{
+ \frac{\min(h_*-h_-,h_+-h_*)}{2L^3},
+ \frac{1}{4(1+C_1^2)},\frac{m}{2H_2},\frac{P}{32V}\right\}.
+\end{equation}
+The first term puts every radius inside the starting band.
+Taylor's bound along each radius gives
+\[
+ |R_0(\xi)-\xi-A\xi|\le H_2|\xi|^2/2\le m|\xi|/4.
+\]
+Thus \(R_0-\mathrm{Id}\) has norm at least \(3m|\xi|/4\), and
+its straight homotopy to \(A\xi\) on the positively oriented circle
+gives winding \(\operatorname{sign}\det A=-1\).
+Also \(|R_0(\xi)-\xi|\le (1+C_1^2)r_d\le1/4\), excluding any
+additional angular displacement of \(2\pi\) times a nonzero integer.
+By \eqref{lcp:pulse:center-action} and the action derivative bound,
+\(\mathcal A_0(\xi)\le\mathcal A_0(0)+Vr_d<-519P/512\).
+
+More generally, suppose a continuous comparison return \(R'\) has a
+complete physical itinerary from this disk in the same identified
+entrance and closing lift, with raw action \(\mathcal A'\) in the
+same ambient primitive. The estimates
+\begin{equation}\label{lcp:disk:comparison}
+ \sup_{\partial D_{r_d}}|R'-R_0|<\frac{3mr_d}{4},
+ \qquad
+ \sup_{D_{r_d}}(\mathcal A'-\mathcal A_0)<\frac{519P}{512}
+\end{equation}
+give a negative-action orbit in the interior. Indeed the displacement
+homotopy on the boundary avoids zero. A nonvanishing displacement
+throughout the disk would give an extension of the normalized circle
+map of winding \(-1\), so there is an interior zero. At that zero the
+raw integral is the closed action.
+
+For a finite comparison, add \(\delta_s\lambda B(2+\sin(2\psi))\)
+to \(F\) on the guards, with the deck pullback on their mates.
+The corresponding additional height over the entire collar is
+\[
+ \delta_s\lambda B\left(2(1-\theta)\chi+
+       \frac{\theta(2+\sin(2\psi))}{1+|h|/L^3}\right).
+\]
+It is nonnegative and at most \(3\delta_s\lambda\).
+For \(0<\delta_s\le1/8\) the two azimuthal additions total at most
+\((3+\sqrt2+3/8)\lambda<5\lambda<s_c/4\). The same collar flow produces a nested ball
+\(V_3\subset V_{\delta_s}\cong D^4\), with a further outward move on the reached joint.
+At the entrance \(B=0\), so the section is common. The phase is
+still constant through each complete half turn. Up to any first guard
+exit, the two-visit height variation is bounded by
+\(2\sqrt{1+(1+\delta_s)^2}\,k<4k<d\), so the trial paths stay in \(J_h\).
+The half map and half action are exactly
+\begin{equation}\label{lcp:disk:trial}
+ \begin{aligned}
+ X_{\delta_s}&=x+b[-\sin(2y)+\delta_s\cos(2y)],&
+ T_{\delta_s}(\xi)&=(X_{\delta_s},y+G(X_{\delta_s})),\\
+ j_{\delta_s}(\xi)&=-P+E(h_*+L^3X_{\delta_s})
+          +\frac{k}{2}[3-\cos(2y)+\delta_s(2-\sin(2y))].
+ \end{aligned}
+\end{equation}
+Set \(R_{\delta_s}=T_{\delta_s}^2\) and
+\(\mathcal A_{\delta_s}=j_{\delta_s}+j_{\delta_s}\circ T_{\delta_s}\).
+At a common input the half map changes by at most
+\(U\delta_s\), \(U=b(1+p)\), and the half action by at most
+\(Q_1\delta_s\), \(Q_1=h_Mpb+3k/2\). To compare the second halves,
+use the same-input estimates at the trial first endpoint, and the
+reference Lipschitz bounds \(C_1,V_j\) along the segment joining the
+two first endpoints. That segment lies within \((1+\delta_s)k\)
+of the old height band, and its reference second kick adds at most
+\(k\). The trial second kick adds at most \((1+\delta_s)k\) at its
+first endpoint, so all derivative arguments stay in \(J_h\). Hence
+\[
+ |R_{\delta_s}-R_0|\le E_R\delta_s,\qquad
+ |\mathcal A_{\delta_s}-\mathcal A_0|\le D_2\delta_s,\qquad
+ E_R=(1+C_1)U,\quad D_2=2Q_1+V_jU .
+\]
+Take the explicit positive amplitude
+\[
+ \delta_s=\min\left\{\frac18,r_d,\frac{mr_d}{4E_R},
+                  \frac{P}{128D_2},\frac1{4pb}\right\}.
+\]
+The displacement on the circle has norm at least \(mr_d/2\)
+and winding \(-1\), and \(\mathcal A_{\delta_s}<-515P/512\)
+on the entire disk. Since \(m\le\|A\|\le1+C_1^2\), the
+displacement has norm at most \(5/16\) on the disk in this lift,
+which also excludes a different angular winding there.
+At the old center the first height kick is \(b\delta_s\) and
+\(\gamma=G(b\delta_s)\in[-1/4,0)\). The second kick
+\(b(-\sin(2\gamma)+\delta_s\cos(2\gamma))\) is positive, so the old
+center moves by more than \(b\delta_s\) in scaled height.
+
+The exact trial fixed point is \(x=0,\ y=\tfrac12\arctan\delta_s\),
+strictly inside \(D_{r_d}\). Both net kicks vanish. Its within-visit
+excursion is the reference excursion divided by
+\(\sqrt{1+\delta_s^2}\), and the half derivative now has determinant one
+and trace \(2-2bv\sqrt{1+\delta_s^2}>2\). The closed action is
+\[
+ \mathcal A_0(0)+k[1+2\delta_s-\sqrt{1+\delta_s^2}]<-\frac{533P}{512},
+\]
+since the increase lies between zero and \(2k\delta_s\le P/256\).
+The positive-sheet return is its first period by the deck and
+monotonicity argument in Proposition~\ref{lcp:pulse:result}.
+The trial clock is \eqref{lcp:pulse:clock} evaluated at its own
+graph. Its normalized elapsed-time probability gives a negative mean
+on the trial boundary, independently of the dynamics away from the
+visited guard.
+\end{proof}
+
+\subsection{Passage through the rounding and a changed periodic action}
+\label{lcp:joint}
+
+A trajectory diverted into the rounded attachment leaves the patch
+where the pulse equations apply. To recover its action we follow the
+characteristic on the changed face until it rejoins the known return.
+
+Keep the disk, zero circle and all marks on the prepared puncture, and
+use the same ambient primitive throughout. On the positive lift write
+\(h=h_0\) and \(\alpha=(a-f)dt-h\,d\phi\), with \(a=P/\ell\).
+The fixed physical entrance and its angular lift are those of
+\eqref{lcp:disk:map}.
+
+\begin{proposition}[Passage through the rounded face]\label{lcp:joint:control}
+On each fixed prepared input there is a smoothly parametrized enclosing
+ball on which the original section disk has no two-visit fixed point.
+The trajectory from the old center visits the open rounded face and
+returns to a different section point. A second trajectory spends
+positive physical time on that face and closes outside the disk with
+action less than \(-535P/512\).
+\end{proposition}
+\begin{proof}
+Put \(d_0=3r_d/2\) and \(U(x,y)=(x,y+d_0)\). In the
+\(L\)-pulse replace \(\psi\) by \(\psi-d_0\) in the angular
+summand, using its old cutoff and deck pullback and keeping
+the \(R\)-pulse as before. The bound
+\((3+\sqrt2)\lambda<5\lambda\) on the added collar time still holds,
+so the graph in the collar of \(H_1\) carries forward the ball
+parametrization. The entrance is fixed because \(B=0\) there.
+The unsteered half map is \(T_p=UTU^{-1}\). The half action in
+\eqref{lcp:disk:half-action} becomes \(j_p=j\circ U^{-1}\), since
+the primitive is unchanged by constant angular translation on the
+guard. The same first-exit height bound applies to both pulses.
+
+\paragraph{Two passages through the rounding.}
+In the open pulse-free gap, follow a positive meridian from the
+retained shell toward the equatorial attaching center, which is
+interior to the ball. The first loss of the open round shell germ
+occurs at \(0<q<1/8\), where \(q=|z|/N\).
+Smoothness gives the round tangent at the seam, and
+\(\partial_f N=(1-3q^2)/(N(1+3q^2))>0\) at fixed \((t,\phi,h)\).
+Thus the actual boundary is a graph over \((t,\phi,h)\) across
+the seam, with smaller \(f\) inside. It differs from the sphere
+arbitrarily close to the seam. The two raw corner faces meet
+transversely, so near the seam an open portion of this graph off the
+sphere can be chosen off the raw handle wall as well. This gives an
+open patch of the physical rounding.
+
+The meridian continues from the seam to the guarded plateau. The
+function \(h=N(q)^3q(1-q^2)\) increases there because \(N'\ge0\)
+and \(q<1/\sqrt3\). Join the desired guarded point along its latitude
+to the meridian, then descend to the rounded patch. A compact simple
+arc of this kind is embedded in the graph coordinates. Local graph
+charts and compactness give a single graph neighborhood of the arc,
+of positive width also in nearby base slices. Keep its closure in
+\(h>0,\rho>0\), away from the disk, zero set and protected marks.
+
+The gap tracks launched at \(0\) and \(z_p=U(0)\) have guarded
+heights \(h_*+k\sin(2d_0)\) and \(h_*\), respectively. Use
+disjoint short base intervals in the first gap, one for each track.
+In either interval let \(s=t_{\rm in}-t\), \(0\le s\le S\), and
+\(w=(\phi,h)\). Write the old corridor as \(f=F^0(t,w)\).
+For an outward graph \(f=F(t,w)\), the characteristic advances in
+increasing \(s\) with \(\dot w=X_F\), where
+\(\iota_{X_F}\omega_\Sigma=d_wF\) and \(\omega_\Sigma=d\phi\wedge dh\).
+Indeed its physical velocity is
+\((-\partial_t+F_h\partial_\phi-F_\phi\partial_h)/J_F\),
+with the positive density in \eqref{lcp:pulse:clock}.
+The old transverse flow \(P_s\) from the inlet is symplectic.
+Shorten each interval so that it is defined on an inlet disk
+containing the incoming point and the backward image of an interior
+rounded point. By openness, the flow of this image lies in the
+rounded patch for a closed interior interval of positive length.
+
+Choose an embedded arc \(\gamma\) in the inlet disk joining these
+two points. In strip coordinates \((u,n)\) with
+\(\gamma(u)=(u,0)\), \(0\le u\le1\), write
+\(\omega_\Sigma=M(u,n)du\wedge dn\). On a slightly extended strip take
+\[
+ A=nM(u,0)\eta(u)\chi(n/\varepsilon),
+\]
+with cutoffs equal to one along the arc and zero near the strip
+edges. Then \(\Phi_A^u\gamma(0)=\gamma(u)\), where \(\Phi_A^u\)
+is the flow of \(X_A\). The height bound
+\(\|A\|_\infty=O(\varepsilon)\) allows this transport in any
+positive vertical collar width. Let \(v(s)\) rise from zero to one,
+hold while the target is on the rounding, then return to zero, flat
+near both ends. The graph increment and its exact track are
+\begin{equation}\label{lcp:joint:retraced}
+ F^J-F^0=v'(s)A(P_s^{-1}w),\qquad
+ w(s)=P_s\Phi_A^{v(s)}\xi .
+\end{equation}
+The formula follows by differentiating in the old moving coordinates.
+Choose \(\varepsilon\) so that the increment fits strictly inside
+half the width of a signed vertical collar free of other sheets and
+marks. The increment extends by zero at the lateral and temporal
+edges. Its ambient realization is the unit-time flow of the
+increment times a vertical cutoff field equal to \(\partial_f\)
+between the two graphs. Use the deck copies at negative height.
+Each flow carries forward the known compact side. The selected
+tracks spend positive time on the actual rounding while \(v=1\).
+The moving disk edge is preserved, and exterior tracks follow the
+old graph. The lifted exit is \(P_S\xi\), as also follows by
+replacing \(v\) by \(uv\) for \(0\le u\le1\) to obtain a
+fixed-endpoint homotopy in the corridor.
+
+For action, pull the old primitive back by \(w=P_s\xi\). It is
+\(\beta+d\mathcal L\), where \(\beta=-h\,d\phi\) on the inlet
+and \(\mathcal L(0,\xi)=0\). Its derivative pulls back to
+\(\omega_\Sigma\) since the time direction follows the old kernel.
+On \eqref{lcp:joint:retraced} the primitive acquires
+\(v'A(\xi)ds\). Along \(\Phi_A^{v(s)}\xi\) the integrals from
+\(\beta+v'A\,ds\) cancel as \(v\) returns to zero, and
+\(d\mathcal L\) gives exactly the old raw integral. This
+includes the travel on the rounding. Throughout the compact regular
+graphs \(J_F\) is finite and positive, and the physical time is
+\(\int J_F\,|dt|\). The positive second visit misses the negative
+deck copies. Consequently on the ball \(V^J\) with these retraced
+slabs the complete lifted return and action are
+\[
+ R_J=UR_0U^{-1},\qquad \mathcal A_J=\mathcal A_0\circ U^{-1}.
+\]
+At \(z_p\) this gives a closed orbit with action
+\(A_J=\mathcal A_0(0)<-535P/512\) by
+\eqref{lcp:pulse:center-action}.
+
+\paragraph{The frozen disk.}
+For \(z\in D_{r_d}\), the reference argument \(U^{-1}z\) has
+norm between \(r_d/2\) and \(5r_d/2\) and its scaled height has
+absolute value at most \(r_d\). The guard and derivative bounds
+apply along the straight segments to zero and to \(z\). Put
+\(A_0^{\rm lin}=DR_0(0)-\mathrm{Id}\). Taylor's estimate yields
+the lower bound \(mr_d(q'-{q'}^2/4)\) for the displacement,
+where \(q'=|U^{-1}z|/r_d\). The upper bound is
+\((1+C_1^2)5r_d/2\). At \(z_b=(0,r_d)\) the two
+reference arguments are \(r_d e_y\) and \(-r_d e_y/2\), so
+the return difference is at least
+\((3r_d/2)|A_0^{\rm lin}e_y|-5H_2r_d^2/8\). Together with the
+action derivative bound, these give
+\begin{equation}\label{lcp:joint:disk}
+\begin{gathered}
+ 7mr_d/16\le |R_J(z)-z|\le5/8,\qquad
+ |R_J(z_b)-R_0(z_b)|\ge19mr_d/16>3mr_d/4,\\
+ \sup_{D_{r_d}}|\mathcal A_J-\mathcal A_0|\le3P/64<519P/512,
+ \qquad \sup_{D_{r_d}}\mathcal A_J<-495P/512 .
+\end{gathered}
+\end{equation}
+Here the action estimates use \(Vd_0\le3P/64\).
+The displacement extends without zeros over the disk, so its
+boundary winding is zero. In particular the trajectory from the
+former disk center visits the rounding and returns to a different
+point of the section. The upper bound excludes every other
+angular lift. At a one-base return the deck map reverses \(h\),
+whereas the itinerary has positive entrance heights.
+
+In particular the return from the old center is displaced even after
+passing through the rounding, while the orbit launched at \(z_p\)
+closes outside this disk.
+\end{proof}
+
+\begin{proposition}[A changed exit from the rounded joint]
+\label{lcp:joint:scattering}
+A signed change to one outgoing passage gives a smoothly identified
+enclosing ball with two simple negative-action orbits. Both intersect
+the entrance section outside the frozen disk. On that disk the
+two-visit return has no fixed point and its boundary displacement has
+winding zero. The raw action change stays below the action threshold in \eqref{lcp:disk:comparison}.
+The continued orbit passes through the rounding and has strictly greater
+closed action than its counterpart in Proposition~\ref{lcp:joint:control},
+with a gain of less than \(P/512\). Launched at that counterpart's former entrance
+point, the new trajectory returns with changed height and strictly
+smaller raw action.
+\end{proposition}
+\begin{proof}
+In the second steering slab, let \(\xi_p\) be the inlet label of
+\(z_p\) and \(z_\pi=(0,d_0+\pi)\). The inlet map is injective
+on the physical section, by backward uniqueness through the pulses
+and guards and the identity relative exits of any previous slab.
+The incoming disk image and the label from \(z_\pi\) therefore
+miss a small closed inlet disk \(W_{\rm in}\) around \(\xi_p\).
+Shrink \(W_{\rm in}\) so that its old unsteered tracks remain on the round
+guard to the next entrance. For a compact subinterval of the hold
+the transported image \(P_s\Phi_A^1(W_{\rm in})\) lies on the open
+rounding. Take \(\mathcal B\) to be a cutoff supported inside \(W_{\rm in}\)
+times \(h-h_*\), equal to \(h-h_*\) near \(\xi_p\).
+Take a smooth step \(l\) from zero to one with derivative
+supported in that subinterval, leaving rounded travel on both sides.
+Add the term
+\[
+ \sigma l'(s) \mathcal B(\Phi_A^{-v(s)}P_s^{-1}w)
+\]
+to \eqref{lcp:joint:retraced}. For all sufficiently small
+\(\sigma>0\) this fits in the same collar and the signed vertical
+flow gives a parametrized ball \(V_\sigma\). The exact track is
+\(P_s\Phi_A^{v(s)}\Phi_{\mathcal B}^{\sigma l(s)}\xi\) by
+symplecticity and the chain rule. With
+\(\xi'=\Phi_{\mathcal B}^{\sigma}\xi\) the lifted exit is \(P_S\xi'\).
+The disk and phase mate miss the transported support at each time,
+since \(P_s\Phi_A^{v(s)}\) is injective. They retain their
+complete tracks. Near \(\xi_p\) the entire step stays where
+\(X_{\mathcal B}=\partial_\phi\). The old guard propagates its
+angle shift \(+\sigma\) at the same height to the next entrance.
+
+The changed exit contributes to the raw slab action difference,
+which is
+\begin{equation}\label{lcp:joint:endpoint}
+ \mathcal L(S,\xi')-\mathcal L(S,\xi)
+ +\int_0^\sigma (\beta(X_{\mathcal B})+\mathcal B)(\Phi_{\mathcal B}^u\xi)\,du .
+\end{equation}
+Indeed Cartan's formula gives
+\((\Phi_A^v)^*\beta=\beta+d_\xi\int_0^v
+(\beta(X_A)+A)\circ\Phi_A^u\,du\). The time derivative of this
+potential absorbs the \(v'A\) term together with the moving-flow
+contribution from \(\beta\), and both endpoint values vanish.
+The remaining potential change is exactly the displayed difference
+in \(\mathcal L\). On the core of the step its two exit values
+are equal, since the old rays have the same height and
+\(\mathcal L(S,\xi)=S[F_L(h)-a-hF_L'(h)]\) on the round guard.
+The integral in \eqref{lcp:joint:endpoint} is \(-h_*\sigma\)
+there. The remaining drift has the same raw integral at that height.
+Any other retraced slab met along the way preserves the lifted exit
+and raw action for its actual entering track.
+
+In coordinates \((x,\theta)=(x,y-d_0)\) at each entrance, put
+\(S_\sigma(x,\theta)=(x,\theta+\sigma)\) and
+\(\mathcal E(x)=E(h_*+L^3x)\).
+The complete local return and raw action are therefore
+\[
+ R_\sigma=T\circ S_\sigma\circ T,\qquad
+ \mathcal A_\sigma(z)=j(z)+j(S_\sigma Tz)-h_*\sigma
+\]
+in these centered coordinates. The second kick and drift use the
+actual first exit. The former saddle launches at \(z_p=(0,d_0)\) in
+\((x,y)\), hence at the origin in \((x,\theta)\). Its new endpoint is
+\((x_f,\sigma+G(x_f))\), with \(x_f=-b\sin(2\sigma)<0\).
+Since \(\mathcal E'=-(h_*+L^3x)G'>0\) on the guard, for
+\(0<\sigma<\min(\pi/4,h_*/(2k))\) the old launch gives
+\begin{equation}\label{lcp:joint:open}
+ \mathcal A_\sigma(z_p)-A_J
+ =\mathcal E(x_f)-\mathcal E(0)+k\sin^2\sigma-h_*\sigma
+ <-h_*\sigma/2 .
+\end{equation}
+This is the raw integral of the entire open path in the fixed primitive.
+
+\paragraph{The two closed orbits.}
+Near the saddle let \(u\) be the first kicked height in scaled
+coordinates and \(\theta_1\) the next entrance angle. Height
+closure forces \(\theta_1=-\theta\) in the small lift.
+Angular closure then gives
+\[
+ \theta=G(x)/2,\qquad u=x-b\sin G(x),\qquad
+ \sigma=-G(x)-G(u).
+\]
+The last right hand side has derivative
+\(-G'(0)(2-bG'(0))>0\) at zero. In a sufficiently small positive
+interval \(0<x<u\), and inversion gives a unique nearby smooth
+fixed point for small positive \(\sigma\). The point stays outside
+\(D_{r_d}\) and its inlet stays in the translation core by strict
+clearance at \(\sigma=0\). It also remains hyperbolic by
+continuity from \(DT(0)^2\). The lifted orbit closes with
+increments \((-2\ell,-2\pi n)\). Strict decrease of \(t\)
+and the positive section heights make this its first period.
+
+The closed action is
+\[
+ A_{\rm per}(\sigma)=-2P+\mathcal E(u)+\mathcal E(x)
+                    +k(3-\cos G(x))-h_*\sigma .
+\]
+Using \(k\sin G(x)=L^3(x-u)\) in its differential makes the
+coefficients of \(dG(x)\) and \(dG(u)\) both
+\(-(h_*+L^3u)\). Their differentials sum to \(-d\sigma\).
+If \(0<p_-\le -G'\le p_+\) on the small interval containing
+both scaled heights, then
+\(p_-(x+u)\le\sigma\le p_+(x+u)\). Hence
+\begin{equation}\label{lcp:joint:closed}
+ \frac{dA_{\rm per}}{d\sigma}=L^3u,\qquad
+ \frac{L^3\sigma^2}{4p_+}<A_{\rm per}(\sigma)-A_J
+ <\frac{L^3\sigma^2}{2p_-}.
+\end{equation}
+Take the amplitude also below \(\sqrt{Pp_-/(256L^3)}\).
+The gain is then strictly below \(P/512\). The orbit travels on the
+open rounding for positive physical time and its closed action is less than \(-534P/512\).
+
+At \(z_\pi\) both control pulses reproduce the old winding by
+their \(\pi\)-periodicity. Any retraced slab it meets has the
+original lifted exit and integral, and the new support misses its
+path. Thus this simple orbit has its full control path and period,
+with closed action \(A_J\). Each orbit meets the chosen positive-sheet
+entrance once in its first period. Their distinct entrance points
+therefore give distinct orbits. The disk likewise retains
+\eqref{lcp:joint:disk}. Each orbit's normalized elapsed-time
+probability gives a negative invariant mean on \(\partial V_\sigma\).
+The closed actions are independent of the choice of primitive on this
+three-sphere. They obstruct outward positivity on the tested ball.
+Finding a positive enclosing boundary for every prepared smooth
+type remains open.
+\end{proof}
+
 \section{Direct nonvanishing on the puncture}
 
 A direct construction on the puncture can circumvent the disk problem.
@@ -1425,9 +2093,20 @@ return even after the old critical latitude lies inside the ball.
 In Proposition~\ref{prop:base-window} every phase of the two tracked
 periodic families meets the alteration. Conservation of \(h_0\) on
 the two changed bands still gives negative invariant means throughout
-them. Whether another
-enclosing ball has a strict positive margin on each smooth type
-remains open.
+them. The azimuth-dependent pulse in Section~\ref{lcp:pulse}
+breaks this conservation and leaves a hyperbolic negative return.
+In Section~\ref{lcp:joint} the old section disk loses its fixed point
+while a closed orbit passes through the actual rounded attachment.
+Changing its outgoing angle increases the continued orbit's closed
+action, but its entire gain is smaller than its deficit. The phase
+translate that misses this change retains its own negative action.
+Any deformation aimed at positive least action must eliminate the
+negative action of both orbits or prevent their recurrence. On the
+matched standard example in Section~\ref{sec:two-losses}, two
+consecutive open segments have negative raw action even on a boundary
+whose invariant means are all positive.
+The sufficient condition still calls for a positive lower bound over
+the whole boundary of one known ball on each smooth type.
 Corollary~\ref{cor:critical-rim}
 requires a marked boundary two-form on a smoothly parametrized ball.
 Proposition~\ref{prop:thin-death} additionally models its whole interior
@@ -1508,6 +2187,22 @@ constructions and reconstructed the
 and the
 \href{../../../papers/investigations-2/08_last_circle_proof/reviews/BASE_WINDOW_RETURN_REPLAY_20261130.md}{base-window return and physical time}
 on the original prepared input.
+
+Sections~\ref{lcp:pulse}--\ref{lcp:joint} were integrated on
+30 November for Edward B. Baker III with OpenAI Codex assistance,
+lead configuration GPT-6.2 Astra/ultra. The input is
+\texttt{2fe7e3148bd4} and the subsequent working-tree
+\href{../../../papers/investigations-2/08_last_circle_proof/notes/OUTGOING_SCATTER_20261130.md}{outgoing-passage derivation}.
+The
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/AZIMUTH_WINDOW_REPLAY_20261130.md}{azimuthal return},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/SECTION_DISK_REPLAY_20261130.md}{section-disk margins},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/FINITE_RETURN_REPLAY_20261130.md}{finite outward trial},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/JOINT_SUSPENSION_REPLAY_20261130.md}{retraced passage},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/JOINT_DISK_REPLAY_20261130.md}{disk displacement},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/OUTGOING_SCATTER_SLAB_REPLAY_20261130.md}{changed outgoing graph}
+and \href{../../../papers/investigations-2/08_last_circle_proof/reviews/OUTGOING_SCATTER_ORBIT_REPLAY_20261130.md}{continued orbit}
+have independent mathematical replays. The estimates concern these
+embedded families on the given prepared input.
 
 \appendix
 \section{A signed disk test on the standard sphere}

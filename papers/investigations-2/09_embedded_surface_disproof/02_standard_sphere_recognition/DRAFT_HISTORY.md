@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · The remaining side of move 9.** Five mixed type-III moves and two mixed type-II births leave sides $(1,3,1)$ at 56 crossings. Two positive upper-circle crossings on the middle side give a lower bound of two further corner moves, with a height restriction in the equality case. [Proof and independent checks](notes/codex/SSR_E03_MOVE9_REMAINING_SIDE_20261130.md)
+
 - **30 November 2026 · Eighth interstage move.** A mixed type-II deletion and the prescribed pure III carry the two bigon punctures to distinct midpoint edges at 52 crossings. The ninth support has a same-sign bigon and a triangle with cyclic heights. [Independent checks](../research-progress/handoffs/RETURN_SSR_E03_MOVE8_20261130.md)
 
 - **30 November 2026 · Seventh interstage move.** Four interior type-III moves give the marked 54-crossing seventh level. The two edges of the next bigon carry disk punctures 3 and 6. [Replayed word, disk and feet](../research-progress/handoffs/RETURN_SSR_E03_MOVE7_20261130.md)

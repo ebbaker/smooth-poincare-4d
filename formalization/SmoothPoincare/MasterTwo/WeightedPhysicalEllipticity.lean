@@ -46,13 +46,13 @@ private theorem simpleWedge_square_zero (w : Fin 2 → PoleCovector) :
       show (2 : Fin 4) = Fin.natAdd 2 (0 : Fin 2) from rfl,
       Fin.append_left, Fin.append_right]) (by decide)
 
-private theorem physicalPrincipalWedge_pairing_zero (t : PoleFibreScale) (ξ a : PoleCovector) :
+theorem physicalPrincipalWedge_pairing_zero (t : PoleFibreScale) (ξ a : PoleCovector) :
     t.formWedge (physicalPrincipalWedge ξ a) (physicalPrincipalWedge ξ a) = 0 := by
   rw [physicalPrincipalWedge_bridge, t.formWedge_apply]
   simp only [LinearEquiv.symm_apply_apply, wedgePairing, LinearMap.compr₂_apply,
     simpleWedge_square_zero, map_zero]
 
-private theorem physicalPrincipalWedge_metric (t : PoleFibreScale) (ξ a : PoleCovector) :
+theorem physicalPrincipalWedge_metric (t : PoleFibreScale) (ξ a : PoleCovector) :
     t.formMetric (physicalPrincipalWedge ξ a) (physicalPrincipalWedge ξ a) =
       t.dualMetric ξ ξ * t.dualMetric a a - t.dualMetric ξ a * t.dualMetric a ξ := by
   rw [physicalPrincipalWedge_bridge, t.formMetric_apply]

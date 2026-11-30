@@ -1228,6 +1228,55 @@ on smaller balls and glue. Apply the marked energy identity to the smooth
 representative in the original pair.
 \end{proof}
 
+\begin{lemma}[Interior regularity with a common scalar principal part]
+\label{m2:pole-primal-system-bootstrap}
+\uses{m2:pole-scalar-transposition}
+\lean{SmoothPoincare.MasterTwo.scalar_memW1p_of_divergence_and_scalar_data,SmoothPoincare.MasterTwo.coupled_system_memWkp,SmoothPoincare.MasterTwo.transposed_system_smooth_on_nested_balls}
+\leanok
+In dimension at least two, let $0<r<R$ and suppose the normalized elliptic coefficient is $\rho B$
+on $B_R$ for a positive constant $\rho$ and a smooth symmetric elliptic
+matrix $B$. A finite vector in $L^2(B_R)$ whose components satisfy the
+distributional system with this common principal matrix and smooth
+zeroth-order and divergence terms linear in the vector has a smooth
+representative on $B_r$.
+\end{lemma}
+\begin{proof}
+\leanok
+Solve the variational equation for each component's energy functional.
+The difference solves the scalar homogeneous equation. Transposition on
+nested balls supplies its first weak derivatives. The weak product rule
+places all first-order couplings in the interior source; simultaneous
+Sobolev induction on smaller balls gives smooth representatives of the
+same components.
+\end{proof}
+
+\begin{lemma}[Interior regularity of the represented primal one-form]
+\label{m2:pole-primal-smooth-germ}
+\uses{m2:pole-primal-chart-interior,m2:pole-elliptic-comparison,m2:pole-primal-system-bootstrap}
+\lean{SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.chartComponent_memLp,SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.euclideanCoefficientEquation,SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_contract,SmoothPoincare.MasterTwo.represented_primal_chart_smooth_germ,SmoothPoincare.MasterTwo.smooth_represented_primal_null,SmoothPoincare.MasterTwo.marked_primal_interior_entry}
+\leanok
+At any real weight, let $(V,J_1)$ represent the covariant jet of a
+completed primal vector on the marked puncture. If its physical chart
+Green equation holds at $q$, then the coefficients of $V^\flat$ agree
+almost everywhere in chart Haar measure with a smooth one-form germ there.
+Global Green nullity gives a smooth one-form on the puncture whose sharp
+equals $V$ almost everywhere for the physical volume.
+\end{lemma}
+\begin{proof}
+\leanok
+The weighted jet supplies $L^2(B_R)$ on a relatively compact outer ball.
+Use the original scalar and negative-form target columns
+$(\partial_k\psi)\sigma_D(dy^k)(\partial_i^\flat)$, extending the negative
+frame with a cutoff. The Green transpose reads $J h^{-1}D^*$, with $J$ the
+positive volume density. Polarize the physical symbol pairing and contract
+with the symmetric Hessian. Its principal term is
+$-\delta_{ij}\sum_{kl}Jh^{lk}\partial_l\partial_k\psi$.
+The differentiated frame and the passage to divergence form give smooth
+first-order coefficients. Apply interior regularity to $u_j=h(V,\partial_j)$
+and recover the original one-form in chart Haar measure. Overlap uniqueness
+glues the local representatives under global nullity.
+\end{proof}
+
 \begin{lemma}[One annular estimate for all homogeneous fields]
 \label{m2:pole-rescaled-estimate}
 \uses{m2:pole-cylinder-coefficients,m2:pole-smooth-pencil}
@@ -1290,11 +1339,10 @@ primitive in the original global wedge test to obtain zero signed energy.
 
 \begin{lemma}[Conditional inverse from chart and compact inputs]
 \label{m2:pole-interior-inverse}
-\uses{m2:pole-primal-chart-interior,m2:pole-scalar-weak-entry,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions}
-\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_primal_and_compact_inputs}
+\uses{m2:pole-primal-smooth-germ,m2:pole-scalar-weak-entry,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions}
+\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_and_annular_inputs}
 \leanok
-Assume the primal smooth-germ implication, the fixed
-Euclidean annular estimates, the compact $L^1$ Hodge regularity implication,
+Assume the fixed Euclidean annular estimates, the compact $L^1$ Hodge regularity implication,
 and zero smooth de Rham objects in degrees one on $X$ and two on $M$.
 For $-3<\delta<0$, supply Theorem~6.2 at $-\delta$ for the actual complex
 $rD$ and the Lemma~7.1 inclusions for the same distributions on the closed

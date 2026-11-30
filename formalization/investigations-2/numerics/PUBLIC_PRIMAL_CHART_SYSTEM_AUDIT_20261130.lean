@@ -1,0 +1,211 @@
+import SmoothPoincare
+
+-- Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+-- Actual serving model and effort unavailable.
+-- Public module tables against 2fe7e3148bd46312a950c37dcfe3251ecc30df1c, including generated declarations.
+-- The three revised modules contribute new exports and the preserved test-column theorem.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.PrimalChartPairing
+#check @SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm.of_euclidean_components
+#print axioms SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm.of_euclidean_components
+#check @SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.coefficientEquation
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.coefficientEquation
+#check @SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.euclideanCoefficientEquation
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.euclideanCoefficientEquation
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.chartComponent_memLp
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.chartComponent_memLp
+#check @SmoothPoincare.MasterTwo.markedPrimalChartComponent
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartComponent
+#check @SmoothPoincare.MasterTwo.markedPrimalChartComponent.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartComponent.eq_1
+#check @SmoothPoincare.MasterTwo.markedPrimalChartComponent_eq
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartComponent_eq
+#check @SmoothPoincare.MasterTwo.markedPrimalChartGreen
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartGreen
+#check @SmoothPoincare.MasterTwo.markedPrimalChartGreen.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartGreen.congr_simp
+#check @SmoothPoincare.MasterTwo.markedPrimalChartGreen_eq
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartGreen_eq
+#check @SmoothPoincare.MasterTwo.markedPrimalChartPair
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartPair
+#check @SmoothPoincare.MasterTwo.markedPrimalChartTranspose
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartTranspose
+#check @SmoothPoincare.MasterTwo.markedPrimalChartTranspose_eq_inv_gram
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartTranspose_eq_inv_gram
+#check @SmoothPoincare.MasterTwo.markedPrimalFormComponent
+#print axioms SmoothPoincare.MasterTwo.markedPrimalFormComponent
+#check @SmoothPoincare.MasterTwo.markedPrimalFormComponent_eq_gram
+#print axioms SmoothPoincare.MasterTwo.markedPrimalFormComponent_eq_gram
+#check @SmoothPoincare.MasterTwo.markedPrimalVectorComponent
+#print axioms SmoothPoincare.MasterTwo.markedPrimalVectorComponent
+#check @SmoothPoincare.MasterTwo.markedPrimalVectorComponent.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedPrimalVectorComponent.congr_simp
+#check @SmoothPoincare.MasterTwo.markedPrimalVectorComponent.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedPrimalVectorComponent.eq_1
+#check @SmoothPoincare.MasterTwo.markedPrimalVectorComponent_sharp
+#print axioms SmoothPoincare.MasterTwo.markedPrimalVectorComponent_sharp
+#check @SmoothPoincare.MasterTwo.primalChartRead
+#print axioms SmoothPoincare.MasterTwo.primalChartRead
+#check @SmoothPoincare.MasterTwo.primalChartRead_apply
+#print axioms SmoothPoincare.MasterTwo.primalChartRead_apply
+
+-- SmoothPoincare.MasterTwo.PrimalChartSystem
+#check @SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.transposedSystem
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.transposedSystem
+#check @SmoothPoincare.MasterTwo.PrimalChartSquareTests
+#print axioms SmoothPoincare.MasterTwo.PrimalChartSquareTests
+#check @SmoothPoincare.MasterTwo.represented_primal_germ_of_square_tests
+#print axioms SmoothPoincare.MasterTwo.represented_primal_germ_of_square_tests
+
+-- SmoothPoincare.MasterTwo.PrimalDistributionalSystem
+#check @SmoothPoincare.MasterTwo.TransposedScalarPrincipalSystem
+#print axioms SmoothPoincare.MasterTwo.TransposedScalarPrincipalSystem
+#check @SmoothPoincare.MasterTwo.systemLowerOrder.eq_1
+#print axioms SmoothPoincare.MasterTwo.systemLowerOrder.eq_1
+#check @SmoothPoincare.MasterTwo.transposed_system_smooth_on_nested_balls
+#print axioms SmoothPoincare.MasterTwo.transposed_system_smooth_on_nested_balls
+
+-- SmoothPoincare.MasterTwo.PrimalHessianCancellation
+#check @SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient
+#print axioms SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient
+#check @SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_contract
+#print axioms SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_contract
+#check @SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_eq_pair
+#print axioms SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_eq_pair
+#check @SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_eq_read
+#print axioms SmoothPoincare.MasterTwo.markedPrimalHessianCoefficient_eq_read
+#check @SmoothPoincare.MasterTwo.markedTransposeEuclideanPrincipalCoeff_contract
+#print axioms SmoothPoincare.MasterTwo.markedTransposeEuclideanPrincipalCoeff_contract
+
+-- SmoothPoincare.MasterTwo.PrimalSquareFrame
+#check @SmoothPoincare.MasterTwo.exists_markedPrimalSquareFrame
+#print axioms SmoothPoincare.MasterTwo.exists_markedPrimalSquareFrame
+#check @SmoothPoincare.MasterTwo.markedPrimalChartCovector
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartCovector
+#check @SmoothPoincare.MasterTwo.markedPrimalChartCovector.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartCovector.congr_simp
+#check @SmoothPoincare.MasterTwo.markedPrimalChartCovector_apply_frame
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartCovector_apply_frame
+#check @SmoothPoincare.MasterTwo.markedPrimalChartCovector_pair
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartCovector_pair
+#check @SmoothPoincare.MasterTwo.markedPrimalChartLowered
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartLowered
+#check @SmoothPoincare.MasterTwo.markedPrimalChartLowered_covector_pair
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartLowered_covector_pair
+#check @SmoothPoincare.MasterTwo.markedPrimalChartLowered_pair
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartLowered_pair
+#check @SmoothPoincare.MasterTwo.markedPrimalSquareFrame_scalar
+#print axioms SmoothPoincare.MasterTwo.markedPrimalSquareFrame_scalar
+
+-- SmoothPoincare.MasterTwo.PrimalSquareTests
+#check @SmoothPoincare.MasterTwo.markedPrimalChartTranspose.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartTranspose.congr_simp
+#check @SmoothPoincare.MasterTwo.markedTransposeEuclideanLowerCoeff.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedTransposeEuclideanLowerCoeff.congr_simp
+#check @SmoothPoincare.MasterTwo.primalSquareTests_of_principal_contraction
+#print axioms SmoothPoincare.MasterTwo.primalSquareTests_of_principal_contraction
+
+-- SmoothPoincare.MasterTwo.PrimalSymbolSquare
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.physicalGaugeSymbolPair
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.physicalGaugeSymbolPair
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.physicalGaugeSymbolPair_polarized
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.physicalGaugeSymbolPair_polarized
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.physicalGaugeSymbolPair_square
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.physicalGaugeSymbolPair_square
+
+-- SmoothPoincare.MasterTwo.PrimalSystemRegularity
+#check @SmoothPoincare.MasterTwo.coupled_system_memWkp
+#print axioms SmoothPoincare.MasterTwo.coupled_system_memWkp
+#check @SmoothPoincare.MasterTwo.coupled_system_smooth
+#print axioms SmoothPoincare.MasterTwo.coupled_system_smooth
+#check @SmoothPoincare.MasterTwo.systemLowerOrder
+#print axioms SmoothPoincare.MasterTwo.systemLowerOrder
+
+-- SmoothPoincare.MasterTwo.PrimalSystemWeakEntry
+#check @SmoothPoincare.MasterTwo.scalar_bilin_eq_negative_divergence
+#print axioms SmoothPoincare.MasterTwo.scalar_bilin_eq_negative_divergence
+#check @SmoothPoincare.MasterTwo.scalar_memW1p_of_divergence_and_scalar_data
+#print axioms SmoothPoincare.MasterTwo.scalar_memW1p_of_divergence_and_scalar_data
+#check @SmoothPoincare.MasterTwo.scalar_memW1p_of_energy_forcing
+#print axioms SmoothPoincare.MasterTwo.scalar_memW1p_of_energy_forcing
+
+-- SmoothPoincare.MasterTwo.PrimalTransposeCoefficients
+#check @SmoothPoincare.MasterTwo.markedTransposeChartRead
+#print axioms SmoothPoincare.MasterTwo.markedTransposeChartRead
+#check @SmoothPoincare.MasterTwo.markedTransposeChartRead_form
+#print axioms SmoothPoincare.MasterTwo.markedTransposeChartRead_form
+#check @SmoothPoincare.MasterTwo.markedTransposeEuclideanLowerCoeff
+#print axioms SmoothPoincare.MasterTwo.markedTransposeEuclideanLowerCoeff
+#check @SmoothPoincare.MasterTwo.markedTransposeEuclideanLowerCoeff_contDiffOn
+#print axioms SmoothPoincare.MasterTwo.markedTransposeEuclideanLowerCoeff_contDiffOn
+#check @SmoothPoincare.MasterTwo.markedTransposeEuclideanPrincipalCoeff
+#print axioms SmoothPoincare.MasterTwo.markedTransposeEuclideanPrincipalCoeff
+#check @SmoothPoincare.MasterTwo.markedTransposeEuclidean_testColumn
+#print axioms SmoothPoincare.MasterTwo.markedTransposeEuclidean_testColumn
+
+-- SmoothPoincare.MasterTwo.PrimalTransposeColumns
+#check @ContinuousAlternatingMap.covectorWedge.eq_1
+#print axioms ContinuousAlternatingMap.covectorWedge.eq_1
+#check @SmoothPoincare.MasterTwo.markedChartCoordinateCovector
+#print axioms SmoothPoincare.MasterTwo.markedChartCoordinateCovector
+#check @SmoothPoincare.MasterTwo.markedChartCoordinateCovector.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedChartCoordinateCovector.eq_1
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_testColumn_apply
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_testColumn_apply
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_testColumn_chart_apply
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_testColumn_chart_apply
+#check @SmoothPoincare.MasterTwo.markedTestFormMul
+#print axioms SmoothPoincare.MasterTwo.markedTestFormMul
+#check @SmoothPoincare.MasterTwo.markedTransposeChartCoefficient
+#print axioms SmoothPoincare.MasterTwo.markedTransposeChartCoefficient
+#check @SmoothPoincare.MasterTwo.markedTransposePrincipal
+#print axioms SmoothPoincare.MasterTwo.markedTransposePrincipal
+#check @SmoothPoincare.MasterTwo.markedTransposePrincipal_apply
+#print axioms SmoothPoincare.MasterTwo.markedTransposePrincipal_apply
+#check @SmoothPoincare.MasterTwo.markedTransposePrincipal_pair
+#print axioms SmoothPoincare.MasterTwo.markedTransposePrincipal_pair
+#check @SmoothPoincare.MasterTwo.smoothScalar_chartTestPullback_mfderiv
+#print axioms SmoothPoincare.MasterTwo.smoothScalar_chartTestPullback_mfderiv
+#check @SmoothPoincare.MasterTwo.smoothScalar_fderiv_chart
+#print axioms SmoothPoincare.MasterTwo.smoothScalar_fderiv_chart
+#check @SmoothPoincare.MasterTwo.smoothScalar_mfderiv_eq_chart
+#print axioms SmoothPoincare.MasterTwo.smoothScalar_mfderiv_eq_chart
+
+-- SmoothPoincare.MasterTwo.WeightedFullGreen
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_apply
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_apply
+#check @SmoothPoincare.MasterTwo.markedNegativeCodifferential_apply
+#print axioms SmoothPoincare.MasterTwo.markedNegativeCodifferential_apply
+#check @SmoothPoincare.MasterTwo.poleFormValue
+#print axioms SmoothPoincare.MasterTwo.poleFormValue
+#check @SmoothPoincare.MasterTwo.poleVolumeCoefficientAt
+#print axioms SmoothPoincare.MasterTwo.poleVolumeCoefficientAt
+#check @SmoothPoincare.MasterTwo.poleVolumeCoefficientAt_wedge_two_two
+#print axioms SmoothPoincare.MasterTwo.poleVolumeCoefficientAt_wedge_two_two
+#check @SmoothPoincare.MasterTwo.signedThreeFormCovectorAt
+#print axioms SmoothPoincare.MasterTwo.signedThreeFormCovectorAt
+#check @SmoothPoincare.MasterTwo.signedThreeFormCovectorAt_apply
+#print axioms SmoothPoincare.MasterTwo.signedThreeFormCovectorAt_apply
+
+-- SmoothPoincare.MasterTwo.WeightedPhysicalEllipticity
+#check @SmoothPoincare.MasterTwo.physicalPrincipalWedge_metric
+#print axioms SmoothPoincare.MasterTwo.physicalPrincipalWedge_metric
+#check @SmoothPoincare.MasterTwo.physicalPrincipalWedge_pairing_zero
+#print axioms SmoothPoincare.MasterTwo.physicalPrincipalWedge_pairing_zero
+
+-- SmoothPoincare.MasterTwo.WeightedPrimalChartTests
+#check @SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.testColumn
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.testColumn
+#check @SmoothPoincare.MasterTwo.exists_markedPrimal_targetColumn
+#print axioms SmoothPoincare.MasterTwo.exists_markedPrimal_targetColumn
+
+-- SmoothPoincare.MasterTwo.WeightedPrimalInteriorRegularity
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_and_annular_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_and_annular_inputs
+#check @SmoothPoincare.MasterTwo.marked_primal_interior_entry
+#print axioms SmoothPoincare.MasterTwo.marked_primal_interior_entry
+#check @SmoothPoincare.MasterTwo.represented_primal_chart_smooth_germ
+#print axioms SmoothPoincare.MasterTwo.represented_primal_chart_smooth_germ
+#check @SmoothPoincare.MasterTwo.smooth_represented_primal_null
+#print axioms SmoothPoincare.MasterTwo.smooth_represented_primal_null
