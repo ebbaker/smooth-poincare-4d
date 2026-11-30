@@ -1142,9 +1142,129 @@ currents to fixed complex target tests. Density detects a zero functional.
 The two midpoint vanishings then give injectivity and surjectivity.
 \end{proof}
 
+\begin{lemma}[Primal chart tests and smooth local values]
+\label{m2:pole-primal-chart-interior}
+\uses{m2:pole-smooth-null-value,m2:pole-hermitian-current}
+\lean{SmoothPoincare.MasterTwo.RepresentsMarkedValue.primalChartEquation,SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.testColumn,SmoothPoincare.MasterTwo.RepresentsMarkedValue.chartColumn_distribution,SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm.physical,SmoothPoincare.MasterTwo.smooth_primal_of_euclidean_chart_germs}
+\leanok
+A represented homogeneous value satisfies the integrable Green equation in
+each marked chart against the original target tests supported there.
+Compact Euclidean scalar tests may multiply a smooth target column.
+Compactly supported smooth source columns give order-zero distributions.
+If the lowered one-form coefficients have smooth almost-everywhere germs
+for chart Haar measure, the physical value has a global smooth representative.
+\end{lemma}
+\begin{proof}
+\leanok
+Extend the local tests by zero, retain the volume Jacobian in the pairing
+and use the support bound for the full transpose. Trivialize the smooth
+germs in the actual form bundle and transfer almost-everywhere equality
+through the positive chart density. Smooth representatives agree on overlaps
+by full support and glue on the puncture.
+\end{proof}
+
+\begin{lemma}[Adjoint scalar in a divergence-form chart]
+\label{m2:pole-scalar-chart-interior}
+\uses{m2:pole-scalar-removal,m2:pole-hermitian-current}
+\lean{SmoothPoincare.MasterTwo.midpoint_weak_adjoint_scalar_chart_test,SmoothPoincare.MasterTwo.MarkedScalarChartWeakEntry,SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_chart_weak_entry}
+\leanok
+The actual weak adjoint scalar is locally square integrable and tests to zero
+against $\partial_i(Jh^{ij}\partial_j\phi)$ for compact smooth chart tests.
+Assume that on interior balls these data yield a first-order weak solution
+in the pinned scalar elliptic API. Then the original scalar has a smooth
+almost-everywhere representative on the puncture.
+\end{lemma}
+\begin{proof}
+\leanok
+Insert the differential of a scalar test in the mixed adjoint equation.
+Its chiral row vanishes. Change variables using the physical volume
+density, apply the scalar weak-entry hypothesis, bootstrap on smaller balls
+and glue the smooth representatives.
+\end{proof}
+
+\begin{lemma}[One annular estimate for all homogeneous fields]
+\label{m2:pole-rescaled-estimate}
+\uses{m2:pole-cylinder-coefficients,m2:pole-smooth-pencil}
+\lean{SmoothPoincare.MasterTwo.marked_annular_coefficients_uniform,SmoothPoincare.MasterTwo.annular_graph_estimate_of_small_perturbation,SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.interior,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.uniform_midpoint_annularEstimate_of_euclidean}
+\leanok
+Fix the positive orthonormal normal frame and the Euclidean cutoff, graph,
+product, commutator and embedding estimates at orders zero through two.
+There are $L,K$ such that for every $R\ge L$ and every smooth one-form
+homogeneous on $R/2<r<4R$, one has, for $R<r(x)<2R$,
+\[
+ |a(x)|_h\le K R^{-2}
+ \left(\int_{R/2<r<4R}|a|_h^2\,dV_h\right)^{1/2}.
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+Control all required coefficient derivatives on the closed model annulus
+at one radius threshold, including the rescaled drift. Absorb the operator
+error and apply the fixed nested cutoffs to reach $H^3$ in dimension four.
+The rescaled physical mass carries the factor $R^{-4}$ before the square root.
+\end{proof}
+
+\begin{lemma}[Punctured primitive and its common limit]
+\label{m2:pole-primitive-decay}
+\uses{m2:pole-rescaled-estimate,m2:pole-primal-stokes}
+\lean{SmoothPoincare.MasterTwo.exists_function_primitive_of_isZero_deRham_one,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_pointwise_decay_of_annularEstimate,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_primitive_oscillation_of_annularEstimate}
+\leanok
+Vanishing of the smooth degree-one de Rham object of $X$ supplies a
+function primitive for a closed one-form there. A finite-energy midpoint
+null with the annular estimate has $|a|_h=O(r^{-3/2})$ on the end.
+Its primitive has radial and angular oscillation $O(r^{-1/2})$.
+\end{lemma}
+\begin{proof}
+\leanok
+Exactness gives the primitive in the smooth complex. On the larger annulus
+the unweighted squared mass is bounded by $4R$ times the weighted mass.
+Integrate the resulting derivative bound along a ray and along a great
+circle arc of length at most $\pi r$ in the model sphere.
+\end{proof}
+
+\begin{lemma}[Compact integrability and both Hodge tests]
+\label{m2:pole-compact-hodge-tests}
+\uses{m2:pole-global-wedge,m2:pole-scalar-removal}
+\lean{SmoothPoincare.MasterTwo.compactPoleL1WeakNegative_of_midpoint_adjoint,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.hodgeTests,SmoothPoincare.MasterTwo.compactPole_smooth_negative_of_ae_eq,SmoothPoincare.MasterTwo.exists_primitive_of_isZero_deRham,SmoothPoincare.MasterTwo.midpoint_adjoint_rangeOrthogonal_of_L1_compact_suppliers}
+\leanok
+The zero extension of the scalar-free negative adjoint field has integrable
+norm on the compact manifold and satisfies the closed and coclosed tests
+there. If compact elliptic regularity gives a smooth closed representative,
+vanishing of the smooth degree-two de Rham object gives a global primitive.
+Together with scalar regularity these implications kill the midpoint
+range orthogonal.
+\end{lemma}
+\begin{proof}
+\leanok
+Combine weighted mass at the pole with ordinary compact integrability
+away from it. Negative chirality turns the wedge identity into the second
+weak test and holds everywhere on a smooth representative. Use the exact
+primitive in the original global wedge test to obtain zero signed energy.
+\end{proof}
+
+\begin{lemma}[Conditional inverse from chart and compact inputs]
+\label{m2:pole-interior-inverse}
+\uses{m2:pole-primal-chart-interior,m2:pole-scalar-chart-interior,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions}
+\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_interior_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_interior_inputs}
+\leanok
+Assume the primal smooth-germ and scalar weak-entry implications, the fixed
+Euclidean annular estimates, the compact $L^1$ Hodge regularity implication,
+and zero smooth de Rham objects in degrees one on $X$ and two on $M$.
+For $-3<\delta<0$, supply Theorem~6.2 at $-\delta$ for the actual complex
+$rD$ and the Lemma~7.1 inclusions for the same distributions on the closed
+segment from $-\delta$ to $3/2$. Then the original real completed $D$ has
+a bounded inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+The primal primitive has a common limit and is harmonic. The adjoint scalar
+and negative field vanish by their respective tests. Apply the checked
+null-distribution inverse to these two midpoint vanishings.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-interior-inverse}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,

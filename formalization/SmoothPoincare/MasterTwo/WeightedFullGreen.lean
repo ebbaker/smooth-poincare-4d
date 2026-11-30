@@ -718,6 +718,27 @@ def markedFullTranspose (v : poleGaugeTargetTests I d) : poleGaugeTests I (p := 
   rw [mem_poleGaugeTests]
   exact hs.add (hb.smul_left (f := fun _ => Real.sqrt 2))
 
+/-- Locality of the two-row transpose on the very same compact target test. -/
+theorem markedFullTranspose_tsupport_subset (v : poleGaugeTargetTests I d) :
+    tsupport (show poleOpen p → PoleModel [⋀^Fin 1]→L[ℝ] ℝ from fun x => (markedFullTranspose d e v).val x) ⊆
+      tsupport (fun x : poleOpen p => ((v.val.1 x, v.val.2 x) : ℝ × PoleTwoForm)) := by
+  let K := tsupport (fun x : poleOpen p => ((v.val.1 x, v.val.2 x) : ℝ × PoleTwoForm))
+  have hs : tsupport (fun x => v.val.1 x) ⊆ K :=
+    closure_mono fun _ hx hz => hx (congrArg Prod.fst hz)
+  have hb : tsupport (formValue v.val.2) ⊆ K :=
+    closure_mono fun _ hx hz => hx (congrArg Prod.snd hz)
+  apply closure_minimal _ (isClosed_tsupport _)
+  intro x hx
+  by_contra hout
+  have h₁ := image_eq_zero_of_notMem_tsupport
+    (fun hx => hout (hs (scalarDifferential_support v.val.1 hx)))
+  have h₂ := image_eq_zero_of_notMem_tsupport
+    (fun hx => hout (hb (markedNegativeCodifferential_support d e v.val.2 hx)))
+  apply hx
+  change formValue (markedScalarDifferential v.val.1) x +
+    Real.sqrt 2 • formValue (markedNegativeCodifferential d e v.val.2) x = 0
+  rw [h₁, h₂, smul_zero, add_zero]
+
 omit [I.Boundaryless] in
 private theorem markedTopCoefficient_smooth (τ : DifferentialForm I (poleOpen p) 4) :
     ContMDiff I 𝓘(ℝ) ∞ (markedTopCoefficient d e τ) := by

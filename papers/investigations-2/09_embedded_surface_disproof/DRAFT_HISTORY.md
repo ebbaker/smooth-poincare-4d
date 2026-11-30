@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 through move 6.** The six-move word for the fifth triangle and the adjacent curl carry both framed upper curves to 54 crossings. A single cap disk attains two trefoil and one upper-saddle passage at the upper level. [Return for the register owners](research-progress/handoffs/RETURN_SSR_E03_MOVE5_20261130.md)
+
 **30 November 2026 · Fourth interstage move and a sharp lower-saddle bound.** The upper marked endpoint has 53 crossings. Nine versus three Fox tricolorings exclude a one-passage disk clear of the opposite dot at either lower cap. At $U_1$ the minimum is three with both other dots clear. [Return and replays](research-progress/handoffs/RETURN_SSR_E03_MOVE4_20261130.md)
 
 **30 November 2026 · Marked third interstage move.** A nine-move lift from 37 to 41 crossings gives the signed pure endpoint. The same lift with the upper saddle circle present reaches 47 crossings. The lower cap disks tested at $U_0$ and $U_1$ record competing dotted and saddle passages. The [packet return](research-progress/handoffs/RETURN_SSR_E03_MOVE3_20261130.md) distinguishes these charts from a complete cancellation.

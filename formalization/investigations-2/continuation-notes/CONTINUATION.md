@@ -1,6 +1,6 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 30 November 2026.** Continue the activated work from the [complex Sobolev, adjoint and midpoint milestone](SOBOLEV_ADJOINT_MILESTONE_20261130.md). The earlier prompt below records the setup.
+**Current handoff, 30 November 2026.** Continue the activated work from the [chart-interior and annular milestone](CHART_INTERIOR_MILESTONE_20261130.md). The earlier prompt below records the setup.
 
 ## Original setup handoff
 

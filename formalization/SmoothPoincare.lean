@@ -395,4 +395,7 @@ import SmoothPoincare.MasterTwo.WeightedAdjointChartDensity
 import SmoothPoincare.MasterTwo.WeightedPrimalNullInputs
 import SmoothPoincare.MasterTwo.WeightedCompactAdjointNull
 
+-- Interior chart equations, annular control, compact negative currents and conditional inverse.
+import SmoothPoincare.MasterTwo.WeightedInteriorInverse
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

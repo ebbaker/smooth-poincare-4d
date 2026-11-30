@@ -1,0 +1,257 @@
+import SmoothPoincare
+
+-- Public module tables against c74de3a1b7e40846bdc36cdfca3a49886a755389, including generated declarations.
+-- Updated prior modules contribute their new public declarations.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.WeightedAnnularDecay
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.HasMidpointAnnularEstimate
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.HasMidpointAnnularEstimate
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpointOuterAnnulus
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpointOuterAnnulus
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpointOuterAnnulus_isOpen
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpointOuterAnnulus_isOpen
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpointRescaledMass
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpointRescaledMass
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_annular_mass_bound
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_annular_mass_bound
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_pointwise_decay_of_annularEstimate
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_pointwise_decay_of_annularEstimate
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_primitive_oscillation_of_annularEstimate
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_primitive_oscillation_of_annularEstimate
+#check @SmoothPoincare.MasterTwo.midpointOneFormSquare
+#print axioms SmoothPoincare.MasterTwo.midpointOneFormSquare
+#check @SmoothPoincare.MasterTwo.midpointOneFormSquare_nonneg
+#print axioms SmoothPoincare.MasterTwo.midpointOneFormSquare_nonneg
+#check @SmoothPoincare.MasterTwo.midpoint_marked_value_mass_integrable
+#print axioms SmoothPoincare.MasterTwo.midpoint_marked_value_mass_integrable
+
+-- SmoothPoincare.MasterTwo.WeightedAnnularPerturbation
+#check @SmoothPoincare.MasterTwo.annularRowFactor
+#print axioms SmoothPoincare.MasterTwo.annularRowFactor
+-- Inspect the generated matcher as part of the compiled table inventory.
+set_option linter.auxLemma false in
+#check @SmoothPoincare.MasterTwo.annularRowFactor.match_1
+-- Inspect the generated matcher as part of the compiled table inventory.
+set_option linter.auxLemma false in
+#print axioms SmoothPoincare.MasterTwo.annularRowFactor.match_1
+#check @SmoothPoincare.MasterTwo.annular_graph_estimate_of_small_perturbation
+#print axioms SmoothPoincare.MasterTwo.annular_graph_estimate_of_small_perturbation
+#check @SmoothPoincare.MasterTwo.marked_annular_coefficients_uniform
+#print axioms SmoothPoincare.MasterTwo.marked_annular_coefficients_uniform
+
+-- SmoothPoincare.MasterTwo.WeightedCompactDistribution
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.casesOn
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.casesOn
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.hodgeTests
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.hodgeTests
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.integrable_norm
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.integrable_norm
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.mk
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.mk
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.rec
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.rec
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.recOn
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.recOn
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.weakNegative
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.weakNegative
+#check @SmoothPoincare.MasterTwo.compactPoleExtendTwoForm_integrable_midpoint_norm
+#print axioms SmoothPoincare.MasterTwo.compactPoleExtendTwoForm_integrable_midpoint_norm
+#check @SmoothPoincare.MasterTwo.compactPoleL1WeakNegative_of_midpoint_adjoint
+#print axioms SmoothPoincare.MasterTwo.compactPoleL1WeakNegative_of_midpoint_adjoint
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_rangeOrthogonal_of_L1_compact_suppliers
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_rangeOrthogonal_of_L1_compact_suppliers
+
+-- SmoothPoincare.MasterTwo.WeightedCompactNegativeRegularity
+#check @SmoothPoincare.MasterTwo.CompactPoleWeakNegative
+#print axioms SmoothPoincare.MasterTwo.CompactPoleWeakNegative
+#check @SmoothPoincare.MasterTwo.CompactPoleWeakNegative.coclosed
+#print axioms SmoothPoincare.MasterTwo.CompactPoleWeakNegative.coclosed
+#check @SmoothPoincare.MasterTwo.CompactPoleWeakNegative.smooth_wedge_tests
+#print axioms SmoothPoincare.MasterTwo.CompactPoleWeakNegative.smooth_wedge_tests
+#check @SmoothPoincare.MasterTwo.compactPoleBallVolume_integrable_midpoint_norm
+#print axioms SmoothPoincare.MasterTwo.compactPoleBallVolume_integrable_midpoint_norm
+#check @SmoothPoincare.MasterTwo.compactPoleWeakNegative_of_midpoint_adjoint
+#print axioms SmoothPoincare.MasterTwo.compactPoleWeakNegative_of_midpoint_adjoint
+#check @SmoothPoincare.MasterTwo.compactPole_smooth_negative_of_ae_eq
+#print axioms SmoothPoincare.MasterTwo.compactPole_smooth_negative_of_ae_eq
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_rangeOrthogonal_of_separate_compact_suppliers
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_rangeOrthogonal_of_separate_compact_suppliers
+
+-- SmoothPoincare.MasterTwo.WeightedDeRhamPrimitives
+#check @SmoothPoincare.MasterTwo.exists_function_primitive_of_isZero_deRham_one
+#print axioms SmoothPoincare.MasterTwo.exists_function_primitive_of_isZero_deRham_one
+#check @SmoothPoincare.MasterTwo.exists_primitive_of_isZero_deRham
+#print axioms SmoothPoincare.MasterTwo.exists_primitive_of_isZero_deRham
+
+-- SmoothPoincare.MasterTwo.WeightedFullGreen
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_tsupport_subset
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_tsupport_subset
+
+-- SmoothPoincare.MasterTwo.WeightedInteriorInverse
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_interior_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_interior_inputs
+#check @SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry
+#check @SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_interior_inputs
+#print axioms SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_interior_inputs
+
+-- SmoothPoincare.MasterTwo.WeightedLocalScalarRegularity
+#check @DifferentialGeometry.Analysis.Laplacian.MetricExtension.densityOnEuclid.eq_1
+#print axioms DifferentialGeometry.Analysis.Laplacian.MetricExtension.densityOnEuclid.eq_1
+#check @SmoothPoincare.MasterTwo.MarkedScalarChartWeakEntry
+#print axioms SmoothPoincare.MasterTwo.MarkedScalarChartWeakEntry
+#check @SmoothPoincare.MasterTwo.exists_smooth_midpoint_scalar_of_local
+#print axioms SmoothPoincare.MasterTwo.exists_smooth_midpoint_scalar_of_local
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_chart_weak_entry
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_chart_weak_entry
+#check @SmoothPoincare.MasterTwo.midpoint_weak_adjoint_scalar_chart_test
+#print axioms SmoothPoincare.MasterTwo.midpoint_weak_adjoint_scalar_chart_test
+
+-- SmoothPoincare.MasterTwo.WeightedPrimalChartGerms
+#check @SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm
+#print axioms SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm
+#check @SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm.physical
+#print axioms SmoothPoincare.MasterTwo.HasSmoothPrimalChartGerm.physical
+#check @SmoothPoincare.MasterTwo.markedPrimalChartValue
+#print axioms SmoothPoincare.MasterTwo.markedPrimalChartValue
+#check @SmoothPoincare.MasterTwo.smooth_primal_of_euclidean_chart_germs
+#print axioms SmoothPoincare.MasterTwo.smooth_primal_of_euclidean_chart_germs
+
+-- SmoothPoincare.MasterTwo.WeightedPrimalChartInterior
+#check @SmoothPoincare.MasterTwo.MarkedPrimalChartEquation
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalChartEquation
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedValue.primalChartEquation
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedValue.primalChartEquation
+#check @SmoothPoincare.MasterTwo.exists_smooth_primal_of_local_representatives
+#print axioms SmoothPoincare.MasterTwo.exists_smooth_primal_of_local_representatives
+#check @SmoothPoincare.MasterTwo.markedPrimalValuePair_tsupport_subset
+#print axioms SmoothPoincare.MasterTwo.markedPrimalValuePair_tsupport_subset
+#check @SmoothPoincare.MasterTwo.smooth_primal_of_chart_interior
+#print axioms SmoothPoincare.MasterTwo.smooth_primal_of_chart_interior
+
+-- SmoothPoincare.MasterTwo.WeightedPrimalChartTests
+#check @SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.testColumn
+#print axioms SmoothPoincare.MasterTwo.MarkedPrimalChartEquation.testColumn
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedValue.chartColumn_distribution
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedValue.chartColumn_distribution
+#check @SmoothPoincare.MasterTwo.markedPrimalColumnDensity
+#print axioms SmoothPoincare.MasterTwo.markedPrimalColumnDensity
+
+-- SmoothPoincare.MasterTwo.WeightedRescaledInteriorEstimate
+#check @SmoothPoincare.MasterTwo.AnnularColumn
+#print axioms SmoothPoincare.MasterTwo.AnnularColumn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.absorptionSmall
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.absorptionSmall
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.casesOn
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.casesOn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.coefficientConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.coefficientConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.coefficientNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.coefficientNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.coefficientProduct
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.coefficientProduct
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.commutator
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.commutator
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.ctorIdx
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cut
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cut
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutCompact
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutCompact
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutSmooth
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutSmooth
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutSupport
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutSupport
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutoffConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutoffConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutoffNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.cutoffNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.embedConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.embedConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.embedNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.embedNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.flatGraph
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.flatGraph
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.graphConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.graphConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.graphNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.graphNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.innerEmbedding
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.innerEmbedding
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.innerOne
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.innerOne
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.interior
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.interior
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.inj
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.inj
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.injEq
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.nested
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.nested
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.noConfusionType
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.radiusFloor
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.radiusFloor
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.radiusFloorPos
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.radiusFloorPos
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.rec
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.rec
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.recOn
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.recOn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.tolerance
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.tolerance
+#check @SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.tolerancePos
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs.tolerancePos
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_rescaledPotential_null
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_rescaledPotential_null
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_rescaled_physical_mass
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_rescaled_physical_mass
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_annularEstimate_of_euclidean
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_annularEstimate_of_euclidean
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rescaledPotential
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rescaledPotential
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rescaledPotential.eq_1
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rescaledPotential.eq_1
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rescaledPotential_mass_integrable
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rescaledPotential_mass_integrable
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.uniform_midpoint_annularEstimate_of_euclidean
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.uniform_midpoint_annularEstimate_of_euclidean
+#check @SmoothPoincare.MasterTwo.annularCut
+#print axioms SmoothPoincare.MasterTwo.annularCut
+#check @SmoothPoincare.MasterTwo.annularCut.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularCut.eq_1
+#check @SmoothPoincare.MasterTwo.annularSobolevNorm
+#print axioms SmoothPoincare.MasterTwo.annularSobolevNorm
+#check @SmoothPoincare.MasterTwo.annularSobolevNorm.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularSobolevNorm.eq_1
+#check @SmoothPoincare.MasterTwo.annularSobolevNorm_zero
+#print axioms SmoothPoincare.MasterTwo.annularSobolevNorm_zero
+#check @SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator
+#check @SmoothPoincare.MasterTwo.rescaledAnnulus
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnulus
+#check @SmoothPoincare.MasterTwo.rescaledClosedAnnulus
+#print axioms SmoothPoincare.MasterTwo.rescaledClosedAnnulus
+#check @SmoothPoincare.MasterTwo.rescaledInnerAnnulus
+#print axioms SmoothPoincare.MasterTwo.rescaledInnerAnnulus
+#check @SmoothPoincare.MasterTwo.rescaledOrdinaryJet
+#print axioms SmoothPoincare.MasterTwo.rescaledOrdinaryJet
+#check @SmoothPoincare.MasterTwo.rescaledOrdinaryJet.eq_1
+#print axioms SmoothPoincare.MasterTwo.rescaledOrdinaryJet.eq_1
