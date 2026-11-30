@@ -1,0 +1,27 @@
+# Resume signed #75 after the eighth interstage move
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. The selected lead and effort were retained. Exact serving telemetry unavailable. Input checkout `01ac1ed919b0` plus the signed [move-7 inputs](../research-progress/handoffs/REQUEST_SSR_E03_MOVE8_20261130.md). SSR belongs to the [recognition register](../02_standard_sphere_recognition/research-progress/REGISTER.md). The [owner return](../research-progress/handoffs/RETURN_SSR_E03_MOVE8_20261130.md) gives the exact puncture trajectories, independent checks and remaining handles.
+
+Restart at **52 crossings after move 8**, using `certificate.levels[2]` in the [signed word](../02_standard_sphere_recognition/numerics/codex/row1_move8_faces/word.json) and `levels[2]` in the [pointed receipt](../02_standard_sphere_recognition/numerics/codex/row1_move8_marks/receipt.json). The mixed II removed crossings 8 and 50, and the pure III gave the eighth saved signed projection. Puncture $3^+$ now lies halfway from $(13,2)$ to $(29,1)$ and $6^+$ halfway from $(20,1)$ to $(37,0)$. All twelve ports and both lower feet are recorded there with $m,\gamma_u$ at $+3,0$.
+
+## The ninth saved triangle
+
+Its pure corners are $(1,0),(15,2),(7,1)$ in the stage-1 movie. At the current joint level the following directed subedges agree in the raw and normalized conventions. Read each dart toward its mate before passing straight through to the next subedge.
+
+| Side | Full directed subedges | Disk marks |
+| --- | --- | --- |
+| 1 | $(25,0)\to(0,2)$ | None |
+| 2 | $(35,2)\to(37,1)$, $(37,3)\to(40,0)$, $(40,2)\to(39,3)$, $(39,1)\to(25,1)$ | $1^-$ at $2/3$ on the third subedge |
+| 3 | $(0,1)\to(20,2)$, $(20,0)\to(35,3)$ | None |
+
+The interior faces in cyclic order are the hexagon `0.1 25.0 39.1 40.3 37.3 20.1`, the triangle `20.0 37.0 35.2` and the bigon `39.2 40.2`. Puncture $6^+$ lies on the interior edge from `20.1` to `37.0`. At the bigon, crossings 39 and 40 are both positive, with alternating heights along each side. At the triangle, all three listed slots have even parity, giving cyclic heights. The initial interior admits neither the type-II deletion nor the type-III preparation used earlier. Of the exterior triangles sharing a boundary edge, `25.1 44.1 39.0` admits a mixed III involving $\gamma_u$. The other exterior triangle is pure. The effect of using the mixed face has yet to be tested. [Independent support enumeration](../02_standard_sphere_recognition/numerics/codex/row1_move8_check/) · [Check from oriented component visits](../02_standard_sphere_recognition/numerics/codex/row1_move8_marks/check_visits.py)
+
+| Decision and owner | Readiness, method and deliverable |
+| --- | --- |
+| SSR-B03 with the selected lead, then bounded SSR-E03 | Freeze a preparation test for move 9 using the side-adjacent exterior mixed triangle as a first candidate. Specify permitted faces, moves and finite bounds before execution. Require the saved move-8 pure chart throughout preparation and `row1_movie/stage_1.json:search.moves[8].diagram` after the literal pure III. Carry the four ordered components, coefficients, 21 names, signed intersections and foot order. Independently replay the first accepted geometry or return the first unsupported step to B03. |
+| Lower strip and candidate pair $(U_2,\gamma_u)$ | The foot-to-foot arcs on unsurgered $I_0$ carry $(2^-,3^+)$ and $(4^+,1^-)$. Locate both sides of the framed band, its attaching intervals and $\gamma_\ell$ against the disk before assigning daughter-circle counts. Retain the central match at inverse move 13. A proposed cancellation must give a full independent before/after replay with both other dots, both other attachments and the closing handle. [Original lower-pair obstruction](../02_standard_sphere_recognition/notes/codex/SSR_E03_LOWER_ONE_PASSAGE_20261130.md) |
+| Separate reserves | Both signed #75 even tuples are zero. Another ordinary test requires a specified operation and controls. A new 17-crossing friend requires its own signed directed path to $b$. Reopen #11 or $16n68278$ with their own new disk data, native Q with its own dual or stabilization data, #862 on its own signed attachment, and the even #1159 trace test only after choosing the seed identification. [Obstruction register](../01_obstruction_search/research-progress/REGISTER.md) · [Directed paths](../examples/17nh_0010647/negative_chain/README.md) · [Case dossiers](../examples/README.md) |
+
+## Pasteable continuation
+
+> Continue investigation 09 from `continuation-notes/CLOSING_MOVE8_MARKED_20261130.md`. On the same signed #75 row-1 disk and gluing, start at the marked 52-crossing move-8 endpoint. Freeze a bounded preparation test for saved move 9, whose sides have lengths (1,4,2). Account for the ineligible interior bigon and triangle, puncture 1 on the boundary and puncture 6 in the interior. Test the eligible exterior mixed triangle in the frozen scope. Keep all twelve ports, seven signed disk intersections, both lower-band feet, framings +3 and 0, both bands, the full 17-move interstage isotopy and signed endpoint map, and all three caps. Distinguish the unsurgered (2,2) split from the lower strip and saddle circle. Independently replay the first new geometric result and any proposed cancellation with all remaining handles. Preserve the selected lead, register ownership, separate reserve conditions and public capture. Do not commit.

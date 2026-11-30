@@ -1182,6 +1182,52 @@ density, apply the scalar weak-entry hypothesis, bootstrap on smaller balls
 and glue the smooth representatives.
 \end{proof}
 
+\begin{lemma}[First weak derivatives by transposition]
+\label{m2:pole-scalar-transposition}
+\lean{SmoothPoincare.MasterTwo.scalar_dirichlet_lift,SmoothPoincare.MasterTwo.exists_scalar_divergence_cutoff_bound,SmoothPoincare.MasterTwo.memW1p_two_of_testPartial_bound,SmoothPoincare.MasterTwo.scalar_memW1p_on_nested_balls}
+\leanok
+Let $0<r<R$. On $B_R(z)$ let the elliptic coefficient agree with a
+positive constant times a smooth symmetric elliptic matrix $a$ defined
+on Euclidean space of dimension at least two. Write $P=\operatorname{div}(a\nabla)$.
+If $u\in L^2(B_R)$ and $\int_{B_R}uP\phi=0$ for all
+$\phi\in C_c^\infty(B_R)$, then $u\in W^{1,2}(B_r)$.
+\end{lemma}
+\begin{proof}
+\leanok
+For $\psi\in C_c^\infty(B_r)$ solve $Pv=\partial_i\psi$ on the
+outer ball with zero Dirichlet data. Coercivity and Poincar\'e bound
+$\|v\|_2+\|\nabla v\|_2$ by $C\|\psi\|_2$. Interior regularity for this
+variational solution gives a smooth representative on an intermediate
+ball. Test with $\chi v$, where $\chi=1$ on $B_r$ and has support inside
+that intermediate ball. The commutator $P(\chi v)-\chi Pv$ contains only
+$v$ and $\nabla v$. Cauchy--Schwarz bounds $|\int u\partial_i\psi|$ by
+$C'\|u\|_{L^2(B_R)}\|\psi\|_{L^2(B_r)}$. Extend the bounded functional
+on the image of the tests in $L^2(B_r)$ and take its Riesz representative.
+\end{proof}
+
+\begin{lemma}[First-order regularity of the physical adjoint scalar]
+\label{m2:pole-scalar-weak-entry}
+\uses{m2:pole-scalar-chart-interior,m2:pole-scalar-transposition}
+\lean{SmoothPoincare.MasterTwo.scalar_midpoint_chart_memLp,SmoothPoincare.MasterTwo.scalar_chart_isSolution_of_memW1p,SmoothPoincare.MasterTwo.scalar_chart_isSolution_on_nested_balls,SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_weak_on_nested_balls,SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular,SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_ae_zero}
+\leanok
+For a mixed weak midpoint adjoint pair $(f,\beta)$ on the puncture,
+let $0<r<R$ and $\overline{B_R(z)}$ lie inside the chart target.
+The pullback of $f$ is a first-order weak solution on $B_r(z)$ for
+every elliptic coefficient there equal to $kJh^{-1}$ with constant $k>0$.
+It has a smooth representative on the puncture. Under the marked normal-end
+hypotheses for the energy estimate, $f=0$ almost everywhere.
+\end{lemma}
+\begin{proof}
+\leanok
+The physical mass gives square integrability on the compact inverse image
+of the outer ball closure. The original global tests give the chart
+divergence identity. Extend the coefficients smoothly off this compact set
+and apply transposition. Integrate the chart flux against each weak partial
+of the same scalar, use symmetry and smooth-test density, then bootstrap
+on smaller balls and glue. Apply the marked energy identity to the smooth
+representative in the original pair.
+\end{proof}
+
 \begin{lemma}[One annular estimate for all homogeneous fields]
 \label{m2:pole-rescaled-estimate}
 \uses{m2:pole-cylinder-coefficients,m2:pole-smooth-pencil}
@@ -1244,10 +1290,10 @@ primitive in the original global wedge test to obtain zero signed energy.
 
 \begin{lemma}[Conditional inverse from chart and compact inputs]
 \label{m2:pole-interior-inverse}
-\uses{m2:pole-primal-chart-interior,m2:pole-scalar-chart-interior,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions}
-\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_interior_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_interior_inputs}
+\uses{m2:pole-primal-chart-interior,m2:pole-scalar-weak-entry,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions}
+\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_primal_and_compact_inputs}
 \leanok
-Assume the primal smooth-germ and scalar weak-entry implications, the fixed
+Assume the primal smooth-germ implication, the fixed
 Euclidean annular estimates, the compact $L^1$ Hodge regularity implication,
 and zero smooth de Rham objects in degrees one on $X$ and two on $M$.
 For $-3<\delta<0$, supply Theorem~6.2 at $-\delta$ for the actual complex

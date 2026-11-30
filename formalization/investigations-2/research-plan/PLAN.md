@@ -1,8 +1,16 @@
 # Plan for the master-2 formal edition
 
-Prepared for Edward B. Baker III with OpenAI Codex assistance on 29 November 2026 (America/New_York). Exact serving configuration unavailable. Use the [source versions and pins](../research-progress/REGISTER.md#source-versions), the [formalization workflow](../../FORMALIZATION_SETUP_WORKFLOW.md) and the [chapter plans](../README.md). This parent owns the common statement review, acceptance of import interfaces, and the public import and blueprint after the first proof lands. The five owners implement their declarations in the existing Lake library under `SmoothPoincare/MasterTwo/`.
+Prepared for Edward B. Baker III with OpenAI Codex assistance on 29 November 2026 and reconciled on 30 November 2026 (America/New_York). Exact serving configuration unavailable. Use the [current manuscript comparison](../research-progress/REGISTER.md#current-manuscript-comparison), [original intake and pins](../research-progress/REGISTER.md#source-versions), the [formalization workflow](../../FORMALIZATION_SETUP_WORKFLOW.md) and the [chapter plans](../README.md). This parent owns the common statement review, acceptance of import interfaces, and verification of the public import and blueprint. The five owners implement their declarations in the existing Lake library under `SmoothPoincare/MasterTwo/`.
 
-## Opening sequence
+## Current review sequence
+
+The activated sequence continues under M2F-B02/E02 with formal 01. Scalar weak regularity is proved for the original adjoint pair. The next interior theorem is the primal smooth chart germ. Start from the represented covariant jet, use chart-supported global tests, and compare the physical transpose including its Jacobian and bundle Gram factors with the first-order elliptic system for the lowered coefficients. [Current handoff](../continuation-notes/SCALAR_TRANSPOSITION_20261130.md)
+
+For acceptance under M2F-E02, use the [marked inverse](../../SmoothPoincare/MasterTwo/WeightedScalarInteriorInverse.lean). Its remaining inputs are smooth primal coefficient germs, compact Hodge regularity, fixed Euclidean inequalities, the de Rham objects in degrees one on the puncture and two on the compact manifold, and the distinct single-weight and closed-segment Lockhart–McOwen implications. Check the public type and axioms, independent hypothesis review and owning blueprint marks. [Scalar verification](../numerics/SCALAR_TRANSPOSITION_VERIFICATION_20261130.md)
+
+Under M2F-B03, the statement comparison assigns the retained-tube least-action result to 02, the complete-remainder shell criterion to 04 and the common-stabilization bound to 05. For each statement comparison, preserve the fixed longitude and its clearance in 02, the entire trace of one specified remainder in 04, and the signed common collar and allowed surface moves in 05. The [overview](../research-overview/OVERVIEW.md#current-formal-coverage) links the adjacent blueprint statements and identifies the three additions awaiting dedicated nodes and frozen proof types.
+
+## Opening sequence (29 November 2026)
 
 | Parent task | Assignment | Completion and escalation |
 | --- | --- | --- |
@@ -16,4 +24,4 @@ Prepared for Edward B. Baker III with OpenAI Codex assistance on 29 November 202
 
 **Proof review.** At each substantial return the proposer gives the intended public theorem and a non-author compares the actual Lean type with that mathematical claim on the same input. Useful challenges include replacing one global coefficient by pointwise choices, losing the pole-end germ in A2, replacing an enclosing sphere by a parametrized inside ball, changing currents between the net and regularity conclusions, and reflecting a signed knot twice. Freeze one such comparison per packet. Missing analysis may justify an explicitly conditional theorem followed by an independent supplier task. Record the accepted scope and the next missing implication in the owner's sole register.
 
-Only the receiving lead updates a shared file. Default recommendations are the selected lead for B decisions and bounded Sol 6.2/ultra checks under a GPT lead, following the [model workflow](../../../GPT_RESEARCH_MODEL_WORKFLOW.md). Task execution starts on author activation. The formal edition calls for local typechecking and axiom review. A proof assistant service, scientific DEC search or external publication would be a separate action.
+Only the receiving lead updates a shared file. Default recommendations are the selected lead for B decisions and bounded Sol 6.2/ultra checks under a GPT lead, following the [model workflow](../../../GPT_RESEARCH_MODEL_WORKFLOW.md). The author activated this series on 29 November 2026. The formal edition calls for local typechecking and axiom review. A proof assistant service, scientific DEC search or external publication would be a separate action.

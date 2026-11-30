@@ -1,8 +1,8 @@
 # Continuation — second master
 
-Continue from the [29 November exterior-period and native-peak closing note](EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md). The earlier setup assignment follows.
+Continue from the [30 November scalar transposition milestone and pasteable prompt](../../../formalization/investigations-2/continuation-notes/SCALAR_TRANSPOSITION_20261130.md). The next formal target is the represented primal chart system. The handoff also records the rounded-joint and move-8 returns. The [preceding handoff](SCALAR_WEAK_ENTRY_AND_MASTER_STATUS_20261130.md) and [exterior-period and native-peak handoff](EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) preserve the earlier work.
 
-**Current continuation (27 November).** The [twisted-circle energy test](TWISTED_CIRCLE_20261127.md) gives the next marked-current measurements. The [preceding handoff](RESUME_20261127.md) contains the uniform marked pole bound and earlier gate decisions. The original activation record follows.
+**Earlier continuation (27 November).** The [twisted-circle energy test](TWISTED_CIRCLE_20261127.md) gives the next marked-current measurements. The [preceding handoff](RESUME_20261127.md) contains the uniform marked pole bound and earlier gate decisions. The original activation record follows.
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. This is a dated snapshot: the [register](../research-progress/REGISTER.md) is the live status, and saving this note activates nothing. The shared conventions for sessions are in the [series README](../../investigations-2/README.md#how-sessions-work-in-this-series).
 

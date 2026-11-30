@@ -293,7 +293,9 @@ private theorem scalar_midpoint_memLp_on_compact (f : X → ℝ) (β : X → Pol
     _ ≤ R * ((e.radius x)⁻¹ * Q x) := mul_le_mul_of_nonneg_right
       (hR ⟨x, hx, rfl⟩) (mul_nonneg (inv_nonneg.mpr (e.positive x).le) (hQ x))
 
-private theorem scalar_midpoint_chart_memLp (f : X → ℝ) (β : X → PoleTwoForm)
+/-- The physical midpoint scalar has square-integrable chart values on any
+measurable subset whose closure is compact and lies in the chart target. -/
+theorem scalar_midpoint_chart_memLp (f : X → ℝ) (β : X → PoleTwoForm)
     (hnull : IsPoleGaugeWeakAdjointNull I d e (-(3/2)) f β) (q : X)
     {Ω : Set E₄} (ho : MeasurableSet Ω) (hc : IsCompact (closure Ω))
     (ht : closure Ω ⊆ chartTargetEuclid (I := I) q) :
@@ -339,12 +341,17 @@ def MarkedScalarChartWeakEntry : Prop :=
         A.a y i j = k * weightedInvGramOnEuclid (I := I) gₑ q i j y) →
       DeGiorgi.IsSolution A u
 
-/-- Distributional entry to the first-derivative weak equation suffices
-for a global smooth representative of the actual midpoint scalar slot.
-The pinned local elliptic bootstrap supplies the smooth chart functions. -/
-theorem midpoint_adjoint_scalar_regular_of_chart_weak_entry
-    (entry : MarkedScalarChartWeakEntry (g := g) e) (f : X → ℝ) (β : X → PoleTwoForm)
-    (hnull : IsPoleGaugeWeakAdjointNull I d e (-(3/2)) f β) :
+/-- First-order weak equations on inner chart balls give a smooth physical
+representative. The solution premise can use the larger ball for local
+estimates before the elliptic bootstrap on the inner ball. -/
+theorem midpoint_adjoint_scalar_regular_of_nested_solutions (f : X → ℝ)
+    (hentry : ∀ (q : X) (z : E₄) (r R : ℝ), 0 < r → r < R →
+      closure (Metric.ball z R) ⊆ chartTargetEuclid (I := I) q →
+      ∀ (A : DeGiorgi.EllipticCoeff (Module.finrank ℝ PoleModel) (Metric.ball z r)) (k : ℝ),
+        0 < k →
+        (∀ y ∈ Metric.ball z r, ∀ i j,
+          A.a y i j = k * weightedInvGramOnEuclid (I := I) gₑ q i j y) →
+        DeGiorgi.IsSolution A (fun y => f ((extChartAt I q).symm ((κ).symm y)))) :
     ∃ F : C^∞⟮I, X; ℝ⟯, f =ᵐ[μ] F := by
   apply exists_smooth_midpoint_scalar_of_local e f
   intro q
@@ -353,21 +360,23 @@ theorem midpoint_adjoint_scalar_regular_of_chart_weak_entry
   let u : E₄ → ℝ := fun y => f (c.symm ((κ).symm y))
   have hz : z ∈ chartTargetEuclid (I := I) q :=
     ⟨c q, c.map_source (mem_extChartAt_source q), rfl⟩
-  obtain ⟨R, hR, hball⟩ := Metric.isOpen_iff.mp (chartTargetEuclid_isOpen (I := I) q) z hz
+  obtain ⟨R₀, hR₀, hball⟩ := Metric.isOpen_iff.mp (chartTargetEuclid_isOpen (I := I) q) z hz
+  let R := R₀ / 2
+  have hR : 0 < R := half_pos hR₀
   let r := R / 2
   have hr : 0 < r := half_pos hR
-  have hlim : closure (Metric.ball z r) ⊆ chartTargetEuclid (I := I) q :=
+  have hrR : r < R := half_lt_self hR
+  have houter : closure (Metric.ball z R) ⊆ chartTargetEuclid (I := I) q :=
     Metric.closure_ball_subset_closedBall.trans
-      ((Metric.closedBall_subset_ball (half_lt_self hR)).trans hball)
+      ((Metric.closedBall_subset_ball (half_lt_self hR₀)).trans hball)
+  have hlim : closure (Metric.ball z r) ⊆ chartTargetEuclid (I := I) q :=
+    (closure_mono (Metric.ball_subset_ball hrR.le)).trans houter
   have hcompact : IsCompact (closure (Metric.ball z r)) :=
     (isCompact_closedBall z r).of_isClosed_subset isClosed_closure
       Metric.closure_ball_subset_closedBall
   obtain ⟨A, k, hk, hA⟩ :=
     exists_normalizedEllipticCoeff_eq_smul_weightedInvGramOnEuclid (I := I) gₑ q hr hlim
-  have hsol : DeGiorgi.IsSolution A.1 u :=
-    entry q u z r hr hlim
-      (scalar_midpoint_chart_memLp d e f β hnull q Metric.isOpen_ball.measurableSet hcompact hlim)
-      (midpoint_weak_adjoint_scalar_chart_test d e f β hnull q) A.1 k hk hA
+  have hsol : DeGiorgi.IsSolution A.1 u := hentry q z r R hr hrR houter A.1 k hk hA
   obtain ⟨_, _, _, _, _, B, hB, _⟩ := exists_chart_metric_bilinearForm (I := I) gₑ q hcompact hlim
   have hsmall : closure (Metric.ball z (r/2)) ⊆ Metric.ball z r :=
     Metric.closure_ball_subset_closedBall.trans (Metric.closedBall_subset_ball (half_lt_self hr))
@@ -380,5 +389,21 @@ theorem midpoint_adjoint_scalar_regular_of_chart_weak_entry
         (fun y hy i j => (hA y hy i j).trans (by rw [hB y (subset_closure hy) i j])))
   exact scalar_local_rep_of_chart e q f Metric.isOpen_ball
     (Metric.mem_ball_self (half_pos hr)) G hG hGa
+
+/-- Distributional entry to the first-derivative weak equation suffices
+for a global smooth representative of the actual midpoint scalar slot. -/
+theorem midpoint_adjoint_scalar_regular_of_chart_weak_entry
+    (entry : MarkedScalarChartWeakEntry (g := g) e) (f : X → ℝ) (β : X → PoleTwoForm)
+    (hnull : IsPoleGaugeWeakAdjointNull I d e (-(3/2)) f β) :
+    ∃ F : C^∞⟮I, X; ℝ⟯, f =ᵐ[μ] F := by
+  apply midpoint_adjoint_scalar_regular_of_nested_solutions e f
+  intro q z r R hr hrR houter A k hk hA
+  have hlim := (closure_mono (Metric.ball_subset_ball hrR.le)).trans houter
+  have hcompact : IsCompact (closure (Metric.ball z r)) :=
+    (isCompact_closedBall z r).of_isClosed_subset isClosed_closure
+      Metric.closure_ball_subset_closedBall
+  exact entry q _ z r hr hlim
+    (scalar_midpoint_chart_memLp d e f β hnull q Metric.isOpen_ball.measurableSet hcompact hlim)
+    (midpoint_weak_adjoint_scalar_chart_test d e f β hnull q) A k hk hA
 
 end SmoothPoincare.MasterTwo

@@ -1,5 +1,9 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 through move 8.** Both disk punctures on the mixed bigon survive its deletion and the saved pure triangle. The independently checked 52-crossing endpoint retains the $(2,2)$ split on the unsurgered arcs. [Owner return and next support](research-progress/handoffs/RETURN_SSR_E03_MOVE8_20261130.md)
+
+**30 November 2026 · Signed #75 through move 7.** Three mixed type-III moves exposed the saved pure III. The marked 54-crossing endpoint preserves the two foot intervals and every signed disk puncture. [Independent replays and handle accounting](research-progress/handoffs/RETURN_SSR_E03_MOVE7_20261130.md)
+
 **30 November 2026 · Signed #75 through move 6.** The six-move word for the fifth triangle and the adjacent curl carry both framed upper curves to 54 crossings. A single cap disk attains two trefoil and one upper-saddle passage at the upper level. [Return for the register owners](research-progress/handoffs/RETURN_SSR_E03_MOVE5_20261130.md)
 
 **30 November 2026 · Fourth interstage move and a sharp lower-saddle bound.** The upper marked endpoint has 53 crossings. Nine versus three Fox tricolorings exclude a one-passage disk clear of the opposite dot at either lower cap. At $U_1$ the minimum is three with both other dots clear. [Return and replays](research-progress/handoffs/RETURN_SSR_E03_MOVE4_20261130.md)

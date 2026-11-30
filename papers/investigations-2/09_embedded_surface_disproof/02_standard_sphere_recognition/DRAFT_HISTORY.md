@@ -1,5 +1,9 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Eighth interstage move.** A mixed type-II deletion and the prescribed pure III carry the two bigon punctures to distinct midpoint edges at 52 crossings. The ninth support has a same-sign bigon and a triangle with cyclic heights. [Independent checks](../research-progress/handoffs/RETURN_SSR_E03_MOVE8_20261130.md)
+
+- **30 November 2026 · Seventh interstage move.** Four interior type-III moves give the marked 54-crossing seventh level. The two edges of the next bigon carry disk punctures 3 and 6. [Replayed word, disk and feet](../research-progress/handoffs/RETURN_SSR_E03_MOVE7_20261130.md)
+
 - **30 November 2026 · Fifth triangle and the disk at the upper saddle.** The signed fifth move ends at 55 crossings. Removing the next saved curl gives 54. A disk for the surviving cap component meets the trefoil twice and the upper saddle once, attaining both lower bounds in the four-component upper chart. It meets the other intermediate branch four times. [Checks and scope](../research-progress/handoffs/RETURN_SSR_E03_MOVE5_20261130.md)
 
 - **30 November 2026 · Fourth interstage move and a sharp lower-saddle bound.** The upper marked endpoint has 53 crossings. Nine versus three Fox tricolorings exclude a one-passage disk clear of the opposite dot at either lower cap. At $U_1$ the minimum is three with both other dots clear. [Return and replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE4_20261130.md)

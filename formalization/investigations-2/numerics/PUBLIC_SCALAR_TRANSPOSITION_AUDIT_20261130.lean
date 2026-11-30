@@ -1,0 +1,61 @@
+import SmoothPoincare
+
+-- Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+-- Actual serving model and effort are unavailable.
+-- Public module tables against 01ac1ed919b0488496fafc68fc53fa846051aaf8, including generated declarations.
+-- WeightedLocalScalarRegularity contributes two new declarations and the prior specialization.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.ScalarDirichletLift
+#check @SmoothPoincare.MasterTwo.scalar_dirichlet_lift
+#print axioms SmoothPoincare.MasterTwo.scalar_dirichlet_lift
+
+-- SmoothPoincare.MasterTwo.ScalarDivergenceCutoff
+#check @SmoothPoincare.MasterTwo.exists_scalar_divergence_cutoff_bound
+#print axioms SmoothPoincare.MasterTwo.exists_scalar_divergence_cutoff_bound
+#check @SmoothPoincare.MasterTwo.scalarDivergence
+#print axioms SmoothPoincare.MasterTwo.scalarDivergence
+#check @SmoothPoincare.MasterTwo.scalarDivergence_continuous
+#print axioms SmoothPoincare.MasterTwo.scalarDivergence_continuous
+#check @SmoothPoincare.MasterTwo.scalarDivergence_eq_zero_of_notMem_tsupport
+#print axioms SmoothPoincare.MasterTwo.scalarDivergence_eq_zero_of_notMem_tsupport
+
+-- SmoothPoincare.MasterTwo.ScalarInteriorTransposition
+#check @SmoothPoincare.MasterTwo.scalar_memW1p_on_nested_balls
+#print axioms SmoothPoincare.MasterTwo.scalar_memW1p_on_nested_balls
+
+-- SmoothPoincare.MasterTwo.ScalarTestDuality
+#check @SmoothPoincare.MasterTwo.memW1p_two_of_testPartial_bound
+#print axioms SmoothPoincare.MasterTwo.memW1p_two_of_testPartial_bound
+
+-- SmoothPoincare.MasterTwo.WeightedLocalScalarRegularity
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_chart_weak_entry
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_chart_weak_entry
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_nested_solutions
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular_of_nested_solutions
+#check @SmoothPoincare.MasterTwo.scalar_midpoint_chart_memLp
+#print axioms SmoothPoincare.MasterTwo.scalar_midpoint_chart_memLp
+
+-- SmoothPoincare.MasterTwo.WeightedScalarInteriorInverse
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_primal_and_compact_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_primal_and_compact_inputs
+#check @SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs
+#print axioms SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_ae_zero
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_ae_zero
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_regular
+
+-- SmoothPoincare.MasterTwo.WeightedScalarNestedEntry
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_weak_on_nested_balls
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_weak_on_nested_balls
+#check @SmoothPoincare.MasterTwo.scalar_chart_isSolution_on_nested_balls
+#print axioms SmoothPoincare.MasterTwo.scalar_chart_isSolution_on_nested_balls
+
+-- SmoothPoincare.MasterTwo.WeightedScalarWeakEquation
+#check @SmoothPoincare.MasterTwo.MarkedScalarChartTests
+#print axioms SmoothPoincare.MasterTwo.MarkedScalarChartTests
+#check @SmoothPoincare.MasterTwo.scalar_chart_isSolution_of_memW1p
+#print axioms SmoothPoincare.MasterTwo.scalar_chart_isSolution_of_memW1p
+#check @SmoothPoincare.MasterTwo.scalar_chart_test_integral_eq_zero_on
+#print axioms SmoothPoincare.MasterTwo.scalar_chart_test_integral_eq_zero_on

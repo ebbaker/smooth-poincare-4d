@@ -1,8 +1,21 @@
 # Research plan — second master
 
-27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. The [overview](../research-overview/OVERVIEW.md) states the frame, the conventions and the gates. The [register](../research-progress/REGISTER.md) alone owns live status. This first-horizon table records the setup routing. The [27 November handoff](../continuation-notes/RESUME_20261127.md) incorporates the activated master work. The scientific tasks belong to the seven investigation families of the [second series](../../investigations-2/README.md); this plan holds only the reading of the manuscript, its integration, the gates and the request to the formal side.
+27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. The [overview](../research-overview/OVERVIEW.md) states the frame, the conventions and the gates. The [register](../research-progress/REGISTER.md) alone owns live status. This first-horizon table records the setup routing. The [27 November handoff](../continuation-notes/RESUME_20261127.md) incorporates the activated master work. The [second series](../../investigations-2/README.md) now has scientific investigations 01–09 and their children. The master owns manuscript integration, gate decisions and scientific requests to the five-owner formal edition.
 
-The separate [decision plan](claude/PLAN.md) uses the current gate evidence to compare universal constructions and signed counterexamples. It has its own [progress register](../research-progress/claude/REGISTER.md) and authority to pursue alternative approaches upon activation.
+The separate [decision plan](claude/PLAN.md) uses the current gate evidence to compare universal constructions and signed counterexamples. It has its own [progress register](../research-progress/claude/REGISTER.md) and was activated on 29 November.
+
+## Current sequence against the 30 November draft
+
+Reviewed for Edward B. Baker III with OpenAI Codex assistance at `01ac1ed`, 30 November 2026, America/New_York. Actual serving model and effort unavailable. [Manuscript, revision `2369602`](../manuscript/self_dual_pole_forms_and_smooth_poincare.tex) · [Current dispositions](../research-progress/REGISTER.md)
+
+| Existing task and owner | Next decision and acceptance test |
+| --- | --- |
+| SP4-M2-B03/B07 · 08 and DEC, Gate 2 | The finite two-visit comparison has produced a negative orbit on a second specified ball. A new candidate must change the obstructed return and establish positive action for every invariant probability on its whole boundary. On the separate selected-current route, accept a collar only for the same positive-meridian remainder, using a complete regular shell with a strict margin after all errors, or the carrier-subtracted exterior test with both errors. A disk and cap-preserving removal each require further evidence. The Gate 2 timing decision remains with the author. [08 finite-return test](../../investigations-2/08_last_circle_proof/notes/SECTION_DISK_AND_FINITE_RETURN_20261130.md) · [DEC measurement requirements](../reviews/DEC_ACTUAL_MEASUREMENT_INPUT_20261129.md) |
+| SP4-M2-B08 · 01 and 08/01, marked pole estimate | Select a mixed trial for the same \(u_1\) with positive-chiral curvature reaching the restored cradle as well as the source and a transmitting cut. Then check the full residual, the actual signed native cap, the shell and seam errors and the entire 223-piece core and end on that coefficient before invoking A2. The two-parameter exclusion and the zero-cradle floor have separate hypotheses. [Restored-cradle assessment](../../investigations-2/08_last_circle_proof/01_named_spheres_and_variants/continuation-notes/RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md) |
+| SP4-M2-B04/B09 · 05–07, 08/01 and 09, Gate 3 | Require an independently replayable signed route from the native presentation to the AK target for unmarked recognition, and a separate transport of belts, puncture and pole for a marked conclusion. For the independent surface route, the clean-subarc placement achieves the original annulus and even seam. To use the specified surgery, the ordinary surface still needs final auxiliary-belt clearance with the signed collar and ordered framed tubes matched. A resulting native genus-one surface would give the strict comparison with the known ordinary slice genus two of the same signed double sum. The ordinary cover calculation and the candidate disk movies have different inputs. [Native search](../../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_NATIVE_PEAKS_20261129.md) · [Original-placement tests](../continuation-notes/claude/ACTUAL_INPUT_AND_AUXILIARY_CONTACT_20261129.md) |
+| SP4-M2-B05 · scientific intake from M2F | The physical scalar weak-entry theorem is checked. M2F now owns the primal chart-system implication, its pinned build and blueprint. [Verification](../../../formalization/investigations-2/numerics/SCALAR_TRANSPOSITION_VERIFICATION_20261130.md) · [Formal handoff](../../../formalization/investigations-2/continuation-notes/SCALAR_TRANSPOSITION_20261130.md) |
+
+Gate 1 retains its completed marked experiment. Reopen the all-class bridge only on evidence with the asserted energy, class, pole and direction quantifiers. [Gate decision](../brainstorm/notes/GATE_DECISIONS_20261127.md)
 
 ## Gate 3 reassessment · 29 November 2026
 
@@ -13,6 +26,8 @@ The separate [decision plan](claude/PLAN.md) uses the current gate evidence to c
 **Routing.** B tasks are conceptual and go to the lead; E tasks have fixed inputs, method and completion test and go to bounded helpers, as in the [model workflow](../../../GPT_RESEARCH_MODEL_WORKFLOW.md). In a Claude session Fable leads and takes B tasks and Opus takes E packets, in the roles that workflow gives Astra and Sol; a GPT lead uses Astra/ultra and Sol 6.2/ultra. The lead selected by the author takes precedence, and the model and effort actually used are recorded in every return.
 
 **Evidence and certification.** The [working rules of the series](../../investigations-2/README.md#working-rules) apply. Every statement in a return is labelled *import* (a published theorem, read in the primary source, with its exact hypotheses), *project theorem* (proved here), *certificate* (a finite computation whose data can be checked independently) or *heuristic*. A project theorem counts as *working* when its proof is written, as *replayed* when a reader who did not produce it has checked it, and as *established* only when Lean proves it from Mathlib, the pinned library and the ledger of imports. An E task that meets a change of mechanism, target or evidence standard stops and returns to the B task named in its row, or to the lead. A B note records the alternatives considered and the reason for the choice. A failed estimate is recorded for the class actually examined and is followed by the next step named in its row.
+
+## Initial routing, 27 November 2026 (historical)
 
 | Task and routing | Input and reason for routing | Deliverable, stopping test and next decision |
 | --- | --- | --- |
@@ -27,7 +42,7 @@ The separate [decision plan](claude/PLAN.md) uses the current gate evidence to c
 
 **Stop.** Only at an end state named in the [continuation note](../continuation-notes/CONTINUATION.md), or at an author decision. A return that changes a statement used by a child is recorded in the overview before the child continues.
 
-**Launch.** Use a prompt in the [continuation note](../continuation-notes/CONTINUATION.md).
+**Original launch record.** The activation prompts are preserved in the [continuation note](../continuation-notes/CONTINUATION.md).
 
 
 ## Beyond the setup horizon, 27 November 2026

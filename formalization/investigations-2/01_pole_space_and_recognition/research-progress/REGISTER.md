@@ -6,16 +6,16 @@
 | --- | --- | --- |
 | M2F-01-B01 | Conformal and marked chart conventions integrated | The specified top form fixes the global orientation. Its signed value on the independent positive frame tests agreement with O. The matched chart transition and the original fibre scale are explicit. |
 | M2F-01-E01 | Full marked growth-space definition and conformal invariance checked | The actual submodule consists of all closed self-dual smooth two-forms of intrinsic quartic growth on the original puncture. The two metric representatives give equal submodules. |
-| M2F-01-B02 | Actual chart-distribution equations, fixed-annulus perturbation, compact Hodge tests and the two topology comparisons identified | Formal elliptic and cohomology imports and the separate Lockhart–McOwen applications remain. [B02 derivation](../notes/B02_CHART_INTERIOR_AND_ANNULI_20261130.md) |
+| M2F-01-B02 | First-order adjoint scalar regularity by transposition on nested chart balls | The physical mixed mass supplies the outer norm. Primal system regularity, compact Hodge regularity, annular estimates, cohomology and the distinct Lockhart–McOwen inputs remain. [Derivation](../notes/B02_SCALAR_TRANSPOSITION_20261130.md) |
 | M2F-01-E02 | Planned | E01 and the two compact solvability inputs from B02 |
-| M2F-01-E03 | Checked chart-germ synthesis, scalar bootstrap from weak entry, uniform physical annular reduction and oscillation, compact integrability and tested equations, and de Rham primitives | Conditional midpoint vanishing and original inverse assembled. [Independent review](../../reviews/CHART_INTERIOR_REVIEW_20261130.md) · [Public audit](../../numerics/PUBLIC_CHART_INTERIOR_AUDIT_20261130.txt) |
+| M2F-01-E03 | Physical scalar weak entry, smoothness and marked a.e. vanishing proved. The conditional real inverse now uses these theorems. | The unconditional weighted inverse remains open. [Public verification](../../numerics/SCALAR_TRANSPOSITION_VERIFICATION_20261130.md) · [Independent review](../../reviews/SCALAR_TRANSPOSITION_REVIEW_20261130.md) |
 | M2F-01-E04 | Uniqueness and conformal weight of supplied principal parts checked | E03, construction and exhaustion, sharp remainder and primitive estimates remain open in Lean. |
 | M2F-01-E05 | Planned | E02 and E04 with the distributional test and source normalization |
 | M2F-01-B03 | Activated, ready for bounded source-to-type contract | The audited compact product-pair theorem and its relative clause |
 | M2F-01-E06 | Local inversion and smooth extension subpackets accepted; full task open | E04, B03, cutoff, cap, periods and global punctured map with exact tail agreement |
 | M2F-01-E07 | Planned | E06 and the round stereographic witness |
 
-The [continuation](../continuation-notes/CONTINUATION.md) starts with B01. Record each future return here with its task ID, input version, exact statement, explicit hypotheses, build result and axiom audit. Link to proof details as they arise. The first-series chiral algebra can supply individual dependencies after their types have been compared.
+The [current continuation](../../continuation-notes/SCALAR_TRANSPOSITION_20261130.md) starts with the represented primal chart system. The earlier milestones below retain their original inputs and conclusions.
 
 ## First reviewed local milestone
 
