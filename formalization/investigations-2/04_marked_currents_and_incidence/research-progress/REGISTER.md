@@ -2,6 +2,8 @@
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact lead serving variant and effort unavailable. Research activated; the abstract finite-net lemma is checked. Setup source and manuscript blob are recorded in the [overview](../research-overview/OVERVIEW.md); execution used `11a908a`. The [plan](../research-plan/PLAN.md) fixes the manuscript–blueprint–Lean mapping and acceptance checks.
 
+**30 November 2026 manuscript intake.** E10–E12 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.
+
 | Task | Status | First prerequisite or deliverable |
 | --- | --- | --- |
 | M2F-04-B01 | Activated, geometric interface open | Marked current, degree, measure and orientation interface shared on one cap. |
@@ -15,6 +17,9 @@
 | M2F-04-E07 | Planned | E06 and simultaneous exclusion of both regular axial germs for the newly chosen structure. |
 | M2F-04-E08 | Planned | E07 and control of shell visits, full graphical convergence and the knot-type calculation. |
 | M2F-04-E09 | Planned | E07, whole-exterior graph convergence on fixed bands, relative compatible extension, automatic regularity and finite-order approximation on the same marked input. [Owner handoff](../../../../papers/master-2/research-progress/handoffs/TO_LINE_FORMAL_DEC_BOUNDARY_DIRECTION_20261129.md) |
+| M2F-04-E10 | Proposed on 801ea19 | Cylindrical Stokes confinement for a chamber current constructed for that metric. |
+| M2F-04-E11 | Proposed on 801ea19 | Complete signed section and collar equivalence for the specified remainder; E03, E07 and the actual current model. |
+| M2F-04-E12 | Proposed on 801ea19 | Certified trace or paired exterior error estimates. An actual strict measurement of this remainder remains open. |
 
 **Reviewed milestone.** Bounded Sol/ultra E01 proves the finite-net upper
 bound for the limiting density and constructs a common admissible scale and

@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Two lifts of signed #75 move 9.** From 56 crossings, two same-corner events at 35 or three events at 25, 0 and 35 clear the marked triangle. Both 58-crossing endpoints replay with all 21 named points. Their full diagrams and the edge carrying puncture 1 differ. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE9_CORNER_TEST_20261130.md)
+
 **30 November 2026 · Signed #75 preparation for move 9.** The first exterior triangle has only its inverse as a birth-free continuation. A replayed seven-step prefix reaches 56 crossings and clears two of the three sides. The remaining side requires further transfers of an underpass and an overpass across its pure endpoints. [Return and scope](research-progress/handoffs/RETURN_SSR_E03_MOVE9_20261130.md)
 
 **30 November 2026 · Signed #75 through move 8.** Both disk punctures on the mixed bigon survive its deletion and the saved pure triangle. The independently checked 52-crossing endpoint retains the $(2,2)$ split on the unsurgered arcs. [Owner return and next support](research-progress/handoffs/RETURN_SSR_E03_MOVE8_20261130.md)

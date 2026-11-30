@@ -1,6 +1,6 @@
 # Plan for the master-2 formal edition
 
-Prepared for Edward B. Baker III with OpenAI Codex assistance on 29 November 2026 and reconciled on 30 November 2026 (America/New_York). Exact serving configuration unavailable. Use the [current manuscript comparison](../research-progress/REGISTER.md#current-manuscript-comparison), [original intake and pins](../research-progress/REGISTER.md#source-versions), the [formalization workflow](../../FORMALIZATION_SETUP_WORKFLOW.md) and the [chapter plans](../README.md). This parent owns the common statement review, acceptance of import interfaces, and verification of the public import and blueprint. The five owners implement their declarations in the existing Lake library under `SmoothPoincare/MasterTwo/`.
+Prepared for Edward B. Baker III with OpenAI Codex assistance on 29 November 2026 and reconciled on 30 November 2026 (America/New_York). Exact serving configuration unavailable. Use the [current manuscript comparison](../research-progress/REGISTER.md#current-manuscript-comparison), [original intake and pins](../research-progress/REGISTER.md#source-versions), the [formalization workflow](../../FORMALIZATION_SETUP_WORKFLOW.md) and the [chapter plans](../README.md). This parent owns the common statement review, acceptance of import interfaces, and verification of the public import and blueprint. The six owners plan their declarations in the existing Lake library under `SmoothPoincare/MasterTwo/`.
 
 ## Current review sequence
 
@@ -8,7 +8,14 @@ Under M2F-B02/E02 formal 01 has discharged the local scalar and primal implicati
 
 The [public marked inverse](../../SmoothPoincare/MasterTwo/WeightedPrimalInteriorRegularity.lean) retains compact Hodge regularity, the fixed Euclidean annular inequalities, the smooth de Rham objects in degrees one on the puncture and two on the compact manifold, and the distinct one-weight and closed-segment Lockhart–McOwen implications. [Verification](../numerics/PRIMAL_CHART_SYSTEM_VERIFICATION_20261130.md)
 
-Under M2F-B03, the statement comparison assigns the retained-tube least-action result to 02, the complete-remainder shell criterion to 04 and the common-stabilization bound to 05. For each statement comparison, preserve the fixed longitude and its clearance in 02, the entire trace of one specified remainder in 04, and the signed common collar and allowed surface moves in 05. The [overview](../research-overview/OVERVIEW.md#current-formal-coverage) links the adjacent blueprint statements and identifies the three additions awaiting dedicated nodes and frozen proof types.
+M2F-B03 reconciles the manuscript at `801ea19` with six formal owners. Formal 06 owns the characteristic clock, invariant probabilities, action and primitive conventions used by all five new boundary propositions. The first setup task, M2F-06-B01, fixes the compact-flow and physical-sphere interface for `eq:boundary-minimum`. Its acceptance check is an explicit map from an outward sphere with $\iota_Qv=\omega|_H$ to the flow and its invariant probabilities, with the finite-time integral and primitive change written in that same clock. Its register separates planned proofs from this intake. [06 plan](../06_boundary_action_and_deformation/research-plan/PLAN.md) · [Next-session choices](../continuation-notes/CURRENT_MANUSCRIPT_INTAKE_20261130.md)
+
+| Integration | Dependency and verification |
+| --- | --- |
+| 06 → 02 | Use strict positivity on the whole boundary of the given ball. Verify outward orientation, the transported compact side and agreement on the original exterior before applying relative filling. [02 plan](../02_zero_circles_and_enclosing_spheres/research-plan/PLAN.md) |
+| 02 → 06 | Supply the prepared ball and the cooriented retained rim. Check the longitude-dependent clearance on the specified input and the distinct roles of open and closed action. [06 plan](../06_boundary_action_and_deformation/research-plan/PLAN.md) |
+| 04 → 02 | Identify the particular cap-free remainder, full oriented shell and both exterior pairings. A successful strict test gives its collar. A spanning disk, extending framing and room for the controlled change are later geometric inputs. [04 plan](../04_marked_currents_and_incidence/research-plan/PLAN.md) |
+| 05 | Preserve the reflected signed collar, allowed moves, common stabilization genus and original framed surgery placement. Compare each such consequence with the ordinary-ball computation. [05 plan](../05_signed_surfaces_and_fillings/research-plan/PLAN.md) |
 
 ## Opening sequence (29 November 2026)
 

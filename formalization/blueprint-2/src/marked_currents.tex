@@ -205,9 +205,9 @@ smooth slice genus. The constant cone has an unknotted link. The
 argument leaves other tangent multiplicities and relative removal open.
 \end{proof}
 
-\begin{corollary}[Changing one boundary direction]\label{m2:cur-direction-repair}
-\uses{m2:cur-boundary-pencil,m2:cur-axial}
-On the axial-selected input with its standard radial projective cap,
+\begin{corollary}[Changing one boundary direction]
+On the axial-selected input\label{m2:cur-direction-repair}\uses{m2:cur-boundary-pencil,m2:cur-axial}
+with its standard radial projective cap,
 fix $x\in L$, a direction $v\in\partial U_x(J)$, one actual pointed
 remainder $R$ for this direction, and a compact $K\subset U_x(J)$.
 For each finite derivative order $k$ and tolerance $\epsilon>0$ there
@@ -237,4 +237,69 @@ finite-order estimate. Automatic regularity and normal degree one make
 $v$ interior in the new pencil. Taking increasing orders and decreasing
 tolerances gives the stated limit. The preserved holomorphic remainder's
 chamber realization for the changed structure is a separate question.
+\end{proof}
+
+\begin{proposition}[Confinement on a cylindrical Liouville collar]\label{m2:cur-confinement}
+\uses{m2:cur-period}
+Suppose an enclosing sphere has a two-sided Liouville collar with
+$\bar\omega=d(e^s\lambda)$ in the cap-free core, disjoint from the
+retained zero tube, with $s$ increasing outward. Choose the compatible
+structure cylindrical there and keep the cap and tube fixed. The
+determinant-$3h_L$ chamber current for this choice stays on the inside
+of the collar, with accumulation at its inner edge allowed.
+\end{proposition}
+\begin{proof}
+At a regular level its outward truncation has compact pieces. On a
+boundary curve $\lambda(J\nu)=ds(\nu)<0$ and the two primitives on
+the level sphere differ by an exact form. Stokes gives negative area
+for a piece with boundary and zero for a closed piece.
+\end{proof}
+
+\begin{theorem}[The complete section of the pointed remainder]\label{m2:cur-complete-section}
+\uses{m2:cur-axial,m2:cur-collar}
+Fix a pointed limit $T=B_v+R$ for the axial-selected structure. On the
+downstairs shell $N=r$ take the \emph{whole} oriented trace $\Gamma_r$ of
+$R$, with multiplicities and the outer boundary orientation of $0<N<r$.
+At every regular $r$ inside the exact tube its excess is
+\[
+ \Delta(r)=\int_{R\cap\{0<N<r\}}\bar\omega-\ell r^2/2
+ =\Gamma_r(\gamma),\qquad \gamma=\tfrac32 z^2\,dt-z(x\,dy-y\,dx).
+\]
+It is nonnegative. This same $R$ has a one-sheet embedded collar along
+$Z$ precisely when some such $r$ and $s>0$ satisfy
+$2s<\min(r,\ell/2)$ and $\Delta(r)<b_\chi s^3/50$.
+\end{theorem}
+\begin{proof}
+The projection to $(t,N)$ has degree $+1$ for $dt\wedge dN$ and
+$\Gamma_r(dt)=-\ell$. Subtract the projected base energy $N\,dt\,dN$
+to get a nonnegative measure $\nu$. Stokes with the deck-invariant
+primitive computes its mass. Each centered cutoff sees excess at most
+$\Delta(r)$, and a smooth one-sheet collar gives $\Delta(r)=O_R(r^4)$.
+\end{proof}
+
+\begin{corollary}[Errors in the two physical measurements]\label{m2:cur-measurement}
+\uses{m2:cur-complete-section}
+If $\Gamma_r-\Lambda=\partial H+C$ on the same shell with area
+$\le A$, residual length $\le L_C$ and
+$|q-\Lambda(\gamma)|\le e$, then $\Delta(r)\le q+e+2rA+
+\tfrac32r^2L_C$. Alternatively, let $w_r$ be a smooth taper in
+$[0,1]$, one through $r/2$ and zero from $r$ onward. Write
+$\psi_r=(1-w_r)\bar\omega$ and $I_r=\ell\int_0^r w_r N\,dN$.
+The same $R$ has a full collar precisely when, at some $r$ inside
+the exact tube with $s=r/4$ and $2s<\ell/2$,
+\[
+ P-T(\psi_r)+B_v(\psi_r)-I_r < b_\chi s^3/50 .
+\]
+A lower bound $q_T-e_T$ for the first limiting pairing and upper
+bound $q_B+e_B$ for the second give the upper bound
+$P-q_T+q_B+e_T+e_B-I_r$.
+\end{corollary}
+\begin{proof}
+On the shell the comass bounds for $d\gamma$ and $\gamma$ are $2r$
+and $3r^2/2$. For the taper the displayed expression on the left is
+$\int w_r\,d\nu$, which bounds all centered excesses and is $O_R(r^4)$
+on a smooth collar. At a contact of $B_v$ with $Z$, its meridian degree
+zero and positive tangent energy put its excess above the strict threshold.
+The unsubtracted pointed-current mass therefore fails the test at every
+admissible tapered scale.
 \end{proof}

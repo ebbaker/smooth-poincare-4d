@@ -1,0 +1,9 @@
+# 06 · Least boundary action and deformation
+
+For Edward B. Baker III, 30 November 2026, America/New_York, with OpenAI Codex assistance. The selected lead is GPT-6.2 Astra/ultra. Actual serving model and effort are unavailable. This setup uses the master manuscript committed at 801ea1905e830f163d8f1ec7f037bcdceaa47e1f. [Master manuscript](../../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) · [Formalization workflow](../../FORMALIZATION_SETUP_WORKFLOW.md)
+
+This investigation owns the least invariant action on one oriented boundary, lower bounds that hold on the entire boundary, and the change in action when that boundary moves in a fixed marked puncture. It also owns the round-comass distance to positive contact differentials, its realization in a measured collar and its one-sided cost at isolated periodic minima. The prepared tube in the appendix supplies tests for the signs, periods and return hypotheses.
+
+Scientific investigation 08 owns the constructions and their manuscript-level evidence. Formal 02 supplies the prepared enclosing ball and consumes positive least action for the pole-side exterior and for the zero-free filling on a parametrized inside. Formal 01 owns the marked end and relative pole recognition. The existence of a suitable ball on each smooth type is open. [08 scientific register](../../../papers/investigations-2/08_last_circle_proof/research-progress/REGISTER.md) · [02 formal register](../02_zero_circles_and_enclosing_spheres/research-progress/REGISTER.md)
+
+[Targets and sources](research-overview/OVERVIEW.md) · [Proof plan](research-plan/PLAN.md) · [Sole progress register](research-progress/REGISTER.md) · [Chapter of the second blueprint](../../blueprint-2/src/boundary_action.tex) · [Next-session handoff](continuation-notes/CONTINUATION.md)

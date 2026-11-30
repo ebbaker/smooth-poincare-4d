@@ -1,5 +1,7 @@
 # Formal edition history
 
+**30 November 2026 · Current manuscript intake at 801ea19.** Opened formal 06 for boundary action and deformation. Updated the relative filling, complete-shell and marked stabilization targets with their existing owners. The primal chart theorem remains the latest checked pole-space milestone. [Statement map](research-overview/OVERVIEW.md#current-formal-coverage) · [Continuation](continuation-notes/CURRENT_MANUSCRIPT_INTAKE_20261130.md)
+
 **30 November 2026 · Smooth germ of the represented primal value.** The physical chart transpose and symmetric symbol contraction give interior regularity at every real weight. The marked inverse now takes the compact Hodge, annular, de Rham and separate weighted-theorem inputs. [Derivation](01_pole_space_and_recognition/notes/B02_PRIMAL_CHART_SYSTEM_20261130.md) · [Verification](numerics/PRIMAL_CHART_SYSTEM_VERIFICATION_20261130.md) · [Review](reviews/PRIMAL_CHART_SYSTEM_REVIEW_20261130.md)
 
 **30 November 2026 · Adjoint scalar regularity.** For Edward B. Baker III with OpenAI Codex assistance. The mixed midpoint pair supplies weak first derivatives and a smooth representative of its own scalar on the puncture. The normal-end energy result gives a.e. scalar vanishing. The public conditional inverse uses these conclusions. Selected lead GPT-6.2 Astra/ultra, actual serving settings unavailable. [Verification](numerics/SCALAR_TRANSPOSITION_VERIFICATION_20261130.md) · [Independent review](reviews/SCALAR_TRANSPOSITION_REVIEW_20261130.md)

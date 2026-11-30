@@ -62,6 +62,7 @@ supplies the converse.
 \end{proof}
 
 \begin{lemma}[Action and a finite-time test]\label{m2:zero-average}
+\uses{m2:boundary-minimum}
 Orient a compact smooth enclosing three-sphere $H$ as the boundary of
 its compact inside. Suppose $\omega=d\alpha$ is symplectic near $H$.
 Fix a positive volume form $v$, put $\iota_Q v=\omega|_H$, and write
@@ -127,6 +128,43 @@ the specified inside and the exterior from the theorem are both
 smooth balls. Cerf's extension across a ball gives the standard gluing.
 \end{proof}
 
+\begin{corollary}[Relative filling of a positive enclosing sphere]\label{m2:zero-relative-filling}
+\uses{m2:zero-exterior,m2:pole-splitting}
+Under the hypotheses of the pole-side exterior theorem, the entire
+exterior $E=X\setminus\operatorname{int}V$ with its straightened marked
+end is symplectomorphic to the exterior of an embedded filling ball
+in $\mathbb R^4$, in the marked coordinates sufficiently far out.
+If $V$ is independently parametrized as a smooth ball, there is a closed
+positive form on the original $X$ equal to the original form on all of
+$E$, with a compatible conformal class equal to the original one near the pole.
+\end{corollary}
+\begin{proof}
+Glue the filling to the whole straightened exterior. Mayer--Vietoris and
+the marked product cap give the hypotheses of relative splitting.
+For replacement, extend the Liouville collar identification across the
+parametrized inside and join the pulled-back filling directly to the
+original exterior. This yields a zero-free endpoint. Control of a path
+from the original interior is an additional geometric problem.
+\end{proof}
+
+\begin{lemma}[A prepared enclosing ball with a retained rim]\label{m2:zero-prepared-ball}
+\uses{m2:cur-period}
+Fix the original prepared one-circle input, cap-free core, exact Taubes
+tube and its positive period $P$ in exterior-boundary orientation. For
+sufficiently small tube radius $r$ with $r^2\le P/(2\ell)$, a cap-free
+parametrized smooth ball contains the circle and keeps the original rim
+outside an arbitrarily narrow equatorial belt, although its attachment
+intersects every old equatorial characteristic.
+\end{lemma}
+\begin{proof}
+Extend the prescribed sweeping radial disk collar by isotopy in the
+simply connected core and normal-bundle isotopy along the circle.
+The truncated disk thickens with its disk framing to a two-handle which
+meets the one-handle belt sphere geometrically once. Handle cancellation
+and rounding give the specified ball. Boundary action estimates use the
+retained cooriented rim of this ball.
+\end{proof}
+
 \begin{proposition}[Form-volume of a matched birth core]\label{m2:zero-core-volume}
 For Gerig's polynomial core at scale $\kappa>0$ on
 $B=\{|z|^2+|w|^2\le 2\epsilon\}$, $\epsilon>0$, let
@@ -162,4 +200,41 @@ death. Smooth agreement across the rim controls the error on a thin
 enlargement. For a pole application this entire support must lie in the
 original puncture away from its marked end. A germ of a positive disk
 with prescribed framing has a neighborhood of unspecified size.
+\end{proof}
+
+\begin{lemma}[Disk germ, critical rim and meridian]\label{m2:zero-disk-rim}
+\uses{m2:zero-death}
+An exact ambient rim germ for a spanning disk, equal symplectic
+interior area and an extension of the prescribed symplectic normal
+identification on its truncated interior give a form-preserving
+identification on some neighborhood of the disk. For a parametrized
+ball containing all zeros, matching the tangential two-form of the model
+on the critical rim, with the common outward orientation and both forms
+symplectic there, gives a collar identification fixing the rim. With
+$R_G/\sqrt\epsilon\ge100$ one can attach the model filling and perform
+the controlled death there, keeping the original exterior outside the
+prescribed enlargement. The full-core theorem gives the path starting
+at the original form when it agrees on the whole closed core.
+\end{lemma}
+\begin{proof}
+Area Moser transport relative to the disk boundary and a second relative
+Moser flow on the normal tube produce the first identification. For the
+rim, interpolate the two closed forms on a common symplectic strip and
+use the normal integral of their difference. On any transverse normal
+three-disk, the normalized original self-dual component has meridian
+degree $\pm1$. Every positive replacement has nonzero self-dual part in
+the original splitting, so it cannot agree on that entire meridian.
+\end{proof}
+
+\begin{corollary}[Space inside a standard Hopf interface]\label{m2:zero-core-interface}
+\uses{m2:zero-core-volume}
+Let $K_s$ be the compact side of an actual standard interface of cut
+radius $s$, with boundary primitive $s^2\alpha_H/2$ up to an exact form.
+Write $A_s=\pi s^2$. Then $\int_{K_s}\bar\omega^2/2=A_s^2/2$.
+Placing the entire matched period-$P$ birth core in $K_s$ for a form
+of nonnegative square requires $4P\le A_s$.
+\end{corollary}
+\begin{proof}
+Use Stokes on the exact compact inside and compute the Hopf boundary
+integral on a Euclidean ball of the same radius. Compare with $8P^2$.
 \end{proof}

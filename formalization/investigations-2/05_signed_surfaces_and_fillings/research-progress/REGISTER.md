@@ -2,6 +2,8 @@
 
 29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; marked transport, smooth collar and outward-first frame criterion accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
 
+**30 November 2026 manuscript intake.** B03 and E06–E08 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.
+
 | Task | Readiness | First prerequisite or acceptance boundary |
 | --- | --- | --- |
 | M2F-05-B01 | Decision recorded on `11a908a` | Actual ball complement, outward-positive reflected boundary, one-sided collar and collared embedded source with certified genus. |
@@ -11,6 +13,10 @@
 | M2F-05-B02 | Ready after activation, not executed in this milestone | Check the signed surgery row and the contact and filling imports before freezing the trace. |
 | M2F-05-E04 | After B02 | Construct the companion trace including its marked core disk. |
 | M2F-05-E05 | After E04 and filling inputs | Actual ribbon movie and oriented Stein contradiction. |
+| M2F-05-B03 | Proposed on 801ea19 | Type the signed branched trace with its collar and the two relative handles. |
+| M2F-05-E06 | Proposed | B03. Separate path move counts from common stabilization genus. |
+| M2F-05-E07 | Proposed | Both seam sectors, signed genus-one source theorem, marked geometry and E06. |
+| M2F-05-E08 | Proposed | Ordinary annulus construction with boundary map, and conditional core-contact implications for an actual marked placement. |
 
 Investigation 09 retains the native K6 genus-one surface and the signed ribbon disk as open mathematical inputs. A future construction requires independent replay on the same marking. [Scientific owner](../../../../papers/investigations-2/09_embedded_surface_disproof/research-progress/REGISTER.md) · [Parent register](../../research-progress/REGISTER.md)
 

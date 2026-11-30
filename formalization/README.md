@@ -3,7 +3,7 @@
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth
 recognition, zero circles and enclosing spheres, signed estimates, marked
-currents, and signed surface tests. Both series use the pinned Lake package. The [original blueprint](blueprint/README.md) follows the
+currents, signed surface tests, and boundary action under deformation. Both series use the pinned Lake package. The [original blueprint](blueprint/README.md) follows the
 curvature and marked-cut program.
 
 **Edition 07 · FOT-E54 · 27 November 2026.** The wider native switch exceeds the entry budget. The returned HMP tube admits a relative trace comparison and the capped Euclidean core has a directly computed Euler integral. [Assessment](investigations/reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Verification](investigations/research-progress/handoffs/ED07_E54_VERIFICATION_20261127.md)

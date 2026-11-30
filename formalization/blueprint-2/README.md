@@ -1,14 +1,15 @@
 # Lean blueprint for the second master manuscript
 
-The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the five [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
+The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the six [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
 
 | Chapter source | Principal manuscript entries | Lean proof owner |
 | --- | --- | --- |
 | [Pole space and marked recognition](src/pole_space.tex) | `eq:transfer`, `eq:pole-space`, `prop:pole`, `prop:recognition-pole`, `cor:equivalence` | [01](../investigations-2/01_pole_space_and_recognition/research-plan/PLAN.md) |
-| [Zero circles and enclosing spheres](src/zero_circles.tex) | `thm:last`, `thm:enclosing`, `cor:ball-measures`, and the birth-core volume calculation | [02](../investigations-2/02_zero_circles_and_enclosing_spheres/research-plan/PLAN.md) |
+| [Zero circles and enclosing spheres](src/zero_circles.tex) | `thm:last`, `thm:enclosing`, `cor:ball-measures`, relative filling, disk and rim matching, and the closed birth core | [02](../investigations-2/02_zero_circles_and_enclosing_spheres/research-plan/PLAN.md) |
 | [Signed estimates and profile A](src/signed_estimates.tex) | `prop:signed`, `eq:exact-error`, `eq:signed`, `prop:marked-profile` | [03](../investigations-2/03_signed_estimates_and_profile/research-plan/PLAN.md) |
-| [Marked currents and incidence](src/marked_currents.tex) | `prop:twisted-collar`, `prop:pointed-cap`, `prop:boundary-pencil`, the isolated-link test, and `cor:direction-repair` | [04](../investigations-2/04_marked_currents_and_incidence/research-plan/PLAN.md) |
-| [Signed surfaces and fillings](src/signed_surfaces.tex) | The signed genus/action and conditional non-Stein deductions immediately following `cor:ball-measures` | [05](../investigations-2/05_signed_surfaces_and_fillings/research-plan/PLAN.md) |
+| [Marked currents and incidence](src/marked_currents.tex) | `prop:twisted-collar`, `prop:pointed-cap`, `prop:boundary-pencil`, the isolated-link test, `cor:direction-repair`, `thm:shell` and the tapered exterior test | [04](../investigations-2/04_marked_currents_and_incidence/research-plan/PLAN.md) |
+| [Signed surfaces and fillings](src/signed_surfaces.tex) | Signed genus/action, conditional non-Stein filling, `prop:move-distance` and its marked placement hypotheses | [05](../investigations-2/05_signed_surfaces_and_fillings/research-plan/PLAN.md) |
+| [Boundary action and deformation](src/boundary_action.tex) | `eq:boundary-minimum`, `eq:boundary-action-variation`, the five boundary propositions and the prepared-tube action obstruction | [06](../investigations-2/06_boundary_action_and_deformation/research-plan/PLAN.md) |
 
 ## Read and build
 

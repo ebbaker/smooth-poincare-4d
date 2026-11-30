@@ -1,6 +1,6 @@
-# First handoff for the master-2 formalization
+# Continue the master-2 formalization
 
-**Current handoff, 30 November 2026.** Continue from the [represented primal chart milestone](PRIMAL_CHART_SYSTEM_20261130.md) with compact Hodge regularity. The earlier prompt below records the setup.
+**Current handoff, 30 November 2026.** Use the [current manuscript intake and next-session prompt](CURRENT_MANUSCRIPT_INTAKE_20261130.md). Active formal 01 resumes at compact Hodge regularity after the [represented primal chart theorem](PRIMAL_CHART_SYSTEM_20261130.md). New 06 has a separate first boundary-action packet. The earlier prompt below records the setup.
 
 ## Original setup handoff
 

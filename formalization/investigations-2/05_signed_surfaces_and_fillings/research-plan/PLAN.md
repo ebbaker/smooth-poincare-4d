@@ -2,9 +2,13 @@
 
 29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving configuration unavailable. The namespace is `SmoothPoincare.MasterTwo`. Proposed module paths below are relative to `formalization/SmoothPoincare/MasterTwo/`. [Source version and imports](../research-overview/OVERVIEW.md) · [Blueprint](../../../blueprint-2/src/signed_surfaces.tex) · [Register](../research-progress/REGISTER.md)
 
+B03 and E06–E08 were added from the 30 November manuscript at `801ea19`. The existing marked forward transport is recorded in the register.
+
 **M2F-05-B01.** Freeze the smooth coordinate-puncture API, the reflection at its boundary, knot isotopy, proper collared embeddings and integer genus. Identify the exact transport needed under orientation-preserving diffeomorphisms, including on $S^3$. Reuse Route 02's form, ball and boundary-action types.
 
 **M2F-05-B02.** Freeze the signed zero-surgery identification, dual attachment and signed companion's nonsliceness. Give separate types to an ordinary smooth disk and a ribbon disk with its movie. Identify the shared filling and tightness inputs with Route 02 and the additional fact that Stein fillability implies tightness. An unresolved geometric input stays an explicit premise of the weaker statement.
+
+**M2F-05-B03 · Branched trace and signed moves.** Freeze a connected, oriented ordinary-ball surface with its signed product collar, its branched double cover, and the forward and dual handles on a single relative trace. Check the source of each induced homology map and the rank-change direction. If the pinned package only supplies finite-dimensional rank arithmetic, record the geometric trace and pair maps explicitly before releasing a bounded E06. An equality of ranks without these maps does not identify a placement.
 
 | Task | Master locus and supporting label in 09 | Blueprint | Intended declaration and module | Result to verify |
 | --- | --- | --- | --- | --- |
@@ -13,6 +17,9 @@
 | M2F-05-E03 | Same paragraph and `cor:ball-measures` | `m2:surf-action` | `genusSaving_nonpositiveAction` in `SignedSurfaceAction.lean` | For each actual form and enclosing ball produce an invariant probability on that boundary with action $\leq 0$. Use E02 and Route 02 E06. |
 | M2F-05-E04 | Second paragraph after `cor:ball-measures`, 09 `crit:dg` | `m2:surf-trace` | `companionTrace_homotopyBall` in `RibbonFilling.lean` | Construct the dual attachment from a supplied disk and the signed surgery identification. Verify acyclicity, simple connectivity, outgoing sphere and proper signed companion disk. |
 | M2F-05-E05 | Same paragraph and 09 `prop:ribbon-filling` | `m2:surf-ribbon` | `ribbonCompanion_balancedNonStein` in `RibbonFilling.lean` | Add ribbon movie data with $m$ minima. Obtain the full handle counts and exclude every compact Stein domain structure in the given orientation from companion nonsliceness and minimal filling. |
+| M2F-05-E06 | `prop:move-distance` | `m2:surf-move-distance` | `branchedRank_moveDistance` in `BranchedSurfaceMoves.lean` | After B03 derive the one-handle rank bound on the actual five-dimensional trace. Count each move direction and only then specialize to common stabilization genus. |
+| M2F-05-E07 | Both marked-sector paragraphs after `prop:move-distance` | `m2:surf-marked-rank` | `markedSector_rankFloor` in `MarkedBranchedPlacement.lean` | Keep both original framed tubes, signed boundary, annular product, connected cut and seam character. Derive the rank floor from the signed genus-one theorem and quotient $T_s/\langle b\rangle$, then apply E06. |
+| M2F-05-E08 | Ordinary knotted-annulus construction and contact calculation after `prop:move-distance` | `m2:surf-core-contact` | `knottedAnnulus_boundaryImage`, `markedCore_contactResidue` in `MarkedBranchedPlacement.lean` | Compute the ordinary cover group with its boundary map. Given a marked placement carrying its common exterior, derive the signed congruence, opposite spheres and integral isotropic multiplicity. |
 
 Keep the signed pair, smooth category and embeddings visible in every elaborated type. A handle count without the marked trace yields only the count. The K6 candidate need not instantiate E02 to prove the conditional implication. The [09 manuscript](../../../../papers/investigations-2/09_embedded_surface_disproof/manuscript/embedded_surfaces_and_exotic_spheres.tex) and [DEC plan](../../../../papers/master-2/research-plan/claude/PLAN.md) own the missing surfaces.
 

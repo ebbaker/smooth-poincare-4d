@@ -1,20 +1,26 @@
 # M2F-02 progress register
 
-Sole live register for zero circles, characteristic action and the matched birth core. Prepared for Edward B. Baker III, 29 November 2026 (New York), with OpenAI Codex assistance. Exact serving configuration unavailable. Setup on checkout `1abe9c8`. [Task-to-source and declaration map](../research-plan/PLAN.md) · [Next packet](../continuation-notes/CONTINUATION.md)
+Sole live register for zero circles, the geometric enclosing-sphere application and the matched birth core. Prepared for Edward B. Baker III, 29 November 2026 (New York), with OpenAI Codex assistance. Exact serving configuration unavailable. Setup on checkout `1abe9c8`. [Task-to-source and declaration map](../research-plan/PLAN.md) · [Next packet](../continuation-notes/CONTINUATION.md)
+
+**30 November 2026 manuscript intake.** E09–E12 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.
 
 | Task | Current state | Release condition or evidence to record |
 | --- | --- | --- |
 | B01 | Activated; shared geometric interface pending | Agree with 01 on end markings, transversality and realizability. |
-| B02 | Ready after activation | Freeze the flow, boundary orientation, cobordism and filling interfaces. |
+| B02 | Ready after activation | Use 06 for the least-action identity and freeze the oriented cobordism and filling interfaces. |
 | B03 | Ready after activation | Fix the scaled model, closed support and initial form. |
 | E01 | Accepted in Lean and independently reviewed | `saddleNormalForm_pos`, both weak 1/4 bounds, every nonzero triple; coefficient lower bound 11/16. |
 | E02 | Planned | B01, pole interface, Gerig/Perutz and geometric positive-plane realization. |
 | E03 | Planned | E02, A2 and the round zero-free input. |
-| E04 | Planned | B02, weak compactness and the smooth flow derivative identity. |
+| E04 | Planned | B02 and the common-time/gauge identity supplied by 06. |
 | E05 | Planned | E04, end straightening, homology cobordism, Floer/contact/filling and smooth isotopy inputs. |
 | E06 | Planned | E05, asymptotic outward transversality, actual inside ball and boundary extension. |
 | E07 | Planned | B03, disk area, model square density and physical four-ball measure. |
 | E08 | Planned | B03 and explicit path estimates for the full-core theorem of 08. |
+| E09 | Proposed on 801ea19 | E05 and the marked relative splitting input from 01. Preserve the whole original exterior in the positive endpoint. |
+| E10 | Proposed on 801ea19 | Produce the actual prepared enclosing ball; 06 owns its analytic rim and fixed-longitude test. |
+| E11 | Proposed on 801ea19 | Separate local disk identification, rim-matched glued filling and original-core death. |
+| E12 | Proposed on 801ea19 | Stokes on the actual standard interface and E07. |
 
 **Historical setup milestone.** Identified eight proof targets and their input boundaries. The written zero count, exterior theorem, ball criterion and model estimates remain manuscript evidence.
 
