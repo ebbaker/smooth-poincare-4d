@@ -1,0 +1,5 @@
+# Nine tricolorings on the lower saddle sublink
+
+30 November 2026, for Edward B. Baker III with OpenAI Codex, checkout `797cedb6ec4a`. Selected lead retained; precise serving telemetry unavailable. The [geometric proof](../../../notes/codex/SSR_E03_LOWER_ONE_PASSAGE_20261130.md) explains why a direct clean one-passage disk at either dot would give a three-component keychain after dropping cap 2.
+
+Run `python3 -B fox.py | cmp - fox.json` for the eleven-crossing Fox matrix calculation, and `python3 -B count.py | cmp - receipt.json` for the separate signed Wirtinger computation. Both use the Python 3.10 standard library. Sending the cap-2 meridian to the identity and the other three to transpositions gives nine homomorphisms on the actual group and three on the required group. Counts are of labeled homomorphisms before taking conjugacy classes of homomorphisms. The all-transposition four-component control gives nine on each. The finite scan stops at its first distinction in $S_3$. [Frozen packet](../../../../research-progress/handoffs/REQUEST_SSR_E03_LOWER_MERIDIANS_20261130.md) · [Independent rank and control checks](../row1_lower_meridian_check/)

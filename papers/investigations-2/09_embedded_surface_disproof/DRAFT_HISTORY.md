@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Fourth interstage move and a sharp lower-saddle bound.** The upper marked endpoint has 53 crossings. Nine versus three Fox tricolorings exclude a one-passage disk clear of the opposite dot at either lower cap. At $U_1$ the minimum is three with both other dots clear. [Return and replays](research-progress/handoffs/RETURN_SSR_E03_MOVE4_20261130.md)
+
 **30 November 2026 · Marked third interstage move.** A nine-move lift from 37 to 41 crossings gives the signed pure endpoint. The same lift with the upper saddle circle present reaches 47 crossings. The lower cap disks tested at $U_0$ and $U_1$ record competing dotted and saddle passages. The [packet return](research-progress/handoffs/RETURN_SSR_E03_MOVE3_20261130.md) distinguishes these charts from a complete cancellation.
 
 **30 November 2026 · Research overview and manuscript review.** Reconciled the parent and both child overviews, plans, registers and working manuscripts with the signed #75 returns and the source records for the other cases. The current entry now starts at the third marked interstage move. The historical disk searches, bounded failures and native placement results retain their original scope. Documentation reviewed for Edward B. Baker III with OpenAI Codex assistance on `3d3099cedac4` and the working-tree cap-2 receipts. [Parent overview](research-overview/OVERVIEW.md) · [Current plan](research-plan/PLAN.md) · [Signed returns and register owners](research-progress/REGISTER.md)

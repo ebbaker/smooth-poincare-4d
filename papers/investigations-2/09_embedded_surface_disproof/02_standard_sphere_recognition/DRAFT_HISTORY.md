@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Fourth interstage move and a sharp lower-saddle bound.** The upper marked endpoint has 53 crossings. Nine versus three Fox tricolorings exclude a one-passage disk clear of the opposite dot at either lower cap. At $U_1$ the minimum is three with both other dots clear. [Return and replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE4_20261130.md)
+
 - **30 November 2026 · Marked third interstage move.** A nine-move lift from 37 to 41 crossings gives the signed pure endpoint. The same lift with the upper saddle circle present reaches 47 crossings. The lower cap disks tested at $U_0$ and $U_1$ record competing dotted and saddle passages. The [packet return](../research-progress/handoffs/RETURN_SSR_E03_MOVE3_20261130.md) distinguishes these charts from a complete cancellation.
 
 - **30 November 2026 · Status and manuscript review.** Integrated the published control replay, the #862 signed boundary diagram and the #75 E03a–g returns in the [SSR register](research-progress/REGISTER.md). The [plan](research-plan/PLAN.md) and [manuscript](manuscript/standard_sphere_recognition.tex) carry the pairwise cap-2 conclusion and identify the missing simultaneous Kirby move. Editorial baseline `3d3099cedac4` with the working-tree cap-2 return.

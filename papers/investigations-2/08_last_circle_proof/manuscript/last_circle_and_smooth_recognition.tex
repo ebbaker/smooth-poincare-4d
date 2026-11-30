@@ -38,11 +38,13 @@ at the pole. Under a cylindrical choice of almost complex structure,
 the chamber current stays on the inner side of this sphere. Thus an
 enclosing ball with this action property exists precisely on the
 standard smooth type. We bound the least action from a trial loop and
-its complement. On each prepared one-circle input a spanning disk gives
-a smooth enclosing ball whose boundary interrupts every equatorial
-characteristic of the zero tube. A different latitude still carries
-negative invariant action, which gives a necessary width for any
-modification confined to an equatorial belt. On the explicit birth model the Hamiltonian
+its complement. On each prepared one-circle input we construct a
+disk-attached ball and two successive outward deformations. The first
+places a negative periodic torus and the zero-mean latitude of the old
+boundary in the enlarged interior. The second reaches the disk joint and makes two
+previously periodic rotations irrational. Their invariant means remain
+negative, and a nearby torus recovers the original winding with strictly
+negative closed action. On the explicit birth model the Hamiltonian
 circle action determines the local holomorphic leaves. Their ends
 illustrate how opposite winding numbers can occur at a twisted zero.
 We distinguish the data giving a positive replacement from those
@@ -1185,9 +1187,200 @@ For the radii \eqref{eq:latitude-radius} with \(c=1/4\), set \(s=t/(2\ell)\),
 are exactly the closed trajectories. Take a closed subset of the old
 rim containing every change of its cooriented boundary germ. If its
 intersection with this torus misses one phase, that fiber survives.
-Meeting every phase removes this particular obstruction. Whether the
-new handle faces, the smoothing band and all remaining orbits have
-positive action still requires their actual boundary trace.
+A change that meets every phase can still leave a negative invariant
+probability on the replacement. We give two successive examples on the
+same marked puncture.
+
+\subsection{Displacing a band of latitudes}
+\label{sec:displaced-latitude}
+
+Fix the disk-attached ball \(V_R\) of Proposition~\ref{prop:swept-ball}
+at \(R=12\ell/(13\pi n)\), with \(R^2\le a/2\). Write \(q=|z|/N\).
+On a complete latitude torus in a round patch \(N=r\), take
+the positive sheet with \(0<q<1/\sqrt3\).
+During a decrease of \(2\ell\) in \(t\), the physical time, the angular
+change in turns, and the integral of \eqref{eq:tube-period-primitive}
+are, by \eqref{eq:latitude-field},
+\begin{align}
+ T_r(q)&=\frac{2\ell}{r(1-3q^2)},&
+ \frac{\Delta\phi}{2\pi}&=-m_r(q),&
+ m_r(q)&=\frac{3\ell q}{\pi r(1-3q^2)},\label{eq:round-rotation}\\
+ A_r(q)&=-2P+\ell r^2\,\frac{1+3q^4}{1-3q^2}.
+ \label{eq:round-traversal}
+\end{align}
+If \(m_r(q)=p/k\) in lowest terms, the positive sheet represents
+the quotient torus injectively and the first closed action is \(kA_r(q)\).
+
+\begin{proposition}[A negative return on the displaced face]
+\label{prop:displaced-latitude}
+There is a smooth outward deformation \(V_R\subset V_1\) which puts the
+entire old \(R/4\) torus and the critical torus of
+Corollary~\ref{cor:latitude-width} strictly inside \(V_1\).
+A negative periodic orbit at \(|z|=R/7\) survives. On the displaced
+face itself a simple orbit has the old winding \((-1,-n)\) in
+\((t/(2\ell),\phi/(2\pi))\) and action less than \(-583P/512\).
+\end{proposition}
+\begin{proof}
+Let \(0\le\beta(q)\le1\) be smooth, positive on \((1/6,3/4)\),
+zero outside that interval and one on \([1/5,3/5]\). On the round
+shell replace \(N=R\) by \(N=R+\delta\beta(q)\). For a definite
+displacement, on rays from the compact support of \(\beta\) measure
+signed radial distances up to \(R/2\) in either direction. Let \(c\)
+be the minimum of \(R/2\) and all absolute distances to the old disk
+handle, spanning disk, protected cap and collar, or the part of the
+old boundary outside the open round patch \(7/48<q<7/8\).
+These closed sets miss the compact support, so \(c>0\).
+Set \(\delta=\min(R/8,c/2)\). A radial flow, cut off in
+\(|N-R|<3\delta/2\) and equal to \(\beta(q)\partial_N\) for
+\(|N-R|\le\delta\), gives the graph at time \(\delta\).
+It descends under the deck map and carries forward the parametrization
+of the ball. The form, metric, pole, coefficient, cap and disk stay
+fixed, with all of \(Z\) in the original interior.
+
+Put \(L=R+\delta\). Both \(1/4\) and the critical fraction
+\(\sqrt{\xi_*}\in(1/4,1/\sqrt3)\) lie on the plateau, so every point
+of the two old tori moves into the enlarged interior.
+At \(q=1/7\) the radius is still \(R\) and
+\(m_R(1/7)=91n/184\). With \(k=184/\gcd(n,184)\),
+\eqref{eq:round-traversal} gives closed action at most
+\(-1653kP/1127\).
+
+On the new plateau the old integer winding returns wherever
+\(m_L(q)=n\), or \(q/(1-3q^2)=4L/(13R)\). The left side increases
+strictly. Its values at \(1/4\) and \(L/(4R)\) bracket the target,
+so the root \(q_\delta\) lies in \((1/4,9/32]\), well inside the
+plateau. Since \(q_\delta^2<1/12\) and \(L^2\le81a/128\),
+\[
+ A_L(q_\delta)<
+ \left(-2+\frac{81}{128}\frac{49}{36}\right)P=-\frac{583}{512}P.
+\]
+Every phase there closes after \(T_L(q_\delta)<8\ell/(3R)\).
+Its invariant mean is therefore less than \(-1749aR/4096\).
+\end{proof}
+
+\subsection{Changing the boundary at the disk joint}
+\label{sec:base-window}
+
+We next deform \(H_1=\partial V_1\) over a short interval in the base,
+including an open patch of the rounded disk joint. On the two bands
+used below the deformation preserves the function \(h_0=z\rho^2\),
+where \(\rho^2=x^2+y^2\). This allows us to follow the original
+winding even when its original torus ceases to be periodic.
+
+\begin{proposition}[Irrational rotations and a nearby closed return]
+\label{prop:base-window}
+There is a smooth outward deformation \(V_1\subset V_2\) whose support
+intercepts every phase of the \(R/7\) family and the \(q_\delta\)
+family for one quarter of each old physical period. On \(\partial V_2\)
+both transported tori have irrational return rotations. The winding
+\((-1,-n)\) closes on a nearby torus with action less than
+\(-551P/512\). Every torus in each of the two bands of the construction
+carries a negative invariant probability in the original physical clock.
+\end{proposition}
+\begin{proof}
+Take a fiber meridian from the interior equatorial attaching center
+toward \(q=1/8\). Its last point outside the retained round germ is
+on the shell-side seam of the rounding. The meridian continues from
+there to \(q=2/3\) on \(N=R+\delta\beta(q)\). Choose a nearby point
+of the rounded face with base coordinate \(t_0\bmod\ell\), close enough
+for a short joining arc to stay within \(\ell/32\) of \(t_0\) and
+within \(3R/4<N<5R/4\). Put \(w=\ell/8\). Choose a smooth
+\(\ell\)-periodic bump \(0\le B\le1\), positive for base distance
+\(d(t,t_0)<w\), zero elsewhere and one for \(d(t,t_0)\le w/2\).
+Choose the decreasing transition so its values at points reflected
+about its midpoint sum to one. Then
+\(I=\int_0^{2\ell}B(t)\,dt=3\ell/8\).
+Multiply the height by a radial cutoff \(\chi(N)\) equal to one
+on \([3R/4,5R/4]\) and supported in \((R/2,3R/2)\).
+Over this interval in the base the deformation reaches all azimuths
+from the retained band through both critical latitudes, for radii
+\(R\) and \(L\). Indeed \eqref{eq:latitude-profile} changes sign
+between \(q=1/4\) and \(q=1/\sqrt3\) for either radius.
+
+Prescribe the outward collar field
+\(Y=(1+|h_0|/L^3)\partial_f|_{t,\phi,h_0}\) near two closed bands
+of \(H_1\),
+\[
+ N=R,\quad 7/50\le q\le3/20,\qquad
+ N=L,\quad 6/25\le q\le3/10 .
+\]
+Here \(D=\rho^2+4z^2\), \(\nabla f\perp\nabla h_0\), and
+\(\partial_f=\nabla f/D\) has radial component
+\((1-3q^2)/(N(1+3q^2))>0\). Extend \(Y\) to an outward collar of the
+whole boundary by interpolating with an outward normal, using that
+normal at the joint. The transverse outward vectors form a convex
+half-space. The two prescribed compact bands have slightly larger
+round neighborhoods disjoint from the other boundary faces, so the
+cutoffs can preserve the field on both bands and their deck mates.
+Compactness gives a signed embedded flow collar of half-width
+\(s_c>0\), small enough to realize these germs and avoid the disk
+and the marked cap. Write \(C(x,s)\) for its flow coordinates.
+
+Take \(\eta=\sqrt2\,2^{-j}<1/256\), with \(j\) the first positive
+integer for which this bound and
+\(\epsilon=2\pi L^3\eta/I<s_c/4,\ \epsilon I\le P/16\) hold.
+The new boundary is the graph \(C(x,\epsilon B(t(x))\chi(N(x)))\),
+using zero height off the chart. The outward collar slabs enlarge the
+known ball by an ambient isotopy. The full zero circle stays in its
+interior. On the old \(R/7\) torus write \(p_7/k=91n/184\) in lowest
+terms. In the phase coordinates above the two old phase maps are
+\(kv_1-p_7s\) and \(v_1-ns\) modulo one. At every base point with
+\(B>0\), each azimuthal circle moves strictly into the interior and
+maps onto the full phase circle. Both old \(t\)-speeds were constant,
+so the portion intercepted has physical time fraction \(2w/\ell=1/4\).
+
+On the positive sheet of each band let \(r=R\) or \(L\), and label a
+transported torus by \(h_0=r^3q(1-q^2)>0\), strictly increasing in
+its \emph{initial} latitude \(q\). On the graph,
+\begin{equation}\label{eq:base-window-graph}
+ f=F(t,h_0)=F_r(h_0)+\epsilon B(t)(1+h_0/L^3),\qquad
+ F_r(h_0)=\tfrac12r^2(1-3q^2).
+\end{equation}
+The trace is \((F_{h_0}\,dt+d\phi)\wedge dh_0\).
+The ambient volume in \((t,f,\phi,h_0)\) is
+\(D^{-1}dt\wedge df\wedge d\phi\wedge dh_0\) and
+\(|\nabla h_0|^2=\rho^2D\). Using the outward conormal
+\(df-F_tdt-F_{h_0}dh_0\) gives
+\begin{equation}\label{eq:base-window-clock}
+ \nu=-J\,dt\wedge d\phi\wedge dh_0,\qquad
+ J=\frac{\sqrt{D+F_t^2+\rho^2D F_{h_0}^2}}{D},\qquad
+ K=\frac{-\partial_t+F_{h_0}\partial_\phi}{J}.
+\end{equation}
+Here \(D,\rho\) are evaluated at the new point. Each \(h_0\) is
+conserved. The physical time for a decrease of \(2\ell\) is
+\(T(h_0)=\int_0^{2\ell}J(t,h_0)\,dt\).
+Since \(F_r'=-3q/[r(1-3q^2)]\), integration of
+\(d\phi/dt=-F_{h_0}\) gives the section map
+\begin{equation}\label{eq:base-window-rotation}
+ v_1\longmapsto v_1-m_r(q)+\eta\pmod1 .
+\end{equation}
+Both old rational labels now give irrational rotations. The same
+winding as before occurs at \(m_L(q)=n+\eta\). By monotonicity as in
+Proposition~\ref{prop:displaced-latitude}, its unique root satisfies
+\(q_\delta<q\le (L/(4R))(1+\eta/n)<2/7\). It lies inside the
+prescribed \(L\)-band, with \(q^2<1/12\). Each orbit there closes simply
+after \(T(h_0)\). Likewise \(m_R(3/20)=195n/373>91n/184+\eta\), so
+the original \(R/7\) winding returns between \(1/7\) and \(3/20\)
+after \(k\) traversals.
+
+In the ambient primitive \eqref{eq:tube-period-primitive},
+\(J\alpha(K)=F-a-h_0F_{h_0}\). The part of the height linear in \(h_0\)
+cancels, giving the segment integral
+\begin{equation}\label{eq:base-window-action}
+ A(h_0)=A_r(q)+\epsilon I
+       =-2P+\ell r^2\frac{1+3q^4}{1-3q^2}+\epsilon I .
+\end{equation}
+On the restored simple orbit this is a closed action of less than
+\((-583/512+1/16)P=-551P/512\). Throughout both bands \(q\le3/10\)
+gives \((1+3q^4)/(1-3q^2)<10/7\), hence \(A(h_0)<-463P/448\).
+The probability \(J\,dt\,d\phi/(2\pi T(h_0))\) is invariant on each
+torus by \eqref{eq:base-window-clock}. Its mean is \(A(h_0)/T(h_0)\)
+even at an irrational rotation. These means are invariant under an
+exact change of primitive. At the physical period of the restored
+simple orbit, every cover cell meeting that torus has a realized
+negative self-transition. This probability on the actual boundary
+settles its least-action test independently of the trace elsewhere.
+\end{proof}
 
 \section{Direct nonvanishing on the puncture}
 
@@ -1226,10 +1419,15 @@ contact differential and a measured two-sided collar. For a fixed
 ball, Proposition~\ref{prop:trial-curve} reduces a sufficient estimate
 to a trial tube and its closed complement. The true obstruction in
 Proposition~\ref{prop:swept-ball} persists after a spanning disk
-interrupts every equatorial characteristic. A wider attachment must
-reach the adverse latitudes of Corollary~\ref{cor:latitude-width} and
-control the original trace over the new boundary. Producing such a
-ball with a strict margin on every smooth type remains open.
+interrupts every equatorial characteristic.
+Proposition~\ref{prop:displaced-latitude} exhibits another negative
+return even after the old critical latitude lies inside the ball.
+In Proposition~\ref{prop:base-window} every phase of the two tracked
+periodic families meets the alteration. Conservation of \(h_0\) on
+the two changed bands still gives negative invariant means throughout
+them. Whether another
+enclosing ball has a strict positive margin on each smooth type
+remains open.
 Corollary~\ref{cor:critical-rim}
 requires a marked boundary two-form on a smoothly parametrized ball.
 Proposition~\ref{prop:thin-death} additionally models its whole interior
@@ -1298,6 +1496,18 @@ configuration. Section~\ref{sec:least-boundary-action} concerns the
 original marked input. Section~\ref{sec:two-losses} treats the fixed
 Gerig matching and its physical time step. The existence of a
 positive-action ball on every smooth type is open.
+
+The two further deformations in Sections~\ref{sec:displaced-latitude}
+and~\ref{sec:base-window} were integrated on 30 November at
+\texttt{797cedb6ec4a} from the displaced-ball calculation
+(input \texttt{2369602547e4}) and the subsequent base-window calculation
+(input \texttt{797cedb6ec4a}). The lead thread was configured as
+GPT-6.2 Astra/ultra. Separate mathematical readers checked the collar
+constructions and reconstructed the
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/DISPLACED_LATITUDE_REPLAY_20261130.md}{displaced orbit}
+and the
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/BASE_WINDOW_RETURN_REPLAY_20261130.md}{base-window return and physical time}
+on the original prepared input.
 
 \appendix
 \section{A signed disk test on the standard sphere}
