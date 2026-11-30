@@ -1,0 +1,17 @@
+# Standard-sphere recognition register
+
+30 November 2026. Sole live register for the SSR task family, owned by this branch’s lead. Prepared for Edward B. Baker III with OpenAI Codex assistance; actual serving variant and effort unavailable. Inputs are revision `bcacf7aa9e3b` and the [shared signed-case contract](../../examples/INPUTS.md). The parent and obstruction branch retain ownership of their respective results.
+
+| ID | State | Result or next dependency |
+| --- | --- | --- |
+| SSR-B01 | Initial strategy audit complete, working manuscript | Literature and repo methods compared in the [initial manuscript](../manuscript/standard_sphere_recognition.tex), with provenance in the [reference index](../references/README.md). No new standardness claim. |
+| SSR-E01 | Ready, unissued | Paper replay of the exact [18nh_00000601 control](../../examples/18nh_00000601/README.md). Published standardness is an input; an independent branch replay is outstanding. |
+| SSR-B02 | Ready, unactivated | Place the framed curve on the one-band disk exterior for [10_87 #862](../../examples/10_87/README.md), using its [signed transport](../../examples/10_87/signed_seed_transport.json). |
+| SSR-E02 | Dependent on B02 | Replay the selected #862 attachment for direct closed recognition. Property-U tests can be issued on the even #1159 map once one seed isometry has been fixed. |
+| SSR-B03 / SSR-E03 | Dependent on B02 / B03 | Find then separately check handle cancellations or an identified standard filling. |
+| SSR-B04 | Ready for a new proposal, unactivated | The native presentation and [Q packet](../../notes/codex/QUESTION_Q_20261130.md) are fixed. A changed move sequence, common geometric dual or unstabilized recognition proof is missing. |
+| SSR-B05 / SSR-E04 | Conditional / reserved | A concrete geometric or triangulated candidate and a bounded replay target are needed. |
+
+**Opening comparison, 30 November.** The recorded framings −3 on #862 and +3 on #75 make the corresponding trace doubles odd. Manolescu–Piccirillo's Theorem 3.7 excludes an extension of either map over the traces, including a property-U lift. A standard closed glued sphere remains possible, as the odd Oliveira-Smith control shows. On #862 the direct Kirby proposal seeks a cancelling pair and then a Property R or standard endpoint. The competing marked exterior proposal needs a recognizable complement and the actual boundary filling. In both cases the first missing evidence is a replayable placement of the framed curve in the one-band disk diagram. Either a simplified handle pair or a recognizable embedded exterior changes the priority. Neither certificate has been observed for #862. Use the even #1159 map for an extension test after fixing one of its two geometric choices. [Opening plan](../research-plan/PLAN.md) · [Shared case](../../examples/10_87/README.md)
+
+The parent signed seed replay checks one +I seed isometry among its returned isometries for #862 and two for 10_35 #1159. These are inherited three-dimensional comparisons. A candidate-specific closed smooth equivalence has not been established for #862, #1159, #75 or the native sphere in this branch. Any apparent conflict with a valid obstructing surface goes back to two independent readers with a single signed construction. Working, independently replayed, established, refuted, reduced and external results follow the [series conventions](../../../README.md#working-rules).

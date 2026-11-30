@@ -253,3 +253,15 @@ The [ESD remote-stem reading record](../papers/investigations-2/09_embedded_surf
 The [enclosing-sphere, incidence and disk review](../papers/master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) records primary passages and remaining import qualifications for the revised master and four branch manuscripts.
 
 The [boundary-direction source receipt](../papers/master-2/references/README.md#boundary-directions-and-isolated-shell-links--29-november) records the compactness, exact axial model, graphical regularity and ordinary torus-knot genus passages used in the marked pencil.
+
+### Paired searches on a marked homotopy sphere
+
+30 November 2026. The obstruction investigation records the hypotheses for the reduced Khovanov two-torsion test, the squeezed-knot criterion, the definite genus bound and the limits of slice-link detection in a puncture. Its comparison of diagram-recovery methods identifies the published inputs and measured cost. [Obstruction source index](../papers/investigations-2/09_embedded_surface_disproof/01_obstruction_search/references/README.md)
+
+The recognition investigation records which zero-surgery maps extend over traces, the input needed to pass from a Kirby diagram to a triangulation, and the marked exterior used in the Faber–Murphy census example. Both indexes give the version, passage and inspection level for each import. [Recognition source index](../papers/investigations-2/09_embedded_surface_disproof/02_standard_sphere_recognition/references/README.md) · [Shared bibliography](references.bib)
+
+### Source audit for the 17-crossing knot
+
+30 November 2026. Hexagon lists v1 as the sole current deposit, posted 24 November under CC BY 4.0. The manuscript is dated 21 November. The contributor reports AI assistance and no third-party check at deposit. The review distinguishes these declarations from the project's subsequent signed diagram checks and KnotJob replays. The versioned source bundle contains the author's diagrams, script and stdout. [Hexagon history and provenance](https://hexagonmath.org/2611.00989v1) · [Source manifest](https://hexagonmath.org/src/2611.00989v1/files) · [Project review](../papers/investigations-2/09_embedded_surface_disproof/reviews/codex/GIRAUDIN_17NH0010647_20261130.md)
+
+The shared bibliography covers all nine references in the preprint. Dunfield–Gong supply the Table 11 construction, Gordon–Luecke the knot-complement theorem, Lipshitz–Sarkar the coordinate conventions and unknot normalization, Manolescu–Piccirillo and Nakamura the marked-trace machinery, and Ren the ordinary and refined adjunction inequalities. Schütz's KnotJob and Culler–Dunfield–Goerner–Weeks's SnapPy are separate software records. The companion Dunfield–Gong dataset has its own DOI. The local named-diagram comparison used a pinned mirror of its quick-access CSV. [Shared bibliography](references.bib) · [Signed comparison and file provenance](../papers/investigations-2/09_embedded_surface_disproof/numerics/codex/friend_markings/README.md)

@@ -1,5 +1,9 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Reviewed nonsliceness and directed transfers.** The [preprint audit](reviews/codex/GIRAUDIN_17NH0010647_20261130.md) and [signed-edge computations](examples/17nh_0010647/negative_chain/README.md) exclude the named 17-crossing seed and every friend in its six-row search sample.
+
+**30 November 2026 · Paired candidate searches.** At the author's request, opened the [obstruction](01_obstruction_search/README.md) and [standard-sphere recognition](02_standard_sphere_recognition/README.md) sub-investigations with initial manuscripts. Their [shared examples](examples/README.md) connect signed diagrams, actual disks, maps, completed results and bounded attempts to the original evidence. The [two-seed replay](examples/10_87/signed_seed_transport.json) identifies the signed one-band disks with the archived pilot fillings. The [parity test](examples/INPUTS.md) removes trace extension for the particular odd maps at #862 and #75. Direct standardization of their closed gluings remains open.
+
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving details unavailable. Opening manuscript baseline 6949662ad1be, research checkout fe5ddadc2805.
 
 - **Opening.** Created the [scope](research-overview/OVERVIEW.md), [plan](research-plan/PLAN.md), [register](research-progress/REGISTER.md), [activation](continuation-notes/CONTINUATION_20261129.md) and [working manuscript](manuscript/embedded_surfaces_and_exotic_spheres.tex).

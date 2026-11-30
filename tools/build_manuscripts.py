@@ -111,6 +111,12 @@ MANUSCRIPTS = {
     '09_embedded_surface_disproof': (
         'investigations-2', 'embedded_surfaces_and_exotic_spheres.tex'
     ),
+    '09_embedded_surface_disproof/01_obstruction_search': (
+        'investigations-2', 'obstruction_search.tex'
+    ),
+    '09_embedded_surface_disproof/02_standard_sphere_recognition': (
+        'investigations-2', 'standard_sphere_recognition.tex'
+    ),
     '01_generalized_isothermal_coordinates': ('initial-investigations', 'generalized_isothermal_wave_metrics.tex'),
     '02_chiral_descent_and_double_copy': ('initial-investigations', 'chiral_connection_descent_and_double_copy.tex'),
 }

@@ -10,6 +10,17 @@ Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict nat
 
 The lead owns the end-to-end disproof and can change avenues after activation under the [series working rules](../README.md#working-rules).
 
+## Searches by candidate
+
+The [examples directory](examples/README.md) collects the signed inputs, results and outstanding tests for each candidate. Both branches use the [same disk, gluing and marking conventions](examples/INPUTS.md). Start with the [native Miller–Schupp sphere](examples/miller_schupp_native/README.md) for an already specified closed input, or the [28-crossing friend of K13n3162](examples/K13n3162/README.md) for a tractable knot test.
+
+The [review of Niedbala Giraudin’s proof](reviews/codex/GIRAUDIN_17NH0010647_20261130.md) checks smooth nonsliceness of `17nh_0010647`. The [signed surgery calculations](examples/17nh_0010647/negative_chain/README.md) also account for the remaining friends in the recorded sample.
+
+| Sub-investigation | Question and entry point |
+| --- | --- |
+| [01 · Obstruction search](01_obstruction_search/README.md) | Which surface, filtration or sliceness certificate could distinguish the selected sphere? [Branch register](01_obstruction_search/research-progress/REGISTER.md) |
+| [02 · Standard-sphere recognition](02_standard_sphere_recognition/README.md) | Which trace extension, handle cancellation, marked filling or geometric certificate could identify the same sphere with the standard one? [Branch register](02_standard_sphere_recognition/research-progress/REGISTER.md) |
+
 Every nontrivial connected sum with the signed knot is excluded as a one-fusion midpoint. The new upper movie has a [prime satellite midpoint](reviews/E26_AXIS_PATTERN_REPLAY.md). The independent [native genus test](reviews/E23_NATIVE_FORM_REPLAY.md) prescribes the signed rank-two covering form. [Prime-satellite closing](continuation-notes/CLOSING_PRIME_SATELLITE_20261129.md) · [Composite obstruction](reviews/E20_ONE_CROSSING_REPLAY.md)
 
 The [current closing](continuation-notes/CLOSING_REMOTE_STEM_20261129.md) records the two nonsplit links on the remote returning edge, the rank-three native obstruction to every single compression of the displayed source, and the framed order-four tower on the original opposite-switch immersion. The [two-switch closing](continuation-notes/CLOSING_TWO_SWITCH_LINK_20261129.md) retains the exact signed Floer calculation and product-return coverage.

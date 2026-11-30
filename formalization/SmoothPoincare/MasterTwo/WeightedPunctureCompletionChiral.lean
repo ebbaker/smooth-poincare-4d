@@ -43,7 +43,8 @@ private theorem formWedge_symm (t : PoleFibreScale) (a b : PoleTwoForm) :
   exact DFunLike.congr_fun (DFunLike.congr_fun h
     ((covariantExteriorBridge PoleModel 2).symm b)) ((covariantExteriorBridge PoleModel 2).symm a)
 
-private theorem formStar_symmetric (t : PoleFibreScale) (a b : PoleTwoForm) :
+/-- The physical Hodge star in degree two is symmetric for its fibre metric. -/
+theorem PoleFibreScale.formStar_symmetric (t : PoleFibreScale) (a b : PoleTwoForm) :
     t.formMetric (t.formStar a) b = t.formMetric a (t.formStar b) := by
   rw [t.formMetric_formStar, t.formMetric_symm a (t.formStar b), t.formMetric_formStar]
   exact formWedge_symm t a b
@@ -55,7 +56,7 @@ theorem PoleFibreScale.normalizedNegativePart_sq_le (t : PoleFibreScale) (a : Po
   let b := t.formStar a
   have hb : t.formMetric b b = t.formMetric a a := by
     change t.formMetric (t.formStar a) (t.formStar a) = _
-    rw [formStar_symmetric, t.formStar_formStar]
+    rw [t.formStar_symmetric, t.formStar_formStar]
   have hp := t.formMetric_nonneg (a + b)
   have hdiag : t.formMetric (a - b) (a - b) ≤ 4 * t.formMetric a a := by
     simp only [map_add, add_apply, hb, t.formMetric_symm b a] at hp

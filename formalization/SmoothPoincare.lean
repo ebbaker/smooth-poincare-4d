@@ -373,5 +373,14 @@ import SmoothPoincare.MasterTwo.WeightedScalarResolution
 import SmoothPoincare.MasterTwo.WeightedScalarResolutionDirect
 import SmoothPoincare.MasterTwo.WeightedScalarResolutionEnergy
 import SmoothPoincare.MasterTwo.WeightedMarkedRealization
+import SmoothPoincare.MasterTwo.WeightedGlobalComparison
+
+-- Partition domains, physical duality and the two midpoint arguments.
+import SmoothPoincare.MasterTwo.WeightedPartitionImport
+import SmoothPoincare.MasterTwo.WeightedPartitionCover
+import SmoothPoincare.MasterTwo.WeightedPartitionTarget
+import SmoothPoincare.MasterTwo.WeightedPotentialRepresentative
+import SmoothPoincare.MasterTwo.WeightedCylinderAdjoint
+import SmoothPoincare.MasterTwo.WeightedMidpointGeometry
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

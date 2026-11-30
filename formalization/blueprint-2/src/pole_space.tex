@@ -662,9 +662,244 @@ hypotheses. The Fredholm range is closed, its orthogonal complement is zero,
 and the kernel is zero.
 \end{proof}
 
+\begin{theorem}[The smooth three-frame on the marked negative bundle]
+\label{m2:pole-smooth-frame}
+\uses{m2:pole-marked-jet,m2:pole-negative-frame,m2:pole-marked-overlap}
+\lean{SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_smoothNegativeFrame, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_negativeFrame_reconstructs, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_fourRows}
+\leanok
+On one exterior of the original signed chart the projections of the three
+unit coordinate-positive two-forms form a smooth frame of the physical
+negative target. Synthesis and coefficient recovery are smooth in both
+arguments. In the resulting four output coordinates the scaled physical
+operator has scalar row $-Q^{ij}w_{ij}+b^jv_j$ and chiral row given by
+the three-frame matrix applied to $(w_{ij}-w_{ji})_{i<j}$.
+\end{theorem}
+\begin{proof}
+\leanok
+The leading three slots of the projected unnormalized forms give a matrix
+$N(Q)$ approaching the identity. Its inverse multiplied by $\sqrt2$ reads
+the coefficients of the projected unit forms. Reconstruction, the rank-three
+fibre law and the signed marked jet identify the output on every smooth test.
+\end{proof}
+
+\begin{theorem}[Coefficient convergence on translated cylinder patches]
+\label{m2:pole-annular-coefficients}
+\uses{m2:pole-smooth-frame,m2:pole-cartesian-metric,m2:pole-cylinder-coefficients}
+\lean{SmoothPoincare.MasterTwo.annularGram_rescale, SmoothPoincare.MasterTwo.annularDrift_rescale, SmoothPoincare.MasterTwo.markedEndCoefficient_frozen, SmoothPoincare.MasterTwo.markedEndCoefficient_translated_limit}
+\leanok
+On each compact coordinate patch of a translated cylinder slab, all mixed
+derivatives of every inverse-metric, chiral-matrix and scalar-drift
+coefficient converge uniformly to their frozen values and derivatives.
+This remains true after multiplication by a smooth local coordinate factor.
+\end{theorem}
+\begin{proof}
+\leanok
+Write $t=e^{-L}$ for a translation by $L$ and $x=u/t$ on a fixed annulus.
+The chart metric is evaluated at $tu/|u|^2$ and the reflection depends
+only on $u/|u|$. The Gram therefore extends smoothly in $(t,u)$ and is
+identically $I$ at $t=0$. In the drift, scaling the derivative in $x$
+cancels the inverse scale in $|x|$. Its smooth extension vanishes at
+$t=0$. Composition with $u=e^{z'}\theta(\omega)$, mixed differentiation
+at fixed $t$, and compactness give the assertion.
+\end{proof}
+
+\begin{theorem}[An elliptic comparison on the same marked bundles]
+\label{m2:pole-elliptic-comparison}
+\uses{m2:pole-annular-coefficients,m2:pole-smooth-frame,m2:pole-marked-overlap}
+\lean{SmoothPoincare.MasterTwo.markedGaugePrincipalSymbol_leibniz, SmoothPoincare.MasterTwo.markedScaledGaugePrincipalSymbol_bijective, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.ComparisonCutoff.comparison_eq_scaledGauge_on_core, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.ComparisonCutoff.comparison_eq_frozen_on_tail, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_ellipticComparison}
+\leanok
+There is a smooth cutoff comparison on global compactly supported tests.
+It agrees with $rD$ on the compact core and with the frozen operator in the
+marked frame on a full farther exterior. Every interpolated principal
+symbol is invertible at every nonzero real covector in the transition.
+\end{theorem}
+\begin{proof}
+\leanok
+The Leibniz rule identifies the true core symbol. A simple wedge in its
+kernel is self-dual and has zero exterior square. Positivity and the scalar
+orthogonality equation give injectivity, and the ranks agree. A cylinder
+covector $(\tau,\eta)$ corresponds to $\tau\theta+\eta$ with
+$\eta\perp\theta$. Compactness of unit covectors times the cutoff interval
+preserves the nonzero flat determinant on a common exterior. Place the
+cutoff there and synthesize the frozen output in the physical negative frame.
+\end{proof}
+
+\begin{theorem}[The separated smooth pencil on the unit three-sphere]
+\label{m2:pole-smooth-pencil}
+\uses{m2:pole-elliptic-comparison,m2:pole-direct-strip}
+\lean{SmoothPoincare.MasterTwo.flatAngularPencil_apply, SmoothPoincare.MasterTwo.markedFourRows_separated, SmoothPoincare.MasterTwo.hasFlatAngularMode_two_iff, SmoothPoincare.MasterTwo.mem_flatAngularExceptionalWeights_iff_intrinsic, SmoothPoincare.MasterTwo.not_mem_flatAngularExceptionalWeights}
+\leanok
+Let $S_j=\sigma_0(e_j)$ and $T_j=e_j-\theta_j\theta$. In the complexified
+four-slot frame the smooth angular pencil is
+\[
+ P(q)\psi=\sum_j S_j\big(q\theta_j\psi+d\psi(T_j)\big).
+\]
+For $e^{i\lambda z}$ one has $q=i\lambda$ and $\delta=-\Im\lambda$.
+Its exceptional weights avoid $(-3,0)$.
+\end{theorem}
+\begin{proof}
+\leanok
+Differentiate $e^{q\log r}\psi(x/r)$. Its scaled frozen output is
+$e^{q\log r}P(q)\psi$. Radial normalization extends every smooth sphere
+profile and only tangent derivatives enter the answer. A nonzero null
+profile therefore supplies a nonzero homogeneous flat solution of the
+same degree. Apply the direct strip theorem to its real and imaginary rows.
+\end{proof}
+
+\begin{lemma}[Physical weak tests and the two midpoint reductions]
+\label{m2:pole-weak-midpoint}
+\uses{m2:pole-smooth-pencil,m2:pole-weight-dual,m2:pole-marked-conditional,m2:pole-weight-cutoff}
+\lean{SmoothPoincare.MasterTwo.poleGaugeAdjointTest_represents, SmoothPoincare.MasterTwo.PoleGaugeWeakRepresentative.weakAdjointNull_iff, SmoothPoincare.MasterTwo.markedGauge_midpoint_primal_of_smooth, SmoothPoincare.MasterTwo.markedGauge_midpoint_adjoint_of_weak, SmoothPoincare.MasterTwo.midpointStokesCutoff_bound, SmoothPoincare.MasterTwo.midpointWeakCutoff_bound, SmoothPoincare.MasterTwo.markedGaugeInverse_of_angularFredholm}
+\leanok
+On compact target tests multiplication by $r^{2\delta+2}$ realizes the
+physical volume pairing in the Hilbert target. For represented vectors the
+range annihilator is characterized by the physical weak adjoint test.
+At the midpoint, primal smooth representation and strong vanishing imply
+a zero kernel. Adjoint weak representation and almost-everywhere vanishing
+imply a zero range annihilator. Under these conclusions, Fredholmness and
+closed-interval stability for the smooth pencil give the bounded inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+Use density on the two global test spaces. At $\delta=-3/2$ the two primal
+energy weights are reciprocal. A cutoff derivative of size $C/R$ therefore
+gives a Stokes error of order $R^{-1}$ under its integral majorant. At the
+compact pole the two-form mass is $s|\beta|_g^2\,dV_g$ for $s=1/r$.
+An annulus of volume $O(\epsilon^4)$ and the weak-error majorant give
+an $O(\sqrt\epsilon)$ error by weighted Young's inequality. The geometric
+weak identities and vanishings are separate inputs. The smooth pencil
+excludes the whole closed segment joining the midpoint and the chosen weight.
+\end{proof}
+
+\begin{lemma}[Finite partition on the original puncture]
+\label{m2:pole-partition-cover}
+\uses{m2:pole-marked-overlap,m2:pole-smooth-frame}
+\lean{SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_finiteSmoothCover,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sum_localizedPotentialJet,SmoothPoincare.MasterTwo.PartitionSobolevData.energy_bounds,SmoothPoincare.MasterTwo.physicalPartitionTarget_energy,SmoothPoincare.MasterTwo.physicalPartitionTargetEquiv,SmoothPoincare.MasterTwo.markedPartitionGaugeRealization_commutes}
+\leanok
+There is a finite smooth partition on the compact core and the end of the
+given marked atlas. At order zero the sum of the physical cutoff energies
+gives an equivalent completion. With the stated local frame, derivative and density
+comparisons, the partition jet norm on global tests gives the original
+completed source and target, with commuting bounded differential.
+\end{lemma}
+\begin{proof}
+\leanok
+Pull back a subordinate sphere partition by angular projection. Multiply by
+the smooth radial cutoff and use its complement on the core partition.
+In the derivative of each localized potential retain the cutoff derivative
+times its value. These terms sum to zero. Reconstruct the full jet on the
+overlap and use finite Cauchy--Schwarz to bound the uncut energy. The product
+rule gives the forward bound. The identity extends in both directions.
+\end{proof}
+
+\begin{lemma}[The complex partition operator and its physical dual]
+\label{m2:pole-partition-complex}
+\uses{m2:pole-partition-cover,m2:pole-weak-midpoint}
+\lean{SmoothPoincare.MasterTwo.markedTargetWeightIsometry,SmoothPoincare.MasterTwo.markedComplexPartitionOperator_test,SmoothPoincare.MasterTwo.markedComplexPartitionOperator_fredholm_iff,SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_productAdjointPair,SmoothPoincare.MasterTwo.markedProductAdjointField_weight}
+\leanok
+Multiplication by $r$ is a target isometry from coefficient weight
+$\delta-1$ to $\delta$. In finite partition coordinates the complex
+extension acts by $rD$ on real and imaginary tests. Its Fredholmness
+is invariant under the two completed changes of norm.
+On the end the product-density representative of the physical target
+dual $v$ is $w=\rho r^3 G_F v$.
+\end{lemma}
+\begin{proof}
+\leanok
+Both radius multipliers preserve the global tests. Extend them by density.
+Real Riesz representation in each component identifies the complexified
+Hilbert space with the complex-valued real linear functionals. Apply the
+real operator in both components and conjugate by the complexified norm
+equivalences. In the projected negative frame $dV_h=\rho r^4\,dz\,d\theta$,
+and $G_F$ is the scalar plus chiral Gram. Testing $rD$ contributes one
+factor of radius. The paper's primal weight is $-\delta$, so the dual norm
+takes $r^\delta w$, corresponding to physical weight $-3-\delta$.
+\end{proof}
+
+\begin{lemma}[Physical representatives and distributional tests]
+\label{m2:pole-distribution-tests}
+\uses{m2:pole-weak-midpoint,m2:pole-partition-complex}
+\lean{SmoothPoincare.MasterTwo.exists_poleGaugeWeakRepresentative,SmoothPoincare.MasterTwo.PoleGaugeWeakRepresentative.distribution_iff,SmoothPoincare.MasterTwo.markedWeakDifferential_limit,SmoothPoincare.MasterTwo.exists_representsMarkedValue,SmoothPoincare.MasterTwo.markedScalarGreen,SmoothPoincare.MasterTwo.RepresentsMarkedValue.ker_iff}
+\leanok
+Every completed physical target vector admits a complementary-weight
+representative. It annihilates the range precisely when
+$df+\sqrt2 d_h^*\beta=0$ distributionally. The derivative of a completed
+potential is the limit on every physical negative test. Each completed
+potential has a value representative. Given a full family of smooth test transposes, its value satisfies $Da=0$ weakly on the puncture
+exactly when the completed potential belongs to the kernel.
+\end{lemma}
+\begin{proof}
+\leanok
+Choose smooth target approximants with summable successive distances.
+An $L^2$ majorant for the sum of the pointwise weighted increments gives
+almost-everywhere convergence in the physical fibre. Negative chirality
+passes to the limit. Multiplication by the squared target weight realizes
+the unweighted integral on all global tests by dominated convergence.
+For the primal, use boundedness of the completed differential and test
+the limit. Compact-support integration by parts gives the scalar row,
+and Green's identity on smooth tests passes to the represented value.
+\end{proof}
+
+\begin{lemma}[The harmonic primitive on the puncture]
+\label{m2:pole-primal-limit}
+\uses{m2:pole-distribution-tests}
+\lean{SmoothPoincare.MasterTwo.midpoint_radial_oscillation,SmoothPoincare.MasterTwo.midpoint_angular_oscillation,SmoothPoincare.MasterTwo.midpoint_primitive_common_limit,SmoothPoincare.MasterTwo.midpoint_potential_eq_zero_of_oscillation}
+\leanok
+For a supplied exact midpoint potential, radial and angular oscillation
+bounds of order $R^{-1/2}$ give a single limit of its primitive. A two-sided
+maximum-principle comparison on an exhaustion then kills the potential.
+\end{lemma}
+\begin{proof}
+\leanok
+Integrate a radial derivative bounded by $CR^{-3/2}$ along a ray and
+control the oscillation on the entire link at fixed radius. Apply the
+comparison to both signs of the primitive minus its limiting value.
+\end{proof}
+
+\begin{lemma}[Adjoint scalar and the compact two-form]
+\label{m2:pole-compact-adjoint}
+\uses{m2:pole-distribution-tests}
+\lean{SmoothPoincare.MasterTwo.midpoint_weak_adjoint_scalar_test,SmoothPoincare.MasterTwo.midpoint_weak_adjoint_wedge_test,SmoothPoincare.MasterTwo.midpoint_weak_adjoint_compact_mass,SmoothPoincare.MasterTwo.midpoint_compact_weak_test,SmoothPoincare.MasterTwo.midpoint_compact_exact_negative_eq_zero_of_stokes}
+\leanok
+A physical midpoint adjoint null pair has weakly harmonic scalar. Once
+the scalar vanishes, the two-form satisfies the compact-metric wedge
+test on the puncture and has finite $r^{-1}$-weighted compact-metric
+mass. The chart cutoff hypotheses imply the uncut test identity.
+For a smooth exact negative extension, compact Stokes implies vanishing.
+\end{lemma}
+\begin{proof}
+\leanok
+Test against $d\phi$ and use $d^2=0$. Negative chirality gives the sign in
+the remaining wedge test. The conformal two-form pairing cancels the volume
+change. At compact radius $s=1/r$, the $s$-weighted mass and annular
+volume bound control the cutoff error by $O(\sqrt\epsilon)$. On the
+closed manifold, $d(b\wedge\beta)=\beta\wedge\beta$ for a primitive $b$.
+The integral of the right hand side is the negative of the squared mass.
+\end{proof}
+
+\begin{lemma}[Conditional inverse from physical null distributions]
+\label{m2:pole-physical-stability}
+\uses{m2:pole-smooth-pencil,m2:pole-partition-complex,m2:pole-primal-limit,m2:pole-compact-adjoint}
+\lean{SmoothPoincare.MasterTwo.hilbertComplexOperator_range_pair,SmoothPoincare.MasterTwo.isClosed_real_range_of_complexFredholm,SmoothPoincare.MasterTwo.markedInverse_of_complexFredholm_physicalStability}
+\leanok
+Suppose the complex Fredholm import holds at the chosen weight, the
+primal and complementary-weight physical null fields are stable to the
+midpoint, each primal null vector has its stated smooth representative,
+and both geometric midpoint null classes vanish. Then the actual real
+completed $D$ has a bounded inverse for $-3<\delta<0$.
+\end{lemma}
+\begin{proof}
+\leanok
+The pencil excludes the entire closed segment to the midpoint. Stability
+compares the same distributions at different weights. Real closed range
+follows by taking the preimage of the complex range under inclusion of
+the real component. The physical midpoint conclusions give injectivity
+and zero range annihilator, hence surjectivity.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-marked-conditional}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-physical-stability}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -674,11 +909,10 @@ $L^2_{\delta-1}$. The end uses the inherited orientation and the
 norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
 \end{lemma}
 \begin{proof}
-The two preceding marked theorems identify the first-order action and transport
-the completed map in the product norms. To apply the cylinder theorem,
-construct the elliptic comparison on the smooth bundles and identify its
-translation-invariant pencil with the homogeneous flat equation. Lockhart--McOwen,
-Theorem~6.2 and Lemma~7.1, supply Fredholmness and stability. At
+The smooth comparison and separated sphere pencil above identify the end
+system. Assemble the chart frame and first-jet comparisons into the
+finite-partition data, supply primal regularity and apply Lockhart--McOwen,
+Theorem~6.2 and Lemma~7.1. For the remaining geometric vanishings at
 $\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
 the differential of a harmonic function with a common limit at infinity.
 The dual weight is $-3-\delta$. Its decaying harmonic scalar vanishes, and

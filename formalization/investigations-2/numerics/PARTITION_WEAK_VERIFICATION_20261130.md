@@ -1,0 +1,36 @@
+# Verification of the partition domains and represented physical equations
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. The recorded lead configuration is GPT-6.2 Astra/ultra. Bounded implementation and blueprint checks were assigned GPT-6.2 Sol/ultra; the separate mathematical review was assigned GPT-6.2 Astra/ultra. Actual backend serving settings are unavailable. The input is `bcacf7aa9e3b53827c6f4cd542049ed4cb6f4113` plus the reviewed smooth-pencil working files. [B02 derivation](../01_pole_space_and_recognition/notes/B02_PARTITION_AND_PHYSICAL_DUAL_20261130.md) · [Requests and ownership](../01_pole_space_and_recognition/research-progress/handoffs/REQUEST_M2F_01_PARTITION_WEAK_20261130.md)
+
+## Pinned build
+
+From `formalization/`, `lake build` completed successfully with 12,273 jobs. The environment uses Lean `v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. Both installed revisions match. The toolchain file, Lake configuration and manifest, original pole data, scientific A1 source and master manuscript match the intake checkout. The earlier chiral completion module now exposes the symmetry of the physical two-form star, used in the distribution and compact wedge calculations. [Build log](PARTITION_WEAK_LAKE_BUILD_20261130.txt) · [Lake manifest](../../lake-manifest.json)
+
+## Public types and axioms
+
+The inventory reads the pinned Lean environment’s per-module constant tables, selects public, noninternal names in all thirteen new modules, and adds the newly exposed physical star symmetry. The public probe imports only `SmoothPoincare`. It prints the type and kernel axiom report for each of the 183 distinct names, including generated declarations and structure fields. All 183 reports list exactly `propext`, `Classical.choice` and `Quot.sound`. No new project axiom or proof placeholder occurs. Run `lake env lean investigations-2/numerics/PUBLIC_PARTITION_WEAK_AUDIT_20261130.lean` from the package directory to reproduce the 261,471-byte report, SHA-256 `34891be099325adff5bc614f065a9f920bd58e05cc57e3181a154665ba8e60cd`. [Probe](PUBLIC_PARTITION_WEAK_AUDIT_20261130.lean) · [Report](PUBLIC_PARTITION_WEAK_AUDIT_20261130.txt)
+
+Replaying the prior smooth-pencil public probe from the same package and relative path produced the prior 219-name report byte for byte, SHA-256 `aabdcb45dc472fab2f37d53353608b20780b5bb9d06f92d263d1d91e1acfddac`. [Prior report](PUBLIC_SMOOTH_PENCIL_AUDIT_20261130.txt)
+
+## What the public types establish
+
+| Interface | Checked evidence and scope |
+| --- | --- |
+| Finite atlas and local norms | The original marked puncture has a finite subordinate smooth core and product cover, with a common changeover and derivative cancellation. On the whole puncture the sum of intrinsic order-zero cutoff energies gives a canonically equivalent target. At order one the finite reconstruction estimate includes the derivative of the cutoff. The coordinate partition completion equivalences require explicit local frame, density and jet data. |
+| Radius and complexification | The Hilbert target isometry shifts the target index by any real difference. At shift one it sends the unscaled differential to the actual cylinder differential. Complexifying the real norm changes gives equivalent Fredholm statements on the two completed complex maps and the exact action on real/imaginary tests. |
+| Physical adjoint | Against product volume the dual field has factor ρr³ and the full scalar/negative Gram. On the marked exterior the mixed identity holds for arbitrary pairs of triples in the original frame. The opposite cylinder weight gives the physical complementary exponent −3−δ. |
+| Weak equations | Every target vector has an a.e. negative physical representative with finite complementary mass and unweighted pairings on all compact smooth tests. Every source vector has a tangent value representative tested by the same approximating sequence against every compact covector. The completed primal derivative has a unique limit on each negative test. Its represented transposed equation uses a full Green family, with the scalar identity proved. The inverse criterion separately requires smooth physical representation of a primal kernel vector including its weak first jet. |
+| Two midpoint arguments | The primal common-limit and exhaustion steps use a primitive on the puncture and explicit geometric bounds. For the adjoint, exact potentials test the scalar Laplacian. After scalar vanishing the compact conformal mass and weak wedge identity are proved on the puncture. The uncut compact test follows from the chart cutoff and density hypotheses. A smooth negative extension admitting a primitive vanishes under compact Stokes, or by testing the global weak equation against that primitive. |
+| Analytic boundary | Lockhart–McOwen Theorem 6.2 and Lemma 7.1 are external analytic suppliers. Geometric construction of the entire local chart comparison, primal regularity, and the two complete midpoint vanishings remain open in Lean. The general weighted inverse, full A1, recognition and universal zero-free existence keep their previous status. |
+
+[Non-author review](../reviews/PARTITION_WEAK_REVIEW_20261130.md) · [Independent public challenges](PARTITION_WEAK_CHALLENGES_20261130.lean)
+
+## Independent challenges and blueprint rebuild
+
+The non-author reviewer accepted the stated scope and confirmed the restored partition formulas in both handoffs. Twelve independent examples passed through `import SmoothPoincare`. They include a two-patch energy check, two links on the actual far cylinder, a mixed chiral Gram with nonunit radius, complex range splitting, arbitrary physical value representation and the two midpoint reductions. The reviewer matched all 151 independently inventoried source interfaces to the canonical audit, then replayed its full 183-name output byte for byte. [Signed disposition](../reviews/PARTITION_WEAK_REVIEW_20261130.md) · [Challenge source](PARTITION_WEAK_CHALLENGES_20261130.lean)
+
+`make -C formalization/blueprint-2` rebuilt the 23-page print edition, HTML and dependency graph. The independent blueprint check verified all 85 PDF theorem destinations, 882 local HTML links and 201 distinct Lean links against compiled source lines. The 99 rendered edges give paths for all 135 declared dependencies. All six new nodes carry both marks, and all 29 declarations linked from them passed public type/axiom checks. The weighted inverse, pole-space equivalence, splitting, recognition and universal existence retain their open proof status. The verifier inspected the complete page contact sheet and the changed pages at reading size. [Build log](PARTITION_WEAK_BLUEPRINT_BUILD_20261130.txt) · [Detailed blueprint check](PARTITION_WEAK_BLUEPRINT_CHECKS_20261130.json)
+
+## Repository-wide check
+
+The repository hygiene scan examined 25 branches and 37,426 relative links. It reported five broken path-and-line links, all in the parallel embedded-surface investigation’s unregistered partial chat record. The scan reported no broken link in this formalization. A separate Git whitespace check also flagged whitespace in the verbatim output of the current and inherited blueprint builds.
