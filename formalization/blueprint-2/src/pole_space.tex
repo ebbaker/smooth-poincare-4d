@@ -1011,9 +1011,140 @@ adjoint weight is $-3-\delta$. The two external analytic inputs remain
 explicit in the implication.
 \end{proof}
 
+\begin{lemma}[Ordinary Sobolev energies of the global complex tests]
+\label{m2:pole-ordinary-sobolev}
+\uses{m2:pole-atlas-norms,m2:pole-partition-complex}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.ordinarySourceLIntegral_compare,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.ordinaryTargetLIntegral_compare,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.ordinarySourceCauchy_iff,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.ordinaryTargetCauchy_iff,SmoothPoincare.MasterTwo.finiteSobolevSum_bounds,SmoothPoincare.MasterTwo.denseRange_complexSobolevTest,SmoothPoincare.MasterTwo.complexSobolevTest_energy,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_unique}
+\leanok
+The original global tests have equivalent ordinary coordinate and atlas
+energies and the same complex Cauchy sequences. Pairs of such tests are dense in the complex completions.
+The bounded complex operator sending both components to $rD$ of those
+components is unique.
+\end{lemma}
+\begin{proof}
+\leanok
+Differentiate each localized source in compact or logarithmic angular
+coordinates. Sum the finite patch comparisons. The target uses a smooth
+negative readout on each compact support and the signed product frame on
+the end. Compare the sum of the component norms with their quadratic sum
+and apply density in both real components.
+\end{proof}
+
+\begin{lemma}[Hermitian current of the radius-scaled operator]
+\label{m2:pole-hermitian-current}
+\uses{m2:pole-ordinary-sobolev,m2:pole-full-green,m2:pole-physical-stability}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalAdjoint_representation,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.hermitian_test_formula,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalTranspose_test,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreAdjointCurrent_chart,SmoothPoincare.MasterTwo.markedProductAdjoint_weighted_bounds,SmoothPoincare.MasterTwo.eventually_productAdjoint_inverse}
+\leanok
+Every continuous complex target dual acts through two represented
+physical fields. Its transpose on global source tests pairs $D$ of the
+test with these fields. On a compact chart the target current has density
+$(J/r)(f,\langle b_j,\beta\rangle_h)$, and on the end its product
+density is $\rho r^3(f,G_-b)$ with physical weight $-3-\delta$.
+\end{lemma}
+\begin{proof}
+\leanok
+For real currents $T_1,T_2$, the value at $a+ib$ is
+$T_1(a)+T_2(b)+i(T_1(b)-T_2(a))$. On the image of $rD$ the reciprocal
+radius cancels. The signed Gram tends to the identity and is invertible
+on a common exterior.
+\end{proof}
+
+\begin{lemma}[Classical null jet from a smooth physical value]
+\label{m2:pole-smooth-null-value}
+\uses{m2:pole-covariant-jet,m2:pole-full-green}
+\lean{SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.smooth_covariant_eq_of_smooth_value,SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.eq_zero_iff_value_ae_zero,SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.smooth_primalNull_of_fullTranspose,SmoothPoincare.MasterTwo.markedGauge_regular_of_smooth_distributional_value}
+\leanok
+A represented completion vector is zero exactly when its physical value vanishes
+almost everywhere. If a transpose-null value agrees almost everywhere
+with a smooth one-form, its derivative is the classical covariant
+derivative, its weighted norm is finite and it solves $Da=0$ pointwise.
+\end{lemma}
+\begin{proof}
+\leanok
+Localize the weak derivative identity in smooth frames and compare with
+the classical Green identity. Apply the joint energy identity and the
+original compact-test approximation.
+\end{proof}
+
+\begin{lemma}[Primal Stokes on the puncture]
+\label{m2:pole-primal-stokes}
+\uses{m2:pole-smooth-null-value,m2:pole-punctured-harmonic}
+\lean{SmoothPoincare.MasterTwo.midpoint_primal_cutoff_stokes,SmoothPoincare.MasterTwo.midpoint_primal_cutoff_error_integral_le,SmoothPoincare.MasterTwo.exists_midpoint_primal_radial_cutoff_bound,SmoothPoincare.MasterTwo.midpoint_primal_exteriorDerivative_zero,SmoothPoincare.MasterTwo.midpoint_primal_kernel_of_regularity_and_primitive}
+\leanok
+On the marked puncture, a smooth one-form with finite midpoint
+source norm and zero chiral row has $da=0$.
+\end{lemma}
+\begin{proof}
+\leanok
+The differential is self-dual. Apply signed Stokes to
+$\chi_R a\wedge da$ on the puncture. The absolute cutoff error is at
+most $C/R$ times the midpoint energy. The nonnegative bulk bounds the
+energy on each fixed compact localization. A smooth-value supplier, a
+punctured primitive and the two end oscillation estimates then imply a
+zero completed midpoint kernel.
+\end{proof}
+
+\begin{lemma}[The adjoint scalar and the compact pole test]
+\label{m2:pole-scalar-removal}
+\uses{m2:pole-primal-stokes,m2:pole-compact-chart-test,m2:pole-compact-adjoint}
+\lean{SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_caccioppoli,SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_zero_of_weighted_energy,SmoothPoincare.MasterTwo.compactPoleTestCoefficients_bound,SmoothPoincare.MasterTwo.compactPoleBallVolume_weak_adjoint_wedge,SmoothPoincare.MasterTwo.midpoint_adjoint_removal_of_smooth_scalar}
+\leanok
+Assume the marked compact geometry and connected puncture. If the
+midpoint adjoint scalar agrees almost everywhere with a smooth function,
+it vanishes almost everywhere. The same two-form satisfies the signed
+uncut wedge test across the pole on a fixed original compact chart ball.
+\end{lemma}
+\begin{proof}
+\leanok
+Test scalar harmonicity with $\chi_R^2 f$. The gradient error tends to
+zero and a nonzero constant has infinite weighted mass. Transfer the
+scalar-free weak equation to the compact metric. The true cut test and
+annular error bound give the integral identity by passage to the limit.
+\end{proof}
+
+\begin{lemma}[Weak adjoint closure on the compact manifold]
+\label{m2:pole-global-wedge}
+\uses{m2:pole-scalar-removal,m2:pole-compact-adjoint}
+\lean{SmoothPoincare.MasterTwo.compactPole_weak_adjoint_wedge_global,SmoothPoincare.MasterTwo.compact_adjoint_zero_of_smooth_exact,SmoothPoincare.MasterTwo.midpoint_adjoint_rangeOrthogonal_of_regularity_exactness}
+\leanok
+The scalar-free midpoint field satisfies the integrable zero wedge
+identity for every smooth one-form on the original compact manifold.
+A smooth negative compact representative with an exact primitive
+vanishes. With scalar regularity, compact regularity and exactness
+supplied for weak null fields, the original midpoint range orthogonal is zero.
+\end{lemma}
+\begin{proof}
+\leanok
+Split the test with a smooth bump equal to one near the pole. Apply the
+compact ball identity to one piece and the punctured weak equation to
+the complementary piece. Test with the supplied primitive and use
+negative chirality to obtain zero energy. Restriction to the open
+puncture and absolute continuity of conformal volume transfer the
+almost-everywhere zero field back to the original physical dual.
+\end{proof}
+
+\begin{lemma}[Single-weight Fredholmness and closed-segment null distributions]
+\label{m2:pole-null-distributions}
+\uses{m2:pole-hermitian-current,m2:pole-smooth-null-value,m2:pole-smooth-pencil,m2:pole-atlas-import}
+\lean{SmoothPoincare.MasterTwo.markedPrimalNullValues,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalAdjointNullTests,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_kernel_pair,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.kernel_and_annihilator_of_null_inclusions,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_null_distributions}
+\leanok
+Assume Fredholmness of the complex atlas operator at the single paper
+weight $\sigma=-\delta$, persistence of the same primal and formal-adjoint
+null distributions to $3/2$ on the closed exception-free segment, and
+vanishing of the physical midpoint kernel and range orthogonal. For
+$-3<\delta<0$ the original real completed $D$ has a bounded inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+The single-weight input of Theorem~6.2 gives closed range. The independent
+Lemma~7.1 input transports physical values and restrictions of dual
+currents to fixed complex target tests. Density detects a zero functional.
+The two midpoint vanishings then give injectivity and surjectivity.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-atlas-import}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -1023,16 +1154,16 @@ $L^2_{\delta-1}$. The end uses the inherited orientation and the
 norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
 \end{lemma}
 \begin{proof}
-The smooth comparison and separated sphere pencil above identify the end
-system. Match the finite atlas operator and its physical transpose to the
-analytic domains, supply null regularity and apply Lockhart--McOwen,
-Theorem~6.2 and Lemma~7.1. For the remaining geometric vanishings at
-$\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
-the differential of a harmonic function with a common limit at infinity.
-The dual weight is $-3-\delta$. Its decaying harmonic scalar vanishes, and
-the remaining chiral form extends across the puncture by the cutoff estimate
-$O(\epsilon^{3-b})$ for compact growth $O(|y|^{-b})$, $b<3$.
-Use $H^2(M;\mathbb R)=0$ and stability throughout the interval.
+Supply the matched applications of Lockhart--McOwen at the single
+weight and on the closed interval. At the midpoint, interior regularity
+upgrades the weak primal value and the adjoint scalar. Primal Stokes
+gives a closed one-form. Supply its punctured primitive and the annular
+control for a common end limit, then apply harmonic uniqueness.
+The scalar energy argument leaves a negative two-form whose weak wedge
+equation extends across the compact pole. Supply compact elliptic
+regularity and an exact primitive from $H^2(M;\mathbb R)=0$. The
+global weak test with that primitive gives zero signed energy.
+The resulting midpoint vanishings enter the conditional inverse above.
 \end{proof}
 
 \begin{proposition}[Existence, exhaustion and leading coefficient]

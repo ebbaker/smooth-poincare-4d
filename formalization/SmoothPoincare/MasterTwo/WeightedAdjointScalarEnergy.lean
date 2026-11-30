@@ -26,16 +26,20 @@ variable {H M : Type*} [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H
   {C : SmoothPoleChart I M p} [SigmaCompactSpace (poleOpen p)]
   (d : RiemannianHodgeContract I g ν p s) (e : MarkedEndRadius I C)
 
+private local instance : MeasurableSpace PoleModel := borel _
+private local instance : BorelSpace PoleModel := ⟨rfl⟩
 private local instance : MeasurableSpace (poleOpen p) := borel _
 private local instance : BorelSpace (poleOpen p) := ⟨rfl⟩
 local notation "μ" => poleGaugeVolume I e g
 local notation "gₑ" => poleEndMetric I g p e.logFactor e.smooth_logFactor
 local notation "∇" => gradientFun gₑ
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem continuous_grad_inner (F G : C^∞⟮I, poleOpen p; ℝ⟯) :
     Continuous (fun x => (gₑ).inner x (∇ F x) (∇ G x)) :=
-  (DifferentialGeometry.Geometry.Metric.contMDiff_metric_inner gₑ (gradG gₑ F) (gradG gₑ G)).continuous
+  TangentBundle.continuous_g_inner_of_smooth_sections gₑ (gradG gₑ F) (gradG gₑ G)
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem compact_grad_energy (χ : C^∞⟮I, poleOpen p; ℝ⟯)
     (hχ : HasCompactSupport (⇑χ)) :
     HasCompactSupport (fun x => (gₑ).inner x (∇ χ x) (∇ χ x)) := by
@@ -44,12 +48,9 @@ private theorem compact_grad_energy (χ : C^∞⟮I, poleOpen p; ℝ⟯)
   apply subset_tsupport
   contrapose! hx
   have hz : ∇ χ x = 0 := Function.notMem_support.mp hx
-  exact Function.notMem_support.mpr (by rw [hz, map_zero, zero_apply])
+  exact Function.notMem_support.mpr (by rw [hz, map_zero])
 
-private theorem compact_explicit_mul {F G : poleOpen p → ℝ}
-    (hF : HasCompactSupport F) : HasCompactSupport (fun x => F x * G x) :=
-  hF.mul_right
-
+set_option maxHeartbeats 850000 in
 /-- Test the smooth midpoint adjoint scalar with the square of any compact
 smooth cutoff times that scalar. The localized gradient bound has constant four. -/
 theorem midpoint_adjoint_scalar_caccioppoli
@@ -68,7 +69,7 @@ theorem midpoint_adjoint_scalar_caccioppoli
     apply subset_tsupport
     contrapose! hx
     exact Function.notMem_support.mpr (by simp [Function.notMem_support.mp hx])
-  have hφ : HasCompactSupport (⇑φ) := compact_explicit_mul hχ₂
+  have hφ : HasCompactSupport (⇑φ) := hχ₂.mul_right
   have hE : Integrable E μ :=
     Continuous.integrable_of_hasCompactSupport_riemannianVolumeMeasure gₑ
       ((χ.contMDiff.continuous.pow 2).mul (continuous_grad_inner e F F)) hχ₂.mul_right
@@ -79,11 +80,14 @@ theorem midpoint_adjoint_scalar_caccioppoli
     Continuous.integrable_of_hasCompactSupport_riemannianVolumeMeasure gₑ
       (χ.contMDiff.continuous.mul (F.contMDiff.continuous.mul (continuous_grad_inner e F χ))) hχ.mul_right
   have htest (x : poleOpen p) : (gₑ).inner x (∇ F x) (∇ φ x) = E x + 2 * T x := by
-    change (gₑ).inner x (∇ F x) (∇ (fun y => χ y ^ 2 * F y) x) = _
-    rw [gradientFun_mul gₑ ((χ.contMDiff.mdifferentiable (by simp) x).pow 2)
-      (F.contMDiff.mdifferentiable (by simp) x)]
-    rw [gradientFun_pow gₑ 1 (χ.contMDiff.mdifferentiable (by simp) x)]
-    simp only [E, T, _root_.add_apply, _root_.smul_apply, smul_eq_mul, Nat.cast_ofNat, pow_one]
+    have hφfun : (⇑φ) = (fun y : poleOpen p => χ y ^ 2 * F y) := rfl
+    have hc := χ.contMDiff.mdifferentiable (by simp) x
+    have hf := F.contMDiff.mdifferentiable (by simp) x
+    have hmul := gradientFun_mul (I := I) (f := fun y : poleOpen p => χ y ^ 2)
+      (h := ⇑F) gₑ (hc.pow 2) hf
+    have hpow := gradientFun_pow (I := I) (f := ⇑χ) gₑ 1 hc
+    rw [hφfun, hmul, hpow]
+    simp only [E, T, map_add, map_smul, smul_eq_mul, pow_one]
     ring
   have hg := green_first_integral_inner_grad_eq_neg_integral_smul_laplacian gₑ F.contMDiff φ.contMDiff hφ
   have hlap := (midpoint_weak_adjoint_scalar_test d e F β hnull φ hφ).2
@@ -100,6 +104,7 @@ theorem midpoint_adjoint_scalar_caccioppoli
     dsimp [T,E,B]
     nlinarith [hsq]
   have hineq := integral_mono (hT.const_mul (-4)) (hE.add (hB.const_mul 4)) hn
+  change (∫ x, -4 * T x ∂μ) ≤ (∫ x, E x + 4 * B x ∂μ) at hineq
   rw [integral_add hE (hB.const_mul 4), integral_const_mul, integral_const_mul] at hineq
   change (∫ x, E x ∂μ) ≤ 4 * ∫ x, B x ∂μ
   linarith only [hz, hineq]
@@ -131,25 +136,27 @@ private theorem midpoint_adjoint_scalar_mass
       Real.norm_of_nonneg (mul_nonneg (Real.rpow_nonneg hp.le _) (Real.sqrt_nonneg _)),
       mul_pow, Real.sq_sqrt (hq x), ← mul_assoc, pow_two, ← Real.rpow_add hp, ← Real.rpow_add hp,
       show -4 + (- -(3/2 : ℝ) + - -(3/2 : ℝ)) = -1 by norm_num, Real.rpow_neg_one]
-  apply hqint.mono' (e.smooth.continuous.inv₀ (fun x => (e.positive x).ne')).aestronglyMeasurable.mul
-    (F.contMDiff.continuous.pow 2).aestronglyMeasurable
+  apply hqint.mono' (((e.smooth.continuous.inv₀ (fun x => (e.positive x).ne')).mul
+    (F.contMDiff.continuous.pow 2)).aestronglyMeasurable)
   apply Eventually.of_forall
   intro x
+  change ‖(e.radius x)⁻¹ * F x ^ 2‖ ≤ (e.radius x)⁻¹ * q x
   rw [Real.norm_of_nonneg (mul_nonneg (inv_nonneg.mpr (e.positive x).le) (sq_nonneg _))]
   exact mul_le_mul_of_nonneg_left (le_add_of_nonneg_right
     (((d.scale x.val).conformal (e.logFactor x)).formMetric_nonneg _)) (inv_nonneg.mpr (e.positive x).le)
 
+omit [I.Boundaryless] [SigmaCompactSpace (poleOpen p)] in
 private theorem radial_cutoff_grad_zero {R : ℝ} (hR : 0 < R) {x : poleOpen p}
     (hx : 2*R < e.radius x) : ∇ (midpointPrimalRadialCutoff e R) x = 0 := by
   have he : (⇑(midpointPrimalRadialCutoff e R)) =ᶠ[𝓝 x] fun _ => 0 := by
     filter_upwards [(e.smooth.continuous.continuousAt.preimage_mem_nhds (Ioi_mem_nhds hx))] with y hy
     exact midpointPrimalRadialCutoff_zero e hR (le_of_lt hy)
-  exact DifferentialGeometry.Geometry.Connection.gradFun_eq_zero_of_eventuallyEq_zero gₑ he
+  exact gradFun_eq_zero_of_eventuallyEq_zero gₑ he
 
 private theorem midpoint_adjoint_scalar_cutoff_error_bound
     (A : MarkedCartesianAtlas C e g) (F : C^∞⟮I, poleOpen p; ℝ⟯)
     (hM : Integrable (fun x => (e.radius x)⁻¹ * F x ^ 2) μ)
-    {K R : ℝ} (hK : 0 ≤ K) (hR : 0 < R)
+    {K R : ℝ} (_hK : 0 ≤ K) (hR : 0 < R)
     (hχ : ∀ x, midpointPrimalCutoffDerivativeLength e g (midpointPrimalRadialCutoff e R) x ≤ K/R) :
     (∫ x, F x ^ 2 * (gₑ).inner x (∇ (midpointPrimalRadialCutoff e R) x)
       (∇ (midpointPrimalRadialCutoff e R) x) ∂μ) ≤
@@ -164,7 +171,7 @@ private theorem midpoint_adjoint_scalar_cutoff_error_bound
   have hb (x : poleOpen p) : B x ≤ (2 * K^2 / R) * P x := by
     by_cases hx : 2*R < e.radius x
     · dsimp only [B]
-      rw [radial_cutoff_grad_zero e hR hx, map_zero, zero_apply, mul_zero]
+      rw [radial_cutoff_grad_zero e hR hx, map_zero, mul_zero]
       exact mul_nonneg (by positivity) (mul_nonneg (inv_nonneg.mpr (e.positive x).le) (sq_nonneg _))
     have hc := hχ x
     change Real.sqrt ((gₑ).inner x (polePotentialSharp I gₑ (DifferentialForm.ofFunctionMap χ).exteriorDerivative x)
@@ -193,7 +200,10 @@ private theorem radial_localized_energy_integrable
   intro x hx
   apply subset_tsupport
   contrapose! hx
-  exact Function.notMem_support.mpr (by simp [Function.notMem_support.mp hx])
+  have hz : χ x = 0 := Function.notMem_support.mp hx
+  apply Function.notMem_support.mpr
+  change χ x ^ 2 * (gₑ).inner x (∇ F x) (∇ F x) = 0
+  rw [hz, zero_pow (by decide), zero_mul]
 
 /-- The finite midpoint scalar mass and controlled radial cutoffs force
 the gradient of the smooth adjoint scalar to vanish on the puncture. -/
@@ -251,3 +261,112 @@ theorem midpoint_adjoint_scalar_gradient_zero_of_radial_cutoff_bound
   rw [midpointPrimalRadialCutoff_one e hR₀ (by dsimp [R₀]; linarith), one_pow, one_mul] at hx
   by_contra hnzero
   exact ((gₑ).pos x _ hnzero).ne' hx
+
+variable [T2Space (TangentBundle I M)] [CompactSpace M]
+
+private theorem midpoint_weight_lintegral_top
+    (F₀ : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F₀).chart)
+    (ho : ∀ u v, g.inner p (F₀ u) (F₀ v) = inner ℝ u v) :
+    (∫⁻ x, ENNReal.ofReal ((e.radius x)⁻¹) ∂μ) = ⊤ := by
+  obtain ⟨R, η, hR, _, hchange⟩ := MarkedEndRadius.physicalCylinderIntegral C e g F₀ hn ho
+  obtain ⟨_, _, hρ⟩ := markedGaugeCoefficient_bounds g C F₀ hn ho 0 0
+  obtain ⟨L, hL⟩ := eventually_atTop.mp (eventually_comap.mp hρ)
+  let Z := max 0 (max (Real.log R) (Real.log (max 1 L)))
+  let T := η '' {x : PoleModel | R < ‖x‖}
+  have hconv (x : poleOpen p) :
+      ENNReal.ofReal ((e.radius x ^ 4)⁻¹) * ENNReal.ofReal (e.radius x ^ (3 : ℝ)) * 1 =
+        ENNReal.ofReal ((e.radius x)⁻¹) := by
+    rw [mul_one, ← ENNReal.ofReal_mul (by positivity), show (3 : ℝ) = (3 : ℕ) by norm_num,
+      Real.rpow_natCast]
+    congr 1
+    field_simp [(e.positive x).ne']
+  have htail := hchange (3 : ℝ) (fun _ => 1) measurable_const
+  simp only [hconv, mul_one] at htail
+  let H := fun (θ : sphere (0 : PoleModel) 1) (z : ℝ) =>
+    ENNReal.ofReal (Real.exp (3*z)) *
+      ENNReal.ofReal (cartesianVolumeRatio (invertedCartesianGram g C (Real.exp z • (θ : PoleModel))))
+  have hlong (θ : sphere (0 : PoleModel) 1) :
+      (∫⁻ z in Ioi (Real.log R), H θ z) = ⊤ := by
+    apply top_unique
+    have hz0 : 0 ≤ Z := le_max_left ..
+    have hzR : Real.log R ≤ Z := (le_max_left ..).trans (le_max_right ..)
+    have hzL : Real.log (max 1 L) ≤ Z := (le_max_right ..).trans (le_max_right ..)
+    have hcomp (z : ℝ) (hz : z ∈ Ioi Z) : ENNReal.ofReal (1/2) ≤ H θ z := by
+      let x := Real.exp z • (θ : PoleModel)
+      have hnorm : ‖x‖ = Real.exp z := by
+        simp [x, norm_smul, norm_eq_of_mem_sphere θ, abs_of_pos (Real.exp_pos _)]
+      have hLx : L ≤ ‖x‖ := by
+        rw [hnorm]
+        apply (le_max_right ..).trans
+        exact (Real.log_le_iff_le_exp (by positivity : 0 < max 1 L)).mp (hzL.trans hz.le)
+      have hρx := (hL ‖x‖ hLx x rfl).1
+      have he : 1 ≤ Real.exp (3*z) := Real.one_le_exp (mul_nonneg (by norm_num) (hz0.trans hz.le))
+      change _ ≤ ENNReal.ofReal (Real.exp (3*z)) * ENNReal.ofReal _
+      simpa using mul_le_mul' (ENNReal.ofReal_le_ofReal he) (ENNReal.ofReal_le_ofReal hρx)
+    calc
+      ⊤ = ∫⁻ z in Ioi Z, ENNReal.ofReal (1/2) ∂(volume : Measure ℝ) := by
+        rw [lintegral_const, Measure.restrict_apply_univ, Real.volume_Ioi]
+        apply (ENNReal.mul_top _).symm
+        norm_num
+      _ ≤ ∫⁻ z in Ioi Z, H θ z :=
+        lintegral_mono_ae ((ae_restrict_mem measurableSet_Ioi).mono hcomp)
+      _ ≤ _ := lintegral_mono_set (Ioi_subset_Ioi hzR)
+  have htop : (∫⁻ x in T, ENNReal.ofReal ((e.radius x)⁻¹) ∂μ) = ⊤ := by
+    change (∫⁻ x in T, ENNReal.ofReal ((e.radius x)⁻¹) ∂μ) =
+      (∫⁻ θ, ∫⁻ z in Ioi (Real.log R), H θ z ∂volume ∂(volume : Measure PoleModel).toSphere) at htail
+    rw [htail]
+    simp_rw [hlong]
+    rw [lintegral_const]
+    have hnz : (volume : Measure PoleModel).toSphere univ ≠ 0 := by
+      intro hz
+      exact Measure.toSphere_ne_zero _ (Measure.measure_univ_eq_zero.mp hz)
+    exact ENNReal.top_mul hnz
+  apply top_unique
+  exact htop ▸ lintegral_mono' Measure.restrict_le_self (fun _ => le_rfl)
+
+private theorem midpoint_constant_zero_of_mass
+    (F₀ : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F₀).chart)
+    (ho : ∀ u v, g.inner p (F₀ u) (F₀ v) = inner ℝ u v)
+    {c : ℝ} (hc : Integrable (fun x => (e.radius x)⁻¹ * c^2) μ) : c = 0 := by
+  by_contra hne
+  have hc' : Integrable (fun x => (e.radius x)⁻¹) μ := by
+    apply (hc.const_mul (c^2)⁻¹).congr
+    exact Eventually.of_forall fun x => by field_simp [hne]
+  have hf := hc'.hasFiniteIntegral
+  change (∫⁻ x, ‖(e.radius x)⁻¹‖ₑ ∂μ) < ⊤ at hf
+  have he (x : poleOpen p) : ‖(e.radius x)⁻¹‖ₑ = ENNReal.ofReal ((e.radius x)⁻¹) := by
+    rw [Real.enorm_eq_ofReal_abs, abs_of_nonneg (inv_nonneg.mpr (e.positive x).le)]
+  simp_rw [he, midpoint_weight_lintegral_top e F₀ hn ho, lt_self_iff_false] at hf
+
+/-- The smooth scalar slot of the physical midpoint adjoint null vanishes
+on the original puncture by weighted energy and the actual cylindrical volume. -/
+theorem midpoint_adjoint_scalar_zero_of_weighted_energy [PreconnectedSpace (poleOpen p)]
+    (A : MarkedCartesianAtlas C e g)
+    (F₀ : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F₀).chart)
+    (ho : ∀ u v, g.inner p (F₀ u) (F₀ v) = inner ℝ u v)
+    (F : C^∞⟮I, poleOpen p; ℝ⟯) (β : poleOpen p → PoleTwoForm)
+    (hnull : IsPoleGaugeWeakAdjointNull I d e (-(3/2)) F β) :
+    ∀ x, F x = 0 := by
+  obtain ⟨K,hK,hχ⟩ := exists_midpoint_primal_radial_cutoff_bound e A F₀ hn ho
+  have hg := midpoint_adjoint_scalar_gradient_zero_of_radial_cutoff_bound d e A F β hnull hK
+    ((eventually_gt_atTop 0).mono fun R hR => hχ R hR)
+  have hl : IsLocallyConstant (⇑F) := by
+    apply isLocallyConstant_of_mfderiv_eq_zero (I := I) (F.contMDiff.mdifferentiable (by simp))
+    intro x
+    ext v
+    have hv := inner_gradientFun gₑ F x v
+    rw [hg x, map_zero, zero_apply, mvfderiv_real_eq_mfderiv] at hv
+    exact hv.symm
+  obtain ⟨c,hc⟩ := hl.exists_eq_const
+  have hmass := midpoint_adjoint_scalar_mass d e F β hnull
+  have hint : Integrable (fun x => (e.radius x)⁻¹ * c^2) μ :=
+    hmass.congr (Eventually.of_forall fun x => by
+      change (e.radius x)⁻¹ * F x ^ 2 = (e.radius x)⁻¹ * c ^ 2
+      rw [show F x = c from congrFun hc x])
+  rw [midpoint_constant_zero_of_mass e F₀ hn ho hint] at hc
+  exact congrFun hc
+
+end SmoothPoincare.MasterTwo

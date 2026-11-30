@@ -1,6 +1,6 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 30 November 2026.** Continue from the [physical realization milestone](WEIGHTED_REALIZATION_MILESTONE_20261130.md) and the six owning registers. The [geometric supplier milestone](GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md) records the preceding boundary.
+**Current handoff, 30 November 2026.** Continue the activated work from the [complex Sobolev, adjoint and midpoint milestone](SOBOLEV_ADJOINT_MILESTONE_20261130.md). The earlier prompt below records the setup.
 
 ## Original setup handoff
 

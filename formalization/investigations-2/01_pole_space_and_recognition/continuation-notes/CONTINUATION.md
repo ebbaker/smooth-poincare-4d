@@ -1,6 +1,6 @@
 # First formalization decision
 
-**Current continuation:** Research is activated. Use the [physical realization handoff](../../continuation-notes/WEIGHTED_REALIZATION_MILESTONE_20261130.md) and this route's [sole register](../research-progress/REGISTER.md). The setup prompt below is historical.
+**Current handoff, 30 November 2026.** Continue the activated work from the [complex Sobolev, adjoint and midpoint milestone](../../continuation-notes/SOBOLEV_ADJOINT_MILESTONE_20261130.md). The earlier prompt below records the setup.
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Source checkout `1abe9c8`. This route awaits activation.
 

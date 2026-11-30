@@ -21,6 +21,20 @@ example :
     hilbertComplexPair (0:ℝ) 1 0 - Complex.I * hilbertComplexPair 0 1 1 = _
   simp [hilbertComplexPair_apply]
 
+-- The Riesz operator norm and the Hermitian energy need only be equivalent.
+-- On the underlying real plane the pair (1,i) is the identity functional,
+-- with squared norm one and sum of squared real-vector lengths two.
+example : ‖hilbertComplexPair (1 : ℂ) Complex.I‖^2 = 1 ∧ ‖(1:ℂ)‖^2 + ‖Complex.I‖^2 = 2 := by
+  have h : hilbertComplexPair (1 : ℂ) Complex.I = ContinuousLinearMap.id ℝ ℂ := by
+    ext z
+    rw [hilbertComplexPair_apply]
+    simp only [real_inner_eq_re_inner ℂ, RCLike.inner_apply]
+    change (((z * (starRingEnd ℂ) (1:ℂ)).re : ℝ) : ℂ) +
+      Complex.I * (((z * (starRingEnd ℂ) Complex.I).re : ℝ) : ℂ) = z
+    simp [Complex.mul_re, mul_comm Complex.I]
+  rw [h,ContinuousLinearMap.norm_id]
+  norm_num
+
 -- Both global tests vary freely as inputs to a single complex test.
 example {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E]
     (a b c d : E) (h : hilbertComplexPair a b = hilbertComplexPair c d) : a = c ∧ b = d :=
@@ -56,12 +70,65 @@ variable {H M : Type*} [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H
   (d : RiemannianHodgeContract I g ν p s) (e : MarkedEndRadius I C)
   [SigmaCompactSpace (poleOpen p)]
 
+private local instance : MeasurableSpace M := borel _
+private local instance : BorelSpace M := ⟨rfl⟩
 private local instance : MeasurableSpace (poleOpen p) := borel _
 private local instance : BorelSpace (poleOpen p) := ⟨rfl⟩
 local notation "X" => poleOpen p
 local notation "μ" => poleGaugeVolume I e g
 local notation "hₑ" => poleEndMetric I g p e.logFactor e.smooth_logFactor
 local notation "mid" => (-(3/2):ℝ)
+
+-- The finite-cover comparison uses one constant for both components of
+-- every complex test at the chosen weight.
+example (A : MarkedCartesianAtlas C e g) (N : MarkedFiniteAtlasNorms d A) (δ : ℝ) :
+    let P := fun a : poleGaugeTests I (p := p) =>
+      ∫⁻ q, ENNReal.ofReal ((N.source δ).pairing.pairing q a a) ∂μ
+    let Q := fun a : poleGaugeTests I (p := p) =>
+      ∫⁻ q, ENNReal.ofReal (N.ordinarySourceDensity δ q a) ∂μ
+    ∃ K ≥ (1:ℝ), ∀ a b, P a + P b ≤ ENNReal.ofReal K * (Q a + Q b) ∧
+      Q a + Q b ≤ ENNReal.ofReal K * (P a + P b) := by
+  obtain ⟨K,hK,h⟩ := N.ordinarySourceLIntegral_compare δ
+  refine ⟨K,hK,fun a b => ?_⟩
+  simp only [mul_add]
+  exact ⟨add_le_add (h a).1 (h b).1, add_le_add (h a).2 (h b).2⟩
+
+-- A Cauchy sequence of pairs remains Cauchy after exchanging both entire
+-- global test sections, by the ordinary difference energies at the same weight.
+example (A : MarkedCartesianAtlas C e g) (N : MarkedFiniteAtlasNorms d A) (δ : ℝ)
+    (t : ℕ → poleGaugeTests I (p := p) × poleGaugeTests I (p := p)) :
+    CauchySeq (fun n => complexSobolevTest (N.source δ).pairing μ (t n)) ↔
+      CauchySeq (fun n => complexSobolevTest (N.source δ).pairing μ ((t n).2,(t n).1)) := by
+  have h := N.ordinarySourceCauchy_iff δ t
+  have hs := N.ordinarySourceCauchy_iff δ (fun n => ((t n).2,(t n).1))
+  dsimp only at h hs
+  rw [h,hs]
+  conv_rhs => enter [1,n]; rw [add_comm]
+
+-- In the order-zero target the smooth core frames and constant may even
+-- be fixed before the weight, for both integrals on all global tests.
+example (A : MarkedCartesianAtlas C e g) (N : MarkedFiniteAtlasNorms d A) :
+    ∃ (b : N.core.centers → Fin 3 → DifferentialForm I X 2), ∃ K ≥ (1:ℝ),
+      ∀ (η : ℝ) (u : poleGaugeTargetTests I d),
+        let P := ∫⁻ q, ENNReal.ofReal ((N.target η).pairing.pairing q u u) ∂μ
+        let Q := ∫⁻ q, ENNReal.ofReal (N.ordinaryTargetDensity b η q u) ∂μ
+        P ≤ ENNReal.ofReal K * Q ∧ Q ≤ ENNReal.ofReal K * P := by
+  obtain ⟨b,_,K,hK,h⟩ := N.ordinaryTargetDensity_compare
+  refine ⟨b,K,hK,fun η u => ?_⟩
+  dsimp only
+  constructor
+  · rw [← lintegral_const_mul' _ _ ENNReal.ofReal_ne_top]
+    apply lintegral_mono
+    intro q
+    dsimp only
+    rw [← ENNReal.ofReal_mul (zero_le_one.trans hK)]
+    exact ENNReal.ofReal_le_ofReal (h η q u).1
+  · rw [← lintegral_const_mul' _ _ ENNReal.ofReal_ne_top]
+    apply lintegral_mono
+    intro q
+    dsimp only
+    rw [← ENNReal.ofReal_mul (zero_le_one.trans hK)]
+    exact ENNReal.ofReal_le_ofReal (h η q u).2
 
 -- In a core chart the lowered chiral coordinate tests the actual smooth
 -- column. Multiplying the current by r recovers exactly its chart Jacobian.
@@ -144,6 +211,41 @@ example (A : MarkedCartesianAtlas C e g) (N : MarkedFiniteAtlasNorms d A)
   rw [← hE]
   exact E.bijective
 
+-- In the weak predicate all scalar entries pass to an a.e.-equal representative,
+-- including the cylindrical mass against a measure absolutely continuous to μ.
+private theorem weakAdjoint_scalar_congr (δ : ℝ) {f k : X → ℝ} (β : X → PoleTwoForm)
+    (hfk : f =ᵐ[μ] k) (hnull : IsPoleGaugeWeakAdjointNull I d e δ f β) :
+    IsPoleGaugeWeakAdjointNull I d e δ k β := by
+  obtain ⟨hneg,hf,hβ,hmass,htest⟩ := hnull
+  refine ⟨hneg,hf.congr hfk,hβ,?_,?_⟩
+  · have hac : cylindricalEndMeasure μ e.radius 0 ≪ μ :=
+      (withDensity_absolutelyContinuous _ _).trans Measure.restrict_le_self.absolutelyContinuous
+    apply hmass.ae_eq
+    filter_upwards [hac.ae_le hfk] with x hx
+    simp only [weightedEndCoefficient,hx]
+  · intro a ha
+    have h := htest a ha
+    let t := fun x : X => (d.scale x.val).conformal (e.logFactor x)
+    let u := poleGaugeOperator I d e.logFactor e.smooth_logFactor a
+    have hpair : (fun x => (u x).1 * f x + (t x).formMetric (u x).2 (β x)) =ᵐ[μ]
+        (fun x => (u x).1 * k x + (t x).formMetric (u x).2 (β x)) :=
+      hfk.mono fun x hx => by simp only [hx]
+    exact ⟨h.1.congr hpair, (integral_congr_ae hpair).symm.trans h.2⟩
+
+-- With a smooth scalar and the given connected puncture and end, the
+-- cutoff energy eliminates that scalar inside the actual weak predicate.
+example [T2Space (TangentBundle I M)] [CompactSpace M] [PreconnectedSpace X]
+    (A : MarkedCartesianAtlas C e g) (F₀ : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F₀).chart)
+    (ho : ∀ u v, g.inner p (F₀ u) (F₀ v) = inner ℝ u v)
+    (f : X → ℝ) (F : C^∞⟮I, X; ℝ⟯) (β : X → PoleTwoForm)
+    (hf : f =ᵐ[μ] F) (hweak : IsPoleGaugeWeakAdjointNull I d e mid f β) :
+    IsPoleGaugeWeakAdjointNull I d e mid 0 β := by
+  have hnull := weakAdjoint_scalar_congr d e mid β hf hweak
+  have hzero : (⇑F : X → ℝ) = 0 :=
+    funext (midpoint_adjoint_scalar_zero_of_weighted_energy d e A F₀ hn ho F β hnull)
+  rwa [← hzero]
+
 -- One radius suffices simultaneously for every scalar-free weak adjoint and
 -- every smooth compact-manifold test supported strictly in its chart ball.
 -- Compact support follows from the closed chart ball and the support inclusion.
@@ -159,5 +261,45 @@ example [SigmaCompactSpace M] : ∃ R > 0, ∀ (β : X → PoleTwoForm),
     (C.chart.symm.contMDiffOn.continuousOn.mono hR)
   have hsupport := hcomp.of_isClosed_subset isClosed_closure (ha.trans (image_mono ball_subset_closedBall))
   exact compactPoleBallVolume_weak_adjoint_wedge d e β hβ hpos hR hK hr a hsupport ha
+
+-- Vanishing of the extended coefficients in compact volume transports
+-- back to the original punctured physical h-volume.
+example [SigmaCompactSpace M] (β : X → PoleTwoForm)
+    (hβ : ∀ᵐ q ∂riemannianVolumeMeasure I M g, compactPoleExtendTwoForm β q = 0) :
+    ∀ᵐ x ∂μ, β x = 0 := by
+  let μg := riemannianVolumeMeasure I X (g.restrictOpen X)
+  have hmap : ∀ᵐ q ∂Measure.map (Subtype.val : X → M) μg, compactPoleExtendTwoForm β q = 0 := by
+    rw [show Measure.map (Subtype.val : X → M) μg = (riemannianVolumeMeasure I M g).restrict X from
+      map_riemannianVolumeMeasure_restrictOpen g X]
+    exact ae_restrict_of_ae hβ
+  have hraw : ∀ᵐ x ∂μg, β x = 0 :=
+    (ae_of_ae_map continuous_subtype_val.aemeasurable hmap).mono fun x hx => by
+      simpa only [compactPoleExtendTwoForm_subtype] using hx
+  let u : C^∞⟮I, X; ℝ⟯ := ⟨e.logFactor,e.smooth_logFactor⟩
+  have hAc : μ ≪ μg := by
+    change riemannianVolumeMeasure I X (conformalMetric (g.restrictOpen X) u) ≪ μg
+    rw [riemannianVolumeMeasure_conformalMetric]
+    exact withDensity_absolutelyContinuous _ _
+  exact hAc.ae_le hraw
+
+-- A global compact test may meet both the marked ball and its complement.
+-- The conclusion also survives a.e. replacement of the compact representative.
+example [T2Space (TangentBundle I M)] [CompactSpace M] [PreconnectedSpace X]
+    (A : MarkedCartesianAtlas C e g) (F₀ : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F₀).chart)
+    (ho : ∀ u v, g.inner p (F₀ u) (F₀ v) = inner ℝ u v)
+    (f : X → ℝ) (F : C^∞⟮I, X; ℝ⟯) (β : X → PoleTwoForm)
+    (hF : f =ᵐ[μ] F) (hnull : IsPoleGaugeWeakAdjointNull I d e mid f β)
+    (γ : M → PoleTwoForm) (hγ : compactPoleExtendTwoForm β =ᵐ[riemannianVolumeMeasure I M g] γ)
+    (a : DifferentialForm I M 1) :
+    let u := fun q => (d.scale q).formWedge (a.exteriorDerivative q) (γ q)
+    Integrable u (riemannianVolumeMeasure I M g) ∧ (∫ q, u q ∂riemannianVolumeMeasure I M g) = 0 := by
+  have hz := midpoint_adjoint_scalar_zero_of_weighted_energy d e A F₀ hn ho F β
+    (weakAdjoint_scalar_congr d e mid β hF hnull)
+  have h₀ : f =ᵐ[μ] 0 := hF.trans (Eventually.of_forall hz)
+  obtain ⟨hi,he⟩ := compactPole_weak_adjoint_wedge_global d e β (hnull.congr_scalar h₀) a
+  have hpair := hγ.mono fun q hq =>
+    congrArg (fun t => (d.scale q).formWedge (a.exteriorDerivative q) t) hq
+  exact ⟨hi.congr hpair,(integral_congr_ae hpair).symm.trans he⟩
 
 end SobolevAdjointReview

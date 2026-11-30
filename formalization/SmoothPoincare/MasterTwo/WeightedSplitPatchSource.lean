@@ -105,7 +105,8 @@ theorem markedSplitSource_pairing (δ : ℝ) (O : OverlapTestPairing (P₀ δ)) 
     LinearMap.compl₁₂_apply]
 
 omit [I.Boundaryless] in
-private theorem localizedPhysical_diag_zero (δ : ℝ) (φ : C^∞⟮I, poleOpen p; ℝ⟯)
+/-- The physical value and covariant derivative both vanish off the localizing cutoff support. -/
+theorem markedLocalizedPotential_energy_eq_zero_off_support (δ : ℝ) (φ : C^∞⟮I, poleOpen p; ℝ⟯)
     (a : poleGaugeTests I (p := p)) {x : poleOpen p} (hx : x ∉ tsupport φ) :
     (P₀ δ).pairing x (markedLocalizedPotential φ a) (markedLocalizedPotential φ a) = 0 := by
   let b := (markedLocalizedPotential φ a).val
@@ -146,7 +147,7 @@ theorem markedSplitSource_end_eq_zero (δ : ℝ) (O : OverlapTestPairing (P₀ �
   let f := O.pairing.pairing q
   have hd (a : poleGaugeTests I (p := p)) : f (L a) (L a) = 0 := by
     refine le_antisymm ((O.pairing_bounds q (L a)).1.trans_eq ?_) (O.pairing.nonneg q (L a))
-    rw [localizedPhysical_diag_zero e g δ _ a hq, mul_zero]
+    rw [markedLocalizedPotential_energy_eq_zero_off_support e g δ _ a hq, mul_zero]
   have hs := hd (a + b)
   simp only [map_add, LinearMap.add_apply, hd a, hd b, zero_add, add_zero] at hs
   rw [show f (L b) (L a) = f (L a) (L b) from O.pairing.symm q _ _] at hs

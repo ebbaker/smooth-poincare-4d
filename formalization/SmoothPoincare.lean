@@ -389,4 +389,10 @@ import SmoothPoincare.MasterTwo.WeightedCoreChartBounds
 import SmoothPoincare.MasterTwo.WeightedCoreTargetTrivialization
 import SmoothPoincare.MasterTwo.WeightedLinkChartJet
 
+-- Ordinary Sobolev energies and the complex transpose of the actual radius-scaled operator.
+import SmoothPoincare.MasterTwo.WeightedOrdinaryCompletion
+import SmoothPoincare.MasterTwo.WeightedAdjointChartDensity
+import SmoothPoincare.MasterTwo.WeightedPrimalNullInputs
+import SmoothPoincare.MasterTwo.WeightedCompactAdjointNull
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

@@ -152,6 +152,7 @@ theorem dual_test_integral {y : PoleGaugeL2Completion I d e δ} {f : X → ℝ} 
   rw [pullback_test, ← he]
   exact ⟨rep.pairing_integrable _,rep.pairing_agrees _⟩
 
+omit [I.Boundaryless] in
 set_option maxHeartbeats 1400000 in
 set_option backward.isDefEq.respectTransparency false in
 /-- The Hermitian pairing of every complex test with one represented dual,
@@ -180,7 +181,6 @@ theorem hermitian_test_formula
     _ = _ := ?_
   rw [hL z]
   dsimp only [z]
-  change hilbertComplexPair (K.symm (i u)) (K.symm (i v)) y₁ - Complex.I * hilbertComplexPair (K.symm (i u)) (K.symm (i v)) y₂ = _
   rw [hilbertComplexPair_apply,hilbertComplexPair_apply,
     (N.dual_test_integral δ hr u).2,(N.dual_test_integral δ hr v).2,
     (N.dual_test_integral δ hi u).2,(N.dual_test_integral δ hi v).2]
@@ -218,6 +218,31 @@ theorem formalAdjoint_representation
   exact hilbertComplexHermitianDual_annihilator_iff (markedGaugeRealization d e δ) (N.realOperator δ)
     (integratedOverlapEquiv (N.source δ) μ) K (fun v =>
       K.symm_apply_eq.mp (N.radiusTargetEquiv_operator δ v)) L y₁ y₂ hv
+
+/-- The continuous transpose lands in the dual of the first-order source.
+On compact complex source tests it acts by the two physical distributional
+pairings with D, including both off-diagonal imaginary terms. -/
+theorem formalTranspose_test
+    {L : (IntegratedTestCompletion (N.target (δ+1)).pairing μ →L[ℝ] ℂ) →L[ℂ] ℂ}
+    {y₁ y₂ : PoleGaugeL2Completion I d e δ} {f₁ f₂ : X → ℝ} {β₁ β₂ : X → PoleTwoForm}
+    (hr : PoleGaugeWeakRepresentative d e δ y₁ f₁ β₁) (hi : PoleGaugeWeakRepresentative d e δ y₂ f₂ β₂)
+    (hL : ∀ z, L (hilbertComplexEquiv (N.radiusTargetEquiv δ) z) = z y₁ - Complex.I * z y₂)
+    (a b : poleGaugeTests I (p := p)) :
+    let pair := fun (t : poleGaugeTests I (p := p)) f β =>
+      ∫ q, poleGaugeUnweightedPairing d e (poleGaugeDifferential I d e t) f β q ∂μ
+    (L.comp (N.complexOperator δ)) (complexSobolevTest (N.source δ).pairing μ (a,b)) =
+      ((pair a f₁ β₁ + pair b f₂ β₂ : ℝ) : ℂ) +
+        Complex.I * ((pair b f₁ β₁ - pair a f₂ β₂ : ℝ) : ℂ) := by
+  let T := fun t => markedTargetShiftTest d e δ (δ+1) (poleGaugeDifferential I d e t)
+  have h (t : poleGaugeTests I (p := p)) (f : X → ℝ) (β : X → PoleTwoForm) (q : X) :
+      markedAdjointCurrent d e (T t) f β q = poleGaugeUnweightedPairing d e (poleGaugeDifferential I d e t) f β q := by
+    rw [←shift_pair (e:=e) δ]
+    dsimp only [T]
+    rw [markedTargetShiftTest_inverse]
+  have he : N.complexOperator δ (complexSobolevTest (N.source δ).pairing μ (a,b)) =
+      complexSobolevTest (N.target (δ+1)).pairing μ (T a,T b) := N.complexOperator_test δ a b
+  rw [ContinuousLinearMap.comp_apply,he]
+  simpa only [h] using N.hermitian_test_formula δ hr hi hL (T a) (T b)
 
 end MarkedFiniteAtlasNorms
 end SmoothPoincare.MasterTwo

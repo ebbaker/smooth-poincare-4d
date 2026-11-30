@@ -59,7 +59,8 @@ private theorem jetDistance_sq_smooth (δ : ℝ) (a b : DifferentialForm I X 1) 
   ring
 
 omit [I.Boundaryless] [SigmaCompactSpace (poleOpen p)] in
-private theorem sharp_zero : polePotentialSharp I hₑ (0 : DifferentialForm I X 1) = 0 := by
+/-- Raising the zero potential gives the zero physical section. -/
+theorem markedPolePotentialSharp_zero : polePotentialSharp I hₑ (0 : DifferentialForm I X 1) = 0 := by
   funext x
   unfold polePotentialSharp metricSharp
   change (metricFlatMap hₑ x).symm ((ContinuousAlternatingMap.ofSubsingletonLIE (0 : Fin 1)).symm (0 : TangentSpace I x [⋀^Fin 1]→L[ℝ] ℝ)).toLinearMap = _
@@ -76,7 +77,7 @@ private theorem integrand_zero_left (δ : ℝ) (a : DifferentialForm I X 1) (x :
     poleGaugeSobolevIntegrand I e g δ 0 a x = 0 := by
   unfold poleGaugeSobolevIntegrand
   dsimp only
-  rw [sharp_zero e, covariant_zero e x]
+  rw [markedPolePotentialSharp_zero e, covariant_zero e x]
   simp
 
 variable {e}
@@ -584,11 +585,11 @@ theorem RepresentsMarkedCovariantJet.eq_zero_iff_value_ae_zero (δ : ℝ)
     exact (rep.ae_unique δ hzero').mono fun x hx => by
       rw [hx.1]
       change polePotentialSharp I hₑ (0 : DifferentialForm I X 1) x = 0
-      simp only [sharp_zero e, Pi.zero_apply]
+      simp only [markedPolePotentialSharp_zero e, Pi.zero_apply]
   · intro hzero
     let a : DifferentialForm I X 1 := 0
     have hV : ∀ᵐ x ∂μ, V x = polePotentialSharp I hₑ a x := hzero.mono fun x hx => by
-      rw [show a = 0 from rfl, sharp_zero e]
+      rw [show a = 0 from rfl, markedPolePotentialSharp_zero e]
       exact hx
     have hJ := rep.smooth_covariant_eq_of_smooth_value δ a hV
     have hE := (rep.smooth_energy δ a (hV.and hJ)).2
