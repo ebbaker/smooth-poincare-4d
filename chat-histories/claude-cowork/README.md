@@ -68,7 +68,13 @@ therefore one read short, and
      [for 09](../../papers/investigations-2/09_embedded_surface_disproof/brainstorm/notes/claude/DISK_SEARCH_AND_DEFINITE_RESULTS_20261129.md),
      and the
      [source receipt](../../references/claude/SOURCE_NOTES_LAST_CIRCLE_AND_SURFACE_REVIEWS_20261129.md)
-     with twenty-two new bibliography entries.
+     with twenty-two new bibliography entries. In a second turn it set up
+     the decision program `SP4-DEC` of the second master:
+     [overview](../../papers/master-2/research-overview/claude/OVERVIEW.md),
+     [plan](../../papers/master-2/research-plan/claude/PLAN.md),
+     [register](../../papers/master-2/research-progress/claude/REGISTER.md)
+     and
+     [continuation note](../../papers/master-2/continuation-notes/claude/CONTINUATION.md).
    - *Session.* A Claude Cowork cloud session in project Smooth Poincare
      Conjecture 4d with Claude Fable 5.2 (`claude-fable-5-2`, reasoning effort
      max per the session's configuration), started 29 November 2026 at 17:07
