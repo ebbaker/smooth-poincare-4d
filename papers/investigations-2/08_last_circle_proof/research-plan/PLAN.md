@@ -80,3 +80,7 @@ B31–B33 followed those dependencies to a stronger conclusion. Two separated ac
 ## B34 follow-through · 29 November
 
 E56/E57 test the prescribed aperture by ordered phases, actual action sections and an independent reconstruction. B34 compares a globally nonlocal section with a certificate for a wholly nonsymmetric height and gauge. The arbitrary-type ball and same-current criterion proceed on their own marked inputs. [Register](../research-progress/REGISTER.md#b34--the-angular-opening-29-november)
+
+## B38 and the next marked-ball test · 30 November
+
+B38 tests a cutoff whose support reaches the negative terminal orbit and changes the sign at an endpoint of its old angle-matching interval. The [frozen request](../research-progress/handoffs/REQUEST_INWARD_CUTOFF_20261130.md) assigns the two physical exits, the two closed-action comparisons and the independent challenge. For B39, SP4-LCP-JOINT-CORRIDOR, first locate a cleared physical support reaching both phases and the negative comparison at the left end of the enlarged interval, or identify its first obstruction. Return/action execution depends on actual clearance. [Sole register](../research-progress/REGISTER.md) · [Dated geometry and owner routing](../continuation-notes/INWARD_CUTOFF_20261130.md)

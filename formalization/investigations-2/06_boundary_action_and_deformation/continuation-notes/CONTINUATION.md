@@ -1,4 +1,10 @@
-# Continue M2F-06 from the boundary-action setup
+# Continue M2F-06 from the physical boundary interface
+
+**30 November 2026 · After B01.** The [sole register](../research-progress/REGISTER.md) records the checked compactness and endpoint results. The [E01 request](../research-progress/handoffs/REQUEST_M2F_06_E01_20261130.md) gives the next theorem, proof inputs and sign tests.
+
+> Activate M2F-06-E01 using its frozen request and the B01 decision. In the pinned BoundaryAction module prove the occupation expectation and translation estimate for the physical flow, then the common-time criterion, weighted gauge identity and variational formula under the recorded hypotheses. Check exact-gauge and positive-clock transport, the constant control and the period-one Hopf test. Record the proof status of each part and the first missing implication if a bridge fails. Leave the inside parametrization and relative filling with their geometric owner.
+
+## Original B01 handoff
 
 30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead GPT-6.2 Astra/ultra, actual serving settings unavailable. Input checkout 801ea1905e830f163d8f1ec7f037bcdceaa47e1f. The new family awaits proof activation. [Sole register](../research-progress/REGISTER.md) · [Formal parent](../../research-progress/REGISTER.md) · [Manuscript and hypotheses](../research-overview/OVERVIEW.md) · [Task definitions](../research-plan/PLAN.md)
 

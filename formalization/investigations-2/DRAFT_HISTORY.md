@@ -1,5 +1,7 @@
 # Formal edition history
 
+**30 November 2026 · Boundary action in physical time.** Formal 06 completed B01. The pinned Lean build checks compactness of the all-time invariant laws and the exact-gauge endpoint formula. The first E statement ties a common positive time to the same flow's smooth weighted primitive. [B01 decision](06_boundary_action_and_deformation/brainstorm/notes/B01_PHYSICAL_BOUNDARY_20261130.md) · [E01 request and test cases](06_boundary_action_and_deformation/research-progress/handoffs/REQUEST_M2F_06_E01_20261130.md)
+
 **30 November 2026 · Current manuscript intake at 801ea19.** Opened formal 06 for boundary action and deformation. Updated the relative filling, complete-shell and marked stabilization targets with their existing owners. The primal chart theorem remains the latest checked pole-space milestone. [Statement map](research-overview/OVERVIEW.md#current-formal-coverage) · [Continuation](continuation-notes/CURRENT_MANUSCRIPT_INTAKE_20261130.md)
 
 **30 November 2026 · Smooth germ of the represented primal value.** The physical chart transpose and symmetric symbol contraction give interior regularity at every real weight. The marked inverse now takes the compact Hodge, annular, de Rham and separate weighted-theorem inputs. [Derivation](01_pole_space_and_recognition/notes/B02_PRIMAL_CHART_SYSTEM_20261130.md) · [Verification](numerics/PRIMAL_CHART_SYSTEM_VERIFICATION_20261130.md) · [Review](reviews/PRIMAL_CHART_SYSTEM_REVIEW_20261130.md)

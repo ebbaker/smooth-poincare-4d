@@ -2,10 +2,10 @@
 
 30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead GPT-6.2 Astra/ultra. Actual serving settings unavailable. Input master-2 at 801ea1905e830f163d8f1ec7f037bcdceaa47e1f. This register owns the formal boundary-action family. The [scientific 08 register](../../../../papers/investigations-2/08_last_circle_proof/research-progress/REGISTER.md) retains manuscript evidence. [Exact source digest and dependencies](../research-overview/OVERVIEW.md) · [Plan and proposed declarations](../research-plan/PLAN.md) · [Blueprint statements](../../../blueprint-2/src/boundary_action.tex)
 
-| Task | State at setup | Evidence required for the next transition |
+| Task | State | Evidence for this state or the next transition |
 | --- | --- | --- |
-| M2F-06-B01 | Ready on activation | Freeze the real-time probability, action and smooth-generator types. |
-| M2F-06-E01 | Planned | B01 and verified continuous-time occupation-measure and weighted-gauge implications. |
+| M2F-06-B01 | Complete · interface compiled | The field, its all-real-time flow and the restricted primitive determine all three expressions in the variational formula. Compactness of the invariant set and the exact-gauge endpoint term checked in Lean. [Decision and derivation](../brainstorm/notes/B01_PHYSICAL_BOUNDARY_20261130.md) |
+| M2F-06-E01 | Frozen · ready for proof | First prove `boundaryAction_commonTimeAndGauge`. Begin with the occupation integral identity and its uniform translation estimate. The full variational formula and the positive-clock bijection await proof. [Exact statements, imports and tests](handoffs/REQUEST_M2F_06_E01_20261130.md) |
 | M2F-06-E02 | Planned | E01, measured tube and complete finite-cover transition contracts. |
 | M2F-06-B02 | Planned | Compare marked collar labels, return lifts, raw integrals, and oriented prepared traces. |
 | M2F-06-E03 | Planned | B02, E01, full flux and endpoint terms, and both marginal alternatives. |
@@ -17,7 +17,11 @@
 | M2F-06-E08 | Planned | B03, E04, E05 and E07, including uniform return estimates for arbitrary smooth competitors with comass control. |
 | M2F-06-E09 | Planned | B02 and the 02 prepared-ball supplier with signed rim agreement. |
 
-The ten blueprint nodes are proposed manuscript-level statements. This setup records the source map, interfaces and task ownership. All proof packets in the family await execution. Formal 02 retains the outward primitive's topological application, the actual relative replacement, and the geometric construction of the prepared ball. Each cutoff or deformation claim is subject to its own geometric hypotheses. Existence on arbitrary smooth type is open. [Current handoff](../continuation-notes/CONTINUATION.md)
+## B01 activation · 30 November 2026
+
+At checkout `ec51610`, the public [BoundaryAction module](../../../SmoothPoincare/MasterTwo/BoundaryAction.lean) binds $\iota_Qv=d(i^*\alpha)$ to every orbit through `PhysicalBoundary.clock` and `PhysicalBoundary.orbit`. Its invariant laws are fixed by pushforward for every real time. The Lean targets `CommonTimeAndGauge` and `VariationalFormula` elaborate. The first missing E lemma identifies the expectation of each continuous test under `occupation φ T x` with `segmentAction φ u T x / T` for $T>0$. The [frozen request](handoffs/REQUEST_M2F_06_E01_20261130.md) gives the test that detects a time-one Dirac law and a negative open step on the same positive Hopf boundary.
+
+The pinned full `lake build` passed. A separate `import SmoothPoincare` check verified the public types, the compactness specialization, constant mean $c$ for $T>0$, and zero exact contribution on a closed segment. `#print axioms` on `isClosed_invariantProbabilities`, `isCompact_invariantProbabilities`, `hasDerivAt_orbit`, `segmentAction_generator` and `segmentAction_const` returned only `propext`, `Classical.choice` and `Quot.sound`. A second reader compared the contraction slots, endpoint sign, common-time quantifiers and clock transport with the manuscript. The full `m2:boundary-minimum` blueprint proposition remains open. Formal 02 owns the pole-side exterior theorem and the relative filling on an independently parametrized actual inside. Existence of a suitable positive ball on every smooth type remains open.
 
 ## 08 owner request after the manuscript cutoff
 

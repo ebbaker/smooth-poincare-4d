@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Shortest lift of move 10 with the prescribed first III.** A mixed birth and trefoil corners below both branches, above both and between them realize the six-step minimum in the local face class. All 21 marks round-trip. [Height proof](notes/codex/SSR_E03_MOVE10_TREFOIL_HEIGHTS_20261130.md) · [Replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE10_20261130.md)
+
 - **30 November 2026 · Shortest marked words for the ninth move.** One mixed birth, two corner moves at 35 and the pure III realize the four-step minimum. With the exterior first, five steps are necessary and attained. [Signed argument](notes/codex/SSR_E03_MOVE9_HEIGHT_FLUX_20261130.md) · [Replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE9_CORNER_TEST_20261130.md)
 
 - **30 November 2026 · The remaining side of move 9.** Five mixed type-III moves and two mixed type-II births leave sides $(1,3,1)$ at 56 crossings. Two positive upper-circle crossings on the middle side give a lower bound of two further corner moves, with a height restriction in the equality case. [Proof and independent checks](notes/codex/SSR_E03_MOVE9_REMAINING_SIDE_20261130.md)

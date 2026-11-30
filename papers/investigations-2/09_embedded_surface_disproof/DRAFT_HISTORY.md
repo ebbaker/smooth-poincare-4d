@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 through move 10.** A six-move word from B removes both upper-circle visits, passes the trefoil through three corners and carries the marked pure III to 60 crossings. The two unsurgered arcs each retain two disk intersections. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE10_20261130.md)
+
 **30 November 2026 · Two lifts of signed #75 move 9.** From 56 crossings, two same-corner events at 35 or three events at 25, 0 and 35 clear the marked triangle. Both 58-crossing endpoints replay with all 21 named points. Their full diagrams and the edge carrying puncture 1 differ. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE9_CORNER_TEST_20261130.md)
 
 **30 November 2026 · Signed #75 preparation for move 9.** The first exterior triangle has only its inverse as a birth-free continuation. A replayed seven-step prefix reaches 56 crossings and clears two of the three sides. The remaining side requires further transfers of an underpass and an overpass across its pure endpoints. [Return and scope](research-progress/handoffs/RETURN_SSR_E03_MOVE9_20261130.md)

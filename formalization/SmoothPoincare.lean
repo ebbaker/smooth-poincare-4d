@@ -399,5 +399,6 @@ import SmoothPoincare.MasterTwo.WeightedCompactAdjointNull
 import SmoothPoincare.MasterTwo.WeightedInteriorInverse
 import SmoothPoincare.MasterTwo.WeightedScalarInteriorInverse
 import SmoothPoincare.MasterTwo.WeightedPrimalInteriorRegularity
+import SmoothPoincare.MasterTwo.BoundaryAction
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/
