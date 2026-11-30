@@ -14,7 +14,7 @@
 \newcommand{\linesdraft}{\href{../03_lines_and_broken_fibrations/marked_caps_and_the_last_zero_circle.pdf}{marked-cap manuscript}}
 \title{The last twisted zero circle and smooth recognition\\of a homotopy four-sphere}
 \author{Drafted for Edward B. Baker III}
-\date{Revised 29 November 2026}
+\date{Revised 30 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -829,6 +829,14 @@ orbit neighborhood, independent of changes elsewhere. Thus a candidate
 sphere for Proposition~\ref{prop:contact-ball} must leave both of these
 local classes. The open geometric problem is to find one smooth enclosing
 ball with positive action for all invariant measures on the same boundary.
+Proposition~\ref{prop:cycle-action} provides a finite test for such a ball:
+some trajectory segments may lose action if every closed walk in the
+verified transition graph has positive mean. The signed transfers that
+exclude the seed \(17nh_{0010647}\) and its six recorded zero-surgery
+friends motivated this question. The knot obstruction uses a different
+invariant and acts on one surgery class \cite{NiedbalaGiraudin2026Slice}.
+For the additional project paths see the signed case review in
+Investigation~09.
 
 \section{Direct nonvanishing on the puncture}
 
@@ -905,6 +913,11 @@ including the whole-boundary correction, the first-order cost for
 several periods, and the variable-width graph and Lagrangian
 obstruction in Section~\ref{sec:radial-gap}. The dated LCP register identifies the independent mathematical
 replays and the hypotheses still open on arbitrary inputs.
+
+On 30 November, at base \texttt{5d8c849e721c}, we added the
+finite-cover argument and its Hopf control. The graph bound concerns
+one prescribed characteristic flow. Extending it to all smooth types
+requires geometric estimates on the ball chosen for each type.
 
 The present integration develops the enclosing-sphere and degree-one
 arguments proposed in the review based on \texttt{9f16ccf}, and the
@@ -1187,6 +1200,64 @@ amplitudes cannot meet this condition. This argument leaves the general
 fixed-seam filling question open.
 
 \subsection{Moving the boundary of a known ball}
+
+\paragraph{Testing all invariant measures on one boundary.}
+Take the outward characteristic \(K\), its flow \(\Phi_t\), and
+\(g=\alpha(K)\) from Proposition~\ref{prop:contact-ball} on the boundary
+\(H\) of a smoothly parametrized ball containing the entire zero set.
+The choice of ball takes place in the original puncture. The following
+test allows some orbit segments to have negative action.
+
+\begin{proposition}[Lower bound from a finite cover]\label{prop:cycle-action}
+Fix a time \(h>0\). Put \(F=\Phi_h\) and
+\(a(x)=\int_0^h g(\Phi_t x)\,dt\).
+Cover \(H\) by finitely many nonempty compact sets \(C_i\). Include an
+edge \(i\to j\) whenever \(x\in C_i\) and \(Fx\in C_j\) for some \(x\).
+Additional edges are allowed. Give each edge a finite weight
+\(L_{ij}\le a(x)\) for every such \(x\). If \(\gamma\) is the minimum
+mean weight of a directed cycle, then every flow-invariant probability
+\(\mu\) satisfies \(\int g\,d\mu\ge\gamma/h\).
+
+For a sequence of covers at this same time step, choose
+\(p_i\in C_i\). Suppose the maxima over all retained edges of both
+\(d(Fp_i,p_j)\) and \(\lvert L_{ij}-a(p_i)\rvert\) tend to zero.
+Then \(\gamma/h\) converges to the least invariant mean action.
+\end{proposition}
+\begin{proof}
+An orbit sampled at time \(h\) gives a walk. Remove closed cycles
+from a walk of \(n\) edges. At most \(\#\{C_i\}-1\) edges remain, so
+its total weight is at least \(n\gamma-C\) with \(C\) depending only
+on the finite weighted graph. Integrate the resulting orbit bound
+against an invariant measure and divide by \(nh\).
+
+For convergence, put equal mass on the successive representatives of a
+minimizing cycle, counting visits with multiplicity. Along a subsequence
+attaining the lower limit, pass to a weak limit \(\nu\) on compact \(H\).
+For each continuous test function the differences between its values at
+successive vertices telescope around the cycle. Uniform continuity and
+the first error bound give \(F_*\nu=\nu\). The second bound gives
+\(\int a\,d\nu=\liminf\gamma\). Averaging \((\Phi_t)_*\nu\) over
+\(0\le t\le h\) gives a flow-invariant probability with mean action
+\(\int a\,d\nu/h\). This supplies the opposite bound.
+\end{proof}
+
+For a hand check take \(H=S^3\subset\mathbb C^2\),
+\(\alpha_0=\sum_j(x_j\,dy_j-y_j\,dx_j)\), \(K(z)=iz\) and
+\(v=\alpha_0\wedge d\alpha_0\). Use \(\alpha=\alpha_0+df\) with
+\(f=2\operatorname{Re}z_1\). At \(h=\pi\), \(Fz=-z\) and
+\(a(z)=\pi-2f(z)\). On the cells \(f\ge0\) and \(f\le0\) the respective
+crossing weights are \(\pi-4\) and \(\pi\). The self-edges, possible
+at \(f=0\), have weight \(\pi\). The minimum cycle mean is \(\pi-2>0\);
+the exact mean per unit time is \(1\) since the gauge change integrates
+to zero. On larger covers the finite graph calculation can be done
+component by component \cite[Theorem~1]{Karp1978CycleMean}.
+
+A strict positive bound, combined with Proposition~\ref{prop:contact-ball},
+recognizes the original sphere on these geometric inputs. A spurious
+cycle can lower the graph bound. To disprove positivity of a particular
+boundary one needs a genuine nonpositive invariant measure. The existence
+of a suitable enclosing ball and a strict bound on every smooth type
+remains open.
 
 One can also deform a parametrized enclosing ball while keeping the
 ambient form fixed. For a smooth nested outward collar \(F_t\) of its

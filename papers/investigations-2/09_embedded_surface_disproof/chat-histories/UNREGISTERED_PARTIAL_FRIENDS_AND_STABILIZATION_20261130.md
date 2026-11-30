@@ -228,3 +228,35 @@ The paper’s contradiction checks out on the signed 45-crossing friend. I also 
 ### Assistant commentary
 
 The signed surgery calculations also rule out sliceness for friends #12, #1019 and #1127. That accounts for every friend in our recorded sample. I’m updating the case index and manuscripts so they point future searches toward the cases that remain open.
+
+### Assistant final answer
+
+````text
+**The reviewed proof supports the claim that `17nh_0010647` is not smoothly slice.** If the knot bounded a smooth disk in the standard four-ball, Nakamura’s theorem and Ren’s inequality would force the positive even \(s^{\mathrm{Sq}^1}\) invariant of its signed friend **b** to be at most zero. We reproduced the value **2** on a second diagram of b and checked that the surgery identifies the correct mirror image. Ordinary Rasmussen \(s\) vanishes here, so the refinement detects something the earlier search missed. [Preprint](https://hexagonmath.org/2611.00989v1) · [Proof review and computational checks](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/reviews/codex/GIRAUDIN_17NH0010647_20261130.md)
+
+Two details in the preprint needed repair. The inequality uses the Euler characteristic of the punctured disk, an annulus. The author’s automated Hopf-link test is also insufficient on its own. We verified both Hopf sublinks directly on the published diagram. The numerical check still uses the same KnotJob implementation as the author.
+
+**One computation also settled three more of our cases.** Friend #12 transfers directly to b. Friends #1019 and #1127 each transfer through `17nh_0010647` to b. In every case, a slice disk would contradict the same measured value of 2. Together with earlier results, this rules out the seed and **all six recorded friends** as ordinary slice knots. For a newly discovered friend, the efficient first test is now to check for a signed sequence of surgery maps to b before computing another Khovanov complex. [Maps, framings and replay scripts](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/examples/17nh_0010647/negative_chain/README.md)
+
+**For SPC4**, this closes the slice-disk route for those seven knots. The full zero-surgery class, the smooth type of a candidate sphere, and the separate seeds `16n68278` and `18nh_00098198` remain open.
+
+I updated the [reference catalog](/Users/ebbaker/Documents/smooth-poincare-4d/references/README.md:265) to cover all nine references in the preprint, its software and the companion dataset. All three manuscripts compile. The lead’s register was untouched, no commit was made, and the public chat capture remains partial.
+````
+
+## Turn 01a22d80-4d86-7ae0-92b5-049ff068cef7
+
+### User
+
+Please make sure that all of these results are included in the appropriate manuscripts. Then please write a continuation note within 09_embedded_surface_disproof for the next session to keep working on these results. Also please consider whether ruling out these examples might strengthen the case that SPC4 might actually be true, and if so please consider whether there is any inspiration for a general proof that might come out of these examples. From this, please write a brainstorm note within 08_last_circle_proof, and a separate continuation note to look for this general proof, continuing the research there with the additional insight from this sibling investigation.
+
+### Assistant commentary
+
+I’ll check the three 09 manuscripts against the proof review and signed computations, then write a handoff for 09. For 08, I’ll trace which parts of the knot argument might help recognize a homotopy sphere and identify a first test for that idea.
+
+### Assistant commentary
+
+The seven exclusions share one zero-surgery class and one decisive invariant, so they carry less weight for SPC4 than seven independent sphere tests would. For 08, I found a way to turn the idea of following signed paths into a test of boundary action. It passes an exact example on the standard sphere, even though some individual trajectory segments have negative action. The open step is to find suitable geometry on an arbitrary homotopy sphere.
+
+### Assistant commentary
+
+The 09 manuscripts now include the signed paths, the limits of the census, and what a disk in a specified sphere would imply after negative stabilization. The 08 manuscript includes the boundary-action test and its exact Hopf example. I’m using the PDF skill to check the rebuilt manuscripts and the three handoff links.

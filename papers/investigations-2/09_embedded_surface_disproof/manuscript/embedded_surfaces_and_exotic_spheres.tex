@@ -38,9 +38,10 @@ surgery may replace \(16n68278\) as the input. For the three candidate knots
 of the Dunfield--Gong table we list nineteen such knots and sort them
 by a dual framed knot, which shows when two zero traces coincide and
 when ordinary Rasmussen invariants are forced to vanish. Signed trace
-transfers obstruct sliceness of the 17-crossing seed and all six friends
-in its recorded sample. Smooth sliceness of
-\(16n68278\) and the proposed native genus saving remain open.
+transfers propagate one even Steenrod-square obstruction to the
+17-crossing seed and all six friends in its recorded sample.
+Smooth sliceness of \(16n68278\) and \(18nh_{00098198}\), and the
+proposed native genus saving, remain open.
 \end{abstract}
 
 \section{A boundary comparison that survives closing}
@@ -218,25 +219,84 @@ for \(K_1,\ldots,K_{23}\) \cite[Theorem~3.3]{Nakamura}. In another
 Table~11 row, Oliveira-Smith identifies Dunfield and Gong's
 homotopy sphere for \(18nh_{00000601}\) with \(\std\), proving
 this knot slice in the ordinary ball \cite[Theorem~1.1 and
-Corollary~1.1.1]{OliveiraSmith}. Niedbala Giraudin's preprint
-reports a nonzero even \(s_+^{\mathrm{Sq}^1}\) on the second
-Table~11 companion of \(17nh_{0010647}\) and applies the definite
-disk argument to obstruct sliceness of that knot
-\cite[Propositions~2.3 and~3.1]{Niedbala}. The project recovered the
-signed green exterior and the even tuple \((2,2,0,0)\) on different
-diagrams. For the other recorded friends, Nakamura's Lemma~3.5
-transports a null disk from a negative definite sum to a further
-negative sum when the pulled-back framed meridian bounds a suitable disk
-in a positive sum. The signed map from friend \#12 to this green knot
-has lift \((U,-3)\). For \#1019 and \#1127 the reverse lifts to the
-blue seed are \((U,-1)\) and \((U,-2)\), followed by \((U,-1)\)
-from the seed to green. In each case Ren's inequality on the resulting
-punctured null disk would give \(s_+^{\mathrm{Sq}^1}\leq0\).
-Together with the published friends and the equal-trace comparison
-for \#20, this excludes all six recorded friends as slice inputs,
-conditional on the signed computational identifications. The dated proof
-review in \texttt{reviews/codex} links the signed calculations.
-No completeness result for the zero-surgery class is used.
+Corollary~1.1.1]{OliveiraSmith}.
+
+\paragraph{The signed obstruction for the 17-crossing seed.}
+Write \(K=17nh_{0010647}\) for the blue knot in its second Table~11
+row and \(b\) for its green friend (\#48). In KnotJob's order
+\((r_+,s_+,r_-,s_-)\), the even \(\mathrm{Sq}^1\) tuple of \(b\)
+is \((2,2,0,0)\). The second coordinate is decisive, although ordinary
+\(s\) is zero over \(\mathbb F_2,\mathbb F_3,\Q\).
+Niedbala Giraudin proves the nonsliceness of \(K\) from this value
+and the signed map \(K\to b\) \cite[Theorem~1.1 and
+Propositions~2.3 and~3.1]{Niedbala}. The project recovered the blue and
+green exteriors with orientation-preserving peripheral maps. On the
+published three-component diagram, red--blue is already a Hopf link
+and three Reidemeister~II deletions exhibit red--green as a Hopf link.
+These checks repair the ancillary verifier's incomplete test by relator
+length. A second 45-crossing drawing gave the same tuple in 20.47 seconds
+with the same KnotJob implementation. The signed SnapPy identifications and
+the Khovanov calculation remain computational inputs \cite{ESDsigned}.
+
+Put \(W_p=\#^p\bar P\), with \(W_0=S^4\). Write \(H_p(A)\) for the
+existence of a smooth oriented null-homologous disk bounded by the signed
+knot \(A\) in a coordinate puncture of \(W_p\). For a signed zero-surgery
+map \(A\to B\), suppose the pullback of the zero-framed meridian of \(B\)
+is represented by an unknot with framing \(-d\), \(d\geq0\). Tubing its
+ordinary disk to one line in each of \(d\) positive projective planes
+gives relative square \(+d\). Nakamura's framed-disk lemma then gives
+\[
+                H_p(A)\ \Longrightarrow\ H_{p+d}(B)
+                \qquad(p\geq0).
+\]
+The output class is zero, so this implication composes along signed maps
+\cite[Lemma~3.5]{Nakamura}. Puncturing a putative disk for \(b\) gives
+an annulus from the unknot to \(b\), of Euler characteristic, relative
+square and class norm all zero. This annulus supplies the Euler
+characteristic in the application of Ren's theorem in Lemma~2.1 of the
+preprint. Its inequality \(s_+^{\mathrm{Sq}^1}(b)\leq0\) contradicts
+the measured \(2\) for every \(p\) \cite[Theorem~1]{RenSqOne}.
+
+The signed map \(K\to b\) has lift \((U,-1)\).
+The reverse lifts to \(K\) for friends \#13, \#20, \#1019 and \#1127
+are respectively \((U,-1),(U,0),(U,-1),(U,-2)\), so all four
+reach \(b\). For \#12 the reverse framing is \(+2\). A direct map
+\(\#12\to b\) instead has lift \((U,-3)\), recovered both by drilling
+from \#12 and by drilling the two cores simultaneously in the original
+zero surgery. In particular, a slice disk for \#12, \#1019 or \#1127
+would put \(b\) in the forbidden \(W_3,W_2,W_3\), respectively.
+The direct \(\#1019\to b\) comparison also admits a square-six disk for
+its trefoil lift at framing \(-6\). The direct \(\#1127\to b\) lift has
+framing \(-3\) and its definite disk is unknown \cite{ESDsigned}.
+Thus on the checked markings the seed and all six archived friends fail
+\(H_p\) for every \(p\geq0\). Dunfield--Gong already excluded ordinary
+sliceness for \#13 and \#48, and the equal trace of \#20 transfers
+ordinary nonsliceness from \(K\) \cite[Table~11]{DG}. Its own refined
+tuple remains uncomputed. The sample consists of the hits recorded through
+geodesic length five. Other members of this zero-surgery class remain open.
+
+\begin{criterion}[A disk that obstructs every negative stabilization]
+Let \(\Sigma\) be a smooth oriented homotopy four-sphere. Let \(A\)
+be a signed knot with a certified path to \(b\) carrying \(H_p(A)\)
+to \(H_{p+d}(b)\) for every \(p\geq0\), for some \(d\geq0\).
+If \(A\) bounds a smooth disk in a coordinate puncture of \(\Sigma\)
+with the specified boundary marking, then for every \(p\geq0\)
+there is no orientation-preserving diffeomorphism
+\(\Sigma\#W_p\cong W_p\).
+\end{criterion}
+\begin{proof}
+The disk is null-homologous because the puncture is a homology ball.
+Take the connected sums away from the disk and the coordinate ball.
+Its relative class stays zero. An oriented diffeomorphism to \(W_p\)
+would carry the disk and marked coordinate ball to a witness for
+\(H_p(A)\), after shrinking and straightening the ball as in
+Proposition~\ref{prop:puncture}. The path would then give
+\(H_{p+d}(b)\), excluded by Ren's inequality.
+\end{proof}
+The input missing here is an actual disk with this boundary in a
+specified homotopy-sphere puncture. The known surface with boundary
+\(D\#D\), \(D=D_+(T_{2,3},2)\), in the native minus Miller--Schupp puncture supplies
+neither such a disk nor a signed path from that boundary to \(b\).
 
 \begin{proposition}[The handlebody forced by a ribbon disk]\label{prop:ribbon-filling}
 If the disk \(D_0\) in Criterion~\ref{crit:dg} is ribbon with \(m\) minima,
@@ -408,14 +468,15 @@ since \(K''\) is then slice in a homotopy ball.
 Dunfield and Gong find companions by drilling closed geodesics of
 length at most three in \(Y_K\) \cite[\S5.1]{DG}, and Kegel and Spreer
 drill edges of triangulations \cite{KegelSpreer}. The geodesic
-procedure with cutoff five, applied to the three knots of Table~11
-whose sliceness is open, gives seven, six and six knots with the same
+procedure with cutoff five, applied to the three candidate knots of
+Dunfield--Gong's Theorem~5.14, gives seven, six and six knots with the same
 zero surgery \cite{ESDfriends}. Table~\ref{tab:friends} lists those of
 \(K_0\). The lift is the geodesic itself in the complement of the core
 geodesic. Each exterior is recorded as a triangulation with the slope
 whose filling has trivial simplified fundamental group. Distinctness
 rests on hyperbolic volume and completeness on the numerical length
-spectrum. The first row is \(K'\), and the others are absent from the
+spectrum. The signed conclusions above use only the individual recorded
+maps. The first row is \(K'\), and the others are absent from the
 published tables.
 
 \begin{table}[ht]
@@ -2076,13 +2137,22 @@ obstruction or ribbon disk on the equal-trace friend of
 \(17nh_{0010647}\), the obstruction already excludes the seed and all
 six recorded friends. A newly discovered friend with the same zero
 surgery can first be tested for a signed path to the green knot. For ribbon
-inputs the informative knots are those whose lifts are knotted and
-bound no definite disk of the required square; a census restricted to
-them is not covered by the vanishing statements of that section. The
-first instance is the knot for \(10_{87}\) recorded there, whose
-ordinary \(s_{\mathbb F}\) remains to be computed. For
-the native presentation the corresponding recognition question
-concerns a single projective plane. The double of a handlebody for a
+inputs, a knotted lift with an obstruction to the required definite disk
+leaves room for further tests. The bounded ribbon census found 32 marked
+hits on four seeds through length five. The 28-crossing friend
+of \(K13n3162\) (\#75) has a right trefoil lift at \(+3\) and zero
+ordinary \(s\) over \(\mathbb F_2,\mathbb F_3,\Q\). The pilot
+\(10_{87}\) friend (\#862) has a left trefoil lift at \(-3\) and
+ordinary \(s\) remains unresolved. Both specified boundary maps have
+odd trace doubles, so direct handle recognition on the capped disk
+exterior remains the relevant comparison for these two maps
+\cite{ESDbranches}.
+
+For the native minus Miller--Schupp sphere \(\Sigma\), Question~Q asks
+whether \(\Sigma\#\bar P\cong\bar P\) smoothly and with orientation.
+An affirmative answer would force genus two for the marked double-sum
+knot in its puncture. A negative answer would distinguish \(\Sigma\)
+from \(\std\). Question~Q remains open \cite{ESDbranches}. The double of a handlebody for a
 balanced two-generator presentation of the trivial group already
 becomes standard after one \(S^2\times S^2\) summand, by sliding one
 trivial five-dimensional two-handle over the relators to cancel a
@@ -2106,8 +2176,12 @@ The review integration on 29 November uses checkout \texttt{9f16ccf}, which
 contains the Claude Cowork review and brainstorm, with OpenAI Codex
 assistance. Serving metadata for the revision was unavailable.
 The definite-disk and ordinary Floer transfers use the marked
-Table~11 row and the cited primary passages. The reported
-companion computations in \cite{Niedbala} are external evidence.
+Table~11 row and the cited primary passages. The project replayed the
+even tuple on \(b\). The vanishing even and odd refinements reported
+in \cite[\S4(4)]{Niedbala} on \#13 and on the published companions
+of \(16n68278\) and \(18nh_{00098198}\) remain external evidence. The
+published 18-crossing companion is \#4, distinct from the trace friend
+\#11.
 
 The belt and annulus comparisons use the notes and independent readings
 through \texttt{be008c4}, reviewed for Edward B. Baker III on
@@ -2295,5 +2369,20 @@ series 2, investigation 09, Claude notes 01--05 (30 November 2026): dual framed
 knots, knots from geodesics of length at most five, Rasmussen and knot Floer
 computations, the band search and the ribbon-knot control, with scripts and
 data in \texttt{numerics/claude/esd\_friends}.
+\bibitem{ESDsigned} E.~B.~Baker III project, \textit{Review of the nonsliceness
+of \(17nh_{0010647}\)}, 30 November 2026. Investigation 09,
+\path{reviews/codex/GIRAUDIN_17NH0010647_20261130.md}. In the case directory
+\path{examples/17nh_0010647}, \path{friend_48} gives both signed exteriors,
+Hopf reductions and KnotJob stdout, \path{negative_chain} gives the signed
+reverse lifts and simultaneous drilling, and \path{transfer_to_b} gives
+the direct marked comparisons. Manuscript audit from \texttt{5d8c849},
+with OpenAI Codex assistance for the author. Serving effort unavailable.
+\bibitem{ESDbranches} E.~B.~Baker III project, investigation 09,
+\href{run:01_obstruction_search/obstruction_search.pdf}{\emph{Which
+obstruction can distinguish a specified homotopy four-sphere?}} and
+\href{run:02_standard_sphere_recognition/standard_sphere_recognition.pdf}
+{\emph{Recognizing the standard four-sphere for embedded-surface candidates}},
+30 November 2026. See \path{numerics/codex/census/README.md} for the bounded
+search and \path{notes/codex/QUESTION_Q_20261130.md} for the marked genus implication.
 \end{thebibliography}
 \end{document}
