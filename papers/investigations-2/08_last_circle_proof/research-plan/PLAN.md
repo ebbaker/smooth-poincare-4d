@@ -84,3 +84,7 @@ E56/E57 test the prescribed aperture by ordered phases, actual action sections a
 ## B38 and the next marked-ball test · 30 November
 
 B38 tests a cutoff whose support reaches the negative terminal orbit and changes the sign at an endpoint of its old angle-matching interval. The [frozen request](../research-progress/handoffs/REQUEST_INWARD_CUTOFF_20261130.md) assigns the two physical exits, the two closed-action comparisons and the independent challenge. For B39, SP4-LCP-JOINT-CORRIDOR, first locate a cleared physical support reaching both phases and the negative comparison at the left end of the enlarged interval, or identify its first obstruction. Return/action execution depends on actual clearance. [Sole register](../research-progress/REGISTER.md) · [Dated geometry and owner routing](../continuation-notes/INWARD_CUTOFF_20261130.md)
+
+## B39 return and B40 · 30 November
+
+The positive second-gap annulus passed the geometric test before one angular step was issued. B40 asks how much of the measured deficit a general azimuth-independent graph integral on that collar could recover when its derivative also controls the winding. Check actual height and time extent, the primitive at both ends, and survival of closure separately. [B39 evidence and B40 scope](../research-progress/REGISTER.md#b39--the-common-positive-second-gap-annulus-30-november) · [Next session](../continuation-notes/JOINT_ANGULAR_STEP_20261130.md)

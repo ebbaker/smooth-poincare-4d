@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Negative curl on the surviving cap component.** Two local moves give a simple projection of $I_1$ at 59 crossings and the exact 56-dart saved move-11 projection. The framing of each attaching circle persists through the change of $I_1$ writhe. [Signed and marked replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE11_20261130.md)
+
 - **30 November 2026 · Shortest lift of move 10 with the prescribed first III.** A mixed birth and trefoil corners below both branches, above both and between them realize the six-step minimum in the local face class. All 21 marks round-trip. [Height proof](notes/codex/SSR_E03_MOVE10_TREFOIL_HEIGHTS_20261130.md) · [Replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE10_20261130.md)
 
 - **30 November 2026 · Shortest marked words for the ninth move.** One mixed birth, two corner moves at 35 and the pure III realize the four-step minimum. With the exterior first, five steps are necessary and attained. [Signed argument](notes/codex/SSR_E03_MOVE9_HEIGHT_FLUX_20261130.md) · [Replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE9_CORNER_TEST_20261130.md)
