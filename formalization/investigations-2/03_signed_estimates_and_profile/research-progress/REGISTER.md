@@ -40,3 +40,9 @@ limit or a same-coefficient global residual. E02 Euclidean moments remain
 complete; E01 is still the next geometric analytic dependency.
 [Independent review](../../reviews/HODGE_MILESTONE_REVIEW_20261129.md) ·
 [Parent verification](../../numerics/HODGE_VERIFICATION_20261129.md).
+
+## Normalized bundle checkpoint · 29 November 2026
+
+The normalized fibre involution and conditional smooth operator on actual forms are checked. Applying it to the original puncture still needs the geometric metric/wedge suppliers and orientation comparison, followed by the Stokes/tail and same-coefficient residual arguments. E02 kernel moments remain complete; E01 remains open.
+[Independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
+[Verification](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).

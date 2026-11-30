@@ -37,3 +37,9 @@ realization, the smooth metric-dependent star, transversality or end matching.
 E01 saddle positivity remains complete without new hypotheses; E02 stays open.
 [Independent review](../../reviews/HODGE_MILESTONE_REVIEW_20261129.md) ·
 [Parent verification](../../numerics/HODGE_VERIFICATION_20261129.md).
+
+## Normalized bundle checkpoint · 29 November 2026
+
+Both chiral fibres now have dimension three at every supplied normalized scale. The conditional smooth operator requires primitive pairings and actual metric/orientation identification; it supplies no positive-plane realization, transversality or fixed-end matching. E01 saddle positivity and the remaining E02 obligations are unchanged.
+[Independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
+[Verification](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).

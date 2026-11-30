@@ -1,0 +1,13 @@
+# DEC E34/E35 · Finite geometric error for the complete shell, r1
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Lead retained, actual serving telemetry unavailable. E34 lead derivation; independent E35 requested as gpt-6.2-sol/ultra. [Sole register](../claude/REGISTER.md). Scientific input remains [the frozen E32 input](INPUTS_DEC_SHELL_20261129.json); record the E32 note hash when executing. Its preliminary producer reconstruction found the exact shell identity valid. The separate E33 replay is still required before integration.
+
+**B01 dependency chosen before execution.** A shell identity alone replaces one unmeasured scalar by another. Test whether an explicit surface joining a reconstructed complete link to the true link gives a finite error in physical units, including any rigorously bounded unresolved pieces. The challenger disallows an inferred joining surface from visual closeness, unquantified weak convergence or an unmarked change of input.
+
+Fix E32's same actual R and one regular r, shell S_r={N=r}, and invariant smooth gamma=(3/2)z²dt-z(xdy-y dx). Let Lambda be a finite oriented rectifiable 1-cycle on S_r, H a finite oriented piecewise smooth 2-chain there, and C a finite oriented rectifiable 1-cycle there, with the *proved chain identity* Gamma_r-Lambda=boundary H+C, multiplicities included. One can restrict to smooth curves and triangulated chains; no general compactness theorem is needed. Suppose certified physical masses M(H)<=A, M(C)<=L and quadrature error |q-Lambda(gamma)|<=e are supplied. Derive or reject
+
+    Delta(r) <= q+e+2r A+(3/2)r² L.
+
+Recompute the shell-restricted comass of dgamma and the norm of gamma, all deck signs, and the one-sided strict collar test at E32's admissible fixed s. Distinguish chain transport, integration error and missing components. Explain what shrinking-scale control the cubic threshold would require. Test zero-error equatorial and omitted-cone controls, and whether measuring the full T boundary instead of R still requires subtraction of B and both finite approximation errors if using original pencil/curvature data. No geometric trace, chain identity or mass bound is supplied by the chamber theorem.
+
+E34 owns only `notes/E34_SHELL_TRANSPORT_ERROR.md` and `research-progress/handoffs/RETURN_DEC_E34_20261129.md`. E35 owns only `reviews/DEC_E35_SHELL_ERROR_REPLAY.md` and `research-progress/handoffs/RETURN_DEC_E35_20261129.md`. Completion is this exact conditional finite certificate or a scoped failure. No numerical run, new global theorem, changed J, new surface, formalization edits or E09 execution.

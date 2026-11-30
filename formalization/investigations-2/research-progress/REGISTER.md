@@ -8,11 +8,11 @@ The author requested the second series and its own Lean blueprint. The edition t
 
 | Integration ID | Status | Next evidence |
 | --- | --- | --- |
-| M2F-B01 | Fixed-fibre bridge accepted; geometric bundle still open | Canonical covariant comparison, metric-isometry naturality and conditional inversion chirality; next star-square/ranks and smooth metric dependence. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_COVARIANT_HODGE_BRIDGE_20261129.md) |
-| M2F-E01 | Accepted for local/abstract and fibre/transport packets | Non-author comparison preserves A1 exhaustion, A2's missing global map and Z's quantifiers. No global A1/A2 declaration promoted. [Review](../reviews/HODGE_MILESTONE_REVIEW_20261129.md) |
-| M2F-B02 | Ready; no new literature axiom imported | Relative splitting and weighted Fredholm contracts remain explicit scientific dependencies; the smooth metric-dependent Hodge bundle remains the earlier API gap. |
-| M2F-E02 | Second milestone accepted | Eleven master-2 modules exported; first 41 plus 37 new public declarations audited; separate statement/proof marks and rebuilt blueprint. [Receipt](../numerics/HODGE_VERIFICATION_20261129.md) |
-| M2F-B03 | Concurrent DEC R10 reconciled; no theorem revision | Same-current subtraction and alternate-cap conclusions stay with their scientific owners; neither supplies a geometric premise for the local Lean results. |
+| M2F-B01 | Normalized fibres and conditional smooth bundle accepted | Star-square and both dimensions three proved; actual smooth-form operator from primitive chart pairings, with original metric/top-form/pole matching. Next construct the geometric suppliers. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_METRIC_BUNDLE_CONTRACT_20261129.md) |
+| M2F-E01 | Third scoped milestone independently accepted | Normalized fibres, primitive inverse, conditional actual-form star and smooth reflected collar accepted. A1 exhaustion, A2 global map and Z retain their prior status. [Review](../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) |
+| M2F-B02 | Ready; no new literature axiom imported | Relative splitting and weighted Fredholm contracts remain explicit scientific dependencies; automatic metric/volume suppliers for the conditional Hodge bundle remain the earlier API gap. |
+| M2F-E02 | Third milestone accepted | Fifteen modules exported; 50 new public declarations audited, earlier 78 replayed unchanged; 12139-job build and 15-page/HTML blueprint passed. [Receipt](../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md) |
+| M2F-B03 | Concurrent DEC R13 and NSV statement request observed; formal intake pending | Complete-shell, source-distance and latitude/annulus returns retain their scientific scopes. No new geometric premise enters these Lean results. |
 
 Z, a zero-free member on every smooth type, is the open problem in the concluding section of the [blueprint](../../blueprint-2/src/content.tex). A2 has a written and independently replayed geometric proof. Formal acceptance is pending. The DEC disproof searches likewise have no constructed witness in this edition.
 
@@ -92,6 +92,56 @@ None of this supplies the smooth bundle star, marked geometric collar or a
 native genus witness. These are scoped scientific observations for future
 intake, not additional assumptions or new Lean claims. The original input
 snapshot is preserved below.
+
+## Reviewed normalized bundle milestone · 29 November 2026
+
+Continuation baseline `85c17134fcae03c981d31955dcdd28e75a893079`. The selected
+lead was retained; actual serving model/effort unavailable. Three fixed E
+helpers were configured Sol 6.2/ultra, and a non-author reviewer Astra/ultra.
+The [intake](../numerics/NORMALIZED_INTAKE_20261129.json) still matches all
+pins, original scale modules and the scientific manuscript. No commits made.
+
+The four new modules prove normalized star-square and both fibre dimensions
+three, smooth inversion of variable primitive pairings, the conditional
+linear involution on all actual smooth two-forms, and a smooth reflected
+collar diffeomorphism in the chosen original complement atlas. The geometric
+contract retains the same g, specified top form ν, original p and original
+scale. ν encodes orientation; matching a separate original orientation and
+constructing the primitive pairings from arbitrary g remain supplier work.
+Route 05 retains one reflection, the removed unit ball and the radius-two
+buffer; outward-first orientation, shell transfer and genus remain open.
+The owning 01 and 05 registers carry the detailed scope.
+
+[Non-author review](../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) accepted
+all four modules, independently replayed all 50 public exact types/axioms,
+and challenged the opposite volume sign, scalar inverse singularity, smooth
+section involution, original metric direction, top-functional uniqueness and
+boundary parameter. Every new declaration uses exactly the standard triple.
+The prior 78 reports replay byte-for-byte unchanged. The full 12139-job build,
+15-page PDF and HTML blueprint passed; its 52-node graph is acyclic and all
+99 graph/source links resolve. [Verification](../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+A1, A2 and Z retain their prior Lean status. No global growth solution map or
+geometric existence conclusion was added. Continue from the
+[new handoff](../continuation-notes/NORMALIZED_BUNDLE_MILESTONE_20261129.md).
+
+**Concurrent ownership.** DEC R11 issued complete-shell action and actual
+source-distance packets, with production/replay pending at observation.
+They are not new premises here. Concurrent scientific and blueprint serving
+edits were preserved. The original manuscript/intake snapshot remains fixed;
+any later scientific result requires a scoped M2F-B03 intake.
+
+**Closing source reconciliation.** A later read observed DEC through R13:
+complete-shell action and finite-error statements retain an actual whole-trace
+and strict-bound premise; the ordinary source-distance and annulus-cover
+returns supply no original-chart reverse placement. The independent NSV
+owner issued a [latitude/annulus statement request](../../../papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/research-progress/handoffs/TO_FORMALIZATION_LATITUDE_AND_ANNULUS_20261129.md).
+Its source-coupled polynomial/common-profile and ordinary annulus-cover scopes
+are not unrestricted native field or signed placement theorems. This is a
+read-only intake observation; no source proof was imported into the present
+modules or their blueprint claims. Route 03 owns the future original-source
+and profile types, and route 05 the actual marked annulus-cover application.
+Full scientific dependency review and new bounded requests precede execution.
+Observed identities are in the [verification data](../numerics/NORMALIZED_BUNDLE_CHECKS_20261129.json).
 
 ## Source versions
 

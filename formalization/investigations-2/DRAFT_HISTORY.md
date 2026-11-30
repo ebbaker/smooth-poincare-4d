@@ -1,5 +1,17 @@
 # Formal edition history
 
+**29 November 2026 · Reviewed normalized bundle milestone.** Proved star-square
+and both rank-three fibres for the original PoleFibreScale; constructed the
+conditional smooth involution on actual differential forms from primitive
+pairings and an explicit original metric/top-form/pole contract; lifted the
+original reflected radial map to a diffeomorphism onto its open collar strip
+in the chosen complement atlas. Independent review replayed all 50 new public
+type/axiom reports; prior 78 reports are unchanged. Pinned 12139-job build and
+15-page/HTML blueprint passed. Arbitrary-metric suppliers, orientation comparison,
+A1, A2 and Z remain open at their recorded scopes. Edits uncommitted.
+[Review](reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
+[Verification](numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+
 **29 November 2026 · Reviewed covariant Hodge milestone.** Added five public
 modules with 37 declarations: canonical covariant exterior/continuous-form
 comparison and pullback, top determinant action, Hodge metric/wedge naturality,

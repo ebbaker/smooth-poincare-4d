@@ -4,8 +4,8 @@
 
 | Task | Current state | Remaining input or evidence |
 | --- | --- | --- |
-| M2F-01-B01 | Fixed-fibre decision accepted; geometric bundle open | Covariant exterior/continuous-form equivalence and fixed-scale Hodge naturality checked; normalized square/ranks and metric dependence next. |
-| M2F-01-E01 | Local and Hodge-fibre subpackets accepted; full task open | Canonical covariant fibre/pullback and conditional inversion chirality. Quartic-growth coordinate submodule only. Global smooth closed self-dual forms and conformal representative independence remain. |
+| M2F-01-B01 | Normalized and conditional bundle decision accepted | Actual metric/top-form/pole contract fixed; primitive metric and wedge chart suppliers from arbitrary geometric data are next. |
+| M2F-01-E01 | Normalized fibres and conditional smooth-form operator accepted; full task open | Star-square and both ranks three; genuine smooth section operation from primitive pairings. Geometric supplier construction, conformal comparison and full pole growth space remain. |
 | M2F-01-B02 | Planned | B01's space and conventions |
 | M2F-01-E02 | Planned | E01 and the two compact solvability inputs from B02 |
 | M2F-01-E03 | Planned | E01 and B02's weighted analytic inputs |
@@ -64,3 +64,33 @@ accepts the new fibre claims. [Public audit](../../numerics/PUBLIC_HODGE_AUDIT_2
 records exact types/axioms for every new declaration; all use only the standard
 triple. Full pinned build and blueprint checks passed in the
 [receipt](../../numerics/HODGE_VERIFICATION_20261129.md). Edits uncommitted.
+
+## Third reviewed normalized bundle milestone
+
+On `85c1713`, the bounded [normalized return](handoffs/RETURN_M2F_01_NORMALIZED_20261129.md)
+derives `star_star` and both rank-three algebraic and continuous-form fibres
+from the existing positive symmetric metric and `volume_unit`; no added
+square or dimension fields. The original negative residue is unchanged.
+The [pairing inverse return](handoffs/RETURN_M2F_01_PAIRING_INVERSE_20261129.md)
+proves local/set smoothness of G⁻¹W from primitive smooth G/W and invertibility.
+
+The lead's [bundle integration](handoffs/RETURN_M2F_01_METRIC_BUNDLE_20261129.md)
+proves the G⁻¹W coordinate law in the actual alternating bundle, then constructs
+a linear involution on **all** actual smooth DifferentialForm two-forms.
+`RiemannianHodgeContract` identifies the dual metric with g's sharp map,
+the normalized top tensor with specified ν, and the scale at the same p with
+the original supplied scale. ν is nowhere zero and encodes an orientation;
+matching a separate original orientation remains an application obligation.
+The primitive chart-pairing smoothness fields are explicit suppliers. Their
+construction from arbitrary g and ν, continuous-wedge normalization, conformal
+invariance and original positive normal-chart comparison remain open.
+[B01 contract](../brainstorm/notes/B01_METRIC_BUNDLE_CONTRACT_20261129.md).
+
+The [independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md)
+accepted 43 new route-01 declarations, including primitive inverse and bundle
+integration, within the 50-declaration public audit. All use standard axioms;
+the prior audits replay identically. Full build and blueprint passed.
+[Receipt](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+No A1 exhaustion, A2 global map, Z witness or coefficient scale law is inferred.
+The next ready task is supplying the actual metric/wedge primitives in the
+same bundle and orientation, followed by conformal comparison.

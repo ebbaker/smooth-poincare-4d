@@ -26,8 +26,9 @@ on a punctured neighborhood and, for every $j\ge0$, Cartesian derivative
 bound $O(|y|^{-2-j})$.
 These are local data, not yet the global closed self-dual pole space.
 Normality, positive orientation, the connection to the geometric metric,
-the smooth metric-dependent bundle operation and conformal invariance remain to
-be proved. The fixed-fibre comparison below is checked. In particular no dimension-three assertion is imported here.
+automatic assembly of the metric-dependent bundle operation and conformal invariance
+remain to be proved. The normalized fibre dimensions and the conditional
+smooth bundle operation below are checked separately.
 \end{definition}
 
 \begin{lemma}[Inversion and the smooth similarity germ]\label{m2:pole-inversion}
@@ -92,6 +93,81 @@ Exterior maps preserve wedges, and every top volume functional transforms
 by the determinant. Apply these identities to the defining Hodge pairing,
 then the canonical covariant comparison. Finite dimension makes the
 conjugated linear equivalence continuous in both directions.
+\end{proof}
+
+\begin{lemma}[Normalized square and chiral fibre dimensions]\label{m2:pole-hodge-normalized}
+\uses{m2:pole-local-data,m2:pole-fibre-bridge}
+\lean{SmoothPoincare.MasterTwo.PoleFibreScale.star_star, SmoothPoincare.MasterTwo.PoleFibreScale.finrank_positiveResidue, SmoothPoincare.MasterTwo.PoleFibreScale.finrank_negativeResidue, SmoothPoincare.MasterTwo.PoleFibreScale.formStar_formStar, SmoothPoincare.MasterTwo.PoleFibreScale.finrank_positiveForms, SmoothPoincare.MasterTwo.PoleFibreScale.finrank_negativeForms}
+\leanok
+For every existing positive normalized real four-dimensional pole fibre
+scale, $*^2=1$, and both the $+1$ and $-1$ eigenspaces have dimension three.
+The same statements hold on the continuous alternating two-form fibre.
+These dimensions concern the coefficient fibres, not the global pole space.
+\end{lemma}
+\begin{proof}
+\leanok
+The positive symmetric metric supplies an orthonormal covector basis.
+Its six degree-two wedges form three complementary pairs. The unit-volume
+condition gives the square of the top-volume factor as one, and the two
+complementary wedge signs agree. Thus star squares to one. Three independent
+vectors in each chirality and the direct sum decomposition of the six-dimensional
+space give both dimensions. Transfer by the canonical covariant bridge.
+\end{proof}
+
+\begin{lemma}[Smooth inversion of primitive pairings]\label{m2:pole-pairing-inverse}
+\lean{SmoothPoincare.MasterTwo.eq_pairingInverse_of_pairing_eq, SmoothPoincare.MasterTwo.contMDiffAt_pairingInverse, SmoothPoincare.MasterTwo.contMDiffOn_pairingInverse_apply}
+\leanok
+Let $F$ be a complete real normed space, $D$ a real normed space, and
+$G_x,W_x:F\to D$ smoothly varying continuous linear maps on a manifold.
+Where $G_x$ is continuously invertible, $G_x^{-1}W_x$ varies smoothly,
+as does its application to a smooth vector. A relation $G_xS_x=W_x$
+uniquely determines this operator. Local and within-set versions hold.
+\end{lemma}
+\begin{proof}
+\leanok
+Inversion of continuous linear maps is smooth at an invertible map.
+Compose with the wedge pairing and evaluate on the vector.
+\end{proof}
+
+\begin{lemma}[Conditional smooth star on actual differential forms]\label{m2:pole-hodge-bundle}
+\uses{m2:pole-hodge-fibre,m2:pole-hodge-normalized,m2:pole-pairing-inverse}
+\lean{SmoothPoincare.MasterTwo.localFormStar_eq_pairingInverse, SmoothPoincare.MasterTwo.SmoothHodgePairings.contMDiff_star, SmoothPoincare.MasterTwo.SmoothHodgePairings.star, SmoothPoincare.MasterTwo.SmoothHodgePairings.star_star}
+\leanok
+On a smooth manifold modeled on real Euclidean four-space, supply a positive
+normalized fibre scale at each point. In the actual alternating-bundle
+trivialization centred at each point, assume smooth germs of the primitive
+induced metric pairing $G$ and wedge-volume pairing $W$. Then the pointwise
+star defines a linear involution on all actual smooth differential two-forms.
+No star-smoothness premise is required.
+\end{lemma}
+\begin{proof}
+\leanok
+Transport both slots of each primitive pairing by the inverse bundle
+trivialization. The induced metric remains invertible. The defining Hodge
+pairing gives the local expression $G^{-1}W$. Smooth inversion and the section
+criterion prove smoothness; the normalized fibre involution applies pointwise.
+\end{proof}
+
+\begin{definition}[Matching the original metric, top form and pole scale]\label{m2:pole-metric-contract}
+\uses{m2:pole-hodge-bundle}
+\lean{SmoothPoincare.MasterTwo.RiemannianHodgeContract, SmoothPoincare.MasterTwo.RiemannianHodgeContract.star_at_pole, SmoothPoincare.MasterTwo.RiemannianHodgeContract.volume_ne_zero}
+\leanok
+For a specified smooth Riemannian metric $g$, smooth top form $\nu$, marked
+point $p$ and original fibre scale $g_p$, the contract requires the fibre
+dual metric to equal $g(\sharp_g\cdot,\sharp_g\cdot)$, the inverse top-volume
+functional at one to equal $\nu$ under the canonical bridge, and the fibre
+scale at $p$ to equal $g_p$ exactly. It also requires the preceding primitive
+pairing smoothness. The resulting top form is nonzero, and the resulting
+star evaluates at $p$ using precisely the original scale.
+This is a conditional contract. Constructing its data for an arbitrary
+metric, identifying $\nu$ with a separately specified original orientation,
+and proving conformal comparison remain obligations.
+\end{definition}
+\begin{proof}
+\leanok
+The top-volume equivalence sends its inverse at one to one, so this tensor
+and its canonical bridge are nonzero. The equality of scales at the pole
+identifies the evaluation of the constructed operator with the original star.
 \end{proof}
 
 \begin{lemma}[Conditional inversion chirality at the original scale]\label{m2:pole-hodge-inversion}

@@ -308,4 +308,10 @@ import SmoothPoincare.MasterTwo.HodgeNaturality
 import SmoothPoincare.MasterTwo.CovariantHodge
 import SmoothPoincare.MasterTwo.CollaredSurfaceTransport
 
+-- Master-2 normalized fibres, primitive smooth bundle contract, and smooth collar.
+import SmoothPoincare.MasterTwo.NormalizedHodge
+import SmoothPoincare.MasterTwo.SmoothPairingInverse
+import SmoothPoincare.MasterTwo.MetricHodgeBundle
+import SmoothPoincare.MasterTwo.SmoothReflectedRadial
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

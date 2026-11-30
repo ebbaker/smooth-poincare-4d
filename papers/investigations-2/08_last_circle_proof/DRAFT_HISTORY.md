@@ -21,3 +21,6 @@
 29 November 2026 · Sustained DEC integration. The small angular-section trial fails; symmetry exclusions and the surviving nonsymmetric case were independently replayed. [B34](research-progress/REGISTER.md#b34--the-angular-opening-29-november)
 
 29 November 2026 · B35 carries the projected-excess criterion to the same determinant-5h pointed remainder. The actual carrier defeats the raw test at every admissible scale; its original pencil supplies the corrected measurement with two certified errors. [DEC E27](../../master-2/reviews/DEC_E27_REMAINDER_REPLAY.md) · [DEC E31](../../master-2/reviews/DEC_E31_PAIRED_EXTERIOR_REPLAY.md). An effective strict bound remains open.
+
+
+29 November 2026 · B36 integrates DEC's separately replayed complete-shell identity and finite geometric error certificate on the same actual remainder. The complete trace, certified error bounds and strict margin remain unconstructed; carrier subtraction, both exterior errors, disk/removal gaps and independent ball-action route are retained. [E33](../../master-2/reviews/DEC_E33_SHELL_REPLAY.md) · [E35](../../master-2/reviews/DEC_E35_SHELL_ERROR_REPLAY.md).

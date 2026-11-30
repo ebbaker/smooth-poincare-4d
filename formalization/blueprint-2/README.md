@@ -14,17 +14,25 @@ The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smoot
 
 A local build produces `print/print.pdf`, `web/index.html` and the interactive graph at `web/dep_graph_document.html`. The source uses Patrick Massot's leanblueprint package, shared print macros and the compiled Lean source-link resolver from the first edition. The two editions write to independent output directories. [Upstream leanblueprint](https://github.com/PatrickMassot/leanblueprint) · [Original blueprint](../blueprint/README.md)
 
-From the repository root with the existing formalization environment:
+Run `make serve` inside `formalization/blueprint-2/`, or run the following from the repository root.
+
+```sh
+make -C formalization/blueprint-2 serve
+```
+
+The server uses port 8000 by default. [Open the homepage](http://127.0.0.1:8000/) · [Open the dependency graph](http://127.0.0.1:8000/dep_graph_document.html)
+
+Press Ctrl+C in the server terminal to stop it. If port 8000 is already in use, append `PORT=8001` to the make command and open the URL printed by the server.
+
+The `serve` target builds the web pages if the homepage or graph is missing. On a fresh checkout, first install the shared Python dependencies in `formalization/.venv`. [Local build instructions](../blueprint/README.md#local-builds) · [Pinned Python requirements](../blueprint/requirements.txt)
+
+To build both the PDF and web pages from the repository root, run the following.
 
 ```sh
 make -C formalization/blueprint-2
 ```
 
-The `pdf` and `web` make targets can also be built individually. The web target runs `lake build` in the shared package before rendering. On a fresh checkout, use the [local build instructions](../blueprint/README.md#local-builds) to install the shared [Python pins](../blueprint/requirements.txt) in `formalization/.venv`. To view the interactive graph over local HTTP, run the following from the repository root and open [the graph](http://127.0.0.1:8000/dep_graph_document.html).
-
-```sh
-python3 -m http.server --bind 127.0.0.1 --directory formalization/blueprint-2/web 8000
-```
+Add `pdf` or `web` to build just that output. Run the `web` target again after editing the blueprint to refresh the site. It runs `lake build` in the shared package before rendering.
 
 ## Updating a theorem
 

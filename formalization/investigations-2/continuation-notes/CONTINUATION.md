@@ -1,10 +1,11 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 29 November 2026:** The independently reviewed covariant
-Hodge and marked transport milestone is integrated. Continue from
-[HODGE_MILESTONE_20261129.md](HODGE_MILESTONE_20261129.md) and the sole registers.
-The [first milestone](MILESTONE_20261129.md), original setup context and
-author-supplied activation prompt below are retained.
+**Current handoff, 29 November 2026:** The independently reviewed normalized
+fibre, conditional smooth bundle and smooth reflected collar milestone is
+integrated. Continue from [NORMALIZED_BUNDLE_MILESTONE_20261129.md](NORMALIZED_BUNDLE_MILESTONE_20261129.md)
+and the sole registers. The [covariant Hodge milestone](HODGE_MILESTONE_20261129.md),
+[first milestone](MILESTONE_20261129.md) and original activation below remain
+historical context.
 
 ## Original setup handoff
 

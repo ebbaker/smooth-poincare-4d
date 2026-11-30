@@ -44,3 +44,9 @@ scale estimate. This new scientific scope awaits its own precise geometric
 intake, and is not silently substituted for the abstract E01 premises.
 [Independent review](../../reviews/HODGE_MILESTONE_REVIEW_20261129.md) ·
 [Parent verification](../../numerics/HODGE_VERIFICATION_20261129.md).
+
+## Normalized bundle checkpoint · 29 November 2026
+
+The new normalized fibre, conditional bundle and smooth collar results supply no marked current or holomorphic remainder. E01 remains complete. Instantiating the collar criterion still requires its same-current analytic and geometric suppliers. Concurrent DEC R11 complete-shell requests are pending scientific work and are not additional formal premises.
+[Independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
+[Verification](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).

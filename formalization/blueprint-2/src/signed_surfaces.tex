@@ -32,8 +32,30 @@ Its radius is $1+t$ and at $t=0$ it equals $c$'s boundary map at $Ru$.
 \leanok
 The chart is injective on the containing closed ball; radius at least one
 excludes the deleted open ball. Compose the radial map with the chart.
-The smooth lift into the chosen complement atlas, an inverse onto a collar,
-and the induced outward-first orientation remain to be proved.
+The following result supplies the smooth lift and inverse.
+The induced outward-first orientation remains to be proved.
+\end{proof}
+
+\begin{lemma}[Smooth reflected collar in the chosen complement atlas]\label{m2:surf-smooth-radial}
+\uses{m2:surf-radial}
+\lean{SmoothPoincare.MasterTwo.reflectedPunctureAtlas, SmoothPoincare.MasterTwo.reflectedPuncture_isBoundaryPoint_iff, SmoothPoincare.MasterTwo.contMDiff_reflectedPunctureRadialMap, SmoothPoincare.MasterTwo.range_reflectedPunctureRadialMap, SmoothPoincare.MasterTwo.reflectedPunctureRadialDiffeomorph}
+\leanok
+For a Hausdorff smooth four-manifold and the same ball chart $c$, choose the
+pinned singleton ball-complement half-space atlas. In this atlas the original
+map $(u,t)\mapsto c((1+t)Ru)$ is a smooth diffeomorphism from
+$S^3\times[0,1)$ onto the open part of the complement inside $c(B_2)$.
+The boundary locus of the complement is exactly $c(S^3)$. The inverse is
+$(R(y/|y|),|y|-1)$ for $y=c^{-1}(x)$. The one-sided interval retains its
+half-space smooth structure, including $t=0$.
+No induced-orientation, shell-transfer or genus assertion is made here.
+\end{lemma}
+\begin{proof}
+\leanok
+In a radial boundary chart the coordinates are the angular chart of $Ru$
+and the normal coordinate $t$, up to the prescribed normal-first linear map.
+Transition to the chosen atlas is smooth. Positivity of radius proves the
+inverse formula; the same coordinates prove its smoothness. The image is
+open in the original complement, since the radius-two chart image is open.
 \end{proof}
 
 \begin{lemma}[Transport through a coordinate puncture]\label{m2:surf-puncture}

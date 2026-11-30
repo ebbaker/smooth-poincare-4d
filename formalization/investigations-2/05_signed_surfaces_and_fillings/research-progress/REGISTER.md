@@ -1,11 +1,11 @@
 # M2F-05 · Sole formalization register
 
-29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; bounded marked transport and radial map accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
+29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; marked transport and smooth reflected collar accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
 
 | Task | Readiness | First prerequisite or acceptance boundary |
 | --- | --- | --- |
 | M2F-05-B01 | Decision recorded on `11a908a` | Actual ball complement, outward-positive reflected boundary, one-sided collar and collared embedded source with certified genus. |
-| M2F-05-E01 | Postcomposition and continuous radial map accepted; full theorem open | Smooth oriented collar in the chosen atlas, then shell transfer, standard return and genus nonemptiness. |
+| M2F-05-E01 | Postcomposition and smooth collar diffeomorphism accepted; full theorem open | Outward-first orientation of the reflected mark, then shell transfer, standard return and genus nonemptiness. |
 | M2F-05-E02 | After E01 | Strict signed genus witness as a theorem hypothesis. |
 | M2F-05-E03 | After E02 and Route 02 E06 | Apply all-measures recognition on each chosen ball and negate strict positivity. |
 | M2F-05-B02 | Ready after activation, not executed in this milestone | Check the signed surgery row and the contact and filling imports before freezing the trace. |
@@ -51,3 +51,23 @@ and proof marks; the full surface nodes remain unmarked.
 [Build and blueprint receipt](../../numerics/HODGE_VERIFICATION_20261129.md).
 DEC R10's alternate homology-ball comparison is not an identification of
 this original smooth puncture and is not imported into this packet.
+
+## Third reviewed smooth collar milestone
+
+The [smooth radial return](handoffs/RETURN_M2F_05_SMOOTH_RADIAL_20261129.md)
+on `85c1713` fixes the pinned singleton complement half-space atlas on the
+same `c.Punctured`. The original reflected radial formula is ContMDiff
+through t=0 and a diffeomorphism onto the relatively open part inside c(B₂).
+The inverse is (R(y/‖y‖), ‖y‖−1), with y=c⁻¹(x). The sphere and one-sided
+interval have their actual smooth structures. Its forward value is exactly
+the prior map, and the atlas boundary locus is c(S³). No ball, reflection
+or physical width was replaced.
+
+Seven public declarations passed [non-author review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md)
+and exact type/standard-axiom audit. The reviewer also independently checked
+that the collar image is a boundary point exactly when t=0. Full build and
+blueprint passed in the [receipt](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+The first missing implication is now the outward-first orientation comparison
+for a positive input chart. Shell transport, signed knot matching, standard
+return, genus nonemptiness and actual surface realization remain separate.
+Concurrent DEC/ESD/NSV packets were not imported as these geometric suppliers.
