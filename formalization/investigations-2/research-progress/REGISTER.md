@@ -2,19 +2,96 @@
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. This register owns integration for the formal edition. Child proof states live in the five registers in the [series index](../README.md). The [scientific master](../../../papers/master-2/research-progress/REGISTER.md) and [DEC](../../../papers/master-2/research-progress/claude/REGISTER.md) retain their respective research decisions.
 
-## Opening milestone
+## Opening milestone (historical setup)
 
 The author requested the second series and its own Lean blueprint. The edition takes in the [POLE statement request](../../../papers/investigations-2/01_chiral_transfer_and_pole_forms/research-progress/handoffs/TO_FORMALIZATION_POLE_20261127.md), [CERT ledger return](../../../papers/investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_LEDGER_20261127.md), the [DEC return on the boundary direction](../../../papers/master-2/research-progress/handoffs/TO_LINE_FORMAL_DEC_BOUNDARY_DIRECTION_20261129.md), and the current master manuscript. Five investigations have defined their theorem targets and acceptance checks. All new mathematical declarations are proposed. The existing Lean package build and blueprint render are infrastructure checks. No parent or child proof packet has been issued by this setup.
 
 | Integration ID | Status | Next evidence |
 | --- | --- | --- |
-| M2F-B01 | First decision on activation | Review the typed marked-puncture interface with 01 and one consuming route. |
-| M2F-E01 | After B01 and the first declaration | Exact mathematical-to-Lean statement comparison, including what is supplied. |
-| M2F-B02 | Ready on activation for one source | Compare one relative splitting or weighted Fredholm contract to its primary passage and the local API. |
-| M2F-E02 | Awaits a checked candidate | Public import, type and axiom printout, updated statement/proof marks and rebuilt graph. |
-| M2F-B03 | On manuscript revision | Record changed source, scope and owner before issuing any replacement application. |
+| M2F-B01 | Fixed-fibre bridge accepted; geometric bundle still open | Canonical covariant comparison, metric-isometry naturality and conditional inversion chirality; next star-square/ranks and smooth metric dependence. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_COVARIANT_HODGE_BRIDGE_20261129.md) |
+| M2F-E01 | Accepted for local/abstract and fibre/transport packets | Non-author comparison preserves A1 exhaustion, A2's missing global map and Z's quantifiers. No global A1/A2 declaration promoted. [Review](../reviews/HODGE_MILESTONE_REVIEW_20261129.md) |
+| M2F-B02 | Ready; no new literature axiom imported | Relative splitting and weighted Fredholm contracts remain explicit scientific dependencies; the smooth metric-dependent Hodge bundle remains the earlier API gap. |
+| M2F-E02 | Second milestone accepted | Eleven master-2 modules exported; first 41 plus 37 new public declarations audited; separate statement/proof marks and rebuilt blueprint. [Receipt](../numerics/HODGE_VERIFICATION_20261129.md) |
+| M2F-B03 | Concurrent DEC R10 reconciled; no theorem revision | Same-current subtraction and alternate-cap conclusions stay with their scientific owners; neither supplies a geometric premise for the local Lean results. |
 
 Z, a zero-free member on every smooth type, is the open problem in the concluding section of the [blueprint](../../blueprint-2/src/content.tex). A2 has a written and independently replayed geometric proof. Formal acceptance is pending. The DEC disproof searches likewise have no constructed witness in this edition.
+
+## Activated milestone · 29 November 2026
+
+The author activated sustained work across M2F and all five children against
+`11a908aed71c3aba96fe299eae1ff10991d3ddf7`. Lead serving model/effort remain
+unavailable. The requested default was Astra/ultra; bounded proof helpers
+were dispatched as `gpt-6.2-sol`/ultra and a separate non-author reviewer as
+`gpt-6.2-astra`/ultra. All four source hashes below matched at intake. Existing
+author edits and concurrent scientific work were preserved; no commits made.
+
+The [five child registers](../README.md) own the local pole/extension work,
+the scalar saddle theorem, the complete Euclidean kernel moments, the
+abstract finite-net lemma and the signed-surface representation decision.
+The review independently reconstructed the proofs and ran additional Lean
+type specializations, including integrability of the kernel integrands.
+It corrected a local remainder predicate that initially required smoothness
+outside the chart germ, and separated a geometric saddle identification from
+the checked scalar proof. See the [non-author review](../reviews/MILESTONE_REVIEW_20261129.md).
+
+`lake build` passed (12124 jobs). The [public audit source](../numerics/PUBLIC_IMPORT_AUDIT_20261129.lean)
+imports only `SmoothPoincare`; its [output](../numerics/PUBLIC_IMPORT_AUDIT_20261129.txt)
+contains 41 matching type/axiom reports. Forty use exactly `propext`,
+`Classical.choice`, `Quot.sound`; `MarkedPuncture` uses none. There is no
+`sorryAx` or project axiom in these declarations. Blueprint verification is
+recorded in the receipt; the global pole-space and recognition nodes and Z
+remain unproved/open. The next main dependency is the covariant Hodge bridge;
+route 05's reflected-collar and postcomposition work is independently ready.
+
+**Concurrent source observation.** At final reconciliation the scientific
+DEC register acquired R8 (observed SHA-256
+`a82e2a99922ca38fe198f95155004c010fdcc0266912c65c9d37b9b32a0e2c84`).
+It records new remainder/marked-placement packets and an ownership amendment,
+with independent adjudication still pending. Its prior R7 mathematics and
+the manuscript, overview and plan were unchanged. This is coordination
+evidence, not a newly imported theorem; the accepted formalization input
+hashes below remain the original snapshot. Future scientific returns require
+M2F-B03 intake before changing geometric applications.
+
+## Reviewed covariant Hodge milestone · 29 November 2026
+
+The author's continuation activated the fixed-fibre bridge while preserving
+pole, metric scale and existing work. The canonical exterior-dual equivalence
+now reaches the actual continuous alternating form fibre, with determinant
+normalization and arbitrary continuous-linear pullback. The fixed-scale Hodge
+law is derived from nonsingular metric and wedge pairings, and actual inversion
+pullback retains |y|⁻⁴ before the conditional chirality conclusion. The
+primitive reflection dual-metric preservation premise remains explicit.
+[Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_COVARIANT_HODGE_BRIDGE_20261129.md).
+
+Route 05 proves marked ambient postcomposition for an actual smooth embedding,
+its boundary preimage equation and supplied product formulas, and constructs
+a continuous reflected radial map into the actual ball complement. It does
+not yet construct a smooth oriented collar or prove the genus comparison.
+The three bounded helper packets had disjoint ownership; the non-author
+[review](../reviews/HODGE_MILESTONE_REVIEW_20261129.md) accepts all five new
+modules with all 37 public exact types and standard-only axiom reports.
+The full 12130-job build and blueprint rebuild passed.
+[Verification](../numerics/HODGE_VERIFICATION_20261129.md).
+
+The next bounded 01 packet is normalized star-square and rank three in both
+chiralities. Smooth dependence on metric/volume and actual bundle transition
+compatibility, conformal comparison, global pole-space existence/exhaustion,
+weighted analysis and recognition remain open. The completed Euclidean
+moments, saddle and finite-net lemmas were retained. No A1/A2/Z promotion.
+
+**M2F-B03 source disposition.** During this continuation DEC advanced from
+R9 to R10 (observed SHA-256
+`65cae74aaa455eee5d896d5a2cc21654d45828a1fb787b65a524584dc5abcf87`).
+The manuscript still has the original hash below. E26/E27 and E30/E31 retain
+the same actual remainder, both finite-approximation errors and fixed-radius
+quantifiers; the unsubtracted full-current criterion is retired on that
+input. R10's alternate cap has its own signed transport and homology-ball
+scope and is not identified diffeomorphically with the original puncture.
+None of this supplies the smooth bundle star, marked geometric collar or a
+native genus witness. These are scoped scientific observations for future
+intake, not additional assumptions or new Lean claims. The original input
+snapshot is preserved below.
 
 ## Source versions
 

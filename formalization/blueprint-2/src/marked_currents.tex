@@ -39,6 +39,8 @@ Theorem~2.2 and Section~7(f), with fixed-parameter compactness.
 \end{proof}
 
 \begin{lemma}[One scale controls all centers]\label{m2:cur-net}
+\lean{SmoothPoincare.MasterTwo.densityNetCriterion}
+\leanok
 On a nonempty compact metric space, let $D_s$ be continuous for
 $0<s<s_*$, nondecreasing with $s$, with pointwise limit $D_0$ as
 $s\downarrow0$ and finite Lipschitz bound $K_s\ge0$. Fix $d$ and
@@ -48,10 +50,13 @@ for every $v$. Conversely if $D_0$ is the constant $d$, some
 admissible $s$ and finite net satisfy the strict inequality.
 \end{lemma}
 \begin{proof}
+\leanok
 Use a nearest net point and $D_0\le D_s$ for the first implication.
-For the second, Dini convergence along decreasing scales first gives a
-uniform strict margin. Compactness supplies a sufficiently fine net at
-that scale.
+For the second, the open sets where $D_s<d+\epsilon/2$ cover the
+space. A finite subcover and the smallest of its scales give a uniform
+strict margin by monotonicity. Compactness supplies a sufficiently fine
+net at that scale. This proves the abstract metric lemma; its application
+to a current still requires the physical density and regularity inputs.
 \end{proof}
 
 \begin{proposition}[Embedded collar on the fixed current]\label{m2:cur-collar}

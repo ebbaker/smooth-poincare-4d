@@ -1,3 +1,28 @@
 # Formal edition history
 
+**29 November 2026 · Reviewed covariant Hodge milestone.** Added five public
+modules with 37 declarations: canonical covariant exterior/continuous-form
+comparison and pullback, top determinant action, Hodge metric/wedge naturality,
+fixed-scale continuous star and conditional inversion chirality retaining
+|y|⁻⁴, plus marked embedding postcomposition and a continuous reflected radial
+map into the actual ball complement. An independent non-author replay matched
+the full public type/axiom audit. The 12130-job build and blueprint rebuild
+passed; all five owning registers retain their geometric gaps. No A1, A2 or
+Z promotion. [Review](reviews/HODGE_MILESTONE_REVIEW_20261129.md) ·
+[Verification](numerics/HODGE_VERIFICATION_20261129.md). Edits uncommitted.
+
+**29 November 2026 · First activated milestone.** Added six public Lean modules:
+local marked-pole/fibre/growth data, Euclidean inversion and its smooth
+similarity extension, conditional smooth puncture pasting, saddle positivity,
+all three Euclidean quartic-kernel moments, and the compact finite-net density
+criterion. A non-author independently replayed types, hypotheses, axioms and
+the kernel integrability; a remainder-germ overconstraint was corrected.
+Public import checks cover 41 declarations with standard axioms only. Rebuilt
+blueprint-2 with separate statement/proof marks. All five owning registers
+record their results or geometric dependencies, including the signed-surface
+transport decision. Full A1, A2 and Z remain unproved/open in Lean. Edits left
+uncommitted. [Review](reviews/MILESTONE_REVIEW_20261129.md) ·
+[Verification](numerics/VERIFICATION_20261129.md). Lead model/effort unavailable;
+helpers dispatched as Sol 6.2/ultra and reviewer as Astra/ultra.
+
 **29 November 2026.** Opened a second formalization series for Edward B. Baker III with OpenAI Codex assistance. The edition takes in the pole-form and recognition statements, the quantitative and current-theoretic results, and two conditional deductions about signed surfaces. The working manuscript includes the boundary-pencil proposition and the relative direction-repair corollary. The [register](research-progress/REGISTER.md) identifies the source texts and proof status. The [blueprint](../blueprint-2/README.md) gives the mathematical dependency graph. Exact serving model and effort unavailable.

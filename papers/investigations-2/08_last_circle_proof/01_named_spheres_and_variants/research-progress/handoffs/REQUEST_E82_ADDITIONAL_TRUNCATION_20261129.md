@@ -1,0 +1,9 @@
+# E82 addendum · Truncate before the new outer mode begins
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Selected lead retained; actual serving metadata unavailable. Fixed scope added to the original E82 replay before scientific integration. No change to E80 or E81 ownership.
+
+The E80 producer and lead independently noticed that an outer correction supported beyond b=209/100 cannot repair a missing quadrupole period on the inner truncated domain. B28, written by the lead, will sharpen E79's test norm on D_b=D intersect {|q|<=b}, retaining all original inner holes and first-tube cut. The latter tube fits inside b by the original enlarged chart bound 2+5/64<b. With Y=z3 and E79's exact psi, the same test kills inner Fourier orders |m|<=1, constant spherical modes and higher zonal modes. If the first-cut contribution is flat, the true intermediate-circle contribution equals −pi²/2 whenever the inner class is as specified.
+
+Fixed check: reconstruct E79 psi and its normalizations; restrict to D_b; verify the planar energy bound on cosh(kX) by its exact positive power series at b=209/100. Test the candidate ||beta_psi||²_{D_b}<8400 and resulting global floor e²>pi⁴/33600>.00289 when the intermediate circle contributes zero. Derive the necessary signed first-plus-intermediate measurement for any trial at error below F_o/44799 with F_o<22. Keep the true field's inner high-angular contribution explicit. Clarify that no full residual upper bound or native filling ratio follows.
+
+Assigned writer for B28: lead only. E82 reader: distinct from E80 and B28 authors; exclusive reviews/E82_OUTER_CURVATURE_REPLAY.md and RETURN_E82, covering both frozen inputs after completion. A tightened constant is certified only by explicit rational/tail bounds; otherwise retain E79's existing 43000 bound. No numerical campaign or new external theorem.

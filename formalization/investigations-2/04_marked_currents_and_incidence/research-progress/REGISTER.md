@@ -1,12 +1,12 @@
 # M2F-04 · Sole formalization register
 
-29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Setup complete; execution awaits activation. Checkout and working manuscript blob are recorded in the [overview](../research-overview/OVERVIEW.md). The [plan](../research-plan/PLAN.md) fixes the manuscript–blueprint–Lean mapping and acceptance checks.
+29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact lead serving variant and effort unavailable. Research activated; the abstract finite-net lemma is checked. Setup source and manuscript blob are recorded in the [overview](../research-overview/OVERVIEW.md); execution used `11a908a`. The [plan](../research-plan/PLAN.md) fixes the manuscript–blueprint–Lean mapping and acceptance checks.
 
 | Task | Status | First prerequisite or deliverable |
 | --- | --- | --- |
-| M2F-04-B01 | Awaiting activation | Marked current, degree, measure and orientation interface shared on one cap. |
+| M2F-04-B01 | Activated, geometric interface open | Marked current, degree, measure and orientation interface shared on one cap. |
 | M2F-04-B02 | Planned | Evidence and typed suppliers for each analytic import, after B01. |
-| M2F-04-E01 | Ready on activation | Two-way finite-net test on a compact metric space. |
+| M2F-04-E01 | Accepted in Lean and independently reviewed | Both implications of `densityNetCriterion` on a nonempty compact metric space. |
 | M2F-04-E02 | Planned | Cap model, determinant-$3h_L$ chamber and Stokes inputs; first bounded consequence is the positive-integer weight argument. |
 | M2F-04-E03 | Planned | E01–02 and exact-model regularity, descent and cone gap. |
 | M2F-04-E04 | Planned | Marked cap, wall jump with $U^2$ and the two successive compactness inputs. |
@@ -16,4 +16,31 @@
 | M2F-04-E08 | Planned | E07 and control of shell visits, full graphical convergence and the knot-type calculation. |
 | M2F-04-E09 | Planned | E07, whole-exterior graph convergence on fixed bands, relative compatible extension, automatic regularity and finite-order approximation on the same marked input. [Owner handoff](../../../../papers/master-2/research-progress/handoffs/TO_LINE_FORMAL_DEC_BOUNDARY_DIRECTION_20261129.md) |
 
-No declarations have been issued, checked or promoted. Child formalization status is kept here; results of mathematical research remain in the [master](../../../../papers/master-2/research-progress/REGISTER.md) and [DEC](../../../../papers/master-2/research-progress/claude/REGISTER.md) registers. Record a failed packet's exact missing input and move independent finite tasks forward on activation.
+**Reviewed milestone.** Bounded Sol/ultra E01 proves the finite-net upper
+bound for the limiting density and constructs a common admissible scale and
+a positive-radius finite nonempty net when the limit is constant. Compactness
+supplies an open finite subcover; monotonicity selects its least scale. No
+uniform convergence rate or near-zero bound on the Lipschitz constants is
+assumed. [Request and return](handoffs/RETURN_M2F_04_E01_20261129.md) ·
+[Non-author review](../../reviews/MILESTONE_REVIEW_20261129.md) ·
+[Public audit](../../numerics/PUBLIC_IMPORT_AUDIT_20261129.txt).
+The actual axiom list is `propext`, `Classical.choice`, `Quot.sound`; module
+and full package builds and the marked blueprint node `m2:cur-net` passed.
+
+The geometric current is not supplied by E01. To instantiate E03 on the same
+marked current requires its single-lift integrals, limit, monotonicity,
+Lipschitz estimate, density gap, uniqueness, regularity and descent. Incidence,
+splitting and boundary-pencil results remain pending. Mathematical research
+continues in the [master](../../../../papers/master-2/research-progress/REGISTER.md)
+and [DEC](../../../../papers/master-2/research-progress/claude/REGISTER.md) registers.
+
+## Covariant Hodge integration checkpoint
+
+The completed density-net lemma is unchanged. The shared Hodge-fibre
+milestone supplies no geometric marked current. Current DEC E26/E27 and
+E30/E31 explicitly subtract the carrier of the same actual remainder and
+charge both approximation errors at a fixed radius; they give no shrinking
+scale estimate. This new scientific scope awaits its own precise geometric
+intake, and is not silently substituted for the abstract E01 premises.
+[Independent review](../../reviews/HODGE_MILESTONE_REVIEW_20261129.md) ·
+[Parent verification](../../numerics/HODGE_VERIFICATION_20261129.md).

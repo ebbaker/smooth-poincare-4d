@@ -1,0 +1,23 @@
+# Frozen E80–E83 · Outer curvature and independent signed genus
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Request revision 1; checkout `11a908aed71c3aba96fe299eae1ff10991d3ddf7`. Lead actual model/effort unavailable; bounded E helpers designated gpt-6.2-sol/ultra. [B27 predictions](../../brainstorm/notes/B27_OUTER_CURVATURE_AND_NATIVE_GENUS_20261129.md) · [sole status owner](../REGISTER.md).
+
+Read root AGENTS.md and workflows, branch README, overview, plan, register and cited scientific sources. Hash the exact consumed inputs in each return. The root lead alone owns shared artifacts. Preserve smooth category, positive Riemannian product orientation, physical ASD test sign, the original u1, both native coordinate framings, reflected radius-1/16 puncture, pole/end/residue and both opposite prism framings. No external messages, commits, or unrelated branch edits.
+
+## E80 · Outer degree-one response and physical annular cost
+
+Fixed analytical E task, designated Sol/ultra. Inputs: B18, B19, B20, E55, E76, E78 and E79; E52 outer extension and CERT E06 geometry. At R=255/64 use outer A=uY dtheta+v *_S dY with free real outer values and smooth zero values near r0=209/100. Both inner traces are the full E76 three-amplitude pair. The first cut is flat in this trial. Reconstruct the signed outer response for an arbitrary modified Helmholtz U, then the H,F,G and E79 quadrupole responses. Decide rank and whether the new cut can remove that obstruction while refitting the old readings. Include the constant period and higher spherical zonal degrees; identify what remains untested.
+
+Derive the actual product-annulus ASD functional for arbitrary radial u,v, including their cross term. Derive an exact variational or dual lower bound at fixed outer data using elementary ODE/Green identities. Distinguish global residual lower bounds valid without the nonproduct pieces from unevaluated global upper bounds. Inspect extension through rounding, vertical face, both original caps/restored cradle and exact end. Do not assume interface matching gives a positive native ratio. Finite scope: degree one, four stated tests, the two outer polarizations and general radial profiles on this single annulus. No blind numerical search. Numerical values are diagnostics unless enclosed by rigorous inequalities/intervals. Completion: exact response/cost identities plus precise evidence scope, or earliest failed premise. A change to nonradial traces, different tube or target returns to B27.
+
+Exclusive outputs: notes/E80_OUTER_CURVATURE_RESPONSE.md; optional numerics/e80_outer_curvature.py and small result record; handoffs/RETURN_E80_20261129.md. Do not edit shared files.
+
+## E81 · Strict signed genus independently
+
+Fixed analytical E task, designated Sol/ultra. Inputs: ESD E53/E56 simultaneous rank and original source; E67/E68 two-belt exterior; E69/E70 one-belt ordinary transfer; ESD latest continuation SIGNED_ONE_BELT_TRANSFER_20261129.md and the original native E02 puncture/surface. Work only on the positive-positive D#D, either of its two separately marked order-three boundary axes, and the original two native belts. Independently reconstruct the assertion that a genus-one witness meeting one original belt in exactly two opposite points transfers to a genus-two surface in an ordinary ball with the same integral first homology T and marked boundary image. Recompute the radial movie bounds and audit precisely the hypotheses required to reverse this construction. Test the actual collar push-in genus-two control and point-local connected-sum modifications against those requirements. State the current strict comparison and the concrete missing geometric input. Scope: this transfer and those controls, no general disk or knot search and no new external invariant. Primary source reading is required for any newly imported theorem.
+
+Exclusive outputs: notes/E81_SIGNED_ONE_BELT_INTAKE.md; handoffs/RETURN_E81_20261129.md. Do not edit ESD or shared files. New conceptual surface construction returns to the lead.
+
+## E82/E83 · Separate replay after evidence freezes
+
+E82 is a reader distinct from E80's author. Reconstruct signs, response rank, annular energy and extension from the original inputs before comparing the return; write reviews/E82_OUTER_CURVATURE_REPLAY.md and handoffs/RETURN_E82_20261129.md. E83 is a reader distinct from E81's author, reconstructing the marked transfer, homology and counts and reverse gap; write reviews/E83_SIGNED_TRANSFER_REPLAY.md. Each states shared hypotheses and the earliest discrepancy. A new model is not independent specialist review. Stop at packet boundaries; lead integrates and continues ready dependencies.

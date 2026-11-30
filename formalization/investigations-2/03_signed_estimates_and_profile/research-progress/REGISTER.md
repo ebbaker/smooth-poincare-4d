@@ -2,16 +2,41 @@
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance on `1abe9c8`. The exact serving model and reasoning effort are unavailable.
 
-**Setup.** The two manuscript propositions have mathematical proofs and independent readings. All declarations in the [plan](../research-plan/PLAN.md) are prospective. No Lean proof packet has been issued. The [first handoff](../continuation-notes/CONTINUATION.md) awaits activation.
+**Activated.** The two manuscript propositions have mathematical proofs and independent readings. The Euclidean kernel-moment packet is now checked in Lean. The full signed residual, boundary estimate and profile declarations in the [plan](../research-plan/PLAN.md) remain prospective. The [first handoff](../continuation-notes/CONTINUATION.md) is the historical setup prompt.
 
-| Task | Initial status | Recording condition |
+| Task | Current status | Recording condition |
 | --- | --- | --- |
-| M2F-03-B01 | Awaiting activation | Record pole and Euclidean integration interfaces, certificate representation and limitations of available imports. |
+| M2F-03-B01 | Euclidean conventions fixed; geometric/certificate interfaces open | `EuclideanSpace ℝ (Fin 4)`, norm radius ℓ>0 and standard `volume`; same pole input remains required for residual and all domains. |
 | M2F-03-E01 | Planned | Stokes limit for the supplied decaying correction. |
-| M2F-03-E02 | Planned, first bounded calculation | Three exact Euclidean kernel moments. |
-| M2F-03-E03 | Depends on E01 and E02 | Signed boundary estimate and extension to the original closed domain. |
+| M2F-03-E02 | Accepted in Lean and independently reviewed | `quarticBallKernelMoments`: mass 1, squared mass 24/(5π²ℓ⁴), squared unit-direction derivative 96/(5π²ℓ⁶). |
+| M2F-03-E03 | E02 complete; E01 and harmonic/translation inputs remain | Signed boundary estimate and extension to the original closed domain. |
 | M2F-03-E04 | Planned after B01 | Fourier estimate and identification with the marked physical pole, with angular input named explicitly. |
 | M2F-03-E05 | Planned after B01 | Exact angular and spatial verifier, full subdivision, exterior and continuum implications. |
 | M2F-03-E06 | Depends on E04 and E05 | Uniform bound on the original family and all directions. |
 
 For each return record input revision, actual prover/effort if available, precise type, imports, `#print axioms`, build and independent scope review. Send a claim requiring a native complete-cover witness to its mathematical owner. The profile-A certificate was obtained on the standard sphere at its marked infinity pole.
+
+**Reviewed milestone, 29 November.** The bounded Sol/ultra packet on `11a908a`
+used the actual Euclidean volume and Fréchet derivative, with no polar formula
+left as a premise. The only theorem hypotheses are positive radius and unit
+direction. Reflection invariance and Parseval prove the angular factor 1/4;
+the derivative is computed off the volume-null rim. Independent review also
+checked integrability of all three integrands in Lean, excluding a misuse
+of totalized integrals. [Request and return](handoffs/RETURN_M2F_03_E02_20261129.md) ·
+[Non-author review](../../reviews/MILESTONE_REVIEW_20261129.md) ·
+[Public audit](../../numerics/PUBLIC_IMPORT_AUDIT_20261129.txt).
+The module and full package builds passed with standard axioms only; blueprint
+`m2:est-kernel` has separate checked statement/proof marks. E01 remains the
+next geometric dependency, including actual Hodge projections and Stokes on
+the marked end. No signed complete-cover witness or profile certificate was
+constructed in this packet.
+
+## Covariant Hodge integration checkpoint
+
+The shared bridge identifies actual smooth two-form values with covariant
+exterior tensors and proves the fixed-scale Hodge law. It does not yet give
+smooth metric-dependent projections on the original puncture, the Stokes
+limit or a same-coefficient global residual. E02 Euclidean moments remain
+complete; E01 is still the next geometric analytic dependency.
+[Independent review](../../reviews/HODGE_MILESTONE_REVIEW_20261129.md) ·
+[Parent verification](../../numerics/HODGE_VERIFICATION_20261129.md).

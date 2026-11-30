@@ -1,0 +1,116 @@
+import SmoothPoincare
+
+-- Prepared for Edward B. Baker III, 29 November 2026.
+-- Exact types and axioms through the sole public library.
+
+#check SmoothPoincare.MasterTwo.covariantExteriorBridge
+#print axioms SmoothPoincare.MasterTwo.covariantExteriorBridge
+
+#check SmoothPoincare.MasterTwo.covariantExteriorBridge_apply
+#print axioms SmoothPoincare.MasterTwo.covariantExteriorBridge_apply
+
+#check SmoothPoincare.MasterTwo.covariantExteriorBridge_apply_ιMulti
+#print axioms SmoothPoincare.MasterTwo.covariantExteriorBridge_apply_ιMulti
+
+#check SmoothPoincare.MasterTwo.covariantExteriorBridge_pullback
+#print axioms SmoothPoincare.MasterTwo.covariantExteriorBridge_pullback
+
+#check SmoothPoincare.MasterTwo.volume_map_top_eq_det
+#print axioms SmoothPoincare.MasterTwo.volume_map_top_eq_det
+
+#check SmoothPoincare.MasterTwo.exteriorPower_bilinForm_map_eq
+#print axioms SmoothPoincare.MasterTwo.exteriorPower_bilinForm_map_eq
+
+#check SmoothPoincare.MasterTwo.exteriorPower_wedge_map
+#print axioms SmoothPoincare.MasterTwo.exteriorPower_wedge_map
+
+#check SmoothPoincare.MasterTwo.exteriorPower_wedgePairing_map
+#print axioms SmoothPoincare.MasterTwo.exteriorPower_wedgePairing_map
+
+#check SmoothPoincare.MasterTwo.hodgeStar_map_of_volume
+#print axioms SmoothPoincare.MasterTwo.hodgeStar_map_of_volume
+
+#check SmoothPoincare.MasterTwo.hodgeStar_map_det
+#print axioms SmoothPoincare.MasterTwo.hodgeStar_map_det
+
+#check SmoothPoincare.MasterTwo.hodgeStar_map_preserves_eigenvalue
+#print axioms SmoothPoincare.MasterTwo.hodgeStar_map_preserves_eigenvalue
+
+#check SmoothPoincare.MasterTwo.hodgeStar_map_negates_eigenvalue
+#print axioms SmoothPoincare.MasterTwo.hodgeStar_map_negates_eigenvalue
+
+#check SmoothPoincare.MasterTwo.bilinForm_isometry_det_eq_one_or_neg_one
+#print axioms SmoothPoincare.MasterTwo.bilinForm_isometry_det_eq_one_or_neg_one
+
+#check SmoothPoincare.MasterTwo.PoleTwoForm
+#print axioms SmoothPoincare.MasterTwo.PoleTwoForm
+
+#check SmoothPoincare.MasterTwo.differentialFormCovariantValue
+#print axioms SmoothPoincare.MasterTwo.differentialFormCovariantValue
+
+#check SmoothPoincare.MasterTwo.differentialFormCovariantValue_bridge
+#print axioms SmoothPoincare.MasterTwo.differentialFormCovariantValue_bridge
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStarLinearEquiv
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStarLinearEquiv
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar_bridge
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar_bridge
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.contDiff_formStar
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.contDiff_formStar
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar_negative_iff
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar_negative_iff
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback_negates_eigenvalue
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback_negates_eigenvalue
+
+#check SmoothPoincare.MasterTwo.poleTwoForm_pullback_smul
+#print axioms SmoothPoincare.MasterTwo.poleTwoForm_pullback_smul
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar_reflection
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar_reflection
+
+#check SmoothPoincare.MasterTwo.poleTwoForm_pullback_inversion
+#print axioms SmoothPoincare.MasterTwo.poleTwoForm_pullback_inversion
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.formStar_inversionDerivative
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.formStar_inversionDerivative
+
+#check SmoothPoincare.MasterTwo.collaredSurface_postcomp
+#print axioms SmoothPoincare.MasterTwo.collaredSurface_postcomp
+
+#check SmoothPoincare.MasterTwo.punctureReflection
+#print axioms SmoothPoincare.MasterTwo.punctureReflection
+
+#check SmoothPoincare.MasterTwo.punctureReflection_apply
+#print axioms SmoothPoincare.MasterTwo.punctureReflection_apply
+
+#check SmoothPoincare.MasterTwo.punctureReflection_det
+#print axioms SmoothPoincare.MasterTwo.punctureReflection_det
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureDirection
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureDirection
+
+#check SmoothPoincare.MasterTwo.reflectedPuncture_radius
+#print axioms SmoothPoincare.MasterTwo.reflectedPuncture_radius
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureRadialMap
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureRadialMap
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_val
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_val
+
+#check SmoothPoincare.MasterTwo.continuous_reflectedPunctureRadialMap
+#print axioms SmoothPoincare.MasterTwo.continuous_reflectedPunctureRadialMap
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_zero
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_zero
+

@@ -21,6 +21,8 @@ individually have a nonzero constant term at infinity.
 \end{proof}
 
 \begin{lemma}[Euclidean kernel moments]\label{m2:est-kernel}
+\lean{SmoothPoincare.MasterTwo.quarticBallKernelMoments}
+\leanok
 For $\ell>0$ put
 \[
        k_\ell(z)=\frac{12}{\pi^2\ell^4}(1-|z|^2/\ell^2)_+^2
@@ -35,11 +37,14 @@ derivative in any constant Euclidean unit direction $e$ are
 respectively, for Lebesgue measure on $\mathbb R^4$.
 \end{lemma}
 \begin{proof}
+\leanok
 In polar coordinates substitute $s=|z|^2/\ell^2$, using
 $|S^3|=2\pi^2$. The three radial integrals on $[0,1]$ have integrands
 $s(1-s)^2$, $s(1-s)^4$ and $s^2(1-s)^2$. In the last integral the
-directional factor has spherical mean $1/4$. The kernel and its first
-derivative vanish on the boundary of its support.
+directional factor has spherical mean $1/4$, proved in Lean by
+reflection invariance of Euclidean volume and the four-coordinate
+Parseval identity. The checked derivative formula holds off the
+volume-null boundary sphere, which suffices for the exact integral.
 \end{proof}
 
 \begin{proposition}[Signed lower bound from a boundary net]\label{m2:est-signed}

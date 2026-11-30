@@ -7,7 +7,7 @@ Can we decide the smooth type of a specified four-sphere and identify exactly wh
 - [Research overview and tool map](research-overview/OVERVIEW.md)
 - [Plan, self-play and alternatives](research-plan/PLAN.md)
 - [Sole live register](research-progress/REGISTER.md)
-- [Current assessed results and next inputs](continuation-notes/COMPACT_RESPONSE_AND_INTEGER_WHISKERS_20261129.md) · [Original activation](continuation-notes/CONTINUATION_20261129.md)
+- [Current assessed results and next inputs](continuation-notes/OUTER_TRANSMISSION_AND_BRANCH_PARITY_20261129.md) · [Original activation](continuation-notes/CONTINUATION_20261129.md)
 - [Opening decision](brainstorm/notes/OPENING_20261129.md) · [References](references/README.md) · [Draft history](DRAFT_HISTORY.md)
 
-First compare the native minus presentation with the Akbulut–Kirby endpoint, then challenge that comparison on the original framing and end. A second route uses a pole form on the same smooth sphere. Additional cases include the two standard prism controls, their two opposite framings and a proposed surgery on the same intermediate manifold as the standard meridian. The [series working rules](../../README.md#working-rules) govern the distinction between a finite certificate, a replayed result and an established theorem.
+The current continuation leads with first-tube transmission or an outer-curvature response coupled to the original restored field. The strict signed genus comparison independently retains the native/ordinary branch-character distinction. A different native-to-Akbulut–Kirby join requires its own actual word and both marked outer ledgers. Additional cases keep the two standard prism controls, their two opposite framings and a proposed separately marked surgery on the intermediate manifold. The [series working rules](../../README.md#working-rules) govern the distinction between a finite certificate, a replayed result and an established theorem.

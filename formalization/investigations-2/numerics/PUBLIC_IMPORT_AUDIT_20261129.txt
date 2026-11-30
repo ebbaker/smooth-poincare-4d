@@ -1,0 +1,153 @@
+SmoothPoincare.MasterTwo.PoleModel : Type
+'SmoothPoincare.MasterTwo.PoleModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.MarkedPuncture.{u_1} (M : Type u_1) (p : M) : Type u_1
+'SmoothPoincare.MasterTwo.MarkedPuncture' does not depend on any axioms
+SmoothPoincare.MasterTwo.SmoothPoleChart.{u_1, u_2} {H : Type u_1} [TopologicalSpace H]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) (M : Type u_2) [TopologicalSpace M] [ChartedSpace H M]
+  (p : M) : Type u_2
+'SmoothPoincare.MasterTwo.SmoothPoleChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.euclideanPoleChart :
+  SmoothPoincare.MasterTwo.SmoothPoleChart (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel)
+    SmoothPoincare.MasterTwo.PoleModel 0
+'SmoothPoincare.MasterTwo.euclideanPoleChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleCovector : Type
+'SmoothPoincare.MasterTwo.PoleCovector' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.CovariantPoleTensor : Submodule ℝ (ExteriorAlgebra ℝ SmoothPoincare.MasterTwo.PoleCovector)
+'SmoothPoincare.MasterTwo.CovariantPoleTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale : Type
+'SmoothPoincare.MasterTwo.PoleFibreScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.star (g : SmoothPoincare.MasterTwo.PoleFibreScale) :
+  ↥SmoothPoincare.MasterTwo.CovariantPoleTensor ≃ₗ[ℝ] ↥SmoothPoincare.MasterTwo.CovariantPoleTensor
+'SmoothPoincare.MasterTwo.PoleFibreScale.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.negativeResidue (g : SmoothPoincare.MasterTwo.PoleFibreScale) :
+  Submodule ℝ ↥SmoothPoincare.MasterTwo.CovariantPoleTensor
+'SmoothPoincare.MasterTwo.PoleFibreScale.negativeResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.mem_negativeResidue (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (η : ↥SmoothPoincare.MasterTwo.CovariantPoleTensor) : η ∈ g.negativeResidue ↔ g.star η = -η
+'SmoothPoincare.MasterTwo.PoleFibreScale.mem_negativeResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticGrowthSubmodule.{u_1} (F : Type u_1) [NormedAddCommGroup F] [NormedSpace ℝ F] :
+  Submodule ℝ (SmoothPoincare.MasterTwo.PoleModel → F)
+'SmoothPoincare.MasterTwo.quarticGrowthSubmodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.mem_quarticGrowthSubmodule.{u_1} {F : Type u_1} [NormedAddCommGroup F] [NormedSpace ℝ F]
+  (f : SmoothPoincare.MasterTwo.PoleModel → F) :
+  f ∈ SmoothPoincare.MasterTwo.quarticGrowthSubmodule F ↔ f =O[nhdsWithin 0 {0}ᶜ] fun y => (‖y‖ ^ 4)⁻¹
+'SmoothPoincare.MasterTwo.mem_quarticGrowthSubmodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleRemainderBounds.{u_1} {F : Type u_1} [NormedAddCommGroup F] [NormedSpace ℝ F]
+  (R : SmoothPoincare.MasterTwo.PoleModel → F) : Prop
+'SmoothPoincare.MasterTwo.PoleRemainderBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleRemainderBounds_zero.{u_1} {F : Type u_1} [NormedAddCommGroup F] [NormedSpace ℝ F] :
+  SmoothPoincare.MasterTwo.PoleRemainderBounds fun x => 0
+'SmoothPoincare.MasterTwo.poleRemainderBounds_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleInversion.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (x : E) : E
+'SmoothPoincare.MasterTwo.poleInversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleInversion_eq.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (x : E) :
+  SmoothPoincare.MasterTwo.poleInversion x = (‖x‖ ^ 2)⁻¹ • x
+'SmoothPoincare.MasterTwo.poleInversion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleInversion_involutive.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (x : E) : SmoothPoincare.MasterTwo.poleInversion (SmoothPoincare.MasterTwo.poleInversion x) = x
+'SmoothPoincare.MasterTwo.poleInversion_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleInversion_orthogonal.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (Q : E ≃ₗᵢ[ℝ] E) (x : E) : SmoothPoincare.MasterTwo.poleInversion (Q x) = Q (SmoothPoincare.MasterTwo.poleInversion x)
+'SmoothPoincare.MasterTwo.poleInversion_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleInversion_smul.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (s : ℝ)
+  (x : E) : SmoothPoincare.MasterTwo.poleInversion (s • x) = s⁻¹ • SmoothPoincare.MasterTwo.poleInversion x
+'SmoothPoincare.MasterTwo.poleInversion_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleInversion_similarity.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (s : ℝ) (Q : E ≃ₗᵢ[ℝ] E) (y : E) :
+  SmoothPoincare.MasterTwo.poleInversion (s • Q (SmoothPoincare.MasterTwo.poleInversion y)) = s⁻¹ • Q y
+'SmoothPoincare.MasterTwo.poleInversion_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.hasFDerivAt_poleInversion.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  {y : E} (hy : y ≠ 0) : HasFDerivAt SmoothPoincare.MasterTwo.poleInversion ((‖y‖ ^ 2)⁻¹ • ↑↑(ℝ ∙ y)ᗮ.reflection) y
+'SmoothPoincare.MasterTwo.hasFDerivAt_poleInversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleReflection_det.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] {y : E} (hy : y ≠ 0) : LinearMap.det ↑(ℝ ∙ y)ᗮ.reflection.toLinearEquiv = -1
+'SmoothPoincare.MasterTwo.poleReflection_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.det_fderiv_poleInversion_neg.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] {y : E} (hy : y ≠ 0) :
+  LinearMap.det ↑(fderiv ℝ SmoothPoincare.MasterTwo.poleInversion y) < 0
+'SmoothPoincare.MasterTwo.det_fderiv_poleInversion_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleSimilarityExtension.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (s : ℝ) (hs : s ≠ 0) (Q : E ≃ₗᵢ[ℝ] E) : Diffeomorph (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ E) E E ↑⊤
+'SmoothPoincare.MasterTwo.poleSimilarityExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleSimilarityExtension_apply.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] (s : ℝ) (hs : s ≠ 0) (Q : E ≃ₗᵢ[ℝ] E) (y : E) :
+  (SmoothPoincare.MasterTwo.poleSimilarityExtension s hs Q) y = s⁻¹ • Q y
+'SmoothPoincare.MasterTwo.poleSimilarityExtension_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleSimilarityExtension_agrees.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] (s : ℝ) (hs : s ≠ 0) (Q : E ≃ₗᵢ[ℝ] E) (y : E) :
+  (SmoothPoincare.MasterTwo.poleSimilarityExtension s hs Q) y =
+    SmoothPoincare.MasterTwo.poleInversion (s • Q (SmoothPoincare.MasterTwo.poleInversion y))
+'SmoothPoincare.MasterTwo.poleSimilarityExtension_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.fillPuncture.{u_1, u_2} {M : Type u_1} {N : Type u_2} (p : M) (q : N) (f : { x // x ≠ p } → N)
+  (x : M) : N
+'SmoothPoincare.MasterTwo.fillPuncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.existsSmoothPunctureExtension.{u_1, u_2, u_3, u_4, u_5, u_6} {E : Type u_1} {F : Type u_2}
+  {H : Type u_3} {G : Type u_4} {M : Type u_5} {N : Type u_6} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace H] [TopologicalSpace G] {I : ModelWithCorners ℝ E H}
+  {J : ModelWithCorners ℝ F G} [TopologicalSpace M] [ChartedSpace H M] [T2Space M] [TopologicalSpace N]
+  [ChartedSpace G N] [T2Space N] [IsManifold I (↑⊤) M] [IsManifold J (↑⊤) N] {p : M} {q : N}
+  (f : { x // x ≠ p } ≃ { y // y ≠ q })
+  (hForward : ContMDiffOn I J (↑⊤) (SmoothPoincare.MasterTwo.fillPuncture p q fun x => ↑(f x)) {p}ᶜ)
+  (hInverse : ContMDiffOn J I (↑⊤) (SmoothPoincare.MasterTwo.fillPuncture q p fun y => ↑(f.symm y)) {q}ᶜ)
+  (e : OpenPartialHomeomorph M N) (hp : p ∈ e.source) (heq : ↑e p = q) (heForward : ContMDiffOn I J (↑⊤) (↑e) e.source)
+  (heInverse : ContMDiffOn J I (↑⊤) (↑e.symm) e.target) (hAgree : ∀ x ∈ e.source, ∀ (hx : x ≠ p), ↑(f ⟨x, hx⟩) = ↑e x) :
+  ∃ Φ, Φ p = q ∧ ∀ (x : { x // x ≠ p }), Φ ↑x = ↑(f x)
+'SmoothPoincare.MasterTwo.existsSmoothPunctureExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.saddleNormalForm_completeSquare (a b x y z : ℝ) :
+  x ^ 2 + y ^ 2 + (1 + b) * z ^ 2 + 2 * a * x * z = (x + a * z) ^ 2 + y ^ 2 + (1 + b - a ^ 2) * z ^ 2
+'SmoothPoincare.MasterTwo.saddleNormalForm_completeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.saddleNormalForm_coefficient_ge (a b : ℝ) (ha : |a| ≤ 1 / 4) (hb : |b| ≤ 1 / 4) :
+  11 / 16 ≤ 1 + b - a ^ 2
+'SmoothPoincare.MasterTwo.saddleNormalForm_coefficient_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.saddleNormalForm_pos (a b x y z : ℝ) (ha : |a| ≤ 1 / 4) (hb : |b| ≤ 1 / 4)
+  (hne : x ≠ 0 ∨ y ≠ 0 ∨ z ≠ 0) : 0 < x ^ 2 + y ^ 2 + (1 + b) * z ^ 2 + 2 * a * x * z
+'SmoothPoincare.MasterTwo.saddleNormalForm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.densityNetCriterion.{u_1} {X : Type u_1} [MetricSpace X] [CompactSpace X] [Nonempty X]
+  {sStar : ℝ} (hsStar : 0 < sStar) {D : ℝ → X → ℝ} {D0 : X → ℝ} {K : ℝ → NNReal}
+  (hContinuous : ∀ s ∈ Set.Ioo 0 sStar, Continuous (D s))
+  (hMonotone : ∀ (x : X), MonotoneOn (fun s => D s x) (Set.Ioo 0 sStar))
+  (hLimit : ∀ (x : X), Filter.Tendsto (fun s => D s x) (nhdsWithin 0 (Set.Ioo 0 sStar)) (nhds (D0 x)))
+  (hLipschitz : ∀ s ∈ Set.Ioo 0 sStar, LipschitzWith (K s) (D s)) {d ε : ℝ} (hε : 0 < ε) :
+  (∀ s ∈ Set.Ioo 0 sStar,
+      ∀ (r : ℝ) (net : Finset X) (hne : net.Nonempty),
+        (∀ (x : X), ∃ y ∈ net, dist x y ≤ r) → net.sup' hne (D s) + ↑(K s) * r < d + ε → ∀ (x : X), D0 x < d + ε) ∧
+    ((∀ (x : X), D0 x = d) →
+      ∃ s ∈ Set.Ioo 0 sStar,
+        ∃ r > 0,
+          ∃ net, ∃ (hne : net.Nonempty), (∀ (x : X), ∃ y ∈ net, dist x y ≤ r) ∧ net.sup' hne (D s) + ↑(K s) * r < d + ε)
+'SmoothPoincare.MasterTwo.densityNetCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.BallKernelSpace : Type
+'SmoothPoincare.MasterTwo.BallKernelSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel (ℓ : ℝ) (z : SmoothPoincare.MasterTwo.BallKernelSpace) : ℝ
+'SmoothPoincare.MasterTwo.quarticBallKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel_massIntervalMoment : ∫ (t : ℝ) in 0..1, t * (1 - t) ^ 2 = 1 / 12
+'SmoothPoincare.MasterTwo.quarticBallKernel_massIntervalMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel_sqIntervalMoment : ∫ (t : ℝ) in 0..1, t * (1 - t) ^ 4 = 1 / 30
+'SmoothPoincare.MasterTwo.quarticBallKernel_sqIntervalMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel_derivIntervalMoment : ∫ (t : ℝ) in 0..1, t ^ 2 * (1 - t) ^ 2 = 1 / 30
+'SmoothPoincare.MasterTwo.quarticBallKernel_derivIntervalMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel_mass {ℓ : ℝ} (hℓ : 0 < ℓ) :
+  ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace), SmoothPoincare.MasterTwo.quarticBallKernel ℓ z = 1
+'SmoothPoincare.MasterTwo.quarticBallKernel_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel_sq {ℓ : ℝ} (hℓ : 0 < ℓ) :
+  ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace), SmoothPoincare.MasterTwo.quarticBallKernel ℓ z ^ 2 =
+    24 / (5 * Real.pi ^ 2 * ℓ ^ 4)
+'SmoothPoincare.MasterTwo.quarticBallKernel_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel_derivSq {ℓ : ℝ} (hℓ : 0 < ℓ) (e : SmoothPoincare.MasterTwo.BallKernelSpace)
+  (he : ‖e‖ = 1) :
+  ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace), (fderiv ℝ (SmoothPoincare.MasterTwo.quarticBallKernel ℓ) z) e ^ 2 =
+    96 / (5 * Real.pi ^ 2 * ℓ ^ 6)
+'SmoothPoincare.MasterTwo.quarticBallKernel_derivSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernelMoments {ℓ : ℝ} (hℓ : 0 < ℓ) (e : SmoothPoincare.MasterTwo.BallKernelSpace)
+  (he : ‖e‖ = 1) :
+  ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace), SmoothPoincare.MasterTwo.quarticBallKernel ℓ z = 1 ∧
+    ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace), SmoothPoincare.MasterTwo.quarticBallKernel ℓ z ^ 2 =
+        24 / (5 * Real.pi ^ 2 * ℓ ^ 4) ∧
+      ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace),
+          (fderiv ℝ (SmoothPoincare.MasterTwo.quarticBallKernel ℓ) z) e ^ 2 =
+        96 / (5 * Real.pi ^ 2 * ℓ ^ 6)
+'SmoothPoincare.MasterTwo.quarticBallKernelMoments' depends on axioms: [propext, Classical.choice, Quot.sound]

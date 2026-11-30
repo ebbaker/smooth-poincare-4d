@@ -1,6 +1,8 @@
 \section{Zero circles and enclosing spheres}
 
 \begin{lemma}[Normal image at a saddle endpoint]\label{m2:zero-jet}
+\lean{SmoothPoincare.MasterTwo.saddleNormalForm_pos}
+\leanok
 For real $a,b$ with $|a|,|b|\leq 1/4$, the matrix
 \[
  \begin{pmatrix}1&0&a\\0&1&0\\a&0&1+b\end{pmatrix}
@@ -8,12 +10,16 @@ For real $a,b$ with $|a|,|b|\leq 1/4$, the matrix
 is positive definite.
 \end{lemma}
 \begin{proof}
+\leanok
 Its quadratic form is $(x+az)^2+y^2+(1+b-a^2)z^2$, and the last
-coefficient is at least $11/16$. In Perutz's regular endpoint the
-normalized wedge matrix has $a=\epsilon f_1/4$ and
-$b=\delta\epsilon f_3/2$. Bounding these quantities is a separate
-geometric input.
+coefficient is at least $11/16$. If $z\ne0$ its last term is positive;
+at $z=0$ at least one of
+$x^2,y^2$ is positive.
 \end{proof}
+Application to Perutz's regular endpoint requires identifying the
+normalized wedge matrix with $a=\epsilon f_1/4$ and
+$b=\delta\epsilon f_3/2$, and bounding those two quantities.
+Both are separate geometric inputs not checked by this scalar lemma.
 
 \begin{proposition}[Preparation with a fixed end]\label{m2:zero-prepare}
 \uses{m2:pole-space}

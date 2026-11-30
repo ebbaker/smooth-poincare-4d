@@ -1,0 +1,51 @@
+# M2F-05-B01 · Transport of a signed surface through a coordinate puncture
+
+29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance, assigned conceptual reader `gpt-6.2-astra`, ultra. This B decision fixes the geometric objects for `m2:surf-puncture` and a bounded first transport lemma. Its evidence consists of mathematical argument and source inspection. The Lean declarations for E01 and E02 remain prospective. [Blueprint](../../../../blueprint-2/src/signed_surfaces.tex) · [Investigation 09, proposition `prop:puncture`](../../../../../papers/investigations-2/09_embedded_surface_disproof/manuscript/embedded_surfaces_and_exotic_spheres.tex)
+
+## The marked complement
+
+Take a closed, connected, oriented smooth four-manifold $M$ homotopy equivalent to $S^4$. Let $c$ give positive smooth coordinates from a neighborhood of the closed unit ball in $\mathbb R^4$ into $M$. Set $W=M\setminus c(\{x:|x|<1\})$ and retain the parametrization of its removed ball. The pinned `DifferentialGeometry.Topology.BallChart` has a radius-two buffer, a compact `Punctured` subtype when $M$ is compact, and a continuous injective `boundaryMap`. For a unit-indexed family of charts, `BallChart.exists_isManifold_ball_complement` supplies a smooth half-space atlas, smooth inclusion and exact boundary locus. Use the same chosen atlas for every map on $W$. When converting a chart with a smaller buffer, adjust the radial coordinate outside the removed ball and exhibit the identification on the marked ball. [Ball chart](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/BallChart/Defs.lean) · [Boundary atlas](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/PuncturedBoundaryAtlas.lean)
+
+Fix $R(x_0,x_1,x_2,x_3)=(-x_0,x_1,x_2,x_3)$. Use the map from the positive $S^3$ **into** $\partial W$ given by $j_W(u)=c(Ru)$. Its inverse is the boundary marking. For $0\le t<\epsilon$ choose the inward collar $C_W(u,t)=c((1+t)Ru)$. The outward normal of $W$ points toward the removed center, opposite to the ball's outward normal. Changing the normal gives one minus sign and restricting $R$ to the boundary gives the other. Thus $j_W$ preserves the outward-first boundary orientation. In the ordinary oriented ball use $j_4(u)=u$ and $C_4(u,t)=(1-t)u$.
+
+The **first missing interface** is a proof that this reflected formula gives a smooth one-sided collar in the chosen complement atlas with the claimed induced orientation, boundary value and image neighborhood. The radial boundary chart identifies the boundary as the radial-coordinate zero set. The existing outer radial strip at radii $5/4$ through $7/4$ does not itself meet the unit sphere. The pinned reflected connected-sum boundary formula inspected here has ambient dimension three. [Radial chart](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/BallBoundaryCoordinates.lean) · [Outer strip](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/BallChartRadialCollar.lean) · [Three-dimensional reflection](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/ThreeManifold/ConnectedSum/OppositeSum.lean)
+
+## What carries a genus
+
+Represent an oriented knot by a smooth embedding $k:S^1\hookrightarrow S^3$ from the positively oriented circle. Its equivalence relation uses smooth ambient isotopy starting at the identity and orientation-preserving reparametrization of $S^1$. A representative of an admissible surface consists of a compact connected oriented smooth two-manifold $\Sigma$ with one boundary component, an orientation-preserving parametrization of its entire outward-oriented boundary by $S^1$, an inward collar $C_\Sigma$ extending that parametrization, and a $C^\infty$ embedding $f:\Sigma\to W$. Require
+
+$$
+f^{-1}(\partial W)=\partial\Sigma, \qquad f(C_\Sigma(s,t))=C_W(k(s),t)\quad (0\le t<\delta).
+$$
+
+for some common positive collar width. The compact source and Hausdorff target ensure properness. The second equation gives boundary transversality and preserves the signed boundary map pointwise. For a knot type, allow a representative with a witnessed oriented isotopy to the given knot. An isotopy in $S^3$ can be inserted in the target product collar with a smooth parameter cutoff constant at its ends. This restores the exact boundary representative on a smaller collar.
+
+Index the realization by $g\in\mathbb N$ from the topology of the source. One concrete certificate is that rational singular $H_1(\Sigma;\mathbb Q)$ has a basis of size $2g$. The surface classification or the standard one-boundary genus-$g$ handle decomposition identifies this with its usual genus. This identification needs a checked bridge when promoting the encoded minimum to the manuscript's genus. Keeping $\Sigma$ in ambient transport preserves its certificate verbatim. For a filling $X$, minimize over the set of $g$ admitting such realizations after supplying a nonemptiness witness. For $B^4$ this comes from pushing the interior of an oriented Seifert surface into a collar and arranging a product boundary. The shell transfer then gives nonemptiness in $W$. A default value for an empty set would invalidate this interpretation.
+
+## First bounded transport result and remaining geometric work
+
+Given two oriented smooth fillings $X,Y$ with fixed boundary parametrizations and collars and an actual orientation-preserving diffeomorphism $h:X\to Y$, first require on a common smaller collar
+
+$$
+h(C_X(u,t))=C_Y(q(u),t)
+$$
+
+with $q$ a smooth positive diffeomorphism of $S^3$. Given any concrete realization $(\Sigma,f)$ for $k$ in $X$, construct $(\Sigma,h\circ f)$ for $q\circ k$ in $Y$. Postcomposition is already available for smooth embeddings with the same target model. The collar equation proves the new boundary formula by substitution. Boundary preservation of $h$ gives the proper-pair equation. Taking $q=\mathrm{id}$ gives the marked version immediately. For a general $q$, supply a smooth isotopy to the identity or invoke the positive-component theorem on $S^3$ with its smooth-isotopy interpretation. Hatcher identifies Cerf's component theorem in the introduction on p. 553. The pinned `sphere_isotopy_iff_positive_radial_derivative` concerns $S^2$. On an arbitrary supplied diffeomorphism lacking a product equation, straighten the collar first. [Postcomposition](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/SmoothEmbeddingDiffeomorph.lean) · [Pinned sphere result](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/SphereOrientationIsotopy.lean) · [Hatcher, first page](https://pi.math.cornell.edu/~hatcher/Papers/SmaleConjecture.pdf)
+
+To obtain the forward inequality for arbitrary $M$, find a small closed interior ball disjoint from the compact embedded standard-ball surface. Its image has empty interior by the local dimension-two embedding charts. Center the small ball by an ambient diffeomorphism supported in the interior of $B^4$. Radially identify the resulting shell with a finite part of the marked $W$-collar, agreeing with the outer collar product formula at its boundary. This supplies a competitor of the same source genus. For the reverse inequality under $M\cong S^4$, first choose a positive ambient diffeomorphism, using a reflection of $S^4$ if necessary. Palais, Theorem B, identifies two parametrized smooth four-cells inducing the same orientation in the connected standard $S^4$. Applying it to slightly enlarged coordinate balls ensures agreement on a neighborhood of the original ball, including a collar. Identify the complementary standard hemisphere with $B^4$, carrying its oriented collar along. Match or straighten this collar to $C_4$ and account for any residual positive boundary diffeomorphism as above. This argument uses a parametrization of the removed four-ball. [Palais, Theorem B and Corollary 1, pp. 275–276](https://www.researchgate.net/publication/238867175_Extending_diffeomorphisms)
+
+Only after constructing this marked return on a standard sphere can an actual embedded $F$ and an independent integer bound $g(F)<b\le g_4(K)$ yield E02. Standardness would give a ball realization with the same source and boundary, hence $g_4(K)\le g(F)$. The first bounded implementation can check postcomposition and the exact collar equation without assuming any law about genus minima. The reflected chart calculation, the shell, the standard return and nonemptiness are separate obligations for full E01.
+
+## DEC source boundary and input identities
+
+D4/K6 seeks a realization of the signed knot $D\#D$, $D=D_+(T_{2,3},2)$, by a genus-one surface in the reflected radius-$1/16$ north puncture of the minus Miller–Schupp sphere, with its two original ordered framed belts. DEC records an ordinary genus of two and a necessary transfer under a minimal one-belt intersection. The marked genus-one embedding is open. E24–E25 concern a change of compatible structure retaining a holomorphic remainder. Its chamber origin under that change remains open. Neither the surgery disk nor a geometric identification of a physical-shell knot with this signed knot enters the conditional puncture comparison. [DEC overview, D4](../../../../../papers/master-2/research-overview/claude/OVERVIEW.md) · [K6 plan](../../../../../papers/master-2/research-plan/claude/PLAN.md) · [R1–R7 adjudication](../../../../../papers/master-2/research-progress/claude/REGISTER.md)
+
+Inspected checkout `11a908aed71c3aba96fe299eae1ff10991d3ddf7`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e`, DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. SHA-256 prefixes (16 hex digits) for the working files read here are given below. Master and DEC hashes match the full version table in the [parent register](../../../research-progress/REGISTER.md).
+
+| Input | SHA-256 prefix |
+| --- | --- |
+| Formal 05 overview / plan / opening register | `bdec02538d0eee7a` / `d4521599c165e676` / `94eb8cf99a41598f` |
+| Signed-surfaces blueprint | `bdb89c073061725f` |
+| Scientific 09 manuscript | `53b9b10c12ed3ac6` |
+| Master-2 manuscript | `f7692ec84c7ab20b` |
+| DEC overview / plan / register | `f93c32e474133fcc` / `be712033fc26ce66` / `ef45ca9d7f160b15` |

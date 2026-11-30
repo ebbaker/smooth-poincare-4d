@@ -293,4 +293,19 @@ import SmoothPoincare.Variational.BourMeasuredBufferedCap
 import SmoothPoincare.Variational.BourBufferedCapCurvature
 import SmoothPoincare.Variational.BourBufferedCapEuler
 
+-- Master-2 opening milestone: local pole data and independently reviewed lemmas.
+import SmoothPoincare.MasterTwo.PoleData
+import SmoothPoincare.MasterTwo.PoleInversion
+import SmoothPoincare.MasterTwo.PoleExtension
+import SmoothPoincare.MasterTwo.ZeroCirclePreparation
+import SmoothPoincare.MasterTwo.DensityNet
+import SmoothPoincare.MasterTwo.BallKernel
+
+-- Master-2 fixed-fibre Hodge and marked surface milestone.
+import SmoothPoincare.MasterTwo.CovariantExteriorBridge
+import SmoothPoincare.MasterTwo.ExteriorTopDet
+import SmoothPoincare.MasterTwo.HodgeNaturality
+import SmoothPoincare.MasterTwo.CovariantHodge
+import SmoothPoincare.MasterTwo.CollaredSurfaceTransport
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

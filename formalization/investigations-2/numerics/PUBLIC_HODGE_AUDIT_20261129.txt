@@ -1,0 +1,225 @@
+SmoothPoincare.MasterTwo.covariantExteriorBridge.{u_3} (E : Type u_3) [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] (n : ℕ) : ↥(⋀[ℝ]^n (Module.Dual ℝ E)) ≃ₗ[ℝ] E [⋀^Fin n]→L[ℝ] ℝ
+'SmoothPoincare.MasterTwo.covariantExteriorBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.covariantExteriorBridge_apply.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] {n : ℕ} (η : ↥(⋀[ℝ]^n (Module.Dual ℝ E))) (v : Fin n → E) :
+  ((SmoothPoincare.MasterTwo.covariantExteriorBridge E n) η) v =
+    ((exteriorPower.pairingDual ℝ E n) η) ((exteriorPower.ιMulti ℝ n) v)
+'SmoothPoincare.MasterTwo.covariantExteriorBridge_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.covariantExteriorBridge_apply_ιMulti.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [FiniteDimensional ℝ E] {n : ℕ} (f : Fin n → Module.Dual ℝ E) (v : Fin n → E) :
+  ((SmoothPoincare.MasterTwo.covariantExteriorBridge E n) ((exteriorPower.ιMulti ℝ n) f)) v =
+    (Matrix.of fun i j => (f j) (v i)).det
+'SmoothPoincare.MasterTwo.covariantExteriorBridge_apply_ιMulti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.covariantExteriorBridge_pullback.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] {n : ℕ} (A : E →L[ℝ] F) (η : ↥(⋀[ℝ]^n (Module.Dual ℝ F))) :
+  (SmoothPoincare.MasterTwo.covariantExteriorBridge E n) ((exteriorPower.map n (↑A).dualMap) η) =
+    ((SmoothPoincare.MasterTwo.covariantExteriorBridge F n) η).compContinuousLinearMap A
+'SmoothPoincare.MasterTwo.covariantExteriorBridge_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.volume_map_top_eq_det.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  [FiniteDimensional ℝ V] (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) →ₗ[ℝ] ℝ) (A : V →ₗ[ℝ] V)
+  (ξ : ↥(⋀[ℝ]^(Module.finrank ℝ V) V)) : vol ((exteriorPower.map (Module.finrank ℝ V) A) ξ) = LinearMap.det A * vol ξ
+'SmoothPoincare.MasterTwo.volume_map_top_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.exteriorPower_bilinForm_map_eq.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  (B : LinearMap.BilinForm ℝ V) (n : ℕ) (f : V →ₗ[ℝ] V) (hf : ∀ (u v : V), (B (f u)) (f v) = (B u) v)
+  (x y : ↥(⋀[ℝ]^n V)) :
+  ((B.exteriorPower n) ((exteriorPower.map n f) x)) ((exteriorPower.map n f) y) = ((B.exteriorPower n) x) y
+'SmoothPoincare.MasterTwo.exteriorPower_bilinForm_map_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.exteriorPower_wedge_map.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V] (f : V →ₗ[ℝ] V)
+  {k l : ℕ} (x : ↥(⋀[ℝ]^k V)) (y : ↥(⋀[ℝ]^l V)) :
+  (exteriorPower.map (k + l) f) (((exteriorPower.wedge ℝ V k l) x) y) =
+    ((exteriorPower.wedge ℝ V k l) ((exteriorPower.map k f) x)) ((exteriorPower.map l f) y)
+'SmoothPoincare.MasterTwo.exteriorPower_wedge_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.exteriorPower_wedgePairing_map.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) ≃ₗ[ℝ] ℝ) {k l : ℕ} (hkl : k + l = Module.finrank ℝ V) (f : V →ₗ[ℝ] V) (σ : ℝ)
+  (hvol : ∀ (ξ : ↥(⋀[ℝ]^(Module.finrank ℝ V) V)), vol ((exteriorPower.map (Module.finrank ℝ V) f) ξ) = σ * vol ξ)
+  (x : ↥(⋀[ℝ]^k V)) (y : ↥(⋀[ℝ]^l V)) :
+  ((exteriorPower.wedgePairing vol hkl) ((exteriorPower.map k f) x)) ((exteriorPower.map l f) y) =
+    σ * ((exteriorPower.wedgePairing vol hkl) x) y
+'SmoothPoincare.MasterTwo.exteriorPower_wedgePairing_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.hodgeStar_map_of_volume.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  [FiniteDimensional ℝ V] (B : LinearMap.BilinForm ℝ V) (hB : Function.Bijective ⇑B)
+  (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) ≃ₗ[ℝ] ℝ) (h22 : 2 + 2 = Module.finrank ℝ V) (L : V ≃ₗ[ℝ] V)
+  (hL : ∀ (u v : V), (B (L u)) (L v) = (B u) v) (σ : ℝ)
+  (hvol : ∀ (ξ : ↥(⋀[ℝ]^(Module.finrank ℝ V) V)), vol ((exteriorPower.map (Module.finrank ℝ V) ↑L) ξ) = σ * vol ξ)
+  (η : ↥(⋀[ℝ]^2 V)) :
+  (exteriorPower.hodgeStar B hB vol h22) ((exteriorPower.map 2 ↑L) η) =
+    σ • (exteriorPower.map 2 ↑L) ((exteriorPower.hodgeStar B hB vol h22) η)
+'SmoothPoincare.MasterTwo.hodgeStar_map_of_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.hodgeStar_map_det.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V] [FiniteDimensional ℝ V]
+  (B : LinearMap.BilinForm ℝ V) (hB : Function.Bijective ⇑B) (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) ≃ₗ[ℝ] ℝ)
+  (h22 : 2 + 2 = Module.finrank ℝ V) (L : V ≃ₗ[ℝ] V) (hL : ∀ (u v : V), (B (L u)) (L v) = (B u) v) (η : ↥(⋀[ℝ]^2 V)) :
+  (exteriorPower.hodgeStar B hB vol h22) ((exteriorPower.map 2 ↑L) η) =
+    LinearMap.det ↑L • (exteriorPower.map 2 ↑L) ((exteriorPower.hodgeStar B hB vol h22) η)
+'SmoothPoincare.MasterTwo.hodgeStar_map_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.hodgeStar_map_preserves_eigenvalue.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  [FiniteDimensional ℝ V] (B : LinearMap.BilinForm ℝ V) (hB : Function.Bijective ⇑B)
+  (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) ≃ₗ[ℝ] ℝ) (h22 : 2 + 2 = Module.finrank ℝ V) (L : V ≃ₗ[ℝ] V)
+  (hL : ∀ (u v : V), (B (L u)) (L v) = (B u) v)
+  (hvol : ∀ (ξ : ↥(⋀[ℝ]^(Module.finrank ℝ V) V)), vol ((exteriorPower.map (Module.finrank ℝ V) ↑L) ξ) = vol ξ)
+  (η : ↥(⋀[ℝ]^2 V)) (ε : ℝ) (hη : (exteriorPower.hodgeStar B hB vol h22) η = ε • η) :
+  (exteriorPower.hodgeStar B hB vol h22) ((exteriorPower.map 2 ↑L) η) = ε • (exteriorPower.map 2 ↑L) η
+'SmoothPoincare.MasterTwo.hodgeStar_map_preserves_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.hodgeStar_map_negates_eigenvalue.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  [FiniteDimensional ℝ V] (B : LinearMap.BilinForm ℝ V) (hB : Function.Bijective ⇑B)
+  (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) ≃ₗ[ℝ] ℝ) (h22 : 2 + 2 = Module.finrank ℝ V) (L : V ≃ₗ[ℝ] V)
+  (hL : ∀ (u v : V), (B (L u)) (L v) = (B u) v)
+  (hvol : ∀ (ξ : ↥(⋀[ℝ]^(Module.finrank ℝ V) V)), vol ((exteriorPower.map (Module.finrank ℝ V) ↑L) ξ) = -vol ξ)
+  (η : ↥(⋀[ℝ]^2 V)) (ε : ℝ) (hη : (exteriorPower.hodgeStar B hB vol h22) η = ε • η) :
+  (exteriorPower.hodgeStar B hB vol h22) ((exteriorPower.map 2 ↑L) η) = -ε • (exteriorPower.map 2 ↑L) η
+'SmoothPoincare.MasterTwo.hodgeStar_map_negates_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.bilinForm_isometry_det_eq_one_or_neg_one.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V]
+  [FiniteDimensional ℝ V] (B : LinearMap.BilinForm ℝ V) (hB : Function.Bijective ⇑B)
+  (vol : ↥(⋀[ℝ]^(Module.finrank ℝ V) V) ≃ₗ[ℝ] ℝ) (L : V ≃ₗ[ℝ] V) (hL : ∀ (u v : V), (B (L u)) (L v) = (B u) v) :
+  LinearMap.det ↑L = 1 ∨ LinearMap.det ↑L = -1
+'SmoothPoincare.MasterTwo.bilinForm_isometry_det_eq_one_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.PoleTwoForm : Type
+'SmoothPoincare.MasterTwo.PoleTwoForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.differentialFormCovariantValue.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (α : DifferentialGeometry.DifferentialForm I M 2) (x : M) :
+  ↥(⋀[ℝ]^2 (Module.Dual ℝ (TangentSpace I x)))
+'SmoothPoincare.MasterTwo.differentialFormCovariantValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.differentialFormCovariantValue_bridge.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  (α : DifferentialGeometry.DifferentialForm I M 2) (x : M) :
+  (SmoothPoincare.MasterTwo.covariantExteriorBridge (TangentSpace I x) 2)
+      (SmoothPoincare.MasterTwo.differentialFormCovariantValue I α x) =
+    α x
+'SmoothPoincare.MasterTwo.differentialFormCovariantValue_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStarLinearEquiv (g : SmoothPoincare.MasterTwo.PoleFibreScale) :
+  SmoothPoincare.MasterTwo.PoleTwoForm ≃ₗ[ℝ] SmoothPoincare.MasterTwo.PoleTwoForm
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStarLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar (g : SmoothPoincare.MasterTwo.PoleFibreScale) :
+  SmoothPoincare.MasterTwo.PoleTwoForm ≃L[ℝ] SmoothPoincare.MasterTwo.PoleTwoForm
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar_bridge (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (η : ↥SmoothPoincare.MasterTwo.CovariantPoleTensor) :
+  g.formStar ((SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel 2) η) =
+    (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel 2) (g.star η)
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.contDiff_formStar (g : SmoothPoincare.MasterTwo.PoleFibreScale) :
+  ContDiff ℝ ↑⊤ ⇑g.formStar
+'SmoothPoincare.MasterTwo.PoleFibreScale.contDiff_formStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar_negative_iff (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (η : ↥SmoothPoincare.MasterTwo.CovariantPoleTensor) :
+  g.formStar ((SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel 2) η) =
+      -(SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel 2) η ↔
+    η ∈ g.negativeResidue
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar_negative_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (A : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel)
+  (hA :
+    ∀ (u v : Module.Dual ℝ SmoothPoincare.MasterTwo.PoleModel),
+      (g.dualMetric ((↑A).dualMap u)) ((↑A).dualMap v) = (g.dualMetric u) v)
+  (α : SmoothPoincare.MasterTwo.PoleTwoForm) :
+  g.formStar (ContinuousAlternatingMap.compContinuousLinearMap α ↑A) =
+    LinearMap.det ↑↑A • ContinuousAlternatingMap.compContinuousLinearMap (g.formStar α) ↑A
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback_negates_eigenvalue
+  (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (A : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel)
+  (hA :
+    ∀ (u v : Module.Dual ℝ SmoothPoincare.MasterTwo.PoleModel),
+      (g.dualMetric ((↑A).dualMap u)) ((↑A).dualMap v) = (g.dualMetric u) v)
+  (hdet : LinearMap.det ↑↑A = -1) (α : SmoothPoincare.MasterTwo.PoleTwoForm) (ε : ℝ) (hα : g.formStar α = ε • α) :
+  g.formStar (ContinuousAlternatingMap.compContinuousLinearMap α ↑A) =
+    -ε • ContinuousAlternatingMap.compContinuousLinearMap α ↑A
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback_negates_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.poleTwoForm_pullback_smul (α : SmoothPoincare.MasterTwo.PoleTwoForm) (c : ℝ)
+  (A : SmoothPoincare.MasterTwo.PoleModel →L[ℝ] SmoothPoincare.MasterTwo.PoleModel) :
+  ContinuousAlternatingMap.compContinuousLinearMap α (c • A) =
+    c ^ 2 • ContinuousAlternatingMap.compContinuousLinearMap α A
+'SmoothPoincare.MasterTwo.poleTwoForm_pullback_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar_reflection (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  {y : SmoothPoincare.MasterTwo.PoleModel} (hy : y ≠ 0)
+  (hR :
+    ∀ (u v : Module.Dual ℝ SmoothPoincare.MasterTwo.PoleModel),
+      (g.dualMetric ((ℝ ∙ y)ᗮ.reflection.dualMap u)) ((ℝ ∙ y)ᗮ.reflection.dualMap v) = (g.dualMetric u) v)
+  (α : SmoothPoincare.MasterTwo.PoleTwoForm) :
+  g.formStar (ContinuousAlternatingMap.compContinuousLinearMap α ↑↑(ℝ ∙ y)ᗮ.reflection) =
+    -ContinuousAlternatingMap.compContinuousLinearMap (g.formStar α) ↑↑(ℝ ∙ y)ᗮ.reflection
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.poleTwoForm_pullback_inversion (α : SmoothPoincare.MasterTwo.PoleTwoForm)
+  {y : SmoothPoincare.MasterTwo.PoleModel} (hy : y ≠ 0) :
+  ContinuousAlternatingMap.compContinuousLinearMap α (fderiv ℝ SmoothPoincare.MasterTwo.poleInversion y) =
+    (‖y‖ ^ 2)⁻¹ ^ 2 • ContinuousAlternatingMap.compContinuousLinearMap α ↑↑(ℝ ∙ y)ᗮ.reflection
+'SmoothPoincare.MasterTwo.poleTwoForm_pullback_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.formStar_inversionDerivative (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  {y : SmoothPoincare.MasterTwo.PoleModel} (hy : y ≠ 0)
+  (hR :
+    ∀ (u v : Module.Dual ℝ SmoothPoincare.MasterTwo.PoleModel),
+      (g.dualMetric ((ℝ ∙ y)ᗮ.reflection.dualMap u)) ((ℝ ∙ y)ᗮ.reflection.dualMap v) = (g.dualMetric u) v)
+  (α : SmoothPoincare.MasterTwo.PoleTwoForm) :
+  g.formStar (ContinuousAlternatingMap.compContinuousLinearMap α (fderiv ℝ SmoothPoincare.MasterTwo.poleInversion y)) =
+    -ContinuousAlternatingMap.compContinuousLinearMap (g.formStar α) (fderiv ℝ SmoothPoincare.MasterTwo.poleInversion y)
+'SmoothPoincare.MasterTwo.PoleFibreScale.formStar_inversionDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.collaredSurface_postcomp.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8, u_9, u_10, u_11, u_12}
+  {E : Type u_1} {F : Type u_2} {G : Type u_3} {H : Type u_4} {J : Type u_5} {L : Type u_6} {Surface : Type u_7}
+  {W : Type u_8} {W' : Type u_9} {S : Type u_10} {B : Type u_11} {B' : Type u_12} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [NormedAddCommGroup G] [NormedSpace ℝ G]
+  [TopologicalSpace H] [TopologicalSpace J] [TopologicalSpace L] {ISurface : ModelWithCorners ℝ E H}
+  {IW : ModelWithCorners ℝ F J} {IB : ModelWithCorners ℝ G L} [TopologicalSpace Surface] [ChartedSpace H Surface]
+  [TopologicalSpace W] [ChartedSpace J W] [TopologicalSpace W'] [ChartedSpace J W'] [IsManifold IW (↑⊤) W']
+  [TopologicalSpace B] [ChartedSpace L B] [TopologicalSpace B'] [ChartedSpace L B'] {δ : ↑(Set.Ioi 0)} (f : Surface → W)
+  (hf : Manifold.IsSmoothEmbedding ISurface IW (↑⊤) f)
+  (hf_boundary : f ⁻¹' ModelWithCorners.boundary W = ModelWithCorners.boundary Surface) (D : Diffeomorph IW IW W W' ↑⊤)
+  (k : S → B) (q : Diffeomorph IB IB B B' ↑⊤) (CSurface : S → ↑(Set.Ico 0 ↑δ) → Surface) (CW : B → ↑(Set.Ico 0 ↑δ) → W)
+  (CW' : B' → ↑(Set.Ico 0 ↑δ) → W') (hf_collar : ∀ (s : S) (t : ↑(Set.Ico 0 ↑δ)), f (CSurface s t) = CW (k s) t)
+  (hD_collar : ∀ (u : B) (t : ↑(Set.Ico 0 ↑δ)), D (CW u t) = CW' (q u) t) :
+  Manifold.IsSmoothEmbedding ISurface IW (↑⊤) (⇑D ∘ f) ∧
+    ⇑D ∘ f ⁻¹' ModelWithCorners.boundary W' = ModelWithCorners.boundary Surface ∧
+      ∀ (s : S) (t : ↑(Set.Ico 0 ↑δ)), (⇑D ∘ f) (CSurface s t) = CW' ((⇑q ∘ k) s) t
+'SmoothPoincare.MasterTwo.collaredSurface_postcomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.punctureReflection : EuclideanSpace ℝ (Fin 4) ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin 4)
+'SmoothPoincare.MasterTwo.punctureReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.punctureReflection_apply (x : EuclideanSpace ℝ (Fin 4)) (i : Fin 4) :
+  (SmoothPoincare.MasterTwo.punctureReflection x).ofLp i = if i = 0 then -x.ofLp i else x.ofLp i
+'SmoothPoincare.MasterTwo.punctureReflection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.punctureReflection_det :
+  LinearMap.det ↑SmoothPoincare.MasterTwo.punctureReflection.toLinearEquiv = -1
+'SmoothPoincare.MasterTwo.punctureReflection_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureDirection (u : ↑(Metric.sphere 0 1)) : ↑(Metric.sphere 0 1)
+'SmoothPoincare.MasterTwo.reflectedPunctureDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPuncture_radius (u : ↑(Metric.sphere 0 1)) {t : ℝ} (ht : 0 ≤ t) :
+  ‖(1 + t) • ↑(SmoothPoincare.MasterTwo.reflectedPunctureDirection u)‖ = 1 + t
+'SmoothPoincare.MasterTwo.reflectedPuncture_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureRadialMap.{u_1, u_2, u_3} {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} (c : DifferentialGeometry.Topology.BallChart 4 I M) (u : ↑(Metric.sphere 0 1))
+  (t : ↑(Set.Ico 0 1)) : c.Punctured
+'SmoothPoincare.MasterTwo.reflectedPunctureRadialMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_val.{u_1, u_2, u_3} {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} (c : DifferentialGeometry.Topology.BallChart 4 I M) (u : ↑(Metric.sphere 0 1))
+  (t : ↑(Set.Ico 0 1)) :
+  ↑(SmoothPoincare.MasterTwo.reflectedPunctureRadialMap c u t) =
+    ↑c.chart.toPartialEquiv ((1 + ↑t) • SmoothPoincare.MasterTwo.punctureReflection ↑u)
+'SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.continuous_reflectedPunctureRadialMap.{u_1, u_2, u_3} {E : Type u_1} {H : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} (c : DifferentialGeometry.Topology.BallChart 4 I M) :
+  Continuous fun p => SmoothPoincare.MasterTwo.reflectedPunctureRadialMap c p.1 p.2
+'SmoothPoincare.MasterTwo.continuous_reflectedPunctureRadialMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_zero.{u_1, u_2, u_3} {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} (c : DifferentialGeometry.Topology.BallChart 4 I M) (u : ↑(Metric.sphere 0 1)) :
+  SmoothPoincare.MasterTwo.reflectedPunctureRadialMap c u ⟨0, ⋯⟩ =
+    c.boundaryMap (SmoothPoincare.MasterTwo.reflectedPunctureDirection u)
+'SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

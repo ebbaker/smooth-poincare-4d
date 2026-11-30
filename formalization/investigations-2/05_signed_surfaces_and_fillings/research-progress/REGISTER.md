@@ -1,15 +1,53 @@
 # M2F-05 · Sole formalization register
 
-29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving model and effort unavailable. **Setup complete; execution awaits activation.** All listed declarations are proposed. None has a recorded Lean type or proof check. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
+29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; bounded marked transport and radial map accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
 
 | Task | Readiness | First prerequisite or acceptance boundary |
 | --- | --- | --- |
-| M2F-05-B01 | Ready on activation | Choose the marked smooth puncture and collared-surface transport contracts. |
-| M2F-05-E01 | After B01 | Supply parametrized-ball straightening and positive boundary knot transport for the two inequalities. |
+| M2F-05-B01 | Decision recorded on `11a908a` | Actual ball complement, outward-positive reflected boundary, one-sided collar and collared embedded source with certified genus. |
+| M2F-05-E01 | Postcomposition and continuous radial map accepted; full theorem open | Smooth oriented collar in the chosen atlas, then shell transfer, standard return and genus nonemptiness. |
 | M2F-05-E02 | After E01 | Strict signed genus witness as a theorem hypothesis. |
 | M2F-05-E03 | After E02 and Route 02 E06 | Apply all-measures recognition on each chosen ball and negate strict positivity. |
-| M2F-05-B02 | Ready on activation | Check the signed surgery row and the contact and filling imports before freezing the trace. |
+| M2F-05-B02 | Ready after activation, not executed in this milestone | Check the signed surgery row and the contact and filling imports before freezing the trace. |
 | M2F-05-E04 | After B02 | Construct the companion trace including its marked core disk. |
 | M2F-05-E05 | After E04 and filling inputs | Actual ribbon movie and oriented Stein contradiction. |
 
 Investigation 09 retains the native K6 genus-one surface and the signed ribbon disk as open mathematical inputs. A future construction requires independent replay on the same marking. [Scientific owner](../../../../papers/investigations-2/09_embedded_surface_disproof/research-progress/REGISTER.md) · [Parent register](../../research-progress/REGISTER.md)
+
+**B01 evidence.** The Astra/ultra conceptual reader inspected the actual
+`BallChart.Punctured` and boundary-atlas APIs and wrote the
+[signed transport decision](../brainstorm/notes/B01_SIGNED_TRANSPORT_20261129.md).
+It fixes the reflection exactly once in the positive outward boundary mark,
+retains the original source surface under transport, and refuses to define a
+genus minimum without a nonempty realization set. The first missing API is
+the smooth reflected one-sided collar with its induced orientation on the
+chosen complement atlas. The decision also checked DEC scope and source
+hashes. It is a conceptual result, not a checked genus or nonsliceness theorem.
+In that first milestone no route-05 node received `leanok`. The packet is
+independent of a native-to-AK recognition join.
+
+## Reviewed marked transport subpacket
+
+The bounded [request/return](handoffs/RETURN_M2F_05_TRANSPORT_20261129.md)
+proves `collaredSurface_postcomp` for an actual smooth embedding and ambient
+and boundary diffeomorphisms. Its hypotheses give the source boundary
+preimage and the two product equations at the same positive width. Its
+conclusions retain the smooth embedding, boundary preimage, original source
+and collar parameter at q∘k. The collar maps and knot are prescribed
+functions; their geometric and orientation properties are not constructed.
+
+`punctureReflection` negates exactly coordinate zero and has determinant −1.
+`reflectedPunctureRadialMap` is a continuous map (u,t)↦c((1+t)Ru) into the
+actual `BallChart.Punctured`, with norm 1+t and exact reflected boundary
+value at zero. The first missing map remains its `ContMDiff` lift into the
+chosen complement half-space atlas, followed by inverse/open image and
+outward-first orientation. No smooth oriented collar, genus minimum, shell
+transfer, standard-ball recognition or signed genus inequality is proved.
+
+Ten new declarations passed [independent review](../../reviews/HODGE_MILESTONE_REVIEW_20261129.md)
+and the [public audit](../../numerics/PUBLIC_HODGE_AUDIT_20261129.txt) with
+standard axioms only. Two bounded blueprint nodes have separate statement
+and proof marks; the full surface nodes remain unmarked.
+[Build and blueprint receipt](../../numerics/HODGE_VERIFICATION_20261129.md).
+DEC R10's alternate homology-ball comparison is not an identification of
+this original smooth puncture and is not imported into this packet.

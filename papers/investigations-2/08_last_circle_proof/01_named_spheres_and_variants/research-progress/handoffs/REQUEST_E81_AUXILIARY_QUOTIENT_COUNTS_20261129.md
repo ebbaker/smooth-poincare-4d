@@ -1,0 +1,7 @@
+# E81 addendum · Counts without the normalized auxiliary loop
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex, selected lead retained, actual serving metadata unavailable. A bounded consequence of the same E69 Mayer–Vietoris and radial-handle method; no new invariant or surface search.
+
+The producer has independently reconstructed the general quotient T/<b> when an even ambient primitive auxiliary loop has one lifted class (b,+/-lambda). Before integrating that observation, compute its mod-three rank rbar, the rank epsilonbar of its actual marked boundary image, and the radial movie inequalities for the genus-two ordinary output. Compare against r(T)>=3 and the actual pushed-in control. Test the proposed universal lower count (3,7,1), sharpened to (3,8,2) when the boundary image is zero modulo three. A quotient by one cyclic generator can lower mod-three rank by at most one. Preserve the distinction between a normalized transfer, an arbitrary such even auxiliary loop and geometric reversibility. State separately what point-local summands do to the marked boundary map, and whether their placement is disjoint from the actual reverse surgery regions.
+
+E81 owns the derivation in its assigned note and return. E83, the root lead who did not author E81, independently reconstructs it. No change to other ownership or the original frozen marks. Exact homology/count proof is the completion standard; an unverified geometric placement stays open.

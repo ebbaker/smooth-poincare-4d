@@ -14,6 +14,122 @@ star and gives comparable distances and norms near $p$.
 Use $\omega\wedge\omega=|\omega|_g^2dV_g$ for self-dual $\omega$.
 \end{definition}
 
+\begin{definition}[Checked local pole data]\label{m2:pole-local-data}
+\lean{SmoothPoincare.MasterTwo.SmoothPoleChart, SmoothPoincare.MasterTwo.PoleFibreScale, SmoothPoincare.MasterTwo.PoleFibreScale.negativeResidue, SmoothPoincare.MasterTwo.quarticGrowthSubmodule, SmoothPoincare.MasterTwo.PoleRemainderBounds}
+\leanok
+A centered smooth partial coordinate has its pole at $0\in\mathbb R^4$.
+In the exterior square of the covector space, a supplied positive symmetric
+dual metric and unit volume define the Hodge star and its negative
+eigenspace. The local quartic-growth submodule consists of all coordinate
+fields with $O(|y|^{-4})$ growth. The remainder predicate requires smoothness
+on a punctured neighborhood and, for every $j\ge0$, Cartesian derivative
+bound $O(|y|^{-2-j})$.
+These are local data, not yet the global closed self-dual pole space.
+Normality, positive orientation, the connection to the geometric metric,
+the smooth metric-dependent bundle operation and conformal invariance remain to
+be proved. The fixed-fibre comparison below is checked. In particular no dimension-three assertion is imported here.
+\end{definition}
+
+\begin{lemma}[Inversion and the smooth similarity germ]\label{m2:pole-inversion}
+\lean{SmoothPoincare.MasterTwo.det_fderiv_poleInversion_neg, SmoothPoincare.MasterTwo.poleInversion_similarity, SmoothPoincare.MasterTwo.poleSimilarityExtension, SmoothPoincare.MasterTwo.poleSimilarityExtension_agrees}
+\leanok
+In Euclidean four-space let $I(y)=y/|y|^2$ away from zero, with algebraic
+value $I(0)=0$. Its derivative has negative determinant at every nonzero
+point. For a linear isometry $Q$ and nonzero real $s$,
+\[
+ I(sQI(y))=s^{-1}Qy.
+\]
+The right side defines a smooth diffeomorphism including the origin, with
+inverse $z\mapsto sQ^{-1}z$.
+\end{lemma}
+\begin{proof}
+\leanok
+The derivative is $|y|^{-2}$ times reflection in $y^\perp$, whose
+determinant is $-1$. Norm preservation and homogeneity give the identity.
+Both resulting linear inverse maps are smooth. The conditional form-level
+consequence below retains the dual-metric preservation premise.
+\end{proof}
+
+\begin{lemma}[Canonical covariant fibre comparison]\label{m2:pole-fibre-bridge}
+\lean{SmoothPoincare.MasterTwo.covariantExteriorBridge, SmoothPoincare.MasterTwo.covariantExteriorBridge_apply, SmoothPoincare.MasterTwo.covariantExteriorBridge_pullback, SmoothPoincare.MasterTwo.differentialFormCovariantValue_bridge}
+\leanok
+For every finite-dimensional real normed space $E$ and $n\ge0$ there is
+an actual linear equivalence from $\bigwedge^n E^*$ to continuous
+alternating $n$-forms on $E$. It sends $f_1\wedge\cdots\wedge f_n$ to
+$(v_1,\ldots,v_n)\mapsto\det(f_j(v_i))$, without a factorial factor,
+and commutes with pullback along every continuous linear $A:E\to F$
+between finite-dimensional real normed spaces. On manifolds modeled on
+real Euclidean four-space, the value of an actual smooth differential
+two-form at its tangent fibre
+is recovered by this equivalence and its inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+Compose the perfect exterior dual pairing with the universal alternating
+map equivalence. Finite-dimensional basis expansion proves continuity.
+Check pullback on decomposable tensors and extend by linearity.
+\end{proof}
+
+\begin{lemma}[Fixed-scale covariant Hodge naturality]\label{m2:pole-hodge-fibre}
+\uses{m2:pole-local-data,m2:pole-fibre-bridge}
+\lean{SmoothPoincare.MasterTwo.hodgeStar_map_det, SmoothPoincare.MasterTwo.PoleFibreScale.formStar_pullback, SmoothPoincare.MasterTwo.PoleFibreScale.contDiff_formStar}
+\leanok
+Hold the supplied dual metric and volume fixed. Conjugating its algebraic
+star gives a continuous linear equivalence on continuous alternating
+two-forms, smooth in the form argument. If $A$ is an invertible linear
+map whose covector pullback preserves this dual metric, then
+\[
+ * A^*\alpha=(\det A)A^*(*\alpha).
+\]
+The determinant is $1$ or $-1$, so the latter case exchanges Hodge
+eigenvalues. This asserts neither star-square nor the dimensions of the
+eigenspaces, nor smooth dependence on a varying metric.
+\end{lemma}
+\begin{proof}
+\leanok
+Metric preservation induces preservation of exterior pairings.
+Exterior maps preserve wedges, and every top volume functional transforms
+by the determinant. Apply these identities to the defining Hodge pairing,
+then the canonical covariant comparison. Finite dimension makes the
+conjugated linear equivalence continuous in both directions.
+\end{proof}
+
+\begin{lemma}[Conditional inversion chirality at the original scale]\label{m2:pole-hodge-inversion}
+\uses{m2:pole-inversion,m2:pole-hodge-fibre}
+\lean{SmoothPoincare.MasterTwo.poleTwoForm_pullback_inversion, SmoothPoincare.MasterTwo.PoleFibreScale.formStar_inversionDerivative}
+\leanok
+For $y\ne0$, two-form pullback by $dI_y$ is exactly
+$|y|^{-4}R_y^*$. If the covector reflection $R_y^*$ preserves the supplied
+dual metric, then $*(dI_y)^*\alpha=-(dI_y)^*(*\alpha)$ at that same scale.
+Identification of the supplied scale with the geometric pole metric remains
+an application hypothesis.
+\end{lemma}
+\begin{proof}
+\leanok
+Use $dI_y=|y|^{-2}R_y$ and the two alternating slots. Apply reflection
+naturality with determinant $-1$; linearity of star retains the scalar.
+The full derivative is not assumed to be a metric isometry.
+\end{proof}
+
+\begin{lemma}[Smooth extension of a marked punctured equivalence]\label{m2:pole-extension}
+\lean{SmoothPoincare.MasterTwo.existsSmoothPunctureExtension}
+\leanok
+Let $M,N$ be Hausdorff smooth manifolds, $p\in M$, $q\in N$, and let
+$f:M\setminus\{p\}\to N\setminus\{q\}$ be a bijection smooth in both
+directions. Suppose a smooth partial diffeomorphism $e$ on an open
+neighborhood of $p$ satisfies $e(p)=q$ and agrees with $f$ at every
+nonpole point in that neighborhood. Then $f$ extends to a smooth
+diffeomorphism $M\to N$ sending $p$ to $q$.
+\end{lemma}
+\begin{proof}
+\leanok
+Fill the missing values of $f$ and its inverse by $q$ and $p$.
+The resulting maps are mutual inverses. Injectivity and the forward
+agreement force inverse agreement on the image neighborhood. Both maps
+are smooth there by the given germ and are smooth elsewhere by hypothesis.
+The global punctured map with this prescribed germ remains an input.
+\end{proof}
+
 \begin{proposition}[Transfer between the two chiralities]
 \label{m2:pole-transfer}
 \uses{m2:pole-growth}
@@ -119,7 +235,7 @@ If some nonzero $\omega\in{\cal H}_p(c)$ is nonvanishing at every point
 of $X$, then $M$ is diffeomorphic to the standard smooth $S^4$.
 \end{proposition}
 \begin{proof}
-\uses{m2:pole-space,m2:pole-splitting}
+\uses{m2:pole-space,m2:pole-splitting,m2:pole-inversion,m2:pole-extension}
 The closed self-dual form is symplectic. On the end the construction
 in the pole-space proof writes it as $\beta+da$ with
 $a=O_\infty(r^{-1})$ and $\beta\ne0$. Replacing $a$ by $\chi_R a$

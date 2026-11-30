@@ -1,5 +1,41 @@
 \section{Signed surfaces in a puncture and ribbon fillings}
 
+\begin{lemma}[Marked product postcomposition]\label{m2:surf-postcomp}
+\lean{SmoothPoincare.MasterTwo.collaredSurface_postcomp}
+\leanok
+Let $f:\Sigma\to W$ be a smooth embedding whose preimage of the
+manifold boundary is exactly $\partial\Sigma$. Suppose an ambient smooth
+diffeomorphism $D:W\to W'$ and boundary diffeomorphism $q$ satisfy
+$D(C_W(u,t))=C_{W'}(q(u),t)$ on a fixed positive width, and
+$f(C_\Sigma(s,t))=C_W(k(s),t)$. Then $D\circ f$ is a smooth embedding,
+has the same boundary preimage property, and obeys the product equation
+at $q\circ k$, with the source and parameter $t$ unchanged.
+The displayed collar functions and knot map are prescribed functions;
+this lemma does not certify collars, orientations or genus.
+\end{lemma}
+\begin{proof}
+\leanok
+Compose the actual embedding with the diffeomorphism. Diffeomorphisms
+preserve manifold boundary, and the two product equations compose.
+\end{proof}
+
+\begin{lemma}[Reflected radial map into the actual ball complement]\label{m2:surf-radial}
+\lean{SmoothPoincare.MasterTwo.punctureReflection_det, SmoothPoincare.MasterTwo.continuous_reflectedPunctureRadialMap, SmoothPoincare.MasterTwo.reflectedPunctureRadialMap_zero}
+\leanok
+For a four-dimensional ball chart $c$ and $R$ negating the first coordinate,
+$R$ is an isometry of determinant $-1$. The map
+$(u,t)\mapsto c((1+t)Ru)$, for $|u|=1$ and $0\le t<1$, is a continuous
+map into the actual complement of the open coordinate unit ball.
+Its radius is $1+t$ and at $t=0$ it equals $c$'s boundary map at $Ru$.
+\end{lemma}
+\begin{proof}
+\leanok
+The chart is injective on the containing closed ball; radius at least one
+excludes the deleted open ball. Compose the radial map with the chart.
+The smooth lift into the chosen complement atlas, an inverse onto a collar,
+and the induced outward-first orientation remain to be proved.
+\end{proof}
+
 \begin{lemma}[Transport through a coordinate puncture]\label{m2:surf-puncture}
 Let $M$ be a closed, connected, oriented smooth homotopy four-sphere.
 Remove the interior of a closed parametrized coordinate ball to obtain $W$,
