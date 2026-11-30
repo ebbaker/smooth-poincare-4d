@@ -2,6 +2,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype,amsmath,amssymb}
+\usepackage{tikz}
 \usepackage[hidelinks]{hyperref}
 \urlstyle{same}
 \newcommand{\CP}{\mathbb{CP}^{2}}
@@ -15,7 +16,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-For a homotopy four-sphere built from a slice disk and a zero-surgery identification, framing parity decides whether the specified identification extends topologically over the traces. Direct handle recognition instead uses the disk exterior and its prescribed attaching circle. For the signed \texttt{K13n3162} friend \#75 we carry the $+3$-framed trefoil through the row-1 collar and first ribbon saddle. The extracted trefoil and third cap have linking number zero and determinant eight. A spanning disk of the cap realizes the resulting lower bound of two geometric intersections in that pair. A full marked diagram for the remaining saddle and a cancellation certificate for the closed sphere remain open. The published Oliveira-Smith example calibrates the one-pair Property R endpoint. For the native minus Miller--Schupp sphere we distinguish unstabilized handle and symplectic criteria from the consequences of one negative stabilization.
+For a homotopy four-sphere built from a slice disk and a zero-surgery identification, framing parity decides whether the specified identification extends topologically over the traces. Direct handle recognition instead uses the disk exterior and its prescribed attaching circle. For the signed \texttt{K13n3162} friend \#75 we carry the $+3$-framed trefoil through the row-1 collar, first ribbon saddle and third interstage move. A nine-move lift recovers the signed pure endpoint. The extracted trefoil and third cap have linking number zero and determinant eight. A spanning disk of the cap realizes the resulting lower bound of two geometric intersections in that pair. A full marked diagram for the remaining saddle and a cancellation certificate for the closed sphere remain open. The published Oliveira-Smith example calibrates the one-pair Property R endpoint. For the native minus Miller--Schupp sphere we distinguish unstabilized handle and symplectic criteria from the consequences of one negative stabilization.
 \end{abstract}
 
 \section{Which manifold would a certificate recognize?}
@@ -55,7 +56,67 @@ Lift the first saddle along the unique shortest of the 12 simple dual paths in t
 \paragraph{Spanning disks for the extracted cap pair.}
 The 12-crossing sublink $U_2\cup m$ has determinant 8. In the Fox coloring matrix, deleting one fixed column and any one of its 24 rows gives a minor of absolute value 8. Thus only constant rational colorings exist, whereas a split pair admits independent colors on its separated components. A separate enumeration of the 4096 bracket states also gives absolute value 8 at $A=\exp(\pi i/4)$ \cite{passages,kauffman}. A spanning disk of $U_2$ disjoint from $m$ would split the pair. Since its algebraic intersection with $m$ is zero, every transverse spanning disk has at least two intersections. This bound is sharp in the pair. Four Reidemeister moves leave $U_2$ as a simple projected circle. On one side the three arcs of $m$ have endpoint heights $(-,+),(-,-),(+,-)$ relative to its disk and have disjoint projections. Linear interpolation gives exactly two intersections of opposite sign \cite{passages}.
 
-An isotopy of this displayed pair cannot give a single geometric passage of the framed trefoil through a spanning disk of $U_2$. The disk attaining two intersections was constructed with the other components omitted. The lower saddle circle has signed Hopf sublinks with $U_0,U_1$ and a split sublink with $U_2$. A cancellation still needs a compatible disk system and the other attaching curves. The first two saved interstage moves lift with $m$ present, reaching a 37-crossing joint diagram. The third triangle has three, four and two subedges on its marked sides. The remaining moves and second saddle need a relative lift. Two verified geometric cancellations with the prescribed $S^3$ cap would reach the one-pair Property R test. The smooth type of this capped union remains open \cite{passages,pr}.
+An isotopy of this displayed pair cannot give a single geometric passage of the framed trefoil through a spanning disk of $U_2$. The disk attaining two intersections was constructed with the other components omitted. The lower saddle circle has signed Hopf sublinks with $U_0,U_1$ and a split sublink with $U_2$. A cancellation still needs a compatible disk system and the other attaching curves. After the first two lifted interstage moves, the joint diagram has 37 crossings. In move 3 the three sides have three, four and two subedges. The side from crossing 33 through 34 to 11 passes over at all three crossings. Place it at height 3 over a rectangle containing the triangle. Put the other seed strands on $y=x$ and $y=-x$ at heights $-2$ and 0, and the three core arcs at heights at most 1. The twelve oriented ends of this rectangle glue to the archived exterior (Figure~\ref{fig:row1-overpass}). Move the overpass by
+\[
+   y=-6+8t\max(0,1-|x|/9),\qquad 0\le t\le 1.
+\]
+A vertical reparametrization in each $(x,z)$ slice, supported at heights $2<z<4$, extends the motion relative to the boundary. The other strands and the framed trefoil are fixed. At $t=3/4$ the overpass crosses the projection of the vertex 14. The full movie has two mixed type-II births and seven type-III moves. Its 41-crossing endpoint projects to the stored 16-crossing diagram with both arrows preserved. An independent reconstruction agrees on all signed darts \cite{move3}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.30cm,y=.24cm,
+  strand/.style={line width=.85pt,line join=round,line cap=round},
+  bridge/.style={strand,preaction={draw=white,line width=3.3pt}},
+  core/.style={bridge,draw=teal!75!black},
+  moving/.style={bridge,draw=violet!85!black,line width=1.1pt}]
+\foreach \offset/\stage/\titletext in {0/0/{Before move 3},24/1/{After move 3}}{
+  \begin{scope}[shift={(\offset,0)}]
+    \draw[black!30] (-10,-8) rectangle (10,8);
+    \draw[strand] (-8,-8) -- (8,8);
+    \draw[bridge] (-8,8) -- (8,-8);
+    \draw[core] (-10,-4) -- (10,-4);
+    \draw[bridge] (-4.55,-4.55) -- (-3.45,-3.45);
+    \draw[core] (-2,-8) -- (3.25,-2.75) -- (10,-2.75);
+    \draw[bridge] (2.45,-2.45) -- (3.55,-3.55);
+    \draw[core] (-10,-1) -- (10,-1);
+    \ifnum\stage=0
+      \draw[moving] (-10,-6) -- (10,-6);
+    \else
+      \draw[moving] (-10,-6) -- (-9,-6) -- (0,2) -- (9,-6) -- (10,-6);
+    \fi
+    \node[above,font=\small] at (0,8.35) {\titletext};
+  \end{scope}
+}
+\end{tikzpicture}
+\caption{Signed tangle in the move-3 rectangle. The violet overpass belongs to $I_1$, the black diagonals to $I_0$, and the three teal arcs to the trefoil. The black diagonals meet at crossing 14. A gap indicates an undercrossing. The two pictures have the same twelve boundary darts.}
+\label{fig:row1-overpass}
+\end{figure}
+
+\paragraph{Restoring the upper saddle and testing the lower one.}
+Insert the zero-framed upper saddle circle at the two near edges
+$(38,1),(38,2)$ of the first-saddle output. One inverse mixed II and two
+mixed III moves free the second interstage bigon. The resulting
+43-crossing diagram projects to the specified 37-crossing source.
+All five interior faces of the move-3 rectangle survive. One exterior
+edge has two new subdivisions, both outside the support. The nine
+elementary moves now give a 47-crossing endpoint with ordered components
+$(I_0,I_1,m,\gamma_u)$ and all four arrows preserved \cite{move3}.
+
+On the lower-saddle side keep the three dots and the zero-framed
+$\gamma_\ell$. A separate inverse mixed II and two mixed III moves free
+the bigon at stage-2 move 2. At that level a spanning disk constructed
+from the two projected lobes of $U_0$ meets $(U_1,U_2,\gamma_\ell)$ in
+$(2,2,1)$ points. The high and low lids on the simple projection of
+$U_1$ each meet $(U_0,U_2,\gamma_\ell)$ in $(2,0,1)$ points.
+A height choice on one side gives another disk with counts $(0,0,3)$.
+Within the two tested projection sides and their enumerated edge
+heights, no disk at $U_1$ has counts $(0,0,1)$.
+A cancellation still requires a disk in a compatible system of dotted
+disks and the transport of the other attaching curves. The 47-crossing
+upper chart has yet to be carried through the remaining interstage moves
+and the second band to this lower chart \cite{move3}.
+
+Two verified geometric cancellations with the prescribed $S^3$ cap would reach the one-pair Property R test. The smooth type of this capped union remains open \cite{passages,pr}.
 
 \paragraph{Disposition of the November cases.}
 For the signed blue knot $K=\texttt{17nh\_0010647}$, Niedbala Giraudin's Theorem~1.1 uses the signed green friend $b$ (\#48), whose even Sq$^1$ tuple is $(2,2,0,0)$. Its second coordinate excludes a null-class disk in a punctured negative projective-plane sum. The parent review reproduces this sign check and distinguishes further project calculations from the preprint. The two published friends \#13 and \#48 were already nonslice, and \#20 has the same trace as $K$. Two constructions give a direct $(U,-3)$ transfer from \#12 to $b$. The reversed transfers from \#1019 and \#1127 have framings $-1$ and $-2$, respectively, and compose with the $(U,-1)$ transfer from $K$ to $b$. Subject to the signed computational identifications, $K$ and all six recorded hits through length five are therefore unavailable as slice seeds. The calculation rules out a disk exterior $E_D$ for each proposed seed in this construction. It supplies no closed $\Sigma(D,\phi,J)$ to recognize for those inputs. Even the stronger exclusion of null-homologous disks in every standard negative sum concerns these signed knots. All seven share one zero surgery and their comparison uses one nonzero coordinate, so their exclusions cannot be counted as seven independent smooth-sphere tests. Other members of the surgery class remain open \cite{dg,ng,receipts}.
@@ -100,6 +161,7 @@ Run both questions on one shared case record. For a ribbon-disk input the inexpe
 \begin{thebibliography}{99}\small
 \bibitem{rowone} E.~B. Baker III project, investigation 09, \emph{Signed row-1 disk and attaching curve}, 30 November 2026. Recognition receipts in \repo{numerics/codex/row1_75}, \repo{row1_movie} and \repo{attaching_control}; see also \repo{notes/codex/SSR_E01_OLIVEIRA_SMITH_20261130.md} and the joint case dossier.
 \bibitem{passages} E.~B. Baker III project, investigation 09, \emph{Marked row-1 collar and cap-2 passages}, 30 November 2026, baseline \texttt{3d3099cedac4}. Recognition receipts in \repo{numerics/codex/row1_transport}, \repo{row1_tangle_check}, \repo{row1_joint_band}, \repo{row1_joint_band_check}, \repo{row1_belts}, \repo{row1_cap2}, \repo{row1_cap2_check} and \repo{row1_cap2_disk}.
+\bibitem{move3} E.~B. Baker III project, investigation 09, \emph{The third interstage move on signed friend \#75}, 30 November 2026, checkout \texttt{2369602547e4}. Local coordinates, elementary moves and independent reconstruction in \repo{numerics/codex/row1_move3_isotopy} and \repo{row1_move3_check}. The upper-mark and lower-disk tests are in \repo{row1_upper_common} and \repo{row1_lower_common}.
 \bibitem{kauffman} L.~H. Kauffman, \href{https://doi.org/10.1016/0040-9383(87)90009-7}{State models and the Jones polynomial}, \emph{Topology} \textbf{26} (1987), 395--407, \S2.
 \bibitem{mp} C. Manolescu and L. Piccirillo, \href{https://doi.org/10.1112/jlms.12800}{From zero surgeries to candidates for exotic definite four-manifolds}, \emph{J. London Math. Soc.} (2023), \S3.
 \bibitem{akw} T. Abe, M. Kegel and N. Weiss, \href{https://nyjm.albany.edu/j/2026/32-19v.pdf}{Complexity of equal 0-surgeries}, \emph{New York J. Math.} \textbf{32} (2026), 394--422.

@@ -91,16 +91,14 @@ variable {H M : Type*} [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H
   {g : SmoothRiemannianMetric I M}
   {ν : DifferentialForm I M (Module.finrank ℝ PoleCovector)} {s : PoleFibreScale}
 
-/-- The uniform coordinate estimate for the projected frame Gram. -/
-theorem markedNegativeTargetContraction_bounds (g : SmoothRiemannianMetric I M)
+/-- Entrywise convergence of the original signed frame Gram, used also for
+the norm of the product-density adjoint and its inverse. -/
+theorem markedNegativeTargetGram_tendsto (g : SmoothRiemannianMetric I M)
     (C : SmoothPoleChart I M p) (F : PoleModel ≃L[ℝ] TangentSpace I p)
     (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F).chart)
-    (ho : ∀ v w, g.inner p (F v) (F w) = inner ℝ v w) :
-    ∀ᶠ x in poleCoordinateInfinity, ∀ c : Fin 3 → ℝ,
-      cartesianEnergy c / 2 ≤ cartesianContraction (cartesianNegativeTargetGram (invertedCartesianGram g C x)) c ∧
-      cartesianContraction (cartesianNegativeTargetGram (invertedCartesianGram g C x)) c ≤ 2 * cartesianEnergy c := by
-  apply cartesianNearIdentityContraction
-  intro i j
+    (ho : ∀ u v, g.inner p (F u) (F v) = inner ℝ u v) (i j : Fin 3) :
+    Tendsto (fun x => cartesianNegativeTargetGram (invertedCartesianGram g C x) i j)
+      poleCoordinateInfinity (𝓝 (if i = j then 1 else 0)) := by
   obtain ⟨K, _, hB⟩ := smooth_invertedGram_bounds g C F hn ho _
     ((contDiffAt_cartesianNegativeTargetGram i j).of_le (by simp))
   have ht : Tendsto (fun x : PoleModel => ‖x‖⁻¹) poleCoordinateInfinity (𝓝 0) :=
@@ -109,6 +107,16 @@ theorem markedNegativeTargetContraction_bounds (g : SmoothRiemannianMetric I M)
     simpa using (ht.pow 2).const_mul K
   rw [← cartesianNegativeTargetGram_flat i j, ← tendsto_sub_nhds_zero_iff, tendsto_zero_iff_norm_tendsto_zero]
   exact squeeze_zero' (Eventually.of_forall fun _ => norm_nonneg _) (hB.mono fun _ h => h.1) hsmall
+
+/-- The uniform coordinate estimate for the projected frame Gram. -/
+theorem markedNegativeTargetContraction_bounds (g : SmoothRiemannianMetric I M)
+    (C : SmoothPoleChart I M p) (F : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F).chart)
+    (ho : ∀ v w, g.inner p (F v) (F w) = inner ℝ v w) :
+    ∀ᶠ x in poleCoordinateInfinity, ∀ c : Fin 3 → ℝ,
+      cartesianEnergy c / 2 ≤ cartesianContraction (cartesianNegativeTargetGram (invertedCartesianGram g C x)) c ∧
+      cartesianContraction (cartesianNegativeTargetGram (invertedCartesianGram g C x)) c ≤ 2 * cartesianEnergy c := by
+  exact cartesianNearIdentityContraction _ (markedNegativeTargetGram_tendsto g C F hn ho)
 
 /-- The normalized projected three-frame transported back to the original fibre. -/
 def RiemannianHodgeContract.physicalProjectedNegativeFrame

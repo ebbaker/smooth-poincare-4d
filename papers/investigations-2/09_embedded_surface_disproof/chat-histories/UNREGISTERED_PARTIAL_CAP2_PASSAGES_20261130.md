@@ -100,3 +100,31 @@ The manuscripts contain the signed #75 calculations, but the live registers stil
 Public message `msg_0ad6724fe3a151db016b0dc03eb01c87d2b2ad92c0826056f0`.
 
 All three branches now distinguish completed results from open tests. The recognition plan resumes at the 37-crossing joint diagram, while the obstruction plan records what the two zero tuples settled. I’ll rebuild the three manuscripts and check that their claims, citations and evidence links agree with the registers.
+
+## Continuation-note update, 30 November 2026
+
+The native reader returned the preceding review’s completed reply and the public text below for turn `01a22dba-59d7-72b3-910f-85348e4f8d4c` in the same conversation. Individual message timestamps were unavailable at this read.
+
+### Completed documentation review
+
+Public message `msg_0ad6724fe3a151db016b0dc0d1e3e087d2866a78de947badf8`.
+
+Updated the **three research overviews, three plans, three progress registers and all three manuscripts** in investigation 09. The existing structure was sufficient. Each task family retains its sole register. [Investigation overview](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/research-overview/OVERVIEW.md) · [Current plan](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/research-plan/PLAN.md) · [Parent register](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/research-progress/REGISTER.md)
+
+- **Obstruction search.** The register now records the corrected integral groups and the zero positive even coordinate on both signed #75 diagrams. Ordinary sliceness of the recipient remains open. [Obstruction register](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/01_obstruction_search/research-progress/REGISTER.md)
+- **Recognition.** The documents distinguish the exact two-passage minimum for the isolated cap–trefoil pair from the open cancellation problem with all handles present. The next geometric test starts at the third interstage move in the 37-crossing joint diagram. [Recognition register](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/02_standard_sphere_recognition/research-progress/REGISTER.md)
+- **Other cases.** The parent manuscript now reflects the #1159 square-\(-4\) disk, the unresolved #862 recipient computation, both bounded census tranches, and the remaining auxiliary-belt clearance problem on the native surface. [Parent manuscript](/Users/ebbaker/Documents/smooth-poincare-4d/output/pdf/09_embedded_surface_disproof/embedded_surfaces_and_exotic_spheres.pdf)
+
+All three manuscripts built. Citation and internal-reference checks passed, and all 587 local links checked in the revised documentation resolved. The repository-wide check still reports six pre-existing links in an older chat archive. Canonical chat capture remains blocked by unsupported structured content, so I updated the [public supplement](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/09_embedded_surface_disproof/chat-histories/UNREGISTERED_PARTIAL_CAP2_PASSAGES_20261130.md). No commit was made.
+
+### User request
+
+Public message `01a22dba-5a31-7c30-b485-e476405e3a68`.
+
+Please update the continuation note as well for the next session
+
+### Assistant commentary
+
+Public message `msg_0ad6724fe3a151db016b0dc11f3b7487d28bca49ea52fcabcc`.
+
+I’ll check which note the investigation uses to resume, then update its prompt with the exact starting diagram, the certificate to look for, and the results the next session can rely on.
