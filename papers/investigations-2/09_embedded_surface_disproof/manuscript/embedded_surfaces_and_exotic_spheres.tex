@@ -13,7 +13,7 @@
 \newcommand{\wex}{\textup{07/01}}
 \title{Embedded surfaces as witnesses for exotic homotopy four-spheres}
 \author{Drafted for Edward B. Baker III}
-\date{Revised 29 November 2026}
+\date{Revised 30 November 2026}
 \begin{document}
 \maketitle
 
@@ -33,7 +33,11 @@ native puncture. A comparison of the two possible branch characters
 obstructs a reverse transfer from the ordinary Seifert surface.
 An explicit annulus replacement reaches the required mod-three rank.
 Its signed boundary imposes intersection residues on any proposed
-placement of the auxiliary core spheres. Smooth sliceness of
+placement of the auxiliary core spheres. Every knot with the same zero
+surgery may replace \(16n68278\) as the input. For the three open knots
+of the Dunfield--Gong table we list nineteen such knots and sort them
+by a dual framed knot, which shows when two zero traces coincide and
+when ordinary Rasmussen invariants are forced to vanish. Smooth sliceness of
 \(16n68278\) and the proposed native genus saving remain open.
 \end{abstract}
 
@@ -257,6 +261,217 @@ Gompf's handle criterion \cite[Proposition~2.3]{GompfStein} supplies the
 forbidden Stein domain. A geometric cancellation to the ball gives the
 same contradiction. Reducing attaching words as an abstract presentation
 does not certify the framed slides and cancellations needed for this test.
+
+% --- Section added 30 November 2026 from notes/claude/01--05 (Claude Cowork session, task prefix SP4-ESD-CL) ---
+\section{Other knots with the same zero surgery}\label{sec:friends}
+
+Criterion~\ref{crit:dg} uses \(K_0\) only through a disk exterior
+with boundary \(Y_{K_0}\). Any knot with the same oriented zero
+surgery may take its place.
+
+\begin{criterion}[Any slice knot with this surgery]\label{crit:anyfriend}
+If some knot \(K''\) with \(Y_{K''}\cong Y_{K_0}\) as oriented
+manifolds bounds a smooth proper disk in the ordinary \(\B\), then
+the conclusion of Criterion~\ref{crit:dg} holds for a homotopy sphere
+built from that disk and \(K'\).
+\end{criterion}
+\begin{proof}
+Apply the proof of Criterion~\ref{crit:dg} to the pair \((K'',K')\)
+with the composite surgery identification.
+\end{proof}
+
+The question attached to \(K'\) is therefore whether any knot with
+zero surgery \(Y_{K_0}\) is slice. A proof that \(K_0\) itself is not
+slice would leave it open.
+
+\paragraph{Dual framed knots.}
+Let \(K\) be a knot and \(g\subset Y_K\) a knot whose exterior is,
+preserving orientation, the exterior of a knot \(K''\subset S^3\).
+Then \(Y_{K''}\cong Y_K\). Isotope \(g\) off the core of the surgery
+solid torus and call the resulting knot \(m\subset S^3\setminus K\) a
+\emph{lift}. The slope \(\alpha\subset\partial\nu m\) whose filling of
+\(Y_K\setminus\nu g\) is \(S^3\) is unique \cite{GordonLuecke}, and
+\(\alpha=\lambda_m+k\mu_m\) for an integer \(k\), where \(\lambda_m\)
+is the Seifert longitude of \(m\) in \(S^3\). In
+\(H_1(S^3\setminus(K\cup m))=\Z\mu_K\oplus\Z\mu_m\) the longitude of
+\(K\) is \(\operatorname{lk}(K,m)\mu_m\), and filling along it must
+leave \(\Z\). Hence \(\operatorname{lk}(K,m)=\pm1\) and \(\mu_m\) is
+the Seifert longitude of \(K''\). Two lifts differ by band sums with
+the zero-framed longitude of \(K\), each of which changes \(k\) by
+\(\pm2\), so the parity of \(k\) depends only on \(g\). For a
+super-special link \(R\cup B\cup G\) of \cite{DG} with \(K=K_B\) and
+\(K''=K_G\), the surgery dual of \(G\) is a lift. Its exterior is
+\(S^3_r(R)\setminus\nu G\), and \(G\) is isotopic in \(S^3_r(R)\) to
+the core of the surgery solid torus. So this lift is isotopic to \(R\)
+and \(k=r\).
+
+\begin{proposition}[Equal traces]\label{prop:equal-traces}
+If \(g\) has a lift that is unknotted in \(S^3\) with \(k=0\), then
+the zero traces \(X_0(K)\) and \(X_0(K'')\) are diffeomorphic,
+preserving orientation. In particular \(K\) is slice in \(\B\) if and
+only if \(K''\) is.
+\end{proposition}
+\begin{proof}
+Write \(X_0(K)=\B\cup h_K\). Push a spanning disk of \(m\) into the
+interior of \(\B\) to obtain a proper disk \(\Delta\), disjoint from
+\(h_K\), which induces the Seifert framing on \(m\). Put
+\(W=X_0(K)\setminus\operatorname{int}\nu\Delta\). Its boundary is the
+filling of \(Y_K\setminus\nu g\) along \(\lambda_m=\alpha\), hence
+\(S^3\), and \(X_0(K)=W\cup\nu\Delta\), where \(\nu\Delta\) is a
+two-handle attached to \(W\) along the core of the filling solid
+torus. That core is \(K''\), for the orientation of \(S^3\) induced
+from \(W\), and its framing is zero because \(H_1(Y_K)=\Z\). The
+complement of \(\Delta\) in \(\B\) is \(S^1\times B^3\), so \(W\) is
+\(S^1\times B^3\) with one two-handle attached along a knot in
+\(S^1\times S^2\) that has a surgery to \(S^3\). The surgery dual of
+that knot is a knot in \(S^3\) with a surgery to \(S^1\times S^2\),
+hence an unknot with its zero surgery \cite{Gabai}, whose dual is
+\(S^1\times\{\mathrm{pt}\}\). So the handles cancel and \(W\cong\B\).
+The last assertion follows because a knot is slice exactly when its
+zero trace embeds smoothly in \(\std\).
+\end{proof}
+
+For a super-special link with \(r=0\) this is the trace
+diffeomorphism of \cite[Theorem~5.8]{DG}; the argument above does not
+use the link.
+
+\begin{proposition}[Definite stabilization]\label{prop:definite-stab}
+Let \(g\) have a lift that is unknotted in \(S^3\) with \(k\ge0\).
+Then \(X_0(K)\#k\bar P\cong X_0(K'')\#R\) for a closed simply connected
+four-manifold \(R\) with intersection form \(k\langle-1\rangle\). If
+moreover \(K\) is slice in \(\B\), then \(K''\) bounds a
+null-homologous smooth disk in punctured \(\#^kP\). For \(k\le0\) the
+same statements hold with \(P\) and \(\bar P\) exchanged and \(k\)
+replaced by \(|k|\).
+\end{proposition}
+\begin{proof}
+In \(\B\#k\bar P\) tube the pushed-in spanning disk of \(m\) to the
+\(k\) exceptional spheres. The resulting proper disk \(\Delta_k\) has
+relative square \(-k\) and so induces the framing \(k\) on \(m\), in
+the convention recalled above. As in the previous proof, removing
+\(\nu\Delta_k\) from \(X_0(K)\#k\bar P\) leaves a manifold \(W_k\) with
+boundary \(S^3\), and the removed handle is attached along \(K''\) with
+framing zero. Hence \(X_0(K)\#k\bar P\cong X_0(K'')\#R\) with
+\(R=W_k\cup\B\). For \(k\ge1\) a meridian of \(\Delta_k\) bounds a
+punctured parallel exceptional sphere, so \(W_k\) is simply connected;
+for \(k=0\) use Proposition~\ref{prop:equal-traces}. Comparing second
+Betti numbers and the forms modulo their radicals gives the form of
+\(R\).
+
+If \(K\) is slice, \(X_0(K)\) embeds in \(\std\), so \(X_0(K'')\),
+which embeds in \(X_0(K'')\#R\), embeds in \(\#^k\bar P\). The core of
+its two-handle is a disk in the complement of its zero-handle. The
+class of that disk has square zero in a definite form and therefore
+vanishes. In the boundary of that complement the knot appears
+mirrored. So the mirror of \(K''\) is null-homologously slice in
+punctured \(\#^k\bar P\), which is the assertion.
+\end{proof}
+
+For \(k=1\) this gives the null-homologous disk for \(K'\) in
+punctured \(P\) of the previous section without the framed-slice
+lemma. With the adjunction inequalities of
+\cite{RenTorus,OSfourball} it shows that, for a slice \(K\) and an
+unknotted lift, \(s_{\mathbb F}(K'')\) and \(\tau(K'')\) are
+nonnegative when \(k\ge0\) and nonpositive when \(k\le0\). Let
+\(J\subset S^3\setminus K''\) be the surgery dual of \(K\). When
+\(J\) is also unknotted and \(|k|=1\), blowing down \(J\) turns
+\(K''\) into a knot with a \(\pm1\) surgery to \(S^3\), hence into an
+unknot \cite{GordonLuecke}, and exhibits \(K''\) as the boundary of a
+disk in the class of a projective line. This gives the opposite
+inequalities unconditionally, as in the previous section; for larger
+\(|k|\) they are Nakamura's Lemma~3.11 \cite{Nakamura}. Ordinary
+\(s_{\mathbb F}\) therefore vanishes on \(K''\) whenever \(K\) is
+slice and both dual curves are unknotted. The same proof applies to a
+knotted lift that bounds a proper disk of relative square \(-k\) in
+\(\B\#V\) for a definite sum \(V\) of projective planes. Only a
+knotted lift with no such disk, or a pair outside the special class,
+leaves ordinary \(s_{\mathbb F}\) unconstrained. Knot Floer
+concordance invariants vanish on every \(K''\) once \(K\) is slice,
+since \(K''\) is then slice in a homotopy ball.
+
+\paragraph{Geodesics of length at most five.}
+Dunfield and Gong find companions by drilling closed geodesics of
+length at most three in \(Y_K\) \cite[\S5.1]{DG}, and Kegel and Spreer
+drill edges of triangulations \cite{KegelSpreer}. The geodesic
+procedure with cutoff five, applied to the three knots of Table~11
+whose sliceness is open, gives seven, six and six knots with the same
+zero surgery \cite{ESDfriends}. Table~\ref{tab:friends} lists those of
+\(K_0\). The lift is the geodesic itself in the complement of the core
+geodesic. Each exterior is recorded as a triangulation with the slope
+whose filling has trivial simplified fundamental group. Distinctness
+rests on hyperbolic volume and completeness on the numerical length
+spectrum. The first row is \(K'\), and the others are absent from the
+published tables.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrl}
+length & volume & \(k\) & crossings & computed\\\hline
+\(2.7054\) & \(19.553082\) & \(1\) & \(50\) & \(s_{\mathbb F_2}=s_{\mathbb F_3}=0\), \(\tau=0\)\\
+\(2.9195\) & \(19.797260\) & \(1\) & \(64\) & \(s_{\mathbb F_2}=0\), \(\tau=0\)\\
+\(3.4157\) & \(20.392101\) & \(3\) & \(84\) & \(\tau=0\)\\
+\(3.5204\) & \(20.555281\) & \(-1\) & \(75\) & \(\tau=0\)\\
+\(3.8271\) & \(21.022486\) & \(-1\) & \(138\) & \(\tau=0\)\\
+\(3.8352\) & \(20.964117\) & \(3\) & \(96\) & \(\tau=0\)\\
+\(4.0457\) & \(20.936564\) & \(3\) & \(70\) & \(s_{\mathbb F_2}=s_{\mathbb F_3}=0\), \(\tau=0\)
+\end{tabular}
+\caption{Knots with zero surgery \(Y_{K_0}\) from geodesics of real
+length at most five. Both dual curves are unknotted in every row.
+Crossings refer to the diagram found.}\label{tab:friends}
+\end{table}
+
+No framing in Table~\ref{tab:friends} vanishes, so
+Proposition~\ref{prop:equal-traces} does not apply to \(K_0\). The
+vanishing invariants are those forced on a slice \(K_0\) and decide
+nothing. For \(18nh_{00098198}\) the six knots have framings
+\(-1,0,2,-3,-6,-2\), and for \(17nh_{0010647}\) they are
+\(2,-1,0,-1,-1,-2\). In eighteen of the nineteen cases both dual
+curves are unknotted; the exception, with \(k=-6\), has trefoil dual
+curves. Each of the last two knots thus has a companion with an
+unknotted lift and \(k=0\), with diagrams of \(87\) and \(72\)
+crossings. By Proposition~\ref{prop:equal-traces} each of these two
+knots is slice if and only if that companion is. A nonzero value of
+any slice obstruction on the companion would obstruct the original
+knot, with no adjunction inequality required. Their knot Floer
+invariants \(\tau,\nu,\varepsilon\) vanish, and the Khovanov-type
+invariants were out of reach on the diagrams found.
+
+A band search was run on diagrams of all but two of the fifteen
+unpublished knots. It is exhaustive for one band lying in a face or
+crossing at most two strands, with at most two half twists, and
+partial for two bands. It found no ribbon disk. The same program finds
+one-band ribbon disks for the twenty-one prime ribbon knots through
+ten crossings and for scrambled ribbon diagrams with up to \(41\)
+crossings built for calibration \cite{ESDfriends}. The negative
+outcome is a search of stated scope.
+
+\paragraph{Ribbon knots as a control.}
+For a ribbon knot \(K\) every \(K''\) as above is slice in a homotopy
+ball, and a nonzero \(s_{\mathbb F}(K'')\) would be the comparison of
+Proposition~\ref{prop:puncture}. Sixteen prime ribbon knots through
+ten crossings have hyperbolic zero surgery in the triangulations used.
+With cutoff four for all of them and five for most, every knot found
+from a geodesic shorter than \(3.5\) has unknotted dual curves, where
+the vanishing is forced. Seven knots occur only with knotted lifts.
+For five the lift is a trefoil whose framing has the sign of its
+cabling slope: \(k=-6\) for \(8_8\) and \(10_{22}\), \(k=5\) for
+\(9_{41}\), \(k=-5,-6\) for \(10_{137}\) and \(k=-5\) for
+\(10_{87}\). These framings admit the definite disks required above.
+A second knot for \(10_{87}\), from a geodesic of length \(4.80\),
+has the left-handed trefoil with \(k=-3\) as lift. A disk of relative
+square \(3\) for that trefoil in a definite manifold is excluded by
+the adjunction inequality for \(\tau\) \cite{OSfourball}, so the
+argument above does not apply to this lift; other lifts of the same
+curve were not examined. The seventh, for \(10_{35}\), has a lift
+isotopic to the twist knot \(7_2\) with \(k=4\); whether \(7_2\)
+bounds a disk of square \(-4\) in a punctured \(\bar P\) was not
+determined. Ordinary \(s_{\mathbb F_2}\) and \(s_{\mathbb F_3}\)
+vanish on the four of these seven knots whose diagrams could be
+computed, including that of \(10_{35}\). The diagram found for the
+\(k=-3\) knot has \(72\) crossings and was out of reach
+\cite{ESDfriends}; its invariant is a test not decided by the
+statements of this section.
+% --- end of the section added 30 November 2026 ---
 
 \section{What a disk movie must realize}
 
@@ -1840,6 +2055,23 @@ verified unmarked identification with \(\std\) would retire that
 closed input while leaving the independent ordinary-ball knot
 problem untouched.
 
+A fourth possibility uses Section~\ref{sec:friends}. The two knots
+sharing the zero traces of \(18nh_{00098198}\) and \(17nh_{0010647}\)
+can be tested by every ordinary-ball obstruction and by ribbon
+searches, and either outcome decides the original knot. For ribbon
+inputs the informative knots are those whose lifts are knotted and
+bound no definite disk of the required square; a census restricted to
+them is not covered by the vanishing statements of that section. The
+first instance is the knot for \(10_{87}\) recorded there, whose
+ordinary \(s_{\mathbb F}\) remains to be computed. For
+the native presentation the corresponding recognition question
+concerns a single projective plane. The double of a handlebody for a
+balanced two-generator presentation of the trivial group already
+becomes standard after one \(S^2\times S^2\) summand, by sliding one
+trivial five-dimensional two-handle over the relators to cancel a
+generator \cite{ESDfriends}, so that stabilization cannot serve as a
+recognition test.
+
 \paragraph{Evidence and provenance.}
 Initial synthesis for Edward B. Baker III with OpenAI Codex
 assistance, from checkout \texttt{6949662ad1be} and the second
@@ -1866,6 +2098,14 @@ through \texttt{be008c4}, reviewed for Edward B. Baker III on
 unavailable). The full intersection coset also uses the common
 exterior's surjection onto free second homology
 \cite{ESDseams,ESDannulus}.
+
+The section on other knots with the same zero surgery was added on
+30 November 2026 from checkout \texttt{75adc0e} for Edward B. Baker III
+with Anthropic Claude assistance (Fable~5.2 at maximum effort in a
+Cowork session, with Opus helpers for the invariant program, the band
+search and an independent reading of the proofs). Its propositions
+have the working status of \cite{ESDfriends}; its tables are numerical
+computations with the scope stated there.
 
 \begin{thebibliography}{99}
 \bibitem{FGMW} M.~Freedman, R.~Gompf, S.~Morrison and K.~Walker,
@@ -2026,5 +2266,17 @@ repair), 29 November 2026.
 author, series~2, investigation~09, E67--E80. The even-numbered
 replays check the seam maps, characters, move counts, ordinary
 cover and auxiliary intersections, 29 November 2026.
+\bibitem{Gabai} D.~Gabai, \textit{Foliations and the topology of
+3-manifolds. III}, J. Differential Geom.\ 26 (1987), 479--536.
+\bibitem{GordonLuecke} C.~McA.~Gordon and J.~Luecke, \textit{Knots are
+determined by their complements}, J. Amer. Math. Soc.\ 2 (1989), 371--415.
+\bibitem{OSfourball} P.~Ozsv\'ath and Z.~Szab\'o, \textit{Knot Floer homology and
+the four-ball genus},
+\href{https://arxiv.org/abs/math/0301149}{Geom. Topol.\ 7 (2003), 615--639}.
+\bibitem{ESDfriends} E.~B.~Baker III, research notes prepared for the author,
+series 2, investigation 09, Claude notes 01--05 (30 November 2026): dual framed
+knots, knots from geodesics of length at most five, Rasmussen and knot Floer
+computations, the band search and the ribbon-knot control, with scripts and
+data in \texttt{numerics/claude/esd\_friends}.
 \end{thebibliography}
 \end{document}

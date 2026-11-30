@@ -1,0 +1,8 @@
+# Claude Cowork conversations for investigation 09
+
+Registry folder for Claude Cowork sessions about this investigation, to be filled by `tools/record_Claude_browser_chat.py` as described in [tools/CHAT_HISTORY.md](../../../../../tools/CHAT_HISTORY.md) under "Claude Cowork sessions". No session is registered yet; the first `ingest` needs `--new-registry`.
+
+## Awaiting capture
+
+- `cse_017B3FcV257x4PfvM1n3oVQL` — "Friends of the Dunfield–Gong knots, dual framed knots, band search and ribbon-knot pilot" — 29–30 November 2026 (America/New_York). SDK session `d1a201e5-8d11-5b90-92de-8a18d069d843`; project "Smooth Poincare Conjecture 4d" (`01a206ce-2bd2-72df-8520-4722487e9bc8`). Model Claude Fable 5.2 (`claude-fable-5-2`), effort max, Claude Cowork, with Opus helpers at max effort. Not captured by the session itself: after a long run it did not have the working context left to pass the event log through the conversation twice, as the reader requires. `status` was run (not registered, `since_seq` 0); the browser read was not attempted, so the route itself is untested for this session. Recording it from a later session needs the author's consent, as for any other session's log.
+  - Files this session wrote to the repository (for `--delivered`): `notes/claude/` (README, 01–05), `numerics/claude/esd_friends/`, `brainstorm/notes/claude/PATHS_FORWARD_AFTER_THE_FRIEND_CENSUS_20261130.md`, `continuation-notes/claude/CONTINUATION_20261130.md`, the manuscript section "Other knots with the same zero surgery", and `references/claude/SOURCE_NOTES_FRIENDS_AND_ADJUNCTION_20261130.md` at the repository root.
