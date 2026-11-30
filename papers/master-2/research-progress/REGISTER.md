@@ -2,6 +2,10 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. Sole live owner of the task family `SP4-M2`. The 27 November activation covered the original six investigations. The current series includes 07. OpenAI Codex lead, precise variant/effort unavailable; bounded helpers dispatched as gpt-6.2-sol/ultra. Working base `6a422ce`. [Plan](../research-plan/PLAN.md) · [Overview](../research-overview/OVERVIEW.md) · [Current Gate 3 and B08 continuation](../continuation-notes/EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) · [Gate 2 continuation](../continuation-notes/TWISTED_CIRCLE_20261127.md)
 
+## Decision-program planning review · 29 November 2026
+
+The manuscript integration at `973df24` supplies the starting evidence for the revised decision program. Its first comparison pairs the component carrying a second prescribed point with an independent genus-one surface test in the original minus Miller–Schupp puncture. The DEC family owns its readiness, predictions, and eventual decisions. This entry records the planning handoff. [DEC progress register](claude/REGISTER.md) · [Revised decision plan](../research-plan/claude/PLAN.md)
+
 ## Manuscript integration · 29 November 2026
 
 The positive-action exterior theorem recognizes the pole side of an enclosing sphere. Two prescribed points off the twisted circle survive in the support of a degree-one Taubes current, with forced splitting when both lie on a pencil sphere. Neither result supplies the universal enclosing ball or a disk death. The model volume estimate and conditional ribbon-disk consequence are also in the [master manuscript](../manuscript/self_dual_pole_forms_and_smooth_poincare.tex). [Scope, independent readings and source passages](../reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)

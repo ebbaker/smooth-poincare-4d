@@ -59,3 +59,7 @@ At the author's request, Claude (Anthropic, `claude-fable-5-2`, Cowork session, 
 ## 29 November 2026 · Enclosing spheres and two-point incidence
 
 Integrated the enclosing-sphere theorem, genus–linking identity, two-point support and forced splitting, and the birth-core volume bound. The signed puncture comparison and the ribbon disk test use the same sphere filling theorem. [Mathematical assessment and branch manuscripts](reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)
+
+## 29 November 2026 · Decision-program review against the integrated manuscripts
+
+Prepared for Edward B. Baker III with OpenAI Codex assistance. Reviewed the planning commit `03a96ea` against the manuscript proofs in `973df24`. The revised plan starts from the two-point incidence theorem and the concrete signed genus comparison, allows the lead to change assumptions or pursue an unlisted proof or counterexample, and distinguishes transfer of a local result from a universal existence claim. The DEC register preserves the original predictions and records the inherited results separately from future rounds. [Overview](research-overview/claude/OVERVIEW.md) · [Plan](research-plan/claude/PLAN.md) · [Progress](research-progress/claude/REGISTER.md) · [Activation prompts](continuation-notes/claude/CONTINUATION.md)

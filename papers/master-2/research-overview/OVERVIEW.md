@@ -8,6 +8,8 @@ Following the [29 November comparison of proof and counterexample routes](../bra
 
 For Gate 2, positive characteristic action on all invariant measures of an enclosing sphere identifies its exterior as a smooth ball containing the pole. Producing a **ball** whose boundary passes this test on each smooth type remains equivalent to recognition. A separate chamber argument gives a degree-one current through any two prescribed points off the zeros; two marks on the cap force that line to split off. Neither assertion resolves the geometry of the degree-zero component at its boundary. [Proofs and limitations](../reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)
 
+The [decision-program overview](claude/OVERVIEW.md) compares these routes with a direct test on the original minus Miller–Schupp puncture, where a genus-one surface for a specified signed double sum would distinguish the smooth type. Its [plan](../research-plan/claude/PLAN.md) gives the missing implication and the test that could change the decision for each route.
+
 ## Pole-form recognition and counterexample tests · 29 November 2026
 
 A1 gives the three-dimensional space on each marked conformal class. A2 recognizes an individual smooth homotopy sphere from a single coefficient whose form is nonzero on its entire puncture. The positive marked A and B controls at Gate 1 fix neither the required class on an arbitrary smooth type nor the proposed curvature-to-pole-form implication on all classes. [Profile A and the common direction bound](../notes/UNIFORM_POLE_BOUND_PROFILE_A_20261127.md) · [Gate decisions](../brainstorm/notes/GATE_DECISIONS_20261127.md)

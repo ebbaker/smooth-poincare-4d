@@ -2,24 +2,33 @@
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III, at his request, by Claude (Anthropic), model Claude Fable 5.2 (`claude-fable-5-2`), reasoning effort `max`, in a Cowork session. Setup baseline `9f16ccf`. Sole live owner of the task family `SP4-DEC`. [Overview](../../research-overview/claude/OVERVIEW.md) · [Plan](../../research-plan/claude/PLAN.md) · [Continuation note and prompts](../../continuation-notes/claude/CONTINUATION.md). The registers of [`SP4-M2`](../REGISTER.md), [`SP4-LCP`](../../../investigations-2/08_last_circle_proof/research-progress/REGISTER.md), [`SP4-NSV`](../../../investigations-2/08_last_circle_proof/01_named_spheres_and_variants/research-progress/REGISTER.md) and [`SP4-ESD`](../../../investigations-2/09_embedded_surface_disproof/research-progress/REGISTER.md) stay live for their own families and are not copied here. Only the designated lead of this family edits this file.
 
-## State at setup
+OpenAI Codex revised the planning entries for Edward B. Baker III on 29 November 2026 from the original plan at `03a96ea` and the manuscript integration at `973df24`. The exact serving configuration of the reviewing lead is unavailable.
 
-Not activated. No task has started, no helper has been issued a request, and no round has been executed. The statements S1 to S7 of the overview are proposals of the setup: S1, S2 and S3 are written arguments that no second reader has checked, S4 is a heuristic with one supporting computation, S5 and S6 are consequences and an assessment, and S7 rests on one reading of an import. Everything below that is not marked "inherited" is a proposed state, not a result.
+## State at the manuscript review
 
-## Contests
+**Awaiting activation.** No DEC round, packet, or adjudication has taken place. The [manuscript assessment](../../reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) identifies the proofs received from other families, their independent readings and their scope. Their evidence can support a decision on launch. A DEC task receives a completion entry only for work that its owner actually executes.
 
-| Contest | Proposal | Strongest challenge | First discriminating test | Possible outcomes | State |
-| --- | --- | --- | --- | --- | --- |
-| K0 · allocation | The frame can reach P4, so the proof track deserves the larger share | A bounded search or an obstruction decides more per unit of work; the proof track has no mechanism for P4 | The first returns of `E01`, `E04`, `E08` | Any allocation; revisited at every milestone | Standing; `B01` not started |
-| K1 · enclosing ball | S1: every enclosing sphere of positive action is an end sphere, so Proposition 5.1 of 08 is a reformulation and its Sections 6 to 8 are controls | The selection route of 08 does not pass through such a sphere; a gap in S1 restores the enclosing-ball route | `E01`, an independent replay with the homology-sphere variant | Replayed, then handoff to 08; or a located gap, then S1 corrected and K1 reopened | Seeded; `E01` ready |
-| K2 · disc death | S4 and a chamber current that is an embedded disc with a simple end: P3 and P4 | S5: the chain must break on a homology sphere with nontrivial fundamental group, and nothing in it sees the fundamental group; the end type is an obstruction | `E04` (orbit and index table), `E05` (death criterion), `E06` (negative control) | Index does or does not single out the simple end; S4 holds or fails; the two "positive" outcomes cannot both occur unless a third hypothesis fails on the homology sphere | Seeded; `E04`, `E05`, `E06` ready |
-| K3 · simple connectivity | Three seeds for P4: circles as handles; a degree-one broken pencil; monodromy of the degree-one family | Each seed restates a classical open problem and adds no move | The first seed computed on the negative control in `E06`, then `B04` | A mechanism with a test under rule 1 of the plan; or an impasse note and the proof track suspended | Seeded; waits for `E06` |
-| K4 · lines and shadow | Tame breaking in the control and a shadow filled uniquely by bordered curves | Closed lines chart only the standard part; the shadow inherits K2's fork; the set alone gives at best an embedding of the puncture in $\mathbb R^4$ | `E03` (invariant leaves), then `E07` (one family of lines) | A structure conjecture sent through rule 3; or the mechanism retired at the computed scope | Seeded; `E03` ready |
-| K5 · a slice disk | One of the three knots bounds a disk of bounded complexity: D1 to D3 | None is slice: the census, the two resolved instances, and Nakamura's lemma with an inequality for the refined invariant | `E08` (what was searched), `E10` (the inequality), then `E09` | A verified certificate; closure at budget; or a nonsliceness theorem | Seeded; `E08`, `E10` ready; `E09` reserved |
+In particular, positive action determines the pole-side exterior. Recognition still needs an enclosing sphere with a smooth ball inside. Two prescribed points off the zero circle belong to the support of a degree-one current. Two on a marked degree-one sphere force that sphere to split off. An ambient disk germ with matching area and normal framing identifies a neighborhood. The known circle-removing deformation uses the full model core, of form-volume at least \(8P^2\) for disk area \(P\). The ordinary-ball sliceness of $16n68278$, the native genus of the different knot $D_+(T_{2,3},2)\#D_+(T_{2,3},2)$, and the symmetric $n=2$ join to AK(3) remain open. The [09 handoff](../handoffs/FROM_ESD_REMOTE_STEM_AND_NATIVE_COMPRESSION_20261129.md) gives the current native exclusions.
+
+**Suggested first allocation.** B01 can send B05 to test which component carries a point outside the pencil on the original cap, and B07 to compare a different surface on the native puncture with the ordinary genus-two bound. These tests have independent inputs. The first lead can select a stronger alternative and record its predicted outcomes before dispatch.
+
+## Contests on activation
+
+These are choices for the first lead. Predictions for a new test are recorded before it runs.
+
+| Contest | Competing explanations or constructions | First decision |
+| --- | --- | --- |
+| K0 · allocation | A universal construction on the proof side and a single verifiable smooth witness on the disproof side have different missing implications. | `B01` compares the strongest ready tests now, and again when material evidence arrives. |
+| K1 · enclosing ball | The exterior theorem applies to a distant end sphere on every candidate. A ball obtained by another construction could instead have both a known interior and positive action. | `B02` accepts the imported scope and asks what controls the interior, all invariant measures and the prescribed end on one ball. A genuine gap in an imported step can reopen `E01`. |
+| K2 · controlled death | An embedded full core at fixed \(P\) would allow the known deformation. A new deformation might use less space. A suitable enclosing ball could recognize the sphere without controlling a death. | `B03` compares the hypotheses and endpoint of each. The volume bound is necessary for the indicated core. A large volume alone supplies no embedding. |
+| K3 · universal construction | A change of handle description or of the prepared form might use simple connectivity to produce one of the required objects. The same construction may apply on a homology sphere with nontrivial fundamental group. | `B04` identifies the first implication using simple connectivity, or specifies the later step that needs it. For a proposed negative control, compare each hypothesis and marking. |
+| K4 · incidence | A second mark outside the union of pencil spheres might constrain the degree-one component, or it might lie on a degree-zero component. | `B05` compares component allocations using the marked current and intersection data on the original capped input. A conclusion about this current must account for the possibility of different remainders as the marks vary. |
+| K5 · ordinary disk | A decorated movie may present a smooth disk for a specified signed knot. An obstruction may instead exclude that disk under the actual definite-filling hypotheses. | `B06` designs a finite search from the existing coverage. `B07` assesses a certificate or a scoped obstruction. `E10` needs an unapplied inequality or a precise unresolved hypothesis. |
+| K6 · native surface and recognition | A strict genus saving on the original reflected puncture would witness exoticity. An exact recognition of the same smooth type would force every native genus bound to respect its ordinary-ball counterpart. Either proposed argument may fail. | `B07` compares an actual embedded surface with a same-signed ordinary-ball lower bound and keeps both belt markings. `B08` follows a separate proposed recognition through 05. Either can proceed first. |
 
 ## Predictions recorded at setup
 
-These are the predictions of the setup author, written before any test. The lead adds both sides' predictions for each test before it is executed.
+The original setup, its readiness table and the predictions below are archived verbatim in `03a96ea`. These predictions predate the manuscript evidence and belong to their original inputs. When a later packet changes the inputs or the test, both sides must record fresh predictions.
 
 | Test | Prediction | What would count against the setup's own claims |
 | --- | --- | --- |
@@ -35,48 +44,35 @@ These are the predictions of the setup author, written before any test. The lead
 
 ## Tasks
 
-| Task | Current state | Evidence or exact dependency |
+| Task | Readiness after activation | Precise use or dependency |
 | --- | --- | --- |
-| `SP4-DEC-E01` | Ready, unactivated | Review of 08, Section 2; companion note, Sections 1 and 2 |
-| `SP4-DEC-E02` | Ready, unactivated | Ten sources with bibliography records, six fixed questions |
-| `SP4-DEC-E03` | Ready, unactivated | `check_01_models.py` of the review of 08; S3 |
-| `SP4-DEC-E04` | Ready, unactivated | Tube model of the 08 manuscript, Section 5 |
-| `SP4-DEC-E05` | Ready, unactivated | S4; uses `E02`, questions 4 and 5, when returned |
-| `SP4-DEC-E06` | Ready, unactivated | S3; uses the reduced equation of `E03` when returned |
-| `SP4-DEC-E07` | Dependent | After `E03` |
-| `SP4-DEC-E08` | Ready, unactivated | Dunfield–Gong, Section 5 and deposit; Kegel–Spreer, Section 6 |
-| `SP4-DEC-E09` | Reserved | After `B06` and the author's approval of the budget |
-| `SP4-DEC-E10` | Ready, unactivated | Four sources named in the plan |
-| `SP4-DEC-E11` | Ready, unactivated | Two public repositories; E17 audit; move conventions of 05 |
-| `SP4-DEC-B01` | Standing, not started | First after `E01`, `E04`, `E08` |
-| `SP4-DEC-B02` | Dependent | After `E01` |
-| `SP4-DEC-B03` | Dependent | After `E04` and `E05`; uses `E06` |
-| `SP4-DEC-B04` | Dependent | After `E06`; uses `E02`, `E03` |
-| `SP4-DEC-B05` | Dependent | After `E07` |
-| `SP4-DEC-B06` | Dependent | After `E08`; the author's budget |
-| `SP4-DEC-B07` | Dependent | After `E09` or `E10` |
-| `SP4-DEC-B08` | Dependent | After `E11` |
-| `SP4-DEC-B09` | Reserved | A milestone that needs it, and the author's decision on a Lean edition |
+| `SP4-DEC-E01` | Residual only, under `B02` | Reconstruct a specifically disputed exterior, collar, or homology-sphere implication if the existing receipts leave it open. |
+| `SP4-DEC-E02` | Residual only | Check one missing source hypothesis for a selected test, such as the passage from a tube to an admissible asymptotic problem. The sign of the canonical class on the meridian and the two-point incidence argument have manuscript receipts. |
+| `SP4-DEC-E03` | Residual only | Use a specified equivariant model question beyond the free-locus equation and signed local leaf germs already derived. Track any move from invariant leaves to an actual chamber current. |
+| `SP4-DEC-E04` | Conditional | Freeze the actual end, adapted structure, asymptotic operator, perturbation or limiting procedure, trivializations and relevant curve class before computing an index or claiming exclusion of an end. |
+| `SP4-DEC-E05` | Conditional on a proposal from `B03` | Test a quantitative, relatively matched full-core embedding or a specified new deformation on its actual support. Record which inputs persist through the deformation. |
+| `SP4-DEC-E06` | Conditional on `B04` identifying comparable hypotheses | Test the chosen implication on the spun homology sphere with a specified form, preparation and markings. Record any failure of eligibility, including restrictions caused by symmetry. |
+| `SP4-DEC-E07` | Optional after `B05` | Study one fixed family only if `B05` identifies a remaining prediction it can distinguish. State the observed components, limits of numerical resolution and link to the original input. |
+| `SP4-DEC-E08` | Residual only for `B06` | Supply missing coverage for a particular signed knot, diagram or decorated movie. Use 09's accounts of the published searches, including the searches of derived friends. |
+| `SP4-DEC-E09` | Reserved | Requires the finite `B06` design and the author's approval of its budget. Report a verifiable candidate, exhaustion of the specified decorated space, or the exact partial coverage at interruption or resource limit. |
+| `SP4-DEC-E10` | Residual only | On the specified signed row, check a proposed definite-filling bound or identify its first missing hypothesis. Record the scope and the companion's actual invariant value. |
+| `SP4-DEC-E11` | Residual only, with 05 | Test one exact native join, move-model comparison, or outstanding capped count whose outcome would affect `B08`. State endpoints and the transport, if any, of original markings. |
+| `SP4-DEC-B01` | Standing, immediate | Allocate work from inherited evidence. Select discriminating tests and update the allocation when new evidence changes a choice. |
+| `SP4-DEC-B02` | Immediate receipt | Incorporate the exterior theorem at its proved scope. Name the first open ball-construction or action estimate, or identify an exact gap for `E01`. |
+| `SP4-DEC-B03` | Immediate | Compare the fixed-area full core, a new relative deformation, and recognition by a positive enclosing ball. Specify which conclusion each would give on the original puncture. |
+| `SP4-DEC-B04` | Immediate | Develop a candidate universal step with explicit hypotheses, output and test of transfer to every homotopy sphere. The spun control is optional when its hypotheses can be matched. |
+| `SP4-DEC-B05` | Immediate | Use the two-point theorem on the original marked cap to distinguish possible allocations of a mark between components. Determine what further comparison would force topology or a suitable boundary. |
+| `SP4-DEC-B06` | Immediate design | Select a signed candidate and an unexplored finite space from 09. Specify decorations, permitted moves, verifier, budget and meaningful reporting of incomplete coverage. Submit the search budget before `E09`. |
+| `SP4-DEC-B07` | Immediate for D4, otherwise as evidence arrives | Assess a direct native genus witness independently of the named join. Verify embedding, markings and strict signed comparison. Assess separately any signed ordinary disk or obstruction returned from K5. |
+| `SP4-DEC-B08` | Residual comparison with 05 | Assess an exact new named-sphere comparison using its actual endpoints and markings. The capped exclusions and a path to C6 have their recorded scopes. |
+| `SP4-DEC-B09` | Reserved | A separately authorized Lean edition for eligible finite claims. A complete mathematical implication can be assessed before this decision. |
 
 ## Round record
 
-No round has been executed. Each executed round is entered here in this form and is never removed.
+No round has been executed. For each future round record the dated identifier, unchanged and changed assumptions, exact input versions and markings, first missing implication, rival predictions before testing, evidence links, surviving scope, decision and next test. Name the hypotheses on which transfer depends and any input shared by the independent reader. For a scoped retirement record what evidence could reopen it. A failed control can justify retirement of a mechanism that predicted the opposite on that very control.
 
-> **Identifier and date.** Contest. **Claim and inputs**, with file versions. **Predictions** of both sides, written before the result. **Evidence**, by link. **Surviving scope.** **Decision:** retain, revise, replace or retire. **Next task.** **Reopening condition.** Whether the round bears on an input not known to be standard, or is a control.
+## Disposition and outstanding decisions
 
-## Routes retired or suspended
+No DEC route has been retired or suspended and no DEC milestone is claimed. For each first-round allocation, consult the [plan](../../research-plan/claude/PLAN.md) and the branch owners' current evidence. Both proof and disproof remain open. The lead may replace either side of a failed contest and introduce new approaches to either endpoint throughout the activated investigation.
 
-None by this register. The reviews of 29 November recommend closing the auxiliary-annulus line of 08 and bounding the hand search of 09. Those are recommendations to other registers. Here they become decisions only through `B02` and `B06`, and inside 08 and 09 only by handoff or by the author's activation of this lead for those branches.
-
-## Milestones
-
-None reached. The list is in the overview.
-
-## Questions for the author
-
-1. Which lead runs this family, and is it activated alone or together with 08, 08/01 and 09?
-2. What compute budget may `B06` assume for the bounded disk search?
-3. May the lead apply the closing rules of the plan inside 08 and 09, or only recommend them by handoff?
-4. Is a Lean edition to be opened for the finite claims (`B09`)?
-
-A session continues past these questions with everything that does not depend on the answers.
+The activation prompt determines which registers the lead owns. The author's disk-search budget governs execution of `E09`. The author's formalization decision governs `B09`. All independent in-scope work can proceed under the selected activation.

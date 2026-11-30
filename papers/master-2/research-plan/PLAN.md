@@ -2,6 +2,8 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. The [overview](../research-overview/OVERVIEW.md) states the frame, the conventions and the gates. The [register](../research-progress/REGISTER.md) alone owns live status. This first-horizon table records the setup routing. The [27 November handoff](../continuation-notes/RESUME_20261127.md) incorporates the activated master work. The scientific tasks belong to the seven investigation families of the [second series](../../investigations-2/README.md); this plan holds only the reading of the manuscript, its integration, the gates and the request to the formal side.
 
+The separate [decision plan](claude/PLAN.md) uses the current gate evidence to compare universal constructions and signed counterexamples. It has its own [progress register](../research-progress/claude/REGISTER.md) and authority to pursue alternative approaches upon activation.
+
 ## Gate 3 reassessment · 29 November 2026
 
 **M2-B09.** Work from the [05 native search and quotient return](../../investigations-2/05_certificates/research-progress/handoffs/TO_MASTER2_NATIVE_PEAKS_20261129.md). A new join must leave the specified reduced searches and avoid every designated held-word obstruction. A candidate route keeps its signed words, elementary moves, changes of basis and based peak. A new surgery and transport of the original belts, puncture and pole each require the corresponding marked data.
