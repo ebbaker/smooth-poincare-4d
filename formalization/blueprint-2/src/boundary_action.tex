@@ -9,6 +9,8 @@ $m=\min_{\mu}\int g\,d\mu$ over all flow-invariant probabilities.
 
 \begin{proposition}[Least action on the fixed boundary]
 \label{m2:boundary-minimum}
+\lean{SmoothPoincare.MasterTwo.leastBoundaryAction_eq_timeLimit_eq_gaugeSup, SmoothPoincare.MasterTwo.boundaryAction_spatialMinima, SmoothPoincare.MasterTwo.leastBoundaryAction_pos_iff, SmoothPoincare.MasterTwo.BoundaryAction.gauge_segment_and_mean, SmoothPoincare.MasterTwo.leastBoundaryAction_clockTransport}
+\leanok
 The minimum is attained and
 \[
  m=\lim_{T\to\infty}\min_{x\in H}A_T(x)/T
@@ -20,11 +22,21 @@ unchanged. For a new clock $bv$, $b>0$, the corresponding probability
 is $b\mu/\int b\,d\mu$ and its mean is the old mean divided by $\int b\,d\mu$.
 \end{proposition}
 \begin{proof}
-Normalized volume is invariant. A weak limit of minimizing long-segment
-occupation measures is invariant under every fixed time translation.
-This gives the first equality. The weighted time integral
+\leanok
+Translating a length-$T$ occupation measure by any real $s$ changes its
+integral against a continuous test $u$ by at most
+$2|s|\|u\|_\infty/T$. Thus any weak limit along long segments is
+invariant under every time. Compactness gives a minimizing law.
+Integrating the segment average against this law bounds its spatial
+minimum from above. A sequence of smaller minima bounded away from
+the least mean would yield an invariant limit below it.
+The weighted time integral
 $f_T=T^{-1}\int_0^T(T-t)g\circ\Phi_t\,dt$ satisfies
-$g+Qf_T=A_T/T$. Invariance annihilates $Qf$.
+$g+Qf_T=A_T/T$. The exact-gauge endpoint difference has zero invariant
+mean, giving the opposite bound for every smooth gauge.
+For $bv$, the new elapsed time is $\int_0^t b(\Phi_r x)\,dr$.
+Substitution on these same orbits gives the normalized density
+and reciprocal weighting gives its inverse.
 \end{proof}
 
 \begin{proposition}[Two lower bounds on whole-boundary action]

@@ -1,5 +1,7 @@
 # Formal edition history
 
+**30 November 2026 · Least boundary action proved.** M2F-06-E01 proves the attained invariant minimum, the limit over real physical times, the smooth primitive supremum and transport under every smooth positive clock. The period-one Hopf tests and the public axiom audit passed. [Proof and verification](06_boundary_action_and_deformation/research-progress/handoffs/RETURN_M2F_06_E01_20261130.md) · [Two-edition continuation](continuation-notes/WHOLE_FORMALIZATION_AFTER_BOUNDARY_ACTION_20261130.md)
+
 **30 November 2026 · Boundary action in physical time.** Formal 06 completed B01. The pinned Lean build checks compactness of the all-time invariant laws and the exact-gauge endpoint formula. The first E statement ties a common positive time to the same flow's smooth weighted primitive. [B01 decision](06_boundary_action_and_deformation/brainstorm/notes/B01_PHYSICAL_BOUNDARY_20261130.md) · [E01 request and test cases](06_boundary_action_and_deformation/research-progress/handoffs/REQUEST_M2F_06_E01_20261130.md)
 
 **30 November 2026 · Current manuscript intake at 801ea19.** Opened formal 06 for boundary action and deformation. Updated the relative filling, complete-shell and marked stabilization targets with their existing owners. The primal chart theorem remains the latest checked pole-space milestone. [Statement map](research-overview/OVERVIEW.md#current-formal-coverage) · [Continuation](continuation-notes/CURRENT_MANUSCRIPT_INTAKE_20261130.md)

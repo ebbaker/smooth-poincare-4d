@@ -1,0 +1,122 @@
+import SmoothPoincare
+
+/-! # Public types and axioms of M2F-06-E01
+
+Replay from the pinned package for Edward B. Baker III, 30 November 2026.
+The statements below use the package's public import. The proof return records the results.
+-/
+
+#check SmoothPoincare.MasterTwo.BoundaryAction.invariantProbabilities
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.invariantProbabilities
+#check SmoothPoincare.MasterTwo.BoundaryAction.isClosed_invariantProbabilities
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.isClosed_invariantProbabilities
+#check SmoothPoincare.MasterTwo.BoundaryAction.isCompact_invariantProbabilities
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.isCompact_invariantProbabilities
+#check SmoothPoincare.MasterTwo.BoundaryAction.occupation
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.occupation
+#check SmoothPoincare.MasterTwo.BoundaryAction.segmentAction
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.segmentAction
+#check SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_const
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_const
+#check SmoothPoincare.MasterTwo.BoundaryAction.weightedGauge
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.weightedGauge
+#check SmoothPoincare.MasterTwo.BoundaryAction.PhysicalBoundary
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.PhysicalBoundary
+#check SmoothPoincare.MasterTwo.BoundaryAction.observable
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.observable
+#check SmoothPoincare.MasterTwo.BoundaryAction.generator
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.generator
+#check SmoothPoincare.MasterTwo.BoundaryAction.hasDerivAt_orbit
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.hasDerivAt_orbit
+#check SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_generator
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_generator
+#check SmoothPoincare.MasterTwo.BoundaryAction.CommonTimeAndGauge
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.CommonTimeAndGauge
+#check SmoothPoincare.MasterTwo.BoundaryAction.leastAction
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.leastAction
+#check SmoothPoincare.MasterTwo.BoundaryAction.VariationalFormula
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.VariationalFormula
+#check SmoothPoincare.MasterTwo.BoundaryAction.elapsed
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.elapsed
+#check SmoothPoincare.MasterTwo.BoundaryAction.ClocksMatch
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.ClocksMatch
+#check SmoothPoincare.MasterTwo.BoundaryAction.reweight
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.reweight
+#check SmoothPoincare.MasterTwo.BoundaryAction.reweight_density
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.reweight_density
+#check SmoothPoincare.MasterTwo.BoundaryAction.integral_reweight
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.integral_reweight
+#check SmoothPoincare.MasterTwo.BoundaryAction.reweight_inverse
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.reweight_inverse
+#check SmoothPoincare.MasterTwo.BoundaryAction.clock_mean
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.clock_mean
+#check SmoothPoincare.MasterTwo.BoundaryAction.reweight_mem_invariantProbabilities
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.reweight_mem_invariantProbabilities
+#check SmoothPoincare.MasterTwo.BoundaryAction.ClocksMatch.reverse
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.ClocksMatch.reverse
+#check SmoothPoincare.MasterTwo.BoundaryAction.invariantClockEquiv
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.invariantClockEquiv
+#check SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_rescale
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_rescale
+#check SmoothPoincare.MasterTwo.BoundaryAction.rescaledBoundary
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.rescaledBoundary
+#check SmoothPoincare.MasterTwo.BoundaryAction.rescaledBoundary_data
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.rescaledBoundary_data
+#check SmoothPoincare.MasterTwo.BoundaryAction.field_eq_smul_of_volume
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.field_eq_smul_of_volume
+#check SmoothPoincare.MasterTwo.BoundaryAction.clocksMatch_of_fields
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.clocksMatch_of_fields
+#check SmoothPoincare.MasterTwo.BoundaryAction.clocksMatch_of_volume
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.clocksMatch_of_volume
+#check SmoothPoincare.MasterTwo.BoundaryAction.observable_rescale
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.observable_rescale
+#check SmoothPoincare.MasterTwo.BoundaryAction.integral_clockEquiv
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.integral_clockEquiv
+#check SmoothPoincare.MasterTwo.BoundaryAction.leastAction_rescale
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.leastAction_rescale
+#check SmoothPoincare.MasterTwo.BoundaryAction.allInvariantMeans_pos_rescale_iff
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.allInvariantMeans_pos_rescale_iff
+#check SmoothPoincare.MasterTwo.BoundaryAction.occupation_integral
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.occupation_integral
+#check SmoothPoincare.MasterTwo.BoundaryAction.occupation_translate_bound
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.occupation_translate_bound
+#check SmoothPoincare.MasterTwo.BoundaryAction.occupation_limit_invariant
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.occupation_limit_invariant
+#check SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_continuous
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.segmentAction_continuous
+#check SmoothPoincare.MasterTwo.BoundaryAction.integral_invariant_slice
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.integral_invariant_slice
+#check SmoothPoincare.MasterTwo.BoundaryAction.invariant_segment_integral
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.invariant_segment_integral
+#check SmoothPoincare.MasterTwo.BoundaryAction.exists_spatial_minimum
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.exists_spatial_minimum
+#check SmoothPoincare.MasterTwo.BoundaryAction.spatial_inf_le
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.spatial_inf_le
+#check SmoothPoincare.MasterTwo.BoundaryAction.spatial_inf_le_integral
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.spatial_inf_le_integral
+#check SmoothPoincare.MasterTwo.BoundaryAction.time_average_le_mean
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.time_average_le_mean
+#check SmoothPoincare.MasterTwo.BoundaryAction.exists_invariant_occupation_subseq
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.exists_invariant_occupation_subseq
+#check SmoothPoincare.MasterTwo.BoundaryAction.timeMinimum
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.timeMinimum
+#check SmoothPoincare.MasterTwo.BoundaryAction.observable_contMDiff
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.observable_contMDiff
+#check SmoothPoincare.MasterTwo.BoundaryAction.generator_continuous
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.generator_continuous
+#check SmoothPoincare.MasterTwo.BoundaryAction.weightedGauge_spec
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.weightedGauge_spec
+#check SmoothPoincare.MasterTwo.BoundaryAction.integral_generator_zero
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.integral_generator_zero
+#check SmoothPoincare.MasterTwo.BoundaryAction.gauge_segment_and_mean
+#print axioms SmoothPoincare.MasterTwo.BoundaryAction.gauge_segment_and_mean
+#check SmoothPoincare.MasterTwo.boundaryAction_commonTimeAndGauge
+#print axioms SmoothPoincare.MasterTwo.boundaryAction_commonTimeAndGauge
+#check SmoothPoincare.MasterTwo.leastBoundaryAction_eq_timeLimit_eq_gaugeSup
+#print axioms SmoothPoincare.MasterTwo.leastBoundaryAction_eq_timeLimit_eq_gaugeSup
+#check SmoothPoincare.MasterTwo.boundaryAction_spatialMinima
+#print axioms SmoothPoincare.MasterTwo.boundaryAction_spatialMinima
+#check SmoothPoincare.MasterTwo.leastBoundaryAction_pos_iff
+#print axioms SmoothPoincare.MasterTwo.leastBoundaryAction_pos_iff
+#check SmoothPoincare.MasterTwo.leastBoundaryAction_clockTransport
+#print axioms SmoothPoincare.MasterTwo.leastBoundaryAction_clockTransport

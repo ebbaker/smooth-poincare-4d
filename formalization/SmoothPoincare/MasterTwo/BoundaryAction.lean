@@ -1,131 +1,184 @@
-import DifferentialGeometry.Analysis.ODE.Flow.IntegralCurveTransport
-import DifferentialGeometry.Tensor.Exterior.Basic
-import Mathlib.Dynamics.Flow
-import Mathlib.Geometry.Manifold.ContMDiffMap
-import Mathlib.Geometry.Manifold.Instances.Real
-import Mathlib.LinearAlgebra.Orientation
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-import Mathlib.MeasureTheory.Measure.Prokhorov
+import SmoothPoincare.MasterTwo.BoundaryAction.Clock
+import SmoothPoincare.MasterTwo.BoundaryAction.SmoothGauge
 
-/-! # Physical time on one enclosing boundary
+/-! # Least action on one outward boundary
 
-M2F-06-B01, prepared for Edward B. Baker III on 30 November 2026 with OpenAI Codex
-assistance. The geometric supplier restricts the ambient primitive and supplies the
-orientation of the actual compact inside. The variational formula below is the
-proposition to be proved in E01.
+M2F-06-E01 for Edward B. Baker III, 30 November 2026, with OpenAI Codex assistance.
+The complete flow is fixed by the outward volume and the restricted ambient form.
 -/
 
 noncomputable section
 
-open DifferentialGeometry Filter MeasureTheory Set
-open scoped ContDiff Manifold Topology
+open Filter MeasureTheory Set
+open scoped Topology Manifold ContDiff
 
 namespace SmoothPoincare.MasterTwo.BoundaryAction
 
-variable {H : Type*} [TopologicalSpace H]
+variable {H : Type*} [MetricSpace H] [CompactSpace H] [Nonempty H]
+  [MeasurableSpace H] [BorelSpace H]
+  [ChartedSpace (EuclideanSpace ℝ (Fin 3)) H] [IsManifold (𝓡 3) ∞ H]
 
-/-- The fixed-point conditions for pushforward in every real time slice. -/
-def invariantProbabilities [MeasurableSpace H] (φ : Flow ℝ H) : Set (ProbabilityMeasure H) :=
-  {μ | ∀ s : ℝ, μ.map (φ s) = μ}
+omit [Nonempty H] in
+/-- All-time invariance annihilates the derivative of a smooth primitive correction. -/
+theorem integral_generator_zero (D : PhysicalBoundary H) (f : C^∞⟮𝓡 3, H; ℝ⟯)
+    (μ : invariantProbabilities D.flow) :
+    (∫ x, generator D f x ∂(μ.val : Measure H)) = 0 := by
+  let u : C(H, ℝ) := ⟨generator D f, generator_continuous D f⟩
+  let h : C(H, ℝ) := ⟨f, f.contMDiff.continuous⟩
+  have hx : ∀ x, segmentAction D.flow u 1 x = h (D.flow 1 x) - h x :=
+    segmentAction_generator D f 1
+  have ha := invariant_segment_integral D.flow μ u 1
+  simp only [hx, one_mul] at ha
+  have hi {w : H → ℝ} (hw : Continuous w) : Integrable w (μ.val : Measure H) :=
+    hw.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  have hi1 : Integrable (fun x => h (D.flow 1 x)) (μ.val : Measure H) :=
+    hi (h.continuous.comp (D.flow.continuous_toFun 1))
+  rw [integral_sub hi1 (hi h.continuous),
+    integral_invariant_slice, sub_self] at ha
+  exact ha.symm
 
-theorem isClosed_invariantProbabilities [MeasurableSpace H] [BorelSpace H]
-    [T2Space (ProbabilityMeasure H)] (φ : Flow ℝ H) :
-    IsClosed (invariantProbabilities φ) := by
-  change IsClosed {μ : ProbabilityMeasure H | ∀ s : ℝ, μ.map (φ s) = μ}
-  rw [Set.ofPred_forall]
-  exact isClosed_iInter fun s =>
-    isClosed_eq (ProbabilityMeasure.continuous_map (φ.continuous_toFun s)) continuous_id
+omit [Nonempty H] in
+/-- Adding an exact primitive changes the raw segment by its two endpoints. -/
+theorem gauge_segment_and_mean (D : PhysicalBoundary H) (f : C^∞⟮𝓡 3, H; ℝ⟯)
+    (μ : invariantProbabilities D.flow) :
+    (∀ T x, segmentAction D.flow (fun y => observable D y + generator D f y) T x =
+        segmentAction D.flow (observable D) T x + (f (D.flow T x) - f x)) ∧
+    (∫ x, observable D x + generator D f x ∂(μ.val : Measure H)) =
+      ∫ x, observable D x ∂(μ.val : Measure H) := by
+  have hg := (observable_contMDiff D).continuous
+  have hf := generator_continuous D f
+  constructor
+  · intro T x
+    have ho : Continuous (fun t => D.flow t x) := D.flow.continuous continuous_id continuous_const
+    rw [← segmentAction_generator D f]
+    exact intervalIntegral.integral_add ((hg.comp ho).intervalIntegrable ..)
+      ((hf.comp ho).intervalIntegrable ..)
+  · rw [integral_add (hg.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))
+      (hf.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)),
+      integral_generator_zero D f μ, add_zero]
 
-theorem isCompact_invariantProbabilities [CompactSpace H] [T2Space H]
-    [MeasurableSpace H] [BorelSpace H] [T2Space (ProbabilityMeasure H)] (φ : Flow ℝ H) :
-    IsCompact (invariantProbabilities φ) :=
-  (isClosed_invariantProbabilities φ).isCompact
+private theorem commonTime_of_timeMinimum (D : PhysicalBoundary H) (hg : Continuous (observable D))
+    (hmin : ∃ μ : invariantProbabilities D.flow,
+      (∫ x, observable D x ∂(μ.val : Measure H)) = leastAction D)
+    (htime : Tendsto (fun T : ℝ => ⨅ x : H, segmentAction D.flow (observable D) T x / T)
+      atTop (𝓝 (leastAction D))) :
+    (∀ μ : invariantProbabilities D.flow, 0 < ∫ x, observable D x ∂(μ.val : Measure H)) ↔
+      ∃ T : ℝ, 0 < T ∧ ∀ x, 0 < segmentAction D.flow (observable D) T x := by
+  let g : C(H, ℝ) := ⟨_, hg⟩
+  constructor
+  · intro hpos
+    obtain ⟨μ, hμ⟩ := hmin
+    have hm : 0 < leastAction D := hμ ▸ hpos μ
+    obtain ⟨T, hT, hgood⟩ := ((eventually_gt_atTop (0 : ℝ)).and
+      ((tendsto_order.mp htime).1 _ hm)).exists
+    refine ⟨T, hT, fun x => ?_⟩
+    have hx := spatial_inf_le ((segmentAction_continuous D.flow g T).div_const T) x
+    exact (div_pos_iff_of_pos_right hT).mp (lt_of_lt_of_le hgood hx)
+  · rintro ⟨T, hT, hpos⟩ μ
+    obtain ⟨x, hx⟩ := exists_spatial_minimum ((segmentAction_continuous D.flow g T).div_const T)
+    exact lt_of_lt_of_le (div_pos (hpos x) hT) (hx.le.trans (time_average_le_mean D.flow g T hT μ))
 
-/-- Uniform elapsed time on (0,T], pushed along the orbit through x. -/
-def occupation [MeasurableSpace H] (φ : Flow ℝ H) (T : {r : ℝ // 0 < r}) (x : H) :
-    ProbabilityMeasure H :=
-  let time : FiniteMeasure ℝ := ⟨volume.restrict (Ioc 0 T.val), inferInstance⟩
-  time.normalize.map (fun t => φ t x)
-
-/-- Signed integral from x to φ T x. Division by T is done only for the mean. -/
-def segmentAction (φ : Flow ℝ H) (g : H → ℝ) (T : ℝ) (x : H) : ℝ :=
-  ∫ t in 0..T, g (φ t x)
-
-theorem segmentAction_const (φ : Flow ℝ H) (c T : ℝ) (x : H) :
-    segmentAction φ (fun _ => c) T x = T * c := by
-  simp [segmentAction]
-
-/-- The time weight vanishes at the terminal endpoint. -/
-def weightedGauge (φ : Flow ℝ H) (g : H → ℝ) (T : ℝ) (x : H) : ℝ :=
-  (∫ t in 0..T, (T - t) * g (φ t x)) / T
-
-variable (H) [ChartedSpace (EuclideanSpace ℝ (Fin 3)) H] [IsManifold (𝓡 3) ∞ H]
-
-/-- Boundary data after pullback to the given H. At application, `outward` is the
-boundary orientation, `primitive` is the pullback of the ambient primitive, and the
-exterior derivative is the pullback of the original two-form. -/
-structure PhysicalBoundary where
-  outward : (x : H) → Orientation ℝ (TangentSpace (𝓡 3) x) (Fin 3)
-  vol : DifferentialForm (𝓡 3) H 3
-  vol_pos : ∀ x (e : Module.Basis (Fin 3) ℝ (TangentSpace (𝓡 3) x)),
-    e.orientation = outward x → 0 < vol x e
-  primitive : DifferentialForm (𝓡 3) H 1
-  field : ContMDiffSection (𝓡 3) (EuclideanSpace ℝ (Fin 3)) ∞ (TangentSpace (𝓡 3) : H → Type _)
-  field_ne_zero : ∀ x, field x ≠ 0
-  clock : ∀ x (u w : TangentSpace (𝓡 3) x),
-    vol x ![field x, u, w] = DifferentialForm.exteriorDerivative primitive x ![u, w]
-  flow : Flow ℝ H
-  smooth_flow : ContMDiff (𝓘(ℝ, ℝ).prod (𝓡 3)) (𝓡 3) ∞ (fun p : ℝ × H => flow p.1 p.2)
-  orbit : ∀ x : H, IsMIntegralCurve (I := 𝓡 3) (fun t => flow t x) field
-
-variable {H} (D : PhysicalBoundary H)
-
-/-- Evaluation of the specified primitive in physical time. -/
-def observable (x : H) : ℝ := D.primitive x (fun _ => D.field x)
-
-/-- The derivative of a smooth scalar along the same field that generates the flow. -/
-def generator (f : H → ℝ) (x : H) : ℝ :=
-  mfderiv (𝓡 3) 𝓘(ℝ, ℝ) f x (D.field x)
-
-/-- This chain rule identifies the clock used by the gauge and by the orbit integral. -/
-theorem hasDerivAt_orbit (f : C^∞⟮𝓡 3, H; ℝ⟯) (x : H) (t : ℝ) :
-    HasDerivAt (fun r => f (D.flow r x)) (generator D f (D.flow t x)) t :=
-  Analysis.ODE.hasDerivAt_df_comp_integralCurve f f.contMDiff D.field (D.orbit x) t
-
-/-- Exact-gauge contribution to an open segment, in its original time orientation. -/
-theorem segmentAction_generator (f : C^∞⟮𝓡 3, H; ℝ⟯) (T : ℝ) (x : H) :
-    segmentAction D.flow (generator D f) T x = f (D.flow T x) - f x := by
-  have hs : ContDiff ℝ ∞ (fun t : ℝ => f (D.flow t x)) :=
-    (f.contMDiff.comp (D.smooth_flow.comp
-      (contMDiff_id.prodMk (contMDiff_const (c := x))))).contDiff
-  have hc : Continuous (fun t => generator D f (D.flow t x)) := by
-    have heq : deriv (fun t => f (D.flow t x)) = (fun t => generator D f (D.flow t x)) :=
-      funext fun t => (hasDerivAt_orbit D f x t).deriv
-    rw [← heq]
-    exact hs.continuous_deriv (by simp)
-  simpa [segmentAction] using intervalIntegral.integral_eq_sub_of_hasDerivAt
-    (fun t _ => hasDerivAt_orbit D f x t) (hc.intervalIntegrable 0 T)
-
-variable [MeasurableSpace H]
-
-/-- First E01 statement. Both conjuncts use the flow of the supplied outward clock. -/
-def CommonTimeAndGauge : Prop :=
-  ((∀ μ : invariantProbabilities D.flow, 0 < ∫ x, observable D x ∂(μ.val : Measure H)) ↔
-    ∃ T : ℝ, 0 < T ∧ ∀ x, 0 < segmentAction D.flow (observable D) T x) ∧
-  (∀ T : ℝ, 0 < T →
-    let f := weightedGauge D.flow (observable D) T
-    ContMDiff (𝓡 3) 𝓘(ℝ, ℝ) ∞ f ∧
-      ∀ x, observable D x + generator D f x = segmentAction D.flow (observable D) T x / T)
-
-/-- The infimum used by E01. Attainment is part of its target. -/
-def leastAction : ℝ :=
-  ⨅ μ : invariantProbabilities D.flow, ∫ x, observable D x ∂(μ.val : Measure H)
-
-/-- Target of E01 on a nonempty compact metrizable Borel boundary. -/
-def VariationalFormula : Prop :=
-  (∃ μ : invariantProbabilities D.flow, (∫ x, observable D x ∂(μ.val : Measure H)) = leastAction D) ∧
-  Tendsto (fun T : ℝ => ⨅ x : H, segmentAction D.flow (observable D) T x / T)
-    atTop (𝓝 (leastAction D)) ∧
-  (⨆ f : C^∞⟮𝓡 3, H; ℝ⟯, ⨅ x : H, observable D x + generator D f x) = leastAction D
+omit [Nonempty H] in
+private theorem gaugeSup_of_timeMinimum (D : PhysicalBoundary H) (hg : Continuous (observable D))
+    (hgen : ∀ f : C^∞⟮𝓡 3, H; ℝ⟯, Continuous (generator D f))
+    (hw : ∀ T : ℝ, 0 < T →
+      let f := weightedGauge D.flow (observable D) T
+      ContMDiff (𝓡 3) 𝓘(ℝ, ℝ) ∞ f ∧
+        ∀ x, observable D x + generator D f x = segmentAction D.flow (observable D) T x / T)
+    (hmin : ∃ μ : invariantProbabilities D.flow,
+      (∫ x, observable D x ∂(μ.val : Measure H)) = leastAction D)
+    (htime : Tendsto (fun T : ℝ => ⨅ x : H, segmentAction D.flow (observable D) T x / T)
+      atTop (𝓝 (leastAction D))) :
+    (⨆ f : C^∞⟮𝓡 3, H; ℝ⟯, ⨅ x : H, observable D x + generator D f x) = leastAction D := by
+  obtain ⟨μ, hμ⟩ := hmin
+  apply ciSup_eq_of_forall_le_of_forall_lt_exists_gt
+  · intro f
+    calc (⨅ x, observable D x + generator D f x)
+          ≤ ∫ x, observable D x + generator D f x ∂(μ.val : Measure H) :=
+            spatial_inf_le_integral (hg.add (hgen f)) μ.val
+      _ = _ := (gauge_segment_and_mean D f μ).2.trans hμ
+  · intro lower hlower
+    obtain ⟨T, hT, hgood⟩ := ((eventually_gt_atTop (0 : ℝ)).and
+      ((tendsto_order.mp htime).1 _ hlower)).exists
+    obtain ⟨hsmooth, heval⟩ := hw T hT
+    refine ⟨⟨_, hsmooth⟩, ?_⟩
+    change lower < ⨅ x, observable D x + generator D (weightedGauge D.flow (observable D) T) x
+    simpa only [heval] using hgood
 
 end SmoothPoincare.MasterTwo.BoundaryAction
+
+namespace SmoothPoincare.MasterTwo
+
+open BoundaryAction
+
+variable {H : Type*} [MetricSpace H] [CompactSpace H] [Nonempty H]
+  [MeasurableSpace H] [BorelSpace H]
+  [ChartedSpace (EuclideanSpace ℝ (Fin 3)) H] [IsManifold (𝓡 3) ∞ H]
+
+/-- Positivity of all invariant means is detected at one time common to the entire boundary. -/
+theorem boundaryAction_commonTimeAndGauge (D : PhysicalBoundary H) : CommonTimeAndGauge D := by
+  have hg := (observable_contMDiff D).continuous
+  obtain ⟨hmin, htime⟩ := timeMinimum D hg
+  exact ⟨commonTime_of_timeMinimum D hg hmin htime, weightedGauge_spec D⟩
+
+/-- The least physical action is attained, is the real-time limit of spatial minima,
+and equals the supremum of pointwise minima over all smooth primitive corrections. -/
+theorem leastBoundaryAction_eq_timeLimit_eq_gaugeSup (D : PhysicalBoundary H) : VariationalFormula D := by
+  have hg := (observable_contMDiff D).continuous
+  obtain ⟨hmin, htime⟩ := timeMinimum D hg
+  exact ⟨hmin, htime, gaugeSup_of_timeMinimum D hg (generator_continuous D)
+    (weightedGauge_spec D) hmin htime⟩
+
+omit [MeasurableSpace H] [BorelSpace H] in
+/-- The two pointwise infima in the formula are actual spatial minima. -/
+theorem boundaryAction_spatialMinima (D : PhysicalBoundary H) (T : {t : ℝ // 0 < t})
+    (f : C^∞⟮𝓡 3, H; ℝ⟯) :
+    (∃ x, segmentAction D.flow (observable D) T.val x / T.val =
+      ⨅ y, segmentAction D.flow (observable D) T.val y / T.val) ∧
+    (∃ x, observable D x + generator D f x = ⨅ y, observable D y + generator D f y) := by
+  have hg := (observable_contMDiff D).continuous
+  exact ⟨exists_spatial_minimum ((segmentAction_continuous D.flow ⟨_, hg⟩ T.val).div_const T.val),
+    exists_spatial_minimum (hg.add (generator_continuous D f))⟩
+
+/-- The least action is positive precisely when all starting points pass the same time test. -/
+theorem leastBoundaryAction_pos_iff (D : PhysicalBoundary H) :
+    0 < leastAction D ↔ ∃ T : ℝ, 0 < T ∧ ∀ x, 0 < segmentAction D.flow (observable D) T x := by
+  rw [← (boundaryAction_commonTimeAndGauge D).1]
+  have hg := (observable_contMDiff D).continuous
+  constructor
+  · intro h μ
+    apply h.trans_le
+    exact ciInf_le ⟨_, Set.forall_mem_range.mpr (fun ν => spatial_inf_le_integral hg ν.val)⟩ μ
+  · intro h
+    obtain ⟨μ, hμ⟩ := (leastBoundaryAction_eq_timeLimit_eq_gaugeSup D).1
+    exact hμ ▸ h μ
+
+/-- For every smooth positive volume factor the new physical boundary exists. Its
+invariant laws are exactly the normalized reweightings of the original laws. -/
+theorem leastBoundaryAction_clockTransport (D : PhysicalBoundary H) (b : C^∞⟮𝓡 3, H; ℝ⟯)
+    (hp : ∀ x, 0 < b x) :
+    let D' := rescaledBoundary D b hp
+    ∃ e : invariantProbabilities D.flow ≃ invariantProbabilities D'.flow,
+      (∀ μ, (e μ).val = reweight b b.contMDiff.continuous hp μ.val) ∧
+      (∀ μ, (∫ x, observable D' x ∂((e μ).val : Measure H)) =
+        (∫ x, observable D x ∂(μ.val : Measure H)) / ∫ x, b x ∂(μ.val : Measure H)) ∧
+      (∀ t x, segmentAction D'.flow (observable D') (elapsed D.flow b x t) x =
+        segmentAction D.flow (observable D) t x) ∧
+      (0 < leastAction D' ↔ 0 < leastAction D) := by
+  let D' := rescaledBoundary D b hp
+  obtain ⟨_, hα, hvol, _⟩ := rescaledBoundary_data D b hp
+  have hc := b.contMDiff.continuous
+  have hfield := field_eq_smul_of_volume D D' b hα hvol
+  have hm := clocksMatch_of_volume D D' b hc hp hα hvol
+  refine ⟨invariantClockEquiv hc hp hm, fun _ => rfl,
+    integral_clockEquiv D D' hc hp hα hfield hm, ?_, ?_⟩
+  · intro t x
+    rw [show observable D' = (fun y => observable D y / b y) from
+      funext (observable_rescale D D' hp hα hfield)]
+    exact segmentAction_rescale hc hp (observable_contMDiff D).continuous hm x t
+  · change 0 < leastAction D' ↔ 0 < leastAction D
+    rw [leastBoundaryAction_pos_iff, leastBoundaryAction_pos_iff,
+      ← (boundaryAction_commonTimeAndGauge D').1, ← (boundaryAction_commonTimeAndGauge D).1]
+    exact allInvariantMeans_pos_rescale_iff D D' hc hp hα hfield hm
+
+end SmoothPoincare.MasterTwo

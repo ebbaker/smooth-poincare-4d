@@ -1,4 +1,10 @@
-# Continue M2F-06 from the physical boundary interface
+# Continue M2F-06 after the least boundary action theorem
+
+**30 November 2026 · After E01.** The [proof return](../research-progress/handoffs/RETURN_M2F_06_E01_20261130.md) gives the public physical-time limit, the smooth-gauge supremum, the positive-clock correspondence and the exact Hopf tests. The [whole formalization continuation](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_BOUNDARY_ACTION_20261130.md) links both master editions and all six master-2 owners.
+
+> Resume formal 06 at M2F-06-E02. Read the overview, plan, sole register, the proved E01 return and the manuscript statement matched to `m2:boundary-lower-bounds` in the blueprint. Freeze one measured input first. For the tube, retain its oriented central covector, Taylor estimates and the complementary lower bound including the cutoff band. For the graph, fix one positive physical step, cover every actual transition and associate a raw segment bound to each realized edge. Test uniform transition and action errors on every retained edge before claiming convergence. Return the first proved bound or its precise missing hypothesis. Send applications that require the actual collar, inside or filling to formal 02.
+
+## B01 handoff to E01
 
 **30 November 2026 · After B01.** The [sole register](../research-progress/REGISTER.md) records the checked compactness and endpoint results. The [E01 request](../research-progress/handoffs/REQUEST_M2F_06_E01_20261130.md) gives the next theorem, proof inputs and sign tests.
 

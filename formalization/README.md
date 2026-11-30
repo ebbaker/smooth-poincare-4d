@@ -1,5 +1,7 @@
 # Lean formalization
 
+The [program-wide continuation after M2F-06-E01](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_BOUNDARY_ACTION_20261130.md) gives the next compact Hodge target, the boundary theorem's consumer, all six master-2 routes and the first master's Edition 07 handoff.
+
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth
 recognition, zero circles and enclosing spheres, signed estimates, marked
