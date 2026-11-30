@@ -1,5 +1,9 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Status and manuscript review.** Integrated the published control replay, the #862 signed boundary diagram and the #75 E03a–g returns in the [SSR register](research-progress/REGISTER.md). The [plan](research-plan/PLAN.md) and [manuscript](manuscript/standard_sphere_recognition.tex) carry the pairwise cap-2 conclusion and identify the missing simultaneous Kirby move. Editorial baseline `3d3099cedac4` with the working-tree cap-2 return.
+
+- **30 November 2026 · Cap-2 passage bound.** The [revised manuscript](manuscript/standard_sphere_recognition.tex) gives the whole-link collar move, first marked saddle, nonsplitting of the third dotted circle with the trefoil, and a disk realizing the pairwise geometric minimum two. Direct cancellation with that belt is excluded in the recorded presentation. [Packet return](../research-progress/handoffs/RETURN_SSR_E03_MARKED_COLLAR_20261130.md)
+
 - **30 November 2026 · Signed attaching curves.** Recovered joint diagrams for #75 and control #862 and the row-1 disk with an explicit collar, both bands and all three caps. The published Oliveira-Smith cancellation was replayed. The marked #75 curve still needs a geometric cancellation in the carved disk exterior. [Manuscript](manuscript/standard_sphere_recognition.tex) · [Evidence and finite bounds](../research-progress/handoffs/RETURN_SIGNED_75_20261130.md)
 
 - **30 November 2026 · Coverage audit at `5d8c849`.** The [manuscript](manuscript/standard_sphere_recognition.tex) explains why the seven related signed knots exclude disk-exterior inputs and why this gives no closed recognition. It gives the additional criterion that a disk for a path-certified knot in a specified coordinate puncture would exclude every oriented negative stabilization of that sphere. The known Miller–Schupp surface has a different signed boundary. [Paths and checked inputs](../examples/17nh_0010647/negative_chain/README.md)

@@ -35,7 +35,7 @@ example : (volume : Measure PoleModel).toSphere.real univ = 2 * Real.pi^2 := by
   rw [Measure.toSphere_real_apply_univ]
   have he : (volume : Measure PoleModel).real (Metric.ball 0 1) =
       (volume : Measure PoleModel).real (Metric.closedBall 0 1) := by
-    simp only [Measure.real_def, addHaar_closedBall_eq_addHaar_ball]
+    exact (Measure.addHaar_real_closedBall_eq_addHaar_real_ball volume 0 1).symm
   rw [he, volume_real_closedBall_poleModel 1 (by norm_num)]
   norm_num [PoleModel]
   ring
@@ -321,5 +321,66 @@ example (atlas : MarkedCartesianAtlas C e g) (N : MarkedFiniteAtlasNorms d atlas
       using N.sourceCylinder 0 a i
   · simpa only [sub_self, mul_zero, neg_zero, zero_mul, Real.exp_zero, ENNReal.ofReal_one, one_mul]
       using N.targetCylinder 1 u i
+
+section LinkMeasure
+private abbrev LinkModel := EuclideanSpace ℝ (Fin 3)
+private local instance : MeasurableSpace LinkModel := borel _
+private local instance : BorelSpace LinkModel := ⟨rfl⟩
+
+-- One pair of positive constants compares polar area and chart Haar
+-- measure for every measurable subset of this fixed compact chart support.
+example (q : MarkedCrossSection) {K : Set LinkModel} (hK : IsCompact K)
+    (hU : K ⊆ (extChartAt (𝓡 3) q).target) :
+    ∃ m M : ℝ, 0 < m ∧ 0 < M ∧ ∀ b ⊆ K, MeasurableSet b →
+      ENNReal.ofReal m * (modelHaar (E := LinkModel)) b ≤
+        (volume : Measure PoleModel).toSphere ((extChartAt (𝓡 3) q).symm '' b) ∧
+      (volume : Measure PoleModel).toSphere ((extChartAt (𝓡 3) q).symm '' b) ≤
+        ENNReal.ofReal M * (modelHaar (E := LinkModel)) b := by
+  obtain ⟨m, M, hm, hM, h⟩ := markedLinkChartHaarDensity_compact_bounds q hK hU
+  refine ⟨m, M, hm, hM, fun b hb hmeas => ?_⟩
+  have he := markedLinkChart_toSphere_image q hmeas (hb.trans hU)
+  change (volume : Measure PoleModel).toSphere ((extChartAt (𝓡 3) q).symm '' b) =
+    ∫⁻ u in b, ENNReal.ofReal (markedLinkChartHaarDensity q u) ∂modelHaar at he
+  rw [he]
+  constructor
+  · calc
+      _ = ∫⁻ _ in b, ENNReal.ofReal m ∂modelHaar := by simp
+      _ ≤ _ := setLIntegral_mono' hmeas fun x hx => ENNReal.ofReal_le_ofReal (h x (hb hx)).1
+  · calc
+      _ ≤ ∫⁻ _ in b, ENNReal.ofReal M ∂modelHaar :=
+        setLIntegral_mono' hmeas fun x hx => ENNReal.ofReal_le_ofReal (h x (hb hx)).2
+      _ = _ := by simp
+
+-- One pair of constants controls the weighted ordinary log/angular differential
+-- of the actual partition-localized coefficient from both sides, at all radii
+-- beyond the common threshold, all four components and all real weights.
+example (atlas : MarkedCartesianAtlas C e g) (N : MarkedFiniteAtlasNorms d atlas)
+    (i : N.link.centers) :
+    ∃ m > 0, ∃ M > 0, ∀ δ z : ℝ, N.L < Real.exp z →
+      ∀ θ ∈ tsupport (N.link.partition i), ∀ a : poleGaugeTests I (p := p), ∀ j : Fin 4,
+        let q : MarkedCrossSection := i
+        let c := (z,(extChartAt (𝓡 3) q) θ)
+        let b := markedLocalizedPotential (N.cutoff (.inr i)) a
+        let f := fun y => atlas.potentialValue b.val y j
+        Real.exp (-δ*z) * (m * ‖Real.exp z • fderiv ℝ f (markedLogChartMap q c)‖) ≤
+          Real.exp (-δ*z) * ‖fderiv ℝ (f ∘ markedLogChartMap q) c‖ ∧
+        Real.exp (-δ*z) * ‖fderiv ℝ (f ∘ markedLogChartMap q) c‖ ≤
+          Real.exp (-δ*z) * (M * ‖Real.exp z • fderiv ℝ f (markedLogChartMap q c)‖) := by
+  let q : MarkedCrossSection := i
+  let c := extChartAt (𝓡 3) q
+  let S := tsupport (N.link.partition i)
+  have hs : S ⊆ c.source := by
+    simpa only [c, extChartAt_source] using N.link.subordinate i
+  have hK : IsCompact (c '' S) :=
+    (isClosed_tsupport _).isCompact.image_of_continuousOn ((continuousOn_extChartAt (I := 𝓡 3) q).mono hs)
+  have ht : c '' S ⊆ c.target := fun _ ⟨θ,hθ,he⟩ => he ▸ c.map_source (hs hθ)
+  obtain ⟨m,hm,M,hM,h⟩ := atlas.logChartPotential_bounds q hK ht
+  refine ⟨m,hm,M,hM,fun δ z hz θ hθ a j => ?_⟩
+  have hb := h (c θ) ⟨θ,hθ,rfl⟩ z (N.exterior.trans_lt hz)
+    (markedLocalizedPotential (N.cutoff (.inr i)) a).val j
+  exact ⟨mul_le_mul_of_nonneg_left hb.1 (Real.exp_pos _).le,
+    mul_le_mul_of_nonneg_left hb.2 (Real.exp_pos _).le⟩
+
+end LinkMeasure
 
 end AtlasGreenReview

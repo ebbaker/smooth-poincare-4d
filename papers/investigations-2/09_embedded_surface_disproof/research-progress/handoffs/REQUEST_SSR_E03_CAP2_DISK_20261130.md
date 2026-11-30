@@ -1,0 +1,5 @@
+# SSR-E03f, a spanning disk in the extracted cap pair
+
+30 November 2026, for Edward B. Baker III with OpenAI Codex assistance, baseline `3d3099cedac4` and E03d. Selected lead retained, precise serving metadata unavailable. [Recognition register](../../02_standard_sphere_recognition/research-progress/REGISTER.md) · [Frozen pair](REQUEST_SSR_E03_CAP2_20261130.md)
+
+With the fixed 12-crossing cap-2/trefoil pair, seek an explicit spanning disk of cap 2 with few transverse geometric intersections with the trefoil. Cut along a simple projected unknot, if available after legal moves, and assign piecewise heights to the trefoil strands inside, respecting all self-crossings and mixed heights. Allow up to 5,000 decorated diagrams with nonincreasing crossings, 60 s and 1 GiB. An explicit disk in the pair realizes an upper bound there; reintroducing the other handles requires independent work. One frozen input, no new invariant. Preserve the old limits. Write only in the recognition child's `numerics/codex/row1_cap2_disk/`. Return the explicit circle, endpoints, disk intersections and replay or the precise first unmet condition.

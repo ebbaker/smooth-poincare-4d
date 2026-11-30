@@ -2,11 +2,19 @@
 
 29 November 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance, exact serving configuration unavailable. SP4-ESD setup horizon on the manuscript baseline `6949662ad1be`. Read the [overview](../research-overview/OVERVIEW.md), [self-play workflow](../../../../INVESTIGATION_SETUP_WORKFLOW.md#open-ended-research-and-self-play) and [sole register](../research-progress/REGISTER.md).
 
-## Strategy and authority
+## Next comparison on the fixed #75 disk
+
+30 November 2026. The selected lead's next geometric decision uses the working receipts on `3d3099cedac4`. Keep both bands, three caps, the interstage isotopy, the $+3$ trefoil and the stored gluing. The child plans define their packets; the [parent register](../research-progress/REGISTER.md) links their status owners. [Exact restart](../continuation-notes/CLOSING_CAP2_PASSAGES_20261130.md)
+
+1. **Recognition.** Under SSR-B03 choose one lift of the third interstage triangle from the 37-crossing joint state reached after moves 1 and 2. Its three edges contain two, three and one interior mixed crossings. Track the band feet, framed lift and cap slots. A lower saddle could give a single passage at $U_0$ or $U_1$. Its individual Hopf sublinks leave open whether one such passage is visible with all the other curves present. Freeze one candidate diagram for SSR-E03, then independently replay the geometric cancellation or identify the first unsupported move. Apply the Oliveira-Smith one-pair test only on reaching its handle and cap hypotheses. [Recognition plan](../02_standard_sphere_recognition/research-plan/PLAN.md) · [Exact first-saddle state](../02_standard_sphere_recognition/numerics/codex/row1_joint_band/README.md)
+2. **Ordinary-ball obstruction.** The two integral groups and both even tuples for the signed recipient are settled. Before any further calculation, OBS-B01 must select a distinct operation with an implication for ordinary sliceness, signed input, controls, finite resource limit and applicable software authority. A nonzero obstruction requires a separate signed replay. A zero would close only the selected test. The native alternative requires a new marked surface on its own puncture. [Obstruction plan](../01_obstruction_search/research-plan/PLAN.md) · [Completed coordinate](../01_obstruction_search/numerics/codex/obs_e03_75/README.md)
+3. **Other inputs.** For a genuinely new member of the 17-crossing class, first try a directed framed transfer of null disks to $b$. For #862, a new ordinary computation needs a signed recipient diagram with measured improvement over the old resource bounds; its joint attaching diagram serves a different test. Reopen $18nh\_00098198$ #11 or $16n68278$ on new disk geometry, and native Q on a new dual, marked blowdown or stabilization argument. For the actual even ordinary surface, a reverse test still needs final auxiliary clearance in the original charts; the partial smaller-tube placement has its own exterior. [Signed paths](../examples/17nh_0010647/negative_chain/README.md) · [Resource stops](../numerics/codex/gap_replay/README.md) · [Native placement](../../08_last_circle_proof/01_named_spheres_and_variants/reviews/E101_CLEAN_SUBARC_REPLAY.md) · [Q](../notes/codex/QUESTION_Q_20261130.md)
+
+## Strategy and authority at opening
 
 Once activated, the lead may continue for arbitrarily many rounds and across resumptions, change hypotheses or constructions, start a different eligible target, seek primary literature, design controlled computations and issue further bounded analytical, computational and non-author replay packets. Work toward a consequential integrated milestone. A failed packet, exhausted enumeration or session boundary is a reason to update the strategy and continue. Give externally blocked routes a dated handoff and work on an independent route. Keep any expansion tied to a demonstrable implication for a closed smooth homotopy sphere. Opening a formal edition belongs to the author's formalization process.
 
-Start by selecting actual bands for a specified event order on the signed $16n68278$ input. A parallel independent decision can select a new native genus probe. Choose the next step by the missing premise it could settle, the ability to test it on controls, and the information retained after failure. Three meaningful milestones are a replayed closed distinction, a new replayed geometric or algebraic lemma that removes a necessary obstacle for a class of witnesses, and a reviewed obstruction excluding a genuinely specified construction family together with a different feasible route. A routine bound on a search radius alone has little bearing on strategy.
+The opening choice was to select actual bands for a specified event order on the signed $16n68278$ input and a native genus probe in parallel. Choose the next step by the missing premise it could settle, the ability to test it on controls, and the information retained after failure. Three meaningful milestones are a replayed closed distinction, a new replayed geometric or algebraic lemma that removes a necessary obstacle for a class of witnesses, and a reviewed obstruction excluding a specified construction family together with a different feasible route.
 
 ## First round and alternatives
 
@@ -49,7 +57,7 @@ With an exact positive match, replay the embedded collars, cap and terminal tran
 
 B10, E13 and E14 test the entire integer full-twist family: first constrain the two-bridge summand by determinant and genus, then specialize the normalized Jones skein on the fixed band in both possible handedness conventions. Return only necessary surviving indices to B08 and require an independent reading of the arithmetic and the one-full-turn parameter.
 
-## Current horizon after the mixed-band test
+## 29 November horizon after the mixed-band test
 
 | Decision | Active input and exit condition |
 | --- | --- |
@@ -73,4 +81,8 @@ B24 changes the upper edge reached by a second independent stem. Freeze its two 
 
 ## B25–B26 original signed surface comparison · 29 November
 
-E67/E68 test the two branched seams and their inverse fillings. E69/E70 follow the primitive auxiliary loop for a single minimally met belt into an ordinary-ball Morse movie. B26 now seeks an actual reverse placement with disjoint auxiliary belt and removable original product annulus, or a different original surface with higher belt counts. The independent ordinary disk search has its own approval boundary. [Register](../research-progress/REGISTER.md)
+E67/E68 test the two branched seams and their inverse fillings. E69/E70 follow the primitive auxiliary loop for a single minimally met belt into an ordinary-ball Morse movie. B26 called for an actual reverse placement with disjoint auxiliary belt and removable original product annulus, or a different original surface with higher belt counts. The independent ordinary disk search has its own approval boundary. [Register](../research-progress/REGISTER.md)
+
+### B27–B30 follow-up on the native reserve
+
+E71–E74 compared the two branch characters and the rotated cap, E75/E76 bounded the tube and compression distance from the ordinary push-in, and E77–E80 determined the cover and required auxiliary-core contacts for the actual even specimen. Any new reverse-placement proposal must identify its original seam sector, cap, exterior and belt clearance before using those bounds. The clean-subarc result is available on both original indices; a simpler annulus alone does not complete the reverse. [Native packet dispositions](../research-progress/REGISTER.md#b30--actual-even-cover-and-auxiliary-core-contact-29-november) · [External placement replay](../../08_last_circle_proof/01_named_spheres_and_variants/reviews/E101_CLEAN_SUBARC_REPLAY.md)

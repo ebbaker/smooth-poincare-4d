@@ -387,5 +387,6 @@ import SmoothPoincare.MasterTwo.WeightedMidpointGeometry
 import SmoothPoincare.MasterTwo.WeightedAtlasApplication
 import SmoothPoincare.MasterTwo.WeightedCoreChartBounds
 import SmoothPoincare.MasterTwo.WeightedCoreTargetTrivialization
+import SmoothPoincare.MasterTwo.WeightedLinkChartJet
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

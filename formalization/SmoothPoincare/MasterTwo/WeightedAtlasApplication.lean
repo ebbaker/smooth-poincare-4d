@@ -1,3 +1,6 @@
+import SmoothPoincare.MasterTwo.WeightedLinkChartJet
+import SmoothPoincare.MasterTwo.WeightedCoreChartBounds
+import SmoothPoincare.MasterTwo.WeightedCoreTargetTrivialization
 import SmoothPoincare.MasterTwo.WeightedAtlasRealization
 import SmoothPoincare.MasterTwo.WeightedWeakCovariantJet
 import SmoothPoincare.MasterTwo.WeightedFullGreen
@@ -39,6 +42,73 @@ theorem markedGauge_jet_and_transpose (δ : ℝ) (z : PoleGaugeSobolevCompletion
   exact ⟨V,J,rep,(rep.representsMarkedValue δ).ker_iff_fullTranspose d e δ⟩
 
 variable {e} {A : MarkedCartesianAtlas C e g}
+
+/-- Ordinary uncorrected first jets on each actual compact cutoff support
+have a two-sided comparison with the physical first-order form. -/
+theorem MarkedFiniteAtlasNorms.coreSourceCoordinates (N : MarkedFiniteAtlasNorms d A)
+    (i : N.core.centers) (δ : ℝ) :
+    ∃ m > 0, ∃ b > 0, ∀ q ∈ tsupport (N.cutoff (.inl i)), ∀ v : CoreJetArray,
+      m * ‖v‖^2 ≤ coreJetQuadratic e g i δ (extChartAt I (i : X) q) v ∧
+      coreJetQuadratic e g i δ (extChartAt I (i : X) q) v ≤ b * ‖v‖^2 := by
+  let K := tsupport (N.cutoff (.inl i))
+  let c := markedCoreChart (I := I) (i : X)
+  have hK : IsCompact K := (N.coreSupport i).1
+  have hU : K ⊆ c.source := by
+    change K ⊆ (extChartAt I (i : X)).source
+    simpa only [extChartAt_source] using (N.coreSupport i).2
+  have hc : IsCompact (c '' K) := hK.image_of_continuousOn (c.contMDiffOn.continuousOn.mono hU)
+  obtain ⟨m,hm,b,hb,h⟩ := coreJetQuadratic_compact_bounds e g i δ hc
+    (fun _ ⟨q,hq,he⟩ => he ▸ c.map_source (hU hq))
+  exact ⟨m,hm,b,hb,fun q hq => h _ ⟨q,hq,rfl⟩⟩
+
+/-- A smooth negative target readout with its actual bounds on the selected
+finite patch. Every original target test may be substituted in the bounds. -/
+theorem MarkedFiniteAtlasNorms.coreTargetCoordinates (N : MarkedFiniteAtlasNorms d A)
+    (i : N.core.centers) :
+    let K := tsupport (N.cutoff (.inl i))
+    ∃ (U : Set X) (_ : IsOpen U) (_ : K ⊆ U) (b : Fin 3 → DifferentialForm I X 2),
+      (∀ (a : DifferentialForm I X 2) (j : Fin 3),
+        ContMDiffOn I 𝓘(ℝ) ∞ (fun x => markedCoreProjectedRead d e b a x j) U) ∧
+      ∃ m M : ℝ, 0 < m ∧ 0 < M ∧ ∀ x ∈ K, ∀ u : poleGaugeTargetTests I d,
+        let t := (d.scale x.val).conformal (e.logFactor x)
+        let phys := (u.val.1 x)^2 + t.formMetric (u.val.2 x) (u.val.2 x)
+        let coord := (u.val.1 x)^2 + cartesianEnergy (markedCoreProjectedRead d e b u.val.2 x)
+        m * coord ≤ phys ∧ phys ≤ M * coord := by
+  let K := tsupport (N.cutoff (.inl i))
+  have hK : IsCompact K := (N.coreSupport i).1
+  have hU : K ⊆ (markedCoreChart (I := I) (i : X)).source := by
+    change K ⊆ (extChartAt I (i : X)).source
+    simpa only [extChartAt_source] using (N.coreSupport i).2
+  obtain ⟨U,hOpen,hKU,_,b,_,_,hb⟩ := exists_markedCoreProjectedFrame d e i hK.isClosed hU
+  refine ⟨U,hOpen,hKU,b,?_,markedCoreProjectedScalarEnergy_bounds d e b hK (fun x hx => hb x (hKU hx))⟩
+  intro a j
+  apply markedCoreProjectedRead_smoothOn
+  intro x hx
+  obtain ⟨E,hE⟩ := hb x hx
+  exact (markedCoreTargetGram_posDef d e b x E hE).det_pos.ne'
+
+omit [I.Boundaryless] in
+/-- The ordinary log/angular source bounds on the actual stationary link
+patch, after multiplying the original global potential by its own cutoff. -/
+theorem MarkedFiniteAtlasNorms.linkSourceCoordinates (N : MarkedFiniteAtlasNorms d A)
+    (i : N.link.centers) :
+    let c := extChartAt (𝓡 3) (i : MarkedCrossSection)
+    ∃ m > 0, ∃ b > 0, ∀ θ ∈ tsupport (N.link.partition i), ∀ z : ℝ, N.L < Real.exp z →
+      ∀ (a : poleGaugeTests I (p := p)) (j : Fin 4),
+      let v := markedLocalizedPotential (N.cutoff (.inr i)) a
+      let f := fun y => A.potentialValue v.val y j
+      let l := Real.exp z • fderiv ℝ f (markedLogChartMap i (z,c θ))
+      m * ‖l‖ ≤ ‖fderiv ℝ (f ∘ markedLogChartMap i) (z,c θ)‖ ∧
+      ‖fderiv ℝ (f ∘ markedLogChartMap i) (z,c θ)‖ ≤ b * ‖l‖ := by
+  let c := extChartAt (𝓡 3) (i : MarkedCrossSection)
+  let K := tsupport (N.link.partition i)
+  have hK : IsCompact K := (isClosed_tsupport _).isCompact
+  have hU : K ⊆ c.source := by simpa only [c,extChartAt_source] using N.link.subordinate i
+  have hc : IsCompact (c '' K) := hK.image_of_continuousOn
+    ((continuousOn_extChartAt (I := 𝓡 3) (x := (i : MarkedCrossSection))).mono hU)
+  obtain ⟨m,hm,b,hb,h⟩ := A.logChartPotential_bounds i hc
+    (fun _ ⟨θ,hθ,he⟩ => he ▸ c.map_source (hU hθ))
+  exact ⟨m,hm,b,hb,fun θ hθ z hz a j => h _ ⟨θ,hθ,rfl⟩ z (N.exterior.trans_lt hz) _ j⟩
 
 /-- Apply the two external analytic inputs separately to the finite-cover
 complex radius-multiplied map and to the same physical null fields.

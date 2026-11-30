@@ -37,7 +37,12 @@ all invariant measures, its exterior compactifies to a smooth ball
 at the pole. Under a cylindrical choice of almost complex structure,
 the chamber current stays on the inner side of this sphere. Thus an
 enclosing ball with this action property exists precisely on the
-standard smooth type. On the explicit birth model the Hamiltonian
+standard smooth type. We bound the least action from a trial loop and
+its complement. On each prepared one-circle input a spanning disk gives
+a smooth enclosing ball whose boundary interrupts every equatorial
+characteristic of the zero tube. A different latitude still carries
+negative invariant action, which gives a necessary width for any
+modification confined to an equatorial belt. On the explicit birth model the Hamiltonian
 circle action determines the local holomorphic leaves. Their ends
 illustrate how opposite winding numbers can occur at a twisted zero.
 We distinguish the data giving a positive replacement from those
@@ -206,7 +211,7 @@ is a degree-zero component. These statements concern support.
 They permit different remainders for different limits, and leave
 open the behavior of the curves approaching \(Z\).
 
-\section{A gap at the worst point of one current}
+\section{A gap at the worst point of one current}\label{sec:current-gap}
 
 Fix the prepared capped form, its integrable region around \(L\), and
 an exact tube of radius \(R_0\) around \(Z\). Only the tube is lifted
@@ -802,41 +807,387 @@ levels to the inner edge gives the claimed containment.
 Containment bounds where a chamber current for the specified \(J\) can
 lie. The argument requires an actual outward contact collar and leaves
 the construction of such a collar on a prescribed enclosing ball open.
-The width-dependent obstruction below uses the characteristics of the
-actual retained tube.
 
-There is a stable obstruction to locating \(H\) close to the thin
-model tube. At \(N=R\) the outward orientation near the equator is
-\(-dt\wedge d\phi\wedge dz\). A positive characteristic generator is
+\section{The least action on an enclosing ball}\label{sec:least-boundary-action}
+
+Fix the original puncture, its form \(\omega=d\alpha\), and a smooth
+parametrization of a compact ball \(V\) in the cap-free core containing
+the entire zero set in its interior. Orient \(H=\partial V\) outward.
+Fix a positive volume form \(v\) on \(H\) and write
+\(\iota_Kv=\omega|_H\). For its flow \(\Phi_s\), set
 \[
- (3z^2-R^2)\partial_t-3z\partial_\phi .
+ g=\alpha(K),\qquad A_T(x)=\int_0^Tg(\Phi_s x)\,ds,\qquad
+ \mathfrak a(H,v)=\min_{\mu\in\mathcal M_K}\int_Hg\,d\mu ,
 \]
-The two deck-fixed orbits \(z=0,\ \phi=0,\pi\) each run through one
-turn with decreasing \(t\). Since \(\alpha=b_0+(P/\ell)dt+df_0\) on
-the tube, their action is \(\ell R^2/2-P<0\). The strict sign follows
-from \(P\ge\ell R'^2/2\) at any larger retained \(R'\), by the
-projected measure bound above. The bare tube admits closed changes of
-primitive with nonzero period. On an enclosing sphere all such changes
-are exact. In a section at a short orbit, with \(\theta=\phi-\phi_0\),
-the one-turn return downstairs is
+where \(\mathcal M_K\) is the compact set of invariant probability
+measures. The minimum exists since \(H\) is compact and \(g\) is
+continuous. This number admits two useful descriptions,
+\begin{equation}\label{eq:least-action}
+ \mathfrak a(H,v)
+ =\lim_{T\to\infty}\min_{x\in H}\frac{A_T(x)}{T}
+ =\sup_{f\in C^\infty(H)}\min_{x\in H}(g+Kf)(x).
+\end{equation}
+Indeed, integration against a minimizing measure bounds the minimum
+of every time average from above. Empirical measures at points attaining
+that minimum, over times tending to infinity, have invariant limit
+points. This gives the reverse lower limit. Every invariant measure
+annihilates \(Kf\), and the function \(f_T\) in the proof of
+Proposition~\ref{prop:contact-ball} realizes \(g+Kf_T=A_T/T\).
+This proves both equalities. If \(v\) is replaced by \(b v\), \(b>0\),
+the field becomes \(K/b\) and an invariant measure becomes
+\(b\mu/\int b\,d\mu\). This correspondence is bijective and its new
+mean is \(\int g\,d\mu/\int b\,d\mu\). Thus the outward sign is
+intrinsic, while all rates and time steps below use the fixed \(v\).
+
+\subsection{From a trial curve to a bound on every trajectory}
+\label{sec:trial-curve}
+
+There is always a source of curves with positive circulation. The flow
+preserves \(v\) since \(d\iota_Kv=0\), and Stokes gives
+\begin{equation}\label{eq:boundary-volume-mean}
+ \int_Hg\,v=\int_H\alpha\wedge\omega=\int_V\omega\wedge\omega>0 .
+\end{equation}
+For normalized volume, recurrence and the pointwise ergodic theorem
+give a recurrent trajectory with positive limiting mean
+\cite[pp.~659--660]{Birkhoff1931Ergodic}. If periodic, it is itself a
+trial curve. Otherwise take a flow box \((s,y)\) at a recurrent point
+with \(K=\partial_s\). First returning crossings of shrinking closed
+transverse disks centered there have \(y=y_j\to0\) and return times
+\(T_j\to\infty\). Recurrence supplies crossings by a short translation
+in the flow box. A bounded subsequence of positive return times would
+give a period, since the flow box excludes arbitrarily short returns.
+On the last fixed incoming interval \([-L,0]\) replace
+\((s,y_j)\) by \((s,(1-\chi(s))y_j)\), with a smooth cutoff rising
+from zero to one and constant near the endpoints. This arc stays over
+the returning disk. An earlier passage meeting it would cross the disk
+before the first return, so the resulting loop is embedded. In the
+original time parametrization its velocity differs from \(K\) by
+\(O(|y_j|)\) on this fixed box, and its circulation differs from
+\(A_{T_j}\) by \(O(|y_j|)\). Thus an enclosing ball admits embedded
+loops of positive mean circulation with arbitrarily small velocity
+defect. Controlling the minimum in \eqref{eq:least-action} requires
+information off the curve.
+
+Take an oriented chart \((\theta,y)\in(\R/2\pi\mathbb Z)\times D^2_{3r}\)
+about a smooth embedded trial loop. On its center write the ambient
+primitive as a full covector \(j(\theta)d\theta+b(\theta)\cdot dy\).
+Let \(c=(2\pi)^{-1}\int j\,d\theta\). Choose a cutoff \(\eta\) equal
+to one on \(|y|\le r\) and supported in \(|y|<2r\). Extend by zero
+the function
 \[
- (\theta,z)\longmapsto
- \bigl(-\theta+3\ell z/(R^2-3z^2),-z\bigr).
+ f(\theta,y)=\eta(y)
+ \left[\int_0^\theta(c-j(u))\,du-b(\theta)\cdot y\right].
 \]
-Both eigenvalues are \(-1\). The simple orbit and its strictly negative
-action persist on boundaries sufficiently \(C^2\)-close on its whole
-orbit neighborhood, independent of changes elsewhere. Thus a candidate
-sphere for Proposition~\ref{prop:contact-ball} must leave both of these
-local classes. The open geometric problem is to find one smooth enclosing
-ball with positive action for all invariant measures on the same boundary.
-Proposition~\ref{prop:cycle-action} provides a finite test for such a ball:
-some trajectory segments may lose action if every closed walk in the
-verified transition graph has positive mean. The signed transfers that
-exclude the seed \(17nh_{0010647}\) and its six recorded zero-surgery
-friends motivated this question. The knot obstruction uses a different
-invariant and acts on one surgery class \cite{NiedbalaGiraudin2026Slice}.
-For the additional project paths see the signed case review in
-Investigation~09.
+It is single-valued and smooth. Set \(\lambda=\alpha|_H+df\),
+\(S=\lambda(K)\). The full central covector is now \(c\,d\theta\).
+
+\begin{proposition}[A trial-loop bound]\label{prop:trial-curve}
+Suppose \(c>0\). Along the center let \(K=(\omega_\theta,w)\) with
+\(\omega_\theta\ge\omega_0>0\), and put
+\[
+ D=c\sup\|D_yK^\theta\|
+       +\sup\|D_y\lambda_y\|\sup|w|,
+\]
+where these suprema are on the center in the chosen chart. Suppose
+\(D_y^2 S\ge mI\), \(m>0\), throughout \(|y|\le r\), and \(S\ge e\)
+on the closed complement of \(|y|<r\), including the cutoff band.
+Then, for every initial point and every physical time \(T\ge0\),
+\begin{equation}\label{eq:trial-action}
+ A_T(x)\ge qT+f(x)-f(\Phi_Tx),\qquad
+ q=\min\{e,\ c\omega_0-D^2/(2m)\}.
+\end{equation}
+In particular \(\mathfrak a(H,v)\ge q\).
+\end{proposition}
+\begin{proof}
+Since \(\iota_Kd\lambda=0\), Cartan's formula gives
+\(dS=\mathcal L_K\lambda\). At \(y=0\) the tangential derivative
+of \(\lambda_y(\theta,0)=0\) vanishes. The normal components of
+this identity therefore give
+\[
+ S(\theta,0)=c\omega_\theta,\qquad
+ \partial_{y_i}S=c\,\partial_{y_i}K^\theta+
+                   \sum_j w_j\partial_{y_j}\lambda_{y_i}.
+\]
+Taylor's inequality in each normal disk bounds \(S\) below by
+\(c\omega_0-D|y|+m|y|^2/2\). Completing the square and applying the
+bound on the complement give \(S\ge q\) everywhere. Integration proves
+\eqref{eq:trial-action}.
+\end{proof}
+
+For \(q>0\), every trajectory earns positive raw action after
+\(T>\operatorname{osc}_H f/q\). When both endpoints lie in a set
+\(E\), the same conclusion holds as soon as \(qT>\operatorname{osc}_E f\).
+These inequalities pay for the two endpoints of the entire segment,
+however many times it enters or leaves the trial tube.
+
+The estimate can also be transported between two \emph{given} outward
+ball parametrizations. Pull the target primitive and field to the
+reference sphere, expressing both fields in the prescribed physical
+time units. Allow an exact correction of the target primitive before
+comparison. Let \(e_\alpha,e_K\) be uniform bounds on the differences
+from the reference \(\alpha_0,K_0\), in a common metric. If a reference
+gauge \(f\) gives \((\alpha_0+df)(K_0)\ge q>0\), the target with the
+same additional gauge has a strictly positive lower bound provided
+\begin{equation}\label{eq:action-transfer}
+ e_\alpha(\|K_0\|_\infty+e_K)+\|\alpha_0+df\|_\infty e_K<q .
+\end{equation}
+Indeed the two terms bound the change from varying the covector and
+then the vector. The target needs its own known compact side containing
+all zeros and its own outward volume. If the pulled-back volume is
+\(b v_0\), its field includes the factor \(b^{-1}\).
+
+\subsection{Signed action at a fixed physical time}
+
+Equation~\eqref{eq:trial-action} controls arbitrary itineraries. A
+complementary way to obtain a lower bound is to record all possible
+successive locations at a fixed time step.
+
+\begin{proposition}[Lower bound from a finite cover]\label{prop:cycle-action}
+Fix a time \(h>0\). Put \(F=\Phi_h\) and
+\(a(x)=\int_0^h g(\Phi_t x)\,dt\).
+Cover \(H\) by finitely many nonempty compact sets \(C_i\). Include an
+edge \(i\to j\) whenever \(x\in C_i\) and \(Fx\in C_j\) for some \(x\).
+Additional edges are allowed. Give each edge a finite weight
+\(L_{ij}\le a(x)\) for every such \(x\). If \(\gamma\) is the minimum
+mean weight of a directed cycle, then every flow-invariant probability
+\(\mu\) satisfies \(\int g\,d\mu\ge\gamma/h\).
+
+For a sequence of covers at this same time step, choose
+\(p_i\in C_i\). Suppose the maxima over all retained edges of both
+\(d(Fp_i,p_j)\) and \(\lvert L_{ij}-a(p_i)\rvert\) tend to zero.
+Then \(\gamma/h\) converges to the least invariant mean action.
+\end{proposition}
+\begin{proof}
+An orbit sampled at time \(h\) gives a walk. Remove closed cycles
+from a walk of \(n\) edges. At most \(\#\{C_i\}-1\) edges remain, so
+its total weight is at least \(n\gamma-C\) with \(C\) depending only
+on the finite weighted graph. Integrate the resulting orbit bound
+against an invariant measure and divide by \(nh\).
+
+For convergence, put equal mass on the successive representatives of a
+minimizing cycle, counting visits with multiplicity. Along a subsequence
+attaining the lower limit, pass to a weak limit \(\nu\) on compact \(H\).
+For each continuous test function the differences between its values at
+successive vertices telescope around the cycle. Uniform continuity and
+the first error bound give \(F_*\nu=\nu\). The second bound gives
+\(\int a\,d\nu=\liminf\gamma\). Averaging \((\Phi_t)_*\nu\) over
+\(0\le t\le h\) gives a flow-invariant probability with mean action
+\(\int a\,d\nu/h\). This supplies the opposite bound.
+\end{proof}
+
+For example, suppose \(g+Kf\ge q\) on \(H\). Cover the range of \(f\)
+by successive closed intervals \([c_i,c_i+\eta]\) of width \(\eta>0\)
+and take their nonempty inverse images. Every transition \(i\to j\)
+has lower weight \(hq+c_i-c_j-\eta\), by integration along the actual
+trajectory. These same weights can be assigned to every ordered pair.
+On every cycle the terms \(c_i-c_j\) cancel, giving a mean of \(hq-\eta\).
+Negativity of an individual step is compatible with this bound.
+A nonpositive cycle in an outer approximation gives no obstruction
+without a true invariant probability of nonpositive mean.
+
+\subsection{A spanning disk and the characteristic latitudes}
+\label{sec:adverse-latitudes}
+
+We now construct the compact side and evaluate the least-action test on
+the same original puncture. Keep the prepared exact twisted tube of
+Section~\ref{sec:current-gap}, its product metric, and the entire zero
+circle \(Z\) \cite[\S1, equations (1.1)--(1.3)]{Taubes1998Structure}.
+The pole, signed coefficient, cap and ambient form stay fixed.
+Put \(a=P/\ell\), where Proposition~\ref{prop:component} gives
+\(P=\int_Z\alpha>0\). On a smaller tube choose the ambient primitive
+\begin{equation}\label{eq:tube-period-primitive}
+ \alpha=(a-f)\,dt-h_0\,d\phi,\qquad h_0\,d\phi=z(x\,dy-y\,dx).
+\end{equation}
+The expression is smooth and deck-invariant. Its differential is the
+exact model and its period on the core is \(P\). Since the tube retracts
+to \(Z\), its difference from the original primitive is exact there.
+A cutoff of the potential on a larger tube realizes
+\eqref{eq:tube-period-primitive} by a single ambient exact correction.
+The term \(a\,dt\) is thereby fixed by the ambient period.
+
+Write \(T_R=\{N\le R\}\). The outward product boundary volume is
+\(-R\,dt\wedge d\phi\wedge dz\) in cylindrical coordinates on its rim.
+There \(f=(R^2-3z^2)/2\) and \(h_0=z(R^2-z^2)\). Restricting the form
+and contracting this volume gives
+\begin{align}
+ \omega|_{\partial T_R}
+   &=-3z\,dt\wedge dz+(R^2-3z^2)d\phi\wedge dz,\nonumber\\
+ K_R&=\frac{3z^2-R^2}{R}\,\partial_t-\frac{3z}{R}\,\partial_\phi,
+       \label{eq:latitude-field}\\
+ G_R(z)=\alpha(K_R)
+   &=\frac{R^4+3z^4}{2R}+a\,\frac{3z^2-R^2}{R}.
+       \label{eq:latitude-profile}
+\end{align}
+A sheet \(z=z_0\), \(0<z_0<R\), projects injectively to a torus. Its
+deck partner at \(-z_0\) has the same image, and the \(t\)-coordinate
+on the representative has period \(2\ell\). The field is a translation,
+so normalized Haar measure is invariant and has mean \(G_R(z_0)\).
+Whenever an enclosing boundary retains this cooriented torus and
+its tangent hyperplanes, these lines are still characteristic. With
+the induced product clock it retains this mean. Under another positive
+clock the reweighting after \eqref{eq:least-action} preserves its sign.
+
+The two deck-fixed equatorial orbits, \(\phi=0,\pi\), each make one
+negative traversal of \(t\bmod\ell\). Their action is \(\ell R^2/2-P<0\)
+for every \(R\) below a larger retained radius \(R'\), since the
+projected area estimate gives \(P\ge\ell R'^2/2\). In a section with
+\(\psi=\phi-\phi_0\), the return from \eqref{eq:latitude-field}
+followed by the deck identification is
+\[
+ (\psi,z)\longmapsto
+ \bigl(-\psi+3\ell z/(R^2-3z^2),-z\bigr).
+\]
+Its eigenvalues are both \(-1\), so the simple orbit and its strict
+negative action persist on sufficiently \(C^2\)-close boundary germs
+along the whole orbit. An attachment can interrupt both short orbits
+and indeed every equatorial orbit. The other latitudes then matter.
+
+\begin{proposition}[An enclosing ball with an adverse invariant torus]
+\label{prop:swept-ball}
+On each such marked one-circle input one can choose a spanning disk
+so that, for every sufficiently small \(R\), its attachment to \(T_R\)
+gives a smooth enclosing four-ball \(V_R\) with the following properties.
+Every old equatorial orbit meets \(\operatorname{int}V_R\). The boundary
+has a positive polar trial neighborhood and a complementary torus of
+strictly negative invariant mean. Along a sequence \(R\downarrow0\)
+the tori carry closed characteristics whose actions tend to \(-2P\).
+\end{proposition}
+\begin{proof}
+Prescribe the radial inward collar of a spanning disk by
+\((t,s)\mapsto(t,s n(t))\). On \(0\le t\le\ell\) take
+\(n(t)=(\cos A(t),\sin A(t),0)\), where \(A\) increases smoothly from
+zero to \(2\pi\) and is flat at the endpoints. Extend by the deck rule.
+The collar argument preceding Proposition~\ref{prop:contact-ball}
+gives an embedded spanning disk with this germ in the cap-free core.
+Fix that disk. A compact subcollar accounts for its whole intersection
+with a sufficiently small tube, because the remaining compact portion
+misses \(Z\). Take \(R^2\le a/2\), with \(2R\) inside that subcollar
+and exact tube and below the clearance to the rest of the disk.
+
+The truncated disk in the exterior of \(T_R\) has a radial collar at
+its attaching circle \((t,Rn(t))\). Its normal plane bundle over the
+disk is trivial. A relative tubular neighborhood, with normal fibers in the old rim
+along the attaching circle, attaches a single two-handle. By compactness the attachment and the smoothing of
+its corners can be confined, on the old rim, to \(|z|<R/8\), with its
+center line in the interior of the union. The three-disk monodromy
+preserves orientation, so \(T_R\cong S^1\times D^3\) has a zero-handle
+and a one-handle. The attaching circle crosses a fiber belt sphere
+transversely in one point. Smooth handle cancellation identifies the
+compact union with \(D^4\) for the disk-induced framing
+\cite[Proposition~4.2.9]{GompfStipsicz1999Kirby}. This gives the
+parametrized inside with \(Z\) in its interior. Every equatorial orbit
+has constant \(\phi\) upstairs and meets the attaching circle during
+its sweep.
+
+Use the outward boundary volume of the prepared metric on the resulting
+\(H\). Take the trial loop represented by the north axis \(z=R\).
+There \(\partial_\phi\) vanishes and \eqref{eq:latitude-field} gives
+\(t\)-speed \(2R\). The orbit traverses the base twice. Its
+period is \(\ell/R\) and its circulation is \(2\ell(a+R^2)\).
+Use oriented coordinates \(\theta=\pi t/\ell,\ Y=(x,-y)\), with
+\(z=\sqrt{R^2-|Y|^2}\), on \(|Y|<3R/4\).
+The primitive has constant central component
+\((a+R^2)\ell\,d\theta/\pi\) and zero transverse covector there, so the
+trial correction is zero. Substitution in \eqref{eq:latitude-profile}
+gives
+\[
+ G_R=2R(a+R^2)-3(R+a/R)|Y|^2+\frac{3}{2R}|Y|^4 .
+\]
+Thus the center has negative definite normal Hessian. Directly,
+\(G_R\ge29R(a+R^2)/16>0\) throughout \(|Y|\le R/4\).
+In fact no trial-normalized exact correction makes the normal Hessian
+positive definite along the entire axis in this chart. Both \(K^Y\) and
+\(D_YK^\theta\) vanish there, so the central value and vanishing first
+normal derivative, together with such a Hessian, would force a strict
+transverse minimum.
+The neighboring invariant tori have strictly smaller means in every
+exact gauge.
+
+The retained sheet \(z=R/4\) lies in the closed complement of the
+trial tube. Its translation field is
+\(-13R\,\partial_t/16-3\,\partial_\phi/4\), and hence
+\[
+ \mathfrak a(H,v)\le G_R(R/4)
+ =-\frac{13aR}{16}+\frac{259R^3}{512}
+ \le-\frac{573aR}{1024}.
+\]
+The same number \(G_R(R/4)\) bounds from above the infimum on this
+complement in \emph{any} smooth primitive, by invariant averaging and
+\(H^1(H;\R)=0\). This already proves the obstruction at every
+sufficiently small radius.
+
+More generally fix a retained fraction \(1/8<c<1/\sqrt3\) and take
+\(z=cR\). During one negative traversal of \(t\bmod 2\ell\) the
+physical time is \(T_c=2\ell/[R(1-3c^2)]\), and the angular change is
+\(-3cT_c\). The orbit closes after exactly this traversal when
+\begin{equation}\label{eq:latitude-radius}
+ R=\frac{3\ell c}{\pi n(1-3c^2)},\qquad n=1,2,\ldots .
+\end{equation}
+For all sufficiently large \(n\) the ball construction applies.
+Multiplying \eqref{eq:latitude-profile} by \(T_c\) gives
+\[
+ \oint\alpha=-2P+\ell R^2\,\frac{1+3c^4}{1-3c^2}\longrightarrow -2P .
+\]
+The leading term is the primitive period of two negatively oriented
+base turns. In particular \(c=1/4\) gives \(R=12\ell/(13\pi n)\),
+\(T_{1/4}=32\ell/(13R)\), and
+\begin{equation}\label{eq:swept-closed-action}
+ \oint\alpha=-2P+\frac{259}{208}\ell R^2\le-\frac{573}{416}P .
+\end{equation}
+At that physical step each cover cell meeting this torus has an
+actual negative self-transition. The probability obtained by averaging
+along any one of these orbits certifies the obstruction at every
+observation time.
+\end{proof}
+
+\begin{corollary}[Necessary reach of a boundary modification]
+\label{cor:latitude-width}
+Fix \(R\) in the exact tube with \(\sigma=a/R^2\ge2\), and set
+\[
+ \xi_*=-\sigma+\sqrt{\sigma^2+(2\sigma-1)/3}.
+\]
+If a smooth enclosing boundary retains the old cooriented rim on all
+of \(|z|>wR\), \(0\le w\le\sqrt{\xi_*}\), its least action is
+nonpositive, and is strictly negative when \(w<\sqrt{\xi_*}\).
+Moreover, for any fixed smooth attaching longitude, an alteration
+confined sufficiently near that longitude leaves a closed
+characteristic of negative action.
+\end{corollary}
+\begin{proof}
+In \(\xi=z^2/R^2\), the normalized profile is
+\(G_R/R^3=(1+3\xi^2)/2+\sigma(3\xi-1)\). It increases strictly on
+\([0,1]\) and changes sign between \(1/16\) and \(1/3\), at \(\xi_*\).
+For \(w^2<\xi_*\), choose \(w^2<\xi<\xi_*\) and use its invariant
+torus. At equality the limiting torus belongs to the closed boundary.
+Its cooriented tangent hyperplanes agree by continuity from the
+retained side, so it carries a probability of zero mean.
+
+For the second assertion keep \(R\) and the longitude fixed. On it
+the height \(z^2\) is smooth and has compact critical image of measure
+zero. Choose an open interval of regular heights in
+\(R/8<|z|<R/4\). On the positive sheet the magnitude of the rotation
+in \(\phi/(2\pi)\) over two base turns is
+\[
+ \frac{3\ell z}{\pi(R^2-3z^2)} .
+\]
+It is strictly increasing there, so some regular latitude has rational
+rotation. Its torus has infinitely many disjoint periodic leaves and
+meets the longitude in only finitely many points. Choose a leaf missing
+these points and take the footprint of all changes, including the
+rounding, narrower than its positive distance from the longitude.
+That entire orbit survives with negative action.
+\end{proof}
+
+The width restriction excludes modifications supported in the stated
+belt. There is also a test for the actual support on a single torus.
+For the radii \eqref{eq:latitude-radius} with \(c=1/4\), set \(s=t/(2\ell)\),
+\(v_1=\phi/(2\pi)\) on \(z=R/4\). The fibers of \(v_1-ns\bmod1\)
+are exactly the closed trajectories. Take a closed subset of the old
+rim containing every change of its cooriented boundary germ. If its
+intersection with this torus misses one phase, that fiber survives.
+Meeting every phase removes this particular obstruction. Whether the
+new handle faces, the smoothing band and all remaining orbits have
+positive action still requires their actual boundary trace.
 
 \section{Direct nonvanishing on the puncture}
 
@@ -871,10 +1222,14 @@ that have defeated the trials so far.
 For an endpoint, Proposition~\ref{prop:outward-repair} asks for a
 suitable nonnegative primitive on one enclosing ball.
 Proposition~\ref{prop:collar-distance} instead accepts an approximate
-contact differential and a measured two-sided collar. A signed test
-reduces to finitely many periods near the specified nondegenerate
-minima. Producing a ball with a verified margin on arbitrary smooth
-type remains open.
+contact differential and a measured two-sided collar. For a fixed
+ball, Proposition~\ref{prop:trial-curve} reduces a sufficient estimate
+to a trial tube and its closed complement. The true obstruction in
+Proposition~\ref{prop:swept-ball} persists after a spanning disk
+interrupts every equatorial characteristic. A wider attachment must
+reach the adverse latitudes of Corollary~\ref{cor:latitude-width} and
+control the original trace over the new boundary. Producing such a
+ball with a strict margin on every smooth type remains open.
 Corollary~\ref{cor:critical-rim}
 requires a marked boundary two-form on a smoothly parametrized ball.
 Proposition~\ref{prop:thin-death} additionally models its whole interior
@@ -932,6 +1287,17 @@ and complete-shell measurement (Section~\ref{sec:pointed-measurement}),
 the angular opening (Section~\ref{sec:angular-opening}), and the
 marked pole comparison (Section~\ref{sec:nsv-restored-transmission}). These current and boundary results
 have been replayed at the level of the mathematical arguments.
+
+The 30 November boundary-action revision at \texttt{3d3099cedac4}
+integrates the trial-curve and swept-disk derivations. Separate readers
+reconstructed the
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/SWEPT_TUBE_BALL_REPLAY_20261130.md}{disk attachment and closed action}
+and the
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/ACTION_STEPS_REPLAY_20261130.md}{signed steps on the translated boundary}. The lead used the recorded GPT-6.2 Astra/ultra
+configuration. Section~\ref{sec:least-boundary-action} concerns the
+original marked input. Section~\ref{sec:two-losses} treats the fixed
+Gerig matching and its physical time step. The existence of a
+positive-action ball on every smooth type is open.
 
 \appendix
 \section{A signed disk test on the standard sphere}
@@ -1201,47 +1567,12 @@ fixed-seam filling question open.
 
 \subsection{Moving the boundary of a known ball}
 
-\paragraph{Testing all invariant measures on one boundary.}
-Take the outward characteristic \(K\), its flow \(\Phi_t\), and
-\(g=\alpha(K)\) from Proposition~\ref{prop:contact-ball} on the boundary
-\(H\) of a smoothly parametrized ball containing the entire zero set.
-The choice of ball takes place in the original puncture. The following
-test allows some orbit segments to have negative action.
+The signed finite-cover estimate of Proposition~\ref{prop:cycle-action}
+already applies to the round Hopf sphere. Its distinction between a
+negative edge and a negative orbit also arises in the matched example
+of Section~\ref{sec:two-losses}.
 
-\begin{proposition}[Lower bound from a finite cover]\label{prop:cycle-action}
-Fix a time \(h>0\). Put \(F=\Phi_h\) and
-\(a(x)=\int_0^h g(\Phi_t x)\,dt\).
-Cover \(H\) by finitely many nonempty compact sets \(C_i\). Include an
-edge \(i\to j\) whenever \(x\in C_i\) and \(Fx\in C_j\) for some \(x\).
-Additional edges are allowed. Give each edge a finite weight
-\(L_{ij}\le a(x)\) for every such \(x\). If \(\gamma\) is the minimum
-mean weight of a directed cycle, then every flow-invariant probability
-\(\mu\) satisfies \(\int g\,d\mu\ge\gamma/h\).
-
-For a sequence of covers at this same time step, choose
-\(p_i\in C_i\). Suppose the maxima over all retained edges of both
-\(d(Fp_i,p_j)\) and \(\lvert L_{ij}-a(p_i)\rvert\) tend to zero.
-Then \(\gamma/h\) converges to the least invariant mean action.
-\end{proposition}
-\begin{proof}
-An orbit sampled at time \(h\) gives a walk. Remove closed cycles
-from a walk of \(n\) edges. At most \(\#\{C_i\}-1\) edges remain, so
-its total weight is at least \(n\gamma-C\) with \(C\) depending only
-on the finite weighted graph. Integrate the resulting orbit bound
-against an invariant measure and divide by \(nh\).
-
-For convergence, put equal mass on the successive representatives of a
-minimizing cycle, counting visits with multiplicity. Along a subsequence
-attaining the lower limit, pass to a weak limit \(\nu\) on compact \(H\).
-For each continuous test function the differences between its values at
-successive vertices telescope around the cycle. Uniform continuity and
-the first error bound give \(F_*\nu=\nu\). The second bound gives
-\(\int a\,d\nu=\liminf\gamma\). Averaging \((\Phi_t)_*\nu\) over
-\(0\le t\le h\) gives a flow-invariant probability with mean action
-\(\int a\,d\nu/h\). This supplies the opposite bound.
-\end{proof}
-
-For a hand check take \(H=S^3\subset\mathbb C^2\),
+Take \(H=S^3\subset\mathbb C^2\),
 \(\alpha_0=\sum_j(x_j\,dy_j-y_j\,dx_j)\), \(K(z)=iz\) and
 \(v=\alpha_0\wedge d\alpha_0\). Use \(\alpha=\alpha_0+df\) with
 \(f=2\operatorname{Re}z_1\). At \(h=\pi\), \(Fz=-z\) and
@@ -1252,12 +1583,9 @@ the exact mean per unit time is \(1\) since the gauge change integrates
 to zero. On larger covers the finite graph calculation can be done
 component by component \cite[Theorem~1]{Karp1978CycleMean}.
 
-A strict positive bound, combined with Proposition~\ref{prop:contact-ball},
-recognizes the original sphere on these geometric inputs. A spurious
-cycle can lower the graph bound. To disprove positivity of a particular
-boundary one needs a genuine nonpositive invariant measure. The existence
-of a suitable enclosing ball and a strict bound on every smooth type
-remains open.
+The signed transfers on a single zero-surgery class suggested this
+comparison \cite{NiedbalaGiraudin2026Slice}. The characteristic
+estimate uses the action of the boundary flow.
 
 One can also deform a parametrized enclosing ball while keeping the
 ambient form fixed. For a smooth nested outward collar \(F_t\) of its
@@ -1734,6 +2062,153 @@ marginal orbit. Just above this radius every invariant mean is
 strictly positive. The resulting filling gives a relative positive
 endpoint. The deformation of the original interior with one
 controlled death still uses Proposition~\ref{prop:thin-death}.
+
+\subsection{Two consecutive losses at fixed physical time}\label{sec:two-losses}
+
+An outward correction may repay losses over several steps. On the
+translated Gerig sphere this distinction can be seen in the original
+radial primitive. Keep one smooth genuine matching of Example~1.7
+\cite{Gerig2021Homotopy}, with the first annulus of
+\cite[\S2, equations (2.5)--(2.7)]{Taubes2006VanishingCircles}
+and fixed \(k=\sqrt2\lambda>10^6\), as in the
+\href{../../../papers/investigations-2/08_last_circle_proof/notes/TRIAL_LOOPS_AND_SIGNED_ACTION_20261130.md}{specified common completion}.
+In the scaled coordinates use
+\[
+ R_0=\sqrt2,\qquad P_0=\kappa\epsilon^2,\qquad
+ \delta=(100k)^{-1},\qquad
+ h_+=(a_\lambda+\delta)d^2,\quad h_-=0,\quad U=P_0\delta d^2 .
+\]
+Both compact sides are the original affine balls and contain the
+physical zero circle. Under the scaling their primitive and time
+generator have factors \(P_0\) and \(\kappa\sqrt\epsilon\), respectively,
+for the fixed outward Euclidean boundary volume. Use the same
+physical time \(\tau=\pi R_0/(\kappa\sqrt\epsilon)\) on both. This is
+one half-period at the centered rim. On a moved sphere use the actual
+endpoint \(F x=\Phi_\tau x\) and write \(I_\tau=A_\tau\) for the raw
+physical action in the radial primitive.
+
+We give the calculation for all sufficiently small common \(d>0\).
+Write \(V(\theta)=p+q e^{-i\theta}\) as above. For \(h=H_0d^2\),
+both the trial curve \(W=dV(\theta)\) and the continued orbit have
+the same normalized angular density to order two,
+\begin{equation}\label{eq:raw-harmonic}
+ j(\theta)=d^2\big[(H_0-a_\lambda)/2-B_*\cos\theta\big]+O(d^4),
+ \qquad B_*=\frac{k(k^2-10)}{3(k^2-12)^2}.
+\end{equation}
+To obtain it write \(Z=r e^{i\theta}\), \(Q=|Z|^2+|W|^2\),
+\(L=(r^2-|W|^2-2)/4\), \(N_1=\lambda W/3-\bar Z\bar W/4\).
+Radial contraction of the pure and mixed terms gives the normalized
+angular density
+\[
+ (L+b(Q)/2)\big(r^2+\operatorname{Im}(\bar W W')\big)
+   +\operatorname{Re}\big[iN_1(ZW'-WZ')\big].
+\]
+Here \(b\) is the actual matching cutoff, flat at \(Q=2\).
+Substituting \(r^2=2+h-|W-d|^2\), the pure coefficient of \(d^2\)
+is \(H_0/2-1/2+\operatorname{Re}V-|V|^2\), and the mixed coefficient is
+\[
+ \operatorname{Re}\left[
+ \left(\frac{k}{3}e^{i\theta}V-\frac{\bar V}{2}\right)
+ (p+2q e^{-i\theta})\right].
+\]
+Using \(3p-kq=1\) and \(4q-kp=0\) gives \eqref{eq:raw-harmonic}.
+The symmetry \((d,W)\mapsto(-d,-W)\) makes the remainder even. All
+remainders here are uniform on the indicated compact angular and path
+intervals for this one fixed smooth matching.
+
+On the outward member the trial has mean angular density
+\(\delta d^2/2+O(d^4)\). In the chart \(Y=W-dV\) the normalized angular
+speed is \(1/R_0+O(d^2)\). The transverse velocity is \(O(d^3)\)
+because \(V\) solves the first variation and that component is odd.
+At \(d=0\) the radial evaluation has a uniform positive transverse
+Hessian near the orbit and a strict gap on its compact complement
+by the centered lower bound preceding this subsection. The normalized trial correction is zero at baseline.
+Smooth dependence thus preserves a positive Hessian on a fixed smaller
+tube and a positive lower bound on its entire closed complement,
+including the cutoff. In Proposition~\ref{prop:trial-curve} the central
+gradient bound is \(D=O(d^2)\), so the Hessian penalty is \(O(d^4)\).
+Restoring physical units gives a corrected lower rate of at least
+\(\pi U/(4\tau)\) for sufficiently small \(d\).
+Closed potential slabs of width \(U/8\), with all ordered pairs retained,
+give a signed cycle mean of at least \(3U/8\) per step, using the weaker
+corrected step bound \(U/2\) in Proposition~\ref{prop:cycle-action}.
+On the neighboring \(h=0\) sphere \eqref{eq:tuned-action}
+gives the genuine closed action \(P_0[-\pi a_\lambda d^2+O(d^4)]<0\).
+Its orbit probability uses its actual traversal time. This sign is
+independent of the primitive.
+
+It remains to see what a single outward-sphere trajectory can lose
+before recovery. On the continued orbit \(\Phi_\tau\) advances the
+angle by \(\pi+O(d^2)\). Integrating \eqref{eq:raw-harmonic} to that
+endpoint gives, on \(h_+\),
+\[
+ I_\tau(\theta)/P_0
+   =d^2\big[\pi\delta/2+2B_*\sin\theta\big]+O(d^4).
+\]
+The endpoint correction has order four because the density is of order
+two. To make two successive steps negative take a small displacement
+along the contracting direction. Put
+\[
+ \theta_j=1/32+j\pi,\qquad m=7/2,\quad
+ e_*=\sqrt{\frac{k+m}{2k}}+i\sqrt{\frac{k-m}{2k}},\qquad
+ u_j=e^{-i\theta_j/2}e_*,\quad \rho=e^{-\pi\Gamma}.
+\]
+Here \(e_*\) has exponent \(-\Gamma\) in the rotating frame. At angle
+\(\theta_0\) join the continued orbit to the point \(x_d\) by the path
+\(C_d(s)\) with \(W=W_{d,h_+}(\theta_0)+dsu_0\),
+\(0\le s\le s_*=1/(2k)\). Its successive images \(F^j C_d\) for
+\(j=0,1,2\) have
+\[
+ \theta=\theta_j+O(d^2),\qquad
+ W=d\big[V(\theta_j)+s\rho^ju_j\big]+O(d^3).
+\]
+These expansions hold after one \(s\)-derivative, by smooth dependence
+over the two fixed time intervals. The angular speed has zero first
+transverse variation at baseline, so the angular linearization above
+indeed gives this fixed-time displacement.
+
+Let \(J_j\) be the integral of the normalized radial primitive
+\(\lambda_G\) along \(F^j C_d\). Since
+\(d(I_\tau/P_0)=F^*\lambda_G-\lambda_G\) on the sphere, the change of
+step action from the original orbit to the displaced endpoint is exactly
+\(P_0(J_{j+1}-J_j)\). On each of these paths the pure and cutoff terms
+in the primitive are \(O(d^4)\). In the mixed term use
+\(\operatorname{Im}(e^{i\theta_j}u_j^2)=\Gamma/k\) to obtain
+\begin{align*}
+ J_j&=d^2 E_j+O(d^4),&
+ E_j&=C_j s_*\rho^j-\frac{\Gamma}{6}s_*^2\rho^{2j},\\
+ C_j&=\operatorname{Re}\left[i\left(\frac{k}{3}e^{i\theta_j}V(\theta_j)
+             -\frac{\overline{V(\theta_j)}}2\right)u_j\right].
+\end{align*}
+In particular \(I_\tau(F^j x_d)/(P_0d^2)\) has constant term
+\(\pi\delta/2+2B_*\sin\theta_j+E_{j+1}-E_j\), for \(j=0,1\).
+The second reference step starts at the actual first image, of angle
+\(\theta_1+O(d^2)\). Substitution of \(\theta_1\) in its order-\(d^2\)
+harmonic changes the action by \(O(d^4)\).
+
+For clarity about the strict signs, write \(D_k=k^2-12\). One has
+\(1/(3k)<B_*<3/(8k)\), \(|C_j|<1/2\), and \(\rho<10^{-4}\).
+Direct substitution gives
+\[
+ C_0=\operatorname{Im}\left[
+ \left(\frac{k^2-6}{3D_k}e^{-i/64}+
+             \frac{5k}{6D_k}e^{i/64}\right)e_*\right]>5/24 .
+\]
+Indeed the imaginary part of \(e^{-i/64}e_*\) exceeds
+\((2/3)(1-1/(2\cdot64^2))-1/64>5/8\), and the second summand is
+positive. Hence \(E_0>1/(16k)\) and
+\(|E_1|+|E_2|<1/(1000k)\). Using
+\(31/1000<\sin(1/32)<1/32\), the two constant terms are less than
+\(-1/(60k)\) and \(-3/(1000k)\), respectively. Taking \(d\) smaller
+once preserves both strict signs in the exact flow. Thus \(x_d\) and
+\(Fx_d\) belong to \(\{I_\tau<0\}\), even though every invariant mean
+on this very sphere is positive. The distinction concerns first return
+to the full set of adverse starts. For a small transverse disk about
+the negative start at angle \(-\pi/2\), one can keep the corrected
+potential's oscillation below \(U/8\) and exclude returns through
+time \(\tau/2\) by a flow box and compact separation along the simple
+orbit. Equation~\eqref{eq:trial-action} then makes each actual return
+to that disk earn at least \((\pi-1)U/8>0\).
 
 \section{Measuring a change of enclosing ball}\label{sec:boundary-distance}
 

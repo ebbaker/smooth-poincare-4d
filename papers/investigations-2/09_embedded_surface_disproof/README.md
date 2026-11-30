@@ -1,6 +1,6 @@
 # Embedded surfaces and a disproof of smooth Poincaré
 
-Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict native genus saving or a closed filtered invariant? The initial disk target is Dunfield–Gong's $16n68278$ in the ordinary four-ball. The branch compares a finished geometric construction and its independent obstruction on the same signed data.
+Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict native genus saving or a closed filtered invariant? The current comparison uses the same row-1 ribbon disk for K13n3162 and the same signed gluing to friend #75 for both obstruction and recognition. The ordinary-ball disk search for $16n68278$ remains a separate route.
 
 29 November 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving configuration unavailable. SP4-ESD setup and initial draft on baseline `6949662ad1be`. The [opening note](brainstorm/notes/01_OPENING_20261129.md) records the choice.
 
@@ -12,7 +12,7 @@ The lead owns the end-to-end disproof and can change avenues after activation un
 
 ## Searches by candidate
 
-The [examples directory](examples/README.md) collects the signed inputs, results and outstanding tests for each candidate. Both branches use the [same disk, gluing and marking conventions](examples/INPUTS.md). Start with the [native Miller–Schupp sphere](examples/miller_schupp_native/README.md) for an already specified closed input, or the [28-crossing friend of K13n3162](examples/K13n3162/README.md) for a tractable knot test.
+The [examples directory](examples/README.md) collects the signed inputs, results and outstanding tests for each candidate. Both branches use the [same disk, gluing and marking conventions](examples/INPUTS.md). On #75 the positive even coordinate measured zero on both signed recipient diagrams. The $+3$ trefoil has geometric minimum two passages against cap 2 in their two-component sublink. A simultaneous handle cancellation and ordinary sliceness of the recipient remain open. [Case dossier](examples/K13n3162/friend_75/README.md) · [Next marked move](continuation-notes/CLOSING_CAP2_PASSAGES_20261130.md) · [Native Miller–Schupp alternative](examples/miller_schupp_native/README.md)
 
 The [review of Niedbala Giraudin’s proof](reviews/codex/GIRAUDIN_17NH0010647_20261130.md) checks smooth nonsliceness of `17nh_0010647`. The [signed surgery calculations](examples/17nh_0010647/negative_chain/README.md) also account for the remaining friends in the recorded sample.
 
@@ -23,6 +23,6 @@ The [review of Niedbala Giraudin’s proof](reviews/codex/GIRAUDIN_17NH0010647_2
 
 Every nontrivial connected sum with the signed knot is excluded as a one-fusion midpoint. The new upper movie has a [prime satellite midpoint](reviews/E26_AXIS_PATTERN_REPLAY.md). The independent [native genus test](reviews/E23_NATIVE_FORM_REPLAY.md) prescribes the signed rank-two covering form. [Prime-satellite closing](continuation-notes/CLOSING_PRIME_SATELLITE_20261129.md) · [Composite obstruction](reviews/E20_ONE_CROSSING_REPLAY.md)
 
-The [current closing](continuation-notes/CLOSING_REMOTE_STEM_20261129.md) records the two nonsplit links on the remote returning edge, the rank-three native obstruction to every single compression of the displayed source, and the framed order-four tower on the original opposite-switch immersion. The [two-switch closing](continuation-notes/CLOSING_TWO_SWITCH_LINK_20261129.md) retains the exact signed Floer calculation and product-return coverage.
+The [29 November closing](continuation-notes/CLOSING_REMOTE_STEM_20261129.md) records the two nonsplit links on the remote returning edge, the rank-three native obstruction to every single compression of the displayed source, and the framed order-four tower on the original opposite-switch immersion. The [two-switch closing](continuation-notes/CLOSING_TWO_SWITCH_LINK_20261129.md) retains the exact signed Floer calculation and product-return coverage.
 
-The [signed-friend continuation](continuation-notes/SIGNED_FRIEND_OBSTRUCTIONS_AND_NEXT_CASES_20261130.md) picks up after the 17-crossing proof and directs the next session to the paired tests on the same ribbon input.
+The [17-crossing handoff](continuation-notes/SIGNED_FRIEND_OBSTRUCTIONS_AND_NEXT_CASES_20261130.md) records the signed path test for a new member of that class. The [current continuation](continuation-notes/CONTINUATION.md) links the #75 restart and the distinct reserve cases.

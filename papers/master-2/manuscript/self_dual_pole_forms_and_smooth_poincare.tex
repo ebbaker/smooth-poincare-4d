@@ -11,7 +11,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \title{Self-dual forms with a pole and the smooth\\four-dimensional Poincar\'e conjecture}
 \author{Edward B. Baker III}
-\date{Working draft, 29 November 2026}
+\date{Working draft, 30 November 2026}
 
 \begin{document}
 \maketitle
@@ -35,6 +35,10 @@ gives a signed test for nonvanishing on conformally flat domains.
 We also prove that a three-sphere enclosing all zeros with positive
 characteristic action bounds a smooth ball on its pole side. Thus its
 compact inside has exactly the smooth type of a coordinate puncture.
+On a prepared twisted tube, an enclosing ball obtained by attaching a
+spanning disk can have a polar orbit of positive action and an invariant
+probability of strictly negative mean action even when the attachment
+meets every old equatorial characteristic.
 For a single twisted zero circle in a marked positive cap, we characterize
 a smooth boundary collar of a current of meridional degree one by a local
 energy test. Each prescribed pair of points away from the zeros lies on
@@ -394,6 +398,19 @@ vector field determined by \(\iota_Qv=\omega|_H\). The action of a
 \(Q\)-invariant probability measure \(\mu\) is
 \(\mathcal A(\mu)=\int_H\alpha(Q)\,d\mu\). Adding an exact form to the
 primitive preserves the action by flow invariance.
+The set \(\mathcal P_Q(H)\) of invariant probabilities is weakly compact.
+It is nonempty because \(\mathcal L_Qv=d(\omega|_H)=0\). The least action
+\(m(H,v)=\min_{\mu\in\mathcal P_Q(H)}\mathcal A(\mu)\) is therefore attained.
+The normalized volume is one invariant probability, with mean
+\[
+ \frac{\int_H\alpha(Q)v}{\int_H v}
+   =\frac{\int_V\omega\wedge\omega}{\int_H v}>0.
+\]
+The strict condition below is \(m(H,v)>0\). Replacing \(v\) by \(bv\),
+with \(b>0\), replaces \(Q\) by \(Q/b\) and an invariant probability
+\(\mu\) by
+\(b\mu/\int_H b\,d\mu\). The means are divided by the positive
+factor \(\int_H b\,d\mu\), so the sign test is independent of the clock.
 
 \begin{theorem}[The exterior of an enclosing sphere]\label{thm:enclosing}
 If \(\mathcal A(\mu)>0\) for every invariant probability measure on
@@ -474,16 +491,110 @@ Their boundary gluing extends over a ball by Cerf's theorem
 \cite[Theorem~2.4.1]{Eliashberg1992Contact}.
 \end{proof}
 
-This also relates the boundary dynamics to a smooth surface test. In
-an oriented coordinate puncture \(W_M\), mark the outward boundary by
-reflection of the original ball chart to obtain the positive \(S^3\).
-Suppose a signed knot \(K\) bounds a smooth properly embedded oriented
-surface there of genus strictly below its ordinary four-ball genus.
-Then \(M\) is exotic: straightening the removed ball in a standard
-sphere would give a surface for the same \(K\) in \(B^4\). Changing
-the positive identification of \(S^3\) preserves its knot types.
-For every pole form on this \(M\), every smooth ball enclosing its
-zeros must therefore carry a boundary invariant probability measure
+\subsection*{An obstruction from the retained twisted tube}
+
+Fix an original prepared one-circle input in the sense of
+Section~\ref{sec:twisted-current}, with its pole, residue, cap and
+cap-free compact core fixed. On the oriented normal double cover, take
+\(t\bmod 2\ell\), \(N^2=x^2+y^2+z^2\) and \(\phi=\arg(x+iy)\). The deck
+map is \((t,x,y,z)\mapsto(t+\ell,x,-y,-z)\). The exact prepared form is
+\(\omega=dt\wedge df+d\phi\wedge dh\), with \(f=(N^2-3z^2)/2\) and
+\(h=z(x^2+y^2)\) \cite[equation~(1.1) and \S1(c)]{Taubes1998Structure}.
+The cap calculation in Section~\ref{sec:twisted-current} gives the
+ambient period \(P=\int_Z\alpha>0\) in this orientation. Put
+\(a=P/\ell\). The smooth tube primitive \((a-f)dt-h\,d\phi\) differs
+from the given primitive by an exact form, since their periods on the
+core agree. Extend this exact correction by cutoff on a larger
+retained tube. The compact core on the uncapped puncture carries the
+same form and period as the capped calculation.
+
+There is a cap-free parametrized smooth ball containing \(Z\) whose
+boundary keeps the rim \(N=r\) outside a narrow equatorial belt. To
+construct it, prescribe an inward radial collar of a spanning disk
+whose equatorial angle traverses \(2\pi\) over \(0\le t\le\ell\), with
+all positive-order derivatives of the angle zero at the endpoints,
+then extend by the deck rule. In the simply connected core a homotopy
+of the circle to a small planar circle can be made an isotopy by
+relative general position. The equal-time double-point domain has
+dimension three and the diagonal has codimension four. Extend the
+isotopy to the ambient interior and pull back a planar disk. The
+oriented normal bundle of the circle is trivial. Its inward unit
+normal sections are homotopic since \(\pi_1(S^2)=0\), so local isotopy
+extension matches the prescribed disk collar
+\cite[ch.~3, \S2, Theorem~2.7 and ch.~8, \S1, Theorems~1.3, 1.5]{Hirsch1976DifferentialTopology}.
+For sufficiently small \(r>0\), with \(r^2\le a/2\), the part of the
+disk beyond the radial collar misses the closed tube. The disk
+truncated at \(N=r\) gives an embedded two-handle by a relative normal
+thickening with its disk-induced framing. Its attaching circle is a
+section of the oriented three-ball bundle and crosses one fibre
+two-sphere transversely once. This fibre is the belt sphere of the
+tube's one-handle. Smooth handle cancellation identifies the rounded
+union with a four-ball containing all of \(Z\) in its interior
+\cite[Proposition~4.2.9]{GompfStipsicz1999Kirby}.
+By choosing the thickening and rounding sufficiently small, the
+change of the rim lies in an arbitrarily narrow equatorial belt.
+Every old equatorial characteristic has constant lifted angle and
+meets the attaching circle, now interior to the ball, during a
+traversal of the sweep.
+
+On the retained outward rim use the volume
+\(v=-r\,dt\wedge d\phi\wedge dz\), smooth through the poles and
+extended positively over the new boundary. The restricted two-form is
+\(-3z\,dt\wedge dz+(r^2-3z^2)d\phi\wedge dz\), so
+\[
+ Q=\frac{3z^2-r^2}{r}\,\partial_t-\frac{3z}{r}\,\partial_\phi,
+ \qquad
+ G_r(z)=\alpha(Q)=\frac{r^4+3z^4}{2r}
+                       +a\frac{3z^2-r^2}{r}.
+\]
+The evaluation follows by substituting \(f=(r^2-3z^2)/2\) and
+\(h=z(r^2-z^2)\) in the tube primitive. Each full sheet at fixed
+\(0<z<r\) projects injectively to a latitude torus. If the torus is
+retained, normalized angular measure is invariant for the
+constant-coefficient field and has mean \(G_r(z)\). The polar orbit
+has positive mean
+\(2r(a+r^2)\). Let \(\sigma=a/r^2\) and \(\xi=z^2/r^2\). The normalized
+mean is \(G_r/r^3=(1+3\xi^2)/2+\sigma(3\xi-1)\), which increases
+strictly and changes sign at
+\[
+ \xi_*=-\sigma+\sqrt{\sigma^2+(2\sigma-1)/3}\in(0,1/3).
+\]
+Any enclosing boundary that keeps the cooriented rim on
+\(|z|>wr\) with \(w<\sqrt{\xi_*}\) retains a torus of negative mean.
+At equality the limiting torus is included by closedness and its
+cooriented tangent planes agree by smoothness, giving zero mean.
+Thus the constructed ball, with its belt chosen below the threshold,
+has \(m(H,v)<0\) despite the positive volume and polar means.
+
+There is also an obstruction to sufficiently thin attachments along
+any fixed smooth longitude of the rim. In an open band of positive
+latitudes of negative mean, the characteristic rotation number after
+a decreasing double traversal is \(-3\ell z/[\pi(r^2-3z^2)]\). It
+varies strictly with latitude. The squared height \(z^2\) is smooth
+on the longitude and its critical values form a compact null set by
+Sard's theorem. Thus the band contains an open interval of regular
+latitudes, on which some rotation number is rational. The longitude
+meets the corresponding torus in finitely many
+points, so some closed characteristic on that torus has positive
+clearance from the longitude. A modification narrower than this
+clearance leaves its strictly negative action unchanged. The width
+depends on the fixed longitude. For a different inside or a wider belt,
+the altered boundary needs its own geometric action estimate.
+The \href{../08_last_circle_proof/last_circle_and_smooth_recognition.pdf}{Investigation~08 manuscript}
+gives the full proof and the trial-loop and return analysis.
+
+\subsection*{Consequences for embedded surfaces}
+
+The exterior theorem also relates the boundary dynamics to a smooth
+surface test. In an oriented coordinate puncture \(W_M\), mark the
+outward boundary by reflection of the original ball chart to obtain
+the positive \(S^3\). Suppose a signed knot \(K\) bounds a smooth
+properly embedded oriented surface there of genus strictly below its
+ordinary four-ball genus. Then \(M\) is exotic: straightening the removed
+ball in a standard sphere would give a surface for the same \(K\) in
+\(B^4\). Changing the positive identification of \(S^3\) preserves its
+knot types. For every pole form on this \(M\), every smooth ball enclosing
+its zeros must therefore carry a boundary invariant probability measure
 of nonpositive action. The quantifier ranges over all such balls;
 one observed orbit of nonpositive action on a chosen boundary gives
 no genus discrepancy.
@@ -592,7 +703,7 @@ A compactly supported family on the standard sphere illustrates a second
 way to bound a fixed direction using the flat transfer multiplier.
 Appendix~\ref{sec:graph} records this example and its normalization.
 
-\section{The boundary of the current at a single twisted circle}
+\section{The boundary of the current at a single twisted circle}\label{sec:twisted-current}
 
 Take a transverse input with one twisted zero circle $Z$ and an exact
 Taubes tube there. Straighten only its distant end as above. In the
@@ -1222,7 +1333,7 @@ the projective cap beyond this interface contributes no volume to
 
 \section{A branched-cover obstruction to a marked genus reduction}
 
-The surface comparison following Corollary~\ref{cor:ball-measures}
+The surface consequence of Corollary~\ref{cor:ball-measures}
 leads to an independent question. Can one obtain a punctured torus
 in a given coordinate puncture by reversing surgery on a genus-two
 surface in the ordinary ball? First consider the cost of changing the
@@ -1501,6 +1612,11 @@ unavailable. The companion pole manuscript identifies the fibre
 identities and the smooth Hodge construction checked in Lean.
 The global pole and recognition arguments, the collar criterion and
 the signed placement obstructions are written mathematical proofs.
+
+The 30 November revision at \texttt{3d3099cedac4} integrates the
+retained-tube action obstruction derived and independently replayed
+in investigation~08. OpenAI Codex assisted with the integration.
+The exact serving variant and effort were unavailable.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

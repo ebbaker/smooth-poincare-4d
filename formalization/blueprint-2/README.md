@@ -41,3 +41,5 @@ The [register](../investigations-2/research-progress/REGISTER.md) records the ex
 Prepared for Edward B. Baker III, 29 November 2026 (America/New_York), with OpenAI Codex assistance. Exact serving configuration unavailable.
 
 The partition and physical-dual milestone adds the finite core and sphere cutoffs, completed radius isometry, complex partition operator and distributional representatives. Its two midpoint nodes distinguish the harmonic primitive on the puncture from the extension of a negative two-form to the closed manifold. [Derivation and unformalized inputs](../investigations-2/01_pole_space_and_recognition/notes/B02_PARTITION_AND_PHYSICAL_DUAL_20261130.md)
+
+The atlas and Green milestone links the concrete source and target norms, weak Levi–Civita derivative and full physical transpose to the conditional inverse. The two geometric nodes treat harmonic uniqueness on the puncture and the shrinking-ball test at the compact pole. [B02 derivation](../investigations-2/01_pole_space_and_recognition/notes/B02_ATLAS_JETS_AND_GREEN_20261130.md) · [Verification](../investigations-2/numerics/ATLAS_GREEN_VERIFICATION_20261130.md)

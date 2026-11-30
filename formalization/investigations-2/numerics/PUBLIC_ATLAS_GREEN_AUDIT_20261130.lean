@@ -1,0 +1,440 @@
+import SmoothPoincare
+
+-- Public per-module constant tables, including generated declarations, and three new exports in prior modules.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.WeightedAtlasApplication
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSourceCoordinates
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSourceCoordinates
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSourceCoordinates.match_1_1
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSourceCoordinates.match_1_1
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreTargetCoordinates
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreTargetCoordinates
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_physical_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_physical_inputs
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.linkSourceCoordinates
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.linkSourceCoordinates
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.linkSourceCoordinates.match_1_1
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.linkSourceCoordinates.match_1_1
+#check @SmoothPoincare.MasterTwo.markedGauge_jet_and_transpose
+#print axioms SmoothPoincare.MasterTwo.markedGauge_jet_and_transpose
+
+-- SmoothPoincare.MasterTwo.WeightedAtlasRealization
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.L
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.L
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.casesOn
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.casesOn
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.changeover
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.changeover
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexFredholm_iff
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexFredholm_iff
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_test
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_test
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.core
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.core
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSupport
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSupport
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.ctorIdx
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.cutoff
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.cutoff
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.derivativeBound
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.derivativeBound
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.derivativeBound_nonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.derivativeBound_nonneg
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.derivative_le
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.derivative_le
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.endSupport
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.endSupport
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.exterior
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.exterior
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.link
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.link
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.inj
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.inj
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.injEq
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.noConfusionType
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.realOperator
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.realOperator
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.rec
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.rec
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.recOn
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.recOn
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceCylinder
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceCylinder
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceExterior
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceExterior
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceModel
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceModel
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceModel_spec
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.sourceModel_spec
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source_pairing
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source_pairing
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.stationary
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.stationary
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.t
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.t
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.target
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.target
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.targetCylinder
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.targetCylinder
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.target_spec
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.target_spec
+#check @SmoothPoincare.MasterTwo.nonempty_markedFiniteAtlasNorms
+#print axioms SmoothPoincare.MasterTwo.nonempty_markedFiniteAtlasNorms
+
+-- SmoothPoincare.MasterTwo.WeightedCommonExterior
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_uniformSourceProductNorm
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_uniformSourceProductNorm
+#check @SmoothPoincare.MasterTwo.reweightedSourceOverlap
+#print axioms SmoothPoincare.MasterTwo.reweightedSourceOverlap
+#check @SmoothPoincare.MasterTwo.reweightedSourceOverlap.eq_1
+#print axioms SmoothPoincare.MasterTwo.reweightedSourceOverlap.eq_1
+
+-- SmoothPoincare.MasterTwo.WeightedCompactPoleTests
+#check @SmoothPoincare.MasterTwo.compactPoleBallVolume
+#print axioms SmoothPoincare.MasterTwo.compactPoleBallVolume
+#check @SmoothPoincare.MasterTwo.compactPoleBallVolume_cutoff_estimates
+#print axioms SmoothPoincare.MasterTwo.compactPoleBallVolume_cutoff_estimates
+#check @SmoothPoincare.MasterTwo.compactPoleBallVolume_dominated
+#print axioms SmoothPoincare.MasterTwo.compactPoleBallVolume_dominated
+#check @SmoothPoincare.MasterTwo.compactPoleBallVolume_weak_test
+#print axioms SmoothPoincare.MasterTwo.compactPoleBallVolume_weak_test
+#check @SmoothPoincare.MasterTwo.compactPoleCutoff
+#print axioms SmoothPoincare.MasterTwo.compactPoleCutoff
+#check @SmoothPoincare.MasterTwo.compactPoleCutoff_derivative_bound
+#print axioms SmoothPoincare.MasterTwo.compactPoleCutoff_derivative_bound
+#check @SmoothPoincare.MasterTwo.compactPoleJacobian
+#print axioms SmoothPoincare.MasterTwo.compactPoleJacobian
+#check @SmoothPoincare.MasterTwo.compactPoleJacobian_ball
+#print axioms SmoothPoincare.MasterTwo.compactPoleJacobian_ball
+#check @SmoothPoincare.MasterTwo.compactPoleJacobian_lintegral
+#print axioms SmoothPoincare.MasterTwo.compactPoleJacobian_lintegral
+#check @SmoothPoincare.MasterTwo.compactPoleUnitCutoff
+#print axioms SmoothPoincare.MasterTwo.compactPoleUnitCutoff
+#check @SmoothPoincare.MasterTwo.compactPoleUnitCutoff_inner
+#print axioms SmoothPoincare.MasterTwo.compactPoleUnitCutoff_inner
+#check @SmoothPoincare.MasterTwo.compactPoleUnitCutoff_outer
+#print axioms SmoothPoincare.MasterTwo.compactPoleUnitCutoff_outer
+#check @SmoothPoincare.MasterTwo.compactPoleUnitCutoff_smooth
+#print axioms SmoothPoincare.MasterTwo.compactPoleUnitCutoff_smooth
+
+-- SmoothPoincare.MasterTwo.WeightedCoreChartBounds
+#check @SmoothPoincare.MasterTwo.CoreJetArray
+#print axioms SmoothPoincare.MasterTwo.CoreJetArray
+#check @SmoothPoincare.MasterTwo.coreJetQuadratic
+#print axioms SmoothPoincare.MasterTwo.coreJetQuadratic
+#check @SmoothPoincare.MasterTwo.coreJetQuadratic.congr_simp
+#print axioms SmoothPoincare.MasterTwo.coreJetQuadratic.congr_simp
+#check @SmoothPoincare.MasterTwo.coreJetQuadratic_compact_bounds
+#print axioms SmoothPoincare.MasterTwo.coreJetQuadratic_compact_bounds
+#check @SmoothPoincare.MasterTwo.coreOrdinaryJet
+#print axioms SmoothPoincare.MasterTwo.coreOrdinaryJet
+#check @SmoothPoincare.MasterTwo.coreOrdinaryJet_energy
+#print axioms SmoothPoincare.MasterTwo.coreOrdinaryJet_energy
+
+-- SmoothPoincare.MasterTwo.WeightedCoreChartJet
+#check @DifferentialGeometry.PartialDiffeomorph.extChartAt.congr_simp
+#print axioms DifferentialGeometry.PartialDiffeomorph.extChartAt.congr_simp
+#check @SmoothPoincare.MasterTwo.coreCoordinateSourceEnergy
+#print axioms SmoothPoincare.MasterTwo.coreCoordinateSourceEnergy
+#check @SmoothPoincare.MasterTwo.coreCoordinateSourceEnergy_eq
+#print axioms SmoothPoincare.MasterTwo.coreCoordinateSourceEnergy_eq
+#check @SmoothPoincare.MasterTwo.coreCoordinateSourceEnergy_lintegral
+#print axioms SmoothPoincare.MasterTwo.coreCoordinateSourceEnergy_lintegral
+#check @SmoothPoincare.MasterTwo.coreCoordinateSourceJet_localize
+#print axioms SmoothPoincare.MasterTwo.coreCoordinateSourceJet_localize
+
+-- SmoothPoincare.MasterTwo.WeightedCoreTargetTrivialization
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.exists_projectedChartFrame
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.exists_projectedChartFrame
+#check @SmoothPoincare.MasterTwo.exists_markedCoreProjectedFrame
+#print axioms SmoothPoincare.MasterTwo.exists_markedCoreProjectedFrame
+#check @SmoothPoincare.MasterTwo.markedCoreChart
+#print axioms SmoothPoincare.MasterTwo.markedCoreChart
+#check @SmoothPoincare.MasterTwo.markedCoreChart.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedCoreChart.congr_simp
+#check @SmoothPoincare.MasterTwo.markedCoreCoframe
+#print axioms SmoothPoincare.MasterTwo.markedCoreCoframe
+#check @SmoothPoincare.MasterTwo.markedCoreCoframe.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedCoreCoframe.congr_simp
+#check @SmoothPoincare.MasterTwo.markedCoreCoframe_apply
+#print axioms SmoothPoincare.MasterTwo.markedCoreCoframe_apply
+#check @SmoothPoincare.MasterTwo.markedCoreProjectedRead
+#print axioms SmoothPoincare.MasterTwo.markedCoreProjectedRead
+#check @SmoothPoincare.MasterTwo.markedCoreProjectedRead.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedCoreProjectedRead.eq_1
+#check @SmoothPoincare.MasterTwo.markedCoreProjectedRead_energy
+#print axioms SmoothPoincare.MasterTwo.markedCoreProjectedRead_energy
+#check @SmoothPoincare.MasterTwo.markedCoreProjectedRead_reconstructs
+#print axioms SmoothPoincare.MasterTwo.markedCoreProjectedRead_reconstructs
+#check @SmoothPoincare.MasterTwo.markedCoreProjectedRead_smoothOn
+#print axioms SmoothPoincare.MasterTwo.markedCoreProjectedRead_smoothOn
+#check @SmoothPoincare.MasterTwo.markedCoreProjectedScalarEnergy_bounds
+#print axioms SmoothPoincare.MasterTwo.markedCoreProjectedScalarEnergy_bounds
+#check @SmoothPoincare.MasterTwo.markedCoreTargetGram
+#print axioms SmoothPoincare.MasterTwo.markedCoreTargetGram
+#check @SmoothPoincare.MasterTwo.markedCoreTargetGram_compact_bounds
+#print axioms SmoothPoincare.MasterTwo.markedCoreTargetGram_compact_bounds
+#check @SmoothPoincare.MasterTwo.markedCoreTargetGram_posDef
+#print axioms SmoothPoincare.MasterTwo.markedCoreTargetGram_posDef
+#check @SmoothPoincare.MasterTwo.markedCoreTargetGram_smooth
+#print axioms SmoothPoincare.MasterTwo.markedCoreTargetGram_smooth
+
+-- SmoothPoincare.MasterTwo.WeightedFullGreen
+#check @SmoothPoincare.MasterTwo.MarkedCompactStokes
+#print axioms SmoothPoincare.MasterTwo.MarkedCompactStokes
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedValue.ker_iff_fullTranspose
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedValue.ker_iff_fullTranspose
+#check @SmoothPoincare.MasterTwo.markedCompactStokes
+#print axioms SmoothPoincare.MasterTwo.markedCompactStokes
+#check @SmoothPoincare.MasterTwo.markedCompactStokes_of_divergence
+#print axioms SmoothPoincare.MasterTwo.markedCompactStokes_of_divergence
+#check @SmoothPoincare.MasterTwo.markedFullGreen_with_defect
+#print axioms SmoothPoincare.MasterTwo.markedFullGreen_with_defect
+#check @SmoothPoincare.MasterTwo.markedFullTranspose
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose
+#check @SmoothPoincare.MasterTwo.markedFullTranspose.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose.congr_simp
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_green
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_green
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_isMarkedTransposeTest
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_isMarkedTransposeTest
+#check @SmoothPoincare.MasterTwo.markedFullTranspose_isMarkedTransposeTest_iff
+#print axioms SmoothPoincare.MasterTwo.markedFullTranspose_isMarkedTransposeTest_iff
+#check @SmoothPoincare.MasterTwo.markedNegativeCodifferential
+#print axioms SmoothPoincare.MasterTwo.markedNegativeCodifferential
+#check @SmoothPoincare.MasterTwo.markedNegativeCodifferential.congr_simp
+#print axioms SmoothPoincare.MasterTwo.markedNegativeCodifferential.congr_simp
+#check @SmoothPoincare.MasterTwo.markedNegativeCodifferential_pair
+#print axioms SmoothPoincare.MasterTwo.markedNegativeCodifferential_pair
+#check @SmoothPoincare.MasterTwo.markedTopCoefficient
+#print axioms SmoothPoincare.MasterTwo.markedTopCoefficient
+#check @SmoothPoincare.MasterTwo.markedTopCoefficient.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedTopCoefficient.eq_1
+#check @SmoothPoincare.MasterTwo.markedTopCoefficient_exteriorDerivative_chart
+#print axioms SmoothPoincare.MasterTwo.markedTopCoefficient_exteriorDerivative_chart
+#check @SmoothPoincare.MasterTwo.markedTransposeTests
+#print axioms SmoothPoincare.MasterTwo.markedTransposeTests
+#check @SmoothPoincare.MasterTwo.markedTransposeTests_of_stokes
+#print axioms SmoothPoincare.MasterTwo.markedTransposeTests_of_stokes
+
+-- SmoothPoincare.MasterTwo.WeightedLinkChartDensity
+#check @SmoothPoincare.MasterTwo.isOpen_markedLinkSectorSource
+#print axioms SmoothPoincare.MasterTwo.isOpen_markedLinkSectorSource
+#check @SmoothPoincare.MasterTwo.markedLinkChartHaarDensity
+#print axioms SmoothPoincare.MasterTwo.markedLinkChartHaarDensity
+#check @SmoothPoincare.MasterTwo.markedLinkChartHaarDensity_compact_bounds
+#print axioms SmoothPoincare.MasterTwo.markedLinkChartHaarDensity_compact_bounds
+#check @SmoothPoincare.MasterTwo.markedLinkChartHaarDensity_contDiffOn
+#print axioms SmoothPoincare.MasterTwo.markedLinkChartHaarDensity_contDiffOn
+#check @SmoothPoincare.MasterTwo.markedLinkChartHaarDensity_pos
+#print axioms SmoothPoincare.MasterTwo.markedLinkChartHaarDensity_pos
+#check @SmoothPoincare.MasterTwo.markedLinkChart_toSphere_image
+#print axioms SmoothPoincare.MasterTwo.markedLinkChart_toSphere_image
+#check @SmoothPoincare.MasterTwo.markedLinkChart_toSphere_lintegral
+#print axioms SmoothPoincare.MasterTwo.markedLinkChart_toSphere_lintegral
+#check @SmoothPoincare.MasterTwo.markedLinkChart_toSphere_map
+#print axioms SmoothPoincare.MasterTwo.markedLinkChart_toSphere_map
+#check @SmoothPoincare.MasterTwo.markedLinkChart_toSphere_map.match_1_7
+#print axioms SmoothPoincare.MasterTwo.markedLinkChart_toSphere_map.match_1_7
+#check @SmoothPoincare.MasterTwo.markedLinkChart_toSphere_map.match_1_9
+#print axioms SmoothPoincare.MasterTwo.markedLinkChart_toSphere_map.match_1_9
+#check @SmoothPoincare.MasterTwo.markedLinkSectorMap
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorMap
+#check @SmoothPoincare.MasterTwo.markedLinkSectorMap_absDet
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorMap_absDet
+#check @SmoothPoincare.MasterTwo.markedLinkSectorMap_fderiv
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorMap_fderiv
+#check @SmoothPoincare.MasterTwo.markedLinkSectorMap_fderiv_surjective
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorMap_fderiv_surjective
+#check @SmoothPoincare.MasterTwo.markedLinkSectorMap_injOn
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorMap_injOn
+#check @SmoothPoincare.MasterTwo.markedLinkSectorMap_smoothOn
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorMap_smoothOn
+#check @SmoothPoincare.MasterTwo.markedLinkSectorSource
+#print axioms SmoothPoincare.MasterTwo.markedLinkSectorSource
+
+-- SmoothPoincare.MasterTwo.WeightedLinkChartJet
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.logChartPotential_bounds
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.logChartPotential_bounds
+#check @SmoothPoincare.MasterTwo.markedLinkUnitDifferential
+#print axioms SmoothPoincare.MasterTwo.markedLinkUnitDifferential
+#check @SmoothPoincare.MasterTwo.markedLinkUnitDifferential_compact_bounds
+#print axioms SmoothPoincare.MasterTwo.markedLinkUnitDifferential_compact_bounds
+#check @SmoothPoincare.MasterTwo.markedLogChartMap
+#print axioms SmoothPoincare.MasterTwo.markedLogChartMap
+#check @SmoothPoincare.MasterTwo.markedLogChartMap_apply
+#print axioms SmoothPoincare.MasterTwo.markedLogChartMap_apply
+#check @SmoothPoincare.MasterTwo.markedLogChartMap_hasFDerivAt
+#print axioms SmoothPoincare.MasterTwo.markedLogChartMap_hasFDerivAt
+#check @SmoothPoincare.MasterTwo.markedLogChartMap_pullback
+#print axioms SmoothPoincare.MasterTwo.markedLogChartMap_pullback
+
+-- SmoothPoincare.MasterTwo.WeightedMarkedCylinderIntegral
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_exteriorPairingIntegral
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_exteriorPairingIntegral
+
+-- SmoothPoincare.MasterTwo.WeightedMidpointGeometry
+#check @SmoothPoincare.MasterTwo.polePotentialSharp_exteriorDerivative_ofFunction
+#print axioms SmoothPoincare.MasterTwo.polePotentialSharp_exteriorDerivative_ofFunction
+
+-- SmoothPoincare.MasterTwo.WeightedMidpointHarmonic
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_exterior
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.eventually_exterior
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_exact_primitive_zero
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_exact_primitive_zero
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.tendsto_of_uniform_rays
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.tendsto_of_uniform_rays
+#check @SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_zero_of_limit
+#print axioms SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_zero_of_limit
+#check @SmoothPoincare.MasterTwo.midpoint_harmonic_eq_limit
+#print axioms SmoothPoincare.MasterTwo.midpoint_harmonic_eq_limit
+#check @SmoothPoincare.MasterTwo.midpoint_harmonic_truncation
+#print axioms SmoothPoincare.MasterTwo.midpoint_harmonic_truncation
+
+-- SmoothPoincare.MasterTwo.WeightedPartitionCutoffBound
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_markedPartitionPhysicalCutoffBound
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_markedPartitionPhysicalCutoffBound
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_markedPartitionScaledCutoffBound
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_markedPartitionScaledCutoffBound
+#check @SmoothPoincare.MasterTwo.exists_scaledDerivative_bound_of_homogeneous
+#print axioms SmoothPoincare.MasterTwo.exists_scaledDerivative_bound_of_homogeneous
+
+-- SmoothPoincare.MasterTwo.WeightedPartitionFrames
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.exists_negativeOrthonormalCoordinates
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.exists_negativeOrthonormalCoordinates
+#check @SmoothPoincare.MasterTwo.exists_markedCoordinateTargetPairing
+#print axioms SmoothPoincare.MasterTwo.exists_markedCoordinateTargetPairing
+#check @SmoothPoincare.MasterTwo.exists_markedPartitionTargetCylinderIntegral
+#print axioms SmoothPoincare.MasterTwo.exists_markedPartitionTargetCylinderIntegral
+#check @SmoothPoincare.MasterTwo.exists_markedPartitionTargetFrames
+#print axioms SmoothPoincare.MasterTwo.exists_markedPartitionTargetFrames
+#check @SmoothPoincare.MasterTwo.finiteOrderZeroCoordinatePairing
+#print axioms SmoothPoincare.MasterTwo.finiteOrderZeroCoordinatePairing
+#check @SmoothPoincare.MasterTwo.markedCoordinateTargetPatch
+#print axioms SmoothPoincare.MasterTwo.markedCoordinateTargetPatch
+#check @SmoothPoincare.MasterTwo.markedCorePartitionTargetPairing
+#print axioms SmoothPoincare.MasterTwo.markedCorePartitionTargetPairing
+#check @SmoothPoincare.MasterTwo.markedCorePartitionTargetPairing.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedCorePartitionTargetPairing.eq_1
+#check @SmoothPoincare.MasterTwo.markedCorePartitionTargetPairing_apply
+#print axioms SmoothPoincare.MasterTwo.markedCorePartitionTargetPairing_apply
+#check @SmoothPoincare.MasterTwo.markedCorePartitionTarget_integral
+#print axioms SmoothPoincare.MasterTwo.markedCorePartitionTarget_integral
+#check @SmoothPoincare.MasterTwo.markedCoreTargetRead
+#print axioms SmoothPoincare.MasterTwo.markedCoreTargetRead
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing.eq_1
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing_apply
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing_apply
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing_eventually_compare
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing_eventually_compare
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing_exterior
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetEndPairing_exterior
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetFramesEquiv
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetFramesEquiv
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetFramesEquiv_apply_test
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetFramesEquiv_apply_test
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetRead
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetRead
+#check @SmoothPoincare.MasterTwo.markedPartitionTargetRead_apply
+#print axioms SmoothPoincare.MasterTwo.markedPartitionTargetRead_apply
+
+-- SmoothPoincare.MasterTwo.WeightedPartitionPotential
+#check @SmoothPoincare.MasterTwo.IntegratedTestPairing.finite_reconstruction
+#print axioms SmoothPoincare.MasterTwo.IntegratedTestPairing.finite_reconstruction
+#check @SmoothPoincare.MasterTwo.finiteLocalizedOverlap
+#print axioms SmoothPoincare.MasterTwo.finiteLocalizedOverlap
+#check @SmoothPoincare.MasterTwo.finiteLocalizedOverlap.eq_1
+#print axioms SmoothPoincare.MasterTwo.finiteLocalizedOverlap.eq_1
+#check @SmoothPoincare.MasterTwo.markedCutoffDerivativeEnergy
+#print axioms SmoothPoincare.MasterTwo.markedCutoffDerivativeEnergy
+#check @SmoothPoincare.MasterTwo.markedDifferentiatedSource
+#print axioms SmoothPoincare.MasterTwo.markedDifferentiatedSource
+#check @SmoothPoincare.MasterTwo.markedDifferentiatedSource.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedDifferentiatedSource.eq_1
+#check @SmoothPoincare.MasterTwo.markedDifferentiatedSource_core
+#print axioms SmoothPoincare.MasterTwo.markedDifferentiatedSource_core
+#check @SmoothPoincare.MasterTwo.markedDifferentiatedSource_far
+#print axioms SmoothPoincare.MasterTwo.markedDifferentiatedSource_far
+#check @SmoothPoincare.MasterTwo.markedDifferentiatedSource_pairing
+#print axioms SmoothPoincare.MasterTwo.markedDifferentiatedSource_pairing
+#check @SmoothPoincare.MasterTwo.markedLocalizedPotential
+#print axioms SmoothPoincare.MasterTwo.markedLocalizedPotential
+#check @SmoothPoincare.MasterTwo.markedLocalizedPotential_energy_bound
+#print axioms SmoothPoincare.MasterTwo.markedLocalizedPotential_energy_bound
+#check @SmoothPoincare.MasterTwo.markedLocalizedPotential_sum
+#print axioms SmoothPoincare.MasterTwo.markedLocalizedPotential_sum
+
+-- SmoothPoincare.MasterTwo.WeightedPhysicalEllipticity
+#check @SmoothPoincare.MasterTwo.polePotentialSharp_mul
+#print axioms SmoothPoincare.MasterTwo.polePotentialSharp_mul
+
+-- SmoothPoincare.MasterTwo.WeightedSplitPatchSource
+#check @SmoothPoincare.MasterTwo.markedSplitSource
+#print axioms SmoothPoincare.MasterTwo.markedSplitSource
+#check @SmoothPoincare.MasterTwo.markedSplitSource.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedSplitSource.eq_1
+#check @SmoothPoincare.MasterTwo.markedSplitSourceEquiv
+#print axioms SmoothPoincare.MasterTwo.markedSplitSourceEquiv
+#check @SmoothPoincare.MasterTwo.markedSplitSource_end_eq
+#print axioms SmoothPoincare.MasterTwo.markedSplitSource_end_eq
+#check @SmoothPoincare.MasterTwo.markedSplitSource_end_eq_zero
+#print axioms SmoothPoincare.MasterTwo.markedSplitSource_end_eq_zero
+#check @SmoothPoincare.MasterTwo.markedSplitSource_pairing
+#print axioms SmoothPoincare.MasterTwo.markedSplitSource_pairing
+#check @SmoothPoincare.MasterTwo.splitLocalizedOverlap
+#print axioms SmoothPoincare.MasterTwo.splitLocalizedOverlap
+#check @SmoothPoincare.MasterTwo.splitLocalizedOverlap.eq_1
+#print axioms SmoothPoincare.MasterTwo.splitLocalizedOverlap.eq_1
+
+-- SmoothPoincare.MasterTwo.WeightedWeakCovariantJet
+#check @SmoothPoincare.MasterTwo.MarkedSmoothTangentField
+#print axioms SmoothPoincare.MasterTwo.MarkedSmoothTangentField
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.ae_unique
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.ae_unique
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.exists_pointwise
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.exists_pointwise
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.integral_covariantAlong_eq_neg
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.integral_covariantAlong_eq_neg
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.representsMarkedValue
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.representsMarkedValue
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.tendsto_error_sq
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.tendsto_error_sq
+#check @SmoothPoincare.MasterTwo.exists_representsMarkedCovariantJet
+#print axioms SmoothPoincare.MasterTwo.exists_representsMarkedCovariantJet
+#check @SmoothPoincare.MasterTwo.markedCovariantTransposeTest
+#print axioms SmoothPoincare.MasterTwo.markedCovariantTransposeTest
+#check @SmoothPoincare.MasterTwo.markedJetDistance
+#print axioms SmoothPoincare.MasterTwo.markedJetDistance
+#check @SmoothPoincare.MasterTwo.markedJetDistance.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedJetDistance.eq_1
+#check @SmoothPoincare.MasterTwo.markedJetDistance_sq
+#print axioms SmoothPoincare.MasterTwo.markedJetDistance_sq
+#check @SmoothPoincare.MasterTwo.markedSmoothCovariantJet
+#print axioms SmoothPoincare.MasterTwo.markedSmoothCovariantJet
+#check @SmoothPoincare.MasterTwo.markedSmoothPotentialValue
+#print axioms SmoothPoincare.MasterTwo.markedSmoothPotentialValue
+#check @SmoothPoincare.MasterTwo.representsMarkedCovariantJet_smooth
+#print axioms SmoothPoincare.MasterTwo.representsMarkedCovariantJet_smooth

@@ -900,7 +900,7 @@ and zero range annihilator, hence surjectivity.
 \begin{lemma}[The finite atlas norms on the original tests]
 \label{m2:pole-atlas-norms}
 \uses{m2:pole-partition-cover,m2:pole-partition-complex,m2:pole-smooth-pencil}
-\lean{SmoothPoincare.MasterTwo.nonempty_markedFiniteAtlasNorms,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source_pairing,SmoothPoincare.MasterTwo.coreOrdinaryJet_energy,SmoothPoincare.MasterTwo.coreJetQuadratic_compact_bounds,SmoothPoincare.MasterTwo.exists_markedCoreProjectedFrame,SmoothPoincare.MasterTwo.markedCoreProjectedRead_reconstructs,SmoothPoincare.MasterTwo.markedCoreTargetGram_compact_bounds,SmoothPoincare.MasterTwo.exists_markedPartitionTargetCylinderIntegral}
+\lean{SmoothPoincare.MasterTwo.nonempty_markedFiniteAtlasNorms,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source_pairing,SmoothPoincare.MasterTwo.coreOrdinaryJet_energy,SmoothPoincare.MasterTwo.coreJetQuadratic_compact_bounds,SmoothPoincare.MasterTwo.exists_markedCoreProjectedFrame,SmoothPoincare.MasterTwo.markedCoreProjectedRead_reconstructs,SmoothPoincare.MasterTwo.markedCoreTargetGram_compact_bounds,SmoothPoincare.MasterTwo.exists_markedPartitionTargetCylinderIntegral,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreTargetCoordinates,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.coreSourceCoordinates,SmoothPoincare.MasterTwo.markedLinkChart_toSphere_lintegral,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.linkSourceCoordinates}
 \leanok
 One finite cover and one exterior radius work for every weight. Its
 source norm differentiates the cutoff times each global potential.
@@ -918,7 +918,11 @@ The core source retains the physical chart density relative to model Haar
 measure. The reciprocal density in the target pairing cancels that Jacobian. The angular cutoffs are stationary on the far end, so scaling a
 single sphere bounds $r|d\chi|$. Their target integrals have density
 $e^{-2(\eta-1)z}\,dz\,d\sigma$ for $z=\log r$, with polar measure
-$d\sigma$ and target label $\eta$.
+$d\sigma$ and target label $\eta$. On each link chart the radial sector
+Jacobian identifies $d\sigma$ with round chart density against model Haar
+measure. The ordinary log and angular derivatives of each localized
+source coefficient are uniformly comparable to its scaled Cartesian
+derivative on compact link supports, independently of log radius.
 \end{proof}
 
 \begin{lemma}[The physical weak covariant jet]

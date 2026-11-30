@@ -1,5 +1,7 @@
 # Draft history
 
+- **30 November 2026 · Status and manuscript review.** Integrated the signed #75 E01–E03/E05 returns in the [OBS register](research-progress/REGISTER.md). The [plan](research-plan/PLAN.md) and [manuscript](manuscript/obstruction_search.tex) distinguish the completed ordinary-ball coordinate, the sibling’s cap-pair result and the prerequisites for any distinct test. Editorial baseline `3d3099cedac4` with the working-tree cap-2 return.
+
 - **30 November 2026 · OBS-E01/E02/E03/E05.** Two backends agree on the signed integral groups after the cochain-dual torsion shift. Two marked projections gave the same zero even tuple. The first one-curl control and its passing replacement are retained. [Manuscript](manuscript/obstruction_search.tex) · [Receipts](../examples/K13n3162/friend_75/README.md)
 
 - **30 November 2026 · Coverage audit at `5d8c849`.** The [manuscript](manuscript/obstruction_search.tex) now gives the directed implication for every negative sum, the extra signed paths for #13 and #20, the limits of the shared-software verification, and the distinction between the 18-crossing published friend #4 and trace friend #11. The search tests a new signed path before assigning a fresh refined computation. [Surgery receipts](../examples/17nh_0010647/negative_chain/README.md)
