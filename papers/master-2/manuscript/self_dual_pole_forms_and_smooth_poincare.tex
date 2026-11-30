@@ -37,13 +37,18 @@ characteristic action bounds a smooth ball on its pole side. Thus its
 compact inside has exactly the smooth type of a coordinate puncture.
 For a single twisted zero circle in a marked positive cap, we characterize
 a smooth boundary collar of a current of meridional degree one by a local
-energy test. A current of cap degree one passes through any two prescribed
-points away from the zeros. Two points on the marked line force the line
+energy test. Each prescribed pair of points away from the zeros lies on
+some current of cap degree one. Two points on the marked line force the line
 to split off. At a boundary direction of the sphere pencil, selected marks
 force a noncompact component of genus-zero normalization. For a cap-relative
 choice of metric this component touches the zero circle at finitely many
 points, while a different component carries the positive meridian.
-
+We express the excess energy of the latter component as the action of
+its complete link on a regular tube boundary. A strict bound at one
+scale characterizes an embedded collar. On the independent surface
+route, branched covers give a lower bound on the number of moves from
+a Seifert push-in to a genus-two surface admitting a specified marked
+surgery.
 \end{abstract}
 
 \section{The problem on a fixed smooth sphere}
@@ -104,6 +109,11 @@ and \(\eta\) is a constant anti-self-dual form, and
 Here \(O_\infty(|y|^{-2})\) means that each Cartesian derivative of
 order \(j\) is \(O(|y|^{-2-j})\). With \(I(y)=y/|y|^2\), the leading
 term is \(I^*\eta\). The inverted chart reverses orientation.
+In fact \(DI_y=|y|^{-2}R_y\); pullback on two covectors supplies the
+quartic factor. For an orthogonal map \(Q\), pulling back the defining
+wedge identity for the Hodge star gives
+\(\star\circ Q^*=\det(Q)\,Q^*\circ\star\) on two-forms. Thus the reflected
+anti-self-dual coefficient has the required self-dual leading sign.
 Write \(P_g(q,p)\eta=\omega_\eta(q)\) for the solution with precisely
 this leading coefficient. Against the source volume \(dV_g(p)\) the
 off-diagonal kernel of \eqref{eq:transfer} is \(K_g=(2/\pi^2)P_g\).
@@ -565,6 +575,19 @@ the moments and bound the global residual for the displayed trial.
 Different domains may use different target forms $\gamma$, but all must
 use the same $u$ to establish recognition.
 
+The same identity places a necessary condition on the distribution of
+energy in a trial. If a marked subdomain \(W\) has finite pole energy
+\(F=\|\omega\|_{L^2(W)}^2>0\), the reverse triangle inequality gives
+\[
+ \left|\,\sqrt F-\|Q\|_{L^2(W)}\,\right|\le E .
+\]
+In particular an error target \(E^2<\varepsilon F\), \(0<\varepsilon<1\),
+requires \(\|Q\|_{L^2(W)}>(1-\sqrt\varepsilon)\sqrt F\).
+This explains the obstruction encountered on a restored handle: a
+trial that vanishes there can reproduce a signed exterior moment and
+still miss the energy required on the handle. The comparison fixes the
+pole coefficient and end throughout.
+
 A compactly supported family on the standard sphere illustrates a second
 way to bound a fixed direction using the flat transfer multiplier.
 Appendix~\ref{sec:graph} records this example and its normalization.
@@ -886,6 +909,28 @@ remainder. On \(B\) this yields \(0<a+nP\le a\). Subtract its meridian
 number from the total of the pointed current.
 \end{proof}
 
+The area actually available inside a standard cap interface gives a
+sharper bound on \(n\). Suppose the whole shell outside cut radius
+\(s\) is standard projective, write \(A_s=\pi s^2\), and denote its
+compact inside by \(K_s\). In the cut coordinate \(q=|z|^2\) the
+shell form is \(d(q\alpha_H)/2\), with \(\alpha_H\) the unit Hopf
+form. Choose \(f(q)=0\) through \(s^2\), with \(0\le f'\le1\) and
+\(f=q-c_\epsilon\) from \(s^2+\epsilon\) onward. Then
+\(\eta=d(f\alpha_H)/2\) extends smoothly across the line, where it is
+\(\bar\omega-c_\epsilon\,d\alpha_H/2\). It extends by zero over the
+inside. On complex lines both \(dq\wedge\alpha_H\) and \(d\alpha_H\)
+are nonnegative. Hence \(0\le\eta\le\bar\omega\) on such lines.
+The compactly supported class in the line disk bundle pairs with
+\(B_v\) as \(a-\pi c_\epsilon\), since its pairing with \(L\) has
+that value and \(L^2=B_v\cdot L=1\). As \(c_\epsilon\to s^2\),
+\[
+     0<\int_{B_v\cap\operatorname{int}K_s}\bar\omega
+          \le A_s+nP,\qquad 0\le-n<A_s/P .
+\]
+Strict positivity follows because \(B_v\) approaches \(Z\) inside
+\(K_s\). In particular \(P\ge A_s\) already forces \(n=0\) for
+this cap and interface.
+
 Use now the cap-relative choice of metric excluding actual regular axial
 sheets as above, reconstructing the pencil for this choice. On the exact
 tube the signed meridian at a regular point counts equatorial sheets
@@ -899,6 +944,32 @@ The two components are disjoint off \(Z\), since the pencil spheres
 avoid \(R\) and a local intersection with the sole limiting component
 would persist. Thus the genus-zero normalization and the positive
 boundary degree belong to different components.
+As integral currents extended across \(Z\), their boundaries are
+\(\partial\overline B_v=0\) and \(\partial\overline R=[Z]\) in the
+exterior boundary convention. Indeed, away from finitely many axis
+points the analytic half-sheets give these traces directly. The local
+flat area bound \(O(d^2)\) on balls of radius \(d\) removes those
+points from each boundary calculation: a cutoff derivative of size
+\(O(d^{-1})\) costs \(O(d)\) on a smooth one-form test.
+The closed extension of \(B_v\) consequently represents \([L]\), by
+its pairing with the line.
+
+Returning its transverse cap germ to the original pole changes its
+intersection behavior. In unitary coordinates centered at
+\(x=[1:0:0]\) write the germ \([1:f(t):t]\), \(f(0)=0\). Stretch
+the affine chart radially with positive derivative, linearly on the
+far constant end. The physical coordinates there are proportional to
+\((1/t,f(t)/t)\); inversion gives compact pole coordinates
+\[
+      y=c\,Q\,\frac{(\bar t,\bar t f(t))}{1+|f(t)|^2}
+\]
+for a common scale \(c>0\) and orthogonal marking \(Q\).
+This is an embedded disk germ at \(p\). In its first-plane coordinate
+\(\xi\) before \(Q\), the normal graph has leading term
+\(c^{-1}f'(0)|\xi|^2\). Two distinct cap tangents at the same \(x\)
+thus give an isolated pole intersection of local index zero: the
+normalized difference of their normal graphs has winding zero.
+The meridian boundary of \(R\) is at the other locus \(Z\).
 
 A local knot restricts the possibilities at an isolated contact of
 \(B_v\). In a small physical ball suppose a transverse boundary sphere
@@ -987,6 +1058,123 @@ close the fixed-direction sphere existence condition. Preserving
 \(R\) as a holomorphic curve is distinct from identifying it as a
 limiting solution in a new chamber calculation.
 
+\subsection*{Measuring the component that bounds the circle}
+
+Fix one of these pointed determinant-\(5h_L\) limits \(T=B_v+R\).
+The following test uses the cap-free component of this particular
+limit. All lengths and masses are measured in the original tube
+downstairs. Write \(N^2=x^2+y^2+z^2\) on its normal double cover and
+use the arclength form \(dt\), with period \(\ell\) downstairs.
+
+\begin{theorem}[Action of a complete tube section]\label{thm:shell}
+Let \(r\) be a regular value of \(N\) on the normalization of \(R\),
+strictly inside the exact tube. Let \(\Gamma_r\) be the full oriented
+trace on \(N=r\), with multiplicities and the outer boundary
+orientation of \(0<N<r\). Then
+\begin{equation}\label{eq:shell-action}
+ \Delta(r):=\int_{R\cap\{0<N<r\}}\bar\omega-\frac{\ell r^2}{2}
+   =\int_{\Gamma_r}\left(\tfrac32 z^2\,dt-z(x\,dy-y\,dx)\right)\ge0 .
+\end{equation}
+The full \(R\) has an embedded one-sheet collar along \(Z\) if and only
+if there are such a radius and a scale \(s>0\) for which
+\[
+            2s<\min(r,\ell/2),\qquad \Delta(r)< b_\chi s^3/50 .
+\]
+\end{theorem}
+
+\begin{proof}
+Project by \(\pi=(t\bmod\ell,N)\) to the open cylinder oriented by
+\(dt\wedge dN\). The pushforward of the current is closed there by
+properness over compact subannuli. Its multiplicity is constant,
+and its intersection with an oriented regular meridian makes the
+multiplicity \(+1\). On a positive complex unit tangent plane the
+model form evaluates to \(\lambda=\sqrt{N^2+3z^2}\), whereas
+\(N\,dt\wedge dN\) evaluates to at most \(N\).
+Thus the projected energy measure is \(N\,dt\,dN+\nu\) for a
+nonnegative measure \(\nu\), and \(\Delta(r)=\nu(Z\times(0,r))\).
+
+The deck-invariant Cartesian primitive
+\[
+       \beta=-f\,dt-z(x\,dy-y\,dx),\qquad
+       f=(N^2-3z^2)/2
+\]
+has \(d\beta=\bar\omega\) and \(|\beta|\le N^2\).
+Apply Stokes with a cutoff from zero to one across
+\(\epsilon<N<2\epsilon\). Its derivative times \(|\beta|\) is
+\(O(N)\), bounded by a constant times \(\lambda\). The energy of
+this shrinking annulus tends to zero. Hence the tube energy equals
+\(\Gamma_r(\beta)\). The oriented projection gives
+\(\Gamma_r(dt)=-\ell\), since the induced orientation of the outer
+edge of \(dt\wedge dN\) is \(-dt\). Adding \((r^2/2)dt\) to \(\beta\)
+on the shell gives \eqref{eq:shell-action}.
+
+For any center \(v\in Z\) the ball cutoff of
+Proposition~\ref{prop:twisted-collar} factors through \(\pi\) and
+is supported in \(N<r\). Its integral against \(N\,dt\,dN\) is
+\(2s^3\int_0^\infty\chi(u)u^2\,du\), by polar integration on a
+half-plane. Consequently, simultaneously for all \(v\),
+\[
+ 0\le b_\chi s^3\bigl(D_s^R(v)-2/3\bigr)\le\Delta(r).
+\]
+Monotonicity and the tangent-energy gap in
+Proposition~\ref{prop:twisted-collar} now give the entire collar.
+Conversely, on a smooth equatorial collar use the graph
+\((t,N)\mapsto(t,N\,u(t,N))\), with \(|u|=1\).
+The boundary expansion gives \(z=O(N^2)\) and bounded first
+derivatives of \(u\) uniformly along \(Z\)
+\cite[Proposition~7.1]{Taubes1998Structure}.
+Since \(u\) is orthogonal to its derivatives, the flat area
+Jacobian is \(1+O(N^2)\), and \(\lambda=N(1+O(N^2))\).
+It follows that \(\Delta(r)=O_R(r^4)\). Taking \(s=r/4\) gives the
+strict bound for all sufficiently small regular \(r\).
+\end{proof}
+
+The action can accommodate an imperfect reconstruction of the link.
+Denote its integrand by \(\gamma\). Suppose that on the same shell
+an oriented cycle \(\Lambda\) satisfies
+\(\Gamma_r-\Lambda=\partial H+C\), with a two-chain of area at most
+\(A\) and a residual cycle of length at most \(L_C\), both counted
+with multiplicity. If \(|q-\Lambda(\gamma)|\le e\), then
+\begin{equation}\label{eq:shell-error}
+       \Delta(r)\le q+e+2rA+\tfrac32r^2L_C .
+\end{equation}
+Indeed \(d\gamma\) restricts to \(\bar\omega\) on the shell, of
+comass at most \(2r\), and
+\(|\gamma|^2=r^2z^2+5z^4/4\le9r^4/4\). Stokes gives the two
+geometric error terms. A loop of zero \(dt\)-period may still carry
+action, which is why the equality of chains concerns the full trace.
+
+There is also an exterior measurement that uses smooth tests. Fix
+\(w_r(N)\in[0,1]\), equal to one through \(r/2\) and zero from \(r\)
+onward, and let \(\psi_r=(1-w_r)\bar\omega\) and
+\(I_r=\ell\int_0^r w_r(N)N\,dN\). Since \(R(\bar\omega)=P\),
+\begin{equation}\label{eq:carrier-subtract}
+       \int w_r\,d\nu=P-T(\psi_r)+B_v(\psi_r)-I_r .
+\end{equation}
+At \(s=r/4\), with \(2s<\ell/2\), every ball cutoff is bounded by
+\(w_r\). Thus the same strict bound on \eqref{eq:carrier-subtract}
+suffices. Both limiting pairings can be taken on the original
+structure: the normalized curvature currents converge to \(T\) on
+the compactly supported exterior test
+\cite[\S7(a),(f)]{Taubes1999SelfDualHarmonic}, and the original
+pencil spheres converge to \(B_v\) there. For a fixed \(r\), lower
+and upper estimates \(T(\psi_r)\ge q_T-e_T\) and
+\(B_v(\psi_r)\le q_B+e_B\) give the upper bound
+\(P-q_T+q_B+e_T+e_B-I_r\). Both errors must include passage to
+the respective limits.
+
+Using the full energy \(a+P\) and just \(T(\psi_r)\) adds
+\(B_v(w_r\bar\omega)\) to \eqref{eq:carrier-subtract}. At a contact
+of \(B_v\) with \(Z\), the off-axis monotonicity argument above gives
+positive tangent energy. Its meridian degree is zero, so the tangent
+calculation in Proposition~\ref{prop:twisted-collar} gives
+\(D_0^{B_v}=2q+\sum_i\delta_i>1/50\) there, with \(q\) the axial
+multiplicity. Monotonicity and \(w_r\ge\chi\) on the ball test give
+\(B_v(w_r\bar\omega)>b_\chi s^3/50\) at every admissible tapered
+scale. Thus the unsubtracted test always fails on this pointed
+current. A strict bound for its remainder at one actual radius is
+open. Even such a bound would determine only the collar of \(R\).
+
 \subsection*{The size of a deformation that removes the circle}
 
 Even if the degree-zero component closes up to a smooth disk with
@@ -1019,6 +1207,169 @@ of the disk. The known controlled death can be supported in an
 arbitrarily small enlargement of the \emph{whole core}. Extending it
 from disk data would require a new deformation or additional space
 with the required form.
+
+There is an intrinsic normalization when the whole core must fit inside
+an actual standard interface of cut radius \(s\). Let \(K_s\) be its
+compact inside, and write \(A_s=\pi s^2\). The form is exact there
+since \(K_s\) is a coordinate puncture up to a collar. On its boundary
+a primitive differs from \(s^2\alpha_H/2\) by an exact form, where
+\(\alpha_H=\operatorname{Im}\sum\bar u_j\,du_j\) on the unit Hopf
+sphere. Stokes, or the same boundary integral on the Euclidean ball,
+gives \(\int_{K_s}\bar\omega^2/2=A_s^2/2\). Thus matching the entire
+period-\(P\) birth core in \(K_s\) requires \(4P\le A_s\). Enlarging
+the projective cap beyond this interface contributes no volume to
+\(K_s\).
+
+\section{A branched-cover obstruction to a marked genus reduction}
+
+The surface comparison following Corollary~\ref{cor:ball-measures}
+leads to an independent question. Can one obtain a punctured torus
+in a given coordinate puncture by reversing surgery on a genus-two
+surface in the ordinary ball? First consider the cost of changing the
+ordinary surface. For a connected, oriented, properly embedded surface
+\(F\subset B^4\) with a fixed product collar on its boundary knot let
+\[
+       h(F)=\dim_{\mathbb F_3} H_1\bigl(\Sigma_2(B^4,F);\mathbb F_3\bigr),
+\]
+where \(\Sigma_2\) is the double cover branched along \(F\).
+
+\begin{proposition}[A lower bound on common stabilization]\label{prop:move-distance}
+Let \(F,G\) have the same genus \(g\) and the same signed knot collar.
+Any path between them by interior orientable tube additions,
+embedded surface-framed nonseparating compressions and relative
+isotopies has at least \(|h(F)-h(G)|\) additions and as many
+compressions. Any common stabilization by tube additions has genus
+at least \(g+|h(F)-h(G)|\).
+\end{proposition}
+
+\begin{proof}
+The connected oriented trace of a move in \(B^4\times[0,1]\)
+has a double branched cover: the normal Thom sequence gives the
+unique complement character taking value one on a meridian, and
+the local extension is \(z=\zeta^2\) in each normal disk.
+At a branch critical point of index \(k\) the time function has a
+nonzero normal derivative. Upstairs its normal Hessian is the Hessian
+of \(\operatorname{Re}(a\zeta^2)\), \(a\ne0\), with one negative
+direction. Hence the five-dimensional cobordism has one handle of
+index \(k+1\) and the dual handle of index \(4-k\). This is the local
+index calculation of Owens and Strle \cite[Theorem~7.1]{OwensStrleDisorientedCovers}
+applied to a trace with product vertical boundary. A tube gives
+index two forward and three backward. The two pair sequences give
+a surjection from the initial \(H_1\) to the final \(H_1\) with
+kernel of dimension at most one. A compression reverses these
+maps. Equal endpoint genus makes the two move counts equal.
+Counting the moves that can increase rank proves the first bound
+in either direction. A common stabilization of genus \(q\) gives
+a path with \(q-g\) moves of each kind.
+\end{proof}
+
+Consider the marked minus Miller--Schupp puncture with its reflected
+outward \(S^3\) chart, its two ordered framed surgery tubes, and the
+signed knot \(K=D\#D\), where \(D\) is the positive-clasp,
+\(+2\)-twisted Whitehead double of the right-handed trefoil.
+The ordinary Seifert push-in \(G_0\) has genus two and \(h(G_0)=0\):
+its one disk and four bands lift to a zero-handle and four two-handles
+\cite[\S2]{AkbulutKirby1980SurfaceCovers}. Hedden and Ording compute
+\(s(D)=2\) \cite[Theorem~1.1]{HeddenOrding2008Concordance}. Additivity
+of \(s\) and \(|s(K)|\le2g_4(K)\) now give \(g_4(K)=2\)
+\cite[Theorems~1--2]{Rasmussen2010Slice}. A punctured torus in the
+original marked puncture would therefore distinguish its smooth type.
+The relevant target \(G\)
+must miss the auxiliary belt and meet the chosen original tube in
+exactly one product annulus on a trivial arc with radial ends.
+Its cut surface must be connected, and the other original cap and
+the framings are retained. The following application uses the signed
+genus-one calculation of the companion surface manuscript
+\cite{Baker2026SignedSurfaceWitnesses}.
+
+To see where that calculation enters, let \(s\in\{0,1\}\) be the
+branch character on the original seam longitude. Replacing the
+annulus by two disks gives a punctured torus. For \(s=0\) the cover
+extends over the original disk cap. For \(s=1\) precompose that
+attachment by \((t,w)\mapsto(t,e^{2\pi it}w)\) on
+\(S^1\times S^2\), with the disk sections at \(0,\infty\). This
+adds a meridian to the longitude, so the pulled-back longitude
+character is zero. The rotation acts trivially on the homology of
+the full seam, hence Mayer--Vietoris gives an integral homology ball
+also in this case. Its smooth type relative to the original puncture
+is open. The signed genus-one theorem on that homology ball gives a
+finite odd-order group \(T_s\) with
+\(\dim_{\mathbb F_3}T_s/3T_s\ge3\). Exactly one of the two marked
+boundary generators has nonzero image \(d_s\), of order three.
+Before the auxiliary surgery the covered first homology is
+\(T_s\oplus\mathbb Z\lambda_s\). The two lifts of the auxiliary
+attaching circle have classes \(b+u\lambda_s,-b+u\lambda_s\)
+with \(b\in T_s\) and \(u=\pm1\). Killing both leaves
+\(T_s/\langle b\rangle\), since multiplication by two is invertible
+on the odd torsion. It follows that \(h(G)\ge2\) in either sector.
+Proposition~\ref{prop:move-distance} gives at least two additions and
+two compressions from \(G_0\), and genus at least four for a common
+stabilization. The bound on a common stabilization imposes no such
+peak genus on a path with interleaved moves.
+
+There is an ordinary surface that attains the rank threshold. In an
+unturned product neighborhood of the companion annulus in the second
+summand of \(G_0\), replace its diameter arc by the knotted arc of a
+connected sum of two right-handed trefoils. The time longitude has
+even branch character here. In the cover the common exterior \(X_0\)
+was attached to \(S^1\times B^3\) along \(S^1\times S^2\), an
+isomorphism on fundamental groups on the tube side. The simply
+connected push-in cover therefore gives \(\pi_1(X_0)=1\). The new
+piece is \(S^1\) times the punctured double cover of the trefoil
+sum. Van Kampen kills its time factor and gives
+\(\pi_1(\Sigma_2(B^4,G))=C_3*C_3\), with \(C_3=\mathbb Z/3\).
+Here each trefoil has lens-space double cover of order three, and
+the connected-sum sphere lifts to a separating sphere. The marked
+boundary lies in \(X_0\), so its entire fundamental group maps
+trivially. This construction takes place in the ordinary ball.
+
+It gives a further obstruction to placing this particular surface in
+the two marked surgery regions. Suppose a placement as above existed,
+and transport \(X_0\) along with it. Then \(T_s/\langle b\rangle=C_3^2\)
+and \(d_s\) dies in the quotient, so \(m=\operatorname{ord}(b)\) is
+odd and divisible by three, and \(d_s=\sigma(m/3)b\) for a sign
+\(\sigma=\pm1\). The selected boundary loop bounds an integral
+two-chain in \(X_0\). Write \(n_+,n_-\) for its algebraic intersections
+with the oriented auxiliary core spheres in the ordinary cover. Removing
+small meridian disks at those intersections gives its class in the
+complement as
+\[
+ d_s=(n_+-n_-)b+u(n_++n_-)\lambda_s .
+\]
+The free coordinate vanishes. Therefore
+\[
+     n_-=-n_+,\qquad n_+\equiv-\sigma m/3\pmod m .
+\]
+Both spheres must meet every such chain. The same integer \(m/3\)
+has a lattice interpretation. The two core classes are opposite in
+free homology, and each is \(m/3\) times a primitive isotropic class.
+Indeed, for the ordinary cover relative to the complement of the
+two open core tubes, the Thom isomorphism identifies relative
+\(H_2\) with \(\mathbb Z^2\). Its boundary map sends \((a,c)\)
+to \((a-c)b+u(a+c)\lambda_s\). Its kernel
+\(\mathbb Z(m,-m)\) is exactly the image of the intersection map from
+absolute \(H_2\), by the pair sequence. Thus each core pairs with
+divisibility \(m\), and its framing gives square zero. The free lattice
+of this cover is the orthogonal sum of two copies of
+\(\left(\begin{smallmatrix}-2&-1\\-1&4\end{smallmatrix}\right)\):
+the common exterior supplies the free classes of the Seifert push-in
+and annulus knotting adds only torsion in degree two
+\cite{Baker2026SignedSurfaceWitnesses}. In this lattice every primitive
+null vector has pairing divisibility three. To see this, write the
+vector as \((p,q,r,t)\). Isotropy modulo three gives
+\((p-q)^2+(r-t)^2=0\), so \(p=q\) and \(r=t\) modulo three and
+all pairings are divisible by three. No other prime divides all of
+them, by primitivity and the determinant. Divisibility by nine would
+give \(q=-2p+9j,\ t=-2r+9k\); substituting into the null equation,
+dividing by \(18\) and reducing modulo three gives \(p^2+r^2=0\).
+Then all four entries would be divisible by three. This proves the
+multiplicity assertion.
+
+The contact condition holds
+for either original seam character. The local choice of annulus
+framing constructs the ordinary surface; it supplies no identification
+with either marked surgery tube. Finding a placement that carries the
+signed collar and satisfies all the surgery hypotheses remains open.
 
 \appendix
 \section{Supporting example: a definite pole triple on a compactly supported graph}\label{sec:graph}
@@ -1138,6 +1489,18 @@ yet to be formalized.
 The boundary-direction and slice-link arguments were developed in the
 activated decision program on \texttt{373588c} and independently replayed.
 Their mathematical proofs await formalization.
+
+The review for Edward B. Baker III on 29 November 2026 covers the
+commits after \texttt{373588c} through \texttt{be008c4}. It integrates
+the complete-shell and carrier-subtraction proofs and the signed
+branched-cover comparison. The intersection multiplicity follows from
+the integral lattice and relative homology computations in the
+companion surface manuscript. OpenAI Codex assisted with the
+derivations and their comparison; exact serving configuration was
+unavailable. The companion pole manuscript identifies the fibre
+identities and the smooth Hodge construction checked in Lean.
+The global pole and recognition arguments, the collar criterion and
+the signed placement obstructions are written mathematical proofs.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

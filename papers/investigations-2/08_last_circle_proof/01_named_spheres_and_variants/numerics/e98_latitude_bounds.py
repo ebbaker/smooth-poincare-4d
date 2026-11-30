@@ -83,7 +83,9 @@ def check_physical_upper():
 
 
 def check_producer_choice():
-    antiderivative = lambda z: z - z**3 / 3
+    def antiderivative(z):
+        return z - z**3 / 3
+
     spherical_ratio_lower = Q(3, 4) * (
         (antiderivative(Q(2, 3)) - antiderivative(Q(1, 2))) / 2
         + antiderivative(1)
@@ -97,6 +99,8 @@ def check_producer_choice():
     assert Q(152, 5) / 2 + Q(41, 100) < 16
     assert -10 * Q(9, 25) + A * 36 == -Q(81, 25)
     assert -10 * 16 - A * 36 > -161
+    independent_tube = 8 * Q(3, 5) * 12 * Q(11, 1000) / (K_LOWER * PSI_LOWER)
+    assert independent_tube < Q(2, 5)
 
     assert 10**4 * Q(9, 8) ** 2 * 16 / 4 < 51_000
     energy = 90**2 * 800 + Q(450**2, 800)

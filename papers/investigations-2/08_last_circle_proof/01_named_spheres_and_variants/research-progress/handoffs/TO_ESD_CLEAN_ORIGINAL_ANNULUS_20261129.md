@@ -1,0 +1,9 @@
+# To ESD · Clean original annulus and unresolved auxiliary clearance
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Selected lead retained; serving variant/effort unavailable. Local scientific return, no external message or new Lean establishment. [Sole register](../REGISTER.md) · [Assessed handoff](../../continuation-notes/RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md).
+
+E97/E99 check the explicit planar product auxiliary framing, reference spin extension and E91 companion framing. Actual transport to either original tube uses the constant orientation identification L and computes original alpha(ell)=0. Whole-tube alignment is not clean; its covered tube torsion obstructs a relative-boundary pair equivalence, while a clean cut-and-paste replacement inside the whole tube gives total H1=0.
+
+E100/E101 instead carry a smaller product neighborhood of a straight subarc. This preserves the actual even genus-two pair and gives a clean original annulus with radial ends, connected surface exterior, alpha(ell)=0, covered H1=(Z/3)^2 and zero marked map. The smaller-tube covered exterior has H1=(Z/3)^2 and zero small-seam time map; it is not the old whole-knotting-tube exterior X.
+
+Final auxiliary-belt clearance remains unproved. In the fixed belt complement H1=Z, the initial collar core is zero and target original core primitive; no transport whose core always avoids the belt can perform this alignment. A transport crossing the belt and ending with a clear surface is not excluded. Neither sector has a complete reverse. The [E79/E80 receipt](FROM_ESD_AUXILIARY_CONTACT_INTAKE_20261129.md) preserves your conditional signed contacts on chains in the old X; none has been measured for a completed placement. [E100](../../notes/E100_CLEAN_SUBARC.md) · [E101](../../reviews/E101_CLEAN_SUBARC_REPLAY.md).

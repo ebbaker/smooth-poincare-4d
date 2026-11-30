@@ -1,0 +1,5 @@
+# M2F-01-E04 · Marked remainder implies an order-zero principal part
+
+29 November 2026, prepared for Edward B. Baker III with OpenAI Codex assistance. Lead settings unavailable. Bounded Sol 6.2/ultra. [Comparison convention](../../brainstorm/notes/B01_CONFORMAL_MARKED_CHART_20261129.md) · [Register](../REGISTER.md) · [Input identities](../../../numerics/CONFORMAL_INTAKE_20261129.json)
+
+Own PolePrincipalRemainder.lean and a separate return. At the existing coordinate zero use the actual fderiv of unit inversion. Prove HasPolePrincipalPart A β from the deleted-neighborhood order-minus-two Big-O bound on A minus its inversion pullback, then from an actual remainder R with PoleRemainderBounds R and the expansion eventually there. Derive the order-zero estimate from the j=0 operator norm using the pinned zeroth iterated derivative lemma. Prove uniqueness of any such β for A by the identity specialization of polePrincipalPart_changeChart. No existence assertion or stronger tail rate. Targeted build, no changes to shared files or prior modules. Return any change of target to the lead.

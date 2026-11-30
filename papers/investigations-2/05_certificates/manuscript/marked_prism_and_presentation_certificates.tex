@@ -32,7 +32,10 @@ Finite search conclusions use separately checked certificates. The
 \rec{../research-progress/REGISTER.md}{certificate register} and the
 \rec{../notes/IMPORT_LEDGER.md}{import ledger} record the individual evidence
 and formal dependencies. Repository paths in the footnotes are
-relative to this manuscript's source directory.
+relative to this manuscript's source directory. The signed comparison in
+Section~\ref{sec:shift-three-middle} uses the named-sphere derivation
+and replay included in the commits after \word{373588c} through
+\word{be008c4}.
 
 \section{The two marked prism sections}\label{sec:mark}
 Write $D_{2m}$ for the dihedral group of order $2m$, with the order-two
@@ -733,6 +736,105 @@ as $I_1,P_2,I_2,P_1,I_1,P_2$, with $I_i$ inversion. Applied in the given order
 it takes $(a,b)$ to $(b,a)$, by free reduction. The
 \rec{../numerics/e31_ordered_classical_ledger.json}{full ordered ledger}
 certifies the native witness.
+
+\subsection{Two outer paths and an obstruction in the middle}
+\label{sec:shift-three-middle}
+
+A different certificate can address each of the three legs of a proposed
+path. Write \((r,s)=P_1\), \((h,t^{-1})=K_3\), in the based conventions
+above. One seeks a common replacement \(W\) for the second relator
+and a middle path from \((r,W)\) to \((h,W)\) preserving the designated
+signed class of \(W\). In \(F_2/\langle\!\langle r\rangle\!\rangle\)
+one can replace \(s\) by any word whose image is conjugate to that
+of \(s\), since
+a signed product of conjugates of \(r\) for the defect spells out
+the moves. The corresponding criterion in the quotient by \(h\)
+gives the other outer leg. The middle leg is a conjugacy question
+in a third quotient.
+
+For an explicit comparison take
+\[
+ u=y^6x^{-1},\quad
+ f=(x^2y^{-144}x^{-2})(x^{-1}y^{-36}x)(xy^{84}x^{-1})y^{99},
+ \quad z=f^{-1}uf,\quad W=u^3 z^{-2}.
+\]
+Here both outer legs exist. In
+\(B_n=\langle x,y\mid x^{-1}y^n x=y^{n+1}\rangle\), \(n=2,3\),
+the four factors of \(f\) reduce to \(y\)-powers with exponents
+\((-64,-54,56,99)\) and \((-81,-48,63,99)\), respectively.
+Consequently \(f=y^{37}\) in \(B_2\) and \(f=y^{33}\) in \(B_3\).
+Writing \({}^a w=awa^{-1}\), reduction of the remaining powers gives
+\[
+ {}^{y^{-28}(xy^{-6})^3}W=s\quad\text{in }B_2,\qquad
+ {}^{y^{-93}}W=t\quad\text{in }B_3 .
+\]
+Replacing each reduction by the corresponding signed conjugates of
+the held relator gives based paths from \((r,s)\) to \((r,W)\)
+and from \((h,W)\) to \((h,t^{-1})\). Inversion at the second
+endpoint accounts for the sign in \(K_3\). The
+\rec{../../08_last_circle_proof/01_named_spheres_and_variants/notes/E74_SHIFT_THREE.md}{based derivation}
+and its independent
+\rec{../../08_last_circle_proof/01_named_spheres_and_variants/reviews/E75_ALLOCATION_REPLAY.md}{reconstruction}
+also check the suffix from \(K_3\) to the stated AK pair.
+
+\begin{lemma}
+For this \(W\), every basis automorphism of \(F_2\) that preserves its
+signed cyclic class is inner. The partners \(r,h\) have distinct signed
+conjugacy classes in \(F_2/\langle\!\langle W\rangle\!\rangle\).
+\end{lemma}
+\begin{proof}
+Under \(x\mapsto y^{-1}x^6,\ y\mapsto x\), the cyclically reduced
+word \(V\) representing \(W\) has exponent row \((0,1)\). By the
+rank-two kernel theorem \cite[proof of Proposition~1.12]{KR}, it
+suffices to test the lifts \(x\mapsto x^\varepsilon y^j,\,
+y\mapsto y^\delta\), with \(\varepsilon,\delta\in\{\pm1\}\).
+In the cyclic gap formula above there are 774 \(x\)-letters,
+and the opposite-sign gaps contribute nine \(y\)-letters.
+On a same-sign gap \(y^m\) following \(x^\sigma\), the values
+\(0,-1,1\) of \(\sigma m\) occur \(758,8,2\) times. These counts
+are read from the spelling of \(f^{-1}uf\) in \(V\). Hence
+\[
+ |\varphi(V)|_{\rm cyc}
+ =783+758|j|+8|j-\delta|+2|j+\delta|\ge793+748|j|.
+\]
+As \(|V|_{\rm cyc}=793\), only \(j=0\) survives.
+For \((\varepsilon,\delta)=(-1,1),(1,-1),(-1,-1)\) the counts of
+the consecutive letters \(\word{XY}\) in the substituted cyclic word
+and in \(V^\delta\) are respectively \((5,3),(5,2),(3,2)\).
+Only the identity matrix remains.
+
+For the quotient take
+\[
+ x\longmapsto\begin{pmatrix}0&10\\1&2\end{pmatrix},\qquad
+ y\longmapsto\begin{pmatrix}0&2\\5&7\end{pmatrix}
+ \quad\text{in }\mathrm{SL}_2(\mathbb F_{11}).
+\]
+Multiplication gives \(u^3=z^2=
+\bigl(\begin{smallmatrix}3&0\\2&4\end{smallmatrix}\bigr)\), so the map
+factors through the held quotient. The images of \(r,h\) are
+\(\bigl(\begin{smallmatrix}8&0\\0&7\end{smallmatrix}\bigr)\)
+and \(\bigl(\begin{smallmatrix}10&0\\6&10\end{smallmatrix}\bigr)\).
+Their traces are \(4\) and \(9\) modulo eleven. Both conjugacy
+and inversion preserve trace in \(\mathrm{SL}_2\).
+\end{proof}
+The held-relator lemma excludes the middle path with these switches,
+including all signed relative basis returns. This example also passes
+a weaker nilpotent test. In the indexed variables \(u_i=y^iuy^{-i}\),
+the adjacent subgroups in the Magnus rewriting have an extra common
+generator from the relation \(u_0^3=z^2\). In the class-two necessary
+equation, write \(d_i=e_i\wedge e_{i+3}\) for the third-gap coordinates.
+The ordinary columns give \(d_{i-1}-d_i\), and the extra generator supplies
+columns \(-2d_{-4}\) and \(-3d_{-3}\). These generate the required
+defect \(d_{-6}\), since
+\[
+ -2d_{-4}+3d_{-3}
+ +3(d_{-4}-d_{-3})+(d_{-5}-d_{-4})+(d_{-6}-d_{-5})=d_{-6}.
+\]
+The indexed presentation and maps producing these columns are given
+in the based derivation above. Thus solvability of the class-two
+equation and both exact outer paths are compatible with failure of
+signed conjugacy in the full held quotient.
+The conclusion concerns the word \(W\) and these two switches.
 
 The finite bounds and held-relator hypotheses specify the
 comparison classes covered here. A native path that changes the

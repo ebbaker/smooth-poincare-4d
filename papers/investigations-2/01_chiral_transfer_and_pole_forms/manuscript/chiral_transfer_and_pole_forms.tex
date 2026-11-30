@@ -87,24 +87,76 @@ theorems. A1, A2, the normalization and the marked-end results have
 independent written proof replays. The finite-cover criterion is an
 elementary consequence derived below. A \emph{certificate} verifies
 the specified finite inequalities in the supporting example.
-The geometric results await formal verification in Lean.
+The companion Lean development verifies the fibre identities, the
+smooth Hodge operator and the extension of a given punctured
+diffeomorphism with the prescribed chart germ.
 All conformal classes and forms in the main argument are smooth and
 real, and all metrics positive definite.
 
 \section{The chiral transfer on a closed manifold}
 \label{sec:transfer}
 
-Normalize the two-form norm by \(|e^i\wedge e^j|=1\) for \(i\ne j\)
-in an orthonormal coframe. Under \(\widehat g=e^{2f}g\) the inner
+\paragraph{The covariant Hodge operator.}
+Let \(g\) be a smooth positive metric and let \(\nu\) be its unit
+volume form for the given orientation. On the covariant two-form fibre
+define \(G_x(\alpha,\beta)=\langle\alpha,\beta\rangle_g\) and define
+\(W_x(\alpha,\beta)\) by \(\alpha\wedge\beta=W_x(\alpha,\beta)\nu_x\).
+Regard both pairings as maps from the fibre to its dual. The unique
+operator satisfying \(G_x(*\alpha,\beta)=W_x(\alpha,\beta)\) is
+\begin{equation}\label{eq:covariant-pairings}
+                         *_x=G_x^{-1} W_x .
+\end{equation}
+Indeed, in a coordinate coframe put \(H=(g_{ij})\),
+\(h^{ij}=(H^{-1})_{ij}\), and
+\(\nu=d\,dy^1\wedge\cdots\wedge dy^4\).
+For \(i<j\), \(k<l\), the entries on the wedge basis are
+\[
+ G_{ij,kl}=h^{ik}h^{jl}-h^{il}h^{jk},\qquad
+ W_{ij,kl}=\varepsilon_{ijkl}/d .
+\]
+The first identity is the induced determinant metric, and the second
+follows by evaluating the wedge on the coordinate frame. Thus both
+pairings are smooth, with \(G\) positive definite and \(d\) nowhere
+zero. Inverting \(G\) gives a smooth operator on all smooth two-forms.
+If the coefficient space at \(p\) has already been given a dual metric
+and a unit top tensor, this construction realizes the prescribed data
+exactly when they equal \(g_p^{-1}\) and \(\nu_p\), respectively.
+Necessity follows by restriction to \(p\). Conversely \(g_x^{-1}\)
+determines the metric pairing and sending \(\nu_x\) to \(1\) determines
+the volume functional on the one-dimensional top exterior power.
+In particular the sign at the pole is fixed.
+
+In a positive orthonormal coframe write \(e^{ij}=e^i\wedge e^j\).
+The metric matrix is the identity and the star exchanges the
+complementary pairs \((e^{12},e^{34})\), \((e^{13},e^{24})\),
+\((e^{14},e^{23})\) with signs \(+,-,+\), respectively.
+Each pair contributes one eigenline of each sign. Thus \(*^2=1\)
+and the two smooth projections \(P^\pm=(1\pm *)/2\) have rank three.
+For an orthogonal tangent map \(Q\) at the same fibre, \(Q^*\)
+preserves \(G\) and multiplies \(W\) on simultaneous pullback of both
+arguments by \(\det Q\). Nondegeneracy in \eqref{eq:covariant-pairings}
+then gives
+\begin{equation}\label{eq:hodge-determinant}
+                   *Q^*\alpha=(\det Q) Q^*(*\alpha).
+\end{equation}
+These identities use the ordinary determinant convention for exterior
+forms, so \(|e^{ij}|=1\). The covariant fibre identities and the
+smooth construction from the specified metric and unit top form are
+verified in the companion formalization.\footnote{See
+\texttt{HodgeNaturality}, \texttt{NormalizedHodge} and
+\texttt{GeometricHodgeContract} in
+\texttt{SmoothPoincare.MasterTwo} at \texttt{be008c4}.
+The supplied top form specifies the orientation in the formal theorem.}
+
+Under \(\widehat g=e^{2f}g\) the inner
 product on \(k\)-forms scales by \(e^{-2kf}\) and volume by \(e^{4f}\).
 The defining wedge identity gives
 \(
 *_{\widehat g}|_{\Lambda^k}=e^{(4-2k)f}*_g.
 \)
 In degree two both the star and the \(L^2\) inner product are
-conformal invariants. The star squares to the identity, splitting
-two-forms into two oriented rank-three bundles \(\Lambda^\pm\).
-Write \(P^\pm=(1\pm *)/2\) and \(d^\pm=P^\pm d\).
+conformal invariants. Denote the oriented chiral bundles by \(\Lambda^\pm\)
+and write \(d^\pm=P^\pm d\).
 
 For a smooth one-form \(A\), Stokes's theorem gives
 \[
@@ -159,6 +211,16 @@ For a coefficient array in these Cartesian charts,
 \(O(r^{\gamma-j})\). We use the same convention with \(\rho\) near
 the puncture. Let \(R_y=\mathrm{Id}-2\hat y\otimes\hat y\), with
 \(\hat y=y/|y|\).
+
+The Euclidean cometric in this chart is the metric at the pole,
+extended constantly. Its radial reflection \(R_y\) is orthogonal
+and has determinant \(-1\). Differentiating inversion gives
+\(D I_y=\rho^{-2}R_y\), so the pullback of a constant two-form is
+\(I^*\eta=\rho^{-4}R_y^*\eta\). By \eqref{eq:hodge-determinant}
+it has the opposite Euclidean chirality to \(\eta\).
+This gives both the exponent and the source chirality in the
+following expansion. Its global existence requires the elliptic
+argument on the puncture.
 
 \begin{proposition}[A1, replayed project theorem]\label{prop:pole}
 For every smooth conformal class \(c\) and every \(p\in M\), the space

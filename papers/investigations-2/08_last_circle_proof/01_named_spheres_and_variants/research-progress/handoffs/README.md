@@ -14,3 +14,7 @@ For Edward B. Baker III with Codex assistance. The dispatch and reviewed evidenc
 | [First surviving twist](REQUEST_E13_E14_FIRST_SURVIVOR_20261129.md) | [Two signed stabilizers and the F29 witness](../../notes/E13_FIRST_SURVIVOR.md) | [Independent stabilizer and positive control](../../reviews/E14_FIRST_SURVIVOR_REPLAY.md) |
 
 [To CERT and master-2](TO_CERT_MASTER2_NATIVE_SWITCHES_20261129.md) · [To the universal proof parent and POLE](TO_LCP_POLE_RESTORED_CRADLE_20261129.md) · [Formal statements requested](TO_FORMALIZATION_NATIVE_MECHANISMS_20261129.md).
+
+## R50–R52 evidence · 29 November 2026
+
+[Latitude and whole-tube freeze](REQUEST_E96_E99_LATITUDE_AND_ALIGNMENT_20261129.md): [E96 return](RETURN_E96_20261129.md), [E98 replay return](RETURN_E98_20261129.md), [E97 return](RETURN_E97_20261129.md), [E99 replay return](RETURN_E99_20261129.md). [Clean-subarc freeze](REQUEST_E100_E101_CLEAN_SUBARC_20261129.md): [E100 return](RETURN_E100_20261129.md), [E101 replay return](RETURN_E101_20261129.md). [ESD contact receipt](FROM_ESD_AUXILIARY_CONTACT_INTAKE_20261129.md). [LCP/POLE return](TO_LCP_POLE_RESTORED_CURVATURE_20261129.md) · [ESD return](TO_ESD_CLEAN_ORIGINAL_ANNULUS_20261129.md) · [Formal statements](TO_FORMALIZATION_CRADLE_AND_SUBARC_20261129.md). All live dispositions remain in the sole register.

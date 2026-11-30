@@ -2,6 +2,8 @@
 
 \begin{definition}[Pole forms on a marked conformal four-sphere]
 \label{m2:pole-growth}
+\lean{SmoothPoincare.MasterTwo.poleSpace, SmoothPoincare.MasterTwo.mem_poleSpace, SmoothPoincare.MasterTwo.poleSpace_conformal_of_compatible}
+\leanok
 Let $M$ be a closed, connected, oriented smooth four-manifold homotopy
 equivalent to $S^4$. Fix a smooth Riemannian conformal class $c$,
 a metric $g\in c$ and $p\in M$. On $X=M\setminus\{p\}$ put
@@ -13,6 +15,22 @@ The space includes zero. Conformal rescaling preserves the middle-degree
 star and gives comparable distances and norms near $p$.
 Use $\omega\wedge\omega=|\omega|_g^2dV_g$ for self-dual $\omega$.
 \end{definition}
+\begin{proof}
+\uses{m2:pole-conformal-contract}
+\leanok
+Use the induced open-submanifold atlas on $X$. Test the six increasing
+components in every $g$-orthonormal frame with their Euclidean norm.
+One constant bounds all of them on a deleted neighborhood, using the
+ambient Riemannian distance from $p$. The exterior derivative is taken on
+$X$. Closedness, the pointwise star equation and the growth bound are
+preserved under addition and real scalar multiplication.
+On a compact connected manifold $|f|$ is bounded. Comparison of lengths
+for the two actual metrics bounds each ambient distance by a constant
+times the other. Rescaling the orthonormal frame gives the two-form norm
+factor $e^{-2f}$. These estimates give equality of the full submodules for
+the original and every compatible conformal contract.
+\end{proof}
+
 
 \begin{definition}[Checked local pole data]\label{m2:pole-local-data}
 \lean{SmoothPoincare.MasterTwo.SmoothPoleChart, SmoothPoincare.MasterTwo.PoleFibreScale, SmoothPoincare.MasterTwo.PoleFibreScale.negativeResidue, SmoothPoincare.MasterTwo.quarticGrowthSubmodule, SmoothPoincare.MasterTwo.PoleRemainderBounds}
@@ -25,8 +43,8 @@ fields with $O(|y|^{-4})$ growth. The remainder predicate requires smoothness
 on a punctured neighborhood and, for every $j\ge0$, Cartesian derivative
 bound $O(|y|^{-2-j})$.
 These are local data, not yet the global closed self-dual pole space.
-Normality, positive orientation of the pole chart and conformal invariance
-remain to be proved. The normalized fibre dimensions, conditional smooth
+The positive exponential coordinates and conformal comparison below use
+the geometric metric and the original marking. The normalized fibre dimensions, conditional smooth
 bundle operation and its geometric metric/top-form suppliers are checked below.
 \end{definition}
 
@@ -159,9 +177,8 @@ scale at $p$ to equal $g_p$ exactly. It also requires the preceding primitive
 pairing smoothness. The resulting top form is nonzero, and the resulting
 star evaluates at $p$ using precisely the original scale.
 The geometric supplier theorem below constructs this contract from unit
-normalization and compatibility with the original pole scale. Identifying
-$\nu$ with a separately specified original orientation and proving conformal
-comparison remain application obligations.
+normalization and compatibility with the original pole scale. The positive frame test below compares its sign with the separately
+prescribed orientation at the pole.
 \end{definition}
 \begin{proof}
 \leanok
@@ -182,9 +199,7 @@ and the top tensor of $s_p$ is exactly $\nu_p$ under the canonical bridge.
 There is no additional primitive-pairing regularity hypothesis. The resulting
 operator on all smooth two-forms is independent of the contract witness.
 Its value at $p$ uses exactly $s_p$.
-The top form retains its specified sign. Relating that sign to a separately
-supplied original orientation and proving conformal comparison remain
-application obligations. This result supplies no weighted global pole forms.
+The top form retains its specified sign. The following comparisons retain this sign and the original marking.
 \end{theorem}
 \begin{proof}
 \leanok
@@ -199,6 +214,73 @@ The metric and this unit tensor determine the scale uniquely. Original-pole
 compatibility gives exact equality there, and the preceding bundle theorem
 constructs the smooth involution. Conversely any matching contract supplies
 all three primitive compatibility conditions.
+\end{proof}
+
+\begin{theorem}[Conformal transport of the marked Hodge contract]\label{m2:pole-conformal-contract}
+\uses{m2:pole-geometric-suppliers}
+\lean{SmoothPoincare.MasterTwo.PoleFibreScale.conformal, SmoothPoincare.MasterTwo.riemannianCometric_conformal, SmoothPoincare.MasterTwo.RiemannianHodgeContract.conformal, SmoothPoincare.MasterTwo.RiemannianHodgeContract.conformal_nonempty_iff, SmoothPoincare.MasterTwo.RiemannianHodgeContract.conformal_star}
+\leanok
+Fix a geometric contract for $(g,\nu,p,s)$ and a smooth real function $f$.
+With $\hat g=e^{2f}g$ and $\hat\nu=e^{4f}\nu$, a compatible contract at
+the same $p$ exists for a specified $s'$ exactly when $s'$ is the
+conformal transform of $s$ at $f(p)$. Every such contract induces the
+same middle-degree star on all smooth two-forms.
+\end{theorem}
+\begin{proof}
+\leanok
+The cometric on covectors gains $e^{-2f}$. Its degree-two determinant
+pairing gains $e^{-4f}$, as does the scalar wedge functional obtained
+by division by $\hat\nu$. These factors cancel in the defining star
+identity. The inverse volume at one gains $e^{4f}$; it and the cometric
+determine the marked scale.
+\end{proof}
+
+\begin{theorem}[Positive exponential coordinates at the original pole]\label{m2:pole-positive-chart}
+\uses{m2:pole-geometric-suppliers}
+\lean{SmoothPoincare.MasterTwo.framedNormalPoleChart, SmoothPoincare.MasterTwo.framedNormalPoleChart_symm_apply, SmoothPoincare.MasterTwo.mfderiv_framedNormalPoleChart_symm_zero, SmoothPoincare.MasterTwo.positivePoleFrame, SmoothPoincare.MasterTwo.RiemannianHodgeContract.poleTopFrameValue_positivePoleFrame_eq_one_iff, SmoothPoincare.MasterTwo.conformalPoleFrame_volume}
+\leanok
+For a boundaryless real four-manifold with Hausdorff tangent bundle,
+take the original $g,p$ and an independently specified orientation $O$.
+There is a positive $g_p$-orthonormal frame $F$ and a smooth centered chart
+whose inverse on its domain is $y\mapsto\exp^g_p(Fy)$, with derivative
+$F$ at zero. The specified unit top form evaluates to $+1$ in this frame
+exactly when its orientation agrees with $O_p$. Its pullback is the
+pullback of the original scale's unit top tensor. In the matched frame
+$\hat F=e^{-f(p)}F$ the orientation and the pulled-back four-form agree
+with their original values.
+\end{theorem}
+\begin{proof}
+\leanok
+Adjust a metric-orthonormal basis to $O_p$. Restrict the inverse exponential
+branch to the pinned ball where both directions are smooth. In the
+resulting frame the squared top coefficient is one by the unit
+normalization in the top determinant metric. The ray of the specified
+top form fixes its sign. Each of the four rescaled frame vectors contributes
+$e^{-f(p)}$ to the evaluation of $\hat\nu_p$.
+\end{proof}
+
+\begin{theorem}[Conformal weight of supplied marked principal parts]\label{m2:pole-marked-weight}
+\uses{m2:pole-inversion,m2:pole-positive-chart,m2:pole-conformal-contract,m2:pole-growth}
+\lean{SmoothPoincare.MasterTwo.hasPolePrincipalPart_of_remainder, SmoothPoincare.MasterTwo.HasPolePrincipalPart.unique, SmoothPoincare.MasterTwo.polePrincipalPart_changeChart, SmoothPoincare.MasterTwo.fderiv_conformalNormalTransition, SmoothPoincare.MasterTwo.RiemannianHodgeContract.markedPrincipalPart_conformal_of_germs}
+\leanok
+Suppose the same member of the punctured space has principal parts in
+two marked charts agreeing near $p$ with the matched exponential charts.
+For each coordinate field $A$ and its numerical coefficient $b$,
+$|y|^4(A(y)-(dI_y)^*b)\to0$ at the deleted origin.
+The stated derivative-indexed remainder bounds imply this limit when the
+expansion is given. Under $\hat g=e^{2f}g$ the numerical coefficient
+gains $e^{2f(p)}$. The covariant coefficient in the original tangent
+fibre satisfies $\hat\eta=e^{4f(p)}\eta$.
+\end{theorem}
+\begin{proof}
+\leanok
+Write $T$ for the transition and $\lambda=e^{f(p)}$. Then
+$DT_0=\lambda\,\mathrm{id}$ and $T(ru)/r\to\lambda u$ on a nonzero
+ray. Using both slots of $DT_{ru}$ and the homogeneity of $dI$,
+uniqueness of the rescaled limit gives $\hat b=\lambda^2 b$.
+Expressing both two-forms in the same physical tangent fibre contributes
+the other $\lambda^2$. Existence of either expansion for an arbitrary
+member is part of the weighted pole-space problem below.
 \end{proof}
 
 \begin{lemma}[Conditional inversion chirality at the original scale]\label{m2:pole-hodge-inversion}
@@ -289,7 +371,7 @@ $O(|y|^{-2-j})$ for each $j\ge0$. For the same solution,
 $\eta_{e^{2f}g}=e^{4f(p)}\eta_g$ as covariant tensors.
 \end{proposition}
 \begin{proof}
-\uses{m2:pole-weighted}
+\uses{m2:pole-weighted,m2:pole-marked-weight}
 Inversion reverses orientation. Extend a linear primitive of the
 inherited self-dual end constant by cutoff and correct its negative
 projection with the weighted inverse. Flat first-order kernel bounds

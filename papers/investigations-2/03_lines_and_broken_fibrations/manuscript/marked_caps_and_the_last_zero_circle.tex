@@ -19,8 +19,13 @@ on the line complement determines the total area and forces
 multiplicity one on one global irreducible component. The closed
 degree-one spheres give a partial pencil. A degree-one Taubes
 current exists through any two prescribed points off the zeros,
-and it splits when the points lie on a pencil sphere. Relative
-regularity at the circle and removal of the circle remain open.
+and it splits when the points lie on a pencil sphere. At a boundary
+direction of the pencil, two nearby marks force a noncompact component
+of genus-zero normalization. On a suitable adapted metric it closes as
+an integral cycle, while a separate component has boundary the zero
+circle. Returning the planar component to the original pole gives a
+smooth disk germ whose local intersection with a second direction is
+zero. Relative regularity and removal at the zero circle remain open.
 We specify the markings retained by the available fibration constructions.
 \end{abstract}
 
@@ -77,7 +82,7 @@ $|z|^2+|w|^2=R_c^2$ in $\mathbb C^3$, the interior cut model of
 form back to the standard form in $z$. In affine coordinates
 $v=z/\sqrt{R_c^2-|z|^2}$, its primitive is
 \[
- \frac{R_c^2}{2}\frac{\operatorname{Im}\sum_j\bar v_j,dv_j}{1+|v|^2}.
+ \frac{R_c^2}{2}\frac{\operatorname{Im}\sum_j\bar v_j\,dv_j}{1+|v|^2}.
 \]
 Its derivative is $R_c^2(i/2)\partial\bar\partial\log(1+|v|^2)$
 and extends over the line, since changing projective charts changes
@@ -488,9 +493,234 @@ does not exclude this. If a second point in $\mathcal S_x\setminus Z$
 avoids the supports of all degree-zero components of degree-one
 currents and all closed degree-one curves through $x$, the
 degree-one component through the two marked points must be
-noncompact. Coverage of the complement by such components,
-regularity at $Z$, and control of the approaching closed spheres
-remain open.
+noncompact. Coverage of the complement by such components
+and regularity at $Z$ remain open. At the boundary of the pencil the
+choice of marks determines substantially more.
+
+\section{Boundary directions and the meridian of the limit}
+
+\begin{theorem}\label{thm:boundary-direction}
+For each $v\in\partial U_x$ there is a unique proper irreducible
+finite-energy curve $B_v$ of cap degree one through $x$ tangent to $v$.
+Its normalization has genus zero and its closure meets $Z$. For any
+point $y\ne x$ sufficiently close to $x$ on its cap germ, every current
+of Proposition~\ref{prop:points} through $x,y$ contains $B_v$ once.
+Write $n_v=B_v\cdot S$. If $C$ is any geometric limit of pencil
+spheres with directions approaching $v$, and $T$ is any such pointed
+current, their remaining meridian degrees are
+\[
+             (C-B_v)\cdot S=-n_v,\qquad
+             (T-B_v)\cdot S=1-n_v,\qquad -a/P<n_v\le0 .
+\]
+\end{theorem}
+\begin{proof}
+Take distinct pencil spheres $Q_i$ with directions tending to $v$.
+On $Y^\circ$ their fixed area $a$ gives local geometric convergence
+along a subsequence \cite[Proposition 3.3]{taubesstructure}. Compact
+Thom forms for $L_\infty$ and $S$ give the limiting pairings $(1,0)$.
+The union of nearby projective lines contains a neighborhood of
+$L_\infty$. Positivity against each whole line excludes all cap-degree-zero
+components from this neighborhood. The limit $C$ therefore has a unique
+degree-one component $B$ of weight one, containing $x$. If $B$ were
+compact it would use the entire area $a$. But $Q_i$ connects $x$ to
+points approaching $Z$ by Proposition~\ref{prop:pencil}. It would cross a
+fixed shell around $Z$ disjoint from $B$, leaving a point of the limiting
+support there, and hence positive area in addition to $a$. Thus $B$ is
+noncompact and accumulates at $Z$ by properness.
+
+Intersection one with the divisor $L_\infty$ gives a single smooth
+transverse graph at $x$. In a small complex bidisk about this graph,
+projection of $Q_i$ in the coordinate normal to the divisor is proper
+because the side boundary misses the limit. The fibre over zero meets
+$Q_i$ once, so the projection has degree one. Local convergence of the holomorphic graphs and
+their derivatives gives $T_x B=v$. A distinct cap-degree-one curve with
+that tangent would meet the graph to order at least two. The argument
+principle then forces at least two intersections with a nearby $Q_i$,
+whose whole class pairs to one with that curve. For two distinct marks
+on the cap germ the same argument applies in disjoint disks about their
+projections. The cap-degree-zero components miss both marks. This proves
+uniqueness and forces $B_v$ into every indicated $T$.
+
+To compute the genus, pass to an exhaustive Gromov limit of the same
+sequence of parametrized spheres in $Y^\circ$. The inverse images of
+compact exhaustion sets have area at most $a$, genus zero, at most one
+mark and no nodes \cite[Theorem 1 and Definitions 2.20--2.21]{fishhofer}.
+The domain component meeting a generic point of the limiting cap graph
+maps properly to the normalization of $B_v$. Its degree is one, since two
+regular preimage disks would give two sheets of $Q_i$ over a nearby
+fibre of the graph projection. Thus it is the normalization. A compact
+handle there, chosen away from the discrete nodes, would embed into a
+late approximating sphere by domain convergence. This rules out any
+handle, without bounding the number of ends. Finally
+$0<\int_{B_v}\bar\omega=a+Pn_v\le a$. Subtract $n_v$ from the two
+different total meridians, $0$ for $C$ and $1$ for $T$.
+\end{proof}
+
+\paragraph{A bound at the projective interface.}
+Suppose the actual structure is standard projective on the full shell
+from cut radius $s$ to $L_\infty$. Let $K_s$ be the region inside that
+radius and $A_s=\pi s^2$. Then
+\[
+ 0<\int_{B_v\cap\operatorname{int}K_s}\bar\omega
+       \le A_s+P n_v,\qquad 0\le -n_v<A_s/P .
+\]
+Indeed, in the shell let $q=|z|^2$ in the physical cut coordinates
+and let $\alpha_H$ be the Hopf form with fibre integral $2\pi$.
+Here $\bar\omega=d(q\alpha_H)/2$. Choose $f(q)$ vanishing up to $s^2$,
+with $0\le f'\le1$ and $f=q-c_\epsilon$ beyond $s^2+\epsilon$,
+where $c_\epsilon\in[s^2,s^2+\epsilon]$. The test
+$\eta=d(f\alpha_H)/2$ extends by zero on $K_s$ and smoothly over the
+line as $\bar\omega-c_\epsilon d\alpha_H/2$. It is a multiple of the
+Thom class in the cap disk bundle, with integral $a-\pi c_\epsilon$
+on $L_\infty$. The radial--Hopf and horizontal complex lines split the
+two terms of $d(q\alpha_H)$, so $0\le\eta\le\bar\omega$ on every
+complex plane in the shell. Subtract its pairing with $B_v$ and send
+$\epsilon$ to zero. Strict positivity inside follows since $B_v$
+approaches $Z$ there. In particular $P\ge A_s$ forces $n_v=0$ for
+this fixed structure. The cutoff radius $R_c$ no longer enters this
+criterion.
+
+\paragraph{Separating the two components on an adapted metric.}
+Suppose the form and structure on the oriented normal double cover
+of a tube of the twisted circle are the exact model of
+\cite[\S1(c)]{taubesstructure}. Keep the cap and a smaller whole tube
+fixed. On an injectively projecting chart perturb the compatible
+structure in disjoint balls on the two axial half-disks, outside the
+smaller tube. Taubes's local perturbation lemma excludes every
+finite-energy subvariety containing the prescribed exterior annulus of
+each disk \cite[Lemma 6.1 and \S6(a)]{taubesmoduli}. Unique continuation
+along the unchanged axial surface would carry any open axial sheet
+to such an annulus. The perturbation yields an adapted metric by
+retaining the original conformal scale for the compatible metric.
+Form the pencil and the pointed currents anew for this one choice.
+At a regular point of $Z$ the signed meridian counts equatorial
+half-sheets positively and the two axial types negatively, on one lifted
+fibre. After the exclusion all meridians are nonnegative. Theorem
+\ref{thm:boundary-direction} forces $n_v=0$, so $B_v$ has no regular
+sheet there. Its nonempty contact set is finite by
+\cite[Theorem 1.8]{taubesstructure}.
+
+Each cap-degree-zero component has area $P$ times its positive integer
+meridian. Consequently $C=B_v$, whereas each selected pointed current has
+the form $T=B_v+R$, with $R$ irreducible of weight one, cap degree zero,
+area $P$ and one equatorial half-sheet at every regular point of $Z$.
+Every $Q_i$ misses $R$ by positivity and cap degree. Any isolated
+intersection of $R$ with the sole limit component $B_v$ in $Y^\circ$
+would persist locally. Thus $B_v$ and $R$ are disjoint there. The ordinary area at an exceptional
+point in a ball of radius $r$ is $O(r^2)$
+\cite[Proposition 2.1]{taubesstructure}. Extending by zero across $Z$
+gives integral currents in $Y$ satisfying
+\[
+       \partial\overline B_v=0,\quad [\overline B_v]=H,\qquad
+       \partial\overline R=[Z].
+\]
+Indeed, the boundary error from differentiating a cutoff in the
+finitely many exceptional $r$-balls is $O(r)$ against a smooth test
+one-form. Outside them $B_v$ misses $Z$ and the one regular sheet of
+$R$ gives its indicated boundary orientation. The line pairing of the
+closed extension of $B_v$ is one. These arguments determine neither
+the genus of $R$ nor a regular boundary sheet at its exceptional points.
+
+\paragraph{Links and a change of one direction.}
+At an isolated contact of $B_v$, take a small physical ball with a
+transverse cut of the smooth embedded locus on its boundary, whose two
+axis points miss the closure of $B_v$. Its link bounds a surface in
+the ball with planar components, hence a disk if the link is a knot.
+To see that the approximating $Q_i$ give the whole link, observe first
+that their form-area measures converge on the compact target to that of
+$B_v$, since its area is already $a$. A visit to within normal distance
+$d$ of either missed axis point costs at least $c d^3$ on the ball
+of radius $2d$ about its axis projection, by dilation in the exact model
+and off-axis interior monotonicity. Axis-centered
+monotonicity propagates the bound to $c' r^3$ at any fixed sufficiently
+small radius $r$ there \cite[Proposition 2.1 and Lemma 3.4]{taubesstructure}.
+This contradicts the vanishing mass near the missed point. Off the axis
+the curves are calibrated for $\bar\omega(\cdot,J\cdot)$. At a smooth
+limit sheet of multiplicity one, convergence of its mass and oriented
+tangent bivector gives vanishing tilt on successively smaller charts.
+Interior graphical regularity and elliptic bootstrapping give smooth
+convergence on the shell \cite[Theorem 3.2]{allardregularity}. Thus the full link is isotopic to that
+of $Q_i$, whose inside is a subsurface of a sphere.
+
+In a closed standard radial projective cap, every affine point $w$ lies
+on a whole line $w+\mathbb C e$ in the cap with $e\perp w$. Its
+intersection with $B_v$ is one, ruling out any singularity there. Excise
+small balls about the contacts and the remaining isolated singularities
+in the compact exterior, using regular shells. The same support argument
+and multiplicity-one convergence give a small smooth normal graph for
+$Q_i$ over this exterior. Cut the graph off to zero across the shells,
+retaining $Q_i$ inside the balls. This gives an isotopic embedded
+symplectic sphere agreeing with $B_v$ at its marked cap germ. For a fixed
+compact $K\subset U_x$ and a fixed actual remainder $R$, the transition
+bands on the sheet miss $R$ and the compact union of $K$-spheres,
+since $B_v$ meets each of those spheres only at $x$. In narrow neighborhoods
+of the bands make the sphere's tangent and symplectic normal orthogonal
+in the metric and take the compatible polar normalization. The adjustment
+can be made arbitrarily small in each prescribed smooth norm and fixes
+the cap and a neighborhood of $Z$. It preserves $R$ and the $K$-spheres
+as holomorphic curves. The new sphere makes $v$ interior by
+Proposition~\ref{prop:pencil}. Thus existence at this fixed direction
+fails to be closed as the adapted structure varies. Nothing in this
+construction identifies $R$ with a chamber limit for the changed metric.
+
+\section{The distinguished end at the original pole}
+
+Remove the unique point of the normalization of $B_v$ above
+$x\in L_\infty$. It determines a planar surface in the prepared
+puncture, symplectic on its regular sheets, with one end extending by
+a smooth embedded disk germ at $p$. Its other accumulation at $Z$ is
+unaffected. In the affine projective coordinate $w$ of the cut let
+$r=|w|$. Stretch radially by $w\mapsto h(r)w/r$, using
+$h(r)=R_c r/\sqrt{1+r^2}$ on the core overlap, $h(r)=d r$ on the far
+end, for some $d>0$, and $h'>0$ throughout. Choose the transition in
+the standard complex portion, with image in the constant-form end.
+The pulled-back physical form there is
+\[
+   hh'\,dr\wedge\alpha_H+\tfrac12 h^2 d\alpha_H .
+\]
+It is positive on the radial--Hopf and horizontal complex lines and the
+mixed terms vanish. On the core the original cut identification preserves
+the form. This proves the claimed positivity after uncapping.
+
+In unitary coordinates at $x=[1:0:0]$ the transverse cap germ is
+$[1:f(t):t]$, with $f(0)=0$. On the stretched end its coordinates are
+$z=d(1/t,f(t)/t)$. In the original compact pole coordinates the marked
+similarity and radial inversion give
+\[
+   y(t)=cQ\,\frac{(\bar t,\bar t f(t))}{1+|f(t)|^2},\qquad c>0 ,
+\]
+with the fixed orthogonal map $Q$ incorporating the chart reflection.
+The first-plane projection before $Q$ is a local real coordinate $\xi$
+on the extended disk. Its second coordinate is
+$c^{-1} f'(0)|\xi|^2+O(|\xi|^3)$. Two directions at the same $x$
+therefore give tangent disks at $p$ whose normal difference, divided by
+$|\xi|^2$, tends to a nonzero constant. Its winding on a small circle is
+zero. Thus the isolated local oriented intersection number at $p$ is
+zero, despite transverse intersection at the point of the projective cap.
+
+For a raw pole form with error $\beta=O(|z|^{-2})$ the same surface
+is raw-positive on the far Euclidean complex end. On the compact
+straightening band that conclusion for the identical image requires
+positivity on its tangent planes. With differentiated decay
+$|\nabla^j\beta|=O(|z|^{-2-j})$, a compactly supported ambient isotopy
+achieves raw positivity on the whole regular locus while fixing the
+germs at $p$ and $Z$. Indeed, the radial primitive constructed above has
+$|\nabla^j b|=O((1+\log r)r^{-1-j})$, now with $r=|z|$. Let $\chi$
+be the preparation cutoff and $\eta_D$ a cutoff equal to one up to $D$
+and zero beyond $2D$, with derivatives $O(D^{-j})$. Add
+$\tau\,d\mu$, $\mu=\eta_D(1-\chi)b$, to the prepared form for
+$0\le\tau\le1$. This path is symplectic on the support for $D$ large
+by the straightening estimate and the decay. The Moser vector field
+defined by contraction with this path equal to $-\mu$ is zero off the
+end. Its time-one map carries the surface to one positive for the terminal
+form, which equals the raw form up to $D$. For trajectories ending in
+$[D,2D]$ the speed bound keeps them in $[D/2,3D]$ and the derivative of
+the vector field is $O((1+\log D)/D^2)$. The flow derivative differs
+from the identity by the same order there. The original tangents in this
+band were standard complex, so the moved surface is raw-positive also
+in the transition. Beyond $2D$ the flow is the identity. The restored
+end is asymptotic to one affine complex line and has infinite physical
+area. The finite area $a+P n_v$ is measured on the capped manifold.
 
 \section{Moving zeros and the relative obstruction}
 
@@ -635,6 +865,13 @@ convergence away from the zeros in Taubes's proof. A separate reader
 reconstructed the two-point support argument, the component forced by two
 marks on the cap, and the sign in the genus--linking formula.
 
+The boundary-direction, meridian and pole-end arguments incorporate the
+decision program's E13--E25 proofs and written replays through
+\texttt{e6c4d62}, reviewed 29 November 2026 for Edward B. Baker III
+with OpenAI Codex assistance. Exact serving configuration was unavailable.
+The pencil and uncapping results have mathematical proofs and await
+formalization.
+
 \begin{thebibliography}{99}
 \bibitem{lerman} E. Lerman, \emph{Symplectic cuts}, Math. Res. Lett. 2 (1995), 247--258.
 \bibitem{perutz} T. Perutz, \emph{Zero-sets of near-symplectic forms}, J. Symplectic Geom. 4 (2006), 237--257, \href{https://arxiv.org/abs/math/0601320v2}{arXiv:math/0601320v2}.
@@ -646,6 +883,10 @@ marks on the cap, and the sign in the genus--linking formula.
 \bibitem{gerig} C. Gerig, \emph{Seiberg--Witten and Gromov invariants for self-dual harmonic 2-forms}, Geom. Topol. 26 (2022), 3307--3365.
 \bibitem{gromovlines} M. Gromov, \emph{Pseudo holomorphic curves in symplectic manifolds}, Invent. Math. 82 (1985), 307--347.
 \bibitem{wendl} C. Wendl, \emph{Automatic transversality and orbifolds of punctured holomorphic curves in dimension four}, Comment. Math. Helv. 85 (2010), 347--407, \href{https://arxiv.org/abs/0802.3842v4}{arXiv:0802.3842v4}.
+\bibitem{taubesstructure} C. H. Taubes, \emph{The structure of pseudo-holomorphic subvarieties for a degenerate almost complex structure and symplectic form on $S^1\times B^3$}, Geom. Topol. 2 (1998), 221--332.
+\bibitem{fishhofer} J. W. Fish and H. Hofer, \emph{Exhaustive Gromov compactness for pseudoholomorphic curves}, Ast\'erisque 415 (2020), \href{https://arxiv.org/abs/1811.09321}{arXiv:1811.09321}.
+\bibitem{taubesmoduli} C. H. Taubes, \emph{Moduli spaces and Fredholm theory for pseudoholomorphic subvarieties associated to self-dual, harmonic $2$-forms}, Asian J. Math. 3 (1999), 275--324.
+\bibitem{allardregularity} C. De Lellis, \emph{Allard's interior regularity theorem: an invitation to stationary varifolds}, \href{https://cvgmt.sns.it/media/doc/paper/3454/allard-40.pdf}{lecture notes}.
 \bibitem{birth} C. H. Taubes, \emph{A proof of a theorem of Luttinger and Simpson about the number of vanishing circles of a near-symplectic form on a 4-dimensional manifold}, Math. Res. Lett. 13 (2006), 557--570.
 \bibitem{adk} D. Auroux, S. K. Donaldson and L. Katzarkov, \emph{Singular Lefschetz pencils}, Geom. Topol. 9 (2005), 1043--1114.
 \bibitem{gk} D. T. Gay and R. Kirby, \emph{Constructing Lefschetz-type fibrations on four-manifolds}, Geom. Topol. 11 (2007), 2075--2115.

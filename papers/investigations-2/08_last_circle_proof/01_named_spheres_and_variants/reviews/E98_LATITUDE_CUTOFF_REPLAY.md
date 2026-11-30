@@ -318,8 +318,17 @@ below 96 and the second is bounded by the operator norm
 on the three-dimensional subspace \(dt=0\).
 In the actual transition metric, write the spatial diagonal
 block as \(D_h^2\) with diagonal entries \(d_j^2\) and
-the Schur complement as \(\Delta_h\). It has
-\(\Delta_h>16\), \(d_{\min}\ge1/16\), \(d_{\max}/d_{\min}\le9/8\).
+the Schur complement as \(\Delta_h\). With blend weight \(h\),
+original transverse entries \(D_j\), longitudinal planar
+velocity components \(V_j\), and the two longitude scales
+\(L,L_0\), one has
+\[
+ \Delta_h=(1-h)L^2+hL_0^2+
+    h\sum_j V_j^2\bigl(1-hD_j^2/d_j^2\bigr)>16.
+\]
+Every bracket is nonnegative since \(d_j^2=(1-h)+hD_j^2\),
+and \(L,L_0>4\). We have \(d_{\min}\ge1/16\) and
+\(d_{\max}/d_{\min}\le9/8\).
 For the descending eigenvalues \(p_1,\ldots,p_4\) of the metric,
 the same subspace gives \(p_2\le d_{\max}^2\) and the full
 operator bound gives \(p_1<10^4\).

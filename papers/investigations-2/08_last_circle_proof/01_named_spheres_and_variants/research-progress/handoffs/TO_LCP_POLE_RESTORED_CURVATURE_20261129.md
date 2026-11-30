@@ -1,0 +1,7 @@
+# To LCP/POLE · Complete north-cutoff residual and missing cradle curvature
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Selected lead retained; serving variant/effort unavailable. Local scientific return, no external message or new Lean establishment. [Sole register](../REGISTER.md) · [Assessed handoff](../../continuation-notes/RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md).
+
+E96/E98 construct the smooth latitude cutoff H(3z3−1) on the original restored u1 with the exact end and physical cap extension. At (a,c)=(.01,−10), −161<J_b+J_1<−81/25<−2.9 and 3/2000<e²<44,100,000,000. Every compact component and the unchanged corrected tail is included; the large upper bound is not an accurate approximation certificate.
+
+The stronger class exclusion is the exact B10 identity: for any admissible global trial with this corrected end and P+ dA=0 on the actual W_o, e²≥F_o>F_o/44799. The chosen latitude cutoff vanishes on W_o for all coefficients. Its trial native center is zero and its error enclosure does not improve B11. A new source-canceling latitude profile must also reach the restored cradle before a successful same-trace native comparison is possible. Inner order≤1 retains the necessary signed J_b+J_1<−2.9; higher angular data retain their own global estimate obligation. [Producer](../../notes/E96_LATITUDE_CUTOFF.md) · [Independent replay](../../reviews/E98_LATITUDE_CUTOFF_REPLAY.md).

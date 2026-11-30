@@ -320,4 +320,16 @@ import SmoothPoincare.MasterTwo.GeometricWedgePairing
 import SmoothPoincare.MasterTwo.GeometricHodgeContract
 import SmoothPoincare.MasterTwo.ReflectedBoundaryOrientation
 
+-- Master-2 conformal comparison, marked principal parts and actual shell transport.
+import SmoothPoincare.MasterTwo.ConformalFibreScale
+import SmoothPoincare.MasterTwo.ConformalHodgeContract
+import SmoothPoincare.MasterTwo.PositiveNormalPoleChart
+import SmoothPoincare.MasterTwo.PositivePoleFrame
+import SmoothPoincare.MasterTwo.MarkedPoleSpace
+import SmoothPoincare.MasterTwo.ConformalPoleSpace
+import SmoothPoincare.MasterTwo.PolePrincipalPart
+import SmoothPoincare.MasterTwo.PolePrincipalRemainder
+import SmoothPoincare.MasterTwo.MarkedConformalComparison
+import SmoothPoincare.MasterTwo.MarkedShellTransport
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

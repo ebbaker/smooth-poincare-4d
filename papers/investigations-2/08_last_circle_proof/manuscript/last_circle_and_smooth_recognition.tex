@@ -28,6 +28,10 @@ that current. A strict upper bound on its largest boundary density excess
 would give a smooth collar all along the circle. The density gap also
 makes this a finite family of tests at one scale on one current. We
 show that a single exterior area measurement detects the entire collar.
+For a two-point chamber current, a limiting pencil sphere separates the
+component carrying the boundary degree from the component carrying the
+cap degree. The full oriented trace of the former on one tube boundary
+measures its excess exactly.
 If an enclosing three-sphere has positive characteristic action for
 all invariant measures, its exterior compactifies to a smooth ball
 at the pole. Under a cylindrical choice of almost complex structure,
@@ -406,6 +410,150 @@ peak is constant. These computations explain the cubic scale in the
 criterion. A certified exterior lower bound on some current for each
 smooth type remains open.
 
+\subsection{Measuring the component selected by two marked points}
+\label{sec:pointed-measurement}
+
+Fix a metric as above whose exterior perturbation excludes open axial
+sheets for all finite-energy curves, retaining the exact tube and the
+standard cap. Form the pencil of embedded degree-one spheres through
+a point \(x\in L\) for this metric. A direction on the boundary of
+its set of tangent directions selects a noncompact irreducible curve
+\(B\) of cap degree one. Write \(a=\int_L\bar\omega\). The
+boundary-pencil theorem in the \master{} identifies \(B\) as the
+cap component of a limit of pencil spheres \(Q_i\) of area \(a\).
+It also identifies \(B\) as a component of each determinant-\(5h\)
+current through \(x\) and a second distinct point sufficiently close to
+\(x\) on its cap germ. For the latter identification, every pencil sphere
+meets a distinct cap-degree-one curve through \(x\) only once. A distinct
+holomorphic graph through both marks would retain two intersections under
+approximation by the pencil. Positivity excludes this possibility.
+
+The two limits carry different total meridian degrees. If \(n\) is the
+meridian degree of \(B\), its area is \(a+nP\) by the component period
+formula (subtract a compact Thom representative for the cap term).
+The pencil area bounds this by \(a\). The elimination of open axial
+sheets gives \(n\ge0\) at a regular point of the twisted circle,
+so \(n=0\). Thus the pencil converges along its selected subsequence
+to \(B\) alone. Its closure meets \(Z\) at a nonempty finite set,
+since it has no regular end. A pointed limit \(T\) has total meridian
+one and therefore splits as
+\[
+             T=B+R,\qquad \int_B\bar\omega=a,\qquad
+             \int_R\bar\omega=P .
+\]
+Every cap-free component has positive integral meridian by
+Proposition~\ref{prop:component}, so \(R\) is irreducible and has weight
+one. Fix this particular \(T\). The pencil limit has planar normalization,
+whereas the sheet along the regular part of \(Z\) belongs to \(R\).
+The selected limit supplies no genus bound for \(R\).
+
+Proposition~\ref{prop:whole-tube} uses only calibration, finite energy,
+the exact tube and degree one, so it applies directly to \(R\).
+Let \(r<R_{\rm exact}\), \(s=r/4\), \(2s<\ell/2\), and set
+\(\psi_r=(1-w_r)\bar\omega\), \(I_r=\ell\int_0^r w_r(n)n\,dn\).
+The exterior quantity to bound is
+\begin{equation}\label{eq:pointed-subtraction}
+ E_r(R)=P-I_r-T(\psi_r)+B(\psi_r).
+\end{equation}
+Applying the total energy of \(T\) to the same test gives
+\((a+P)-I_r-T(\psi_r)=E_r(R)+B(w_r\bar\omega)\).
+In fact the last term exceeds \(b_\chi s^3/50\) at every admissible
+radius. To see this, take a contact \(v\in\overline B\cap Z\) and points
+of \(B\) approaching it with normal distances \(d_j\) and axial
+projections \(v_j\). Scaling by \(1/d_j\) at \(v_j\) places these points
+on the unit normal sphere. Interior monotonicity in a uniformly
+symplectic off-axis ball gives energy at least \(c d_j^3\) before
+rescaling. Centered monotonicity propagates this to a bound
+\(c' s^3\) at each fixed admissible \(s\), and continuity of the cutoff
+allows \(v_j\to v\)
+\cite[Propositions~2.1, 3.2 and Lemma~3.4]{Taubes1998Structure}.
+At this contact the signed degree is zero. Consequently the normalized
+tangent energy is \(2q+\sum_i\delta_i\), by the same tangent count as
+in \eqref{eq:tangent}. Its positivity and the individual cone gap give
+\(D_0^B(v)>1/50\). The centered test at \(v\) is bounded above by
+\(w_r\) and below in normalized energy by this density. This proves
+the claim for the actual carrier.
+
+There are two ways to measure \eqref{eq:pointed-subtraction}. For
+curvatures of the defining pointed solutions let
+\(F_j(\psi)=\frac{i}{4\pi}\int_Y(F_{A_j}-F_{A^0})\wedge\psi\),
+using the reference connection on the anticanonical line off \(Z\).
+The support of \(\psi_r\) is compact there. At this fixed radius,
+\(F_j(\psi_r)\to T(\psi_r)\)
+\cite[\S7(a), (7.1)--(7.3)]{Taubes1999SelfDualHarmonic} and
+\(Q_i(\psi_r)\to B(\psi_r)\). These limits are independent in their
+indices. In particular certified lower and upper bounds
+\(T(\psi_r)\ge q_T-e_T\) and \(B(\psi_r)\le q_B+e_B\) give the
+sufficient test
+\[
+             P-I_r-q_T+q_B+e_T+e_B < b_\chi s^3/50.
+\]
+The two allowances must include the finite approximation errors to the
+respective limits. Equivalently, at fixed radius the strict limiting
+test holds precisely when some \(\delta>0\) gives
+\(P-I_r-F_j(\psi_r)+Q_i(\psi_r)\le b_\chi s^3/50-\delta\) on an
+entire joint tail in \((j,i)\). This follows in both directions from
+the two separate limits. A choice of radii tending to zero with the
+indices would additionally need control of the errors at the cubic scale.
+
+There is a geometric way to isolate the exterior test as well. The
+pencil spheres avoid \(R\), since their compact lifted class is
+\([L]\) and their intersections with \(R\) are positive whenever they
+meet. An isolated intersection of \(B\) with \(R\) off \(Z\) would
+persist in this sequence; they have no common component. On the
+compact support of \(\psi_r\) their traces are therefore separated.
+A smooth cutoff equal to one near the trace of \(R\) there and zero
+near \(B\) selects \(R(\psi_r)\) directly from \(T\). To turn this
+existence argument into a finite test requires bounds for the actual
+support separation and the selected curvature pairing.
+
+Alternatively, the oriented trace of \(R\) on a single physical
+shell gives an intrinsic measurement with an explicit geometric error.
+\begin{proposition}[Complete boundary trace]\label{prop:complete-trace}
+Take a regular radius \(0<r<R_{\rm exact}\) on the normalization of
+\(R\). Let \(\Gamma_r\) be the full one-cycle on \(S_r=\{N=r\}\), with
+its multiplicities and the outer boundary orientation from \(N<r\). Set
+\[
+   \gamma=\tfrac32 z^2\,dt-z(x\,dy-y\,dx),\qquad
+   \Delta(r)=\int_{R\cap\{0<N<r\}}\bar\omega-\ell r^2/2.
+\]
+Then \(\Delta(r)=\Gamma_r(\gamma)\ge0\). If
+\(2s<\min(r,\ell/2)\) and \(\Gamma_r(\gamma)<b_\chi s^3/50\),
+the entire boundary of \(R\) has an embedded one-sheet collar.
+\end{proposition}
+\begin{proof}
+The primitive \(b_0=-f\,dt-z(x\,dy-y\,dx)\) has norm at most \(N^2\)
+and is invariant under the deck transformation. Stokes on the
+normalization gives \(\Gamma_r(b_0)=\int_{0<N<r}\bar\omega|_R\).
+Indeed cutting off at \(\epsilon<N<2\epsilon\) produces an error
+bounded by a constant times the form energy of that annulus, using
+\(\epsilon^{-1}N^2\le2N\le2\lambda\) there. Finite energy sends it to
+zero. Projection onto \((t,N)\) has degree one for orientation
+\(dt\wedge dN\), hence the outer boundary period is
+\(\Gamma_r(dt)=-\ell\). On \(S_r\), \(\gamma=b_0+(r^2/2)dt\), which
+gives the identity and its sign. The sharp tube excess integrates the
+same nonnegative measure \(d\nu\) as Proposition~\ref{prop:whole-tube}
+on the whole tube of radius \(r\). It therefore dominates the centered
+excess at every point on scale \(s\). The density gap gives the collar.
+\end{proof}
+
+Suppose a reconstructed one-cycle \(\Lambda\) satisfies
+\(\Gamma_r-\Lambda=\partial H+C_1\) on this shell for a two-chain
+\(H\) of mass at most \(A\) and a residual cycle \(C_1\) of mass at
+most \(L_1\), measured downstairs. If \(|q-\Lambda(\gamma)|\le e\),
+Stokes gives
+\begin{equation}\label{eq:complete-trace-bound}
+       \Delta(r)\le q+e+2rA+\tfrac32r^2 L_1 .
+\end{equation}
+Indeed \(d\gamma|_{S_r}=\bar\omega|_{S_r}\) has comass at most \(2r\);
+also \(|\gamma|^2 = r^2z^2+5z^4/4\le9r^4/4\). These constants are
+attained at the normal poles. A residual loop of zero \(t\)-degree can
+have nonzero action, so agreement of net degrees cannot certify the
+chain identity. On the selected \(R\), both exterior and shell tests
+still require data giving a strict upper bound. Such a bound would
+settle boundary regularity, leaving the interior disk and its relative
+deformation to be constructed.
+
 \section{From an annulus to a relative modification}
 
 A normal meridian supplies a restriction even on constructions which vary
@@ -682,7 +830,7 @@ sphere for Proposition~\ref{prop:contact-ball} must leave both of these
 local classes. The open geometric problem is to find one smooth enclosing
 ball with positive action for all invariant measures on the same boundary.
 
-\section{Direct nonvanishing and the remaining geometric question}
+\section{Direct nonvanishing on the puncture}
 
 A direct construction on the puncture can circumvent the disk problem.
 Fix one coefficient \(u\) and choose a global trial primitive \(A\)
@@ -707,6 +855,10 @@ estimates. The \master{} proves the end and covering error estimates.
 The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pdf}{marked atlas}
 gives an individual test and identifies the exterior matching conditions
 that have defeated the trials so far.
+
+\input{../01_named_spheres_and_variants/manuscript/restored_pole_transmission}
+
+\section{The remaining geometric hypotheses}
 
 For an endpoint, Proposition~\ref{prop:outward-repair} asks for a
 suitable nonnegative primitive on one enclosing ball.
@@ -761,6 +913,12 @@ disk-neighborhood question in the subsequent decision program
 The appendices give exact constructions on specified models, including
 the distinction between a disk germ and the full birth core.
 The separate marked-cap manuscript proves the pointed-current result.
+
+The review through \texttt{be008c4} adds the two-point remainder
+and complete-shell measurement (Section~\ref{sec:pointed-measurement}),
+the angular opening (Section~\ref{sec:angular-opening}), and the
+marked pole comparison (Section~\ref{sec:nsv-restored-transmission}). These current and boundary results
+have been replayed at the level of the mathematical arguments.
 
 \appendix
 \section{A signed disk test on the standard sphere}
@@ -1269,8 +1427,16 @@ The linear term in \(|z|^2-|w|^2\) integrates to zero by exchange of
 the planes. Arbitrarily thin neighborhoods of the model disk have
 volume tending to zero. Thus an equivalence of disk germs alone
 cannot extend on the strength of a neighborhood theorem to that
-entire fixed-area core. A death supported by other geometry would
-need its own construction.
+entire fixed-area core. The same calculation constrains a specified
+standard interface. If the core embeds on the compact inner side
+\(K_d\) of a round sphere of radius \(d\) in the standard symplectic
+end, put \(A_d=\pi d^2\). The form is exact on the puncture. Its
+primitive on this sphere differs from the standard one by an exact
+one-form, since \(H^1(S^3)=0\). Stokes therefore gives
+\(\frac12\int_{K_d}\Omega^2=A_d^2/2\), the Euclidean ball volume.
+The positive form-volume of the embedded core is bounded by this
+total, so the matching at this radius requires \(4P\le A_d\).
+A deformation with another support has its own size requirement.
 
 \subsection{An outward perturbation of a boundary with zero action}
 
@@ -1875,6 +2041,97 @@ and the smallest later ray parameter over all admissible \(y\)-cells.
 This decides a change of enclosing geometry for this specified family.
 Finding an appropriate marked collar on an arbitrary puncture is
 still necessary to use the positive construction there.
+
+\subsection{An angular opening in the upper wall}\label{sec:angular-opening}
+
+Keep the lower wall, the exact form and both end germs of
+Section~\ref{sec:radial-gap}. Let \(c=71/100\) and open the upper wall to
+\[
+  U_c(x)+\epsilon\xi(x)W(\theta,\varphi),\qquad
+  W=\frac{(1+\cos\theta)(1+\cos\varphi)}4 .
+\]
+Here \(0\le\xi\le1\) is smooth, equals one on
+\([5/16,21/64]\), and vanishes off \((19/64,11/32)\).
+There are two consequences of the angular dependence. First, every
+nontrivial angular circle subgroup has an orbit direction projecting
+onto at least one full coordinate circle; each of its orbits therefore
+meets \(W=0\). A height invariant under that subgroup lies strictly
+below \(U_c\) on its whole orbit. The uniform-wall obstruction at
+\(c<c_*\) consequently excludes every weakly outward primitive for all
+such heights, at either opening \(\epsilon=1/64,1/32\).
+
+Second, there is an averaged phase obstruction even for heights without
+symmetry, provided the exact gauge comes from a torus-invariant
+ambient function. Let \(h=h(x,\theta,\varphi)\) be the height,
+\(P=F(x,h)\), \(Q=G(x,h)\), and
+\(\Theta(x,t)=\arg(F(x,t)+iG(x,t))\). Normalize angular Haar measure
+to total mass one and denote its mean by brackets. For
+\(\lambda=P\,d\theta+Q\,d\varphi\) on the graph, orient the characteristic
+by \(\iota_K(d\theta\wedge dx\wedge d\varphi)=d\lambda\). Direct
+contraction gives
+\[
+  K=Q_x\partial_\theta+(P_\varphi-Q_\theta)\partial_x-P_x\partial_\varphi,
+  \qquad \lambda(K)=(P^2+Q^2)\partial_x[\Theta(x,h)].
+\]
+For a gauge \(f=U(x,h)\), the two additional terms simplify to
+\[
+   Kf=(U_x F_t-U_tF_x)h_\varphi+(U_tG_x-U_xG_t)h_\theta ,
+\]
+where the right-hand coefficients are ambient derivatives evaluated at the
+height. After division by \(P^2+Q^2\), each term is an angular derivative
+of a primitive in \(h\), hence integrates to zero. Weak outward sign
+would force \(x\mapsto\langle\Theta(x,h)\rangle\) to be nondecreasing.
+
+On the free tori the height derivative is
+\(\Theta_t=-5x(1-x)/(4(F^2+G^2))<0\). Both actions and their height
+derivatives are positive, so \(\Theta\) is strictly convex in height.
+For a pair \(x<y\), let \(t_{xy}=t(x;s_y)\) be the height at \(x\)
+on the ray of \((y,l(y))\). If the mean upper wall at \(x\) is at
+most \(t_{xy}\), then strict admissibility and Jensen's inequality yield
+\[
+  \langle\Theta(x,h)\rangle
+   \ge \Theta(x,\langle h\rangle)
+   > \Theta(x,t_{xy})=\Theta(y,l(y))>\langle\Theta(y,h)\rangle .
+\]
+This rules out weak outward sign throughout the stated gauge class.
+In the present wall, \(x_0=159/500\), \(y_0=1411/4000\) give
+\(0.004623<t_{x_0y_0}-U_c(x_0)<0.004624\).
+At \(\epsilon=1/64\) the mean opening there is \(1/256\), so this
+separate obstruction applies. For a general \(f(x,\theta,\varphi)\)
+the averaged exact term need not vanish. For example, near a free torus
+\(x=x_*\), choose \(h=h_*+\eta\cos\theta\) and
+\(f=(x-x_*)\sin\theta\) with small \(\eta>0\). On that torus
+\(Kf=x_*\eta\sin^2\theta\) has positive weighted mean.
+
+The opening also changes the cotangent-section test. A constant exterior
+section on the ordered ray through \((y,l(y))\) needs to clear the
+\emph{maximum} height at \(x\). The rational enclosures in the branch
+replay E57 bound \(t_{xy}-l(x)-1/8\) by \(0.716\) on the middle
+strip and by \(0.66290\) off the plateau of \(\xi\). Thus the old
+comparison by constant sections gives no uniformly separated middle
+pair at either amplitude. A periodic Lagrangian graph in the action
+class \(p_0=(P_0,Q_0)\) of the smaller section at
+\((x_0,t_{x_0y_0})\) has another obstruction. Write it as
+\((P,Q)=p_0+dV\). Along \((\theta,\varphi)=(q,-q)\), periodicity gives
+\[
+    \frac1{2\pi}\int_0^{2\pi}(P-Q)(q,-q)\,dq=P_0-Q_0 .
+\]
+On \(x\le79/200\), \(P-Q\) increases with height at rate \(1-2x\).
+For \(\epsilon=1/64\), at the upper wall its value exceeds
+\(503/5000+(11/32)\epsilon W\): on the plateau this follows from
+\(1-2x\ge11/32\) and \((F-G)(x,U_c)>0.10068\), and off the plateau
+from \((F-G)(x,U_c)>0.11\). On the fixed left end germ the prescribed
+height itself gives the latter bound. A section that clears every
+admissible graph must clear these bounds, since one can raise a graph
+locally up to the wall away from the fixed germs. If it stayed in
+\(x\le79/200\) on the whole anti-diagonal, its mean would exceed
+\(503/5000+(11/32)(3/512)>0.10261\), using
+\(\langle W(q,-q)\rangle=3/8\). Yet \(P_0-Q_0<0.102532\).
+These explicit inequalities are the supporting interval estimates of
+E57. Thus a uniformly separating section in this class must leave
+the indicated region, also for the larger opening by inclusion.
+A general nonsymmetric graph with a general smooth primitive remains
+undecided.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

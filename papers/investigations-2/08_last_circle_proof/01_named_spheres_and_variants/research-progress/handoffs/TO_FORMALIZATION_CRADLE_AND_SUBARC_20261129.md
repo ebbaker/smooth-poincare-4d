@@ -1,0 +1,9 @@
+# Formal-statement intake · Cradle error and partial placement
+
+29 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Selected lead retained; serving variant/effort unavailable. Local scientific return, no external message or new Lean establishment. [Sole register](../REGISTER.md) · [Assessed handoff](../../continuation-notes/RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md).
+
+Keep the following separately scoped statements. E96/E98: a smooth exact-end trial, on the fixed smooth oriented Riemannian singly restored background, with P+ dA zero on W_o, has e²≥F_o by the existing full error identity; e²<F_o/44799 is impossible. The concrete cutoff additionally has the actual signed cut interval and finite full residual bound recorded in E96. These statements do not supply the analytic operator existence premises or a native-ratio sign.
+
+E97/E99: in the explicitly product-framed auxiliary ordinary models, the even whole-tube candidate has original seam bit zero but fails the clean pair type; a tube-confined clean replacement changes total covered H1 to zero. E100/E101: the smaller-subarc ambient image is a clean partial original placement, retains genus and marked covered group, and has measured alpha(ell)=0. Its final auxiliary-belt clearance remains an unproved geometric premise. An isotopy constrained to keep its core off the fixed auxiliary belt is obstructed by the complement H1 class. Do not formalize this restricted path obstruction as absence of every final clear placement.
+
+The original and rotated-cap sector groups and marked axes remain separate. Imported ESD E79/E80 signed auxiliary contacts are conditional on a complete reverse. No native genus-one witness, smooth recognition, common-pole cover or Lean establishment is supplied by these notes. [Analytic replay](../../reviews/E98_LATITUDE_CUTOFF_REPLAY.md) · [Placement replay](../../reviews/E101_CLEAN_SUBARC_REPLAY.md).

@@ -1,0 +1,278 @@
+\section{Transmission of a prescribed pole on a marked filling}
+\label{sec:nsv-restored-transmission}
+
+Consider the minus Miller--Schupp presentation sphere in its original
+oriented handle coordinates. At collar parameter \(o=3/16\), replace its
+second filling \(D^2\times S^2\) by the original product solid
+\(W=S^1\times D^3\), keeping the first filling, the exterior metric, the
+reflected puncture and the signed pole coefficient \(u_1\). Denote the
+restored background by \(Y\), its exact self-dual pole field by \(\Omega\),
+and its energy on the solid by \(F_o=\|\Omega\|_{L^2(W)}^2\).
+The field is nonzero near the pole, so unique continuation gives \(F_o>0\).
+The marked trial estimate gives \(F_o<22\). The accuracy sought in this
+particular filling comparison is \(e^2<F_o/44799\), where
+\(e=\|P^-dA\|_{L^2(Y\setminus p)}\) for an admissible primitive \(A\)
+with the prescribed corrected end. The comparisons below explain which
+geometric features such a trial must reproduce.
+
+\subsection{What the boundary can measure}
+
+The retained product region has planar coordinate \(q=(X,V)\), round
+unit-sphere coordinate \((\phi,\vartheta)\), and orientation
+\(dX\wedge dV\wedge dA_{S^2}>0\). The pole lies at \(q=0,\phi=0\)
+with \(u_1=(dX\wedge dV-dA_{S^2})/\sqrt2\) there. Take the planar
+disk of radius \(255/64\), remove disks of radius \(a=17/64\)
+about \(c_\pm=(\pm1,0)\), cross with \(S^2\), and excise the first
+marked tube through \(o\). Write \(D\) for the resulting domain,
+whose four boundary components have the outward boundary orientations.
+
+Set \(Z=\cos\phi\), \(k=\sqrt2\), and let the real planar function
+\(f\) satisfy \(\Delta f=2f\) and \(f(0)\ne0\). Then \(fZ\) is harmonic
+for the product metric. With \(\omega_+=(dX\wedge dV+dA_{S^2})/\sqrt2\),
+put \(\xi_f=\iota_{\nabla(fZ)}\omega_+/(2f(0))\) and
+\(\beta_f=d\xi_f\). The two diagonal curvature terms have opposite
+coefficients by the eigenvalue equations. The mixed term is proportional
+to \(df\wedge *_S dZ-*_P df\wedge dZ\), which is anti-self-dual.
+Thus \(\beta_f\) is anti-self-dual and \(\beta_f(p)=u_1\).
+Stokes on the punctured domain gives
+\begin{equation}\label{eq:nsv-four-cuts}
+ \left|\sum_{\Gamma\subset\partial D}\int_\Gamma dA\wedge\xi_f
+             +\frac{\pi^2}{2}\right|
+       \le \|\beta_f\|_{L^2(D)}\,e .
+\end{equation}
+Indeed, on each closed cut \(\int dA\wedge\xi_f=\int A\wedge\beta_f\).
+The limiting integral on the small sphere oriented out of the pole ball
+is \(-\pi^2/2\). Indeed its leading term at radius \(\rho\) is
+\(\int_{B_\rho}u_1\wedge u_1/\rho^4\), by Stokes applied to the
+numerator \(\iota_yu_1/2\). Since \(u_1\wedge u_1=-dV\), this
+equals \(-\operatorname{Vol}(B^4_1)\).
+Pairing \(dA\) with \(\beta_f\) in the remaining volume uses only
+\(P^-dA\). For the true field the left side vanishes.
+
+\begin{proposition}[Finite angular order on the two inner circles]
+Fix \(N\). Suppose the first-tube and outer tangential curvatures
+vanish, and both inner tangential curvatures have planar Fourier order
+at most \(N\) in their own product angular coframes. There is a constant
+\(c_N>0\) such that \(e\ge c_N\) for every such trial, with arbitrary
+spherical dependence and arbitrary admissible interior extension.
+\end{proposition}
+
+\begin{proof}
+Take \(f_\alpha=\exp(k(X\cos\alpha+V\sin\alpha))\), so \(f_\alpha(0)=1\).
+On each inner circle both \(f_\alpha\) and its radial derivative are
+\(e^{\pm k\cos\alpha}\) times translates in the circle variable. These
+are exactly the two planar factors in the pulled-back \(\xi_f\).
+Integrating each translate against an angular polynomial of order \(N\)
+retains frequencies of order at most \(N\) in \(\alpha\). Average the
+two directions \(\alpha,-\alpha\) and put \(t=\cos\alpha\). The combined
+response now lies in
+\[
+ \mathcal V_N=\{e^{kt}p(t)+e^{-kt}q(t):\deg p,\deg q\le N\}.
+\]
+If the expression were constant, continuation from \([-1,1]\) to
+\(\mathbb R\) followed by division by \(e^{kt}\) as \(t\to+\infty\)
+would force \(p=0\). The remaining term tends to zero.
+The finite-dimensional space is closed in \(C[-1,1]\).
+Divide the positive uniform distance of \(-\pi^2/2\) from
+\(\mathcal V_N\) by \(\max_\alpha\|\beta_{f_\alpha}\|_{L^2(D)}\)
+and apply \eqref{eq:nsv-four-cuts}. The estimate depends on \(N\).
+\end{proof}
+
+At order two there is an explicit dual test. Center the decaying
+separated solutions \(K_m(kr_\pm)\cos(m\theta_\pm)\), \(3\le m\le6\),
+at the two holes and combine them with reflection symmetry. At
+each center the self terms have only these higher orders. For the
+regular contribution from the opposite center impose zero value,
+zero \(X\)-derivative and zero difference of the \(XX,VV\) derivatives.
+Reflection in \(V\) removes the sine modes; the regular radial ODE
+then makes the cosine modes of orders zero, one and two vanish,
+together with their radial derivatives. The resulting three linear
+conditions on four coefficients admit a solution with \(f(0)=1\).
+Both inner boundary pairings now vanish identically in
+\eqref{eq:nsv-four-cuts}. The resulting squared error floor is
+\(\pi^4/(4\|\beta_f\|_{L^2(D)}^2)\). On the actual domain, the
+certified floor for this test exceeds \(4\cdot10^{-10}\), while a
+lower bound on its norm puts even the exact quotient below
+\(1.7\cdot10^{-8}\).\footnote{The normalized cofactors and both
+norm bounds are derived in the second master's E28, with independent
+interval reconstruction in E29.} Thus the explicit calculation
+quantifies the failure of exact matching. Whether order two can meet
+the prescribed error \(F_o/44799\) remains open.
+
+There is also a measurement inside the outer cut. Truncate \(D\)
+at \(r=|q|=b=209/100\), beyond both attaching tubes. At inner order
+at most one, a planar quadrupole can be chosen so that the zeroth
+and first Fourier coefficients of both its value and its radial
+derivative vanish at both holes. For completeness, take
+\(K(r)=K_0(kr)\), \(B(r)=K(r)-K'(r)/r\), and write
+\((r_\pm,\theta_\pm)\) about \(c_\pm\). Use
+\[
+ \begin{aligned}
+ \psi&=\sum_\pm B(r_\pm)\cos(2\theta_\pm)
+      +C_X\cosh(kX)+C_V\cosh(kV),\\
+ C_X&=-B'(2)/(k\sinh k),\qquad C_V=-B(2)-C_X\cosh k .
+ \end{aligned}
+\]
+The singular term at each center is purely of order two. The smooth
+remainder has zero value and gradient at that center by the two
+choices of constants and reflection in \(V\). The regular radial
+equations for modes zero and one therefore give the asserted vanishing.
+In the normalization of \eqref{eq:nsv-four-cuts},
+\(\psi(0)>153/125\) and \(\|\beta_\psi\|^2_{D\cap\{r\le b\}}<8400\)
+by the integral bounds for this test.\footnote{The named-sphere
+derivation B28 and its independent replay E86 give the radial energy
+enclosures, including the contributions of both holes.}
+Write \(J_b,J_1\) for the oriented integrals of \(dA\wedge\xi_\psi\)
+on the intermediate circle times \(S^2\) and the first-tube boundary.
+The inner terms vanish. Thus
+\[
+ |J_b+J_1+\pi^2/2|\le\sqrt{8400}\,e .
+\]
+A trial in this class with \(J_b+J_1=0\) has
+\(e^2\ge\pi^4/33600>22/44799\). Meeting the target requires
+\(J_b+J_1<-\pi^2/2+\sqrt{8400\cdot22/44799}<-29/10\).
+
+The four original boundary readings can nevertheless be fitted exactly.
+To see the role of each polarization, let \(K_\pm=K(r_\pm)\),
+\(H=K_++K_-\), \(L=\partial_X(K_+-K_-)\), \(d=-K'(2)>0\),
+\(m=K(a)+K(2)I_0(ka)>0\), and \(\tau=dI_0(ka)/m\).
+Use tests \(H,F=L-\tau H,G=L-d\cosh(kV),\psi\) on the original \(D\).
+Prescribe inner traces
+\((b_0+b_1 v_\pm)Z\,d\theta_\pm+b_2v_\pm *_S dZ\),
+where \(v_\pm=\pm\cos\theta_\pm\).
+Up to nonzero row factors, their three response columns are the circular
+mean, the first cosine moment \(j_U(a)\), and \(a j'_U(a)\) on the
+right circle. Reflection supplies the equal left contribution.
+The means for \(H,F,G\) are \(m,0,0\).
+For \(J(r)=I_1(kr)/k\), the regular first cosine mode, the other
+moments obey \(j_G=K'/2-K''(2)J\), \(j_F=j_G+\tau dJ\).
+These formulas follow by taking the value and gradient at the center
+of the regular part, and integrating the singular dipole
+\(K'(r)\cos\theta\) against \(\cos\theta\). Their determinant is
+\[
+ j_F(a)a j'_G(a)-j_G(a)a j'_F(a)
+  =\tfrac12\tau d a\,[J(a)K''(a)-J'(a)K'(a)]>0 .
+\]
+Here \(K'<0<K''\) by the exponential integral for \(K_0\), and
+\(J,J'>0\) by the power series for \(I_1\).
+The quadrupole has zero response in all three inner columns.
+The two outer traces \(Z\,d\theta,*_S dZ\) read its centered mean and
+radial derivative at \(R=255/64\). For \(r>1\) this mean is
+\((C_X+C_V)I_0(kr)+2I_2(k)K_0(kr)\), as follows by averaging
+each translated monopole as a function of its center and differentiating
+twice in the center to obtain the quadrupole. The two radial solutions are independent
+and \(I_2(k)>0\), so the outer row is nonzero. The full response map
+therefore has rank four. These traces extend over the rounded faces
+using the smooth ambient forms \(z_3\,d\theta_\pm\) and
+\(z_2\,dz_1-z_1\,dz_2\) with cutoffs supported away from the two
+tubes and the pole. If the outer correction starts beyond \(b\),
+its intermediate reading is zero and the preceding residual bound still
+applies to the resulting four-moment fit.
+
+The cost of feeding a measurement from the product annulus
+\(b\le r\le R=255/64\) can itself be computed exactly. Put
+\(\eta=u(r)Z\,d\theta+v(r)*_S dZ\), assume \(u(b)=v(b)=0\), and
+write \((x_1,x_2)=(u(R),v(R))\), \(\lambda=2\),
+\(N_Z=\int_{S^2}Z^2\,dA=4\pi/3\). With the positive coframe
+\((dr,r\,d\theta,d\phi,\sin\phi\,d\vartheta)\), differentiation and
+sphere integration give
+\begin{align*}
+ \frac{\|P^-d\eta\|^2}{\pi N_Z}
+ &=\int_b^R \left[\frac{(u'+\lambda r v)^2}{r}
+                         +\lambda r(v'+u/r)^2\right]dr\\
+ &=2\lambda x_1x_2+
+ \int_b^R\left[\frac{u'^2+\lambda u^2}{r}
+                      +\lambda r(v'^2+\lambda v^2)\right]dr .
+\end{align*}
+The two scalar Dirichlet minimizers are \(x_1h_u,x_2h_v\), where
+\((h_u'/r)'=\lambda h_u/r\), \((rh_v')'=\lambda rh_v\), and both
+have endpoint values \(0,1\). Integration by parts gives the sharp
+quadratic minimum with matrix
+\(\pi N_Z\bigl(\begin{smallmatrix}h_u'(R)/R&\lambda\\
+\lambda&\lambda R h_v'(R)\end{smallmatrix}\bigr)\).
+It is positive definite since zero energy would give
+\(u'=-\lambda r v,\ v'=-u/r\) and zero initial data. Requiring both
+profiles to vanish on a neighborhood of \(b\) leaves this infimum
+unchanged by cutting off the linearly vanishing minimizers on a
+shrinking interval. This calculation accounts for the boundary
+cross term even when its sign lowers the cost.
+
+\subsection{An interior lower bound for a prescribed latitude profile}
+
+Let \(A^0\) be the fixed primitive obtained by cutting off the corrected
+end at compact pole radius \(7/10\). Put
+\(\Xi=(e^{14}-e^{23})/\sqrt2\) in the preceding coframe and
+\(g=\langle P^-dA^0,\Xi\rangle\). With both polar angles unrestricted,
+consider the two product regions
+\[
+ S=\{1/2\le(r^2+\phi^2)^{1/2}\le69/100\},\qquad
+ T=\{r\le69/100,\ 5/4\le\phi\le7/4\}.
+\]
+Their planar coordinates stay at least \(31/100\) from either hole
+center, beyond its radius and rounding. The latitudes of \(T\) lie
+between the marked bands of half-width \(5/64\) about \(\pi/3,2\pi/3\).
+The seed vanishes on \(T\). Its mixed component on \(S\) satisfies
+\(\int_S |g|^2\,dV>3/2000\).\footnote{The seed is B11 of the
+named-sphere investigation. In its source estimate E46,
+\(|g|>(3697/12000)r\phi\) off the axes and the spherical volume
+correction is greater than \(91/100\). The integral of \(r^2\phi^2\)
+in the Euclidean normal volume on \(S\) is
+\((\pi^2/24)((69/100)^8-(1/2)^8)\).}
+
+\begin{proposition}[Cost of a shared latitude profile]\label{prop:nsv-latitude}
+Suppose a globally admissible \(A=A^0+\eta\) satisfies
+\(\langle P^-d\eta,\Xi\rangle=h(r)\sin\phi\) on both \(S\) and \(T\)
+with the same function \(h\). Then
+\[
+ e^2>\frac9{7000}>\frac{F_o}{44799}.
+\]
+All other components of the correction are free. In particular the
+bound applies to arbitrary smooth radial coefficients \(u,v\) in
+\(u(r)Z\,d\theta+v(r)*_S dZ\) on these regions.
+\end{proposition}
+\begin{proof}
+On the latitude fibre at fixed \(r\), use measure \(\sin\phi\,d\phi\)
+and put \(s=\sin\phi\), \(a_r=\|s\|^2_{S_r}\),
+\(b_0=\|s\|^2_{T_r}\). Then
+\(a_r\le(69/100)^4/4<3/50\).
+On \(T_r\), \(|\phi-\pi/2|<1/3\) gives \(s>9/10\) and hence
+\(b_0>(9/10)^3/2>6a_r\). Completing the scalar square and applying
+Cauchy--Schwarz give
+\[
+ \|g+hs\|^2_{S_r}+b_0h^2
+ \ge \|g\|^2_{S_r}-\frac{|\langle g,s\rangle_{S_r}|^2}{a_r+b_0}
+ \ge \frac{b_0}{a_r+b_0}\|g\|^2_{S_r}.
+\]
+Integration over \(r\) and the two angles gives
+\(e^2\ge(6/7)\int_S|g|^2>9/7000\).
+The same argument allows the shared amplitude to vary with either
+angular coordinate held fixed in the fibre integral.
+For the two displayed polarizations direct differentiation gives
+\(h=-(v'+u/r)/\sqrt2\).
+\end{proof}
+
+The signed boundary condition and this interior obstruction can occur
+together. For example the smooth product extension with
+\((u,v)=(0,-1/2)\) away from its pole cutoff has both inner traces
+of order at most one. Integrating its traces with their actual
+boundary orientations gives \(-31/2<J_b+J_1<-17/5\), while
+Proposition~\ref{prop:nsv-latitude} applies on the two interior
+regions.\footnote{The named-sphere calculations E90 and E92 give the
+cap extension, the first-tube pullback, and independent interval
+enclosures for these signed integrals.}
+
+A latitude cutoff can alter the hypothesis on \(T\). There is a
+further necessary condition on \(W\) itself. The global chiral
+error identity and the reverse triangle inequality give
+\[
+ e\ \ge\ \|\Omega-P^+dA\|_{L^2(W)}
+ \ \ge\ \left|\sqrt{F_o}-\|P^+dA\|_{L^2(W)}\right|.
+\]
+In particular a trial with \(P^+dA=0\) on \(W\) misses the accuracy
+target regardless of its response at the first tube. A cutoff supported
+where \(Z>1/3\) can separate \(S\) from \(T\) while having precisely
+this defect, since \(W\) lies in the southern hemisphere. These
+results specify necessary properties of an approximating field.
+The signed measurements on the original filling, its comparison
+energy, and nonvanishing for one coefficient over the entire original
+puncture still require estimates on that geometry.

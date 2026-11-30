@@ -4,9 +4,9 @@
 
 ## Current disposition · 29 November 2026
 
-Current activation: [R50–R51](#r50r51--latitude-cutoff-and-whole-tube-placement). R47–R49 remains the last assessed milestone pending those separate replays.
+Latest assessed milestone: [R50–R52](#r50r52-assessed--complete-residual-and-clean-original-annulus), with [current handoff](../continuation-notes/RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md). The true native ratio and strict native genus saving remain open.
 
-Latest decisions and native measurement: [R42–R44](#r42r44--changed-middle-and-the-first-planar-angular-modes). The following summary records the previous horizon.
+The following paragraph records the earlier R42–R44 horizon and is retained as history; the current assessment is linked above.
 
 Active. The original coordinate-framed minus sphere's unmarked smooth type is open. A pole-driven compact correction gives a checked nonzero trace at 3/16. The native cap strictly passes for one computed trace and strictly fails for another. For the original pole field the ratio is in [1,157697), and an accurate trial must carry a quantified angular or first-tube/outer-face curvature signal. Every integer whisker with trivial intersection factor fails. A 123-letter common middle has both signed outer legs and cyclic images in every finite target; the actual infinite group separates its partners. Any fixed-basis success requires indexed width at most four or an exceptional Magnus intersection. An explicit 89-letter exceptional case fails a class-two test modulo five. The [third-horizon adjudication](#third-horizon-adjudication) and [current continuation](../continuation-notes/COMPACT_RESPONSE_AND_INTEGER_WHISKERS_20261129.md) give the exact scopes and next measurements.
 
@@ -348,3 +348,23 @@ After E90/E92's independent polynomial exclusions, [B32](../brainstorm/notes/B32
 ### R52 · a clean subarc with knotting outside the original tube
 
 After the whole-tube failure, [B35](../brainstorm/notes/B35_CLEAN_SUBARC_PLACEMENT_20261129.md) selects a smaller time-independent fiber ball meeting the knotted arc in a trivial subarc. [E100/E101](handoffs/REQUEST_E100_E101_CLEAN_SUBARC_20261129.md) freezes transport to either original tube, original seam parity, connected exterior and the elementary auxiliary-complement obstruction. The same ordinary pair is carried; its knotting is not removed. Auxiliary-belt clearance must remain explicit. This is a new support mechanism with separate producer and replay, not an enlargement of E97's whole-tube claim.
+
+## R50–R52 assessed · complete residual and clean original annulus
+
+29 November 2026. Separate non-author replays completed on the frozen inputs. The external repository checkpoint advanced from e6c4d628 to be008c4 during execution; consumed inputs stayed fixed, and this session neither staged nor committed.
+
+| Round | Replayed result | Evidence |
+| --- | --- | --- |
+| R50 / E96–E98 | The source-active latitude cutoff H(3z3−1) at (a,c)=(.01,−10) gives −161<J_b+J_1<−81/25<−2.9 and full physical 3/2000<e²<44,100,000,000, including cap/transition/rounding/pole/end costs. The entire cutoff family is zero on W_o; the exact same-trace identity forces e²≥F_o and rejects its accuracy target independently of the coarse upper bound. | [E96](../notes/E96_LATITUDE_CUTOFF.md) · [E98](../reviews/E98_LATITUDE_CUTOFF_REPLAY.md) |
+| R51 / E97–E99 | The explicit planar product auxiliary frames permit actual whole-tube alignment to either original tube, with alpha(ell)=0 after transport. The knotted annulus is not clean, even under arbitrary boundary-fixed pair equivalence. Replacing it by a clean annulus inside that whole tube gives total H1=0 and cannot complete a reverse. | [E97](../notes/E97_TUBE_ALIGNMENT.md) · [E99](../reviews/E99_TUBE_ALIGNMENT_REPLAY.md) |
+| R52 / E100–E101 | A smaller trivial subarc supplies a clean original product annulus with radial ends and connected surface exterior, preserving the even genus-two pair, covered H1=(Z/3)^2 and zero boundary map. Its original seam bit is zero. The initial core is zero and target core primitive in H1 of the auxiliary-belt complement, so a core path avoiding that belt cannot make the transport. Final whole-surface clearance is unresolved. | [E100](../notes/E100_CLEAN_SUBARC.md) · [E101](../reviews/E101_CLEAN_SUBARC_REPLAY.md) |
+
+**Analytic assessment.** The complete global estimate makes this a physical trial, but its zero restored-cradle center prevents the requested native accuracy. A next mixed latitude correction must also reach W_o with P+ curvature, while meeting the actual source and transmitting-cut requirements. Its same-trace native enclosure here is weaker than B11. The native ratio, shell margins and common-u1 cover remain open.
+
+**Geometric assessment.** The clean-annulus and original-even-seam conditions are now realized in partial placements at both original indices. Auxiliary-belt clearance is the missing reverse hypothesis. The core-path obstruction is scoped to belt-avoiding transport, not to all final clear placements. Sector zero uses the original cap; sector one still requires its separate rotated comparison, group and marked axis. Neither sector has a complete reverse placement or native genus-one witness.
+
+**Imported auxiliary contact.** ESD E79/E80, inspected separately, require (T_s,b_s)=(C_m plus C3 squared,generator), m odd and divisible by three, and selected marked boundary chains in the transported old whole-tube exterior X to meet both lifted auxiliary spheres with the nonzero prescribed signed residues. This X has H1=0 and differs from E100's smaller-tube exterior of rank two. The contacts are not yet measured for a complete placement. [Receipt and exact source hashes](handoffs/FROM_ESD_AUXILIARY_CONTACT_INTAKE_20261129.md).
+
+Both original belts and coordinate framings, reflected puncture, corrected end, signed residue and opposite prism framings are preserved. No different join was tested. Any new joining word needs its own actual signed ledgers. No Lean establishment or manuscript snapshot is claimed. [Assessed handoff and B36/B37 routing](../continuation-notes/RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md).
+
+**R50–R52 closing verification.** Both independent exact arithmetic checkers pass. All 83 recorded return identities match; 1901 scoped relative links have no missing targets, with one register and no oversized source files. Repository hygiene passed across 25 branches and 35,809 relative links. Scoped diff checking passes and no NSV files are staged. The final integration is uncommitted; the external be008c4 checkpoint is preserved. [Execution record](../numerics/R50_R52_VERIFICATION_20261129.md). The verified current-thread capture and bounded exact-turn follow-up are handled by the recorder, without treating deferred launch as completed capture.

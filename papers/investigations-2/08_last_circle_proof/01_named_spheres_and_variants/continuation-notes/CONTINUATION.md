@@ -1,3 +1,3 @@
 # Current continuation
 
-Resume from the [third assessed horizon and exact next inputs](COMPACT_RESPONSE_AND_INTEGER_WHISKERS_20261129.md) and the [sole live register](../research-progress/REGISTER.md). The [second horizon](RESTORED_TRACE_AND_WHISKERS_20261129.md) and [first horizon](CLOSING_20261129.md) preserve earlier source versions and the original markings.
+Resume from the [R50–R52 assessed handoff](RESTORED_CRADLE_AND_AUXILIARY_CLEARANCE_20261129.md) and the [sole live register](../research-progress/REGISTER.md). Earlier dated handoffs preserve their source versions and scoped assessments.

@@ -1,0 +1,5 @@
+# M2F-01-E01 · Supply the original positive frame
+
+29 November 2026, for Edward B. Baker III with OpenAI Codex assistance. Lead serving settings unavailable. Bounded Sol 6.2/ultra. The [marked chart decision](../../brainstorm/notes/B01_CONFORMAL_MARKED_CHART_20261129.md) fixes the independent orientation O, positive definite g and original p. [Input hashes](../../../numerics/CONFORMAL_INTAKE_20261129.json) · [Sole register](../REGISTER.md)
+
+Own PositivePoleFrame.lean and a separate return. Prove existence of an actual continuous linear frame F used by framedNormalPoleChart at the original p that is an isometry for g at p and positive for O there. Take the fibre inner product induced by g or use its orthonormal basis theorem. Flip one basis vector if its orientation disagrees. If the contract is given, identify its top orientation with O iff the chart coefficient is +1 in such frames; retain the sign choice as a test for the specified ν. Do not choose O from ν. No new axioms or pin changes. Stop at finite-dimensional supply and exact-type checking.

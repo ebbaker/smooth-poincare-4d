@@ -74,7 +74,7 @@ ambient orientation evaluates positively on
 $(v,d(\mathrm{boundaryInclusion}\circ j)_u b)$ if and only if $b$ represents
 the standard sphere orientation. This is the actual outward-first frame
 criterion; no target orientation is defined by transport through $j$.
-Shell transfer, genus nonemptiness and signed surface realization remain open.
+The next comparison transports a radially separated surface through this marking.
 \end{lemma}
 \begin{proof}
 \leanok
@@ -89,8 +89,32 @@ contribute a sign; their product is positive. The pinned sphere frame
 orientation theorem then gives the equivalence.
 \end{proof}
 
+\begin{theorem}[Transport of a radially separated standard-ball surface]\label{m2:surf-marked-shell}
+\uses{m2:surf-smooth-radial,m2:surf-outward-reflected}
+\lean{SmoothPoincare.MasterTwo.standardBallShellPolarDiffeomorph, SmoothPoincare.MasterTwo.markedShellSurface_transport, SmoothPoincare.MasterTwo.standardBallSurface_transport_of_radialClearance}
+\leanok
+Let $f:\Sigma\to B^4$ be a smooth embedding with the exact boundary
+preimage. Suppose $|f(x)|>r$ for every $x$, with $r\ge0$, and that the
+specified parametrizations satisfy $f(C_\Sigma(s,t))=(1-t)k(s)$ for
+$0\le t<\delta\le 1$. In the original puncture there is a smooth
+embedding of the same $\Sigma$ with the same boundary preimage and the
+prescribed reflected collar at each $(s,t)$. It is proper when $\Sigma$
+is compact. Its ambient value is
+$c((2-|f(x)|)R(f(x)/|f(x)|))$. For positive $c$ the preceding
+outward-first criterion applies to the very same $k$ at $t=0$.
+\end{theorem}
+\begin{proof}
+\leanok
+Ordinary polar coordinates identify the part $r<|z|\le1$ of the
+closed ball with unit direction and inward parameter $1-|z|$.
+Use the reviewed collar at that parameter. The single reflection
+occurs in its direction map. This transports the given embedding;
+producing radial clearance relative to the given collar for an arbitrary
+standard-ball surface is a further step.
+\end{proof}
+
 \begin{lemma}[Transport through a coordinate puncture]\label{m2:surf-puncture}
-\uses{m2:surf-postcomp,m2:surf-outward-reflected}
+\uses{m2:surf-postcomp,m2:surf-marked-shell}
 Let $M$ be a closed, connected, oriented smooth homotopy four-sphere.
 Remove the interior of a closed parametrized coordinate ball to obtain $W$,
 and mark its outward boundary by reflecting one coordinate of the ball
