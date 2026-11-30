@@ -84,3 +84,13 @@ A round changes the plan when it advances or refutes a named implication. A stan
 When a test fails, distinguish failure of a method, exclusion of a stated construction, and falsity of the target. Retire a mathematical mechanism only at the scope of a replayed obstruction. If two approaches fail, identify their shared failing premise and try a different one or derive a sharper obstruction. A scoped impasse is appropriate after an independent reader checks the alternatives and finds no informative next move. It may be reopened by new evidence. An exhausted finite search may be extended by a fresh B decision subject to its authorized resources.
 
 At a prospective endpoint, an independent reader reconstructs either a complete argument for **every** smooth homotopy four-sphere or **one** fully distinguished example, through whichever route succeeds. Report its mathematical evidence level and any remaining formal work. Continue the activated investigation across false leads, bounded returns and changes of method while useful work is ready. A genuine execution limit warrants a resumable handoff with the next test, its inputs and the outcomes that would change the decision. Commit, external contact, a new formal edition and a search beyond its approved budget remain outside a routine activation.
+
+## Horizon opened by B01 · 29 November
+
+| Decision | Fixed execution and next discriminator |
+| --- | --- |
+| B05, E12–E16 | Allocate marks using the whole cap tube, take the limit at a boundary direction, and test the Hopf area available at the actual standard interface. A change of radius or metric requires its own comparison. |
+| B04/B05, E17–E22 | Return the carrier to the original pole, choose the cap-relative axial exclusion and rebuild the pencil. Test one actual shell link, then a complete simple tangent, against slice genus in the physical ball. |
+| B01, E23 | Independently challenge the endpoint implications of both the geometric construction and the marked native transfer. |
+| B04, E24–E25 | Test a localized change of compatible structure realizing one missing boundary direction while retaining a compact part of the old pencil and a selected remainder as a holomorphic curve. |
+| B01, next contest | Can a fixed selected remainder supply the relative disk data, or can a checked ordinary genus-two surface be put into the native reverse placement? A parameter change must identify the form, marks, and claims it transports. Exact inputs, evidence and reopening conditions are in the [sole register](../../research-progress/claude/REGISTER.md#b01-adjudication--29-november). |

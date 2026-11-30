@@ -23,3 +23,5 @@
 - **29 November, opposite switches.** An isotropic relative class on the original corrected collar gives a framed primary Whitney disk with zero signed Wall counts. Secondary immersed disks then give a framed order-four tower on that base. [Relative class](reviews/E58_WHITNEY_REPLAY.md) · [Secondary disks](reviews/E66_SECONDARY_TOWER_REPLAY.md)
 
 **29 November 2026 · Manuscript review.** Derived the conditional non-Stein balanced handlebody and the two signed definite-disk constraints on the actual companion. The shared zero surgery transfers both ordinary tower exponents at zero. The comprehensive concordance obstruction still needs a definite-filling inequality. The marked disk and native genus problems remain open. [Manuscript](manuscript/embedded_surfaces_and_exotic_spheres.tex) · [Proof review and sources](../../master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)
+
+29 November 2026 · Sustained DEC integration. A minimal one-belt native witness forces a marked ordinary-ball genus-two surface with at least four minima, nine saddles and two maxima. [B25–B26](research-progress/REGISTER.md)

@@ -1,0 +1,7 @@
+# First bounded task on activation
+
+29 November 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. No Lean packet has run. Baseline `1abe9c8` plus the working manuscript version in the [overview](../research-overview/OVERVIEW.md).
+
+> On activation of M2F-04, open the [plan](../research-plan/PLAN.md) and [sole register](../research-progress/REGISTER.md). Start E01 from `m2:cur-net` in the [blueprint](../../../blueprint-2/src/marked_currents.tex). Freeze the abstract statement on a compact nonempty metric space. At every admissible positive scale use the supplied Lipschitz constant of the same continuous density family. Prove sufficiency of the strict finite maximum plus net allowance. For necessity assume the pointwise limit is the constant $d$, choose a decreasing admissible sequence, obtain a uniform margin, then take a finite net. Inspect `Mathlib.Topology.UniformSpace.Dini` in the pinned package. Write only `SmoothPoincare/MasterTwo/DensityNet.lean` inside the package in this packet. Return the elaborated type, build and axiom output and the two implication directions. Escalate any changed quantifier to B01. The geometric substitution of actual Taubes densities belongs to E03.
+
+The first review should test the order of scale and net choices, the constant-density converse, and strict inequality at the boundary value. A fixed-current collar, planarity of a cap carrier and an embedded disk bounded by the zero circle are distinct geometric statements.

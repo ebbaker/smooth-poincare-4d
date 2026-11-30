@@ -1,0 +1,3 @@
+# Formal edition history
+
+**29 November 2026.** Opened a second formalization series for Edward B. Baker III with OpenAI Codex assistance. The edition takes in the pole-form and recognition statements, the quantitative and current-theoretic results, and two conditional deductions about signed surfaces. The working manuscript includes the boundary-pencil proposition and the relative direction-repair corollary. The [register](research-progress/REGISTER.md) identifies the source texts and proof status. The [blueprint](../blueprint-2/README.md) gives the mathematical dependency graph. Exact serving model and effort unavailable.

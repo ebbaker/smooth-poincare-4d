@@ -1,0 +1,159 @@
+\section{Zero circles and enclosing spheres}
+
+\begin{lemma}[Normal image at a saddle endpoint]\label{m2:zero-jet}
+For real $a,b$ with $|a|,|b|\leq 1/4$, the matrix
+\[
+ \begin{pmatrix}1&0&a\\0&1&0\\a&0&1+b\end{pmatrix}
+\]
+is positive definite.
+\end{lemma}
+\begin{proof}
+Its quadratic form is $(x+az)^2+y^2+(1+b-a^2)z^2$, and the last
+coefficient is at least $11/16$. In Perutz's regular endpoint the
+normalized wedge matrix has $a=\epsilon f_1/4$ and
+$b=\delta\epsilon f_3/2$. Bounding these quantities is a separate
+geometric input.
+\end{proof}
+
+\begin{proposition}[Preparation with a fixed end]\label{m2:zero-prepare}
+\uses{m2:pole-space}
+Every oriented smooth homotopy four-sphere admits a transverse pole
+triple. From any such triple with nonempty zero set, one can produce a
+transverse triple with a single zero circle on the same smooth sphere,
+preserving the pole, the inverted chart and the numerical leading
+coefficient. The conformal class may change.
+\end{proposition}
+\begin{proof}
+\uses{m2:zero-jet}
+Gerig's Theorem~1.6 and Appendix~A give a near-symplectic form with
+standard end. For an already supplied transverse form, straighten its
+end beyond the compact zero set. Apply Perutz's Theorem~1.4 along arcs
+joining distinct circles in the core, reducing the count by one each
+time. The positive normal wedge matrix allows conformal realization.
+Near a zero write the form as $(z,b(t,z))$ in a positive-negative
+splitting adapted at that point. The map
+$B(t,z)=\int_0^1 D_z b(t,sz)\,ds$ satisfies $Bz=b(t,z)$ and is a
+strict contraction near the point. Patch the positive planes as graphs
+of contractions in a common splitting, retaining the flat end. Pole
+uniqueness on the compactification identifies the resulting closed
+self-dual form.
+\end{proof}
+
+\begin{theorem}[Minimum transverse zero count]\label{m2:zero-minimum}
+\uses{m2:pole-space}
+Let $m(M)$ be the minimum of the numbers of components of the zero set
+over all transverse triples $(c,p,[u])$ on an oriented smooth homotopy
+four-sphere $M$, allowing the empty zero set. Then $m(M)=0$ if $M$ is
+diffeomorphic to $S^4$ and $m(M)=1$ otherwise.
+\end{theorem}
+\begin{proof}
+\uses{m2:zero-prepare,m2:pole-recognition}
+End control and transversality give a compact smooth one-manifold with
+finitely many components. Preparation gives a nonempty set of counts
+with a member at most one. Recognition gives the implication from an
+attained zero count to a diffeomorphism. The round stereographic form
+supplies the converse.
+\end{proof}
+
+\begin{lemma}[Action and a finite-time test]\label{m2:zero-average}
+Orient a compact smooth enclosing three-sphere $H$ as the boundary of
+its compact inside. Suppose $\omega=d\alpha$ is symplectic near $H$.
+Fix a positive volume form $v$, put $\iota_Q v=\omega|_H$, and write
+$g=\alpha(Q)$ and $\Phi_t$ for the flow of $Q$. Positivity of
+$\int_H g\,d\mu$ for every invariant probability measure is equivalent
+to positivity of $T^{-1}\int_0^T g(\Phi_t x)\,dt$ for some single
+$T>0$ and every $x\in H$. It is also equivalent to the existence
+of an outward primitive along $H$.
+\end{lemma}
+\begin{proof}
+If the uniform time fails, choose starting points for segments of length
+$n$ and nonpositive average. Compactness gives a weak probability limit.
+Translating a segment changes its normalized integral against a
+bounded test function by a quantity tending to zero, so the limit is
+invariant. Conversely integrate the positive time average against an
+invariant probability. The function
+$f=T^{-1}\int_0^T(T-t)g\circ\Phi_t\,dt$ satisfies
+$g+Qf=T^{-1}\int_0^Tg\circ\Phi_t\,dt$. Extending $f$ to the collar
+yields $((\alpha+df)\wedge\omega)|_H=(g+Qf)v>0$. Primitives on
+$S^3$ differ by an exact one-form, whose evaluation on $Q$ has zero
+invariant integral.
+\end{proof}
+
+\begin{theorem}[The pole-side exterior]\label{m2:zero-exterior}
+\uses{m2:pole-space,m2:zero-average}
+Fix a nonzero pole form on $X=M\setminus\{p\}$, where $M$ is an
+oriented smooth homotopy four-sphere. Let a smoothly embedded $H\cong
+S^3$ contain the whole zero set in its compact inside $V$ and satisfy
+the positive-action test with this boundary orientation. The outward
+primitive induces the standard tight contact structure up to contact
+parametrization. The exterior closure is a smooth four-ball containing
+$p$, and $V$ is diffeomorphic to the complement of an open coordinate
+ball in $M$.
+\end{theorem}
+\begin{proof}
+Straighten the end beyond $H$. The intervening strong cobordism to the
+standard end sphere is an integral homology cobordism. In the unique
+spin$^c$ structure the reversed cobordism map over $\mathbb F_2$ is
+an isomorphism on the sphere tower (Kronheimer--Mrowka); Echeverria's
+naturality carries the nonzero outer contact class to the inner one.
+Use tightness and Eliashberg's classification on $S^3$. A radial graph
+ball realizes the induced primitive; gluing it gives a minimal strong
+filling of the standard contact sphere, hence a smooth ball by the
+filling theorem (Geiges--Zehmisch, Corollary~3.3). Shrink and straighten
+the actual attached parametrized ball by ambient isotopy. The remaining
+cobordism is a product. Return the original coordinate ball at $p$.
+\end{proof}
+
+\begin{corollary}[An enclosing ball for one fixed form]\label{m2:zero-action}
+\uses{m2:zero-average,m2:pole-space}
+For a fixed nonzero pole form on the oriented smooth homotopy
+four-sphere, $M$ is diffeomorphic to $S^4$ if and only if there is
+a smoothly embedded closed ball in $X$ containing the whole zero set in
+its interior whose boundary has positive action for every invariant
+probability measure.
+\end{corollary}
+\begin{proof}
+\uses{m2:zero-exterior}
+On a standard smooth sphere, straighten the pole ball. A sufficiently
+distant sphere has a ball inside, and its radial primitive retains strict
+outward transversality under the decaying end correction. Conversely
+the specified inside and the exterior from the theorem are both
+smooth balls. Cerf's extension across a ball gives the standard gluing.
+\end{proof}
+
+\begin{proposition}[Form-volume of a matched birth core]\label{m2:zero-core-volume}
+For Gerig's polynomial core at scale $\kappa>0$ on
+$B=\{|z|^2+|w|^2\le 2\epsilon\}$, $\epsilon>0$, let
+$P=\kappa\pi\epsilon^2/2$ be the positive area of the model disk
+(clockwise boundary). The model form $\theta$ satisfies
+$\int_B\theta\wedge\theta/2\ge 8P^2$.
+\end{proposition}
+\begin{proof}
+Dropping a squared norm from the square density gives a lower bound
+$\kappa^2(|z|^2-|w|^2-\epsilon)^2$. The interchange of the complex
+planes preserves the ball and its volume, so the linear term in
+$|z|^2-|w|^2$ integrates to zero. The constant term contributes
+$\kappa^2\epsilon^2\operatorname{Vol}(B)=2\pi^2\kappa^2\epsilon^4$.
+A form-preserving embedded core therefore imposes this same necessary
+volume bound on any receiving region with nonnegative square density.
+\end{proof}
+
+\begin{proposition}[Controlled death on the matched core]\label{m2:zero-death}
+Suppose an oriented smooth four-manifold has a smooth closed form
+agreeing with $\kappa\mu_G$ on the entire closed model ball
+$q=|z|^2+|w|^2\leq 2\epsilon$, with $\epsilon,\kappa>0$ and
+$R_G/\sqrt\epsilon\geq100$. The chart extends across the rim, and
+the form has positive square away from its indicated circle. Every
+neighborhood of that closed ball supports a smooth exact deformation,
+fixed on its complement, with a single transverse twisted zero circle
+up to one standard death and positive endpoint.
+\end{proposition}
+\begin{proof}
+The supporting investigation constructs a radial cutoff perturbation
+of the physical model. Its explicit square-density estimates on the
+core and adjoining shell confine the singularity to the prescribed
+death. Smooth agreement across the rim controls the error on a thin
+enlargement. For a pole application this entire support must lie in the
+original puncture away from its marked end. A germ of a positive disk
+with prescribed framing has a neighborhood of unspecified size.
+\end{proof}

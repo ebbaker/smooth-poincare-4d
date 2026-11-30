@@ -1,0 +1,7 @@
+# 05 · Signed surfaces and fillings
+
+A strict genus saving for a signed knot in the coordinate puncture of a homotopy sphere distinguishes that smooth type. It also obstructs positive boundary action on every actual enclosing ball for each nonzero pole form. A different argument constructs a balanced non-Stein filling from a hypothetical ribbon disk for a specific knot. This route owns the conditional statements in the two paragraphs following `cor:ball-measures` in the [master manuscript](../../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex). [Research overview](research-overview/OVERVIEW.md) · [Proof plan](research-plan/PLAN.md) · [Sole register](research-progress/REGISTER.md) · [Continuation](continuation-notes/CONTINUATION.md)
+
+[Route 02](../02_zero_circles_and_enclosing_spheres/README.md) supplies the fixed-form enclosing-ball recognition criterion and owns the shared tight-sphere and filling theorem inputs. [Scientific investigation 09](../../../papers/investigations-2/09_embedded_surface_disproof/README.md) owns signed witnesses and the ribbon question. [Parent](../README.md) · [Blueprint section](../../blueprint-2/src/signed_surfaces.tex) · [Setup workflow](../../FORMALIZATION_SETUP_WORKFLOW.md)
+
+Prepared for Edward B. Baker III on 29 November 2026 (America/New_York) with OpenAI Codex assistance. The serving model and effort are unavailable. Setup awaits activation.

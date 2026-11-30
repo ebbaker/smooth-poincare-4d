@@ -251,3 +251,5 @@ For the fixed-basis width criterion, [the original Collins passage and the consu
 The [ESD remote-stem reading record](../papers/investigations-2/09_embedded_surface_disproof/references/README.md#remote-bands-branched-compression-and-secondary-whitney-disks) identifies the slice determinant condition, checkerboard presentation, branch-handle index and fixed-collar Whitney order conventions used in the 29 November comparison.
 
 The [enclosing-sphere, incidence and disk review](../papers/master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) records primary passages and remaining import qualifications for the revised master and four branch manuscripts.
+
+The [boundary-direction source receipt](../papers/master-2/references/README.md#boundary-directions-and-isolated-shell-links--29-november) records the compactness, exact axial model, graphical regularity and ordinary torus-knot genus passages used in the marked pencil.

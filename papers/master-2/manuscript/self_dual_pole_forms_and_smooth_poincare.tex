@@ -39,7 +39,10 @@ For a single twisted zero circle in a marked positive cap, we characterize
 a smooth boundary collar of a current of meridional degree one by a local
 energy test. A current of cap degree one passes through any two prescribed
 points away from the zeros. Two points on the marked line force the line
-to split off.
+to split off. At a boundary direction of the sphere pencil, selected marks
+force a noncompact component of genus-zero normalization. For a cap-relative
+choice of metric this component touches the zero circle at finitely many
+points, while a different component carries the positive meridian.
 
 \end{abstract}
 
@@ -808,8 +811,181 @@ In particular the two marks can be placed on the actual cap line.
 The resulting limit then consists of that line and a component ending
 at \(Z\). The argument neither selects a previously chosen \(T_0\)
 as the remainder nor gives a connected curve through general marks.
-Determining how the closed spheres approach the twisted circle is a
-separate compactness problem in the marked-cap manuscript.
+
+
+\subsection*{A curve selected by a boundary direction}
+
+Fix \(x\in L\). The partial pencil consists of the embedded degree-one
+spheres through \(x\). Their tangent directions form a nonempty open proper
+subset \(U_x\) of \(\mathbb P_\mathbb C(T_xY)\). Recall the argument:
+each sphere has lifted class \(H=[L]\) and normal degree one. Automatic
+regularity and the normal zero count give a local two-dimensional family
+through \(x\), parametrized by tangent direction
+\cite[Theorem 1 and Proposition 2.2]{Wendl2010Automatic}.
+Distinct spheres meet only at \(x\), transversely. Their punctured images
+foliate an open set by the same normal evaluation argument away from \(x\).
+If every direction occurred, the family over the compact direction sphere
+would be compact and its union off \(x\) both open and closed in
+\(Y\setminus\{x\}\), despite missing \(Z\).
+Spheres with directions tending to the boundary approach \(Z\):
+otherwise compact-target Gromov convergence in the symplectic locus
+preserves \(H\), and the integral cap degree leaves exactly one
+nonconstant sphere of degree one. Its lifted class and singular adjunction
+make it embedded. Smooth convergence would place the tangent direction in
+\(U_x\) \cite[\S1.5]{Gromov1985PseudoHolomorphic}.
+
+\begin{proposition}\label{prop:boundary-pencil}
+For each \(v\in\partial U_x\) there is a unique irreducible proper
+finite-energy curve \(B_v\) of cap degree one through \(x\) with
+tangent \(v\). Its normalization is planar and its closure meets \(Z\).
+If \(y\ne x\) is sufficiently close on its cap germ, every current of
+Proposition~\ref{prop:pointed-cap} through \(x,y\) contains \(B_v\)
+with weight one. Its meridian number \(n=B_v\cdot S\) satisfies
+\(-a/P<n\le0\), where \(a=\int_L\bar\omega\). The remainder of the
+pointed current has meridian number \(1-n\).
+\end{proposition}
+
+\begin{proof}
+Choose distinct pencil spheres \(Q_i\) with directions tending to \(v\).
+They have area \(a\). Local geometric compactness on the open symplectic
+locus gives a positive integral limit \(C\) of area at most \(a\)
+\cite[Proposition 3.3]{Taubes1998Structure}. Compact Thom tests for
+\(L\) and \(S\) give \(C\cdot L=1\) and \(C\cdot S=0\). An open
+neighborhood of \(L\) is swept by whole nearby projective lines contained
+in the standard cap. A degree-zero component misses the whole neighborhood
+by positivity. Thus just one component \(B\), of weight one, passes
+through \(x\). If \(B\) were compact, it would already use all of the
+area \(a\). Yet the connected \(Q_i\) cross a fixed small tube boundary
+separating \(B\) from \(Z\); support convergence gives positive limiting
+area there. Thus \(B\) is noncompact.
+
+Intersection number one with \(L\) makes \(B\) a smooth transverse
+graph near \(x\). In a small projective bidisk, projection of the
+nearby spheres onto the normal-coordinate disk is proper of degree one,
+measured on \(L\) at \(x\). These graphs converge locally with their
+derivatives. A different cap-degree-one curve with the same tangent
+would have local intersection at least two with \(B\); the argument
+principle would then give at least two intersections with large \(Q_i\).
+But the compact class of \(Q_i\) pairs to one with that curve. The
+same argument uses two disjoint disks for distinct germs through both
+\(x\) and \(y\). This proves uniqueness and forces the carrier in the
+pointed current, since the other components miss the cap neighborhood.
+
+For the genus assertion apply exhaustive Gromov compactness to the same
+spheres on the open complement \cite[Theorem 1]{FishHofer2020Exhaustive}.
+The restrictions have bounded area, genus zero and one mark. A nonconstant
+domain component covers the limiting cap graph with degree one, as two
+regular preimage disks would give two sheets of the nearby graph. It
+maps with degree one onto the normalization of \(B\). A compact handle
+away from its discrete nodes would embed into a sufficiently late
+approximating sphere by exhaustive domain convergence. There is no such
+handle. Finally the period formula for a component of cap degree \(b\)
+and meridian degree \(m\) is \(ba+mP\): subtract a compactly supported
+Thom form for \(a[L]\) and use the preceding tube cutoff on the exact
+remainder. On \(B\) this yields \(0<a+nP\le a\). Subtract its meridian
+number from the total of the pointed current.
+\end{proof}
+
+Use now the cap-relative choice of metric excluding actual regular axial
+sheets as above, reconstructing the pencil for this choice. On the exact
+tube the signed meridian at a regular point counts equatorial sheets
+positively and axial sheets negatively. Every component therefore has
+nonnegative meridian number. Proposition~\ref{prop:boundary-pencil}
+gives \(n=0\); \(B_v\) meets \(Z\) in its closure only at a nonempty
+finite set of exceptional points. The entire pencil limit is \(B_v\).
+The pointed current has one irreducible remainder \(R\) of weight one,
+area \(P\), and one equatorial sheet at each regular point of \(Z\).
+The two components are disjoint off \(Z\), since the pencil spheres
+avoid \(R\) and a local intersection with the sole limiting component
+would persist. Thus the genus-zero normalization and the positive
+boundary degree belong to different components.
+
+A local knot restricts the possibilities at an isolated contact of
+\(B_v\). In a small physical ball suppose a transverse boundary sphere
+cuts its smooth multiplicity-one locus in a single knot and its two
+points on \(Z\) miss the carrier's closure. Then the knot is smoothly
+slice in this ball. Indeed \(Q_i\) retain all area \(a\) in the limit.
+A visit at distance \(d\) from the axis has form energy at least \(c d^3\)
+at scale \(2d\) about the projected axis point, by translation and
+dilation to a fixed off-axis monotonicity ball. Centered monotonicity
+propagates this bound to \(c' r^3\) at fixed small \(r\)
+\cite[Proposition 2.1 and Lemma 3.4]{Taubes1998Structure}.
+This excludes visits to neighborhoods of the two missed axis points.
+Elsewhere on the shell calibrated multiplicity-one convergence to the
+smooth sheet is graphical by interior regularity.\footnote{For the
+bounded-mean-curvature graphical theorem see De Lellis,
+\href{https://cvgmt.sns.it/media/doc/paper/3454/allard-40.pdf}{Theorem 3.2}.
+Here the metric is smooth on each compact off-axis chart.} The boundary of
+\(Q_i\) cut by the ball is therefore the same knot up to isotopy.
+A subsurface of the approximating sphere with that single boundary
+component is a disk.
+
+In particular an entire multiplicity-one tangent cone of
+Example~1.5 of Taubes with a nonconstant periodic profile is excluded.
+The local flat area estimate \(O(r^2)\) under dilation bounds the
+rescaled areas on compact balls. The form has norm \(O(\epsilon)\)
+within \(\epsilon\) of the axis there, so those tubes carry vanishing
+rescaled form energy. The preceding support and graphical arguments
+therefore also carry a smooth single cone link to a physical shell.
+If the profile has least period \(2\pi h/j\) in lowest terms, its
+phase-plane oval gives a meridian and its azimuth gives the zero-framed
+longitude on an unknotted torus. The least joint return gives slopes
+\(h,j\). For turning points \(\lambda\pm\delta\), put \(e=\delta/\lambda\).
+The period is
+\[
+ 3\int_{-1}^1\sqrt{\frac{1+ey}{3+ey}}\,
+                       \frac{dy}{\sqrt{1-y^2}}.
+\]
+Strict concavity of \(\sqrt{(1+z)/(3+z)}\) makes this integral strictly
+decreasing for \(0<e<1\), from \(\sqrt3\,\pi\) to \(3\pi/2\).
+Thus \(3/4<h/j<\sqrt3/2\); both integers exceed one. The torus knot
+or its mirror has positive smooth slice genus
+\cite[Corollary 1]{Rasmussen2010Slice}. The constant-profile cone has
+an unknotted link and admits local disk smoothings with moving outer
+trace. These comparisons leave the global topology and relative
+removal of \(R\) open.
+
+\begin{corollary}[Changing one boundary direction]\label{cor:direction-repair}
+For the axial-selected input fix \(v\in\partial U_x\), one actual
+remainder \(R\), a compact \(K\subset U_x\), and the standard radial
+projective cap. There are compatible structures arbitrarily close
+to the given one, equal to it on the cap and near \(Z\), for which
+\(v\) is an interior pencil direction. Every sphere indexed by \(K\)
+and \(R\) itself remain holomorphic.
+\end{corollary}
+\begin{proof}
+Use disjoint small balls around the isolated contacts, with smooth
+transverse cut links. The compact portion of \(B_v\) outside those
+balls has at most finitely many singularities. None lies on the
+protected cap: through any affine point \(w\) in it the entire
+line \(w+\mathbb Ce\), \(e\perp w\), lies in the cap, and would have
+local intersection at least two at a singularity. Enclose the
+remaining singularities in regular balls outside the cap as well.
+On the whole complement of slightly smaller balls the approximating
+spheres are single normal graphs converging smoothly to the regular
+carrier. Compactness off the axis and the preceding cubic estimate
+on the remaining axial segments give coverage of this complement.
+
+Keep the approximating sphere inside the balls and multiply its
+normal section by a cutoff on the regular shells to make it agree
+with \(B_v\) outside. This is a small graph isotopy on a compact
+smooth exterior and preserves embeddedness, genus, lifted class
+and symplectic positivity. Every interpolation band can be chosen
+disjoint from \(R\) and the compact union of the \(K\)-spheres:
+the latter meet \(B_v\) only at \(x\) and the former misses it off
+\(Z\). In small neighborhoods of the changed bands choose a
+compatible metric making the tangent and its symplectic orthogonal
+orthogonal, and polar-normalize. Everywhere else the sphere is
+already holomorphic. Smooth convergence on the fixed bands makes
+the changes arbitrarily small in every prescribed finite smooth
+norm. The new closed sphere agrees with the cap germ of \(B_v\)
+and automatic regularity gives an open set of directions about \(v\).
+\end{proof}
+The original limiting structure has no closed pencil sphere at \(v\).
+Thus even smooth convergence of these adapted structures does not
+close the fixed-direction sphere existence condition. Preserving
+\(R\) as a holomorphic curve is distinct from identifying it as a
+limiting solution in a new chamber calculation.
 
 \subsection*{The size of a deformation that removes the circle}
 
@@ -958,6 +1134,10 @@ separate mathematical readings with OpenAI Codex assistance and bounded
 GPT-6.2 Sol/ultra checks. The exact serving configuration of the lead
 was unavailable. The statements have mathematical proofs and have
 yet to be formalized.
+
+The boundary-direction and slice-link arguments were developed in the
+activated decision program on \texttt{373588c} and independently replayed.
+Their mathematical proofs await formalization.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

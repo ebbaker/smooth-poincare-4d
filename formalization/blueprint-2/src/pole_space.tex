@@ -1,0 +1,152 @@
+\section{Pole forms and recognition of the marked compactification}
+
+\begin{definition}[Pole forms on a marked conformal four-sphere]
+\label{m2:pole-growth}
+Let $M$ be a closed, connected, oriented smooth four-manifold homotopy
+equivalent to $S^4$. Fix a smooth Riemannian conformal class $c$,
+a metric $g\in c$ and $p\in M$. On $X=M\setminus\{p\}$ put
+\[
+ {\cal H}_p(c)=\{\omega\in\Omega^2(X;\mathbb R):d\omega=0,\ 
+ *_g\omega=\omega,\ |\omega|_g=O(d_g(p,\cdot)^{-4})\}.
+\]
+The space includes zero. Conformal rescaling preserves the middle-degree
+star and gives comparable distances and norms near $p$.
+Use $\omega\wedge\omega=|\omega|_g^2dV_g$ for self-dual $\omega$.
+\end{definition}
+
+\begin{proposition}[Transfer between the two chiralities]
+\label{m2:pole-transfer}
+\uses{m2:pole-growth}
+The graph $d^-A\mapsto d^+A$ defines a real linear isometric equivalence
+$T_c:L^2(\Lambda^-)\to L^2(\Lambda^+)$ on the closed manifold.
+\end{proposition}
+\begin{proof}
+Stokes gives $\int_M dA\wedge dA=0$, hence equality of the two squared
+norms. The compact Hodge decomposition with $b_1=b_2=0$ supplies the
+coclosed $W^{1,2}$ potential for each source and the reverse construction
+for each target. Smooth density extends the norm identity to these
+potentials.
+\end{proof}
+
+\begin{lemma}[Weighted inverse on the inverted end]
+\label{m2:pole-weighted}
+\uses{m2:pole-growth}
+In positive orthonormal normal coordinates $y$ at $p$, invert to
+$x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
+conformally over the remainder of $X$. For $-3<\delta<0$,
+$D=(d_h^*,\sqrt{2}P_h^-d)$ is invertible from one-forms in
+$W^{1,2}_\delta$ to scalar and anti-self-dual components in
+$L^2_{\delta-1}$. The end uses the inherited orientation and the
+norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
+\end{lemma}
+\begin{proof}
+For $rD$ on the logarithmic cylinder, verify the elliptic limiting
+symbol and the root-free weight interval. Lockhart--McOwen,
+Theorem~6.2 and Lemma~7.1, supply Fredholmness and stability. At
+$\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
+the differential of a harmonic function with a common limit at infinity.
+The dual weight is $-3-\delta$. Its decaying harmonic scalar vanishes, and
+the remaining chiral form extends across the puncture by the cutoff estimate
+$O(\epsilon^{3-b})$ for compact growth $O(|y|^{-b})$, $b<3$.
+Use $H^2(M;\mathbb R)=0$ and stability throughout the interval.
+\end{proof}
+
+\begin{proposition}[Existence, exhaustion and leading coefficient]
+\label{m2:pole-space}
+\uses{m2:pole-growth}
+For each $g\in c$ the covariant leading coefficient gives a linear
+equivalence with inverse $P_g(\cdot,p):\Lambda_p^-\to{\cal H}_p(c)$.
+The space has real dimension three. For $R_y$ the orthogonal reflection
+in $y^\perp$, its member of coefficient $\eta$ has expansion
+\[
+ \omega_\eta=|y|^{-4} R_y^*\eta+O_\infty(|y|^{-2}).
+\]
+In Cartesian components the $j$th derivative of the remainder is
+$O(|y|^{-2-j})$ for each $j\ge0$. For the same solution,
+$\eta_{e^{2f}g}=e^{4f(p)}\eta_g$ as covariant tensors.
+\end{proposition}
+\begin{proof}
+\uses{m2:pole-weighted}
+Inversion reverses orientation. Extend a linear primitive of the
+inherited self-dual end constant by cutoff and correct its negative
+projection with the weighted inverse. Flat first-order kernel bounds
+and rescaled interior estimates give a primitive correction
+$a=O_\infty(r^{-1})$. Conversely, the same estimates decompose every
+bounded end solution as a constant plus $O_\infty(r^{-2})$.
+Subtract the constructed solution and use removability on $M$ and
+$H^2(M;\mathbb R)=0$. Rescaling the normal frame changes the numerical
+end coefficient and the covariant coframe, each contributing $e^{2f(p)}$.
+\end{proof}
+
+\begin{proposition}[Source-volume kernel normalization]
+\label{m2:pole-kernel}
+\uses{m2:pole-transfer,m2:pole-space}
+Against $dV_g(p)$, the off-diagonal kernel of $T_c$ is
+$K_g(q,p)=2P_g(q,p)/\pi^2$. On reversing orientation the kernel
+satisfies $K_g^{-o}(p,q)=K_g^o(q,p)^*$, with the adjoint in the
+metric fibres.
+\end{proposition}
+\begin{proof}
+Differentiate the locally integrable primitive
+$\tfrac12|y|^{-4}\iota_y\eta$ distributionally. The spherical mean of
+$R_y^*\eta$ vanishes, and the boundary flux supplies the contact term
+$(\pi^2/2)\eta\delta_p^g$ added to the principal value of the form.
+Test this closed extension against the exact curvature $dB$ and use
+the adjoint graph for $d^+B$. Off the diagonal the point mass drops out.
+\end{proof}
+
+\begin{theorem}[Gromov's relative splitting input]
+\label{m2:pole-splitting}
+Let a closed connected symplectic four-manifold contain two embedded
+symplectic spheres with trivial normal bundles which meet transversely
+once with positive sign. Both have area $A>0$. Suppose every spherical
+period is an integral multiple of $A$ and a symplectic product
+identification is prescribed on a neighborhood of their union. The
+product splitting extends over the manifold agreeing with the given
+one on a smaller neighborhood of the union.
+\end{theorem}
+\begin{proof}
+This is the external geometric input in Gromov, Section~2.4,
+p.~337, equal-area criterion and relative extension. A future
+conditional Lean deduction must expose this input until a checked
+declaration at this scope is available.
+\end{proof}
+
+\begin{proposition}[Recognition from one nowhere-zero pole form]
+\label{m2:pole-recognition}
+\uses{m2:pole-growth}
+If some nonzero $\omega\in{\cal H}_p(c)$ is nonvanishing at every point
+of $X$, then $M$ is diffeomorphic to the standard smooth $S^4$.
+\end{proposition}
+\begin{proof}
+\uses{m2:pole-space,m2:pole-splitting}
+The closed self-dual form is symplectic. On the end the construction
+in the pole-space proof writes it as $\beta+da$ with
+$a=O_\infty(r^{-1})$ and $\beta\ne0$. Replacing $a$ by $\chi_R a$
+changes the constant form by $O(R^{-2})$ on the transition annulus.
+Normalize the resulting constant on the tail by a similarity $z=sQx$.
+Glue in the complement of a ball in a product of two equal-area
+spheres. Excision and Mayer--Vietoris identify its coordinate sphere
+classes as a basis of the capped manifold's integral second homology,
+so all spherical periods belong to $A\mathbb Z$. Apply relative
+splitting and paste the complement of the sphere pair using the
+prescribed common collar. This yields a diffeomorphism from $X$ to
+$\mathbb R^4$ equal to $z=sQx$ on the tail. In inverted coordinates it
+is $y\mapsto s^{-1}Qy$, which extends smoothly in both directions.
+\end{proof}
+
+\begin{corollary}[Universal existence reformulates smooth Poincar\'e]
+\label{m2:pole-equivalence}
+\uses{m2:pole-space}
+Every smooth homotopy four-sphere is diffeomorphic to $S^4$ if and
+only if for every such $M$ there are $c$, $p$ and one nonzero
+$\eta\in\Lambda_p^-$ in a chosen scale with
+$P_g(q,p)\eta\ne0$ for every $q\in M\setminus\{p\}$.
+\end{corollary}
+\begin{proof}
+\uses{m2:pole-recognition}
+Transport the round class and a constant stereographic form to obtain
+one direction on a standard smooth type. Conversely apply recognition
+to the supplied direction on each type. The universal existence
+assertion remains open.
+\end{proof}

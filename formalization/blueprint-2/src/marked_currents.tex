@@ -1,0 +1,235 @@
+\section{Marked currents in the positive cap}
+
+\begin{definition}[Prepared cap and its two degrees]\label{m2:cur-data}
+Fix a transverse pole triple together with a single twisted zero circle
+$Z$, an exact Taubes tube there, and the straightened marked end.
+Twisting and the exact tube are hypotheses on this chosen representative. The positive cut gives
+$Y=M\mathbin{\#}\mathbb{CP}^2$ with the actual line $L$, $L^2=1$,
+and an adapted almost complex structure $J$ on $Y\setminus Z$,
+integrable near $L$. Write $S$ for the oriented meridian sphere with
+$c_1(K)[S]=2$ and $h_L$ for the Poincar\'e dual of $L$.
+Cap and meridian degrees are the two pairings with $L$ and $S$,
+in this order. Write $a=\int_L\bar\omega$.
+\end{definition}
+
+\begin{proposition}[The cap-disjoint chamber current]\label{m2:cur-period}
+\uses{m2:cur-data}
+In the positive chamber for determinant $3h_L$ there is a current $T_0$
+with degrees $(0,1)$. It misses a neighborhood of $L$, has a single
+component of weight one and area $P>0$. Here $P=\int_Z\alpha$ in the
+exterior-boundary orientation, with $d\alpha=\bar\omega$ on
+$Y\setminus L$. For a finite-energy component $C$ of the capped
+currents under consideration, of cap degree $b=C\cdot L$ and
+meridian degree $n=C\cdot S$, its form area is $ba+nP$.
+\end{proposition}
+\begin{proof}
+On the negative side the displaced complex line would pair to $-3$.
+Positivity rules this out. Apply the wall jump for $b_1=0$, $b^+=1$,
+then Taubes's relative class formula on the positive side. The cap degree
+vanishes, including after displacement, and the oriented meridian pairing
+is one. In the tube a primitive of order two in normal distance makes
+the annular Stokes error tend to zero by finite area. For a component
+meeting the cap, first subtract a compactly supported Thom representative
+of $a\,{\rm PD}[L]$. Its integral is $ba$ and the remaining exact term
+has the same tube period $nP$. In the cap-disjoint chamber current
+each component has area $nP$. Since each has positive area and their weighted
+degrees sum to one, $P>0$ and exactly one component occurs once.
+The imports are Li--Liu, Proposition~1.1, and Taubes (1999),
+Theorem~2.2 and Section~7(f), with fixed-parameter compactness.
+\end{proof}
+
+\begin{lemma}[One scale controls all centers]\label{m2:cur-net}
+On a nonempty compact metric space, let $D_s$ be continuous for
+$0<s<s_*$, nondecreasing with $s$, with pointwise limit $D_0$ as
+$s\downarrow0$ and finite Lipschitz bound $K_s\ge0$. Fix $d$ and
+$\epsilon>0$. If for a finite nonempty net of covering radius $r$,
+$\max_j D_s(v_j)+K_s r<d+\epsilon$, then $D_0(v)<d+\epsilon$
+for every $v$. Conversely if $D_0$ is the constant $d$, some
+admissible $s$ and finite net satisfy the strict inequality.
+\end{lemma}
+\begin{proof}
+Use a nearest net point and $D_0\le D_s$ for the first implication.
+For the second, Dini convergence along decreasing scales first gives a
+uniform strict margin. Compactness supplies a sufficiently fine net at
+that scale.
+\end{proof}
+
+\begin{proposition}[Embedded collar on the fixed current]\label{m2:cur-collar}
+\uses{m2:cur-data,m2:cur-period}
+For the cap-disjoint current $T_0$, write $r_v$ for flat distance to one
+lift of $v\in Z$ on the normal double cover. Choose a smooth nonincreasing
+radial cutoff $\chi$ equal to one on $[0,1]$ and zero on $[2,\infty)$.
+Set $b_\chi=3\int_0^\infty\chi(t)t^2\,dt$ and
+$D_s(v)=\int_{T_0}\chi(r_v/s)\bar\omega/(b_\chi s^3)$ for
+$2s<\min(R_{\rm exact},\ell/2)$, where $\ell$ is the base length.
+The full current has an embedded annular collar at $Z$ exactly when
+$D_0(v)=2/3$ at every point. Equivalently there is an admissible scale
+and a finite net on $Z$ of covering radius $r$ with
+\[
+  \max_j D_s(v_j)+\frac{\|\chi'\|_\infty P r}{b_\chi s^4}
+     <\frac23+\frac1{50}.
+\]
+\end{proposition}
+\begin{proof}
+\uses{m2:cur-net}
+When $p$ and $q$ count equatorial and axial half-planes, $p-q=1$.
+The density is $2/3+2q+\sum_i\delta_i$, with each isolated cone
+energy $\delta_i>1/50$ by the unit-link estimate. Thus a value under
+the strict threshold forces one equatorial half-plane everywhere at
+which the bound holds. Taubes's exact-model splitting and local-minimum
+regularity give unique half-sheets if this holds everywhere. The deck
+map preserves their radial parameter and the quotient is an annulus.
+An embedded collar has the equatorial density at all its points.
+Apply the finite-net lemma using centered monotonicity and the
+fixed-scale Lipschitz constant $\|\chi'\|_\infty P/(b_\chi s^4)$.
+The analytical inputs are Taubes (1998), Theorem~1.8,
+Propositions~2.1, 3.2, 4.1 and 7.1 and Sections~6--9. A cap-relative
+choice excluding regular axial germs leaves finitely many possible
+exceptional points for its newly selected current.
+\end{proof}
+
+\begin{proposition}[Two prescribed points]\label{m2:cur-incidence}
+\uses{m2:cur-data}
+For every pair of distinct points $x,y\in Y\setminus Z$ on the fixed
+capped input, a positive finite-energy current in determinant class
+$5h_L$ contains both in its support and has degrees $(1,1)$.
+\end{proposition}
+\begin{proof}
+The expected dimension is four, and the negative chamber line pairing
+would be $-4$. In the positive chamber Li--Liu's jump gives odd
+$U^2$. On the compact regular moduli space the two marked spinor
+evaluations define sections of complex lines of mod-two Chern class
+$U$. Their direct sum must have a zero. Keep the parameter fixed
+while regular perturbations converge to the prescribed one
+(Kronheimer--Mrowka, Lemma~5). Only then take a diverging sequence of
+parameters and use convergence of the zero sets off $Z$ (Taubes,
+Theorem~2.2 and (7.5)). The limit support retains both marks.
+\end{proof}
+
+\begin{corollary}[Splitting on a degree-one sphere]\label{m2:cur-splitting}
+\uses{m2:cur-incidence,m2:cur-period}
+Suppose $x,y$ are distinct points on a closed embedded degree-one
+$J$-holomorphic sphere $Q$. Every determinant-$5h_L$ current as above
+through them is $Q+R$, with $R$ irreducible, cap-disjoint, of weight
+one and meridian degree one.
+\end{corollary}
+\begin{proof}
+A compact degree-one embedded curve in class $[L]+m[S]$ has
+$g=m$ by adjunction, and intersects $T_0$ in $m$. Thus $[Q]=[L]$
+in the complement of $Z$. Distinct local intersections at the two
+marks would exceed the total intersection one unless $Q$ is a component.
+Its cap degree exhausts the available one. Every remaining component
+has positive integral meridian degree by its area and the period formula.
+The sum of weighted degrees forces one such component of weight one.
+Its identity may depend on the two-point current.
+\end{proof}
+
+\begin{proposition}[Carrier at a boundary direction]\label{m2:cur-boundary-pencil}
+\uses{m2:cur-data,m2:cur-period,m2:cur-incidence}
+Fix $x\in L$ and let $U_x$ be the tangent directions of closed
+embedded degree-one $J$-holomorphic spheres through $x$.
+Then $U_x$ is nonempty, open and proper in the connected projective
+direction sphere, so $\partial U_x$ is nonempty.
+For every $v\in\partial U_x$ there is a unique irreducible proper
+finite-energy cap-degree-one curve $B_v$ through $x$ with tangent $v$.
+Its normalization is planar and its closure meets $Z$. For $y\ne x$
+sufficiently close on its cap germ, every pointed current through
+$x,y$ contains $B_v$ once. With $n=B_v\cdot S$ one has
+$-a/P<n\le0$, and the remainder has meridian degree $1-n$.
+\end{proposition}
+\begin{proof}
+The marked line supplies a direction. Automatic regularity and the
+normal zero count give local parametrizations by tangent direction and
+an open family of leaves away from $x$. If all directions occurred,
+the compact parameter sphere and compact fibres would give a swept set
+off $x$ both closed and open in $Y\setminus\{x\}$, despite missing $Z$.
+Along spheres limiting to $v$, local compactness and tests against $L$
+and $S$ select a weight-one cap graph. Positivity in a neighborhood
+swept by whole displaced lines excludes every cap-disjoint component
+there. Escape toward $Z$ and area conservation exclude a compact
+carrier. Persistence of local intersections with the approximating
+spheres gives uniqueness at a shared tangent and at the prescribed
+two nearby marks. Exhaustive domain compactness excludes a compact
+handle in the normalization. The area identity gives
+$0<a+nP\le a$. The external inputs include Wendl, Theorem~1 and
+Proposition~2.2, Taubes (1998), Proposition~3.3, and Fish--Hofer,
+Theorem~1.
+\end{proof}
+
+\begin{corollary}[Boundary degree after excluding regular axial sheets]\label{m2:cur-axial}
+\uses{m2:cur-boundary-pencil,m2:cur-period}
+Choose the compatible perturbation excluding actual regular axial germs,
+fixing the cap and a smaller exact tube; form the pencil and the pointed
+current for this choice. Then $n=0$, the pencil limit is $B_v$ alone,
+and its contact set on $Z$ is nonempty and finite. The pointed remainder
+has one weight-one irreducible component, area $P$ and one equatorial
+half-sheet at every regular point. It misses $B_v$ off $Z$.
+\end{corollary}
+\begin{proof}
+Taubes's localized annulus exclusion and unique continuation rule out
+open axial germs for this structure. At each regular point the signed
+meridian count is now nonnegative. Together with $n\le0$ this gives
+$n=0$. The cap graph uses the full pencil area $a$; the positive
+remaining meridian degree in the pointed current sums to one.
+The approximating spheres miss the remainder, so positivity and local
+persistence exclude an intersection with the limiting carrier off $Z$.
+The genus of the remainder and its exceptional points remain to be controlled.
+\end{proof}
+
+\begin{corollary}[Knot at an isolated contact]\label{m2:cur-shell}
+\uses{m2:cur-axial}
+For this carrier suppose a physical coordinate sphere about an isolated
+contact meets its regular multiplicity-one locus transversely in a
+single knot, the entire cut, and the two points of the sphere on $Z$
+miss its closure. The knot bounds a smooth disk in that coordinate ball.
+At an isolated contact of the same carrier, the entire tangent cannot
+consist of one weight-one nonconstant periodic cone of Taubes's Example~1.5.
+\end{corollary}
+\begin{proof}
+The pencil and its limit have equal form area. Off-axis monotonicity
+followed by centered cubic monotonicity gives a positive fixed-scale
+area cost for visits near a missed axis point. This and tightness
+exclude extra shell intersections there. Interior multiplicity-one
+graphical regularity identifies the physical knot with a transverse cut
+of a pencil sphere, which bounds a disk on the inside. For the entire
+single-cone test, bounded rescaled flat area controls the form energy
+lost in a shrinking tube about the axis. The same shell argument now
+detects the whole cone link. Its least period is $2\pi h/j$ in reduced
+terms, with $3/4<h/j<\sqrt3/2$; its torus knot or mirror has positive
+smooth slice genus. The constant cone has an unknotted link. The
+argument leaves other tangent multiplicities and relative removal open.
+\end{proof}
+
+\begin{corollary}[Changing one boundary direction]\label{m2:cur-direction-repair}
+\uses{m2:cur-boundary-pencil,m2:cur-axial}
+On the axial-selected input with its standard radial projective cap,
+fix $x\in L$, a direction $v\in\partial U_x(J)$, one actual pointed
+remainder $R$ for this direction, and a compact $K\subset U_x(J)$.
+For each finite derivative order $k$ and tolerance $\epsilon>0$ there
+is a structure $J'$ compatible with the same form which agrees with $J$
+on the cap and near $Z$, with change of $C^k$ norm less than $\epsilon$
+on fixed compact transition bands. Outside their compact neighborhoods
+the structure agrees with $J$. The old spheres indexed by $K$ and the
+curve $R$ remain holomorphic, and $v$ belongs to the interior of
+$U_x(J')$. For this fixed $(x,v)$ one can thus choose a sequence
+converging smoothly to $J$, although $v\notin U_x(J)$.
+\end{corollary}
+\begin{proof}
+Enclose the isolated contacts and remaining singularities in small
+balls with regular shells. Whole projective lines through points on
+the standard radial cap exclude singularities there by intersection
+number one. Multiplicity-one convergence on the regular exterior,
+with cubic area control at the missed axis points, makes the actual
+pencil spheres small normal graphs there. Keep one such sphere inside
+the balls and cut its normal graph off to the carrier outside. The
+isotopy preserves the embedded symplectic sphere and its lifted class.
+Its germ at $x$ now has the prescribed tangent. The compact changing
+bands avoid the protected curves and the cap; a smaller tube about
+$Z$ is also untouched. Make the symplectic tangent and its symplectic
+orthogonal orthogonal for a metric on these bands, then polar-normalize.
+Smooth graphical convergence on the fixed bands permits the prescribed
+finite-order estimate. Automatic regularity and normal degree one make
+$v$ interior in the new pencil. Taking increasing orders and decreasing
+tolerances gives the stated limit. The preserved holomorphic remainder's
+chamber realization for the changed structure is a separate question.
+\end{proof}

@@ -1,0 +1,33 @@
+# Lean blueprint for the second master manuscript
+
+The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the five [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
+
+| Chapter source | Principal manuscript entries | Lean proof owner |
+| --- | --- | --- |
+| [Pole space and marked recognition](src/pole_space.tex) | `eq:transfer`, `eq:pole-space`, `prop:pole`, `prop:recognition-pole`, `cor:equivalence` | [01](../investigations-2/01_pole_space_and_recognition/research-plan/PLAN.md) |
+| [Zero circles and enclosing spheres](src/zero_circles.tex) | `thm:last`, `thm:enclosing`, `cor:ball-measures`, and the birth-core volume calculation | [02](../investigations-2/02_zero_circles_and_enclosing_spheres/research-plan/PLAN.md) |
+| [Signed estimates and profile A](src/signed_estimates.tex) | `prop:signed`, `eq:exact-error`, `eq:signed`, `prop:marked-profile` | [03](../investigations-2/03_signed_estimates_and_profile/research-plan/PLAN.md) |
+| [Marked currents and incidence](src/marked_currents.tex) | `prop:twisted-collar`, `prop:pointed-cap`, `prop:boundary-pencil`, the isolated-link test, and `cor:direction-repair` | [04](../investigations-2/04_marked_currents_and_incidence/research-plan/PLAN.md) |
+| [Signed surfaces and fillings](src/signed_surfaces.tex) | The signed genus/action and conditional non-Stein deductions immediately following `cor:ball-measures` | [05](../investigations-2/05_signed_surfaces_and_fillings/research-plan/PLAN.md) |
+
+## Read and build
+
+A local build produces `print/print.pdf`, `web/index.html` and the interactive graph at `web/dep_graph_document.html`. The source uses Patrick Massot's leanblueprint package, shared print macros and the compiled Lean source-link resolver from the first edition. The two editions write to independent output directories. [Upstream leanblueprint](https://github.com/PatrickMassot/leanblueprint) · [Original blueprint](../blueprint/README.md)
+
+From the repository root with the existing formalization environment:
+
+```sh
+make -C formalization/blueprint-2
+```
+
+The `pdf` and `web` make targets can also be built individually. The web target runs `lake build` in the shared package before rendering. On a fresh checkout, use the [local build instructions](../blueprint/README.md#local-builds) to install the shared [Python pins](../blueprint/requirements.txt) in `formalization/.venv`. To view the interactive graph over local HTTP, run the following from the repository root and open [the graph](http://127.0.0.1:8000/dep_graph_document.html).
+
+```sh
+python3 -m http.server --bind 127.0.0.1 --directory formalization/blueprint-2/web 8000
+```
+
+## Updating a theorem
+
+The [opening register](../investigations-2/research-progress/REGISTER.md) records the exact manuscript and DEC input versions. The [entry file](src/content.tex) includes one source per investigation. Give each theorem or external dependency a stable label. Put `\uses` in the statement or proof where the prerequisite is needed. Each chapter plan maps its manuscript entries and blueprint labels to intended Lean declarations. When a declaration exists and has been checked, attach its actual qualified name with `\lean`. Mark statement and proof separately with `\leanok` at their respective verification milestones. The empty declaration list at setup reflects the status of the second edition.
+
+Prepared for Edward B. Baker III, 29 November 2026 (America/New_York), with OpenAI Codex assistance. Exact serving configuration unavailable.

@@ -47,8 +47,8 @@ def files(root):
         relative = path.relative_to(root)
         if relative.parts[0] == 'smooth-poincare-4d-storage':
             continue
-        if relative.parts[:3] in {('formalization', 'blueprint', 'print'),
-                                 ('formalization', 'blueprint', 'web')}:
+        if (relative.parts[:2] in {('formalization', 'blueprint'), ('formalization', 'blueprint-2')}
+                and relative.parts[2:3] in {('print',), ('web',)}):
             continue
         if any(part in {'.git', '.lake', '__pycache__', '.venv', '.chat-history-transaction'} for part in relative.parts):
             continue

@@ -12,12 +12,15 @@ and the [research model workflow](../GPT_RESEARCH_MODEL_WORKFLOW.md).
 ## Set up an investigation
 
 1. Identify the manuscript version, exact statement, hypotheses, and
-   conventions. Check the [shared blueprint](blueprint/README.md), existing
+   conventions. Check the blueprint for the selected series, existing
    Lean modules, and pinned imports for prerequisites. Link source records
    using the [reference workflow](../REFERENCE_WORKFLOW.md).
-2. Create the next numbered directory under
-   [investigations](investigations/README.md). Give each shared
-   prerequisite one task owner and link to it from dependent investigations.
+2. Choose the series that owns the manuscript. Use
+   [investigations](investigations/README.md) and its [blueprint](blueprint/README.md)
+   for the first master and [investigations-2](investigations-2/README.md)
+   and its [blueprint](blueprint-2/README.md) for the second. Number children
+   within that series. Give each shared prerequisite one task owner and link
+   to it from dependent investigations.
 3. Create the following files. Keep Lean modules in the
    [shared Lake package](README.md), and record their intended paths in
    the plan.
@@ -93,8 +96,7 @@ then updates the register and the shared blueprint.
 3. Record the declaration, module, commands, and verification evidence in
    the register or a linked return. Link the checked statement using
    `\lean`. Record checked statement and proof status separately using
-   `\leanok`. Rebuild the [blueprint](blueprint/README.md) when its source
-   changes.
+   `\leanok`. Rebuild the owning series' blueprint when its source changes.
 
 Apply these checks to every candidate, including code returned by a
 service that ran its own Lean checker. Comparison against the intended

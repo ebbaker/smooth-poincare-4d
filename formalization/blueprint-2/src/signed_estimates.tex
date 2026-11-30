@@ -1,0 +1,169 @@
+\section{Signed local estimates and a definite pole triple}
+
+\begin{proposition}[Global residual identity]\label{m2:est-error}
+\uses{m2:pole-space}
+Fix the pole form $\omega_u$ with one unit incoming coefficient $u$ on the
+puncture $X$ and an asymptotically Euclidean representative $h$. Put
+$P^\pm=(1\pm *_h)/2$. Suppose that $\omega_u=d(A+a)$ for smooth
+one-forms with $a=O(r^{-3/2})$ and $da=O(r^{-5/2})$ on the marked end.
+Then $Q=P^+dA$ satisfies
+\[
+       \|\omega_u-Q\|_{L^2(X,h)}=\|P^-dA\|_{L^2(X,h)}=:E .
+\]
+\end{proposition}
+\begin{proof}
+Stokes on the truncated puncture expresses the integral of $da\wedge da$
+as the flux of $a\wedge da$. The end spheres have area $O(r^3)$, so
+the flux is $O(r^{-1})$. The integral of the difference of the two
+squared chiral norms of $da$ vanishes. Its chiral parts are
+$\omega_u-Q$ and $-P^-dA$. The two fields $\omega_u$ and $Q$ can
+individually have a nonzero constant term at infinity.
+\end{proof}
+
+\begin{lemma}[Euclidean kernel moments]\label{m2:est-kernel}
+For $\ell>0$ put
+\[
+       k_\ell(z)=\frac{12}{\pi^2\ell^4}(1-|z|^2/\ell^2)_+^2
+                 \qquad(z\in\mathbb R^4).
+\]
+Its mass is one. Its squared $L^2$ norm and the squared $L^2$ norm of its
+derivative in any constant Euclidean unit direction $e$ are
+\[
+ \frac{24}{5\pi^2\ell^4}\qquad\hbox{and}\qquad
+ \frac{96}{5\pi^2\ell^6},
+\]
+respectively, for Lebesgue measure on $\mathbb R^4$.
+\end{lemma}
+\begin{proof}
+In polar coordinates substitute $s=|z|^2/\ell^2$, using
+$|S^3|=2\pi^2$. The three radial integrals on $[0,1]$ have integrands
+$s(1-s)^2$, $s(1-s)^4$ and $s^2(1-s)^2$. In the last integral the
+directional factor has spherical mean $1/4$. The kernel and its first
+derivative vanish on the boundary of its support.
+\end{proof}
+
+\begin{proposition}[Signed lower bound from a boundary net]\label{m2:est-signed}
+\uses{m2:est-error,m2:est-kernel}
+Retain the residual data and the same $u$. Let $\overline\Omega$ be a
+compact domain in an oriented conformally Euclidean chart of $X$. Every
+Euclidean ball of radius $\ell>0$ centered on its boundary lies in a shell
+$S$ in the chart. Take a constant Euclidean unit self-dual form $\gamma$
+and a nonempty finite Euclidean $\eta$-net $\{z_j\}$ on the boundary. Set
+\[
+ t_j=\int_S k_\ell(z-z_j)\langle Q,\gamma\rangle_{\rm E}\,d^4z .
+\]
+Then everywhere on $\overline\Omega$,
+\[
+ \langle\omega_u,\gamma\rangle_{\rm E}
+ \ge\min_j t_j-\frac{\sqrt{24/5}}{\pi\ell^2}E
+       -\eta\frac{\sqrt{96/5}}{\pi\ell^3}\|Q\|_{L^2(S,h)} .
+\]
+\end{proposition}
+\begin{proof}
+In this chart the closed self-dual form has harmonic Euclidean
+coefficients. Apply the radial mean-value formula at a boundary point
+and replace the actual scalar component by its trial component. By
+Cauchy--Schwarz and conformal invariance of middle-degree energy the
+cost is $\|k_\ell\|_2 E$. Move the trial average to a nearest net
+point, extending the trial scalar by zero off $S$. Integration of the
+directional derivative along the translation bounds its cost by
+$\eta\|\partial_e k_\ell\|_2\|Q\|_{L^2(S,h)}$. The minimum principle
+propagates the lower bound inside. To obtain nonvanishing on the complete
+puncture from several domains and the end, every lower bound must hold
+for the same $u$. The test $\gamma$ can vary between domains.
+\end{proof}
+
+\begin{definition}[The marked profile and its Fourier data]\label{m2:est-graph}
+Fix profile A on the standard sphere with its original oriented
+stereographic end at infinity. Put
+$h_0=(3/2)\mathbf{1}_{[-1/2,1/2]}^{*4}$, and let $\rho$ be the
+probability density proportional to $\exp[-1/(1-(64z)^2)]$ on
+$|z|<1/64$, vanishing elsewhere. Put
+\[
+ F(x)=\sum_{j=0}^4 w_j\prod_{i=0}^3(h_0*\rho)(x_i-c_{j,i}),
+ \qquad (w_j)=(16,8,4,2,1)/31 .
+\]
+The centers are $0,e_0/2,2e_1/3,3e_2/4,4e_3/5$, in that order.
+Write $a=(1+tF)/(1-tF)$, $g_t=a^2dx_0^2+|dy|^2$, $s=|t|$ and
+$b=\sqrt{4403963/6150400}$. In the orthonormal flat chiral frames
+$(dx^{0i}\pm dx^{jk})/\sqrt{2}$ for cyclic $i,j,k$, the self-dual
+graph is $\omega^-=tF\omega^+$. For incoming $u$, write $V_t(x)u$
+for the flat plus coefficients of the physical pole form.
+
+Let $X$ have the probability Fourier measure of $\prod_i h_0(x_i)$
+with positive exponential convention. Put
+\[
+ H_x(\xi)=e^{ix\cdot\xi}\widehat{\rho^{\otimes4}}(\xi)
+       \sum_j w_j e^{-ic_j\cdot\xi},
+ \quad f=\mathbb E H_x(X)=F(x),\quad m=\mathbb E[H_x(X)^2].
+\]
+Let $T$ be the orthogonal multiplier from minus to plus coefficients of a
+closed flat two-form: $\iota_\xi\omega^+=\iota_\xi\omega^-$.
+Define
+\[
+ R_s(x)=
+ s\sqrt{\frac{4}{5}\left(\frac{b^2+m}{2}-f^2\right)}
+ +\frac{s^2\sqrt{b^4+m^2}}{2(1-sb)} .
+\]
+\end{definition}
+
+\begin{lemma}[Fourier estimate for the graph]\label{m2:est-fourier}
+\uses{m2:pole-space,m2:est-graph}
+Assume $\mathbb E[(u^{\mathsf T}T(X)u)^2]\le4/5$ for all real unit $u$.
+For $-3/4\le t\le0$, every such $u$, and every $x$,
+\[
+ |u^{\mathsf T}(V_t(x)-I)u|\le R_s(x).
+\]
+\end{lemma}
+\begin{proof}
+The translation second moment gives $\mathbb E|H_x(X)|^2\le b^2$;
+the first and second moments $f,m$ are nonnegative mollified spline
+mixtures. The physical minus component solves $\psi=tF(u+T\psi)$. A flat
+self-dual harmonic remainder decaying at infinity vanishes, identifying
+the plus component as $u+T\psi$. The series converges since $sb<1$.
+The first term has mean-zero angular multiplier and can be centered at
+$f$. At higher orders interchange the first two independent frequencies.
+All later partial sums stay fixed, and the first vector becomes the
+average of two independent orthogonal images with mean zero and expected
+squared norm $1/2$. Apply Cauchy--Schwarz to the real phase product and
+sum the geometric tail.
+\end{proof}
+
+\begin{lemma}[Angular and spatial bounds for profile A]\label{m2:est-certificate}
+\uses{m2:est-graph}
+For the preceding specified law and multiplier, every real unit $u$
+satisfies $\mathbb E[(u^{\mathsf T}T(X)u)^2]\le4/5$.
+For the preceding scalar expression, every $x\in\mathbb R^4$ satisfies
+$R_{3/4}(x)\le99/100$.
+\end{lemma}
+\begin{proof}
+Use the sixteen bins per absolute coordinate in $[0,4]$ to bound
+$\mathbb E[(X_0 X_1)^2/|X|^4]>1/80$. Coordinate sign and permutation
+symmetries give the angular inequality. On a box with center $z$ and
+half-width $w$, bound each factor for $f$ below by
+$h_0(|z_k-c_{i,k}|+w+1/64)$ and each factor for $m$ above by
+$h_0((|2z_k-c_{i,k}-c_{j,k}|-2w-2/64)_+)$.
+The bounds follow from positivity, the two mollifier support radii
+and monotonicity of the cubic spline in absolute distance. On
+$[-2,2]^4$ the manuscript's integer certificate partitions each
+unaccepted box into all sixteen children. Replay must prove sound
+outward rounding, leaf acceptance and full coverage. Outside the root
+box $m=0$ and $f\ge0$ suffice. A tree of sample values alone does
+not imply the claimed continuum bounds.
+\end{proof}
+
+\begin{proposition}[Uniform evaluation at the marked infinity pole]\label{m2:est-profile}
+\uses{m2:est-fourier,m2:est-certificate}
+For profile A on the standard sphere, for every $-3/4\le t\le0$, every
+unit Euclidean leading direction $u$ at infinity and every
+$x\in\mathbb R^4$,
+\[
+                    |\omega_{t,u}(x)|_{g_t}\ge 1/100 .
+\]
+\end{proposition}
+\begin{proof}
+The expression $R_s$ increases with $s$ on the interval. Hence
+$u^{\mathsf T}V_t(x)u\ge1-99/100$, which bounds $|V_t(x)u|$ below.
+In the physical orthonormal coframe the norm is $(1-tF)|V_t(x)u|$.
+Since $F\ge0$ and $t\le0$, this gives the stated uniform bound.
+\end{proof}

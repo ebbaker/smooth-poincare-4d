@@ -1,0 +1,88 @@
+\section{Signed surfaces in a puncture and ribbon fillings}
+
+\begin{lemma}[Transport through a coordinate puncture]\label{m2:surf-puncture}
+Let $M$ be a closed, connected, oriented smooth homotopy four-sphere.
+Remove the interior of a closed parametrized coordinate ball to obtain $W$,
+and mark its outward boundary by reflecting one coordinate of the ball
+chart. For an oriented knot $K$ in this positive $S^3$, let $g_W(K)$
+be the least genus of a smooth, connected, oriented, properly embedded
+surface with product collar at $K$. Then $g_W(K)\leq g_4(K)$, with
+equality for every $K$ if $M$ is diffeomorphic to $S^4$.
+\end{lemma}
+\begin{proof}
+A standard-ball surface misses a small interior ball, so it fits in a
+spherical shell and hence in the marked collar of $W$. If $M$ is
+standard, choose an orientation-preserving diffeomorphism to $S^4$.
+Shrink the image of the parametrized ball in its source coordinates,
+straighten its germ to its derivative, and use ambient isotopy extension.
+The complement is an ordinary ball with the induced positive boundary
+marking. An orientation-preserving diffeomorphism of $S^3$ preserves
+the signed knot type by isotopy. Transport the given surface to get
+the reverse inequality.
+\end{proof}
+
+\begin{proposition}[Strict signed genus comparison]\label{m2:surf-genus}
+\uses{m2:surf-puncture}
+Suppose $F\subset W$ is such a surface for $K$, and an integer $b$
+satisfies $g(F)<b\leq g_4(K)$ for that same signed knot. Then $M$
+is a smooth homotopy four-sphere that is not diffeomorphic to $S^4$.
+\end{proposition}
+\begin{proof}
+Transport on a standard sphere would give $g_4(K)\leq g(F)$.
+\end{proof}
+
+\begin{corollary}[Boundary action forced by a genus witness]\label{m2:surf-action}
+\uses{m2:surf-genus,m2:zero-action}
+Under the strict genus comparison, for every nonzero pole form on $M$
+and every smoothly embedded closed ball in its puncture containing
+all its zeros in its interior, there is an invariant probability
+measure on that ball's boundary with characteristic action at most zero.
+\end{corollary}
+\begin{proof}
+Fix the form and the ball. Positivity for every invariant probability
+measure there would recognize the smooth sphere by the enclosing-ball
+criterion. Negating strict positivity gives the asserted measure for
+this boundary.
+\end{proof}
+
+\begin{proposition}[The disk exterior and companion trace]\label{m2:surf-trace}
+Take Dunfield and Gong's signed $K_0=16n68278$ and companion $K'$
+with the specified oriented identification of their Seifert-zero surgeries.
+Given a smooth proper disk for $K_0$ in the ordinary ball, attach the
+dual two-handle of the companion trace to its exterior along this
+identification. The resulting $W_D$ is a smooth homotopy ball with
+boundary $S^3$ carrying a proper smooth disk for $K'$.
+\end{proposition}
+\begin{proof}
+The disk exterior has the homology of a circle and its meridian normally
+generates its fundamental group. The attaching meridian normally
+generates the zero-surgery boundary group, and represents a generator
+of the exterior's first homology up to sign. The dual handle therefore
+makes the result simply connected and acyclic. Its outgoing boundary
+and the disk with its collar are the original $S^3$ end and extended
+core disk of the companion trace. Use the oriented surgery identification
+and the signed companion of Theorem~5.14 and Table~11.
+\end{proof}
+
+\begin{proposition}[The balanced non-Stein filling]\label{m2:surf-ribbon}
+\uses{m2:surf-trace}
+For this signed pair suppose the input disk for $K_0$ is ribbon with
+$m$ minima. Then $W_D$ has a handle presentation with one zero-handle,
+$m$ one-handles and $m$ two-handles. It admits no compact Stein domain
+structure inducing its given orientation.
+\end{proposition}
+\begin{proof}
+The ribbon movie has $m-1$ bands and no maxima. Carving the exterior
+gives a one-handle per minimum and a two-handle per band. The dual
+companion attachment supplies the last two-handle. A Stein structure
+would strongly fill a positive tight contact $S^3$, which is standard
+by Eliashberg's classification. Vanishing second homology gives
+minimality. Geiges and Zehmisch's Corollaries~3.3 and~3.8 give the
+standard smooth ball. Its positive boundary identification would carry
+the companion disk to an ordinary slice disk for the signed $K'$,
+contradicting the ordinary-ball obstruction for this row.
+\end{proof}
+
+The ribbon disk and a strict genus witness on the original reflected
+Miller--Schupp puncture are open constructions with different inputs.
+Neither is needed to state the implications.

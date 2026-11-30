@@ -4,6 +4,8 @@
 
 OpenAI Codex revised this handoff for Edward B. Baker III on 29 November 2026. The exact serving configuration of the reviewing lead is unavailable. The original setup is preserved at `03a96ea`. The [manuscript assessment at `973df24`](../../reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) gives the evidence for the revised launch.
 
+The [activated four-family handoff](PENCIL_CARRIERS_AND_NATIVE_TRANSFERS_20261129.md) records the subsequent decisions, independent reviews and next comparison. The launch instructions below are retained as issued.
+
 ## Assignment and current evidence
 
 Decide whether every smooth, closed homotopy four-sphere is diffeomorphic to \(S^4\), or give one verifiable counterexample. The [overview](../../research-overview/claude/OVERVIEW.md) gives the quantifiers in the pole-form setting. The [plan](../../research-plan/claude/PLAN.md) gives the first choices of method and the authority to replace them. No DEC round or packet has been executed.
