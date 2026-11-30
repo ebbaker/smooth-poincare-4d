@@ -1,0 +1,7 @@
+# B25, E74 · frozen comparison
+
+29 November 2026, America/New_York. For Edward B. Baker III, OpenAI Codex. r1, checkout `373588c`. The lead retains the selected configuration; exact serving telemetry unavailable. B01 reconciled the assessment at `973df24` against the DEC setup, the LCP B33, NSV R41 and ESD B24 closings before issue. Only the lead edits registers, plans, history and cross-family decisions. Bounded producers and distinct readers requested as gpt-6.2-sol/ultra. A return records exact premises, proof or certificate, scope and reopening condition. No search of disk movies is included.
+
+Use the literal shift-three word f*, u, z*, partners, full signed relative action and based outer endpoints in B24_EXCEPTIONAL_SHIFT_EQUATION and E70/E71. Reconstruct indexed support, test signed stabilizer and one finite nonconjugacy certificate. Permit determinant-one matrices over primes at most 31, deterministic bounded scan to 2 million matrix pairs total, or an exact abstract obstruction. Check *both* basis projections and specify the status of expanded ledgers. Predict the changed shift kills the old gap detector but may still admit a separating representation. Rival predicts no distinction in this finite test. Output only notes/E74_SHIFT_THREE.md and optional numerics/e74_shift_three.py. A negative certificate only retires this join at its proved stabilizer scope.
+
+[Sole register](../REGISTER.md).

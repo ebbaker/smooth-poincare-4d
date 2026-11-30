@@ -1,0 +1,7 @@
+# B25, E67 · frozen comparison
+
+29 November 2026, America/New_York. For Edward B. Baker III, OpenAI Codex. r1, checkout `373588c`. The lead retains the selected configuration; exact serving telemetry unavailable. B01 reconciled the assessment at `973df24` against the DEC setup, the LCP B33, NSV R41 and ESD B24 closings before issue. Only the lead edits registers, plans, history and cross-family decisions. Bounded producers and distinct readers requested as gpt-6.2-sol/ultra. A return records exact premises, proof or certificate, scope and reopening condition. No search of disk movies is included.
+
+Direct native comparison on the original reflected radius-1/16 puncture, both ordered framed belts, signed D#D, E02/E53/E56. Take transverse opposing pairs on each belt (start with exactly two per belt), shrink the two original belt disks in their given framings and cut the genus-one branched cover there. Compare carrying the rank-three anti-invariant homology in the exterior with the rival that cap replacements supply it. Compute the sign-eigenspace Mayer-Vietoris maps for both product sections and both inverse fillings by product unknotted tangles. Check both boundary axes, all characters or their exact transfer hypothesis, genus change and necessary marked exterior data. If justified generalize only to 2k transverse points and product tangles, marking the killed cycles. Output only notes/E67_TWO_BELT_EXTERIOR.md. No disk search or recognition join.
+
+[Sole register](../REGISTER.md).

@@ -6,7 +6,7 @@ OpenAI Codex revised the planning entries for Edward B. Baker III on 29 November
 
 ## State at the manuscript review
 
-**Awaiting activation.** No DEC round, packet, or adjudication has taken place. The [manuscript assessment](../../reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) identifies the proofs received from other families, their independent readings and their scope. Their evidence can support a decision on launch. A DEC task receives a completion entry only for work that its owner actually executes.
+**Historical launch state at 373588c.** No DEC round, packet, or adjudication has taken place. The [manuscript assessment](../../reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) identifies the proofs received from other families, their independent readings and their scope. Their evidence can support a decision on launch. A DEC task receives a completion entry only for work that its owner actually executes.
 
 In particular, positive action determines the pole-side exterior. Recognition still needs an enclosing sphere with a smooth ball inside. Two prescribed points off the zero circle belong to the support of a degree-one current. Two on a marked degree-one sphere force that sphere to split off. An ambient disk germ with matching area and normal framing identifies a neighborhood. The known circle-removing deformation uses the full model core, of form-volume at least \(8P^2\) for disk area \(P\). The ordinary-ball sliceness of $16n68278$, the native genus of the different knot $D_+(T_{2,3},2)\#D_+(T_{2,3},2)$, and the symmetric $n=2$ join to AK(3) remain open. The [09 handoff](../handoffs/FROM_ESD_REMOTE_STEM_AND_NATIVE_COMPRESSION_20261129.md) gives the current native exclusions.
 
@@ -69,10 +69,16 @@ The original setup, its readiness table and the predictions below are archived v
 
 ## Round record
 
-No round has been executed. For each future round record the dated identifier, unchanged and changed assumptions, exact input versions and markings, first missing implication, rival predictions before testing, evidence links, surviving scope, decision and next test. Name the hypotheses on which transfer depends and any input shared by the independent reader. For a scoped retirement record what evidence could reopen it. A failed control can justify retirement of a mechanism that predicted the opposite on that very control.
+At setup no round had been executed. For each subsequent round record the dated identifier, unchanged and changed assumptions, exact input versions and markings, first missing implication, rival predictions before testing, evidence links, surviving scope, decision and next test. Name the hypotheses on which transfer depends and any input shared by the independent reader. For a scoped retirement record what evidence could reopen it. A failed control can justify retirement of a mechanism that predicted the opposite on that very control.
 
 ## Disposition and outstanding decisions
 
-No DEC route has been retired or suspended and no DEC milestone is claimed. For each first-round allocation, consult the [plan](../../research-plan/claude/PLAN.md) and the branch owners' current evidence. Both proof and disproof remain open. The lead may replace either side of a failed contest and introduce new approaches to either endpoint throughout the activated investigation.
+At setup no DEC route had been retired or suspended. For each first-round allocation, consult the [plan](../../research-plan/claude/PLAN.md) and the branch owners' current evidence. Both proof and disproof remain open. The lead may replace either side of a failed contest and introduce new approaches to either endpoint throughout the activated investigation.
 
 The activation prompt determines which registers the lead owns. The author's disk-search budget governs execution of `E09`. The author's formalization decision governs `B09`. All independent in-scope work can proceed under the selected activation.
+
+## 29 November · R1, B01 allocation before testing
+
+The author activated DEC, LCP, NSV and ESD together. The lead owns their separate registers. Accepted the exterior theorem with the original end and unknown inside, B33 on the exact marked collar, the two-point theorem on the original cap, NSV R41 (the different shift-three word is open) and ESD B21/B24 (rank at least three, original source excluded). A distant sphere, a filled native seam and an unmarked AK join each change a necessary input. None supplies the missing original ball or surface. B04 follows smooth engulfing by a test of the induced boundary action; B05 tests the actual family of projective lines; B07 tests the native signed witness directly. B03 retains the full relative core and its volume requirement for a controlled death.
+
+Frozen before execution: [cap allocation](../handoffs/REQUEST_DEC_ALLOCATION_20261129.md), [B34 window](../../../investigations-2/08_last_circle_proof/research-progress/handoffs/REQUEST_LCP_ALLOCATION_20261129.md), [shift-three child](../../../investigations-2/08_last_circle_proof/01_named_spheres_and_variants/research-progress/handoffs/REQUEST_NSV_ALLOCATION_20261129.md), and [two native belts](../../../investigations-2/09_embedded_surface_disproof/research-progress/handoffs/REQUEST_ESD_ALLOCATION_20261129.md). Predictions and scope reside in the respective requests. E09 remains reserved for a frozen design and explicit author-approved budget.
