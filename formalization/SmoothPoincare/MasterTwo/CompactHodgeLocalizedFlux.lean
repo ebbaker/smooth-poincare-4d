@@ -33,6 +33,12 @@ private theorem compactHodgeFlux_eq_linear (A : M → Pairing) (F : M → PoleTw
     (x : PoleModel) (ξ η : Cov) :
     compactHodgeFlux g C A F x ξ η = compactHodgeFluxLinear (g := g) (C := C) A F x η ξ := rfl
 
+/-- Scaling the frequency slot scales the original measured flux by the same real factor. -/
+theorem compactHodgeFlux_smul_left (A : M → Pairing) (F : M → PoleTwoForm)
+    (x : PoleModel) (r : ℝ) (ξ η : Cov) :
+    compactHodgeFlux g C A F x (r • ξ) η = r * compactHodgeFlux g C A F x ξ η := by
+  simp only [compactHodgeFlux_eq_linear, map_smul, smul_eq_mul]
+
 private theorem covector_expand (ξ : Cov) :
     ξ = ∑ i : Fin 4, ξ (EuclideanSpace.basisFun (Fin 4) ℝ i) • EuclideanSpace.proj i := by
   let b := (EuclideanSpace.basisFun (Fin 4) ℝ).toBasis

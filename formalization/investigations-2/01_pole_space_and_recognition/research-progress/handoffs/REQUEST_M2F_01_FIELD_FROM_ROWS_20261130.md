@@ -1,0 +1,5 @@
+# Recover the same negative field from one physical coframe row
+
+30 November 2026 for Edward B. Baker III with OpenAI Codex assistance, base a3373c7d. Selected lead GPT-6.2 Astra/ultra and bounded E proof GPT-6.2 Sol/ultra. Actual serving settings unavailable. Own CompactHodgeFieldFromRows.lean and its return.
+
+Use the physical symbol-square recovery in PoleFibreScale.compactHodgeFlux_square. Given a coframe e_i, nonzero ξ, G_ij=g^{-1}(e_i,e_j), and f_j=wedge(ξ∧e_j,F) for the original negative field, the metric dual v of this row has coordinates G⁻¹.mulVec f. Applying the negative symbol to ξ and v gives (−√2/2 |ξ|²) • F. Obtain an explicit linear synthesis as finite sum of the smooth normalized negative forms N(ξ∧e_k), coefficient ((G⁻¹ f)_k)/(−√2/2 |ξ|²). Apply at ξ = pulled-back dx_0 in the actual chart with f_j = signed row_j/J. The chart-specific formula must retain the positive compact Jacobian. Expose local smooth normalized negative basis sections using the existing actual continued coordinate one-forms/chart Gram proof if feasible. Do not assume smoothness of F. Keep pointwise reconstruction distinct from closedness. Lead owns chart integration.

@@ -2,6 +2,8 @@
 
 Sole live register for zero circles, the geometric enclosing-sphere application and the matched birth core. Prepared for Edward B. Baker III, 29 November 2026 (New York), with OpenAI Codex assistance. Exact serving configuration unavailable. Setup on checkout `1abe9c8`. [Task-to-source and declaration map](../research-plan/PLAN.md) · [Next packet](../continuation-notes/CONTINUATION.md)
 
+**30 November 2026 · Owner comparison.** The signed harmonic-shell estimate controls a projection on a supplied marked chart domain. The outward primitive on an enclosing frontier still uses the actual inside-defining function, oriented collar and action of every invariant measure there. The parametrization and relative filling require their own extensions. [Current two-edition comparison](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md)
+
 **30 November 2026 · Current milestone.** E01 of formal 06 now applies on the embedded frontier of the specified compact side. Corrected primitives preserve the original two-form on the collar. Vanishing of smooth H¹ on H gives the converse for arbitrary collar primitives. The outward sign is proved pointwise. The actual inside parametrization, pole-side exterior, relative replacement and universal existence retain their own tasks. [Independent review](../../reviews/OUTWARD_SIGN_AND_ROUTED_APPLICATIONS_20261130.md)
 
 **30 November 2026 manuscript intake.** E09–E12 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.

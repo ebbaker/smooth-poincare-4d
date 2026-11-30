@@ -413,4 +413,12 @@ import SmoothPoincare.MasterTwo.BranchedMoveRanks
 import SmoothPoincare.MasterTwo.SignedResidual
 import SmoothPoincare.MasterTwo.SignedKernelTranslation
 
+-- Variable physical symbol estimates and signed harmonic propagation on marked domains.
+import SmoothPoincare.MasterTwo.CompactHodgeNegativeMultiplier
+import SmoothPoincare.MasterTwo.CompactHodgeInteriorGain
+import SmoothPoincare.MasterTwo.CompactHodgeAnnularCutoffs
+import SmoothPoincare.MasterTwo.CompactHodgeFieldFromRows
+import SmoothPoincare.MasterTwo.CompactHodgeRegularity
+import SmoothPoincare.MasterTwo.SignedHarmonicBoundary
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

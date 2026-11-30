@@ -2,6 +2,8 @@
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance on `1abe9c8`. The exact serving model and reasoning effort are unavailable.
 
+**30 November 2026 · Harmonic mean and signed propagation.** The quartic mean is proved on a real four-ball, including the cutoff sphere. The signed bound uses the same trial and residual on a shell covering the complete frontier. A weak minimum principle propagates it to the closure of every bounded open chart domain. The physical version accepts the measured chart pushforward, squared physical-norm laws, true harmonic component and a bound on the global residual. [Harmonic mean](handoffs/RETURN_M2F_03_HARMONIC_MEAN_20261130.md) · [Measured shell](handoffs/RETURN_M2F_03_SHELL_COMPARISON_20261130.md) · [Physical closure theorem](handoffs/RETURN_M2F_03_HARMONIC_BOUNDARY_20261130.md)
+
 **30 November 2026 · Current milestone.** Cutoff Stokes now gives a vanishing signed square and finite, equal chiral residual norms of the same supplied self-dual field. The measured annulus has volume O(R⁴) and the cutoff error is O(R⁻¹). The proof uses the original marked normal chart and its physical scale. [Independent review](../../reviews/OUTWARD_SIGN_AND_ROUTED_APPLICATIONS_20261130.md)
 
 **Activated.** The two manuscript propositions have mathematical proofs and independent readings. The Euclidean kernel-moment packet is now checked in Lean. The full signed residual, boundary estimate and profile declarations in the [plan](../research-plan/PLAN.md) remain prospective. The [first handoff](../continuation-notes/CONTINUATION.md) is the historical setup prompt.
@@ -11,7 +13,7 @@
 | M2F-03-B01 | Euclidean conventions fixed; geometric/certificate interfaces open | `EuclideanSpace ℝ (Fin 4)`, norm radius ℓ>0 and standard `volume`; same pole input remains required for residual and all domains. |
 | M2F-03-E01 | Physical residual identity proved on the original marked normal end | Arbitrary smooth mixed correction, both physical decay assumptions, finite squared residuals and equality. [Public proof](../../../SmoothPoincare/MasterTwo/SignedResidual.lean) |
 | M2F-03-E02 | Accepted in Lean and independently reviewed | `quarticBallKernelMoments`: mass 1, squared mass 24/(5π²ℓ⁴), squared unit-direction derivative 96/(5π²ℓ⁶). |
-| M2F-03-E03 | E01 and sharp Euclidean kernel translation proved, including the cutoff sphere and zero shift | [Translation return](handoffs/RETURN_M2F_03_KERNEL_TRANSLATION_20261130.md). Transfer the shell integral to the actual physical norm, identify the harmonic component and propagate through the whole closed domain. |
+| M2F-03-E03 | Harmonic quartic mean and signed global-residual/shell bound proved on the closure of a bounded marked chart domain | Identify the original closed self-dual component as the asserted Euclidean harmonic scalar, and the actual chart volume and pointwise norm laws. Use the same pole parameter on every domain. [Closure application](../../../SmoothPoincare/MasterTwo/SignedHarmonicBoundary.lean) |
 | M2F-03-E04 | Planned after B01 | Fourier estimate and identification with the marked physical pole, with angular input named explicitly. |
 | M2F-03-E05 | Planned after B01 | Exact angular and spatial verifier, full subdivision, exterior and continuum implications. |
 | M2F-03-E06 | Depends on E04 and E05 | Uniform bound on the original family and all directions. |

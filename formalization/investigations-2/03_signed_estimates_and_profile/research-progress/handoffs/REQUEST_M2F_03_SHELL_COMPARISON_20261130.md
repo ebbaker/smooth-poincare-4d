@@ -1,0 +1,5 @@
+# Signed shell comparison for the actual quartic test
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Input a3373c7d and its pinned Lean 4.35.0-rc3, mathlib c55e6e78 and DifferentialGeometry 788efe97. Lead selection GPT-6.2 Astra/ultra, bounded helpers configured GPT-6.2 Sol/ultra. Actual serving settings unavailable.
+
+Derive the signed lower bound from one fixed chart shell with measurable coverage, actual integrable/L² residual and trial scalar, Euclidean kernel mass/norm and two-center translation already proved. Use zero extension from same shell, kernel support, explicit constants, finite nonempty η-net at all boundary points. Input the equality of the true field to its kernel mean only if needed; keep actual orientation, physical energy and harmonic/minimum principles distinct. Own SignedKernelShell.lean and matching return only. Run a pinned targeted build, a public type/axiom check, and record the result. Lead owns all shared imports, registers and blueprints.

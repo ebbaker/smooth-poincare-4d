@@ -1,0 +1,7 @@
+# The six signed complementary slots in compact-coordinate Lebesgue measure
+
+30 November 2026, for Edward B. Baker III with OpenAI assistance, base a3373c7d. Selected lead GPT-6.2 Astra/ultra and fixed E helper GPT-6.2 Sol/ultra. Serving settings unavailable. Own CompactHodgeSignedChartRows.lean and matching return. The lead owns CompactHodgeChartOrientation.lean, including compactHodgeJacobian_eq_abs_top and compactHodge_chart_sign.
+
+Prove pointwise for arbitrary F at x in C.chart.target, r_j := compactHodgeFlux g C wedge F x (proj (increasingPair j 0)) (proj (increasingPair j 1)). Given real ε, hsign : compactPoleJacobian g C x = ε * compactTopCoefficient C ν x, prove as a function of six slots
+r = ε • flatCoordinateStar (flatCoordinateFormEquiv ((F (C.chart.symm x)).compContinuousLinearMap (mfderiv 𝓘(ℝ,PoleModel) I C.chart.symm x))).
+Use now public wedge_times_signed_top, increasingPair, cartesianWedge_single, flatCartesianWedgeForm_coordinates. The derivative of the chart composed with the inverse derivative is id, from the smooth identity germ on target. Thus the elementary wedge test is pullback of flatCartesianWedgeForm by the forward derivative. Also prove compactHodgeFlux skew under swapping its two covectors for arbitrary field (by physicalPrincipalWedge_apply/alternating). Keep the actual original orientation. No smoothness of F. Send eventual API early. The lead assembles the resulting model form and closedness.

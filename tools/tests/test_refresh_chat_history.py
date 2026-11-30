@@ -692,6 +692,66 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(self.texts()[-1], 'Actual completed synthetic final.')
         self.assert_registry_integrity()
 
+    def test_async_final_phase_is_preserved_without_ending_the_turn(self):
+        update = 'Synthetic async text.\nIncludes Unicode Ω and trailing space. '
+        row = public_message('async-2', update, 10, phase='final_answer', turn='turn-2')
+        row['payload']['item']['delivery'] = 'async'
+        self.rows.extend([row, completed_turn('turn-2', 11)])
+        self.write_source()
+        before = self.data_pair()
+        with self.assertRaises(REFRESH.SourcePending):
+            self.refresh(after_turn='turn-2')
+        self.assertEqual(self.data_pair(), before)
+
+        self.refresh()
+        async_message = self.conversation()['mapping']['async-2']['message']
+        self.assertEqual(async_message['id'], 'async-2')
+        self.assertEqual(async_message['content']['parts'], [update])
+        self.assertEqual(async_message['metadata']['phase'], 'final_answer')
+        self.assertEqual(async_message['metadata']['delivery'], 'async')
+        self.assertEqual(async_message['metadata']['source_turn_id'], 'turn-2')
+        self.assertEqual(async_message['create_time'], row['payload']['started_at_ms'] / 1000)
+        self.assertEqual(async_message['update_time'], row['payload']['completed_at_ms'] / 1000)
+        self.assertIs(async_message['end_turn'], False)
+
+        final = public_message('final-2', 'Actually sent synthetic final reply.',
+                               12, phase='final_answer', turn='turn-2')
+        self.rows.extend([final, completed_turn('turn-2', 13)])
+        self.write_source()
+        self.refresh(after_turn='turn-2')
+        messages = self.conversation()['mapping']
+        self.assertEqual(messages['async-2']['message'], async_message)
+        self.assertIs(messages['final-2']['message']['end_turn'], True)
+        self.assertNotIn('delivery', messages['final-2']['message']['metadata'])
+        self.assert_registry_integrity()
+
+        del row['payload']['item']['delivery']
+        self.write_source()
+        before = self.data_pair()
+        with self.assertRaises(REFRESH.HistoryError) as raised:
+            self.refresh(after_turn='turn-2')
+        self.assertEqual(raised.exception.code, 'integrity_check_failed')
+        self.assertEqual(self.data_pair(), before)
+
+    def test_unknown_async_content_and_delivery_refuse_without_writing(self):
+        for updates in (
+            {'delivery': {'mode': 'async'}},
+            {'delivery': 'future'},
+            {'delivery': 'async', 'questions': [{'title': 'Visible question'}]},
+            {'delivery': 'async', 'content': [{'type': 'text', 'text': 'Text', 'annotation': {}}]},
+        ):
+            with self.subTest(updates=updates):
+                row = public_message('update-2', 'Synthetic async text.', 10, phase='final_answer')
+                row['payload']['item'].update(updates)
+                self.rows.append(row)
+                self.write_source()
+                before = self.data_pair()
+                with self.assertRaises(REFRESH.HistoryError) as raised:
+                    self.refresh()
+                self.assertEqual(raised.exception.code, 'unsupported_public_content')
+                self.assertEqual(self.data_pair(), before)
+                self.rows.pop()
+
     def test_deferred_cli_captures_only_after_final_source_is_completed(self):
         self.rows.append(source_row('event_msg', {'type':'task_started','thread_id':THREAD,'turn_id':'turn-2'}, 9))
         self.append(text='Synthetic deferred progress.',turn='turn-2')

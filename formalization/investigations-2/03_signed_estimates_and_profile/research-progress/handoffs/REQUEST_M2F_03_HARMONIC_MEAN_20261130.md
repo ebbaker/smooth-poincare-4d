@@ -1,0 +1,5 @@
+# Quartic kernel and harmonic mean on an actual chart ball
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Input a3373c7d and its pinned Lean 4.35.0-rc3, mathlib c55e6e78 and DifferentialGeometry 788efe97. Lead selection GPT-6.2 Astra/ultra, bounded helpers configured GPT-6.2 Sol/ultra. Actual serving settings unavailable.
+
+Derive the quartic kernel mean of a real harmonic scalar on an actual Euclidean four-ball of radius ℓ>0 with the existing normalization. Search both pins for scalar ball/sphere mean theorems. If multidimensional mean unavailable, derive via volume mean and positive layer cake of radial kernel, proving the weight and constant explicitly and recording exact geometric predecessor. Prioritize proving the volume mean from harmonicity via divergence theorem when feasible. Handle the cutoff edge and every radius involved. Own SignedKernelHarmonicMean.lean and matching return only. Run a pinned targeted build, a public type/axiom check, and record the result. Lead owns all shared imports, registers and blueprints.

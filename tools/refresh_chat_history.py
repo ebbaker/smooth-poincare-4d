@@ -333,6 +333,11 @@ def read_public_source(path, thread_id, title, recorder):
                         continue
                     if phase not in PUBLIC_PHASES:
                         raise HistoryError("An assistant message has an unknown public phase; refusing to export it", code="unsupported_source_format")
+                delivery = item.get("delivery")
+                if delivery is not None and (delivery != "async" or item["type"] != "AgentMessage"
+                        or item.get("phase") != "final_answer"
+                        or set(item) - {"type", "id", "phase", "content", "delivery"}):
+                    raise HistoryError("Unsupported public message delivery or structure", code="unsupported_public_content")
                 ident = item.get("id")
                 if not isinstance(ident, str) or not ident or ident == "root" or not isinstance(turn, str):
                     raise HistoryError("A public message lacks a valid message or turn id")
@@ -343,10 +348,14 @@ def read_public_source(path, thread_id, title, recorder):
                 for part in content:
                     if not isinstance(part, dict) or str(part.get("type", "")).lower() != "text" or not isinstance(part.get("text"), str):
                         raise HistoryError("Non-text public content requires an attachment-preserving exporter", code="unsupported_public_content")
+                    if delivery == "async" and set(part) - {"type", "text"}:
+                        raise HistoryError("Annotated asynchronous text requires a preserving exporter", code="unsupported_public_content")
                     parts.append({"type": "text", "text": part["text"]})
                 safe_item = {"type": item["type"], "id": ident, "content": parts}
                 if "phase" in item:
                     safe_item["phase"] = item["phase"]
+                if delivery is not None:
+                    safe_item["delivery"] = delivery
                 safe_payload = {"type": event, "thread_id": thread_id, "turn_id": turn, "item": safe_item}
                 for key in ("started_at_ms", "completed_at_ms"):
                     if key in payload:
@@ -371,7 +380,7 @@ def read_public_source(path, thread_id, title, recorder):
                     continue
                 seen[ident] = signature
                 safe_rows.append(safe_row)
-                if item["type"] == "AgentMessage" and item.get("phase") == "final_answer":
+                if item["type"] == "AgentMessage" and item.get("phase") == "final_answer" and delivery is None:
                     finals.add(turn)
     except FileNotFoundError as exc:
         raise SourcePending("The expected rollout disappeared before it could be read; waiting for its real source", code="source_unavailable", details={"source_selection": "resolved_rollout", "candidate_count": 0}) from exc
@@ -895,7 +904,7 @@ def diagnose_source(repo, thread_id, rollout=None, history_dir=None):
             "source_contract": {
                 "format": "Explicit JSONL override, otherwise the recorded history mode: canonical paginated SQLite when marked, exact-id JSONL discovery otherwise",
                 "public_text": "event_msg/item_completed UserMessage or AgentMessage with exact thread, turn and message IDs; text only; assistant commentary or final_answer",
-                "final_capture": "Real final_answer and task_complete for the exact requested turn",
+                "final_capture": "Real terminal final_answer and task_complete for the exact requested turn",
                 "validation": "Available is source discovery only; public prefix and capture integrity checks still apply. An unavailable marked-paginated source never falls back to a retained JSONL",
                 "unsupported_stores": "Remote-only histories and unverified schemas require a separately verified exporter; no metadata or public text is synthesized"}}
 

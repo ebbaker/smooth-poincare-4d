@@ -1,0 +1,380 @@
+import SmoothPoincare
+
+-- Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+-- Input a3373c7d. Selected lead GPT-6.2 Astra/ultra. Actual serving settings unavailable.
+-- Compiled public constants of the new and revised modules in this milestone.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.CompactHodgeAmplitudeCalculus
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.bound
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.bound
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.casesOn
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.casesOn
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.mk
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.mk
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.mul
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.mul
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.rec
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.rec
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.recOn
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.recOn
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.slice
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.slice
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.smoothAt
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.smoothAt
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.spatialDerivative
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.spatialDerivative
+#check @SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.support
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeAmplitudeOn.support
+
+-- SmoothPoincare.MasterTwo.CompactHodgeAnnularCutoffs
+#check @SmoothPoincare.MasterTwo.exists_markedAnnularEuclideanCutoffs
+#print axioms SmoothPoincare.MasterTwo.exists_markedAnnularEuclideanCutoffs
+
+-- SmoothPoincare.MasterTwo.CompactHodgeChartDescent
+#check @SmoothPoincare.MasterTwo.compactHodgeChartBall
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartBall
+#check @SmoothPoincare.MasterTwo.compactHodgeChartBall_center_mem
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartBall_center_mem
+#check @SmoothPoincare.MasterTwo.compactHodgeChartBall_exists_radius
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartBall_exists_radius
+#check @SmoothPoincare.MasterTwo.compactHodgeEuclideanForm
+#print axioms SmoothPoincare.MasterTwo.compactHodgeEuclideanForm
+#check @SmoothPoincare.MasterTwo.compactHodgeEuclideanForm.congr_simp
+#print axioms SmoothPoincare.MasterTwo.compactHodgeEuclideanForm.congr_simp
+#check @SmoothPoincare.MasterTwo.compactHodgeEuclideanForm_apply
+#print axioms SmoothPoincare.MasterTwo.compactHodgeEuclideanForm_apply
+#check @SmoothPoincare.MasterTwo.compactHodgeEuclideanForm_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.compactHodgeEuclideanForm_exteriorDerivative
+#check @SmoothPoincare.MasterTwo.compactHodgeHasLocalRepresentatives_of_normalCharts
+#print axioms SmoothPoincare.MasterTwo.compactHodgeHasLocalRepresentatives_of_normalCharts
+#check @SmoothPoincare.MasterTwo.compactHodgeLocalRepresentative_of_chart
+#print axioms SmoothPoincare.MasterTwo.compactHodgeLocalRepresentative_of_chart
+#check @tangentSpaceCast.eq_1
+#print axioms tangentSpaceCast.eq_1
+
+-- SmoothPoincare.MasterTwo.CompactHodgeChartGram
+#check @SmoothPoincare.MasterTwo.compactHodgeChartCometric
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartCometric
+#check @SmoothPoincare.MasterTwo.compactHodgeChartCometric.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartCometric.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeChartCovector
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartCovector
+#check @SmoothPoincare.MasterTwo.compactHodgeChartNegativeGram
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartNegativeGram
+#check @SmoothPoincare.MasterTwo.compactHodgeChartNegativeGram.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartNegativeGram.eq_1
+#check @SmoothPoincare.MasterTwo.contDiffAt_compactHodgeChartCometric
+#print axioms SmoothPoincare.MasterTwo.contDiffAt_compactHodgeChartCometric
+#check @SmoothPoincare.MasterTwo.contDiffAt_compactHodgeChartNegativeGram
+#print axioms SmoothPoincare.MasterTwo.contDiffAt_compactHodgeChartNegativeGram
+
+-- SmoothPoincare.MasterTwo.CompactHodgeChartOrientation
+#check @SmoothPoincare.MasterTwo.compactHodgeJacobian_contDiffAt
+#print axioms SmoothPoincare.MasterTwo.compactHodgeJacobian_contDiffAt
+#check @SmoothPoincare.MasterTwo.compactHodgeJacobian_eq_abs_top
+#print axioms SmoothPoincare.MasterTwo.compactHodgeJacobian_eq_abs_top
+#check @SmoothPoincare.MasterTwo.compactHodge_chart_sign
+#print axioms SmoothPoincare.MasterTwo.compactHodge_chart_sign
+
+-- SmoothPoincare.MasterTwo.CompactHodgeCoframe
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.compactHodge_coframe_formula
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.compactHodge_coframe_formula
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.compactHodge_directionNorm_pos
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.compactHodge_directionNorm_pos
+#check @SmoothPoincare.MasterTwo.compactHodge_chartCoframe
+#print axioms SmoothPoincare.MasterTwo.compactHodge_chartCoframe
+#check @SmoothPoincare.MasterTwo.compactHodge_chart_ae
+#print axioms SmoothPoincare.MasterTwo.compactHodge_chart_ae
+
+-- SmoothPoincare.MasterTwo.CompactHodgeDirectionCutoff
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_basis_bound
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_basis_bound
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_fderiv_bound
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_fderiv_bound
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_offSupport
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_offSupport
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_smooth
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude_smooth
+
+-- SmoothPoincare.MasterTwo.CompactHodgeFieldFromRows
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeField_eq_rows
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeField_eq_rows
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.compactHodge_negativeBasis
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.compactHodge_negativeBasis
+#check @SmoothPoincare.MasterTwo.compactHodgeChartCovector.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartCovector.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeChartFieldFromRows
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartFieldFromRows
+#check @SmoothPoincare.MasterTwo.compactHodgeChartFieldFromRows_eq
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartFieldFromRows_eq
+#check @SmoothPoincare.MasterTwo.compactHodgeChartNegativeSection
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartNegativeSection
+#check @SmoothPoincare.MasterTwo.compactHodgeChartNegativeSection.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartNegativeSection.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeChartNegativeSection_basis
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartNegativeSection_basis
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux.eq_1
+#check @SmoothPoincare.MasterTwo.exists_smooth_compactHodgeChartNegativeSections
+#print axioms SmoothPoincare.MasterTwo.exists_smooth_compactHodgeChartNegativeSections
+
+-- SmoothPoincare.MasterTwo.CompactHodgeFourierEntry
+#check @SmoothPoincare.MasterTwo.compactHodgeFourierEntry_estimate
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFourierEntry_estimate
+#check @SmoothPoincare.MasterTwo.compactHodgeFourierEntry_memSobolev
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFourierEntry_memSobolev
+#check @SmoothPoincare.MasterTwo.compactHodgeFourierEntry_onBall
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFourierEntry_onBall
+#check @SmoothPoincare.MasterTwo.compactHodge_memSobolev_of_fourierEnergy
+#print axioms SmoothPoincare.MasterTwo.compactHodge_memSobolev_of_fourierEnergy
+
+-- SmoothPoincare.MasterTwo.CompactHodgeFourierRepresentative
+#check @SmoothPoincare.MasterTwo.compactHodge_fourierInv_eq_ae_of_integrable
+#print axioms SmoothPoincare.MasterTwo.compactHodge_fourierInv_eq_ae_of_integrable
+#check @SmoothPoincare.MasterTwo.compactHodge_fourier_one_add_norm_moment
+#print axioms SmoothPoincare.MasterTwo.compactHodge_fourier_one_add_norm_moment
+#check @SmoothPoincare.MasterTwo.compactHodge_fourier_polynomial_moment
+#print axioms SmoothPoincare.MasterTwo.compactHodge_fourier_polynomial_moment
+#check @SmoothPoincare.MasterTwo.compactHodge_memSobolev_of_rapid_fourier
+#print axioms SmoothPoincare.MasterTwo.compactHodge_memSobolev_of_rapid_fourier
+#check @SmoothPoincare.MasterTwo.compactHodge_smooth_fourier_representative
+#print axioms SmoothPoincare.MasterTwo.compactHodge_smooth_fourier_representative
+
+-- SmoothPoincare.MasterTwo.CompactHodgeFrequencyGain
+#check @SmoothPoincare.MasterTwo.compactHodge_frequencyGain
+#print axioms SmoothPoincare.MasterTwo.compactHodge_frequencyGain
+
+-- SmoothPoincare.MasterTwo.CompactHodgeFrequencyRecurrence
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.fourierRecurrence
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.fourierRecurrence
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionDensity.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionDensity.eq_1
+
+-- SmoothPoincare.MasterTwo.CompactHodgeInteriorGain
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionAmplitude.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionDensity.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionDensity.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodge_nested_interior_gain
+#print axioms SmoothPoincare.MasterTwo.compactHodge_nested_interior_gain
+
+-- SmoothPoincare.MasterTwo.CompactHodgeLocalizedFlux
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.integrableOn_mul_flux_fderiv
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.integrableOn_mul_flux_fderiv
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.localizedFlux
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.localizedFlux
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.localizedFlux
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.localizedFlux
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux_localized_eq_and_error_zero_on_ball
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux_localized_eq_and_error_zero_on_ball
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux_smul_left
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux_smul_left
+
+-- SmoothPoincare.MasterTwo.CompactHodgeNegativeMultiplier
+#check @SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplier
+#print axioms SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplier
+#check @SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplierConstant
+#print axioms SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplierConstant
+#check @SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplierConstant.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplierConstant.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplierConstant_dilate
+#print axioms SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplierConstant_dilate
+#check @SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplier_memSobolev
+#print axioms SmoothPoincare.MasterTwo.compactHodgeNegativeMultiplier_memSobolev
+
+-- SmoothPoincare.MasterTwo.CompactHodgeNestedEstimate
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.cutoffFlux_mass_le
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.cutoffFlux_mass_le
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.directionDensity_integrable
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.directionDensity_integrable
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.nested_orderGain
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.nested_orderGain
+#check @SmoothPoincare.MasterTwo.compactHodge_fourier_sum_ae
+#print axioms SmoothPoincare.MasterTwo.compactHodge_fourier_sum_ae
+
+-- SmoothPoincare.MasterTwo.CompactHodgeOscillatory
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.fourierDirection
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.fourierDirection
+#check @SmoothPoincare.MasterTwo.compactHodgeDirectionDensity
+#print axioms SmoothPoincare.MasterTwo.compactHodgeDirectionDensity
+
+-- SmoothPoincare.MasterTwo.CompactHodgePhysicalAmplitude
+#check @SmoothPoincare.MasterTwo.compactHodgeChartCovector.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeChartCovector.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude
+#print axioms SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude
+#check @SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude_contDiffAt
+#print axioms SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude_contDiffAt
+#check @SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude_flux
+#print axioms SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude_flux
+#check @SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude.eq_1
+
+-- SmoothPoincare.MasterTwo.CompactHodgeRapidDecay
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.amplitude_frequency_bounds
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.amplitude_frequency_bounds
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.rapid_wedgeRow
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.rapid_wedgeRow
+#check @SmoothPoincare.MasterTwo.compactHodgeWedgeRow
+#print axioms SmoothPoincare.MasterTwo.compactHodgeWedgeRow
+
+-- SmoothPoincare.MasterTwo.CompactHodgeRegularity
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.chart_representative
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.chart_representative
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.closed_representative
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.closed_representative
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_annular_and_global_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_annular_and_global_inputs
+
+-- SmoothPoincare.MasterTwo.CompactHodgeRowInverse
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeFlux_matrixReconstruct
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeFlux_matrixReconstruct
+#check @SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeFlux_reconstruct
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeFlux_reconstruct
+#check @SmoothPoincare.MasterTwo.compactHodgeRowCoefficient
+#print axioms SmoothPoincare.MasterTwo.compactHodgeRowCoefficient
+
+-- SmoothPoincare.MasterTwo.CompactHodgeSignedChartRows
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux_swap
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux_swap
+#check @SmoothPoincare.MasterTwo.compactHodgeSignedChartRows
+#print axioms SmoothPoincare.MasterTwo.compactHodgeSignedChartRows
+
+-- SmoothPoincare.MasterTwo.CompactHodgeSmoothDivergence
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.smooth_column_divergence
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.smooth_column_divergence
+#check @SmoothPoincare.MasterTwo.compactHodgeComplementaryForm
+#print axioms SmoothPoincare.MasterTwo.compactHodgeComplementaryForm
+#check @SmoothPoincare.MasterTwo.compactHodgeComplementaryForm_contDiff
+#print axioms SmoothPoincare.MasterTwo.compactHodgeComplementaryForm_contDiff
+#check @SmoothPoincare.MasterTwo.compactHodgeComplementaryForm_extDeriv_eq_zero
+#print axioms SmoothPoincare.MasterTwo.compactHodgeComplementaryForm_extDeriv_eq_zero
+#check @SmoothPoincare.MasterTwo.compactHodge_extDeriv_eq_zero_of_complementary
+#print axioms SmoothPoincare.MasterTwo.compactHodge_extDeriv_eq_zero_of_complementary
+
+-- SmoothPoincare.MasterTwo.CompactHodgeSmoothRows
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.smooth_rows_on_ball
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.smooth_rows_on_ball
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.smooth_wedgeRow
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.smooth_wedgeRow
+#check @SmoothPoincare.MasterTwo.compactHodgeWedgeRow.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeWedgeRow.eq_1
+
+-- SmoothPoincare.MasterTwo.CompactHodgeSymbolAmplitude
+#check @SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude
+#print axioms SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude
+#check @SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude_contDiffAt
+#print axioms SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude_contDiffAt
+#check @SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude_cutoff
+#print axioms SmoothPoincare.MasterTwo.compactHodgeSymbolAmplitude_cutoff
+
+-- SmoothPoincare.MasterTwo.CompactHodgeTemperedFlux
+#check @SmoothPoincare.MasterTwo.CompactHodgeChartTests.temperedFlux
+#print axioms SmoothPoincare.MasterTwo.CompactHodgeChartTests.temperedFlux
+#check @SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.temperedFlux
+#print axioms SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.temperedFlux
+#check @SmoothPoincare.MasterTwo.compactHodgeCutoffFlux
+#print axioms SmoothPoincare.MasterTwo.compactHodgeCutoffFlux
+#check @SmoothPoincare.MasterTwo.compactHodgeCutoffFlux.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeCutoffFlux.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeFlux_sum_columns
+#print axioms SmoothPoincare.MasterTwo.compactHodgeFlux_sum_columns
+#check @SmoothPoincare.MasterTwo.compactHodgeLocalizedColumn
+#print axioms SmoothPoincare.MasterTwo.compactHodgeLocalizedColumn
+#check @SmoothPoincare.MasterTwo.compactHodgeLocalizedColumn.eq_1
+#print axioms SmoothPoincare.MasterTwo.compactHodgeLocalizedColumn.eq_1
+#check @SmoothPoincare.MasterTwo.compactHodgeTemperedFlux_eq_and_zero_on_ball
+#print axioms SmoothPoincare.MasterTwo.compactHodgeTemperedFlux_eq_and_zero_on_ball
+
+-- SmoothPoincare.MasterTwo.SignedHarmonicBoundary
+#check @SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier
+#print axioms SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_signed_closure_projection_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_signed_closure_projection_lowerBound
+
+-- SmoothPoincare.MasterTwo.SignedKernelHarmonicMean
+#check @SmoothPoincare.MasterTwo.harmonicBall_volume_mean
+#print axioms SmoothPoincare.MasterTwo.harmonicBall_volume_mean
+#check @SmoothPoincare.MasterTwo.quarticBallKernel.eq_1
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel.eq_1
+#check @SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight
+#check @SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight.eq_1
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight.eq_1
+#check @SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight_nonneg
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight_nonneg
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_eq_integral_layers
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_eq_integral_layers
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_volume_mean
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_volume_mean
+
+-- SmoothPoincare.MasterTwo.SignedKernelShell
+#check @SmoothPoincare.MasterTwo.quarticBallKernelShellMoment
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelShellMoment
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_integral_eq_shell
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_integral_eq_shell
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_shell_mass
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_shell_mass
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_signed_boundary_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_signed_boundary_lowerBound
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_signed_boundary_projection_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_signed_boundary_projection_lowerBound
+#check @SmoothPoincare.MasterTwo.signedShell_conformalEnergy
+#print axioms SmoothPoincare.MasterTwo.signedShell_conformalEnergy
+
+-- SmoothPoincare.MasterTwo.WeightedNegativeFrameGram
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_atInfinity_invertedProjection_eq_cartesian
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_atInfinity_invertedProjection_eq_cartesian
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_invertedFormMetric_eq_minors
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_invertedFormMetric_eq_minors
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_invertedProjection_eq_cartesian
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_invertedProjection_eq_cartesian
+#check @SmoothPoincare.MasterTwo.SmoothPoleChart.eventually_compactTopCoefficient_pos_of_normal_germ
+#print axioms SmoothPoincare.MasterTwo.SmoothPoleChart.eventually_compactTopCoefficient_pos_of_normal_germ
+#check @SmoothPoincare.MasterTwo.cartesianTopBasis.eq_1
+#print axioms SmoothPoincare.MasterTwo.cartesianTopBasis.eq_1
+#check @SmoothPoincare.MasterTwo.cartesianWedge_single
+#print axioms SmoothPoincare.MasterTwo.cartesianWedge_single
+#check @SmoothPoincare.MasterTwo.compactTopCoefficient
+#print axioms SmoothPoincare.MasterTwo.compactTopCoefficient
+#check @SmoothPoincare.MasterTwo.compactTopCoefficient_contDiffAt
+#print axioms SmoothPoincare.MasterTwo.compactTopCoefficient_contDiffAt
+#check @SmoothPoincare.MasterTwo.flatCartesianWedgeForm
+#print axioms SmoothPoincare.MasterTwo.flatCartesianWedgeForm
+#check @SmoothPoincare.MasterTwo.flatCartesianWedgeForm.eq_1
+#print axioms SmoothPoincare.MasterTwo.flatCartesianWedgeForm.eq_1
+#check @SmoothPoincare.MasterTwo.flatCartesianWedgeForm_coordinates
+#print axioms SmoothPoincare.MasterTwo.flatCartesianWedgeForm_coordinates
+#check @SmoothPoincare.MasterTwo.formMetric_cartesian_minors
+#print axioms SmoothPoincare.MasterTwo.formMetric_cartesian_minors
+#check @SmoothPoincare.MasterTwo.formWedge_cartesian_of_neg
+#print axioms SmoothPoincare.MasterTwo.formWedge_cartesian_of_neg
+#check @SmoothPoincare.MasterTwo.increasingPair
+#print axioms SmoothPoincare.MasterTwo.increasingPair
+#check @SmoothPoincare.MasterTwo.increasingPair.eq_1
+#print axioms SmoothPoincare.MasterTwo.increasingPair.eq_1
+#check @SmoothPoincare.MasterTwo.negativeProjection_cartesian_of_neg
+#print axioms SmoothPoincare.MasterTwo.negativeProjection_cartesian_of_neg
+#check @SmoothPoincare.MasterTwo.volume_cartesian_top_of_neg
+#print axioms SmoothPoincare.MasterTwo.volume_cartesian_top_of_neg
+#check @SmoothPoincare.MasterTwo.volume_cartesian_top_sq
+#print axioms SmoothPoincare.MasterTwo.volume_cartesian_top_sq
+#check @SmoothPoincare.MasterTwo.wedge_times_signed_top
+#print axioms SmoothPoincare.MasterTwo.wedge_times_signed_top
+#check @SmoothPoincare.MasterTwo.weightedCartesianTangentBasis
+#print axioms SmoothPoincare.MasterTwo.weightedCartesianTangentBasis

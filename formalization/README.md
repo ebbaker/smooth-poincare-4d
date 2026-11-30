@@ -1,6 +1,6 @@
 # Lean formalization
 
-The [compact flux and enclosing-frontier continuation](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) gives the remaining compact Hodge estimate, all six master-2 routes and the first master’s three E54 suppliers.
+The [current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md) covers regularity of the original compact negative field, the marked harmonic shell estimate, all six master-2 owners and the three E54 suppliers.
 
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth

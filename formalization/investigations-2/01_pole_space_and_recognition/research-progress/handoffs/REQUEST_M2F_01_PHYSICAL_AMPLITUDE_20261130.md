@@ -1,0 +1,5 @@
+# Physical amplitude application in the original compact chart
+
+30 November 2026, for Edward B. Baker III with OpenAI assistance. Input a3373c7d and current checked physical Gram and row inverse. Selected Astra/ultra lead; bounded E helper GPT-6.2 Sol/ultra requested, actual serving settings unavailable. Own only CompactHodgePhysicalAmplitude.lean and matching return.
+
+Define the physical amplitude for target coordinate wedge i,j using the cometric G and negative Gram N in CompactHodgeChartGram, and compactHodgeSymbolAmplitude G N m (x,θ). Prove its joint smoothness for x in the ball and unit θ using the Gram smoothness, positive Rayleigh denominator and invertible cotangent Gram. Prove the pointwise identity for the original Jacobian-weighted wedge flux on the chart with F(C.chart.symm x) in the actual negative fibre: target row equals the sum of these physical amplitudes times the original flux with direction innerSL ℝ θ and coordinate covector m. Use CompactHodgeCoframe (lead owns), its coframe basis and coframe formula. Test unit directions and chart domain. No constant-coefficient replacement, no regularity of F. Send exact signatures early.

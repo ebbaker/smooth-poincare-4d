@@ -1391,6 +1391,52 @@ derivative. The order-two Bessel operator on $u$ is
 $u-(2\pi)^{-2}\Delta u$ in the pinned Fourier convention.
 \end{proof}
 
+\begin{lemma}[Nested negative-order estimate in the physical chart]\label{m2:pole-nested-gain}
+\uses{m2:pole-compact-flux,m2:pole-compact-fourier}
+\lean{SmoothPoincare.MasterTwo.CompactHodgeChartTests.fourierDirection,SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeFlux_matrixReconstruct,SmoothPoincare.MasterTwo.compactHodgePhysicalAmplitude_flux,SmoothPoincare.MasterTwo.compactHodge_nested_interior_gain}
+\leanok
+Let $K_{ij}$ be the signed coordinate wedge flux of the original compact
+negative field, including its metric volume density. Choose smooth cutoffs
+$\chi,\chi_1$ in the chart ball, with $\chi_1=1$ on the support of $\chi$.
+Write $u=\chi K_{ij}$ and $M_1=\sum_{mn}\|\chi_1 K_{mn}\|_1$.
+There is $D\ge0$ independent of the field such that $u\in H^{-2}$ and
+\[
+ \int (1+|v|^2)^{-2}|\widehat u(v)|^2\,dv
+ \le \big(\|u\|_1^2+(D M_1/(2\pi))^2\big)
+       \int (1+|v|^2)^{-3}\,dv .
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+At a unit direction $\theta$ invert the physical symbol on tests using the
+inverse cometric Gram matrix and the normalized negative wedges. The
+resulting amplitudes vary smoothly with position and direction. Their
+cutoff derivatives are uniformly bounded on the compact support times the
+unit sphere. Testing with a plane wave gives $2\pi i$ times the directional
+flux transform equal to the transform of the differentiated amplitude flux.
+Use the outer cutoff to bound the latter and the inner mass at low frequency.
+\end{proof}
+
+\begin{lemma}[Smooth representatives of the compact measured rows]\label{m2:pole-smooth-rows}
+\uses{m2:pole-nested-gain}
+\lean{SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.fourierRecurrence,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.rapid_wedgeRow,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.smooth_wedgeRow,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.smooth_rows_on_ball}
+\leanok
+Every smooth localization of a coordinate wedge row belongs to $H^s$ for
+every real $s$. On each smaller open ball all sixteen rows have smooth real
+representatives agreeing simultaneously almost everywhere with the measured
+rows of the same field. These representatives are defined through the pole.
+\end{lemma}
+\begin{proof}
+\leanok
+After one oscillatory test each new amplitude is a spatial derivative of
+the previous amplitude times a physical inverse coefficient, at the same
+fixed direction. It has the same support bound and joint regularity there.
+Induction gives arbitrary power decay of the Fourier transform. Its inverse
+has integrable moments of every order. Fourier inversion against compact
+smooth tests identifies that smooth function with the original row almost
+everywhere. Choose a single bump equal to one on the smaller ball.
+\end{proof}
+
 \begin{lemma}[Same-field gluing for compact Hodge germs]\label{m2:pole-compact-germs}
 \uses{m2:pole-compact-hodge-tests}
 \lean{SmoothPoincare.MasterTwo.compactHodgeLocalRepresentative_iff_subtype,SmoothPoincare.MasterTwo.compactHodge_globalRepresentative_unique,SmoothPoincare.MasterTwo.compactHodge_hasLocalRepresentatives_iff_exists_global}
@@ -1406,17 +1452,25 @@ sets identify smooth representatives pointwise on overlaps. Glue the forms
 there and use a finite cover for the global almost-everywhere equality.
 \end{proof}
 
-\begin{lemma}[Interior regularity on a compact chart]\label{m2:pole-compact-regularity}
-\uses{m2:pole-compact-flux,m2:pole-compact-fourier,m2:pole-compact-germs}
-On a closed oriented Riemannian four-manifold a compact integrable weak
-negative two-form satisfying the two Hodge tests has a smooth closed
-representative for the specified metric volume.
+\begin{lemma}[Compact Hodge regularity through the pole]\label{m2:pole-compact-regularity}
+\uses{m2:pole-smooth-rows,m2:pole-compact-germs}
+\lean{SmoothPoincare.MasterTwo.compactHodgeSignedChartRows,SmoothPoincare.MasterTwo.compactHodgeComplementaryForm_extDeriv_eq_zero,SmoothPoincare.MasterTwo.compactHodgeLocalRepresentative_of_chart,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.chart_representative,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.closed_representative}
+\leanok
+On a closed oriented smooth Riemannian four-manifold with the specified Hodge data,
+an integrable weak negative two-form has a global smooth closed representative
+equal to it almost everywhere in its original metric volume. The representative
+is negative at every point, including the marked pole.
 \end{lemma}
 \begin{proof}
-The full complexified de Rham operator is elliptic and its distributional
-right-hand side is zero. Vector-bundle elliptic regularity applies across the
-chart center. For a constructive proof, a localized variable-coefficient gain
-at negative Sobolev orders is needed before using positive-order estimates.
+\leanok
+In the chart the Riemannian Jacobian is the absolute value of the signed top
+coefficient. Its sign is constant on a smaller ball. The six increasing flux
+rows give the signed complementary coordinates of the pulled-back field.
+The four weak column divergences vanish classically for their smooth
+representatives. In ordered triples these equations give zero exterior
+derivative. Apply the chart sign and the complementary operator again to
+recover the original field almost everywhere. Descend on the actual open
+chart ball and glue the closed representatives in the original volume.
 \end{proof}
 
 \begin{lemma}[Conditional inverse from chart and compact inputs]
@@ -1438,9 +1492,29 @@ and negative field vanish by their respective tests. Apply the checked
 null-distribution inverse to these two midpoint vanishings.
 \end{proof}
 
+\begin{lemma}[Marked inverse after compact regularity]\label{m2:pole-annular-inverse}
+\uses{m2:pole-interior-inverse,m2:pole-compact-regularity}
+\lean{SmoothPoincare.MasterTwo.exists_markedAnnularEuclideanCutoffs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_annular_and_global_inputs}
+\leanok
+On the supplied marked end with the stated positive orthonormal normal germ,
+assume the fixed annular estimates, the two smooth de Rham vanishings, the
+Fredholm implication at the given weight and the two null-space inclusions
+along the closed weight segment. For $-3<\delta<0$ the bounded inverse on the
+original real physical completions follows. The three smooth cutoffs required
+by the annular estimates exist on the fixed Euclidean shell.
+\end{lemma}
+\begin{proof}
+\leanok
+At each center choose the smooth closed representative of the original
+compact weak negative field on the normal chart. Supply these germs to the
+conditional inverse, keeping the original metric, measure and marked end.
+Choose successively smaller smooth compact cutoffs whose plateaux contain
+the next support, ending with a plateau on the closed inner annulus.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-interior-inverse,m2:pole-compact-regularity}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-annular-inverse}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -1456,8 +1530,8 @@ upgrades the weak primal value and the adjoint scalar. Primal Stokes
 gives a closed one-form. Supply its punctured primitive and the annular
 control for a common end limit, then apply harmonic uniqueness.
 The scalar energy argument leaves a negative two-form whose weak wedge
-equation extends across the compact pole. Supply compact elliptic
-regularity and an exact primitive from $H^2(M;\mathbb R)=0$. The
+equation extends across the compact pole. Apply the proved compact
+regularity and supply an exact primitive from $H^2(M;\mathbb R)=0$. The
 global weak test with that primitive gives zero signed energy.
 The resulting midpoint vanishings enter the conditional inverse above.
 \end{proof}

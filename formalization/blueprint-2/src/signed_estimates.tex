@@ -84,8 +84,34 @@ the unit time interval, and integrate in space. Translation invariance
 and the unit-direction moment give the stated constant, also at $x=y$.
 \end{proof}
 
+\begin{lemma}[Harmonic quartic mean and signed shell propagation]\label{m2:est-harmonic-shell}
+\uses{m2:est-kernel,m2:est-kernel-translation}
+\lean{SmoothPoincare.MasterTwo.harmonicBall_volume_mean,SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean,SmoothPoincare.MasterTwo.signedShell_conformalEnergy,SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier,SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound}
+\leanok
+A harmonic scalar continuous on a closed Euclidean four-ball equals
+its quartic kernel average at the center. On a bounded open chart domain
+suppose the same fixed unit projection of the same field is harmonic on
+a region containing the closure and all closed frontier-centered test balls.
+Supply the conformal volume and two-form squared norm identities on a
+single shell covering every open test ball. The minimum trial moment over a
+finite $\eta$-net of the complete frontier gives a lower bound throughout
+the closure after subtracting $\sqrt{24/5}\,E/(\pi\ell^2)$ and
+$\eta\sqrt{96/5}\,H/(\pi\ell^3)$, where $E$ bounds the global physical
+residual and $H$ bounds the physical shell trial norm.
+\end{lemma}
+\begin{proof}
+\leanok
+Integration by parts proves the four-dimensional volume mean on strict
+subballs. Integration of these means gives the quartic average. On the
+measured shell the volume and squared-length factors cancel. Apply
+Cauchy--Schwarz and the kernel translation bound at a nearest net point.
+The volume mean makes the set of interior minimizers open if the minimum
+lies below the frontier bound. Compactness and the connectedness of
+Euclidean space exclude such a minimum.
+\end{proof}
+
 \begin{proposition}[Signed lower bound from a boundary net]\label{m2:est-signed}
-\uses{m2:est-error,m2:est-kernel,m2:est-kernel-translation}
+\uses{m2:est-error,m2:est-harmonic-shell}
 Retain the residual data and the same $u$. Let $\overline\Omega$ be a
 compact domain in an oriented conformally Euclidean chart of $X$. Every
 Euclidean ball of radius $\ell>0$ centered on its boundary lies in a shell

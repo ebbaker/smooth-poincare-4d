@@ -114,6 +114,9 @@ that exact turn, refreshes the same archive, then exits. It does not schedule
 future research. Its launch is not proof of capture: inspect its result or
 refresh the archive next turn. Report timeout or source failure honestly.
 
+A text-only update with native phase `final_answer` and delivery `async`
+retains both fields and has `end_turn: false`.
+
 No active hook is installed by this scaffold. A locally supported, trusted
 completion hook can call the tool's `--hook` mode, but activation must be
 verified through an observed actual capture. Keep existing notification

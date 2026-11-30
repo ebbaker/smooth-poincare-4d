@@ -203,6 +203,41 @@ class PaginatedSourceTests(unittest.TestCase):
             self.source()
         self.assertEqual(raised.exception.code, "unsupported_public_content")
 
+    def test_async_text_preserves_native_fields_and_requires_a_terminal_final_reference(self):
+        update = "Synthetic async update.\nActual second line."
+        self.add_item("async-1", "agentMessage", 4, text=update, phase="final_answer")
+        self.change_json("async-1", delivery="async")
+        rows, _ = self.source()
+        event = next(r for r in rows if r.get("payload", {}).get("item", {}).get("id") == "async-1")
+        self.assertEqual(event["payload"], {
+            "type": "item_completed", "thread_id": THREAD, "turn_id": "turn-1",
+            "started_at_ms": (EPOCH + 4) * 1000, "completed_at_ms": (EPOCH + 4) * 1000 + 100,
+            "item": {"type": "AgentMessage", "id": "async-1", "phase": "final_answer",
+                     "delivery": "async", "content": [{"type": "text", "text": update}]},
+        })
+        self.assertEqual([r["payload"]["turn_id"] for r in rows
+                          if r.get("payload", {}).get("type") == "task_complete"], ["turn-1"])
+        self.change_turn(final_agent_item_id="async-1")
+        with self.assertRaises(ADAPTER.SourceUnavailable) as raised:
+            self.source()
+        self.assertEqual(raised.exception.code, "source_pending")
+
+    def test_delivery_and_async_structures_outside_the_observed_form_fail(self):
+        for updates in (
+            {"delivery": {"mode": "async"}},
+            {"delivery": "future"},
+            {"delivery": "async", "phase": "commentary"},
+            {"delivery": "async", "questions": [{"title": "Question", "options": None}]},
+            {"delivery": "async", "memoryCitation": {}},
+            {"delivery": "async", "futurePublicField": None},
+        ):
+            with self.subTest(updates=updates):
+                data = {"phase": "final_answer", "questions": None, "memoryCitation": None, **updates}
+                self.change_json("answer-1", **data)
+                with self.assertRaises(ADAPTER.SourceError) as raised:
+                    self.source()
+                self.assertEqual(raised.exception.code, "unsupported_public_content")
+
     def test_observed_null_moderation_preserves_exact_public_rows(self):
         before, metadata_before = self.source()
         for ident in ("progress-1", "answer-1"):

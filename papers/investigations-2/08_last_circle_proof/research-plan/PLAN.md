@@ -96,3 +96,7 @@ B40 settles the action budget in the certified strips and exhibits both positive
 ## B41 return and B42 · 30 November
 
 Both measured rectangles have positive signed area budgets for a negative first-period closure under steep profiles. The localized winding corrections leave at least \(2(n+1)\) negative orbits on the same marked ball while making both selected actions positive. The remaining full-width question is whether the reachable height-closing arcs, taken together, force a single total height integral beyond its permitted range if it avoids every negative-action lift. The original disk and two control insides retain their separate tests. [B41 register](../research-progress/REGISTER.md#b41--steep-profiles-on-the-two-physical-return-charts-30-november) · [B42 handoff](../continuation-notes/STEEP_CLOSURE_20261130.md)
+
+## B42 return and B43 · 30 November
+
+The retained radius-\(R\) resonance precludes a positive least mean on every graph confined to the late radius-\(L\) annulus. The local shared-height test remains available for a marked input with measured clearance. B43 tests a support that actually reaches the surviving \(R\) orbit as well as the \(L\) charts, with material transport through both gaps and the original disk and cap marks. [B42 register](../research-progress/REGISTER.md#b42--full-width-on-the-two-guarded-bands-30-november) · [Continuation](../continuation-notes/FULL_COLLAR_20261130.md)

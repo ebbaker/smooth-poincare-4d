@@ -1,0 +1,19 @@
+# M2F-01 · Descent of a closed Cartesian representative
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Frozen E request at `a3373c7d`. Checked working copy based on `4fd38228698d5beaa1d67c225c7b0f66b9c8e012`. Lead selection GPT-6.2 Astra/ultra, bounded helper configuration GPT-6.2 Sol/ultra. Actual serving settings unavailable. [Request](REQUEST_M2F_01_CHART_DESCENT_20261130.md) · [Lean module](../../../../SmoothPoincare/MasterTwo/CompactHodgeChartDescent.lean)
+
+## Checked descent
+
+In the Euclidean `PoleModel`, `compactHodgeEuclideanForm` packages a globally smooth alternating coefficient function as a differential form of the same degree. Its value is the original coefficient and `compactHodgeEuclideanForm_exteriorDerivative` identifies its manifold exterior derivative with the Cartesian `extDeriv`. Both use the identity trivialization of the alternating cotangent bundle in the Euclidean chart.
+
+`compactHodgeLocalRepresentative_of_chart` uses one centered chart \(C\) with \(\overline B_R\) contained in its target. Given a globally smooth alternating two-form coefficient \(b\) that is closed on \(B_R\), assume that \(b\) agrees a.e. in Lebesgue measure on \(B_R\) with the pullback of the original field \(F\) by \(C^{-1}\). Then there is a closed differential form on the open submanifold \(U=C^{-1}(B_R)\) that agrees a.e. with \(F\) for the original Riemannian volume restricted to \(U\). There is no measurability premise on \(F\).
+
+Construct the form by pulling the packaged Euclidean form back by a smooth continuation of \(C\) restricted to \(U\). The continuation and its derivative agree with \(C\) on that set. Naturality of the exterior derivative gives closedness, and differentiation of \(C^{-1}\circ C=\mathrm{id}\) on the chart source cancels the tangent maps in the coefficient identity. The forward chart sends the restricted original volume to the measured ball volume by `compactPoleBallVolume_map` and the inverse chart identity. Absolute continuity with respect to the restricted Euclidean volume transports the a.e. hypothesis. [Physical measure identity](../../../../SmoothPoincare/MasterTwo/WeightedCompactWedgeTransfer.lean) · [Local physical gluing](../../../../SmoothPoincare/MasterTwo/CompactHodgeGerms.lean)
+
+`compactHodgeChartBall_exists_radius` gives a positive radius in every centered chart, and `compactHodgeChartBall_center_mem` places the original center in the open submanifold for every positive allowed radius. `compactHodgeHasLocalRepresentatives_of_normalCharts` composes the descent at all centers with the actual `framedNormalPoleChart` using the model identity frame. It takes the coordinate representatives as inputs, including the representative at the marked point. [Normal chart](../../../../SmoothPoincare/MasterTwo/PositiveNormalPoleChart.lean)
+
+## Replay
+
+From `formalization/`, `lake build +SmoothPoincare.MasterTwo.CompactHodgeChartDescent` passed with 9,558 jobs on Lean `4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. Direct imports are `CompactHodgeGerms`, `WeightedCompactWedgeTransfer`, and `PositiveNormalPoleChart`. [Pins](../../../../lake-manifest.json)
+
+A separate `lake env lean` import checked the public types and `#print axioms` for `compactHodgeEuclideanForm`, `compactHodgeEuclideanForm_apply`, `compactHodgeEuclideanForm_exteriorDerivative`, `compactHodgeChartBall`, `compactHodgeLocalRepresentative_of_chart`, `compactHodgeChartBall_exists_radius`, `compactHodgeChartBall_center_mem`, and `compactHodgeHasLocalRepresentatives_of_normalCharts`. Every axiom check reported `propext`, `Classical.choice`, and `Quot.sound`. The same import specialized descent to the zero coefficient and field on the identity Euclidean chart with any supplied smooth metric.

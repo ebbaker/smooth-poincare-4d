@@ -214,13 +214,19 @@ def _public_item(item, item_type):
         if moderation is not None and not _unmodified_moderation_display(moderation):
             raise SourceError("Structured assistant content requires a preserving exporter",
                               code="unsupported_public_content")
-        # Structured citations/delivery/questions need an explicit preserving
-        # exporter; silently dropping them could omit visible public material.
-        if any(item.get(key) is not None for key in ("memoryCitation", "delivery", "questions")):
+        # The installed v2 protocol defines "async" as a delivery value.
+        # Preserve the observed text-only final_answer form and reject other
+        # delivery or structured content until it has a preserving exporter.
+        delivery = item.get("delivery")
+        if ((delivery is not None and (delivery != "async" or phase != "final_answer"))
+                or any(item.get(key) is not None for key in ("memoryCitation", "questions"))):
             raise SourceError("Structured assistant content requires a preserving exporter",
                               code="unsupported_public_content")
-        return {"type": "AgentMessage", "id": item["id"], "phase": phase,
+        safe = {"type": "AgentMessage", "id": item["id"], "phase": phase,
                 "content": [{"type": "text", "text": item["text"]}]}
+        if delivery is not None:
+            safe["delivery"] = delivery
+        return safe
     if set(item) - {"type", "id", "clientId", "content"}:
         raise SourceError("Unsupported user public structure", code="unsupported_public_content")
     if item.get("clientId") is not None and not isinstance(item["clientId"], str):
@@ -348,7 +354,8 @@ def _load(state, history, thread_id):
                               code="source_identity_mismatch")
         if turn["status"] == "completed":
             if (ident in pending_turns or turn["completed_at"] is None or final not in public
-                    or public[final][0] != ident or public[final][1].get("phase") != "final_answer"):
+                    or public[final][0] != ident or public[final][1].get("phase") != "final_answer"
+                    or public[final][1].get("delivery") == "async"):
                 raise SourceUnavailable("A completed turn lacks its actual completed public final",
                                         code="source_pending")
             if first is not None and first not in public:

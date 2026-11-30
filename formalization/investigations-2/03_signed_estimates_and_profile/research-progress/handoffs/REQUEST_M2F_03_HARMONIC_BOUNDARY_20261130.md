@@ -1,0 +1,3 @@
+# Harmonic signed boundary application
+
+30 November 2026, for Edward B. Baker III with OpenAI assistance. Input a3373c7d and the checked quartic harmonic mean and signed shell. Selected lead Astra/ultra, bounded E helper GPT-6.2 Sol/ultra requested; actual serving settings unavailable. Own SignedHarmonicBoundary.lean and matching return. Combine the proved harmonic quartic mean and unit-projection shell bound over the complete frontier of one marked chart domain. Where feasible prove the weak harmonic minimum principle for a bounded Euclidean four-dimensional domain from the established ball mean and propagate the estimate to its closure. Keep the actual conformal geometric inputs and measured data visible.

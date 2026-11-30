@@ -2,6 +2,8 @@
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact lead serving variant and effort unavailable. Research activated; the abstract finite-net lemma is checked. Setup source and manuscript blob are recorded in the [overview](../research-overview/OVERVIEW.md); execution used `11a908a`. The [plan](../research-plan/PLAN.md) fixes the manuscript–blueprint–Lean mapping and acceptance checks.
 
+**30 November 2026 · Owner comparison.** The harmonic-shell bound in formal 03 compares the trial and residual on a measured shell in one marked chart. For a pointed current the complete-shell test retains the confinement, two measured channels, cap degrees and common marked remainder specified by this owner. [Current source comparison](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md)
+
 **30 November 2026 · Current milestone.** For a finite positive integral decomposition with the signed period-area relation and total ±1, exactly one component occurs and its multiplicity is one. Determining this decomposition and its degrees by Stokes on the actual marked current remains geometric work. [Independent review](../../reviews/COMPACT_FLUX_AND_CHAMBER_REVIEW_20261130.md)
 
 **30 November 2026 manuscript intake.** E10–E12 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.

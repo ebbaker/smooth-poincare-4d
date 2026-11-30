@@ -102,6 +102,22 @@ def codex_chat(path, title, thread_id, created_at):
         created = started / 1000 if started is not None else epoch(row["timestamp"])
         updated = completed / 1000 if completed is not None else epoch(row["timestamp"])
         role = "user" if item["type"] == "UserMessage" else "assistant"
+        phase = item.get("phase")
+        delivery = item.get("delivery")
+        metadata = {
+            "source": "Codex completed public message",
+            "source_turn_id": payload["turn_id"],
+            "phase": phase,
+            "created_at_utc": iso(created),
+            "completed_at_utc": iso(updated),
+            "created_at_local": datetime.fromtimestamp(created, LOCAL).isoformat(timespec="milliseconds"),
+        }
+        if delivery is not None:
+            if (delivery != "async" or role != "assistant" or phase != "final_answer"
+                    or set(item) - {"type", "id", "phase", "content", "delivery"}
+                    or any(set(part) - {"type", "text"} for part in item.get("content", []))):
+                raise ValueError("Unsupported public message delivery or structure")
+            metadata["delivery"] = delivery
         mapping[message_id] = {
             "id": message_id,
             "message": {
@@ -111,15 +127,8 @@ def codex_chat(path, title, thread_id, created_at):
                 "update_time": updated,
                 "content": {"content_type": "text", "parts": parts},
                 "status": "finished_successfully",
-                "end_turn": item.get("phase") == "final_answer" if role == "assistant" else None,
-                "metadata": {
-                    "source": "Codex completed public message",
-                    "source_turn_id": payload["turn_id"],
-                    "phase": item.get("phase"),
-                    "created_at_utc": iso(created),
-                    "completed_at_utc": iso(updated),
-                    "created_at_local": datetime.fromtimestamp(created, LOCAL).isoformat(timespec="milliseconds"),
-                },
+                "end_turn": (phase == "final_answer" and delivery is None) if role == "assistant" else None,
+                "metadata": metadata,
                 "recipient": "all",
             },
             "parent": parent,

@@ -30,7 +30,8 @@ def compactHodgeCutoffFlux (g : SmoothRiemannianMetric I M) (C : SmoothPoleChart
     (A : M → Pairing) (F : M → PoleTwoForm) (χ : PoleModel → ℝ) (η : Cov) (x : PoleModel) : ℂ :=
   compactHodgeFlux g C A F x (fderiv ℝ χ x) η
 
-private theorem flux_sum_columns (A : M → Pairing) (F : M → PoleTwoForm) (χ : PoleModel → ℝ)
+/-- Expansion in the four constant chart covectors, including the smooth cutoff. -/
+theorem compactHodgeFlux_sum_columns (A : M → Pairing) (F : M → PoleTwoForm) (χ : PoleModel → ℝ)
     (x : PoleModel) (ξ η : Cov) :
     χ x * compactHodgeFlux g C A F x ξ η = ∑ i : Fin 4,
       ξ (EuclideanSpace.basisFun (Fin 4) ℝ i) * (compactHodgeLocalizedColumn g C A F χ η i x).re := by
@@ -113,7 +114,7 @@ theorem CompactHodgeChartTests.temperedFlux
       simp only [RCLike.re_eq_complex_re] at hSumRe hRightRe
       rw [Complex.neg_re, ← hSumRe, ← hRightRe]
       have h := (ht.localizedFlux hχ hs hreSmooth η).2.2
-      simp_rw [flux_sum_columns A F χ] at h
+      simp_rw [compactHodgeFlux_sum_columns A F χ] at h
       simpa only [b, a, k, compactHodgeLocalizedColumn, compactHodgeCutoffFlux,
         Complex.re_sum, Complex.re_mul_ofReal, Complex.ofReal_re,
         SchwartzMap.lineDerivOp_apply_eq_fderiv, hRe] using h
@@ -122,7 +123,7 @@ theorem CompactHodgeChartTests.temperedFlux
       simp only [RCLike.im_eq_complex_im] at hSumIm hRightIm
       rw [Complex.neg_im, ← hSumIm, ← hRightIm]
       have h := (ht.localizedFlux hχ hs himSmooth η).2.2
-      simp_rw [flux_sum_columns A F χ] at h
+      simp_rw [compactHodgeFlux_sum_columns A F χ] at h
       simpa only [b, a, k, compactHodgeLocalizedColumn, compactHodgeCutoffFlux,
         Complex.im_sum, Complex.im_mul_ofReal, Complex.ofReal_re,
         SchwartzMap.lineDerivOp_apply_eq_fderiv, hIm] using h

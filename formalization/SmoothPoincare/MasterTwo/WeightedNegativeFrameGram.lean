@@ -20,7 +20,8 @@ namespace SmoothPoincare.MasterTwo
 abbrev weightedCartesianTangentBasis : Basis (Fin 4) ℝ PoleModel :=
   (EuclideanSpace.basisFun (Fin 4) ℝ).toBasis
 
-private def increasingPair (a : Fin 6) : Fin 2 → Fin 4 :=
+/-- The six ordered Cartesian coordinate pairs in the marked basis. -/
+def increasingPair (a : Fin 6) : Fin 2 → Fin 4 :=
   ![![0,1], ![0,2], ![0,3], ![1,2], ![1,3], ![2,3]] a
 
 /-- The elementary Cartesian covariant two-form indexed by an increasing pair. -/
@@ -206,7 +207,8 @@ private theorem flatCoordinateExteriorTensor_decode (u : PoleTwoForm) :
   simp only [map_smul]
   exact flatCartesianWedgeForm_expand u
 
-private theorem wedge_times_signed_top (s : PoleFibreScale) (F : PoleModel ≃L[ℝ] PoleModel)
+/-- Evaluation of the physical wedge on a frame with either orientation. -/
+theorem wedge_times_signed_top (s : PoleFibreScale) (F : PoleModel ≃L[ℝ] PoleModel)
     (u v : PoleTwoForm) :
     s.formWedge (u.compContinuousLinearMap F.symm.toContinuousLinearMap)
       (v.compContinuousLinearMap F.symm.toContinuousLinearMap) *
@@ -267,7 +269,8 @@ private theorem exteriorCometric_symmetric (s : PoleFibreScale) (b : Basis (Fin 
     rw [invGramOfFlat_entry, invGramOfFlat_entry, ← hL, ← hL, s.symmetric]
   simp only [cartesianExteriorCometric, h, mul_comm]
 
-private theorem cartesianWedge_single (u : Fin 6 → ℝ) (j : Fin 6) :
+/-- The complementary signed entry picked out by a Cartesian elementary wedge. -/
+theorem cartesianWedge_single (u : Fin 6 → ℝ) (j : Fin 6) :
     flatCoordinateTopWedge u (Pi.single j 1) = flatCoordinateStar u j := by
   have h : flatCoordinateTopWedge u (Pi.single j 1) = flatCoordinateTopWedge (Pi.single j 1) u := by
     simp only [flatCoordinateTopWedge]
@@ -465,14 +468,17 @@ theorem RiemannianHodgeContract.eventually_invertedProjection_eq_cartesian
   change flatCoordinateFormEquiv ((2 : ℝ)⁻¹ • (u - A ((d.scale q').formStar (A.symm u)))) = _
   simpa only [t, PoleFibreScale.conformal_formStar] using heq
 
-private def compactTopCoefficient (C : SmoothPoleChart I M p)
+/-- The original top form evaluated in the actual inverse chart frame. -/
+def compactTopCoefficient (C : SmoothPoleChart I M p)
     (ν : DifferentialForm I M (finrank ℝ PoleCovector)) (y : PoleModel) : ℝ :=
   ν (C.chart.symm y) (fun i => mfderiv 𝓘(ℝ, PoleModel) I C.chart.symm y (cartesianTopBasis i))
 
 set_option backward.isDefEq.respectTransparency false in
 omit [T2Space M] in
-private theorem compactTopCoefficient_continuousAt (C : SmoothPoleChart I M p)
-    (ν : DifferentialForm I M (finrank ℝ PoleCovector)) : ContinuousAt (compactTopCoefficient C ν) 0 := by
+/-- Smoothness of the signed top coefficient on either orientation of chart. -/
+theorem compactTopCoefficient_contDiffAt (C : SmoothPoleChart I M p)
+    (ν : DifferentialForm I M (finrank ℝ PoleCovector)) {x : PoleModel} (hx : x ∈ C.chart.target) :
+    ContDiffAt ℝ ∞ (compactTopCoefficient C ν) x := by
   let n := finrank ℝ PoleCovector
   let J := 𝓘(ℝ, PoleModel)
   let V := PoleModel [⋀^Fin n]→L[ℝ] ℝ
@@ -480,13 +486,12 @@ private theorem compactTopCoefficient_continuousAt (C : SmoothPoleChart I M p)
     (TangentSpace J : PoleModel → Type) ℝ (Bundle.Trivial PoleModel ℝ)
   let P (y : PoleModel) : K y := (ν (C.chart.symm y)).compContinuousLinearMap
     (mfderiv J I C.chart.symm y)
-  have h0 : (0 : PoleModel) ∈ C.chart.target := C.pole_eq_zero ▸ C.chart.map_source C.pole_mem
-  have hc := C.chart.symm.contMDiffOn.contMDiffAt (C.chart.open_target.mem_nhds h0)
+  have hc := C.chart.symm.contMDiffOn.contMDiffAt (C.chart.open_target.mem_nhds hx)
   have hP : ContMDiffAt J (J.prod 𝓘(ℝ, V)) ∞
-      (fun y : PoleModel => (⟨y, P y⟩ : TotalSpace V K)) 0 :=
-    hc.alternating_pullback (ν.contMDiff_toFun (C.chart.symm 0))
-  have hrep := (Bundle.contMDiffAt_section (IB := J) (F := V) (E := K) (s := P) 0).mp hP
-  have htriv (y : PoleModel) : (trivializationAt V K 0 ⟨y, P y⟩).2 = P y := by
+      (fun y : PoleModel => (⟨y, P y⟩ : TotalSpace V K)) x :=
+    hc.alternating_pullback (ν.contMDiff_toFun (C.chart.symm x))
+  have hrep := (Bundle.contMDiffAt_section (IB := J) (F := V) (E := K) (s := P) x).mp hP
+  have htriv (y : PoleModel) : (trivializationAt V K x ⟨y, P y⟩).2 = P y := by
     rw [FiberBundle.trivializationAt_continuousAlternatingMap_apply]
     ext w
     simp only [ContinuousAlternatingMap.inCoordinates, Trivial.fiberBundle_trivializationAt',
@@ -495,7 +500,7 @@ private theorem compactTopCoefficient_continuousAt (C : SmoothPoleChart I M p)
       ContinuousLinearMap.coe_id', Function.comp_apply]
     rfl
   let ev : V →L[ℝ] ℝ := ContinuousAlternatingMap.apply ℝ PoleModel ℝ cartesianTopBasis
-  have hE := ev.continuous.continuousAt.comp hrep.continuousAt
+  have hE := ev.contDiff.contDiffAt.comp x (contMDiffAt_iff_contDiffAt.mp hrep)
   convert hE using 1
   funext y
   rw [Function.comp_apply, htriv]
@@ -519,7 +524,7 @@ theorem SmoothPoleChart.eventually_compactTopCoefficient_pos_of_normal_germ
     rw [hD, hc]
     rfl
   have hzero : 0 < P 0 := hP.symm ▸ hpos
-  have hPcont : Tendsto P (𝓝 0) (𝓝 (P 0)) := compactTopCoefficient_continuousAt C ν
+  have hPcont : Tendsto P (𝓝 0) (𝓝 (P 0)) := (compactTopCoefficient_contDiffAt C ν (C.pole_eq_zero ▸ C.chart.map_source C.pole_mem)).continuousAt
   have he : ∀ᶠ y in 𝓝 (0 : PoleModel), 0 < P y :=
     hPcont.eventually ((isOpen_lt' (0 : ℝ)).mem_nhds hzero)
   have hchart : Tendsto (fun q : M => C.chart q) (𝓝 p) (𝓝 (0 : PoleModel)) := by

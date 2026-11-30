@@ -10,7 +10,7 @@
 
 [Assessment](../reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Public types and axiom checks](handoffs/ED07_E54_VERIFICATION_20261127.md) · [Continuation](../continuation-notes/AFTER_E54_RELATIVE_TRACE_AND_PHYSICAL_CAP_20261127.md)
 
-The 30 November whole-package replay retains these three E54 routes and their original owners. [Two-edition handoff](../../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md)
+The 30 November nested-gain replay reproduced the 69 E54 type and axiom pairs, the 287 kernel declarations and the three owners’ geometric tests. [Two-edition handoff](../../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md) · [Independent first-edition checks](../../investigations-2/reviews/NESTED_GAIN_AND_HARMONIC_SHELL_20261130.md)
 
 ## Edition 07 · FOT-E53 · 27 November 2026
 

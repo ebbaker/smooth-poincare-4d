@@ -48,22 +48,24 @@ theorem compactHodgeFourierEntry_estimate {f : PoleModel → ℂ} (hf : Integrab
   rw [← integral_const_mul]
   exact integral_mono hEnergy hDom hBound
 
-/-- An integrable complex coefficient defines a tempered distribution in `H^{-3,2}` on
-the Euclidean chart. -/
-theorem compactHodgeFourierEntry_memSobolev {f : PoleModel → ℂ} (hf : Integrable f) :
-    TemperedDistribution.MemSobolev (-3) 2 (hf.toL1 f : 𝓢'(PoleModel, ℂ)) := by
-  let b : PoleModel → ℂ := fun ξ => ((1 + ‖ξ‖ ^ 2) ^ ((-3 : ℝ) / 2) : ℝ)
+/-- An integrable density with finite weighted Fourier energy defines a genuine
+Sobolev distribution of that order in the original Euclidean volume. -/
+theorem compactHodge_memSobolev_of_fourierEnergy {f : PoleModel → ℂ} (hf : Integrable f) (s : ℝ)
+    (henergy : Integrable (fun ξ => (1 + ‖ξ‖ ^ 2) ^ s * ‖𝓕 f ξ‖ ^ 2)) :
+    TemperedDistribution.MemSobolev s 2 (hf.toL1 f : 𝓢'(PoleModel, ℂ)) := by
+  let b : PoleModel → ℂ := fun ξ => ((1 + ‖ξ‖ ^ 2) ^ (s / 2) : ℝ)
   let w : PoleModel → ℂ := fun ξ => b ξ * 𝓕 f ξ
   have hb : b.HasTemperateGrowth := by dsimp [b]; fun_prop
   have hwMeas : AEStronglyMeasurable w :=
     (hb.1.continuous.mul (fourier_continuous hf)).aestronglyMeasurable
   have hw : MemLp w 2 := by
     rw [memLp_two_iff_integrable_sq_norm hwMeas]
-    apply (compactHodgeFourierEntry_estimate hf).1.congr
+    apply henergy.congr
     filter_upwards with ξ
     simp only [w, b, norm_mul, Complex.norm_real, Real.norm_eq_abs, mul_pow, sq_abs]
     rw [← Real.rpow_mul_natCast (by positivity)]
-    norm_num
+    congr 2
+    ring
   rw [TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier]
   refine ⟨hw.toLp w, ?_⟩
   ext φ
@@ -86,6 +88,12 @@ theorem compactHodgeFourierEntry_memSobolev {f : PoleModel → ℂ} (hf : Integr
       rw [hξ]
       simp only [ψ, w, SchwartzMap.smulLeftCLM_apply_apply hb, smul_eq_mul]
       ring
+
+/-- An integrable complex coefficient defines a tempered distribution in `H^{-3,2}` on
+the Euclidean chart. -/
+theorem compactHodgeFourierEntry_memSobolev {f : PoleModel → ℂ} (hf : Integrable f) :
+    TemperedDistribution.MemSobolev (-3) 2 (hf.toL1 f : 𝓢'(PoleModel, ℂ)) :=
+  compactHodge_memSobolev_of_fourierEnergy hf (-3) (compactHodgeFourierEntry_estimate hf).1
 
 /-- Extend a real coefficient by zero from an open chart ball. Its complexification has
 the order-minus-three Fourier bound with the `L¹` norm on that same ball, and the
