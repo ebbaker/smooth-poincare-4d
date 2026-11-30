@@ -31,3 +31,5 @@
 **Incoming.** [ZERO’s local parity return](../../02_zero_circles/research-progress/handoffs/TO_03_LOCAL_PARITY_20261127.md) agrees with E03 on the merger threshold, separate birth source and orientability of the negative eigenline. It uses an alternative cap for parity. B01 retains the marked positive line needed for the intersection argument.
 
 **Questions for the author.** None. The second master owns the gate decision.
+
+**29 November 2026 · Manuscript review.** Derived genus and meridional intersection for closed curves, the partial pencil, and incidence through arbitrary prescribed marks in the fixed metric. Two marks on a pencil sphere force that sphere and one cap-disjoint component into the same limit. Connectedness in the complement of the pencil and the behavior at the twisted circle remain open. [Manuscript](../manuscript/marked_caps_and_the_last_zero_circle.tex) · [Proof review and sources](../../../master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)

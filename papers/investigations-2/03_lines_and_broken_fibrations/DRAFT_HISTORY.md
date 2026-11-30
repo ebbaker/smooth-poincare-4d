@@ -19,3 +19,5 @@ Scientific content was imported, not produced by setup tasks. It comes from sect
 - 27 November 2026 · [E08](research-progress/handoffs/LINE_E08_RETURN.md). Validated the shared bibliography patch with 18 additions and eight existing-key updates; its owner received the patch by handoff.
 
 - 29 November 2026. Integrated the branch’s recorded analytical results in the [working manuscript](manuscript/marked_caps_and_the_last_zero_circle.tex) on baseline `2056b01`. Drafted for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort were unavailable.
+
+**29 November 2026 · Manuscript review.** Derived genus and meridional intersection for closed curves, the partial pencil, and incidence through arbitrary prescribed marks in the fixed metric. Two marks on a pencil sphere force that sphere and one cap-disjoint component into the same limit. Connectedness in the complement of the pencil and the behavior at the twisted circle remain open. [Manuscript](manuscript/marked_caps_and_the_last_zero_circle.tex) · [Proof review and sources](../../master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)

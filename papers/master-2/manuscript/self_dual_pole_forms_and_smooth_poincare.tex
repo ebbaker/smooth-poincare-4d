@@ -32,8 +32,14 @@ Allowing the conformal class to vary, the minimum number of transverse zero
 circles is zero on the standard smooth sphere and would be one on every
 other smooth type. An identity for the error of an approximate pole form
 gives a signed test for nonvanishing on conformally flat domains.
+We also prove that a three-sphere enclosing all zeros with positive
+characteristic action bounds a smooth ball on its pole side. Thus its
+compact inside has exactly the smooth type of a coordinate puncture.
 For a single twisted zero circle in a marked positive cap, we characterize
-a smooth boundary collar of a current of meridional degree one by a local energy test.
+a smooth boundary collar of a current of meridional degree one by a local
+energy test. A current of cap degree one passes through any two prescribed
+points away from the zeros. Two points on the marked line force the line
+to split off.
 
 \end{abstract}
 
@@ -363,6 +369,131 @@ Producing one twisted circle on a candidate leaves both values of the
 minimum possible. To distinguish the two values requires either a zero-free
 triple or an obstruction applying to every allowed triple on that smooth type.
 
+\section{What a positive enclosing sphere determines}
+
+Fix one nonzero pole form on \(X=M\setminus\{p\}\), and write
+\(\omega=d\alpha\), since \(H^2(X;\mathbb R)=0\). Its zero set \(Z\)
+is compact and \(\omega\) is symplectic away from \(Z\).
+Let \(H\subset X\setminus Z\) be a smooth embedded three-sphere enclosing
+\(Z\). Denote its compact inside by \(V\) and orient \(H=\partial V\).
+For any positive volume form \(v\) on \(H\), let \(Q\) be the nonvanishing
+vector field determined by \(\iota_Qv=\omega|_H\). The action of a
+\(Q\)-invariant probability measure \(\mu\) is
+\(\mathcal A(\mu)=\int_H\alpha(Q)\,d\mu\). Adding an exact form to the
+primitive preserves the action by flow invariance.
+
+\begin{theorem}[The exterior of an enclosing sphere]\label{thm:enclosing}
+If \(\mathcal A(\mu)>0\) for every invariant probability measure on
+\(H\), then \(H\) carries the standard tight contact structure induced
+by an outward primitive. The closure of \(M\setminus V\) is a smooth
+four-ball containing \(p\), and \(V\) is diffeomorphic to the complement
+of an open coordinate ball in \(M\).
+\end{theorem}
+\begin{proof}
+Write \(\Phi_t\) for the flow of \(Q\), and \(g=\alpha(Q)\).
+There is a time \(T>0\) for which every length-\(T\) average of \(g\)
+is positive. Otherwise, orbit segments of lengths tending to infinity
+with nonpositive averages would have a weak limit of their probability
+measures that is invariant and has nonpositive action. Set
+\[
+ f=T^{-1}\int_0^T(T-t)\,g\circ\Phi_t\,dt .
+\]
+Then \(g+Qf=T^{-1}\int_0^T g\circ\Phi_t\,dt>0\). Extending \(f\)
+across a collar gives the primitive \(\lambda=\alpha+df\), with
+\((\lambda\wedge\omega)|_H=(g+Qf)v>0\). Its Liouville field points
+out of \(V\). Conversely such a primitive gives positive action, since
+any two boundary primitives differ by an exact form on \(S^3\)
+\cite[Theorem~5.2]{McDuff1987Convex}.
+
+Straighten the form far beyond \(H\) as in
+Proposition~\ref{prop:recognition-pole} and truncate at a round sphere
+\(S_R\) in the standard end. Write \(W\) for the cobordism from \(H\)
+to \(S_R\). Mayer--Vietoris for \(M\) cut along \(H\) makes both
+closed sides integral homology balls: its fundamental class maps to
+the generator of \(H_3(H;\mathbb Z)\). Removing the coordinate ball
+at \(p\) from the exterior thus gives an integral homology cobordism.
+It has strong symplectic collars, concave at \(H\) and convex at \(S_R\).
+
+Over \(\mathbb F_2\) this cobordism, read from \(-S_R\) to \(-H\),
+induces an isomorphism on the sphere monopole Floer groups in the
+unique spin\(^{c}\) structure. Indeed the map on the Laurent tower
+is an isomorphism for an integral homology cobordism. Its degree
+shift is zero, and the sphere's quotient tower is obtained by the
+natural projection
+\cite[Propositions~3.3.1 and~39.1.2, equation~(28.3)]{KronheimerMrowka2007Monopoles}.
+Echeverria's naturality carries the nonzero standard contact element
+to the element of \(H\); nonvanishing excludes overtwistedness
+\cite[Theorem~1 and Corollaries~2, 4]{Echeverria2020Naturality}.
+Eliashberg's uniqueness theorem now identifies \(\ker(\lambda|_H)\)
+with the standard positive contact structure
+\cite[Theorem~2.1.1]{Eliashberg1992Contact}.
+
+In this contact parametrization the primitive is \(k\lambda_{\rm st}\)
+on the unit sphere, for a positive function \(k\). The radial graph
+of \(\sqrt{k}\) in \(\mathbb C^2\) bounds a smooth ball \(D\) realizing
+that very primitive. Liouville flow identifies collars on \(D\) and
+\(W\); gluing gives a strong filling \(D\cup_H W\) of the standard
+contact sphere \(S_R\). Its second homology vanishes, so it is minimal.
+The filling theorem of Gromov, Eliashberg and McDuff identifies it
+diffeomorphically with \(B^4\)
+\cite[Corollary~3.3]{GeigesZehmisch2013Ball}.
+Inside this ball the parametrized ball \(D\) can be shrunk in its own
+coordinates and straightened in a chart by ambient isotopy supported
+in the interior \cite[Theorem~B]{Palais1960Extending}. Consequently
+\(W\cong S^3\times[0,1]\). Restoring the pole ball at its outer end
+only adds a collar to that ball. In particular \(H\) can be isotoped
+through the exterior to a coordinate sphere about \(p\).
+\end{proof}
+
+\begin{corollary}\label{cor:ball-measures}
+For the fixed pole form, \(M\cong S^4\) if and only if some smoothly
+embedded closed ball contains \(Z\) in its interior and has positive
+action for every invariant probability measure on its boundary.
+\end{corollary}
+\begin{proof}
+In the forward direction take a large coordinate end sphere. The radial
+primitive of the nonzero constant end form is outward there, and the
+decaying primitive in Proposition~\ref{prop:recognition-pole} preserves
+strict outward transversality for large radius. Its compact inside on
+the standard sphere is a ball by straightening the given pole ball.
+Conversely the theorem identifies the two sides as smooth balls.
+Their boundary gluing extends over a ball by Cerf's theorem
+\cite[Theorem~2.4.1]{Eliashberg1992Contact}.
+\end{proof}
+
+This also relates the boundary dynamics to a smooth surface test. In
+an oriented coordinate puncture \(W_M\), mark the outward boundary by
+reflection of the original ball chart to obtain the positive \(S^3\).
+Suppose a signed knot \(K\) bounds a smooth properly embedded oriented
+surface there of genus strictly below its ordinary four-ball genus.
+Then \(M\) is exotic: straightening the removed ball in a standard
+sphere would give a surface for the same \(K\) in \(B^4\). Changing
+the positive identification of \(S^3\) preserves its knot types.
+For every pole form on this \(M\), every smooth ball enclosing its
+zeros must therefore carry a boundary invariant probability measure
+of nonpositive action. The quantifier ranges over all such balls;
+one observed orbit of nonpositive action on a chosen boundary gives
+no genus discrepancy.
+
+The same filling theorem restricts the kind of witness a ribbon disk
+could produce. Dunfield and Gong give \(K_0=16n68278\) and an
+ordinary-ball nonslice companion \(K'\) with the same oriented zero
+surgery \cite[Theorem~5.14 and Table~11]{DunfieldGong2025Ribbon}.
+If \(K_0\) bounds a ribbon disk with \(m\) minima, its exterior has
+one zero-handle, \(m\) one-handles from its minima and \(m-1\)
+two-handles from its bands. Via the zero-surgery identification, attach
+the dual two-handle of the companion trace. The result is a homotopy
+ball with boundary \(S^3\): the attaching meridian normally generates
+the boundary group and kills the meridional homology generator of the
+exterior, whose own meridian normally generates its fundamental group.
+The trace supplies a disk for \(K'\). The resulting balanced handlebody
+therefore admits no compact Stein domain structure. Such a structure
+would strongly fill a tight contact sphere, hence the standard one;
+\(H_2=0\) and the filling theorem would make the companion disk an
+ordinary slice disk \cite[Corollaries~3.3, 3.8]{GeigesZehmisch2013Ball}.
+The hypothesis is a ribbon disk for the specified \(K_0\).
+Its existence remains open.
+
 \section{An exact error identity and a signed local test}
 
 Fix a pole direction $u$ once on $X$, and write $\omega=\omega_u$.
@@ -596,6 +727,123 @@ marked current is open. Upper bounds for the required sample integrals
 on a general marked current, interior disk topology and a deformation
 removing the circle relative to the cap are further questions.
 
+\section{Two marked points in the positive cap}
+
+Keep the preceding capped form, adapted metric, transverse circle \(Z\)
+and complex line \(L\) fixed. The degree of a current means its
+intersection with \(L\). Write \(T_0\) for a degree-zero chamber current.
+The oriented meridian \(S\) of \(Z\) satisfies \(T_0\cdot S=1\).
+The marked line has a preferred lift to \(H_2(Y\setminus Z;\mathbb Z)\).
+There is another generator: the relative homology sequence of the pair
+\((Y,Y\setminus Z)\) and the Thom isomorphism identify the kernel of
+\(H_2(Y\setminus Z)\to H_2(Y)\) with \(\mathbb Z[S]\), since \(H_3(Y)=0\).
+Thus a compact degree-one curve represents \([L]+m[S]\).
+
+For an embedded connected closed \(J\)-holomorphic curve \(\Sigma\) in
+this class, the integer \(m\) has two geometric meanings:
+\[
+                    g(\Sigma)=m=\Sigma\cdot T_0 .
+\]
+Indeed \(L\cdot T_0=0\) and \(S\cdot T_0=1\), while
+\(\Sigma^2=1\). The relative class formula for \(T_0\) gives
+\(c_1(K)[S]=2\), because its determinant extends over the normal
+three-disk. Hence \(c_1(K)[\Sigma]=-3+2m\), and adjunction gives
+\(2g-2=1-3+2m\). In particular every embedded sphere of degree one
+has the same lifted class as \(L\) and avoids the support of \(T_0\)
+by positivity of intersections.
+
+\begin{proposition}[Incidence and splitting]\label{prop:pointed-cap}
+For any two distinct points \(x,y\in Y\setminus Z\) there exists a
+finite-energy positive Taubes current of cap degree one and meridian
+degree one whose support contains both. If \(x,y\) lie on an embedded
+degree-one \(J\)-holomorphic sphere \(\Sigma\), every such current of
+the determinant class \(5h_L\) contains \(\Sigma\) with weight one.
+Its remainder is one cap-disjoint irreducible component of weight one.
+\end{proposition}
+\begin{proof}
+The determinant class \(5h_L\) has expected real dimension
+\((25-9)/4=4\). In the chamber for \(-\bar\omega\) the intersection
+with its complex-oriented line would be \((-5-3)/2=-4\). Positivity
+against a displaced line excludes a current there by the same argument
+used for \(3h_L\). Wall crossing at \(b_1=0,\ b^+=1\) therefore gives
+\(\langle U^2,[\mathcal M]\rangle=1\bmod 2\) on a compact regular
+moduli space in the chamber for \(+\bar\omega\)
+\cite[Proposition~1.1]{LiLiu1995Wall}. The relative current class in
+this chamber pairs to \((5-3)/2=1\) with \(L\) and to one with \(S\).
+
+Fix a sufficiently large value of the Taubes parameter \(r\). At each
+of \(x,y\) project the solution spinor onto the complex eigenspace of
+Clifford multiplication by \(\bar\omega\) with eigenvalue
+\(-i\sqrt{2}|\bar\omega|\); call this component \(\alpha\)
+\cite[(3.17) and \S6]{Taubes1999SelfDualHarmonic}. Under gauge it
+transforms by evaluation of the gauge transformation at that point.
+Thus on a compact regular moduli space the evaluation at each mark
+is a section of a complex line, with first Chern class \(U\) modulo
+two. Evaluation at points along a path gives the same Chern class.
+The pair of evaluations is a section of their direct sum. Its top
+Chern number is odd, so the two evaluations vanish simultaneously
+at some solution. This uses the Euler class even if these particular
+evaluation sections fail to be transverse.
+
+Take regular perturbations tending to the prescribed one at this
+\emph{fixed} \(r\), keeping the metric and marks fixed. Compactness
+modulo gauge and elliptic regularity retain both zeros on the exact
+ray \cite[Lemma~5]{KronheimerMrowka1994Genus}. Now let \(r\) tend to
+infinity. The zero sets of \(\alpha\) converge along a subsequence to
+the support of the Taubes current on compact subsets away from \(Z\)
+\cite[Theorem~2.2 and (7.5)]{Taubes1999SelfDualHarmonic}.
+The two specified points therefore belong to this support.
+
+Finally \(T\cdot\Sigma=T\cdot L=1\) since \([\Sigma]=[L]\) off \(Z\).
+If \(\Sigma\) were absent from \(T\), the two distinct points would
+contribute at least two to this intersection. Each component has
+nonnegative cap degree by displacement and positivity at \(L\).
+Thus \(\Sigma\) occurs once, and the remainder avoids \(L\). It has
+total meridian degree one. Each of its components has area \(nP>0\)
+for its meridian degree \(n\), by the period calculation above;
+the weighted sum of these positive integers is one.
+\end{proof}
+
+In particular the two marks can be placed on the actual cap line.
+The resulting limit then consists of that line and a component ending
+at \(Z\). The argument neither selects a previously chosen \(T_0\)
+as the remainder nor gives a connected curve through general marks.
+Determining how the closed spheres approach the twisted circle is a
+separate compactness problem in the marked-cap manuscript.
+
+\subsection*{The size of a deformation that removes the circle}
+
+Even if the degree-zero component closes up to a smooth disk with
+the model collar, there is a distinction between matching a neighborhood
+of the disk and matching the region on which a known deformation acts.
+One can see the distinction by comparing area with four-dimensional
+volume in Gerig's birth model
+\cite[Example~1.7]{Gerig2021Homotopy}\cite[\S2]{Taubes2006VanishingCircles}.
+Write \(q=|z|^2+|w|^2\) and let \(\theta\) be the model form at scale
+\(\kappa>0\) on its closed core \(B=\{q\le 2\epsilon\}\).
+The spanning disk is \(w=0,\ |z|^2\le\epsilon\). Its restriction of
+\(\theta\) is \(\kappa(|z|^2-\epsilon)dA_z\), so its positive area is
+\(P=\kappa\pi\epsilon^2/2\) with clockwise boundary. The square of
+the form in these coordinates satisfies
+\[
+ \frac{\theta^2}{2\,dV}=\kappa^2\left[
+ (|z|^2-|w|^2-\epsilon)^2+
+ |R_Gw-\bar z\bar w|^2\right].
+\]
+Interchanging the two planes preserves \(B\) and reverses the sign of
+\(|z|^2-|w|^2\), so the first square integrates to at least
+\(\epsilon^2\operatorname{Vol}(B)=2\pi^2\epsilon^4\). It follows that
+\[
+                    \int_B \theta^2/2 \ \ge\ 8P^2 .
+\]
+The form-volume of shrinking neighborhoods of any given compact
+smooth disk tends to zero. Thus at fixed disk area a germ identification
+alone cannot place such an entire core in arbitrarily small neighborhoods
+of the disk. The known controlled death can be supported in an
+arbitrarily small enlargement of the \emph{whole core}. Extending it
+from disk data would require a new deformation or additional space
+with the required form.
+
 \appendix
 \section{Supporting example: a definite pole triple on a compactly supported graph}\label{sec:graph}
 
@@ -701,6 +949,15 @@ Codex assistance at \texttt{2056b01fbdb8}, integrates the replayed
 minimum-count and signed-residual deductions and the positive-cap chamber
 and period arguments. The exact serving configuration was unavailable.
 The numerical profile is supporting evidence for a single marked family.
+
+The 29 November manuscript review at \texttt{9f16ccf} led to
+Theorem~\ref{thm:enclosing} and the genus--linking calculation.
+The two-point argument and its forced splitting were developed in
+investigation~03 during the integration. These deductions received
+separate mathematical readings with OpenAI Codex assistance and bounded
+GPT-6.2 Sol/ultra checks. The exact serving configuration of the lead
+was unavailable. The statements have mathematical proofs and have
+yet to be formalized.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

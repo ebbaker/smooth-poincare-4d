@@ -249,3 +249,5 @@ The [NSV reading record](../papers/investigations-2/08_last_circle_proof/01_name
 For the fixed-basis width criterion, [the original Collins passage and the consuming assumptions](../papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/reviews/E69_MAGNUS_WIDTH_REPLAY.md) distinguish an ordinary intersection of adjacent Magnus subgroups from the exceptional extra cyclic factor.
 
 The [ESD remote-stem reading record](../papers/investigations-2/09_embedded_surface_disproof/references/README.md#remote-bands-branched-compression-and-secondary-whitney-disks) identifies the slice determinant condition, checkerboard presentation, branch-handle index and fixed-collar Whitney order conventions used in the 29 November comparison.
+
+The [enclosing-sphere, incidence and disk review](../papers/master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md) records primary passages and remaining import qualifications for the revised master and four branch manuscripts.

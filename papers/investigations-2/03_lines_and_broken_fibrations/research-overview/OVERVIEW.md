@@ -2,6 +2,10 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. An investigation of the [second series](../../README.md). The [register](../research-progress/REGISTER.md) alone owns live status.
 
+## Two-point incidence · 29 November 2026
+
+The two closed point insertions can now be imposed at prescribed points of the original capped input and retained in a Taubes limit. This proves incidence at the level of the whole current. It also forces splitting for two points on one pencil sphere. An embedded disk or connected family through arbitrary points remains an additional geometric problem. [Current proof and scope](../../../master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)
+
 ## Return of 27 November 2026
 
 **Project theorem, replayed.** In the transverse marked setting, the single zero circle bounds a degree-zero finite-energy Taubes current disjoint from the line. Exactness gives one global irreducible component, weight one, and area equal to the absolute primitive period on the circle. Both chamber values have independent proofs. The first open boundary lemma asks for a single regular half-sheet along the entire twisted circle. The six original components and the fibration alternative are summarized in the [closing](../continuation-notes/CLOSING_20261127.md). The earlier expectations below are preserved as setup history.

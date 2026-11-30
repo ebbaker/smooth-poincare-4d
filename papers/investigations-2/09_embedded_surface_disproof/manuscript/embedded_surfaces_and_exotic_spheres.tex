@@ -13,38 +13,25 @@
 \newcommand{\wex}{\textup{07/01}}
 \title{Embedded surfaces as witnesses for exotic homotopy four-spheres}
 \author{Drafted for Edward B. Baker III}
-\date{29 November 2026}
+\date{Revised 29 November 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-A low-genus surface can distinguish closed smooth four-manifolds
-even when the comparison is made entirely at a three-sphere boundary.
-We describe two ways to use this fact. A slice disk for one specified
-knot in the ordinary four-ball would give a companion knot a disk in
-a homotopy ball in which it has smaller genus than in the ordinary
-ball. Alternatively, a properly embedded surface in the coordinate
-puncture of a given homotopy sphere could give the genus discrepancy
-directly. We derive the closed implication, the constraints imposed
-by the two original surgery belts in the minus Miller--Schupp example,
-and the signed relation to a closed filtration invariant. For the signed \(16n68278\), a normalized two-minimum, one-maximum disk movie must pass through
-a ribbon knot with at least thirteen crossings and two Maslov parities at a
-specified Alexander grade. A band-sum and branched-cover argument excludes every nontrivial
-connected sum with this knot from the one-fusion lower problem.
-A winding-one pattern gives a prime ribbon successor with a specified cap.
-A two-switch band yields individually slice output knots of linking number
-zero whose branched double cover excludes disjoint slice disks.
-For a different band passing around a returning edge of the upper ribbon,
-both signed zero-linking outputs have branched-cover first homology
-\(\Z/232\). Their long components have determinants 379 and 2557.
-Two signed crossing changes bound the ordinary genus by one. The published
-knot Floer complex gives one-variable and full chain torsion orders one.
-For the native doubled Whitehead probe a genus-one witness would force
-a specific rank-two intersection form and an order-three boundary
-image on just one marked summand. Its branched filling would need at least
-three generators in mod-three first homology. This excludes every single
-framed nonseparating compression of the displayed native genus-two surface.
-Both distinguishing surface constructions remain open.
+A surface in a coordinate puncture of a homotopy four-sphere
+distinguishes its smooth type if its genus is smaller than the
+ordinary four-ball genus of the same signed boundary knot. We trace
+this comparison through the marked zero-surgery construction for
+\(16n68278\). A ribbon disk for this knot would produce a homotopy
+ball with a balanced handle presentation and no Stein domain structure.
+The definite-disk constraints on the companion distinguish the
+obstructions available in a projective plane from its known
+ordinary-ball obstruction. We also derive necessary conditions on
+the intermediate ribbon knot in a disk movie, and show how the
+framings of two surgery belts restrict a genus saving in the
+native puncture. Marked band and branched-cover calculations test
+these conditions on particular constructions. Smooth sliceness of
+\(16n68278\) and the proposed native genus saving remain open.
 \end{abstract}
 
 \section{A boundary comparison that survives closing}
@@ -107,12 +94,19 @@ a separate question.
 
 Write \(Y_K=S^3_0(K)\) for surgery in the Seifert zero framing.
 Dunfield and Gong identify a knot \(K_0=16n68278\) and a companion
-\(K'\) with the same oriented zero surgery. Their Theorem~5.14 and
-Table~11 use the nonzero reduced concordance invariant
-\(\widetilde s_c(K')\in\Z^2\) to obstruct a smooth disk for \(K'\)
-in \(\B\) \cite{DG,DLS}. The published comparison is for the
-\(r=+1\) row. The companion and the disk target have different
-roles in its proof.
+\(K'\) with the same oriented zero surgery. Smooth sliceness of
+\(K_0\) remains open, and its Alexander polynomial one gives
+topological sliceness \cite[Theorem~5.14]{DG}\cite[\S7.3]{ManolescuSurvey}.
+Theorem~5.14 and Table~11 use the nonzero reduced concordance pair
+\(\widetilde{\boldsymbol s}_c(K')\in\Z^2\), whose two entries are
+the reduced comprehensive invariant evaluated on the knot and on
+its mirror, to obstruct a smooth disk for \(K'\) in \(\B\)
+\cite{DG}\cite[Proposition~6.28]{DLS}. Table~11 supplies the
+super-special link with DT code \texttt{tcbjhTDJBgQmsOLhPcekIRFnA}
+and framings \((r,b,g)=(1,0,0)\). Both red sublinks are Hopf
+links, so \(R\) is unknotted \cite[Definition~5.7 and \S5.13]{DG}.
+In the signed identification of \wex\ the surgery keeping the
+blue component gives \(K_0\).
 
 \begin{criterion}[Dunfield--Gong, specialized]\label{crit:dg}
 If \(K_0\) bounds a smooth proper disk in the ordinary \(\B\), then
@@ -161,6 +155,105 @@ keeps original cusp one and transports the meridian and preferred
 longitude by \(-I\), reversing knot traversal while preserving ambient
 orientation \cite{WEX}. A terminal disk movie can therefore be matched
 to a precise knot and then to the prescribed zero-surgery row.
+
+\paragraph{Definite disks from the marked row.}
+Write \(P=\mathbb{CP}^2\) with its complex orientation and \(\bar P\)
+for its reverse. In Nakamura's framed-slice convention a disk with
+relative square \(-k\) induces framing \(k\) relative to the Seifert
+longitude. A punctured projective line in \(\bar P\) thus supplies
+a \(+1\)-framed disk for the red unknot. If \(K_0\) is slice,
+Nakamura's Corollary~3.2 with \(W=\bar P\) makes \(K'\)
+null-homologously slice in punctured \(P\) \cite[\S2.2 and
+Corollary~3.2]{Nakamura}. The mirrored row has \(r=-1\), so its
+\((R,r+1)\) is the zero-framed unknot, slice in punctured \(S^4\).
+This alone supplies Nakamura's Lemma~3.11 with its hypothesis and
+gives a disk of square \(+1\) for \(\overline{K'}\) in punctured
+\(P\). Reversing orientation gives a disk of square \(-1\) for
+\(K'\) in punctured \(\bar P\) \cite[Lemma~3.11]{Nakamura}.
+
+Ren's adjunction inequality in punctured \(\bar P\) applies both to
+the square \(-1\) disk for \(K'\) and to the reflected null-homologous
+disk for \(\overline{K'}\). In each case
+\(1-\chi(D)-[D]^2-\lvert[D]\rvert=0\), where \(\lvert[D]\rvert\)
+is the absolute coefficient of the projective generator. Applying
+the bound to ordinary \(s_{\mathbb F}\) in both hands forces
+\(s_{\mathbb F}(K')=0\) over every field, as in Dunfield and
+Gong's Theorem~5.9 \cite[Corollaries~1.4--1.5]{RenTorus}\cite{DG}.
+Ren also proves the inequality for the \(s\)-version
+\(s_+^{\mathrm{Sq}^1}\) of the even Steenrod refinement
+\cite[Theorem~1]{RenSqOne}. The two disk applications give
+\[
+ s_+^{\mathrm{Sq}^1}(K')\leq 0
+ \quad\text{and}\quad
+ s_-^{\mathrm{Sq}^1}(K')=-s_+^{\mathrm{Sq}^1}(\overline{K'})\geq 0.
+\]
+Together with
+\(s_-^{\mathrm{Sq}^1}\le s_{\mathbb F_2}\le s_+^{\mathrm{Sq}^1}\),
+these force both refined values to vanish if \(K_0\) is slice.
+The author of the Hexagon preprint~\cite[\S4(4)]{Niedbala}
+reports vanishing of the even and odd \(\mathrm{Sq}^1\) refinements
+on this Table~11 companion. Those computations await independent
+replay. The nonzero comprehensive pair of \cite{DG,DLS} remains
+an ordinary-ball obstruction for \(K'\). To use it against a disk
+for \(K_0\) requires an additional theorem controlling its detected
+value in the appropriate definite filling. The mixed-orientation
+torus-link calculation and the disjoint-union relation in Ren's
+proof concern the even \(s_+^{\mathrm{Sq}^1}\). Ren exhibits
+failures of the same adjunction inequality for some other spatial
+refinements \cite[\S\S0.1--0.3]{RenSqOne}.
+
+\paragraph{Related zero-surgery comparisons.}
+Nakamura rules out sliceness for the five original
+Manolescu--Piccirillo slice candidates, as part of the obstruction
+for \(K_1,\ldots,K_{23}\) \cite[Theorem~3.3]{Nakamura}. In another
+Table~11 row, Oliveira-Smith identifies Dunfield and Gong's
+homotopy sphere for \(18nh_{00000601}\) with \(\std\), proving
+this knot slice in the ordinary ball \cite[Theorem~1.1 and
+Corollary~1.1.1]{OliveiraSmith}. Niedbala Giraudin's preprint
+reports a nonzero even \(s_+^{\mathrm{Sq}^1}\) on the second
+Table~11 companion of \(17nh_{0010647}\) and applies the definite
+disk argument to obstruct sliceness of that knot. The conclusion
+depends on the preprint's computational identification and invariant
+calculation \cite[Propositions~2.3 and~3.1]{Niedbala}.
+
+\begin{proposition}[The handlebody forced by a ribbon disk]\label{prop:ribbon-filling}
+If the disk \(D_0\) in Criterion~\ref{crit:dg} is ribbon with \(m\) minima,
+the corresponding \(W_D\) has one zero-handle, \(m\) one-handles and
+\(m\) two-handles. Its boundary is \(S^3\) and it admits no Stein
+domain structure compatible with the given orientation.
+\end{proposition}
+\begin{proof}
+There are \(m-1\) bands by the Euler characteristic of the disk.
+In the exterior, carving out a neighborhood of a birth adds a
+meridional one-handle. At a band the carve adds a two-handle whose
+attaching circle follows the two sides of the band. These are the
+complementary handles of the disk movie, one index higher than the
+corresponding critical points. The top slab is a collar since the
+movie has no maxima. Criterion~\ref{crit:dg} attaches just one more
+two-handle to this exterior. Reading its attaching word together
+with the \(m-1\) band relations gives a balanced presentation of
+\(\pi_1(W_D)=1\); capping its boundary adds only a four-handle.
+
+More generally, any oriented homotopy ball with boundary \(S^3\)
+that admits a Stein domain structure is diffeomorphic to \(B^4\).
+Its Stein form strongly fills the induced positive contact structure.
+Fillability gives tightness and the tight contact sphere is standard
+\cite{EliashbergTight}. Since \(H_2(W_D)=0\), the filling is minimal.
+The filling theorem of Gromov, Eliashberg and McDuff identifies it
+with the ordinary four-ball \cite[Corollary~3.3]{GZball}.
+A boundary identification then carries the companion disk to an
+ordinary slice disk for the same signed knot: an orientation-preserving
+diffeomorphism of the three-sphere is isotopic to the identity.
+This contradicts the ordinary nonsliceness in Criterion~\ref{crit:dg}.
+\end{proof}
+
+Consequently a proposed ribbon disk can be tested on its actual framed
+handle diagram. If every two-handle can be placed simultaneously on a
+Legendrian attaching link with framing one below its contact framing,
+Gompf's handle criterion \cite[Proposition~2.3]{GompfStein} supplies the
+forbidden Stein domain. A geometric cancellation to the ball gives the
+same contradiction. Reducing attaching words as an abstract presentation
+does not certify the framed slides and cancellations needed for this test.
 
 \section{What a disk movie must realize}
 
@@ -220,11 +313,51 @@ search omitting some band isotopy classes can exclude only its stated
 class. Even exhaustion of the displayed event orders at a fixed
 complexity would leave disks with other Morse data open.
 
+\paragraph{Scope of the published searches.}
+Dunfield and Gong determined smooth sliceness for all but roughly
+\(11{,}400\) of \(352.2\) million prime knots of at most nineteen
+crossings and certified roughly \(1.6\) million of these knots as
+ribbon \cite[abstract and Theorem~1.9]{DG}. Their bands run along
+simple paths in the subdivided planar dual of a chosen diagram.
+They began with shortest paths and at most three half-twists, then
+tried bounded simple paths (usually length at most six) and
+sequences of up to four bands, with linking, signature and
+Alexander-polynomial filters. They also varied the input diagrams,
+used cached two-component ribbon links, and tried two specified
+ribbon connected summands. These are census-level procedures.
+A per-knot log establishing which bands and diagrams were
+tested for \(16n68278\) has yet to be recovered
+\cite[\S\S2.2--2.8, Tables~6--7]{DG}.
+
+Kegel and Spreer's four-knot seed set includes \(16n68278\).
+Their pipeline produces knots concordant to seeds or their friends
+and searches zero-surgery friends of those knots. Section~6.4
+reports \(30{,}000\) bands per diagram for an initial group of
+184 derived friend diagrams, with no ribbon certificate. This
+figure measures the tests on those friends, leaving the direct
+disk search on \(16n68278\) open \cite[Algorithms~5--6 and
+\S6.4, steps~(1)--(6)]{KegelSpreer}.
+
+A finite comparison can be specified by a list of marked input diagrams,
+bounds on births, bands and maxima, and a crossing bound for the
+\emph{decorated} diagrams, counting crossings of the band edges and
+retaining twists, cap marks and the order of the moves. Equivalently,
+one can prescribe finite lists of combinatorial rectangles and
+intervening isotopies on those diagrams. The crossing number of the
+initial knot alone gives no bound on the band routes in its complement.
+The search stops when the specified list has been exhausted. If the
+diagrams were sampled, a negative result concerns precisely that sample.
+A positive result consists of the collared movie and its signed terminal
+identification; those data allow a direct reconstruction independent
+of how the candidate was found.
+
 \section{A necessary midpoint for the signed disk}
 
 Let \(K=16n68278\) with the increasing traversal of the signed diagram.
 Call \(J\) a ribbon successor of \(K\) if there is a smooth oriented
-ribbon concordance \(K\to J\) in \(S^3\times I\).
+ribbon concordance \(K\to J\) in \(S^3\times I\). Agol proves that
+the ribbon relation is a partial order on knot types
+\cite[Theorem~1.1]{Agol}.
 
 \begin{proposition}[Midpoint with prescribed counts]\label{prop:counts}
 A disk for \(K\) with at most \(m\ge1\) minima and at most \(d\ge0\) maxima
@@ -530,16 +663,43 @@ lower bound proves equality in the two-variable chain definition
 Consequently the torsion bound requires at least two radial minima for
 a slice disk, for every number of maxima. Two minima satisfy this test.
 Every ribbon successor contains the displayed bigraded vector space
-by the split injection \cite{Zemke}. Moreover the ordinary rational-surgery
-correction terms of this knot agree with unknot surgery for every
-nonzero rational slope in the matched meridian and Seifert-longitude
-labels. Indeed only the isolated free generator contributes to the
-infinite tower in each plus truncation. Its two exponents are
-\(V_s=\max(0,-s)\) and \(H_s=\max(0,s)\). For \(p,q>0\) and
-\(0\le i<p\) both corrections in Ni and Wu's formula vanish
-\cite[Proposition~1.6]{NiWu}. Negative slopes follow by matching the
-labels on the positive surgeries of the reflected knots and reversing
-orientation. Involutive correction terms require additional data.
+by the split injection \cite{Zemke}. The same square decomposition
+gives the unknot as a direct summand of the ordinary
+\(CFK^\infty(K;\mathbb F_2)\), with the other summands acyclic
+over \(\mathbb F_2[U,U^{-1}]\). For example, on the displayed
+squares, the change of variables \(U=uv\), with the generators
+rescaled to a common Alexander grading, gives unit coefficients
+on two opposite edges after inverting \(U\). The minus computation
+above gives an instance where the square summands contribute to a
+filtered truncation. In the ordinary stable
+class, the unknot summand implies \(V_0(K)=V_0(\bar K)=0\) and
+the vanishing of \(\tau,\varepsilon\) and \(\Upsilon\)
+\cite[Corollary~5.1]{HomSurvey}.
+
+The companion \(K'\) inherits the two \(V_0\) values through the
+oriented zero-surgery identification. In the unique torsion
+\(\operatorname{Spin}^c\) structure, the two correction terms are
+\[
+ d_{1/2}(Y_K)=\tfrac12-2V_0(K),\qquad
+ d_{-1/2}(Y_K)=-\tfrac12+2V_0(\bar K).
+\]
+These formulas combine Ozsv\'ath and Szab\'o's
+Proposition~4.12 with Ni and Wu's \(+1\) formula, using
+\(S^3_{-1}(K)=-S^3_1(\bar K)\)
+\cite{OSd}\cite[Proposition~1.6]{NiWu}. Hom's splitting criterion
+therefore also gives the ordinary stable class of the unknot for
+\(K'\) \cite[Proposition~3.11]{HomSurvey}. The direct-summand
+calculation on \(K\) and Hom's criterion for \(K'\) give the
+unknot tower exponents \(V_s=\max(0,-s)\), \(H_s=\max(0,s)\)
+for each knot. For a positive reduced slope \(p/q\) and
+\(0\le i<p\), both corrections in Ni and Wu's rational-surgery
+formula vanish. Reflection gives the negative-slope conclusion
+in the reflected meridian and Seifert-longitude labels. Thus
+the ordinary correction terms of all nonzero rational surgeries
+on either knot agree with the corresponding unknot surgery.
+The displayed torsion calculation uses the full filtered complex
+of \(K\), and involutive concordance invariants use the additional
+conjugation map \cite[Remark~1.1 and \S3.4]{HomSurvey}.
 
 \paragraph{The opposite double points.}
 Realize the two changes simultaneously and cap the inner unknot by
@@ -862,7 +1022,8 @@ turns has a narrower scope.
 \section{A genus saving in a specified surgery sphere}
 
 The native construction supplies the ambient \(M\) before seeking
-a surface. In the minus Miller--Schupp example of \wex, start with
+a surface. The smooth recognition of the marked minus Miller--Schupp
+sphere remains open. In this example of \wex, start with
 \(Y=\#^2(S^1\times S^3)\) and the original framed circle surgeries
 on the ordered words
 \[
@@ -1054,12 +1215,18 @@ unimodular indefinite binary form. This is the hyperbolic plane
 scaled by nine, whose discriminant has an isotropic element of order
 nine. The marked boundary has no such element.
 
-For any character in \(C\) the genus-one bound on the absolute
-Casson--Gordon signature is four. Gilmer's exterior argument uses
-the integral meridian, the homology of the surface exterior and a
-primitive kernel curve on the punctured torus. These hold in the
-marked integral homology ball. The required subquotient and the
-extension argument are detailed in \cite{ESDnew,Gilmer,Lee}.
+The absolute Casson--Gordon signature at \(1\) of each order-three
+boundary character represented by \(C\) is bounded by four.
+Lee's preprint gives the extending-character estimate in the
+ordinary ball and identifies the subquotient in an arbitrary
+compact oriented cover with rational homology sphere boundary
+\cite[Lemma~3.1 and Proposition~3.8]{Lee}. Its subquotient
+description is the part of the linking-form argument used here.
+For the integral homology ball, the branch's replay adapts Gilmer's
+exterior and round-handle argument using the integral meridian,
+exterior homology and a primitive kernel curve on the punctured
+torus. This supplies the bound for the present filling, allowing an
+extension of order a power of three \cite{ESDnative,Gilmer}.
 The slice stevedore pattern contributes zero on its order-three
 characters. In the satellite formula the two lifts of the infection
 axis give opposite generators and both trefoil signatures at the
@@ -1247,6 +1414,12 @@ The returning-edge, fixed-collar and native compression calculations
 use checkout \texttt{7d7a0b949290} with the marked working-tree inputs
 identified in the register. They give obstructions to specified
 constructions and leave sliceness open.
+The review integration on 29 November uses checkout \texttt{9f16ccf}, which
+contains the Claude Cowork review and brainstorm, with OpenAI Codex
+assistance. Serving metadata for the revision was unavailable.
+The definite-disk and ordinary Floer transfers use the marked
+Table~11 row and the cited primary passages. The reported
+companion computations in \cite{Niedbala} are external evidence.
 
 \begin{thebibliography}{99}
 \bibitem{FGMW} M.~Freedman, R.~Gompf, S.~Morrison and K.~Walker,
@@ -1254,12 +1427,43 @@ constructions and leave sliceness open.
 Poincar\'e conjecture}, Quantum Topol.\ 1 (2010), 171--208.
 \bibitem{DG} N.~M.~Dunfield and S.~Gong,
 \textit{Ribbon concordances and slice obstructions: experiments and examples},
-\href{https://arxiv.org/pdf/2512.21825}{arXiv:2512.21825},
-Theorem~5.14 and Table~11.
+\href{https://arxiv.org/abs/2512.21825v1}{arXiv:2512.21825v1},
+Theorems~5.9 and~5.14 and Table~11.
 \bibitem{DLS} N.~M.~Dunfield, R.~Lipshitz and D.~Sch\"utz,
 \textit{Local equivalence and refinements of Rasmussen's \(s\)-invariant},
-\href{https://arxiv.org/pdf/2312.09114}{arXiv:2312.09114},
+\href{https://arxiv.org/abs/2312.09114v3}{arXiv:2312.09114v3},
 Proposition~6.28.
+\bibitem{ManolescuSurvey} C.~Manolescu, \textit{From knots to four-manifolds},
+\href{https://arxiv.org/abs/2601.05425v2}{arXiv:2601.05425v2}, Section~7.3.
+\bibitem{Nakamura} K.~Nakamura, \textit{Trace embeddings from zero
+surgery homeomorphisms},
+\href{https://arxiv.org/abs/2203.14270v1}{J. Topol.\ 16 (2023), 1641--1664}.
+\bibitem{RenTorus} Q.~Ren, \textit{Lee filtration structure of torus links},
+\href{https://doi.org/10.2140/gt.2024.28.3935}{Geom. Topol.\ 28 (2024), 3935--3960}.
+\bibitem{RenSqOne} Q.~Ren, \textit{Adjunction inequality for spatially
+refined \(s\)-invariants},
+\href{https://arxiv.org/abs/2502.20728}{Pacific J. Math.\ 344 (2026), 145--150}.
+\bibitem{Niedbala} D.~Niedbala Giraudin, \textit{The knot
+\(17nh_{0010647}\) is not smoothly slice},
+\href{https://hexagonmath.org/2611.00989v1}{Hexagon 2611.00989v1}
+(24 November 2026), preprint.
+\bibitem{OliveiraSmith} T.~Oliveira-Smith, \textit{A Dunfield--Gong 4-sphere
+is standard}, \href{https://arxiv.org/abs/2603.23717v1}{arXiv:2603.23717v1}.
+\bibitem{KegelSpreer} M.~Kegel and J.~Spreer, \textit{The search for
+exotic knot traces}, \href{https://arxiv.org/abs/2603.22438v2}{arXiv:2603.22438v2}.
+\bibitem{GompfStein} R.~E.~Gompf, \textit{Handlebody construction
+of Stein surfaces},
+\href{https://arxiv.org/abs/math/9803019}{Ann. of Math.\ 148 (1998), 619--693},
+Proposition~2.3.
+\bibitem{EliashbergTight} Y.~Eliashberg, \textit{Contact 3-manifolds twenty
+years since J.~Martinet's work},
+\href{https://doi.org/10.5802/aif.1288}{Ann. Inst. Fourier 42 (1992), 165--192}.
+\bibitem{GZball} H.~Geiges and K.~Zehmisch,
+\textit{How to recognise a 4-ball when you see one},
+\href{https://arxiv.org/abs/1104.1543}{M\"unster J. Math.\ 6 (2013), 525--554}.
+\bibitem{Agol} I.~Agol, \textit{Ribbon concordance of knots is a partial
+ordering},
+\href{https://doi.org/10.1090/cams/15}{Commun. Amer. Math. Soc.\ 2 (2022), 374--379}.
 \bibitem{WEX} E.~B.~Baker III, working manuscript prepared for the author,
 \href{run:../07_counterexample_tests/01_examples/marked_surfaces_and_signed_knot_tests.pdf}
 {\textit{Marked surfaces in a presentation-sphere puncture and a signed
@@ -1316,6 +1520,9 @@ nonalternating 16-crossing block 0, entry 68,278.
 \href{https://arxiv.org/abs/2305.16271}{arXiv:2305.16271}, Section~12.2.
 \bibitem{NiWu} Y.~Ni and Z.~Wu,
 \href{https://arxiv.org/abs/1009.4720}{arXiv:1009.4720v2}, Proposition~1.6.
+\bibitem{HomSurvey} J.~Hom, \textit{A survey on Heegaard Floer homology and
+concordance}, \href{https://arxiv.org/abs/1512.00383v3}
+{J. Knot Theory Ramifications 26 (2017), 1740015}.
 \bibitem{COP} J.~C.~Cha, K.~E.~Orr and M.~Powell,
 \href{https://doi.org/10.1007/s00209-019-02293-x}{Math. Z.\ 294 (2020), 519--553}.
 \bibitem{Wallgeometry} R.~Schneiderman,
@@ -1344,8 +1551,13 @@ Proposition~1.14, Theorem~4.11 and Corollary~4.15.
 \href{https://arxiv.org/abs/math/0110170}{Adv. Math.\ 173 (2003), 179--261}.
 \bibitem{OwensStrle} B.~Owens and S.~Strle,
 \href{https://www.maths.ed.ac.uk/~v1ranick/papers/owens.pdf}{Adv. Math.\ 200 (2006), 196--216}.
-\bibitem{Lee} S.-J.~Lee,
-\href{https://borowiecki.dev/pdf/2610.40183}{arXiv:2610.40183v2}, Lemma~3.1 and Proposition~3.8.
+\bibitem{Lee} S.-J.~Lee, \textit{Linking-form splittings and
+four-dimensional genera of knots},
+\href{https://arxiv.org/abs/2610.40183v2}{arXiv:2610.40183v2}, preprint,
+Lemma~3.1 and Proposition~3.8.
+\bibitem{ESDnative} E.~B.~Baker III, \textit{Replay of the rank-two lattice
+and order-three characters}, research review prepared for the author,
+series~2, investigation~09, ESD-E23 (29 November 2026).
 \bibitem{Gilmer} P.~Gilmer,
 \href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gilmer.pdf}{Invent. Math.\ 66 (1982), 191--197}, Theorem~1 and Lemma~2.
 \bibitem{Litherland} R.~A.~Litherland,

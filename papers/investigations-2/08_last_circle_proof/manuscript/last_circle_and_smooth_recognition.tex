@@ -28,19 +28,16 @@ that current. A strict upper bound on its largest boundary density excess
 would give a smooth collar all along the circle. The density gap also
 makes this a finite family of tests at one scale on one current. We
 show that a single exterior area measurement detects the entire collar.
-Independently, positive characteristic action on a smooth four-ball
-enclosing the zero circle gives a cap-relative positive replacement.
-For a nonsymmetric translation of the critical Gerig sphere, one
-continued periodic orbit gives the least action mean on the entire
-boundary. We compute the radius adjustment restoring zero action and
-the sharp leading cost of a contact perturbation. A measured collar
-realizes such perturbations on the original smooth ball. On a separate
-toric collar we find the exact width threshold for a positive boundary
-among all admissible angular graphs, using a pair of Lagrangian tori
-to obstruct every smaller width. Where the
-full closed birth core is given, a separate exact deformation removes
-the original circle through one controlled death inside every
-neighborhood of that core.
+If an enclosing three-sphere has positive characteristic action for
+all invariant measures, its exterior compactifies to a smooth ball
+at the pole. Under a cylindrical choice of almost complex structure,
+the chamber current stays on the inner side of this sphere. Thus an
+enclosing ball with this action property exists precisely on the
+standard smooth type. On the explicit birth model the Hamiltonian
+circle action determines the local holomorphic leaves. Their ends
+illustrate how opposite winding numbers can occur at a twisted zero.
+We distinguish the data giving a positive replacement from those
+giving a deformation through a single controlled death.
 \end{abstract}
 
 \section{What a proof on every smooth type requires}
@@ -183,6 +180,27 @@ has the same numerical \(\beta_u\) and the same circle. Integration on
 a spanning two-chain inside the fixed core gives \(P_\lambda=P/\lambda^2\).
 The conformal class may vary. A bound by \(P\) alone across these data
 cannot force the circle to disappear.
+
+\paragraph{What changes at cap degree one.}
+Let \(S\) be the normal meridian oriented by \(C\cdot S=1\). An
+embedded closed holomorphic curve of cap degree one represents
+\([L]+m[S]\) off \(Z\). Its square is one, and the canonical class
+pairs as \(-3+2m\) on it. Adjunction identifies \(m\) both with its
+genus and with its intersection with \(C\). The degree-one spheres
+therefore avoid \(C\). Those through \(x\in L\) sweep an open subset
+of \(Y\setminus\{x\}\), parametrized by their complex tangent
+directions at \(x\). The \linesdraft{} proves that its complement
+meets every sufficiently small sphere about \(x\).
+
+There is a Taubes current through every two prescribed distinct
+points off \(Z\) in the chamber of determinant \(5h\). The proof
+uses two spinor evaluations at fixed perturbation parameter and
+the convergence of their zero sets. On a sphere in the pencil,
+the two incidence conditions force that sphere as a component,
+since the total intersection with it is only one. The remainder
+is a degree-zero component. These statements concern support.
+They permit different remainders for different limits, and leave
+open the behavior of the curves approaching \(Z\).
 
 \section{A gap at the worst point of one current}
 
@@ -472,66 +490,172 @@ frame. A fixed disk still requires integer winding zero. A smooth disk
 obtained this way has no prescribed relation to the holomorphic
 normalization or pointwise positivity of the original form on its interior.
 
-\begin{proposition}[An enclosing ball with positive action]\label{prop:contact-ball}
-On the original puncture, let \(B\) be a smoothly parametrized closed
-four-ball containing the entire zero set in its interior, disjoint
-from the fixed end and its attaching collar. Write \(H=\partial B\)
-with its outward orientation and \(d\alpha=\omega\) on the puncture.
-For a positive volume form \(v\) on \(H\), define
-\(\iota_X v=\omega|_H\), and let \(\Phi_t\) denote its flow.
-If every invariant probability measure has
-\(\int_H\alpha(X)\,d\mu>0\), there is a smooth closed positive
-replacement equal to \(\omega\) on a collar of \(H\) and throughout the
-exterior. In particular the given marked puncture admits a zero-free
-pole form for a suitable compactifying conformal class.
+\begin{proposition}[Exterior rigidity from positive action]\label{prop:contact-ball}
+Let \(M\) be a closed oriented smooth integral homology four-sphere.
+On \(X=M\setminus\{p\}\), suppose the closed form \(\omega=d\alpha\) is
+symplectic with the given orientation off its zero set \(Z\) and is
+exactly standard on the marked end. Let \(H\subset X\setminus Z\) be
+a smoothly embedded three-sphere, oriented as the boundary of the
+compact side \(V\subset X\), with \(Z\subset\operatorname{int}V\).
+For a positive volume form \(v\) on \(H\), let
+\(\iota_Kv=\omega|_H\). Suppose \(\int_H\alpha(K)\,d\mu>0\) for every
+invariant probability measure of \(K\). Then \(H\) has an outward
+contact primitive with the standard tight contact structure. The
+exterior \(E=X\setminus\operatorname{int}V\) is symplectomorphic,
+relative to the standard end, to the complement of the interior of a
+symplectically embedded star-shaped domain in \(\R^4\). In particular,
+\(E\cup\{p\}\) is a smooth closed ball, and \(H\) is ambient isotopic to
+the boundary of a coordinate ball centered at \(p\).
+
+If \(V\) is a smooth ball, its interior can be replaced by a smooth
+positive closed form on the original puncture, with agreement on an
+open collar of \(H\) and throughout \(E\). This gives a zero-free pole
+form for a suitable compactifying conformal class on the marked sphere.
 \end{proposition}
 \begin{proof}
-Put \(g=\alpha(X)\). For some \(T>0\), its time average \(G_T\) has
+The sphere separates since \(H_3(M;\mathbb Z/2)=0\). In the
+Mayer--Vietoris sequence for the two compact sides the fundamental
+class of \(M\) maps to the fundamental class of \(H\). It follows that
+each side has the integral homology of a ball. By excision of a small
+marked pole ball, the exterior truncated at its boundary \(S_R\) is an
+integral homology cobordism \(W\) from \(H\) to \(S_R\).
+
+Put \(g=\alpha(K)\) and write \(\Phi_t\) for the flow of \(K\). For
+some \(T>0\), its time average \(G_T\) has
 positive minimum on \(H\). Otherwise empirical measures over intervals
 of unbounded length started at nonpositive averages have an invariant
 weak limit of nonpositive action. On \(H\) define
 \[
  f_T=T^{-1}\int_0^T(T-t)\,g\circ\Phi_t\,dt .
 \]
-Then \(g+Xf_T=G_T\). Extend \(f_T\) to a collar and put
-\(\lambda=\alpha+df_T\). The associated Liouville field points out of
-\(B\) since \(\lambda\wedge\omega|_H=G_T v>0\).
-Conversely an outward primitive gives strict positivity for all
-invariant probabilities since \(H^1(H)=0\). This is the positive
-case of McDuff's criterion \cite[Theorem~5.2]{McDuff1987Convex}.
+Then \(g+Kf_T=G_T\). Extend \(f_T\) to a collar. The Liouville field of
+\(\alpha+df_T\) points out of \(V\) since its primitive gives
+\((\alpha+df_T)\wedge\omega|_H=G_Tv>0\). Conversely, the restriction
+of any outward primitive differs from \(\alpha|_H\) by an exact form,
+which integrates to zero on \(K\) against every invariant measure.
+This is the positive case of McDuff's criterion
+\cite[Theorem~5.2]{McDuff1987Convex}.
 
-The complement of \(B\) out to a standard end sphere is a strong
-symplectic cobordism from \(H\) to the standard contact \(S^3\).
-It is the original homotopy sphere with two smoothly parametrized balls
-removed. In this case the ordinary monopole Floer cobordism maps act
-as the identity on the sphere groups, over \(\mathbb F_2\)
-\cite[p.~4 of the preprint]{Gerig2021Homotopy}. Echeverria's
-naturality theorem sends the standard nonzero contact class to the
-inner contact class in the canonical spin-c structure
-\cite[Theorem~1, Corollaries~2 and~4]{Echeverria2020Naturality}.
-Thus the latter is nonzero and the oriented contact sphere is tight.
+The collars make \(W\) a strong symplectic cobordism, concave at \(H\)
+and convex at the standard contact sphere \(S_R\). In the reversed
+boundary order \(-S_R\to-H\), the bar monopole Floer map has multiplier
+one because the intersection form has rank zero and \(b_1(W)=0\).
+The projection from the bar flavor onto the to flavor on each
+three-sphere commutes with the cobordism map. The map on the to towers
+is surjective and preserves the absolute grading since
+\(c_1^2=\chi(W)=\sigma(W)=0\). Each tower is one-dimensional in each
+supported degree, so the map is an isomorphism over \(\mathbb F_2\)
+\cite[Propositions~3.3.1 and~39.1.2]{KronheimerMrowka2007Monopoles}.
+Here \(H^2(W;\mathbb Z)=0\), so this is the map in the unique spin\(^c\)
+structure, the canonical symplectic one. Echeverria's naturality
+sends the nonzero standard contact class to the class of \(H\), which
+is therefore nonzero and tight
+\cite[Theorem~1 and Corollaries~2 and~4]{Echeverria2020Naturality}.
 
-Eliashberg identifies this contact structure with the standard one and
-gives smooth extension of a boundary diffeomorphism over the four-ball
-\cite[Theorems~2.1.1 and~2.4.1]{Eliashberg1992Contact}. In a
-coorientation-preserving contact parametrization of \(H\), the form
-\(\lambda|_H\) becomes \(k\lambda_0\), where \(k>0\) and \(\lambda_0\)
-is the standard radial primitive on the unit sphere. The radial graph
-of \(\sqrt{k}\) bounds a smooth star-shaped ball inducing this
-primitive. Liouville flow matches the collars with primitive
-\(e^t k\lambda_0\). Extend the inner collar identification over the
-two parametrized balls and pull back the standard form. The seam agrees
-on an open collar, giving the required endpoint and the original marked
-end. Apply the recognition result of Section~1.
+By Eliashberg's classification
+\cite[Theorem~2.1.1]{Eliashberg1992Contact}, choose an oriented contact
+parametrization in which the primitive on \(H\) becomes
+\(k\lambda_0\), for \(k>0\) and the standard radial primitive
+\(\lambda_0\) on the unit sphere. The radial graph of \(\sqrt{k}\)
+bounds a smooth star-shaped ball \(D\). Its Liouville collar and that
+of \(H\) both have primitive \(e^s k\lambda_0\). Glue \(D\) to \(E\)
+along these collars to obtain a symplectic puncture \(X'\) with
+\(H_2(X';\mathbb Z)=0\) and the original standard end.
+Truncate \(X'\) at a round sphere in its standard end and glue its core
+in place of the matching round ball in a split product of two
+equal-area symplectic two-spheres. Take their areas large enough that
+the product of area disks complementary to the two factor spheres
+contains the round ball and its collar. Mayer--Vietoris gives the factor
+classes as generators of the second homology, so every spherical
+period is an integral multiple of their common area. Gromov's relative
+splitting extends the prescribed product identification near the two
+spheres. Removing them and pasting on the standard tail gives a
+symplectomorphism \(X'\to\R^4\) equal to the marked chart sufficiently
+far out
+\cite[\S2.4.A$'_1$--A$'_2$, p.~337]{Gromov1985PseudoHolomorphic}.
+Restrict to the exterior of the image of \(D\) and compactify in the
+marked end. In standard \(S^4\) the complement of the actual embedded
+smooth ball is a smooth ball by the disc theorem
+\cite[Theorem~B]{Palais1960Extending}. This identifies \(E\cup\{p\}\) as
+an embedded ball in the original \(M\). Parametrize it with center
+\(p\), shrink it in its own coordinates, and extend the isotopy to
+\(M\).
+
+If \(V\) is a ball, the collar identification with \(D\) extends over
+the parametrized balls by boundary diffeomorphism extension and collar
+uniqueness \cite[Theorem~2.4.1]{Eliashberg1992Contact}. Pull back the
+standard form from \(D\). It agrees with \(\omega\) on an open collar,
+so the compactifying construction of Section~1 applies on the
+original puncture.
 \end{proof}
 
-Linear interpolation gives a path of closed forms relative to the
-exterior. Control of singularities along this path would require
-additional input. The contact argument does not require any regularity
-or disk property of the chamber current. The exterior end sphere
-itself has positive contact action, but a proof that its compact
-inside is a smooth four-ball on every input would already be a
-recognition result.
+The proposition identifies \(V\) with \(M\) minus an open coordinate
+ball. For any given form with this exact end, a positive-action
+\emph{ball} exists if and only if \(M\) is standard. In the standard
+case a sufficiently distant end sphere has positive Hopf action, and
+its inside is a ball by the disc theorem applied to the pole ball.
+Conversely a positive-action ball gives recognition. The construction
+of a positive-action ball on each smooth homotopy type is therefore
+equivalent to recognition. A positive-action sphere alone can be the
+end sphere on any input. In the positive-action ball case, linear
+interpolation to the replacement is a path of closed forms relative to
+the exterior. Control of its singularities is a further condition.
+
+An integral homology four-sphere with nontrivial fundamental group
+provides a scope test. A null-homotopic embedded zero circle in its
+core still fits inside a smooth ball by the same general-position
+argument. Whenever a ball encloses the entire zero set of such a
+standard-ended form, its boundary has an invariant probability of
+nonpositive action. Otherwise exterior rigidity and van Kampen would
+give \(\pi_1(M)\cong\pi_1(V)=0\). This test is conditional on the
+ball-enclosed zero set. It distinguishes that premise from simple
+connectivity of the input.
+
+\begin{proposition}[Containment for a contact-type collar]
+\label{prop:contact-containment}
+In the prepared cap of Section~2, suppose a positive-action sphere
+as in Proposition~\ref{prop:contact-ball} and its two-sided Liouville
+collar \((-\delta,\delta)\times H\) lie in the cap-free core, away
+from the retained zero tube and the fixed cap germ. Choose \(\delta\)
+small enough that the collar extends slightly further there. Write the
+form as \(d(e^s\lambda_H)\), where \(s\) increases outward. Take
+the chamber current for an adapted \(J\) with
+\(J\partial_s=R_{\lambda_H}\) and \(J\ker\lambda_H=\ker\lambda_H\)
+on this collar. Its support lies on the inside of the collar, with
+possible accumulation at its inner edge or at \(Z\).
+\end{proposition}
+\begin{proof}
+Choose a \(d\lambda_H\)-compatible complex structure on the contact
+planes, constant in \(s\), and extend the resulting compatible \(J\)
+by interpolation outside the displayed collar. The metric
+\(\bar\omega(\cdot,J\cdot)\) there makes \(\bar\omega\) self-dual.
+It patches with the old metric where \(J\) is unchanged by a positive
+conformal factor, keeping the zero tube and integrable cap. The
+chamber construction of Section~2 then applies for these prescribed
+adapted data.
+
+For any regular collar level \(s_0\), truncate the proper
+normalization of each component of \(C\) to the exterior side of that
+level \cite[Definition~1.1 and \S7(d)]{Taubes1999SelfDualHarmonic}.
+The resulting pieces are compact since the exterior is disjoint from
+\(Z\) and \(C\) avoids a neighborhood of \(L\). On a boundary curve,
+if \(\nu\) is an outward normal vector tangent to the piece, its
+positive boundary tangent is \(J\nu\). On the normalization this
+identity is read after applying its holomorphic parametrization. Hence
+\(\lambda_H(J\nu)=ds(\nu)<0\). On the cutting sphere the restriction
+of a primitive of \(\bar\omega\) on \(Y\setminus L\) differs from
+\(e^{s_0}\lambda_H\) by an exact form. Stokes thus gives strictly
+negative area for a piece with boundary and zero area for a closed
+piece. Every nonempty piece has positive area by compatibility and
+nonconstancy. This excludes all exterior pieces. Taking regular
+levels to the inner edge gives the claimed containment.
+\end{proof}
+
+Containment bounds where a chamber current for the specified \(J\) can
+lie. The argument requires an actual outward contact collar and leaves
+the construction of such a collar on a prescribed enclosing ball open.
+The width-dependent obstruction below uses the characteristics of the
+actual retained tube.
 
 There is a stable obstruction to locating \(H\) close to the thin
 model tube. At \(N=R\) the outward orientation near the equator is
@@ -558,7 +682,88 @@ sphere for Proposition~\ref{prop:contact-ball} must leave both of these
 local classes. The open geometric problem is to find one smooth enclosing
 ball with positive action for all invariant measures on the same boundary.
 
-\subsection{A signed disk test on the standard control}
+\section{Direct nonvanishing and the remaining geometric question}
+
+A direct construction on the puncture can circumvent the disk problem.
+Fix one coefficient \(u\) and choose a global trial primitive \(A\)
+with the prescribed corrected end. Suppose the true form is
+\(\omega_u=d(A+a)\) with the decay of the weighted pole solution,
+in particular \(\int_{r=T}a\wedge da\to0\) and \(da\in L^2\).
+Stokes applied to \(da\wedge da\) gives equality of the two chiral
+\(L^2\) norms of \(da\), hence
+\[
+ \|\omega_u-P^+dA\|_{2}=\|P^-dA\|_{2}.
+\]
+The residual includes the compact core and the entire corrected tail.
+On a conformally Euclidean chart a component of the self-dual closed
+form in a constant self-dual direction is harmonic. Its local radial
+average equals its center value. Testing the trial against that kernel
+and paying its \(L^2\) norm times the residual gives a rigorous signed
+lower bound. On the boundary of a compact subdomain a uniform positive
+bound extends across the interior by the minimum principle. A cover may
+use different target projections, while every subdomain must use the same
+source coefficient \(u\). General charts need their own verified local
+estimates. The \master{} proves the end and covering error estimates.
+The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pdf}{marked atlas}
+gives an individual test and identifies the exterior matching conditions
+that have defeated the trials so far.
+
+For an endpoint, Proposition~\ref{prop:outward-repair} asks for a
+suitable nonnegative primitive on one enclosing ball.
+Proposition~\ref{prop:collar-distance} instead accepts an approximate
+contact differential and a measured two-sided collar. A signed test
+reduces to finitely many periods near the specified nondegenerate
+minima. Producing a ball with a verified margin on arbitrary smooth
+type remains open.
+Corollary~\ref{cor:critical-rim}
+requires a marked boundary two-form on a smoothly parametrized ball.
+Proposition~\ref{prop:thin-death} additionally models its whole interior
+to control the path from the given form. A bound
+on \eqref{eq:whole-tube} selects a collared current. Using that current
+for removal still requires interior geometry and a relative construction.
+Proposition~\ref{prop:contact-ball} gives a positive endpoint directly
+once one smoothly identified enclosing ball has the required boundary
+dynamics. A direct pole estimate seeks one residue surviving the entire
+puncture. The same smooth type, cap and pole data must be tracked through
+each proposed construction. An individual marked example can distinguish
+proposed bounds. The universal conclusion requires a successful construction
+on every type.
+
+\paragraph{Scope and provenance.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance on
+29 November 2026 from the reviewed working manuscripts based on
+\texttt{2056b01fbdb8} and the numbered strategy note in the working tree
+at \texttt{6949662ad1be}. Exact serving variant and effort unavailable.
+The pole, cap, component and fixed-current density statements retain
+their owners' mathematical replay status. Proposition~\ref{prop:selection}
+rearranges the quantifiers of that density criterion. A strict upper estimate
+for a suitable preparation on each smooth type is open.
+The \href{../07_counterexample_tests/02_invariants/genus_pole_and_centered_twistor_tests.pdf}{pole and genus comparisons}
+give the dilation controls. The branch reference index links the
+primary readings, detailed arguments and independent replays.
+
+The 29 November revision at base \texttt{fe5ddadc2805} adds the
+whole-tube estimate, relative smooth disk criterion and contact-boundary
+argument. A second revision at \texttt{7d7a0b949290} adds the shifted
+return, fixed-core degree, controlled relative death and boundary-only
+filling, and outward perturbation of a nonnegative primitive.
+The third revision on the same working base adds
+Sections~\ref{sec:marginal-return} and~\ref{sec:boundary-distance},
+including the whole-boundary correction, the first-order cost for
+several periods, and the variable-width graph and Lagrangian
+obstruction in Section~\ref{sec:radial-gap}. The dated LCP register identifies the independent mathematical
+replays and the hypotheses still open on arbitrary inputs.
+
+The present integration develops the enclosing-sphere and degree-one
+arguments proposed in the review based on \texttt{9f16ccf}, and the
+disk-neighborhood question in the subsequent decision program
+(\texttt{03a96ea}). The general implications are in the main text.
+The appendices give exact constructions on specified models, including
+the distinction between a disk germ and the full birth core.
+The separate marked-cap manuscript proves the pointed-current result.
+
+\appendix
+\section{A signed disk test on the standard sphere}
 
 Gerig's actual matched Example~1.7
 \cite[Example~1.7]{Gerig2021Homotopy} distinguishes a condition on
@@ -619,6 +824,137 @@ chart \(y=\operatorname{diag}(1,1,1,-1)x/|x|^2\) in the physical
 Cartesian end, and signed residue \(dy_1\wedge dy_2-dy_3\wedge dy_4\)
 fixed. The marked projective cap lies beyond the entire construction. The question is
 where the support of a relative construction can end.
+
+\subsection{The quotient equation for an isometric circle action}
+
+Let a circle act isometrically on an oriented Riemannian four-manifold
+\((X,g)\), preserving a closed self-dual form \(\omega\). With generator
+\(\xi\), Cartan's formula gives \(d\iota_\xi\omega=0\). If \(H^1(X;\mathbb R)=0\),
+there is a global \(H\) with \(dH=\iota_\xi\omega\). This function is
+invariant since \(dH(\xi)=0\). Where \(\omega\ne0\) and \(\xi\ne0\), the
+adapted \(J\) satisfies \(\nabla_g H=(|\omega|_g/\sqrt2)J\xi\). The gradient
+is invariant, so its trajectories saturate under the action to local
+\(J\)-holomorphic cylinders. On the nonfixed locus, a critical point of
+\(H\) is exactly a zero of \(\omega\). Every fixed point is critical,
+regardless of the value of \(\omega\).
+
+On the free quotient let \(h\) be the horizontal metric, \(W=|\xi|_g\),
+and \(\vartheta=W^{-2}g(\xi,\cdot)\) the connection. Use the quotient
+orientation \(dV_g=W\vartheta\wedge dV_h\), suppressing pullbacks.
+Then \(W\vartheta\) is a unit covector, so self-duality and contraction
+with \(\xi\) give
+\[
+ \omega=\vartheta\wedge dH+W^{-1}*_h dH,
+ \qquad d(W^{-1}*_h dH)+F\wedge dH=0,\qquad F=d\vartheta .
+\]
+In a local circle coordinate \(\tau\), \(\vartheta=d\tau+A\) and
+\(F=dA\) on the quotient. The second equation has principal part
+\(W^{-1}\Delta_h H\) after division by \(dV_h\), and has no zeroth-order
+term. The strong maximum principle \cite[Theorem~3.5]{GilbargTrudinger2001Elliptic}
+makes any interior local extremum locally constant. A transverse
+near-symplectic form therefore has no such extremum on the free
+quotient. The same local equation and conclusion hold on a finite
+slice cover at a nonfixed exceptional orbit, where \(W>0\).
+At a transverse zero with \(\xi\ne0\), the map
+\(D\omega\) takes the normal three-plane isomorphically to \(\Lambda_g^+\),
+and \(\iota_\xi\) takes \(\Lambda_g^+\) isomorphically to the horizontal
+covectors. Thus the Hessian is nondegenerate normally to the orbit.
+Its trace vanishes in the quotient equation at the critical point,
+giving a Morse--Bott saddle of index one or two.
+
+\subsection{The circle action and its holomorphic leaves}\label{sec:gerig-circle-leaves}
+
+On the raw core of Gerig's example \cite[Example~1.7]{Gerig2021Homotopy},
+the unitary action \((z,w)\mapsto(e^{-2i\psi}z,e^{i\psi}w)\), with
+\(\psi\) of period \(2\pi\), preserves \(\mu_G\). Its generator is
+\(\xi=(-2iz,iw)\). For the convention \(\iota_\xi\mu_G=dH\), put
+\[
+ H=-\epsilon |z|^2+\tfrac{\epsilon}{2}|w|^2+\tfrac12|z|^4
+   -\tfrac32|z|^2|w|^2+\tfrac14|w|^4+R_G\Re(zw^2).
+\]
+Indeed, \(\iota_\xi\sigma=d(|z|^2-|w|^2/2)\), and contraction of the
+mixed term gives \(R_G\,d\Re(zw^2)-|z|^2d|w|^2
+-(|w|^2/2)d|z|^2\). The actual form on the core has moment \(\kappa H\).
+For the positive Euclidean orientation, set
+\(f=|\mu_G|_{g_0}/\sqrt{2}\), where \(g_0\) is the Euclidean metric.
+The Euclidean adapted structure satisfies \(\mu_G(u,v)=f g_0(Ju,v)\),
+so \(\nabla_{g_0}H=f J\xi\). Invariance implies
+\([\xi,\nabla_{g_0}H]=0\). Off the origin and the zero circle these
+fields span a rank-two integrable \(J\)-invariant distribution. Its
+local cylindrical leaves are saturations of gradient trajectories by
+the circle action. Along a nonconstant trajectory \(H\) strictly
+increases.
+
+The core has two critical loci for \(H\): the origin, where \(\xi=0\),
+and the zero circle. The other zero circle of the unrestricted polynomial
+has \(|z|=R_G\) and \(|w|^2=R_G^2-\epsilon\), outside the core in the
+matching regime \(R_G>\sqrt{2\epsilon}\). At the origin the Hessian is
+\(\operatorname{diag}(-2\epsilon,-2\epsilon,\epsilon,\epsilon)\).
+On the invariant plane \(w=0\), \(H=-\epsilon|z|^2+|z|^4/2\).
+The disk \(w=0,\ |z|<\sqrt\epsilon\) is the descending manifold of the
+origin for the negative gradient in the core. There \(J=-i\), so the
+positive disk orientation is clockwise on its boundary and its area is
+\(\kappa\pi\epsilon^2/2\).
+
+Put \(a=\sqrt\epsilon\) and near the circle use the cover
+\(z=(a+r)e^{i\theta}\), \(w=e^{-i\theta/2}(u+iv)\), with
+\(\theta\) of period \(4\pi\). A deck step adds \(2\pi\) to \(\theta\)
+and sends \((r,u,v)\) to \((r,-u,-v)\). The normal Hessian in these
+orthonormal directions at the circle is
+\[
+ \operatorname{diag}\bigl(4\epsilon,
+       2(R_G a-\epsilon),-2(R_G a+\epsilon)\bigr).
+\]
+For \(R_G>a\) this is Morse--Bott of index one. The negative eigenline
+is the \(v\)-line, which changes sign under the deck step. It is also the
+distinguished line of the near-symplectic derivative: at \((a,0)\),
+contracting the derivative of \(\kappa\mu_G\) with the clockwise unit
+tangent gives \(\kappa\operatorname{diag}(2a,R_G-a,-R_G-a)\).
+Thus the distinguished line is nonorientable and the circle is twisted.
+
+In the cover the gradient equations for \((r,u,v)\) are independent
+of \(\theta\). They form a smooth three-dimensional system with a
+hyperbolic equilibrium at zero and the displayed Hessian as its
+linearization. The
+local stable manifold theorem \cite[Theorem~9.4]{Teschl2012ODE} gives a two-dimensional unstable manifold and a
+one-dimensional stable manifold. Their small links meet each local
+outgoing or incoming trajectory once, respectively: in graph
+coordinates the squared radius has strictly positive derivative on the
+unstable manifold and strictly negative derivative on the stable manifold.
+The deck step reflects the unstable link and interchanges the two stable
+branches. Its two fixed trajectories on the unstable link lie in
+\(w=0\). After saturation by the action there is consequently an interval
+of outgoing end germs, with the inner disk and the outer planar annulus
+at its endpoints, and one incoming germ. This interval parametrizes
+trajectories by a link transverse to the gradient flow.
+
+On the two planar germs the stabilizer has order two, as on the zero
+circle itself. The other germs have trivial stabilizer away from the
+circle, so an orbit limiting to the circle covers it twice. Since the
+orientation of a leaf is \((\xi,\nabla_{g_0}H)\), the oriented boundary
+windings about the clockwise zero circle are \(+1\) at the two planar
+ends, \(+2\) for an interior outgoing germ, and \(-2\) for the incoming
+germ. These are degrees of the limiting orbit parametrizations.
+
+On the first matching shell, the term \(d(B\alpha)\) is invariant and
+contributes \(-B\alpha(\xi)\) to the moment before scaling. There is an
+equivariant choice of the later Taubes matching as well
+\cite[\S2, (2.11)--(2.16)]{Taubes2006VanishingCircles}. Its radial cutoffs
+and linear mixed term are invariant. Averaging the primitive of the
+invariant quadratic remainder over the unitary circle preserves its
+exterior derivative and its norm bound on the round shell. The
+standard end and its projective cut inherit the unitary action. For an
+invariant compatible structure agreeing with the Euclidean adapted
+structure in the core and standard complex structure on the end, the
+orbit leaves on the standard end where \(zw\ne0\) lie in levels of the
+invariant holomorphic function \(zw^2\).
+
+These local ends concern the invariant distribution of the raw control.
+Its normal eigenvalues in general differ from the ratios in the prepared
+Taubes tube. Identifying the disk with a chamber current would require
+an argument for the chosen preparation and adapted data. A breaking
+description for non-invariant degree-one curves, and a pencil assembled
+from their limits, require a separate compactness and gluing argument.
 
 \subsection{The shifted boundary and a necessary correction inside the core}
 
@@ -878,6 +1214,63 @@ of a parametrized enclosing ball carrying the specified boundary
 two-form remains open. The condition asks for tangential equality
 after a smooth identification. A matching orbit period, first normal
 jet or separately framed disk alone does not give it.
+
+\subsection{What an embedded disk determines}
+
+Let \(D_G=\{w=0,\ |z|^2\le\epsilon\}\) in the raw birth model, oriented
+by the positive restriction of \(\kappa\mu_G\) on its interior. Suppose an
+embedded disk \(D\) with boundary \(Z\) in the receiving form \(\Omega\)
+has positive interior and admits an exact ambient germ along its
+boundary identifying \((\Omega,D)\) with \((\kappa\mu_G,D_G)\). Suppose
+the disks have equal positive area and the symplectic normal
+identification prescribed by the germ extends over the truncated disk
+interiors. Here the prescribed normal identification is taken in the
+symplectic complements to the disk tangent spaces, on the overlap
+where both forms are symplectic. Its extension is a relative framing
+condition.
+
+Under these hypotheses the identification extends to some neighborhood
+of the whole closed disk. Extend the collar parametrization over the
+disk. The difference of the two pulled-back disk area forms is supported
+in the interior and has zero integral, so it has a compactly supported
+primitive on the open disk. The relative Moser flow for the interpolated
+area forms matches the disk restrictions, fixing the collar. Use the
+normal identification to extend this map by tubular coordinates on the
+truncated interior, agreeing with the ambient germ on a smaller
+overlap. The ambient forms now agree as tensors at every point of the
+disk. On a sufficiently thin tube over the truncated interior, the
+straight interpolation is symplectic. Fiber contraction gives a
+primitive of the difference which vanishes on the disk and on the
+smaller overlap. The relative Moser field vanishes there and extends
+by zero near the singular boundary. Its flow gives the claimed germ
+on a smaller neighborhood \cite[Theorem~7.4]{CannasDaSilva2006Lectures}.
+
+A model disk end describes the surface. The exact ambient germ also
+identifies the normal first jet of the form. At a transverse zero, the
+wedge-positive derivative image determines the ambient conformal class.
+Consequently a smooth form identification preserves the eigenvalue
+ratios of the derivative contracted with a unit tangent. The prepared
+Taubes tube has ratios \(1:1:-2\), whereas the two positive eigenvalues
+of the raw core in Proposition~\ref{prop:thin-death} are distinct.
+Honda's local preparation deforms the form, and the singular Moser
+theorem gives a homeomorphism smooth away from the zero circle
+\cite[Theorems~2 and~7]{Honda2004LocalProperties}.
+Furthermore, the germ conclusion gives no size bound sufficient for
+Proposition~\ref{prop:thin-death}. The full round birth core has a
+positive volume bound at fixed disk area \(P=\kappa\pi\epsilon^2/2\).
+Indeed, with \(dV_0\) the Euclidean volume, its volume is bounded below by
+\[
+ \frac12\int_{\{q\le2\epsilon\}}(\kappa\mu_G)^2
+ \ \ge\ \kappa^2\int_{\{q\le2\epsilon\}}
+              (|z|^2-|w|^2-\epsilon)^2\,dV_0
+ \ \ge\ 2\pi^2\kappa^2\epsilon^4=8P^2 .
+\]
+The linear term in \(|z|^2-|w|^2\) integrates to zero by exchange of
+the planes. Arbitrarily thin neighborhoods of the model disk have
+volume tending to zero. Thus an equivalence of disk germs alone
+cannot extend on the strength of a neighborhood theorem to that
+entire fixed-area core. A death supported by other geometry would
+need its own construction.
 
 \subsection{An outward perturbation of a boundary with zero action}
 
@@ -1482,78 +1875,6 @@ and the smallest later ray parameter over all admissible \(y\)-cells.
 This decides a change of enclosing geometry for this specified family.
 Finding an appropriate marked collar on an arbitrary puncture is
 still necessary to use the positive construction there.
-
-\section{An independent route to a positive result}
-
-A direct construction on the puncture can circumvent the disk problem.
-Fix one coefficient \(u\) and choose a global trial primitive \(A\)
-with the prescribed corrected end. Suppose the true form is
-\(\omega_u=d(A+a)\) with the decay of the weighted pole solution,
-in particular \(\int_{r=T}a\wedge da\to0\) and \(da\in L^2\).
-Stokes applied to \(da\wedge da\) gives equality of the two chiral
-\(L^2\) norms of \(da\), hence
-\[
- \|\omega_u-P^+dA\|_{2}=\|P^-dA\|_{2}.
-\]
-The residual includes the compact core and the entire corrected tail.
-On a conformally Euclidean chart a component of the self-dual closed
-form in a constant self-dual direction is harmonic. Its local radial
-average equals its center value. Testing the trial against that kernel
-and paying its \(L^2\) norm times the residual gives a rigorous signed
-lower bound. On the boundary of a compact subdomain a uniform positive
-bound extends across the interior by the minimum principle. A cover may
-use different target projections, while every subdomain must use the same
-source coefficient \(u\). General charts need their own verified local
-estimates. The \master{} proves the end and covering error estimates.
-The \href{../01_chiral_transfer_and_pole_forms/chiral_transfer_and_pole_forms.pdf}{marked atlas}
-gives an individual test and identifies the exterior matching conditions
-that have defeated the trials so far.
-
-For an endpoint, Proposition~\ref{prop:outward-repair} asks for a
-suitable nonnegative primitive on one enclosing ball.
-Proposition~\ref{prop:collar-distance} instead accepts an approximate
-contact differential and a measured two-sided collar. A signed test
-reduces to finitely many periods near the specified nondegenerate
-minima. Producing a ball with a verified margin on arbitrary smooth
-type remains open.
-Corollary~\ref{cor:critical-rim}
-requires a marked boundary two-form on a smoothly parametrized ball.
-Proposition~\ref{prop:thin-death} additionally models its whole interior
-to control the path from the given form. A bound
-on \eqref{eq:whole-tube} selects a collared current. Using that current
-for removal still requires interior geometry and a relative construction.
-Proposition~\ref{prop:contact-ball} gives a positive endpoint directly
-once one smoothly identified enclosing ball has the required boundary
-dynamics. A direct pole estimate seeks one residue surviving the entire
-puncture. The same smooth type, cap and pole data must be tracked through
-each proposed construction. An individual marked example can distinguish
-proposed bounds. The universal conclusion requires a successful construction
-on every type.
-
-\paragraph{Scope and provenance.}
-Prepared for Edward B. Baker III with OpenAI Codex assistance on
-29 November 2026 from the reviewed working manuscripts based on
-\texttt{2056b01fbdb8} and the numbered strategy note in the working tree
-at \texttt{6949662ad1be}. Exact serving variant and effort unavailable.
-The pole, cap, component and fixed-current density statements retain
-their owners' mathematical replay status. Proposition~\ref{prop:selection}
-rearranges the quantifiers of that density criterion. A strict upper estimate
-for a suitable preparation on each smooth type is open.
-The \href{../07_counterexample_tests/02_invariants/genus_pole_and_centered_twistor_tests.pdf}{pole and genus comparisons}
-give the dilation controls. The branch reference index links the
-primary readings, detailed arguments and independent replays.
-
-The 29 November revision at base \texttt{fe5ddadc2805} adds the
-whole-tube estimate, relative smooth disk criterion and contact-boundary
-argument. A second revision at \texttt{7d7a0b949290} adds the shifted
-return, fixed-core degree, controlled relative death and boundary-only
-filling, and outward perturbation of a nonnegative primitive.
-The third revision on the same working base adds
-Sections~\ref{sec:marginal-return} and~\ref{sec:boundary-distance},
-including the whole-boundary correction, the first-order cost for
-several periods, and the variable-width graph and Lagrangian
-obstruction in Section~\ref{sec:radial-gap}. The dated LCP register identifies the independent mathematical
-replays and the hypotheses still open on arbitrary inputs.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

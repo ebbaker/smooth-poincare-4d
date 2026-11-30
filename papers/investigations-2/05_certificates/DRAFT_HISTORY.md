@@ -53,3 +53,5 @@ For Edward B. Baker III, OpenAI Codex lead on 7088ed5, precise serving settings 
 ## 29 November 2026 · Manuscript integration
 
 Prepared the [working draft](manuscript/marked_prism_and_presentation_certificates.tex) for Edward B. Baker III with OpenAI Codex assistance from `841d606..2056b01`. Exact editorial serving variant and effort unavailable. The draft gives the framed prism transfers and word reductions, the marked presentation thickening, the exact basis comparison and the held-relator obstruction. The checks retain the directed search bounds and the distinction between the two (n=2) endpoints and the separate (n=3) control.
+
+**29 November 2026 · Manuscript review.** Replayed the cited Carreras ledgers and specified the assumptions for transferring a bounded-height exclusion between move conventions. The reported C6 path has a different endpoint from AK(3). Unmarked recognition of the native sphere and simultaneous transport of the markings remain open. [Manuscript](manuscript/marked_prism_and_presentation_certificates.tex) · [Proof review and sources](../../master-2/reviews/ENCLOSING_SPHERES_POINTED_CURRENTS_AND_DISKS_20261129.md)

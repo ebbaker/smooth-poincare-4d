@@ -16,10 +16,12 @@ four-sphere by a marked projective line of square one. Seiberg--Witten
 chambers and cap intersection produce a relative holomorphic current
 that avoids the line. With a single transverse zero circle, exactness
 on the line complement determines the total area and forces
-multiplicity one on one global irreducible component. Relative
-regularity of its boundary and removal of the circle are separate
-problems. We specify the markings retained by the available pencil
-and fibration constructions.
+multiplicity one on one global irreducible component. The closed
+degree-one spheres give a partial pencil. A degree-one Taubes
+current exists through any two prescribed points off the zeros,
+and it splits when the points lie on a pencil sphere. Relative
+regularity at the circle and removal of the circle remain open.
+We specify the markings retained by the available fibration constructions.
 \end{abstract}
 
 \section{A positive projective cap}
@@ -274,14 +276,221 @@ It forces one component and weight one. The algebraic degree
 permits multiple geometric ends and singularities.
 \end{proof}
 
-At $k=5$ the class has line intersection one and the same
-boundary generator. The exact sequence of $(Y,Z)$ shows that
-classes with that boundary differ by $\mathbb ZH$. Thus
-$T_0+L_\infty$ is already a positive, disconnected representative
-of the $k=5$ class for this $J$. The nonzero count on $U^2$
-is a closed invariant. The Taubes import gives a current and
-its relative class. Gerig's point-insertion result assumes
-untwisted zero circles \cite{taming,gerig}. The extension in those sources permits noncontractible twisted circles. Here $\pi_1(Y)=0$, so the original circle is contractible. The source's exterior exceptional-class inequality is vacuous by positive definiteness; the twist is the failed hypothesis. If an allowed modified form is produced, index $d(5)=4$ and zero loop insertions give two generic point constraints on its own completion. No verified transfer of those currents across a modification is available for the original circle.
+\section{Closed curves and pointed currents of cap degree one}
+
+Keep one transverse zero circle and the capped form, smooth adapted
+metric and associated positive $J$ fixed. Write $Y^\circ=Y\setminus Z$.
+Let $S$ be a normal meridian oriented by $T_0\cdot S=1$, in the
+convention of Taubes's Theorem 2.2. Orient $Z$ so the truncated
+normalization's boundary degree agrees with the meridian pairing.
+Excision and the Thom isomorphism for the oriented rank-three normal
+bundle give
+\[
+ 0\longrightarrow \mathbb Z[S]\longrightarrow H_2(Y^\circ;\mathbb Z)
+ \longrightarrow H_2(Y;\mathbb Z)\longrightarrow 0.
+\]
+Here $H_3(Y)=0$ and $H_2(Y,Y^\circ)=0$, and $L_\infty$ splits the
+sequence. In this section $H$ also denotes the lift represented by
+$L_\infty$. Intersections of compact classes in $Y^\circ$ are
+computed in $Y$, so the square of $bH+m[S]$ is $b^2$.
+The relative class identity for $T_0$ at $k=3$ gives
+$\langle c_1(K),[S]\rangle=2$: the determinant class extends across
+the normal disk and evaluates to zero there on its boundary.
+At the line, $\langle c_1(K),H\rangle=-3$.
+
+\begin{proposition}[Genus, linking and the normal index]
+Let $\Sigma$ be a connected embedded closed $J$-holomorphic curve
+of class $bH+m[S]$. Then $b>0$ and
+\[
+ m=\Sigma\cdot T_0\ge 0,\qquad
+ g(\Sigma)=\frac{(b-1)(b-2)}2+m,\qquad
+ \operatorname{ind}D_\Sigma^N=b^2+3b-2m.
+\]
+For $b=1$ the genus is $m$ and the index is $4-2m$.
+The embedded moduli space is smooth of this index near a regular
+curve. Degree-one spheres and tori are automatically regular, and
+an embedded degree-one curve of genus greater than two cannot be
+regular.
+\end{proposition}
+\begin{proof}
+The area is $ba>0$. The compact curve pairs with the relative
+class of $T_0$ in $H_2(Y,Z;\mathbb Z)$, so the intersection is $m$.
+The two curves share no component by their different cap degrees.
+Intersections off $Z$ are finite by properness and have positive
+local multiplicities \cite[\S2.4.A]{gromovlines}. For the normal
+complex line bundle, $c_1(N_\Sigma)[\Sigma]=b^2$ by self-intersection.
+Adjunction gives $2g-2=b^2-3b+2m$, and Riemann--Roch gives the real
+normal index $2(b^2+1-g)$. When $b=1$ and $g\le 1$, the index is
+strictly greater than the normal Chern number $1$, so the normal
+operator is surjective \cite[Theorem 1 and Proposition 2.2]{wendl}.
+\end{proof}
+
+For a compact simple curve of cap degree one with normalization of
+genus $g$, the singular adjunction formula is $g+\delta=m$, where
+$\delta$ is the nonnegative singularity count and is zero precisely
+for an embedding \cite[\S4.1, closed case]{wendl}. Thus a closed
+component of cap degree one is a sphere in the lifted class $H$
+if its meridian coefficient $m$ vanishes. The index by itself
+controls dimension only under regularity.
+
+\begin{proposition}[A partial pencil of closed spheres]\label{prop:pencil}
+Fix $x\in L_\infty$. The embedded $J$-holomorphic spheres of cap
+degree one through $x$ form a smooth surface parametrized by an
+open proper subset $U_x\subset\mathbb P_{\mathbb C}(T_xY,J)$ via
+their tangent lines. They foliate an open set $\Omega_x\subset
+Y\setminus\{x\}$ by spheres with $x$ deleted. The complement
+$\mathcal S_x=(Y\setminus\{x\})\setminus\Omega_x$ contains $Z$ and
+the support of every properly normalized finite-energy positive
+integral $J$-holomorphic current of cap degree zero. Every
+sufficiently small coordinate three-sphere
+centered at $x$ meets $\mathcal S_x$. If directions of a sequence
+of pencil spheres tend to a direction outside $U_x$, the minimum
+distance of those spheres to $Z$ tends to zero.
+\end{proposition}
+\begin{proof}
+Every sphere has lifted class $H$ by adjunction. Distinct spheres
+meet once and transversely by positivity and $H^2=1$. Around a
+fixed sphere through $x$, unconstrained embedded deformations
+have dimension four. The similarity principle for the normal
+operator means each nonzero kernel section has total zero order
+one \cite[(2.7), closed case]{wendl}. Evaluation at $x$ is
+surjective since evaluation at $x$ and any second point jointly
+is injective and both spaces have real dimension four. Curves
+through $x$ therefore have a two-dimensional tangent space given
+by sections vanishing there. The derivative of their tangent-line
+map is the first normal derivative at $x$, injective since a double
+zero is impossible. The map is a local diffeomorphism and is
+injective by transverse intersection. Off $x$, evaluation from the
+universal spheres is a local diffeomorphism since a section
+vanishing at $x$ cannot also vanish at the evaluation point.
+It is injective by the same intersection argument. This gives the
+smooth map $\Omega_x\to U_x$ and its fibres. The sphere $L_\infty$
+is in the pencil.
+
+Each sphere pairs to zero with any degree-zero current, hence
+avoids its support by positivity. If $U_x$ were the whole direction
+sphere, the universal family of closed spheres would be compact.
+Its image $\Omega_x\cup\{x\}$ would be closed in $Y$, so $\Omega_x$
+would be both open and closed in the connected $Y\setminus\{x\}$,
+contrary to avoidance of $Z$. Choose two different pencil spheres
+near $L_\infty$. For a small coordinate ball at $x$, they meet its
+boundary transversely in two circles with linking number of
+absolute value one, as their disks inside intersect transversely
+once. If the whole boundary three-sphere lay in $\Omega_x$, the
+pencil map on it would miss a direction, with the two circles as
+fibres over regular values. In the plane obtained by deleting the
+missing direction, choose a ray from the first value to infinity,
+avoiding the second value and transverse to the pencil map.
+Its preimage is a compact surface bounding the first circle and
+disjoint from the second. This contradicts the linking number.
+
+For compactness, any subsequence staying a positive distance from
+$Z$ has images in a compact subset of the symplectic locus, with
+fixed area $a$. Gromov compactness on that subset
+\cite[\S1.5]{gromovlines} preserves the total class $H$ in $Y^\circ$.
+Each nonconstant closed component has positive integral cap
+degree, so there is only one and its degree excludes a multiple
+cover. A tree of constant spheres cannot be stable with only one
+marked point and one nonconstant component. The limit is a sphere
+through $x$, embedded by the singular adjunction formula with
+$m=0$. Smooth convergence gives a limiting tangent direction in
+$U_x$, which proves the last assertion.
+\end{proof}
+
+\begin{proposition}[Two prescribed points on the original capped input]\label{prop:points}
+For any two distinct points $x,y\in Y^\circ$ there exists a
+finite-energy Taubes current of cap degree one and meridian degree
+one containing both. When $x\in L_\infty$ and $y\in\Omega_x$, every
+such current containing both includes the pencil sphere through
+them with weight one, plus one cap-disjoint component of weight
+one. In particular, for two distinct points of $L_\infty$ the
+closed component is the actual marked line.
+\end{proposition}
+\begin{proof}
+For large fixed $r$ choose regular perturbations converging to
+the exact $k=5$ Taubes perturbation, at the same metric and in
+$C_-$. Their irreducible moduli spaces are compact smooth real
+four-manifolds. For a fixed point $q\in Y^\circ$, let $E_q$ be the
+$-i\sqrt{2}|\bar\omega(q)|$ eigenspace of
+$\operatorname{cl}_+(\bar\omega(q))$ acting on $S^+_q$.
+The component $\alpha(q)$ is the normalized projection onto
+$E_q$ of the spinor at $q$ \cite[(3.17) and \S6]{taubes}.
+It descends to a section of the complex line associated to the
+weight-one gauge character $u\mapsto u(q)$, tensored with the
+fixed line $E_q$. The associated line has the first Chern class
+of the based-gauge circle bundle up to the common sign convention
+\cite[pp.~797--798]{liliu}. This class is independent of $q$,
+since the evaluations along a path give a family of associated
+lines. The two sections at $x,y$ together have top Chern number
+$\langle U^2,[\mathcal M]\rangle=1$ modulo two by the chamber
+calculation. They have a simultaneous zero, since a nowhere-zero
+section of their complex rank-two direct sum would give zero
+top Chern class. At each fixed $r$, properness modulo gauge and
+elliptic regularity give a solution on the exact ray with the
+same two zero values \cite[Lemma 5]{km}. Rescaling the spinor
+as in \cite[(2.9)]{taubes} preserves these zeros.
+
+Take such solutions for $r\to\infty$. Taubes's Theorem 2.2 and
+the convergence of the zero sets of the projected component on
+sets bounded away from $Z$ \cite[\S7(b), (7.5)]{taubes} give the
+relative current and retain both $x$ and $y$ in its support.
+The cap and meridian pairings are each one. If both points lie
+on a pencil sphere, the current pairs to one with that sphere.
+If it did not contain the sphere as a component, the two points
+would contribute at least two by positivity. The sphere has
+cap degree one and meridian degree zero. Every component has
+nonnegative cap degree by positivity against a displaced cap line,
+so the sphere has weight one and the remainder has cap degree
+zero and total meridian degree one. The period argument forces
+one remaining component of weight one, disjoint from the line
+and from the pencil sphere.
+\end{proof}
+
+The hypotheses for Gerig's count in a completed complement
+exclude this contractible twisted circle \cite{taming,gerig}.
+Proposition~\ref{prop:points}
+uses the closed point insertions and convergence of a sequence of
+solutions. It gives existence of a current with two marked points,
+with no transversality or count of the limiting near-symplectic
+currents. For any integer $d\ge 1$, the same argument at $k=2d+3$
+uses the top Chern class of $d(d+3)/2$ evaluation lines. It gives
+a current of cap degree $d$ and meridian degree one containing
+any such set of distinct prescribed points off $Z$.
+
+\paragraph{Components for points outside the pencil.}
+For any irreducible component $B$ of a current as above, let
+$b_B=B\cdot L_\infty$ and $n_B=B\cdot S$. Then
+\[
+                 \int_B\bar\omega=a b_B+P n_B,
+                 \qquad P=\left|\int_Z\alpha\right|>0,
+\]
+where $\alpha$ is the primitive on $V$ used for the degree-zero
+current. To see the formula, take a closed Thom form $\eta$ for the
+line supported away from $Z$. The form $\bar\omega-a\eta=d\lambda$
+on $Y$ is exact and equals $\bar\omega$ near $Z$. The tube cutoff
+proof gives $\int_B d\lambda=n_B\int_Z\lambda$ in the oriented
+boundary convention. Applying this first to $T_0$ identifies
+$\int_Z\lambda=P$. Pairing with $\eta$ gives the cap term. Thus
+each degree-zero component consumes a positive integer of meridian
+degree. There is exactly one component of cap degree one and it
+has weight one. If it is closed, its meridian degree is zero, so
+one degree-zero component remains. A closed degree-one component
+of complement class $H+m[S]$ with $m>0$ satisfies $g+\delta=m$
+and is outside the sphere pencil. For a noncompact degree-one
+component $B$, $a+Pn_B>0$ and $n_B\le1$,
+and the remaining components have total meridian degree $1-n_B$.
+The positivity bound permits $n_B=0$, so the area and homology
+calculation alone allows a noncompact cap-degree-one component
+together with another component. A point in $\mathcal S_x$
+could also lie on a degree-zero component of the current produced
+by the two insertions. Comparing it just with one choice of $T_0$
+does not exclude this. If a second point in $\mathcal S_x\setminus Z$
+avoids the supports of all degree-zero components of degree-one
+currents and all closed degree-one curves through $x$, the
+degree-one component through the two marked points must be
+noncompact. Coverage of the complement by such components,
+regularity at $Z$, and control of the approaching closed spheres
+remain open.
 
 \section{Moving zeros and the relative obstruction}
 
@@ -417,6 +626,15 @@ both chamber computations, and the area and degree arguments
 have independent written replays. The fibration claims are
 applications of the cited imports under their marked hypotheses.
 
+The closed curves and pointed currents section was developed on
+29 November 2026 (New York), based on \texttt{9f16ccf} and the 29 November
+brainstorm in investigation 08. OpenAI Codex assisted, with exact
+serving variant and effort unavailable. This section uses only the
+compact-curve case of the regularity and adjunction results and the
+convergence away from the zeros in Taubes's proof. A separate reader
+reconstructed the two-point support argument, the component forced by two
+marks on the cap, and the sign in the genus--linking formula.
+
 \begin{thebibliography}{99}
 \bibitem{lerman} E. Lerman, \emph{Symplectic cuts}, Math. Res. Lett. 2 (1995), 247--258.
 \bibitem{perutz} T. Perutz, \emph{Zero-sets of near-symplectic forms}, J. Symplectic Geom. 4 (2006), 237--257, \href{https://arxiv.org/abs/math/0601320v2}{arXiv:math/0601320v2}.
@@ -426,6 +644,8 @@ applications of the cited imports under their marked hypotheses.
 \bibitem{gl} M. Gromov and H. B. Lawson Jr., \emph{The classification of simply connected manifolds of positive scalar curvature}, Ann. of Math. 111 (1980), 423--434.
 \bibitem{taming} C. Gerig, \emph{Taming the pseudoholomorphic beasts in} $\mathbb R\times(S^1\times S^2)$, Geom. Topol. 24 (2020), 1791--1839.
 \bibitem{gerig} C. Gerig, \emph{Seiberg--Witten and Gromov invariants for self-dual harmonic 2-forms}, Geom. Topol. 26 (2022), 3307--3365.
+\bibitem{gromovlines} M. Gromov, \emph{Pseudo holomorphic curves in symplectic manifolds}, Invent. Math. 82 (1985), 307--347.
+\bibitem{wendl} C. Wendl, \emph{Automatic transversality and orbifolds of punctured holomorphic curves in dimension four}, Comment. Math. Helv. 85 (2010), 347--407, \href{https://arxiv.org/abs/0802.3842v4}{arXiv:0802.3842v4}.
 \bibitem{birth} C. H. Taubes, \emph{A proof of a theorem of Luttinger and Simpson about the number of vanishing circles of a near-symplectic form on a 4-dimensional manifold}, Math. Res. Lett. 13 (2006), 557--570.
 \bibitem{adk} D. Auroux, S. K. Donaldson and L. Katzarkov, \emph{Singular Lefschetz pencils}, Geom. Topol. 9 (2005), 1043--1114.
 \bibitem{gk} D. T. Gay and R. Kirby, \emph{Constructing Lefschetz-type fibrations on four-manifolds}, Geom. Topol. 11 (2007), 2075--2115.
