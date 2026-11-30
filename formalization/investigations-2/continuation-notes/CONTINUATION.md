@@ -1,11 +1,11 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 29 November 2026:** The independently reviewed normalized
-fibre, conditional smooth bundle and smooth reflected collar milestone is
-integrated. Continue from [NORMALIZED_BUNDLE_MILESTONE_20261129.md](NORMALIZED_BUNDLE_MILESTONE_20261129.md)
-and the sole registers. The [covariant Hodge milestone](HODGE_MILESTONE_20261129.md),
-[first milestone](MILESTONE_20261129.md) and original activation below remain
-historical context.
+**Current handoff, 29 November 2026:** The independently reviewed geometric
+metric/top-form suppliers and outward-first boundary frame milestone is
+integrated. Continue from [GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md](GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md)
+and all six sole registers. The [normalized bundle milestone](NORMALIZED_BUNDLE_MILESTONE_20261129.md),
+[covariant Hodge milestone](HODGE_MILESTONE_20261129.md), [first milestone](MILESTONE_20261129.md)
+and original activation below remain historical context.
 
 ## Original setup handoff
 

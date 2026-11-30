@@ -46,3 +46,9 @@ complete; E01 is still the next geometric analytic dependency.
 The normalized fibre involution and conditional smooth operator on actual forms are checked. Applying it to the original puncture still needs the geometric metric/wedge suppliers and orientation comparison, followed by the Stokes/tail and same-coefficient residual arguments. E02 kernel moments remain complete; E01 remains open.
 [Independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
 [Verification](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+
+## Geometric supplier checkpoint · 29 November 2026
+
+The actual metric and specified unit top form now supply smooth G/W and the smooth star with the original scale at the pole. This removes the prior primitive regularity gap. Original orientation/normal-chart identification, conformal comparison, the Stokes/tail limit and same-coefficient global residual remain. The completed kernel moments are unchanged.
+[Independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
+[Verification](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).

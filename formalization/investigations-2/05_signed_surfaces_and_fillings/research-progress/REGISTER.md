@@ -1,11 +1,11 @@
 # M2F-05 · Sole formalization register
 
-29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; marked transport and smooth reflected collar accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
+29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; marked transport, smooth collar and outward-first frame criterion accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
 
 | Task | Readiness | First prerequisite or acceptance boundary |
 | --- | --- | --- |
 | M2F-05-B01 | Decision recorded on `11a908a` | Actual ball complement, outward-positive reflected boundary, one-sided collar and collared embedded source with certified genus. |
-| M2F-05-E01 | Postcomposition and smooth collar diffeomorphism accepted; full theorem open | Outward-first orientation of the reflected mark, then shell transfer, standard return and genus nonemptiness. |
+| M2F-05-E01 | Postcomposition, smooth collar and outward-first frame criterion accepted; full theorem open | Intrinsic boundary diffeomorphism and actual inherited orientation comparison proved. Bundled orientation convenience API, shell transfer, standard return and genus nonemptiness remain. |
 | M2F-05-E02 | After E01 | Strict signed genus witness as a theorem hypothesis. |
 | M2F-05-E03 | After E02 and Route 02 E06 | Apply all-measures recognition on each chosen ball and negate strict positivity. |
 | M2F-05-B02 | Ready after activation, not executed in this milestone | Check the signed surgery row and the contact and filling imports before freezing the trace. |
@@ -71,3 +71,11 @@ The first missing implication is now the outward-first orientation comparison
 for a positive input chart. Shell transport, signed knot matching, standard
 return, genus nonemptiness and actual surface realization remain separate.
 Concurrent DEC/ESD/NSV packets were not imported as these geometric suppliers.
+
+## Fourth reviewed outward-first milestone
+
+The [lead B adjudication](../brainstorm/notes/B01_OUTWARD_FRAME_CRITERION_20261129.md) fixed an actual outward-first frame criterion after inspecting the pinned boundary APIs. The bounded [Sol/ultra return](handoffs/RETURN_M2F_05_OUTWARD_ORIENTATION_20261129.md) constructs the intrinsic boundary diffeomorphism in exactly `reflectedPunctureAtlas c`; its value is the original radial map at t=0, hence exactly c(Ru). Given an ambient orientation O and positivity of the original c at every unit direction, the negative physical radial vector transported through dc and the actual inclusion differential has negative normal derivative in the chosen chart. The inherited orientation's volume on that vector followed by the actual boundary derivative frame is positive iff the source frame has the pinned standard sphere orientation. Exactly one reflection is used.
+
+The [non-author review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) accepts all four public declarations and independently checks the exact ambient value and the inward-vector reversal (positive normal coordinate, negative frame volume at a positive sphere basis). All four public exact types and axioms are in the 27-name [audit](../../numerics/PUBLIC_GEOMETRIC_SUPPLIERS_AUDIT_20261129.txt), with standard axioms only. The full 12152-job build and blueprint passed in the [receipt](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
+
+This proves the outward-first mathematical criterion without defining a target orientation by transport through the desired j. A bundled induced orientation and `preservesOrientation` wrapper remain API work. The next geometric dependency is shell transfer of the actual collared surface, then the standard-ball return, genus nonemptiness and signed knot matching. No genus comparison, native realization or A1/A2/Z conclusion follows yet. Concurrent scientific annulus/contact returns remain under their owners and were not imported.

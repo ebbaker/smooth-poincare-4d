@@ -43,3 +43,9 @@ E01 saddle positivity remains complete without new hypotheses; E02 stays open.
 Both chiral fibres now have dimension three at every supplied normalized scale. The conditional smooth operator requires primitive pairings and actual metric/orientation identification; it supplies no positive-plane realization, transversality or fixed-end matching. E01 saddle positivity and the remaining E02 obligations are unchanged.
 [Independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
 [Verification](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+
+## Geometric supplier checkpoint · 29 November 2026
+
+The actual smooth Hodge operator is now supplied by the same metric and specified unit top form, with original-pole compatibility explicit. This removes the primitive metric/wedge smoothness gap. It supplies no positive-plane realization, transversality or end matching; E01 remains complete and E02 retains those separate obligations.
+[Independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
+[Verification](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).

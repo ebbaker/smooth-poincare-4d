@@ -4,8 +4,8 @@
 
 | Task | Current state | Remaining input or evidence |
 | --- | --- | --- |
-| M2F-01-B01 | Normalized and conditional bundle decision accepted | Actual metric/top-form/pole contract fixed; primitive metric and wedge chart suppliers from arbitrary geometric data are next. |
-| M2F-01-E01 | Normalized fibres and conditional smooth-form operator accepted; full task open | Star-square and both ranks three; genuine smooth section operation from primitive pairings. Geometric supplier construction, conformal comparison and full pole growth space remain. |
+| M2F-01-B01 | Actual geometric suppliers accepted | Degree-two determinant and continuous wedge conventions checked; same g and specified unit ν construct the contract with primitive original-pole compatibility. Original orientation/positive normal chart and conformal comparison next. |
+| M2F-01-E01 | Geometric smooth-form operator accepted; full task open | Actual metric/wedge suppliers and original-scale contract constructed. Conformal comparison, original positive normal chart and full actual pole growth space remain. |
 | M2F-01-B02 | Planned | B01's space and conventions |
 | M2F-01-E02 | Planned | E01 and the two compact solvability inputs from B02 |
 | M2F-01-E03 | Planned | E01 and B02's weighted analytic inputs |
@@ -94,3 +94,13 @@ the prior audits replay identically. Full build and blueprint passed.
 No A1 exhaustion, A2 global map, Z witness or coefficient scale law is inferred.
 The next ready task is supplying the actual metric/wedge primitives in the
 same bundle and orientation, followed by conformal comparison.
+
+## Fourth reviewed geometric supplier milestone
+
+On `e6c4d62`, the [B01 conventions](../brainstorm/notes/B01_GEOMETRIC_PAIRING_SUPPLIERS_20261129.md) were fixed before dispatch. The bounded [metric return](handoffs/RETURN_M2F_01_METRIC_SUPPLIER_20261129.md) derives the actual G chart regularity from the same g's inverse Gram entries and degree-two determinants. The bounded [wedge return](handoffs/RETURN_M2F_01_WEDGE_SUPPLIER_20261129.md) proves bridge/wedge agreement in arbitrary finite-dimensional real degrees and derives W chart regularity by dividing its fixed bilinear numerator by the specified ν's nonzero chart coefficient. Neither supplier assumes smoothness of a scale field or star.
+
+The [lead contract construction](handoffs/RETURN_M2F_01_GEOMETRIC_CONTRACT_20261129.md) derives the cometric and normalized scale from g and specified unit ν. Its top functional has exactly ν as inverse-at-one; its sign is retained. Metric and unit top tensor determine the whole scale, so the original-pole matching equations give exact equality with the original PoleFibreScale. `nonempty_riemannianHodgeContract_iff` states exactly unit normalization everywhere and the two pointwise equations at the original p. It requires no primitive pairing smoothness. The witness's scale field and actual smooth-form star are unique.
+
+The [independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) accepts all 23 new route-01 declarations. It checks the determinant metric, interleaved negative wedge sign, two-slot scaling, −ν unit for the same g but incompatible with the fixed original scale, and unique compatible original scale. Public types/axioms replay identically within the 27-name audit, all standard axioms. Full build and blueprint pass in the [receipt](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md). The original scale/pins/manuscript match intake; all edits remain uncommitted.
+
+Next compare conformal representatives and their specified top forms, and identify the original orientation and positive normal chart. Then define the entire actual smooth closed self-dual quartic-growth space on the original puncture. A1 existence/exhaustion, A2 and Z retain their prior Lean status; the fibre dimension is not their global dimension proof.

@@ -33,7 +33,7 @@ Its radius is $1+t$ and at $t=0$ it equals $c$'s boundary map at $Ru$.
 The chart is injective on the containing closed ball; radius at least one
 excludes the deleted open ball. Compose the radial map with the chart.
 The following result supplies the smooth lift and inverse.
-The induced outward-first orientation remains to be proved.
+The outward-first frame comparison is proved separately below.
 \end{proof}
 
 \begin{lemma}[Smooth reflected collar in the chosen complement atlas]\label{m2:surf-smooth-radial}
@@ -58,7 +58,39 @@ inverse formula; the same coordinates prove its smoothness. The image is
 open in the original complement, since the radius-two chart image is open.
 \end{proof}
 
+\begin{lemma}[Outward-first reflected boundary marking]\label{m2:surf-outward-reflected}
+\uses{m2:surf-smooth-radial}
+\lean{SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph, SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph_val, SmoothPoincare.MasterTwo.reflectedPunctureBoundary_outwardFirst}
+\leanok
+In the same chosen smooth complement atlas, the zero slice of the reflected
+collar is a smooth diffeomorphism from the standard $S^3$ to the intrinsic
+boundary of $c.\mathrm{Punctured}$. Its ambient value is exactly $c(Ru)$.
+Supply an ambient orientation $O$ and assume $c$ preserves that orientation
+at every point of the unit sphere. Transport the negative radial vector
+through $dc$ and the inverse inclusion differential to a tangent vector
+$v$ of the complement. Its first chart coordinate derivative is negative,
+so it points outward. For every tangent basis $b$ at $u$, the inherited
+ambient orientation evaluates positively on
+$(v,d(\mathrm{boundaryInclusion}\circ j)_u b)$ if and only if $b$ represents
+the standard sphere orientation. This is the actual outward-first frame
+criterion; no target orientation is defined by transport through $j$.
+Shell transfer, genus nonemptiness and signed surface realization remain open.
+\end{lemma}
+\begin{proof}
+\leanok
+Restrict the previously constructed smooth collar and its inverse to the
+zero slice using the intrinsic boundary smoothness criterion. The chosen
+ambient chart takes the complement to a half-space. Its first derivative
+annihilates directions tangent to the sphere and is nonzero, hence is
+positive on the inward radial direction and negative on its opposite.
+Transport the frame through the same chart differential and inclusion
+isomorphism. The negative radial direction and the single reflection each
+contribute a sign; their product is positive. The pinned sphere frame
+orientation theorem then gives the equivalence.
+\end{proof}
+
 \begin{lemma}[Transport through a coordinate puncture]\label{m2:surf-puncture}
+\uses{m2:surf-postcomp,m2:surf-outward-reflected}
 Let $M$ be a closed, connected, oriented smooth homotopy four-sphere.
 Remove the interior of a closed parametrized coordinate ball to obtain $W$,
 and mark its outward boundary by reflecting one coordinate of the ball

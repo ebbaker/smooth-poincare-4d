@@ -1,6 +1,6 @@
 # First handoff for M2F-05
 
-**Current continuation:** Research is activated. Use the [normalized bundle handoff](../../continuation-notes/NORMALIZED_BUNDLE_MILESTONE_20261129.md) and this route's [sole register](../research-progress/REGISTER.md). The setup prompt below is historical.
+**Current continuation:** Research is activated. Use the [geometric supplier handoff](../../continuation-notes/GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md) and this route's [sole register](../research-progress/REGISTER.md). The setup prompt below is historical.
 
 29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving configuration unavailable. Setup has mapped the two unlabelled paragraphs after `cor:ball-measures` to [five blueprint nodes](../../../blueprint-2/src/signed_surfaces.tex). Execution awaits activation. [Plan](../research-plan/PLAN.md) · [Register](../research-progress/REGISTER.md)
 

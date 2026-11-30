@@ -50,3 +50,9 @@ intake, and is not silently substituted for the abstract E01 premises.
 The new normalized fibre, conditional bundle and smooth collar results supply no marked current or holomorphic remainder. E01 remains complete. Instantiating the collar criterion still requires its same-current analytic and geometric suppliers. Concurrent DEC R11 complete-shell requests are pending scientific work and are not additional formal premises.
 [Independent review](../../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) ·
 [Verification](../../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md).
+
+## Geometric supplier checkpoint · 29 November 2026
+
+The geometric Hodge suppliers and actual outward-first boundary frame criterion are checked. They supply no marked current, holomorphic remainder or native placement. E01 remains complete; same-current analytic hypotheses and the scientific-to-formal intake for concurrent returns remain separate.
+[Independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
+[Verification](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).

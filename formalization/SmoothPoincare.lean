@@ -314,4 +314,10 @@ import SmoothPoincare.MasterTwo.SmoothPairingInverse
 import SmoothPoincare.MasterTwo.MetricHodgeBundle
 import SmoothPoincare.MasterTwo.SmoothReflectedRadial
 
+-- Master-2 geometric metric/top-form suppliers preserving the original pole scale.
+import SmoothPoincare.MasterTwo.GeometricMetricPairing
+import SmoothPoincare.MasterTwo.GeometricWedgePairing
+import SmoothPoincare.MasterTwo.GeometricHodgeContract
+import SmoothPoincare.MasterTwo.ReflectedBoundaryOrientation
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

@@ -1,0 +1,294 @@
+SmoothPoincare.MasterTwo.contMDiffAt_localFormMetric.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (scale : M → SmoothPoincare.MasterTwo.PoleFibreScale)
+  (hMetric :
+    ∀ (x : M) (a b : SmoothPoincare.MasterTwo.PoleCovector),
+      ((scale x).dualMetric a) b =
+        ((g.inner x) (DifferentialGeometry.Geometry.Operator.metricSharp g x a))
+          (DifferentialGeometry.Geometry.Operator.metricSharp g x b))
+  (x₀ : M) :
+  ContMDiffAt I
+    (modelWithCornersSelf ℝ (SmoothPoincare.MasterTwo.PoleTwoForm →L[ℝ] SmoothPoincare.MasterTwo.PoleTwoForm →L[ℝ] ℝ))
+    (↑⊤) (SmoothPoincare.MasterTwo.localFormMetric I scale x₀) x₀
+'SmoothPoincare.MasterTwo.contMDiffAt_localFormMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.covariantExteriorBridge_wedge.{u_1} (E : Type u_1) [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] {k l : ℕ} (η : ↥(⋀[ℝ]^k (Module.Dual ℝ E))) (ζ : ↥(⋀[ℝ]^l (Module.Dual ℝ E))) :
+  (SmoothPoincare.MasterTwo.covariantExteriorBridge E (k + l)) (((exteriorPower.wedge ℝ (Module.Dual ℝ E) k l) η) ζ) =
+    (SmoothPoincare.MasterTwo.covariantExteriorBridge E k)
+        η∧[ContinuousLinearMap.mul ℝ ℝ](SmoothPoincare.MasterTwo.covariantExteriorBridge E l) ζ
+'SmoothPoincare.MasterTwo.covariantExteriorBridge_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.wedgeProduct_eq_smul_volume (g : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (α β : SmoothPoincare.MasterTwo.PoleTwoForm) :
+  ContinuousAlternatingMap.domDomCongr (finCongr SmoothPoincare.MasterTwo.poleWedgeDegree✝)
+      (α∧[ContinuousLinearMap.mul ℝ ℝ]β) =
+    (g.formWedge α) β •
+      (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+          (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+        (g.volume.symm 1)
+'SmoothPoincare.MasterTwo.PoleFibreScale.wedgeProduct_eq_smul_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.contMDiffAt_localFormWedge.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M]
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (scale : M → SmoothPoincare.MasterTwo.PoleFibreScale)
+  (hν :
+    ∀ (x : M),
+      (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+            (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+          ((scale x).volume.symm 1) =
+        ν x)
+  (x₀ : M) :
+  ContMDiffAt I
+    (modelWithCornersSelf ℝ (SmoothPoincare.MasterTwo.PoleTwoForm →L[ℝ] SmoothPoincare.MasterTwo.PoleTwoForm →L[ℝ] ℝ))
+    (↑⊤) (SmoothPoincare.MasterTwo.localFormWedge I scale x₀) x₀
+'SmoothPoincare.MasterTwo.contMDiffAt_localFormWedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianCometric.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M) (x : M) :
+  LinearMap.BilinForm ℝ SmoothPoincare.MasterTwo.PoleCovector
+'SmoothPoincare.MasterTwo.riemannianCometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianCometric_apply.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M) (x : M)
+  (a b : SmoothPoincare.MasterTwo.PoleCovector) :
+  ((SmoothPoincare.MasterTwo.riemannianCometric I g x) a) b =
+    ((g.inner x) (DifferentialGeometry.Geometry.Operator.metricSharp g x a))
+      (DifferentialGeometry.Geometry.Operator.metricSharp g x b)
+'SmoothPoincare.MasterTwo.riemannianCometric_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianCometric_symmetric.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M) (x : M)
+  (a b : SmoothPoincare.MasterTwo.PoleCovector) :
+  ((SmoothPoincare.MasterTwo.riemannianCometric I g x) a) b = ((SmoothPoincare.MasterTwo.riemannianCometric I g x) b) a
+'SmoothPoincare.MasterTwo.riemannianCometric_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianCometric_positive.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M) (x : M)
+  (a : SmoothPoincare.MasterTwo.PoleCovector) (ha : a ≠ 0) :
+  0 < ((SmoothPoincare.MasterTwo.riemannianCometric I g x) a) a
+'SmoothPoincare.MasterTwo.riemannianCometric_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianCometric_bijective.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M) (x : M) :
+  Function.Bijective ⇑(SmoothPoincare.MasterTwo.riemannianCometric I g x)
+'SmoothPoincare.MasterTwo.riemannianCometric_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.orientedTopTensor.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M]
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)) (x : M) :
+  ↥(⋀[ℝ]^(Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector) SmoothPoincare.MasterTwo.PoleCovector)
+'SmoothPoincare.MasterTwo.orientedTopTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)) : Prop
+'SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm.topTensor_ne_zero.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  (hν : SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν) (x : M) :
+  SmoothPoincare.MasterTwo.orientedTopTensor I ν x ≠ 0
+'SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm.topTensor_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.riemannianPoleScale.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (hν : SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν) (x : M) : SmoothPoincare.MasterTwo.PoleFibreScale
+'SmoothPoincare.MasterTwo.riemannianPoleScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianPoleScale_dualMetric.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (hν : SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν) (x : M) :
+  (SmoothPoincare.MasterTwo.riemannianPoleScale I g ν hν x).dualMetric =
+    SmoothPoincare.MasterTwo.riemannianCometric I g x
+'SmoothPoincare.MasterTwo.riemannianPoleScale_dualMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.riemannianPoleScale_unitVolume.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (hν : SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν) (x : M) :
+  (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+        (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+      ((SmoothPoincare.MasterTwo.riemannianPoleScale I g ν hν x).volume.symm 1) =
+    ν x
+'SmoothPoincare.MasterTwo.riemannianPoleScale_unitVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PoleFibreScale.ext_metric_unitVolume {s t : SmoothPoincare.MasterTwo.PoleFibreScale}
+  (hB : s.dualMetric = t.dualMetric) (hν : s.volume.symm 1 = t.volume.symm 1) : s = t
+'SmoothPoincare.MasterTwo.PoleFibreScale.ext_metric_unitVolume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.riemannianPoleScale_at_pole.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (hν : SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν) (p : M)
+  (originalScale : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (hmetric :
+    ∀ (a b : SmoothPoincare.MasterTwo.PoleCovector),
+      (originalScale.dualMetric a) b =
+        ((g.inner p) (DifferentialGeometry.Geometry.Operator.metricSharp g p a))
+          (DifferentialGeometry.Geometry.Operator.metricSharp g p b))
+  (hvolume :
+    (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+          (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+        (originalScale.volume.symm 1) =
+      ν p) :
+  SmoothPoincare.MasterTwo.riemannianPoleScale I g ν hν p = originalScale
+'SmoothPoincare.MasterTwo.riemannianPoleScale_at_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.RiemannianHodgeContract.isUnitTopForm.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {originalScale : SmoothPoincare.MasterTwo.PoleFibreScale}
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p originalScale) :
+  SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν
+'SmoothPoincare.MasterTwo.RiemannianHodgeContract.isUnitTopForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.RiemannianHodgeContract.scale_unique.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {originalScale : SmoothPoincare.MasterTwo.PoleFibreScale}
+  (d e : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p originalScale) : d.scale = e.scale
+'SmoothPoincare.MasterTwo.RiemannianHodgeContract.scale_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.RiemannianHodgeContract.star_unique.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {originalScale : SmoothPoincare.MasterTwo.PoleFibreScale}
+  (d e : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p originalScale) :
+  SmoothPoincare.MasterTwo.RiemannianHodgeContract.star I d = SmoothPoincare.MasterTwo.RiemannianHodgeContract.star I e
+'SmoothPoincare.MasterTwo.RiemannianHodgeContract.star_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.smoothHodgePairings_of_metric_volume.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (scale : M → SmoothPoincare.MasterTwo.PoleFibreScale)
+  (hmetric :
+    ∀ (x : M) (a b : SmoothPoincare.MasterTwo.PoleCovector),
+      ((scale x).dualMetric a) b =
+        ((g.inner x) (DifferentialGeometry.Geometry.Operator.metricSharp g x a))
+          (DifferentialGeometry.Geometry.Operator.metricSharp g x b))
+  (hvolume :
+    ∀ (x : M),
+      (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+            (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+          ((scale x).volume.symm 1) =
+        ν x) :
+  SmoothPoincare.MasterTwo.SmoothHodgePairings I scale
+'SmoothPoincare.MasterTwo.smoothHodgePairings_of_metric_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.riemannianHodgeContract.{u_1, u_2} {H : Type u_1} {M : Type u_2} [TopologicalSpace H]
+  [TopologicalSpace M] [ChartedSpace H M] (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H)
+  [IsManifold I (↑⊤) M] (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+  (hν : SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν) (p : M)
+  (originalScale : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (hmetric :
+    ∀ (a b : SmoothPoincare.MasterTwo.PoleCovector),
+      (originalScale.dualMetric a) b =
+        ((g.inner p) (DifferentialGeometry.Geometry.Operator.metricSharp g p a))
+          (DifferentialGeometry.Geometry.Operator.metricSharp g p b))
+  (hvolume :
+    (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+          (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+        (originalScale.volume.symm 1) =
+      ν p) :
+  SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p originalScale
+'SmoothPoincare.MasterTwo.riemannianHodgeContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.nonempty_riemannianHodgeContract_iff.{u_1, u_2} {H : Type u_1} {M : Type u_2}
+  [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [IsManifold I (↑⊤) M]
+  (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)) (p : M)
+  (originalScale : SmoothPoincare.MasterTwo.PoleFibreScale) :
+  Nonempty (SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p originalScale) ↔
+    SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm I g ν ∧
+      (∀ (a b : SmoothPoincare.MasterTwo.PoleCovector),
+          (originalScale.dualMetric a) b =
+            ((g.inner p) (DifferentialGeometry.Geometry.Operator.metricSharp g p a))
+              (DifferentialGeometry.Geometry.Operator.metricSharp g p b)) ∧
+        (SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+              (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+            (originalScale.volume.symm 1) =
+          ν p
+'SmoothPoincare.MasterTwo.nonempty_riemannianHodgeContract_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph.{u_1} {M : Type u_1} [TopologicalSpace M]
+  [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M] [T2Space M]
+  [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) (↑⊤) M]
+  (c : DifferentialGeometry.Topology.BallChart 4 (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) M) :
+  Diffeomorph (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 3))) (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 3)))
+    (↑(Metric.sphere 0 1))
+    (DifferentialGeometry.Integral.DivergenceTheorem.WithBoundary.BoundaryManifold
+      (modelWithCornersEuclideanHalfSpace 4) c.Punctured)
+    ↑⊤
+'SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph_val.{u_1} {M : Type u_1} [TopologicalSpace M]
+  [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M] [T2Space M]
+  [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) (↑⊤) M]
+  (c : DifferentialGeometry.Topology.BallChart 4 (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) M)
+  (u : ↑(Metric.sphere 0 1)) :
+  ↑((SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph c) u) =
+    SmoothPoincare.MasterTwo.reflectedPunctureRadialMap c u ⟨0, ⋯⟩
+'SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.punctureChartDifferential.{u_1} {M : Type u_1} [TopologicalSpace M]
+  [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M]
+  (c : DifferentialGeometry.Topology.BallChart 4 (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) M)
+  (z : ↑(Metric.sphere 0 1)) : EuclideanSpace ℝ (Fin 4) ≃L[ℝ] EuclideanSpace ℝ (Fin 4)
+'SmoothPoincare.MasterTwo.punctureChartDifferential' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.reflectedPunctureBoundary_outwardFirst.{u_1} {M : Type u_1} [TopologicalSpace M]
+  [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M] [T2Space M]
+  [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) (↑⊤) M]
+  (c : DifferentialGeometry.Topology.BallChart 4 (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) M)
+  (O : DifferentialGeometry.ManifoldOrientation (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 4))) M 4)
+  (hpos :
+    ∀ (z : ↑(Metric.sphere 0 1)),
+      (Orientation.map (Fin 4) ↑(SmoothPoincare.MasterTwo.punctureChartDifferential c z))
+          (EuclideanSpace.basisFun (Fin 4) ℝ).toBasis.orientation =
+        O.orientation (↑c.chart.toPartialEquiv ↑z))
+  (u : ↑(Metric.sphere 0 1))
+  (b : Module.Basis (Fin 3) ℝ (TangentSpace (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 3))) u)) :
+  have C := SmoothPoincare.MasterTwo.reflectedPunctureAtlas c;
+  have j := SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph c;
+  have x := ↑(j u);
+  have z := SmoothPoincare.MasterTwo.reflectedPunctureDirection u;
+  have v :=
+    (ContinuousLinearEquiv.symm (C.inclusionDifferentialEquiv x))
+      ((SmoothPoincare.MasterTwo.punctureChartDifferential c z) (-↑z));
+  have H := mfderiv% ↑(extChartAt (modelWithCornersEuclideanHalfSpace 4) x) x;
+  have T :=
+    mfderiv%
+        (DifferentialGeometry.Integral.DivergenceTheorem.WithBoundary.boundaryInclusion
+            (modelWithCornersEuclideanHalfSpace 4) c.Punctured ∘
+          ⇑j)
+      u;
+  (H v).ofLp 0 < 0 ∧
+    (0 < ((C.orientation O).orientation x).volumeForm (Fin.cons v (⇑T ∘ ⇑b)) ↔
+      b.orientation = (DifferentialGeometry.sphereOrientation 3 ⋯).orientation u)
+'SmoothPoincare.MasterTwo.reflectedPunctureBoundary_outwardFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

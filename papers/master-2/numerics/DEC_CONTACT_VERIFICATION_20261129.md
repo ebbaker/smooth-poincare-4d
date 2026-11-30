@@ -1,0 +1,13 @@
+# Actual-input and auxiliary-contact verification
+
+29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance at `e6c4d628cb148247432b0b9ee0932d7398b1365f`. Selected lead retained, actual serving model/effort unavailable; fixed helpers requested as gpt-6.2-sol/ultra. Execution receipt, not another research register.
+
+E77 has a separate E78 reconstruction from the actual E91/E93 covered pieces. Lead-produced E79 has a separate E80 reconstruction from E91/E93 and E19/E72/E73/E74. E79 does not depend on E77's new fundamental-group theorem; H1(X)=0 was already an owner premise. Each reader compared the final producer bytes after reconstruction. [Output identities](DEC_CONTACT_OUTPUT_IDENTITIES_20261129.json) · [Frozen inputs](../research-progress/handoffs/INPUTS_DEC_CONTACT_20261129.json).
+
+The actual-input audit found no finite same-R shell or exterior measurements with certified errors. No strict collar bound or original-chart reverse placement is asserted. No numerical/PDE search, E09 expenditure, formal build, manuscript snapshot, external message, staging or commit was performed by this continuation. All NSV/formalization files remained read-only for this lead.
+
+[Owner snapshots](../research-progress/handoffs/OWNER_INPUTS_DEC_CONTACT_20261129.json) distinguish NSV's new pending R50–R51 dispatches from accepted E91/E93 and E94/E95. Formal metric/wedge producer receipts report local smoothness with pointwise geometric agreement; their review and integration remain with the independent owner. Later geometric-contract and outward-first producer returns were read and hashed separately. They retain unit-volume/pole-matching and positive-original-chart hypotheses. In-progress code imports do not establish reviewed status.
+
+Repository checks completed: 21 owned Markdown files and 575 relative links (including reference definitions), with no missing targets, unbalanced fences or oversized files. All 13 frozen scientific input hashes still match; the two owner-register hashes are historical snapshots. `git diff --check` passed. Full repository hygiene passed across 25 branches and 35,521 relative links, with zero errors. Scientific evidence comes from the scoped mathematical replays, not link or hash checks.
+
+Public capture uses verified native thread `01a22a5e-fcb6-74b0-8f3f-31b036abeea7`, title “Resume activated SP4 investigations”, and current turn `01a22a78-3146-7770-a611-d86d27406110`. The existing canonical record was refreshed at the start. A final refresh and bounded after-turn worker will record authentic completed public text; worker launch is not proof of final capture.

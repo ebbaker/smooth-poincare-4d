@@ -24,3 +24,5 @@
 
 
 29 November 2026 · B36 integrates DEC's separately replayed complete-shell identity and finite geometric error certificate on the same actual remainder. The complete trace, certified error bounds and strict margin remain unconstructed; carrier subtraction, both exterior errors, disk/removal gaps and independent ball-action route are retained. [E33](../../master-2/reviews/DEC_E33_SHELL_REPLAY.md) · [E35](../../master-2/reviews/DEC_E35_SHELL_ERROR_REPLAY.md).
+
+29 November 2026 · B37 records the absence of finite trace/approximation-error data for the same determinant-5h remainder. The strict shell/exterior measurement remains open; no repeated conditional check is promoted to a measurement. [Input assessment](../../master-2/reviews/DEC_ACTUAL_MEASUREMENT_INPUT_20261129.md).

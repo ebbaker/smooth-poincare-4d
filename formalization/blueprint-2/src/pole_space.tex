@@ -25,10 +25,9 @@ fields with $O(|y|^{-4})$ growth. The remainder predicate requires smoothness
 on a punctured neighborhood and, for every $j\ge0$, Cartesian derivative
 bound $O(|y|^{-2-j})$.
 These are local data, not yet the global closed self-dual pole space.
-Normality, positive orientation, the connection to the geometric metric,
-automatic assembly of the metric-dependent bundle operation and conformal invariance
-remain to be proved. The normalized fibre dimensions and the conditional
-smooth bundle operation below are checked separately.
+Normality, positive orientation of the pole chart and conformal invariance
+remain to be proved. The normalized fibre dimensions, conditional smooth
+bundle operation and its geometric metric/top-form suppliers are checked below.
 \end{definition}
 
 \begin{lemma}[Inversion and the smooth similarity germ]\label{m2:pole-inversion}
@@ -159,15 +158,47 @@ functional at one to equal $\nu$ under the canonical bridge, and the fibre
 scale at $p$ to equal $g_p$ exactly. It also requires the preceding primitive
 pairing smoothness. The resulting top form is nonzero, and the resulting
 star evaluates at $p$ using precisely the original scale.
-This is a conditional contract. Constructing its data for an arbitrary
-metric, identifying $\nu$ with a separately specified original orientation,
-and proving conformal comparison remain obligations.
+The geometric supplier theorem below constructs this contract from unit
+normalization and compatibility with the original pole scale. Identifying
+$\nu$ with a separately specified original orientation and proving conformal
+comparison remain application obligations.
 \end{definition}
 \begin{proof}
 \leanok
 The top-volume equivalence sends its inverse at one to one, so this tensor
 and its canonical bridge are nonzero. The equality of scales at the pole
 identifies the evaluation of the constructed operator with the original star.
+\end{proof}
+
+\begin{theorem}[Geometric suppliers for the same metric and top form]\label{m2:pole-geometric-suppliers}
+\uses{m2:pole-metric-contract,m2:pole-fibre-bridge}
+\lean{SmoothPoincare.MasterTwo.contMDiffAt_localFormMetric, SmoothPoincare.MasterTwo.contMDiffAt_localFormWedge, SmoothPoincare.MasterTwo.smoothHodgePairings_of_metric_volume, SmoothPoincare.MasterTwo.riemannianHodgeContract, SmoothPoincare.MasterTwo.nonempty_riemannianHodgeContract_iff, SmoothPoincare.MasterTwo.RiemannianHodgeContract.star_unique}
+\leanok
+Fix an actual smooth Riemannian metric $g$, a specified smooth top form
+$\nu$, the original point $p$ and the original normalized fibre scale $s_p$.
+A matching Hodge contract exists if and only if $\nu$ has unit norm in the
+top exterior cometric of $g$, the cometric of $s_p$ is the cometric of $g_p$,
+and the top tensor of $s_p$ is exactly $\nu_p$ under the canonical bridge.
+There is no additional primitive-pairing regularity hypothesis. The resulting
+operator on all smooth two-forms is independent of the contract witness.
+Its value at $p$ uses exactly $s_p$.
+The top form retains its specified sign. Relating that sign to a separately
+supplied original orientation and proving conformal comparison remain
+application obligations. This result supplies no weighted global pole forms.
+\end{theorem}
+\begin{proof}
+\leanok
+The two-form metric entries in the actual bundle chart are two-by-two minors
+of the same metric's inverse Gram matrix. Finite coordinate reconstruction
+proves their smoothness. With the canonical determinant normalization, the
+continuous wedge agrees with the exterior product. The wedge pairing in a
+chart is its fixed bilinear numerator divided by the nonzero local coefficient
+of $\nu$, so it is smooth. A unit nonzero top tensor spans its one-dimensional
+exterior power; its coefficient functional constructs the volume equivalence.
+The metric and this unit tensor determine the scale uniquely. Original-pole
+compatibility gives exact equality there, and the preceding bundle theorem
+constructs the smooth involution. Conversely any matching contract supplies
+all three primitive compatibility conditions.
 \end{proof}
 
 \begin{lemma}[Conditional inversion chirality at the original scale]\label{m2:pole-hodge-inversion}

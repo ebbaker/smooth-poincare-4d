@@ -1,5 +1,19 @@
 # Formal edition history
 
+**29 November 2026 · Reviewed geometric supplier milestone.** Constructed the
+actual metric and specified top-form pairing suppliers, proved exact
+bridge/shuffle normalization, and constructed the Hodge contract iff unit
+normalization and original-pole metric/top matching hold. No pairing/star
+smoothness premise remains. Proved the intrinsic reflected boundary
+diffeomorphism and outward-first frame criterion in the same complement
+atlas. Non-author review replayed all 27 new public type/axiom reports;
+prior 128 reports are unchanged. Full pinned 12152-job build and 16-page/HTML
+blueprint passed. All six registers updated; original p, g, scale, pins and
+concurrent edits retained. Conformal comparison, A1, A2, Z and genus remain
+at their separate open scopes. Edits uncommitted.
+[Review](reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
+[Verification](numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
+
 **29 November 2026 · Reviewed normalized bundle milestone.** Proved star-square
 and both rank-three fibres for the original PoleFibreScale; constructed the
 conditional smooth involution on actual differential forms from primitive

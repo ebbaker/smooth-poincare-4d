@@ -1,0 +1,84 @@
+import SmoothPoincare
+
+-- Exact public types and axiom dependencies, 29 November 2026.
+
+#check SmoothPoincare.MasterTwo.contMDiffAt_localFormMetric
+#print axioms SmoothPoincare.MasterTwo.contMDiffAt_localFormMetric
+
+#check SmoothPoincare.MasterTwo.covariantExteriorBridge_wedge
+#print axioms SmoothPoincare.MasterTwo.covariantExteriorBridge_wedge
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.wedgeProduct_eq_smul_volume
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.wedgeProduct_eq_smul_volume
+
+#check SmoothPoincare.MasterTwo.contMDiffAt_localFormWedge
+#print axioms SmoothPoincare.MasterTwo.contMDiffAt_localFormWedge
+
+#check SmoothPoincare.MasterTwo.riemannianCometric
+#print axioms SmoothPoincare.MasterTwo.riemannianCometric
+
+#check SmoothPoincare.MasterTwo.riemannianCometric_apply
+#print axioms SmoothPoincare.MasterTwo.riemannianCometric_apply
+
+#check SmoothPoincare.MasterTwo.riemannianCometric_symmetric
+#print axioms SmoothPoincare.MasterTwo.riemannianCometric_symmetric
+
+#check SmoothPoincare.MasterTwo.riemannianCometric_positive
+#print axioms SmoothPoincare.MasterTwo.riemannianCometric_positive
+
+#check SmoothPoincare.MasterTwo.riemannianCometric_bijective
+#print axioms SmoothPoincare.MasterTwo.riemannianCometric_bijective
+
+#check SmoothPoincare.MasterTwo.orientedTopTensor
+#print axioms SmoothPoincare.MasterTwo.orientedTopTensor
+
+#check SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm
+#print axioms SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm
+
+#check SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm.topTensor_ne_zero
+#print axioms SmoothPoincare.MasterTwo.IsRiemannianUnitTopForm.topTensor_ne_zero
+
+#check SmoothPoincare.MasterTwo.riemannianPoleScale
+#print axioms SmoothPoincare.MasterTwo.riemannianPoleScale
+
+#check SmoothPoincare.MasterTwo.riemannianPoleScale_dualMetric
+#print axioms SmoothPoincare.MasterTwo.riemannianPoleScale_dualMetric
+
+#check SmoothPoincare.MasterTwo.riemannianPoleScale_unitVolume
+#print axioms SmoothPoincare.MasterTwo.riemannianPoleScale_unitVolume
+
+#check SmoothPoincare.MasterTwo.PoleFibreScale.ext_metric_unitVolume
+#print axioms SmoothPoincare.MasterTwo.PoleFibreScale.ext_metric_unitVolume
+
+#check SmoothPoincare.MasterTwo.riemannianPoleScale_at_pole
+#print axioms SmoothPoincare.MasterTwo.riemannianPoleScale_at_pole
+
+#check SmoothPoincare.MasterTwo.RiemannianHodgeContract.isUnitTopForm
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.isUnitTopForm
+
+#check SmoothPoincare.MasterTwo.RiemannianHodgeContract.scale_unique
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.scale_unique
+
+#check SmoothPoincare.MasterTwo.RiemannianHodgeContract.star_unique
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.star_unique
+
+#check SmoothPoincare.MasterTwo.smoothHodgePairings_of_metric_volume
+#print axioms SmoothPoincare.MasterTwo.smoothHodgePairings_of_metric_volume
+
+#check SmoothPoincare.MasterTwo.riemannianHodgeContract
+#print axioms SmoothPoincare.MasterTwo.riemannianHodgeContract
+
+#check SmoothPoincare.MasterTwo.nonempty_riemannianHodgeContract_iff
+#print axioms SmoothPoincare.MasterTwo.nonempty_riemannianHodgeContract_iff
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph_val
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureBoundaryDiffeomorph_val
+
+#check SmoothPoincare.MasterTwo.punctureChartDifferential
+#print axioms SmoothPoincare.MasterTwo.punctureChartDifferential
+
+#check SmoothPoincare.MasterTwo.reflectedPunctureBoundary_outwardFirst
+#print axioms SmoothPoincare.MasterTwo.reflectedPunctureBoundary_outwardFirst

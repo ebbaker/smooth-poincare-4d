@@ -8,10 +8,10 @@ The author requested the second series and its own Lean blueprint. The edition t
 
 | Integration ID | Status | Next evidence |
 | --- | --- | --- |
-| M2F-B01 | Normalized fibres and conditional smooth bundle accepted | Star-square and both dimensions three proved; actual smooth-form operator from primitive chart pairings, with original metric/top-form/pole matching. Next construct the geometric suppliers. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_METRIC_BUNDLE_CONTRACT_20261129.md) |
-| M2F-E01 | Third scoped milestone independently accepted | Normalized fibres, primitive inverse, conditional actual-form star and smooth reflected collar accepted. A1 exhaustion, A2 global map and Z retain their prior status. [Review](../reviews/NORMALIZED_BUNDLE_REVIEW_20261129.md) |
-| M2F-B02 | Ready; no new literature axiom imported | Relative splitting and weighted Fredholm contracts remain explicit scientific dependencies; automatic metric/volume suppliers for the conditional Hodge bundle remain the earlier API gap. |
-| M2F-E02 | Third milestone accepted | Fifteen modules exported; 50 new public declarations audited, earlier 78 replayed unchanged; 12139-job build and 15-page/HTML blueprint passed. [Receipt](../numerics/NORMALIZED_BUNDLE_VERIFICATION_20261129.md) |
+| M2F-B01 | Geometric suppliers independently accepted | Same-metric determinant and specified top-form wedge conventions fixed; primitive pairing regularity derived. Contract existence characterized by unit normalization and original-pole compatibility. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_GEOMETRIC_PAIRING_SUPPLIERS_20261129.md) |
+| M2F-E01 | Fourth scoped milestone independently accepted | Actual metric/top-form suppliers, original-scale contract construction and outward-first boundary frame criterion accepted. A1, A2 and Z retain their prior status. [Review](../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) |
+| M2F-B02 | Ready; no new literature axiom imported | Relative splitting and weighted Fredholm contracts remain explicit scientific dependencies; metric/volume suppliers are now constructed; original orientation/normal-chart comparison and conformal laws remain separate. |
+| M2F-E02 | Fourth milestone accepted | Nineteen modules exported; 27 new public declarations audited, earlier 128 replayed unchanged; full 12152-job build and PDF/HTML blueprint passed. [Receipt](../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md) |
 | M2F-B03 | Concurrent DEC R13 and NSV statement request observed; formal intake pending | Complete-shell, source-distance and latitude/annulus returns retain their scientific scopes. No new geometric premise enters these Lean results. |
 
 Z, a zero-free member on every smooth type, is the open problem in the concluding section of the [blueprint](../../blueprint-2/src/content.tex). A2 has a written and independently replayed geometric proof. Formal acceptance is pending. The DEC disproof searches likewise have no constructed witness in this edition.
@@ -142,6 +142,18 @@ modules or their blueprint claims. Route 03 owns the future original-source
 and profile types, and route 05 the actual marked annulus-cover application.
 Full scientific dependency review and new bounded requests precede execution.
 Observed identities are in the [verification data](../numerics/NORMALIZED_BUNDLE_CHECKS_20261129.json).
+
+## Reviewed geometric supplier milestone · 29 November 2026
+
+Continuation baseline `e6c4d628cb148247432b0b9ee0932d7398b1365f`. The selected lead was retained; actual lead serving model/effort unavailable. Three fixed E packets used requested Sol 6.2/ultra helpers and a non-author review used requested Astra/ultra, with shared pinned sources and the Lean kernel. The [intake](../numerics/GEOMETRIC_SUPPLIERS_INTAKE_20261129.json) identifies the original scale, prior bundle modules, manuscript and unchanged Lake inputs.
+
+The actual degree-two metric chart pairing is smooth by the determinant minors of the same metric's inverse Gram matrix. The canonical exterior bridge preserves the pinned continuous shuffle wedge with coefficient one. The specified smooth top form supplies a nonzero chart coefficient; division derives the actual wedge-pairing smoothness. The lead constructs a scale from this g and its specified unit ν and proves contract existence equivalent to unit normalization everywhere and the two original-pole metric/top compatibility equations. The original p, g and PoleFibreScale are retained exactly. There is no smooth scale, pairing or star premise left in that existence theorem. The scale field and smooth operator are unique for the same inputs.
+
+Route 05 now constructs the intrinsic boundary diffeomorphism in exactly the earlier puncture atlas. For a positive original chart, the negative radial tangent is outward in the actual chosen chart, and every standard positive sphere frame is exactly outward-first positive for the inherited ambient orientation. This is a checked frame criterion, with a bundled induced-orientation wrapper separate. Shell transfer, standard return and actual genus realizations remain open.
+
+The [non-author review](../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) accepts all four modules and independently challenges the interleaved wedge sign, both metric slots, opposite top form at fixed scale, uniqueness of compatible scale, exact reflected boundary value and inward-versus-outward frame sign. It replayed all 27 public exact types/axioms byte-for-byte. Each uses exactly the standard triple; the earlier 128 reports are unchanged. Full 12152-job build and blueprint-2 PDF/HTML passed. [Verification](../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
+
+No A1 weighted existence/exhaustion, A2 global recognition, Z witness or conformal coefficient law is added. The next lead dependency is the conformal and original-orientation/positive-normal-chart comparison, then the full space of actual closed self-dual forms of quartic growth. The six sole registers retain ownership. Concurrent scientific edits are preserved and supply no additional hypothesis here. Continue from the [new handoff](../continuation-notes/GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md).
 
 ## Source versions
 

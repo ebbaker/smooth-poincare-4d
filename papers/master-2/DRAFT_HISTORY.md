@@ -74,3 +74,5 @@ Prepared for Edward B. Baker III with OpenAI Codex assistance. Reviewed the plan
 
 
 29 November 2026 · DEC E32/E33 converts the complete regular shell of the same determinant-5h remainder into its sharp projected excess. E34/E35 separately replays a finite chain/mass/quadrature error certificate, with no actual strict datum claimed. ESD E75/E76 constrains tube/compression paths from the actual ordinary push-in; reconciled the independent owner's new annulus-knotted rank-two candidate without promoting its native placement. [Assessed milestone](continuation-notes/claude/COMPLETE_SHELL_AND_SURFACE_DISTANCE_20261129.md).
+
+29 November 2026 · Audited the actual same-remainder measurement inputs without fabricating a strict value. Integrated separately replayed ESD E77/E78 actual even-cover topology and E79/E80 auxiliary-core contact residues, preserving independent owner work and the missing placement. [Assessed continuation](continuation-notes/claude/ACTUAL_INPUT_AND_AUXILIARY_CONTACT_20261129.md).
