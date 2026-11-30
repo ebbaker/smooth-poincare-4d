@@ -1,0 +1,55 @@
+Run of 29 November 2026 in the session's cloud workspace: Python 3.13.18, sympy 1.14.0, mpmath 1.3.0.
+
+$ python3 -B check_01_models.py
+PASS d(alpha_std) = sigma
+PASS mu_G is closed
+PASS mu_G is self-dual for the flat metric
+PASS Pf(mu_G) = (q-2|w|^2-eps)^2 + |M|^2
+PASS mu_G vanishes on {w=0, |z|^2=eps}
+PASS Pf(mu_G + d(b(q) alpha)) = A(A+c)+|M|^2 for four polynomial profiles b (covers Sections 5.3 and 5.4: U=A+2j, V=U+q u')
+PASS tube model: dt^df + dphi^d(z rho^2) = dt^df + *_3 df
+PASS d b_0 = omega on the tube, b_0 = -f dt - z(x dy - y dx)
+PASS unit half-ball energy of the equatorial half-plane is 2/3
+PASS unit half-ball energy of the axial half-plane is 4/3
+PASS characteristic direction on N=R is (3z^2-R^2) d/dt - 3z d/dphi
+PASS b_0 on the equatorial orbit: b_0(-d/dt) = R^2/2 (so action l R^2/2 - P with the period term)
+PASS shifted ball: rho^2 = 99/64, c_* = a_0 s/rho^2 = 175/396, planar period = -2871 pi/8192
+PASS translated rim: 3p - kq = 1 and 4q - kp = 0, and kq - 2p = p - 1
+PASS round S^3 primitive constant: (2/pi) int_0^pi tan(r/2) sin^2 r dr = 4/pi
+PASS two coordinate Hopf circles with equal weights: 2 pi int_0^{pi/2} ds = pi^2, so equal gains G cost 2G/pi^2
+PASS radial primitive: stated lower bound holds and is nonnegative at 20000 random points with 2<=Q<=9/4, lambda>=100 (numerical)
+PASS toric annulus: characteristic field (1+kx) d/dtheta + (1-k+kx) d/dphi has beta-evaluation 1
+PASS alpha_k evaluation equals a + k a x + k^2 x^2/2 with a = 1-k/2
+PASS helicity = 4 pi^2 (1 - k^2/12)
+PASS k=5/2: axis mean -1/4, least torus mean -9/32 at x=1/10
+PASS k=2: evaluation is 2 x^2 = 2|W|^4
+PASS contact determinant of a graph equals the manuscript's Q
+PASS first graph: Q(1/4) = -4881772215/274877906944 < 0
+PASS second graph: 4096 Q = 9849 - 23520 y + 12800 y^2 + 20496 y^8 - 19200 y^9 + 576 y^16 (y = 1-x)
+PASS second graph: Q > 1/200 on 0<=y<=1 (no real root of 4096Q - 4096/200 in [0,1], value positive at 0)
+PASS ceiling 1/16 + 3(1-x)^8/8 leaves headroom exactly 1/64 above the second graph
+PASS torus at x=3/8, t=53/32 has P=Q=75/64; torus at x=1/4, t=9/16 has P=Q=15/32; ratio 2/5
+PASS phase tangents: upper wall at x=1/4 (t=1/2) gives G/F=29/27; lower wall at x=3/8 (t=2) gives 333/355
+PASS width threshold: c_* computed by a grid of 20001 points and a local refinement lies in (0.71462, 0.71522) (numerical)
+   c_* ~ 0.7146239 at x ~ 0.318013, y ~ 0.352746; value at the pair (159/500, 1411/4000) of the branch: 0.7146232
+PASS birth model: period P/kappa = pi eps^2/2, and the outer planar area equals P exactly at |z|^2 = 2 eps
+PASS adjunction in the complement of Z: class [L]+m[S] with K.L=-3, K.S=2 has genus m and index 4-2m
+PASS the circle action (z,w)->(e^{-2i psi}z, e^{i psi}w) preserves mu_G, and iota_xi mu_G = dH for H = -eps|z|^2 + eps|w|^2/2 + |z|^4/2 - 3|z|^2|w|^2/2 + |w|^4/4 + R_G Re(z w^2)
+PASS H: the origin is a critical point with Hessian diag(-2eps,-2eps,eps,eps); the plane w=0 is invariant under the gradient; along the zero circle the Hessian has eigenvalues 0, 4eps, 2(R_G sqrt(eps)-eps), -2(R_G sqrt(eps)+eps)
+PASS second zero circle of the polynomial form: mu_G also vanishes at z = R_G e^{-2i b}, w = sqrt(R_G^2-eps) e^{i b}
+
+35 checks, 0 failures
+
+$ python3 -B check_02_named_words.py
+PASS r = a^2 b^-3 and h = a^3 b^-4
+PASS free identities: h b r^-1 b^-1 = a b^-1 and c (b c b^-1) = r b
+PASS v and z are the words printed in E08 (lengths 18 and 25)
+PASS w = A(v) B(z) x^-1 is the 91-letter word of E08 with exponent row (-1, 6)
+PASS substituting (v,z)->(y,1) gives s and (v,z)->(1,y) gives t
+PASS h = c (b r b^-1) holds in the free group
+PASS b^-1 c b . c . b c b^-1 = b^-1 a^3 b^-2 in the free group (so z = y modulo h, where a^3 = b^4)
+PASS E08: over F_11 the stated matrices kill w and give traces 7 and 5 for r and h
+PASS E22: the nine matrix witnesses kill w_j at j = a, a-m, a+m and separate r from h by trace
+PASS E22: 640 residue classes modulo 18810 survive the stated congruences; the first is 17
+
+10 checks, 0 failures
