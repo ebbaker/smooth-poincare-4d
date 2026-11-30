@@ -52,3 +52,7 @@ The normalized fibre involution and conditional smooth operator on actual forms 
 The actual metric and specified unit top form now supply smooth G/W and the smooth star with the original scale at the pole. This removes the prior primitive regularity gap. Original orientation/normal-chart identification, conformal comparison, the Stokes/tail limit and same-coefficient global residual remain. The completed kernel moments are unchanged.
 [Independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
 [Verification](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
+
+## Conformal milestone dependency · 29 November 2026
+
+The coefficient law now compares two supplied expansions of the same member at the original pole. The signed residual still needs the Stokes limit, the decaying correction and the physical source identification. The Euclidean kernel moments keep their prior scope. [Non-author review](../../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) · [Verification](../../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md).

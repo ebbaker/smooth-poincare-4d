@@ -253,3 +253,20 @@ set_option pp.maxSteps 1000000
 
 #check @SmoothPoincare.MasterTwo.standardBallSurface_transport_of_radialClearance
 #print axioms SmoothPoincare.MasterTwo.standardBallSurface_transport_of_radialClearance
+
+-- OrientedHodgeVolume
+
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation
+
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_at_pole
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_at_pole
+
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_eq_iff_of_frame
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_eq_iff_of_frame
+
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_eq_iff
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_eq_iff
+
+#check @SmoothPoincare.MasterTwo.RiemannianHodgeContract.conformal_volumeOrientation
+#print axioms SmoothPoincare.MasterTwo.RiemannianHodgeContract.conformal_volumeOrientation

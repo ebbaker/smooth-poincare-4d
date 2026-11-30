@@ -74,7 +74,7 @@ private theorem reindex_map_orientation {V W : Type*} [AddCommGroup V] [Module �
     rfl
 
 variable {g : SmoothRiemannianMetric I M}
-  {ν : DifferentialForm I M TopDegree} {p : M} {s : PoleFibreScale}
+  {ν : DifferentialForm I M (finrank ℝ PoleCovector)} {p : M} {s : PoleFibreScale}
 
 private theorem volume_alternating_ne_zero (d : RiemannianHodgeContract I g ν p s) (x : M) :
     (ν x).toAlternatingMap ≠ 0 := by
@@ -157,13 +157,23 @@ theorem RiemannianHodgeContract.volumeOrientation_at_pole
     d.volumeOrientation.orientation p = d.poleTopOrientation := by
   rfl
 
-/-- Equality with an independent orientation is detected by +1 in the original positive frame. -/
-theorem RiemannianHodgeContract.volumeOrientation_eq_iff [PreconnectedSpace M]
-    (d : RiemannianHodgeContract I g ν p s) (O : ManifoldOrientation I M 4) :
-    d.volumeOrientation = O ↔ poleTopFrameValue ν (positivePoleFrame g O p) = 1 := by
-  rw [d.poleTopFrameValue_positivePoleFrame_eq_one_iff O, ← d.volumeOrientation_at_pole]
+/-- Any supplied positive orthonormal frame at the original pole detects global agreement. -/
+theorem RiemannianHodgeContract.volumeOrientation_eq_iff_of_frame [PreconnectedSpace M]
+    (d : RiemannianHodgeContract I g ν p s) (O : ManifoldOrientation I M 4)
+    (F : PoleModel ≃L[ℝ] TangentSpace I p)
+    (horth : ∀ u v, g.inner p (F u) (F v) = inner ℝ u v)
+    (hpos : (poleFrameBasis F).orientation = O.orientation p) :
+    d.volumeOrientation = O ↔ poleTopFrameValue ν F = 1 := by
+  rw [d.poleTopFrameValue_eq_one_iff O F horth hpos, ← d.volumeOrientation_at_pole]
   exact ⟨fun h => congrArg (fun o : ManifoldOrientation I M 4 => o.orientation p) h,
     ManifoldOrientation.eq_of_eq_at d.volumeOrientation O p⟩
+
+/-- The constructed frame also tests equality with the independent orientation. -/
+theorem RiemannianHodgeContract.volumeOrientation_eq_iff [PreconnectedSpace M]
+    (d : RiemannianHodgeContract I g ν p s) (O : ManifoldOrientation I M 4) :
+    d.volumeOrientation = O ↔ poleTopFrameValue ν (positivePoleFrame g O p) = 1 :=
+  d.volumeOrientation_eq_iff_of_frame O (positivePoleFrame g O p)
+    (positivePoleFrame_inner g O p) (positivePoleFrame_orientation g O p)
 
 /-- The positive conformal volume factor leaves the global orientation unchanged. -/
 theorem RiemannianHodgeContract.conformal_volumeOrientation

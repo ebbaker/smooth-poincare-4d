@@ -49,3 +49,7 @@ Both chiral fibres now have dimension three at every supplied normalized scale. 
 The actual smooth Hodge operator is now supplied by the same metric and specified unit top form, with original-pole compatibility explicit. This removes the primitive metric/wedge smoothness gap. It supplies no positive-plane realization, transversality or end matching; E01 remains complete and E02 retains those separate obligations.
 [Independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
 [Verification](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
+
+## Conformal milestone dependency · 29 November 2026
+
+Route 01 now supplies the full marked growth submodule and the conformal coefficient law for a member with both principal parts supplied. The transverse count and realization still require a fixed-end family, realization of positive planes and the independent recognition inputs. The scalar saddle result retains its prior status. [Non-author review](../../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) · [Verification](../../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md).

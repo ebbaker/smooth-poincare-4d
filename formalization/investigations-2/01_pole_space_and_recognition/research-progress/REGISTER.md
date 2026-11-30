@@ -4,12 +4,12 @@
 
 | Task | Current state | Remaining input or evidence |
 | --- | --- | --- |
-| M2F-01-B01 | Actual geometric suppliers accepted | Degree-two determinant and continuous wedge conventions checked; same g and specified unit ν construct the contract with primitive original-pole compatibility. Original orientation/positive normal chart and conformal comparison next. |
-| M2F-01-E01 | Geometric smooth-form operator accepted; full task open | Actual metric/wedge suppliers and original-scale contract constructed. Conformal comparison, original positive normal chart and full actual pole growth space remain. |
-| M2F-01-B02 | Planned | B01's space and conventions |
+| M2F-01-B01 | Conformal and marked chart conventions integrated | The specified top form fixes the global orientation. Its signed value on the independent positive frame tests agreement with O. The matched chart transition and the original fibre scale are explicit. |
+| M2F-01-E01 | Full marked growth-space definition and conformal invariance checked | The actual submodule consists of all closed self-dual smooth two-forms of intrinsic quartic growth on the original puncture. The two metric representatives give equal submodules. |
+| M2F-01-B02 | Weighted operator, adjoint domain and Fredholm hypotheses fixed | Build the global Sobolev realization and verify the one-ended coefficient estimates. Compact Hodge solvability for E02 is separate. [Decision](../brainstorm/notes/B02_WEIGHTED_GAUGE_OPERATOR_20261129.md) |
 | M2F-01-E02 | Planned | E01 and the two compact solvability inputs from B02 |
-| M2F-01-E03 | Planned | E01 and B02's weighted analytic inputs |
-| M2F-01-E04 | Planned | E03 and the sharp end and removable-singularity estimates |
+| M2F-01-E03 | Flat operator and weighted-domain suppliers checked | Global Fredholmness, curved regularity and both midpoint vanishing arguments remain. [Review](../../reviews/WEIGHTED_OPERATOR_REVIEW_20261129.md) |
+| M2F-01-E04 | Uniqueness and conformal weight of supplied principal parts checked | E03, construction and exhaustion, sharp remainder and primitive estimates remain open in Lean. |
 | M2F-01-E05 | Planned | E02 and E04 with the distributional test and source normalization |
 | M2F-01-B03 | Activated, ready for bounded source-to-type contract | The audited compact product-pair theorem and its relative clause |
 | M2F-01-E06 | Local inversion and smooth extension subpackets accepted; full task open | E04, B03, cutoff, cap, periods and global punctured map with exact tail agreement |
@@ -104,3 +104,15 @@ The [lead contract construction](handoffs/RETURN_M2F_01_GEOMETRIC_CONTRACT_20261
 The [independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) accepts all 23 new route-01 declarations. It checks the determinant metric, interleaved negative wedge sign, two-slot scaling, −ν unit for the same g but incompatible with the fixed original scale, and unique compatible original scale. Public types/axioms replay identically within the 27-name audit, all standard axioms. Full build and blueprint pass in the [receipt](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md). The original scale/pins/manuscript match intake. A concurrent closing commit be008c4 captured the implementation and initial records; this agent made no commits, preserved that history, and leaves closing records uncommitted.
 
 Next compare conformal representatives and their specified top forms, and identify the original orientation and positive normal chart. Then define the entire actual smooth closed self-dual quartic-growth space on the original puncture. A1 existence/exhaustion, A2 and Z retain their prior Lean status; the fibre dimension is not their global dimension proof.
+
+## Conformal comparison at the original pole · 29 November 2026
+
+The [decision](../brainstorm/notes/B01_CONFORMAL_MARKED_CHART_20261129.md) fixes ĝ=exp(2f)g, ν̂=exp(4f)ν and the new normalized scale obtained from the original s at p. A contract at an independently specified second pole scale exists exactly when that scale equals this transform. The full smooth stars agree. The [fibre](handoffs/RETURN_M2F_01_CONFORMAL_FIBRE_20261129.md) and [growth](handoffs/RETURN_M2F_01_CONFORMAL_GROWTH_20261129.md) returns supply the exterior-power law and equality of the actual punctured submodules. The distances are ambient Riemannian length distances, and growth is uniform over orthonormal frames.
+
+The [normal chart](handoffs/RETURN_M2F_01_POSITIVE_NORMAL_CHART_20261129.md) restricts a true exponential branch to a smooth ball in both directions. The [positive frame](handoffs/RETURN_M2F_01_POSITIVE_FRAME_EXISTENCE_20261129.md) uses the given g and independent O. A coefficient of +1 at p detects global orientation agreement on a preconnected base. On matched frames the pulled-back unit volume is unchanged. For the same member, two separately supplied normal germs and two supplied principal parts imply a numerical factor exp(2f(p)) and a covariant factor exp(4f(p)). The [remainder comparison](handoffs/RETURN_M2F_01_PRINCIPAL_REMAINDER_20261129.md) gives principal-part uniqueness and the implication from the manuscript expansion.
+
+The first missing A1 implication is a weighted solution operator on the actual inverted end followed by extraction of a principal part for every growth solution. The dimension assertion for the solution space remains open in Lean. A2's punctured global map and Z's universal witness remain open. [Non-author review](../../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) · [Verification](../../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md).
+
+## Weighted operator at the original marked end
+
+The physical differential expression uses the Levi-Civita divergence of the raised one-form and the normalized negative projection of its exterior derivative. A smooth global radius agrees with the actual inverse chart radius. In Cartesian coordinates the two flat operator compositions equal the positive Laplacian. An explicit $C^2$ complex homogeneous null field in the strip vanishes given scalar spherical resolution at its exponent. The [written scalar derivation](../notes/B02_SPHERICAL_RESOLUTION_20261129.md) supplies that fact mathematically. The exact dual weight is $-3-\delta$ for the physical volume pairing, and $-3/2$ is the common midpoint. The global weak test and smooth finite-energy predicates, fixed-coefficient Hilbert dual, and conditional Fredholm criterion each have separate types. [Verification](../../numerics/WEIGHTED_OPERATOR_VERIFICATION_20261129.md) · [Next weighted dependencies](../../continuation-notes/WEIGHTED_OPERATOR_MILESTONE_20261129.md)

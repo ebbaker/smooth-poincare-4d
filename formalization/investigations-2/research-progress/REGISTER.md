@@ -8,10 +8,10 @@ The author requested the second series and its own Lean blueprint. The edition t
 
 | Integration ID | Status | Next evidence |
 | --- | --- | --- |
-| M2F-B01 | Geometric suppliers independently accepted | Same-metric determinant and specified top-form wedge conventions fixed; primitive pairing regularity derived. Contract existence characterized by unit normalization and original-pole compatibility. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_GEOMETRIC_PAIRING_SUPPLIERS_20261129.md) |
-| M2F-E01 | Fourth scoped milestone independently accepted | Actual metric/top-form suppliers, original-scale contract construction and outward-first boundary frame criterion accepted. A1, A2 and Z retain their prior status. [Review](../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) |
-| M2F-B02 | Ready; no new literature axiom imported | Relative splitting and weighted Fredholm contracts remain explicit scientific dependencies; metric/volume suppliers are now constructed; original orientation/normal-chart comparison and conformal laws remain separate. |
-| M2F-E02 | Fourth milestone accepted | Nineteen modules exported; 27 new public declarations audited, earlier 128 replayed unchanged; full 12152-job build and PDF/HTML blueprint passed. [Receipt](../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md) |
+| M2F-B01 | Marked conformal comparison integrated | Original scale, independent orientation and smooth exponential germs fixed. [Decision](../01_pole_space_and_recognition/brainstorm/notes/B01_CONFORMAL_MARKED_CHART_20261129.md) |
+| M2F-E01 | Conformal pole-space and marked-shell milestone | Entire growth submodule, weight of supplied principal parts and shell transport with clearance checked. [Review](../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) |
+| M2F-B02 | Weighted conventions and first analytic suppliers reviewed | Differential expression, marked radius, Euclidean model and physical dual are checked. The global Sobolev realization, Fredholm application and midpoint vanishing remain. [B02 decision](../01_pole_space_and_recognition/brainstorm/notes/B02_WEIGHTED_GAUGE_OPERATOR_20261129.md) |
+| M2F-E02 | Independently reviewed and verified | All 82 exact types and axiom lists reproduced byte for byte. Full 12,169-job build and rebuilt 17-page blueprint in [verification](../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md). |
 | M2F-B03 | Concurrent DEC R13 and NSV statement request observed; formal intake pending | Complete-shell, source-distance and latitude/annulus returns retain their scientific scopes. No new geometric premise enters these Lean results. |
 
 Z, a zero-free member on every smooth type, is the open problem in the concluding section of the [blueprint](../../blueprint-2/src/content.tex). A2 has a written and independently replayed geometric proof. Formal acceptance is pending. The DEC disproof searches likewise have no constructed witness in this edition.
@@ -157,6 +157,12 @@ No A1 weighted existence/exhaustion, A2 global recognition, Z witness or conform
 
 **Closing workspace observation.** Concurrent commit `be008c4eaaf8a5f3951d28c637f783f69ef3fef0` appeared after validation and captured the completed implementation and initial records. This agent made no commits or history changes. The commit and all concurrent work were preserved; closing verification/handoff and authentic chat-capture edits remain uncommitted.
 
+## Conformal marked milestone · 29 November 2026
+
+Starting checkout be008c4. The new comparison applies to the existing Hodge contract on (g,ν,p,s). Smooth conformal rescaling preserves the star and the entire marked quartic-growth pole submodule. Evaluation in the original positive normal frame distinguishes the two signs of the unit top form, and preconnectedness propagates that test globally. Two supplied principal parts for the same member in separately marked normal chart germs have numerical weight two and physical covariant weight four. Route 05 transports a supplied radially separated standard-ball surface through the reviewed boundary marking. Each outstanding geometric or analytic premise is retained in the [dated handoff](../continuation-notes/CONFORMAL_MARKED_MILESTONE_20261129.md).
+
+The marked-space definition is complete for these geometric inputs. A1 still requires weighted existence, sharp asymptotics and exhaustion. A2 needs global recognition with the original marked smooth extension. Z remains universal zero-free existence. The [non-author review](../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) and [public verification](../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md) identify the exact statements. Concurrent commit fa369bf captured implementation and partial records during the checks. The lead made no commits and preserved the existing history.
+
 ## Source versions
 
 The starting checkout was `1abe9c835b152341eb6d293b2851bb42c00a57c2`. The manuscript and DEC files were also being revised in this working tree. The digests below identify the actual texts taken into the setup. In particular, the manuscript includes `prop:boundary-pencil`, the choice excluding regular axial sheets, the isolated-link argument, and the relative direction repair beyond the starting commit. The formal intake covers the manuscript statements. The finite group and one-belt candidates in the DEC handoff remain with their named scientific owners pending a precise input packet.
@@ -173,3 +179,7 @@ Lean `leanprover/lean4:v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec541580889
 ## Setup verification · 29 November
 
 `make -C formalization/blueprint-2` completed the pinned Lake build and produced a 12-page PDF and an HTML blueprint. All 12 labelled manuscript theorems, propositions and corollaries appear in the chapter index. The 39 graph nodes have 49 distinct direct dependencies, form an acyclic graph, and each graph link resolves to its own chapter anchor. The generated list of new Lean declarations is empty. The five workflow files are present for the parent and each of its five children. Repository hygiene passed and the tool suite ran 145 tests with three skips. [Build instructions](../../blueprint-2/README.md)
+
+## Weighted operator and collar-relative straightening · 29 November 2026
+
+The current [verification](../numerics/WEIGHTED_OPERATOR_VERIFICATION_20261129.md) and [non-author review](../reviews/WEIGHTED_OPERATOR_REVIEW_20261129.md) cover the weighted B02 packet and actual forward transport. At the original marked end a smooth radius gives the physical Coulomb and chiral operator on one-forms. The Euclidean differential compositions and endpoint modes, physical dual exponent and a conditional bounded inverse criterion are checked. Root exclusion for all modes has a written scalar spherical derivation and an explicit scalar premise in the Lean theorem. No weighted inverse on the homotopy-sphere puncture has been inferred. A1, A2 and Z remain open in Lean. Route 05 now supplies its own radial clearance for each compact properly collared competitor. [Dated handoff](../continuation-notes/WEIGHTED_OPERATOR_MILESTONE_20261129.md)

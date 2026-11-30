@@ -113,8 +113,28 @@ producing radial clearance relative to the given collar for an arbitrary
 standard-ball surface is a further step.
 \end{proof}
 
+\begin{theorem}[Straightening relative to the prescribed outer collar]
+\label{m2:surf-relative-straightening}
+\uses{m2:surf-marked-shell}
+\lean{SmoothPoincare.MasterTwo.standardBall_exists_missed_point, SmoothPoincare.MasterTwo.standardBallSurface_exists_radialClearance, SmoothPoincare.MasterTwo.standardBallSurface_transport, SmoothPoincare.MasterTwo.standardBallSurface_transport_of_collarRestriction}
+\leanok
+A compact properly collared smooth surface embedded in the standard four-ball
+admits an ambient change fixed on the prescribed outer collar of depth
+$0<\delta<1$, after which the surface misses a centered ball of positive
+radius. It then transports to the marked puncture with the same source,
+boundary parametrization and collar time. For a wider supplied collar every
+chosen positive restriction of depth below one is allowed.
+\end{theorem}
+\begin{proof}
+\leanok
+The image has Hausdorff dimension at most two, so misses a point arbitrarily
+close to the center. A smooth bump translation moves that point to zero
+inside the allowed support. Compactness gives positive radial clearance.
+Apply the marked shell transport.
+\end{proof}
+
 \begin{lemma}[Transport through a coordinate puncture]\label{m2:surf-puncture}
-\uses{m2:surf-postcomp,m2:surf-marked-shell}
+\uses{m2:surf-postcomp,m2:surf-relative-straightening}
 Let $M$ be a closed, connected, oriented smooth homotopy four-sphere.
 Remove the interior of a closed parametrized coordinate ball to obtain $W$,
 and mark its outward boundary by reflecting one coordinate of the ball

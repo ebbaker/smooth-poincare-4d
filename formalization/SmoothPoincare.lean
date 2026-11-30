@@ -325,11 +325,27 @@ import SmoothPoincare.MasterTwo.ConformalFibreScale
 import SmoothPoincare.MasterTwo.ConformalHodgeContract
 import SmoothPoincare.MasterTwo.PositiveNormalPoleChart
 import SmoothPoincare.MasterTwo.PositivePoleFrame
+import SmoothPoincare.MasterTwo.OrientedHodgeVolume
 import SmoothPoincare.MasterTwo.MarkedPoleSpace
 import SmoothPoincare.MasterTwo.ConformalPoleSpace
 import SmoothPoincare.MasterTwo.PolePrincipalPart
 import SmoothPoincare.MasterTwo.PolePrincipalRemainder
 import SmoothPoincare.MasterTwo.MarkedConformalComparison
 import SmoothPoincare.MasterTwo.MarkedShellTransport
+
+-- Master-2 weighted puncture, flat operator, physical duality and relative straightening.
+import SmoothPoincare.MasterTwo.WeightedPoleOperator
+import SmoothPoincare.MasterTwo.WeightedEndDomains
+import SmoothPoincare.MasterTwo.WeightedPunctureDomains
+import SmoothPoincare.MasterTwo.MarkedEndRadius
+import SmoothPoincare.MasterTwo.WeightedEndDual
+import SmoothPoincare.MasterTwo.WeightedFlatSymbol
+import SmoothPoincare.MasterTwo.WeightedFlatLaplacian
+import SmoothPoincare.MasterTwo.WeightedIndicialModes
+import SmoothPoincare.MasterTwo.WeightedIndicialStrip
+import SmoothPoincare.MasterTwo.MarkedShellStraightening
+import SmoothPoincare.MasterTwo.WeightedFlatRemovability
+import SmoothPoincare.MasterTwo.WeightedFlatProjection
+import SmoothPoincare.MasterTwo.WeightedFredholmCriterion
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

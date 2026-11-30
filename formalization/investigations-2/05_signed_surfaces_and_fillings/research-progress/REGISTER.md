@@ -5,7 +5,7 @@
 | Task | Readiness | First prerequisite or acceptance boundary |
 | --- | --- | --- |
 | M2F-05-B01 | Decision recorded on `11a908a` | Actual ball complement, outward-positive reflected boundary, one-sided collar and collared embedded source with certified genus. |
-| M2F-05-E01 | Postcomposition, smooth collar and outward-first frame criterion accepted; full theorem open | Intrinsic boundary diffeomorphism and actual inherited orientation comparison proved. Bundled orientation convenience API, shell transfer, standard return and genus nonemptiness remain. |
+| M2F-05-E01 | Forward transport and collar-relative straightening checked | Supply the marked standard-ball return, realization nonemptiness and genus minima. [Return](handoffs/RETURN_M2F_05_COLLAR_RELATIVE_STRAIGHTENING_20261129.md) |
 | M2F-05-E02 | After E01 | Strict signed genus witness as a theorem hypothesis. |
 | M2F-05-E03 | After E02 and Route 02 E06 | Apply all-measures recognition on each chosen ball and negate strict positivity. |
 | M2F-05-B02 | Ready after activation, not executed in this milestone | Check the signed surgery row and the contact and filling imports before freezing the trace. |
@@ -79,3 +79,13 @@ The [lead B adjudication](../brainstorm/notes/B01_OUTWARD_FRAME_CRITERION_202611
 The [non-author review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) accepts all four public declarations and independently checks the exact ambient value and the inward-vector reversal (positive normal coordinate, negative frame volume at a positive sphere basis). All four public exact types and axioms are in the 27-name [audit](../../numerics/PUBLIC_GEOMETRIC_SUPPLIERS_AUDIT_20261129.txt), with standard axioms only. The full 12152-job build and blueprint passed in the [receipt](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
 
 This proves the outward-first mathematical criterion without defining a target orientation by transport through the desired j. A bundled induced orientation and `preservesOrientation` wrapper remain API work. The next geometric dependency is shell transfer of the actual collared surface, then the standard-ball return, genus nonemptiness and signed knot matching. No genus comparison, native realization or A1/A2/Z conclusion follows yet. Concurrent scientific annulus/contact returns remain under their owners and were not imported.
+
+## Marked shell transport · 29 November 2026
+
+The [shell return](handoffs/RETURN_M2F_05_MARKED_SHELL_20261129.md) constructs the polar diffeomorphism on the actual part r < |z| ≤ 1 of the standard closed four-ball. A given smooth embedding with exact boundary preimage, the ordinary radial collar and centered radial clearance transfers to the original complement in its reviewed atlas. Its source, boundary preimage, parametrization k and parameter t are preserved. The physical formula uses one reflection. Properness follows for a compact source. Positivity for the original ambient orientation uses the earlier positive-chart hypothesis.
+
+The unrestricted forward inequality still needs an ambient straightening fixed near the outer boundary. The marked standard-ball return, nonempty realization sets and a particular signed genus-saving witness retain their separate obligations. [Non-author review](../../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) · [Verification](../../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md).
+
+## Relative straightening on the actual closed ball
+
+The standard-ball competitor supplies its own missed interior point by the Hausdorff-dimension estimate. A supported smooth translation and compactness give centered positive clearance. The resulting proper embedding into the original marked complement preserves the source, boundary preimage, signed parametrization and each collar time in the chosen positive width below one. The [execution return](handoffs/RETURN_M2F_05_COLLAR_RELATIVE_STRAIGHTENING_20261129.md) and [independent review](../../reviews/WEIGHTED_OPERATOR_REVIEW_20261129.md) distinguish this forward transport from the remaining minimum and marked converse.

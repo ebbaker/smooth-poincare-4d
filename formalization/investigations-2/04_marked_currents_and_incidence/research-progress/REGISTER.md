@@ -56,3 +56,7 @@ The new normalized fibre, conditional bundle and smooth collar results supply no
 The geometric Hodge suppliers and actual outward-first boundary frame criterion are checked. They supply no marked current, holomorphic remainder or native placement. E01 remains complete; same-current analytic hypotheses and the scientific-to-formal intake for concurrent returns remain separate.
 [Independent review](../../reviews/GEOMETRIC_SUPPLIERS_REVIEW_20261129.md) ·
 [Verification](../../numerics/GEOMETRIC_SUPPLIERS_VERIFICATION_20261129.md).
+
+## Conformal milestone dependency · 29 November 2026
+
+The marked growth space and its conformal law are available from 01. Relating a particular pole form to a current on the marked cap still requires the geometric degree and measure suppliers. The density-net theorem remains the accepted abstract result. [Non-author review](../../reviews/CONFORMAL_MARKED_REVIEW_20261129.md) · [Verification](../../numerics/CONFORMAL_MARKED_VERIFICATION_20261129.md).

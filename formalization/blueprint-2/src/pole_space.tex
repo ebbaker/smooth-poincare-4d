@@ -13,7 +13,6 @@ a metric $g\in c$ and $p\in M$. On $X=M\setminus\{p\}$ put
 \]
 The space includes zero. Conformal rescaling preserves the middle-degree
 star and gives comparable distances and norms near $p$.
-Use $\omega\wedge\omega=|\omega|_g^2dV_g$ for self-dual $\omega$.
 \end{definition}
 \begin{proof}
 \uses{m2:pole-conformal-contract}
@@ -31,6 +30,10 @@ factor $e^{-2f}$. These estimates give equality of the full submodules for
 the original and every compatible conformal contract.
 \end{proof}
 
+
+The manuscript uses $\omega\wedge\omega=|\omega|_g^2dV_g$ as its
+self-dual normalization. The checked growth predicate above uses the six
+increasing orthonormal components.
 
 \begin{definition}[Checked local pole data]\label{m2:pole-local-data}
 \lean{SmoothPoincare.MasterTwo.SmoothPoleChart, SmoothPoincare.MasterTwo.PoleFibreScale, SmoothPoincare.MasterTwo.PoleFibreScale.negativeResidue, SmoothPoincare.MasterTwo.quarticGrowthSubmodule, SmoothPoincare.MasterTwo.PoleRemainderBounds}
@@ -259,6 +262,25 @@ top form fixes its sign. Each of the four rescaled frame vectors contributes
 $e^{-f(p)}$ to the evaluation of $\hat\nu_p$.
 \end{proof}
 
+\begin{theorem}[The global orientation of the specified volume]\label{m2:pole-volume-orientation}
+\uses{m2:pole-positive-chart,m2:pole-conformal-contract}
+\lean{SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation, SmoothPoincare.MasterTwo.RiemannianHodgeContract.volumeOrientation_eq_iff, SmoothPoincare.MasterTwo.RiemannianHodgeContract.conformal_volumeOrientation}
+\leanok
+The nowhere-zero four-form of the contract defines a manifold orientation.
+On a connected manifold it equals the independently specified $O$ exactly
+when its coefficient in the original $O$-positive orthonormal frame at $p$
+is $+1$. A positive conformal rescaling preserves this global orientation,
+including on a disconnected manifold.
+\end{theorem}
+\begin{proof}
+\leanok
+In a tangent trivialization the continuous four-form has a nonzero
+coefficient on a model basis. Its sign is locally constant, so its
+oriented ray defines a global orientation section. On a connected base
+two such sections agreeing at $p$ agree throughout. Multiplication by
+$e^{4f}$ preserves the ray in every fibre.
+\end{proof}
+
 \begin{theorem}[Conformal weight of supplied marked principal parts]\label{m2:pole-marked-weight}
 \uses{m2:pole-inversion,m2:pole-positive-chart,m2:pole-conformal-contract,m2:pole-growth}
 \lean{SmoothPoincare.MasterTwo.hasPolePrincipalPart_of_remainder, SmoothPoincare.MasterTwo.HasPolePrincipalPart.unique, SmoothPoincare.MasterTwo.polePrincipalPart_changeChart, SmoothPoincare.MasterTwo.fderiv_conformalNormalTransition, SmoothPoincare.MasterTwo.RiemannianHodgeContract.markedPrincipalPart_conformal_of_germs}
@@ -333,9 +355,121 @@ for each target. Smooth density extends the norm identity to these
 potentials.
 \end{proof}
 
+\begin{theorem}[The differential expression at the marked end]
+\label{m2:pole-end-operator}
+\uses{m2:pole-positive-chart,m2:pole-conformal-contract}
+\lean{SmoothPoincare.MasterTwo.SmoothPoleChart.exists_markedEndRadius, SmoothPoincare.MasterTwo.MarkedEndRadius.metric_inner, SmoothPoincare.MasterTwo.poleGaugeOperator_eq_zero_iff, SmoothPoincare.MasterTwo.poleGaugeOperator_snd_negative}
+\leanok
+In an original centered smooth chart $y$ there is a positive smooth radius $r$
+on $X$ equal to $|y|^{-1}$ near the pole and one outside a compact subset of
+the chart in $M$. For $h=r^4g$ the equation $Da=0$ on smooth one-forms means
+$d_h^*a=0$ and $*_h da=da$. The second component of
+$D=(d_h^*,\sqrt2P_h^-d)$ lies in the negative two-form fibre.
+\end{theorem}
+\begin{proof}
+\leanok
+Multiply $-\log|y|$ by a bump equal to one near $p$ and supported in the chart,
+then exponentiate on the puncture. Raise the index of $a$ using $h$ and take
+minus its Levi-Civita divergence. The middle star agrees with the original
+one, and its square is the identity.
+\end{proof}
+
+\begin{theorem}[The normalized Euclidean operator]
+\label{m2:pole-flat-operator}
+\lean{SmoothPoincare.MasterTwo.flatWeightedSymbol_chiralSlots, SmoothPoincare.MasterTwo.flatCoordinateFormCoefficients_wedge, SmoothPoincare.MasterTwo.flatWeightedSymbol_isUnit, SmoothPoincare.MasterTwo.flatWeightedD0Adjoint_D0, SmoothPoincare.MasterTwo.flatWeightedD0_D0Adjoint, SmoothPoincare.MasterTwo.flatWeightedComponent_harmonicAt_of_D0_eventuallyEq_zero}
+\leanok
+Choose on the Euclidean model the orientation opposite to the standard Cartesian
+orientation. The coordinate-positive basis for its negative target is
+$(e^{01}+e^{23},e^{02}-e^{13},e^{03}+e^{12})/\sqrt2$.
+The signed matrix is invertible at every nonzero real covector.
+Both formal-adjoint compositions equal the positive Euclidean Laplacian
+on $C^2$ germs. The real coefficients of a local null solution are harmonic.
+\end{theorem}
+\begin{proof}
+\leanok
+Evaluate the wedge of the two covectors and project using the three normalized
+basis vectors. The two transpose products of the real symbol are $|\xi|^2 I$.
+Polarizing these identities cancels mixed second derivatives by symmetry.
+\end{proof}
+
+\begin{theorem}[Homogeneous modes in the open strip]
+\label{m2:pole-indicial-strip}
+\uses{m2:pole-flat-operator}
+\lean{SmoothPoincare.MasterTwo.flatScalarIndicial_openStrip, SmoothPoincare.MasterTwo.flatMinusTwoProfile_kernel_iff, SmoothPoincare.MasterTwo.flatWeightedD0_minusThree, SmoothPoincare.MasterTwo.flatIndicial_openStrip_of_scalarResolution}
+\leanok
+Assume scalar spherical separation at the tested complex exponent $q$:
+a nonzero homogeneous harmonic scalar has
+$q(q+2)=\ell(\ell+2)$ for some $\ell\ge0$ integral and has constant angular
+part when $\ell=0$. Then a homogeneous complex solution, $C^2$ off zero, of the flat
+first-order equation with $-3<\operatorname{Re}q<0$ vanishes. Constants
+and the covector $r^{-4}\sum x_i\,dx^i$ realize the endpoints.
+\end{theorem}
+\begin{proof}
+\leanok
+Factor the scalar polynomial over $\mathbb C$. Only $q=-2$, $\ell=0$
+survives in the open strip. The equation on $r^{-2}v$ forces $v=0$ by
+testing the divergence on the coordinate axes. Apply this test to real and
+imaginary parts. The radial endpoint has symmetric first derivatives
+and zero divergence off the origin.
+\end{proof}
+
+\begin{theorem}[Weighted target and its physical dual]
+\label{m2:pole-weight-dual}
+\lean{SmoothPoincare.MasterTwo.weightedEndL2_radius_smul_iff, SmoothPoincare.MasterTwo.cylindricalHomogeneous_memLp_iff, SmoothPoincare.MasterTwo.exists_weightedEndDualPairing, SmoothPoincare.MasterTwo.endAdjointWeight_eq_self_iff}
+\leanok
+For a fixed finite-dimensional real Hilbert coefficient space, the physical
+volume pairing represents every continuous functional on the weighted
+$L^2_{\delta-1}$ target by a unique almost-everywhere coefficient of weight
+$-3-\delta$. Multiplication by $r$ changes the target weight to $\delta$.
+The two domain weights coincide at $-3/2$. A scalar cylindrical mode belongs
+to the radial weighted $L^2$ space at infinity exactly when $\operatorname{Re}q<\delta$.
+\end{theorem}
+\begin{proof}
+\leanok
+Use the cylindrical measure $r^{-4}d\mu$. Renormalization multiplies the
+two factors by $r^{1-\delta}$ and $r^{3+\delta}$.
+Apply the Hilbert space representation theorem and undo the weights.
+The radial model reduces to a real exponential integral in $\log r$.
+\end{proof}
+
+\begin{lemma}[First-order cutoff at a point]
+\label{m2:pole-weight-cutoff}
+\lean{SmoothPoincare.MasterTwo.flatCutoffErrorMass_le, SmoothPoincare.MasterTwo.flatCutoffErrorMass_tendsto_zero, SmoothPoincare.MasterTwo.flatCutoff_weak_test}
+\leanok
+If $|u|\le Cr^a$ near zero and the cutoff error on
+$\epsilon\le r\le2\epsilon$ is bounded by $K|u|/\epsilon$, its annular
+$L^1$ mass is $O(\epsilon^{a+3})$ under the stated measurability bounds.
+For $a>-3$ the annular error vanishes in the limit. An integrable test
+identity passes to the limit when its bounded cutoffs tend to one, and its
+error vanishes off the transition annulus.
+\end{lemma}
+\begin{proof}
+\leanok
+Bound the integral by the volume of the four-ball of radius $2\epsilon$
+times the annular supremum. Apply dominated convergence to the uncut test.
+\end{proof}
+
+\begin{lemma}[A conditional weighted inverse criterion]
+\label{m2:pole-fredholm-criterion}
+\uses{m2:pole-weight-dual}
+\lean{SmoothPoincare.MasterTwo.weightedInverse_of_fredholm_and_weakNull}
+\leanok
+Let a bounded real Fredholm operator from a Banach space into the
+renormalized Hilbert target have trivial kernel. Suppose its action on a
+specified test set is represented by the supplied physical coefficients, and
+every complementary-weight representative annihilating these tests vanishes
+almost everywhere. Then it has a bounded inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+The weighted pairing makes every vector orthogonal to the range vanish.
+The Fredholm range is closed, giving surjectivity, and the bounded inverse
+theorem applies.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth}
+\uses{m2:pole-growth,m2:pole-end-operator,m2:pole-indicial-strip,m2:pole-weight-cutoff,m2:pole-fredholm-criterion}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -345,8 +479,9 @@ $L^2_{\delta-1}$. The end uses the inherited orientation and the
 norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
 \end{lemma}
 \begin{proof}
-For $rD$ on the logarithmic cylinder, verify the elliptic limiting
-symbol and the root-free weight interval. Lockhart--McOwen,
+For $rD$ on the logarithmic cylinder, identify the physical negative bundle
+in the inverted end frame, prove convergence of the coefficients with their
+derivatives, and supply scalar spherical separation for the limiting operator. Lockhart--McOwen,
 Theorem~6.2 and Lemma~7.1, supply Fredholmness and stability. At
 $\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
 the differential of a harmonic function with a common limit at infinity.

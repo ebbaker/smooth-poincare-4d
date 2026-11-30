@@ -1,11 +1,6 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 29 November 2026:** The independently reviewed geometric
-metric/top-form suppliers and outward-first boundary frame milestone is
-integrated. Continue from [GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md](GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md)
-and all six sole registers. The [normalized bundle milestone](NORMALIZED_BUNDLE_MILESTONE_20261129.md),
-[covariant Hodge milestone](HODGE_MILESTONE_20261129.md), [first milestone](MILESTONE_20261129.md)
-and original activation below remain historical context.
+**Current handoff, 29 November 2026.** Continue from the [weighted operator milestone](WEIGHTED_OPERATOR_MILESTONE_20261129.md) and the six owning registers. The [geometric supplier milestone](GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md) records the preceding boundary.
 
 ## Original setup handoff
 
