@@ -1,0 +1,2309 @@
+@SmoothPoincare.MasterTwo.physicalFrameContraction : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M]
+  (h : DifferentialGeometry.SmoothRiemannianMetric I M) (q : M) (b : Module.Basis (Fin 4) ℝ (TangentSpace I q))
+  (Q : SmoothPoincare.MasterTwo.PoleCartesianGram),
+  (∀ (i j : Fin 4), Q i j = ((h.inner q) (b i)) (b j)) →
+    ∀ (v w : TangentSpace I q),
+      ((h.inner q) v) w =
+        ∑ i, ∑ j, SmoothPoincare.MasterTwo.cartesianCometric Q i j * ((h.inner q) v) (b i) * ((h.inner q) w) (b j)
+'SmoothPoincare.MasterTwo.physicalFrameContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.physicalFrameJetContraction : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M]
+  (h : DifferentialGeometry.SmoothRiemannianMetric I M) (q : M) (b : Module.Basis (Fin 4) ℝ (TangentSpace I q))
+  (Q : SmoothPoincare.MasterTwo.PoleCartesianGram),
+  (∀ (i j : Fin 4), Q i j = ((h.inner q) (b i)) (b j)) →
+    ∀ (L : TangentSpace I q →L[ℝ] TangentSpace I q),
+      ∑ k,
+          ((h.inner q) (L ((DifferentialGeometry.Geometry.Riemannian.NormalCoordinates.normalBasis h q) k)))
+            (L ((DifferentialGeometry.Geometry.Riemannian.NormalCoordinates.normalBasis h q) k)) =
+        SmoothPoincare.MasterTwo.cartesianContraction
+          (fun i j =>
+            SmoothPoincare.MasterTwo.cartesianCometric Q i.1 j.1 * SmoothPoincare.MasterTwo.cartesianCometric Q i.2 j.2)
+          fun i => ((h.inner q) (L (b i.1))) (b i.2)
+'SmoothPoincare.MasterTwo.physicalFrameJetContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) →
+                    SmoothPoincare.MasterTwo.MarkedEndRadius I C →
+                      DifferentialGeometry.SmoothRiemannianMetric I M → Type u_2
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.R : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g → ℝ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.casesOn : {H : Type u_2} →
+  {M : Type u_3} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        {motive : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g → Sort u_1} →
+                          (t : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) →
+                            ((param :
+                                  PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                                    SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤) →
+                                (R : ℝ) →
+                                  (positive : 0 < R) →
+                                    (source_mem :
+                                        ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source) →
+                                      (marked :
+                                          ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                            R < ‖x‖ →
+                                              ↑(↑param.toPartialEquiv x) =
+                                                ↑C.chart.symm.toPartialEquiv
+                                                  (SmoothPoincare.MasterTwo.poleInversion x)) →
+                                        (radius_eq :
+                                            ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                              R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖) →
+                                          (gram :
+                                              ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                                R < ‖x‖ →
+                                                  ∀ (i j : Fin 4),
+                                                    let T := mfderiv% ↑param.toPartialEquiv x;
+                                                    (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner
+                                                            (↑param.toPartialEquiv x))
+                                                          (T (EuclideanSpace.single i 1)))
+                                                        (T (EuclideanSpace.single j 1)) =
+                                                      SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j) →
+                                            (compact_core :
+                                                ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ) →
+                                              motive
+                                                { param := param, R := R, positive := positive,
+                                                  source_mem := source_mem, marked := marked, radius_eq := radius_eq,
+                                                  gram := gram, compact_core := compact_core }) →
+                              motive t
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.compact_core : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (self : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g),
+  ∀ L ≥ self.R, IsCompact (↑self.param.toPartialEquiv '' {x | L < ‖x‖})ᶜ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.compact_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.ctorIdx : {H : Type u_1} →
+  {M : Type u_2} →
+    {inst : TopologicalSpace H} →
+      {inst_1 : TopologicalSpace M} →
+        {inst_2 : ChartedSpace H M} →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            {inst_3 : IsManifold I (↑⊤) M} →
+              {p : M} →
+                {inst_4 : T2Space M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g → ℕ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.gram : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (self : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (x : SmoothPoincare.MasterTwo.PoleModel),
+  self.R < ‖x‖ →
+    ∀ (i j : Fin 4),
+      let T := mfderiv% ↑self.param.toPartialEquiv x;
+      (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑self.param.toPartialEquiv x))
+            (T (EuclideanSpace.single i 1)))
+          (T (EuclideanSpace.single j 1)) =
+        SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.marked : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (self : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (x : SmoothPoincare.MasterTwo.PoleModel),
+  self.R < ‖x‖ →
+    ↑(↑self.param.toPartialEquiv x) = ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        (param :
+                            PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                              SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤) →
+                          (R : ℝ) →
+                            0 < R →
+                              (∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source) →
+                                (∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                    R < ‖x‖ →
+                                      ↑(↑param.toPartialEquiv x) =
+                                        ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x)) →
+                                  (∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                      R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖) →
+                                    (∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                        R < ‖x‖ →
+                                          ∀ (i j : Fin 4),
+                                            let T := mfderiv% ↑param.toPartialEquiv x;
+                                            (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner
+                                                    (↑param.toPartialEquiv x))
+                                                  (T (EuclideanSpace.single i 1)))
+                                                (T (EuclideanSpace.single j 1)) =
+                                              SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j) →
+                                      (∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ) →
+                                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.inj : ∀ {H : Type u_1} {M : Type u_2} {inst : TopologicalSpace H}
+  {inst_1 : TopologicalSpace M} {inst_2 : ChartedSpace H M}
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} {inst_3 : IsManifold I (↑⊤) M} {p : M}
+  {inst_4 : T2Space M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {param :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤}
+  {R : ℝ} {positive : 0 < R} {source_mem : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source}
+  {marked :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R < ‖x‖ → ↑(↑param.toPartialEquiv x) = ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x)}
+  {radius_eq : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖}
+  {gram :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R < ‖x‖ →
+        ∀ (i j : Fin 4),
+          let T := mfderiv% ↑param.toPartialEquiv x;
+          (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑param.toPartialEquiv x))
+                (T (EuclideanSpace.single i 1)))
+              (T (EuclideanSpace.single j 1)) =
+            SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j}
+  {compact_core : ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ}
+  {param_1 :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤}
+  {R_1 : ℝ} {positive_1 : 0 < R_1}
+  {source_mem_1 : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R_1 < ‖x‖ → x ∈ param_1.source}
+  {marked_1 :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R_1 < ‖x‖ →
+        ↑(↑param_1.toPartialEquiv x) = ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x)}
+  {radius_eq_1 : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R_1 < ‖x‖ → e.radius (↑param_1.toPartialEquiv x) = ‖x‖}
+  {gram_1 :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R_1 < ‖x‖ →
+        ∀ (i j : Fin 4),
+          let T := mfderiv% ↑param_1.toPartialEquiv x;
+          (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑param_1.toPartialEquiv x))
+                (T (EuclideanSpace.single i 1)))
+              (T (EuclideanSpace.single j 1)) =
+            SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j}
+  {compact_core_1 : ∀ L ≥ R_1, IsCompact (↑param_1.toPartialEquiv '' {x | L < ‖x‖})ᶜ},
+  { param := param, R := R, positive := positive, source_mem := source_mem, marked := marked, radius_eq := radius_eq,
+        gram := gram, compact_core := compact_core } =
+      { param := param_1, R := R_1, positive := positive_1, source_mem := source_mem_1, marked := marked_1,
+        radius_eq := radius_eq_1, gram := gram_1, compact_core := compact_core_1 } →
+    param = param_1 ∧ R = R_1
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.injEq : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (param :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤)
+  (R : ℝ) (positive : 0 < R) (source_mem : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source)
+  (marked :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R < ‖x‖ → ↑(↑param.toPartialEquiv x) = ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x))
+  (radius_eq : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖)
+  (gram :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R < ‖x‖ →
+        ∀ (i j : Fin 4),
+          let T := mfderiv% ↑param.toPartialEquiv x;
+          (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑param.toPartialEquiv x))
+                (T (EuclideanSpace.single i 1)))
+              (T (EuclideanSpace.single j 1)) =
+            SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j)
+  (compact_core : ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ)
+  (param_1 :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤)
+  (R_1 : ℝ) (positive_1 : 0 < R_1)
+  (source_mem_1 : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R_1 < ‖x‖ → x ∈ param_1.source)
+  (marked_1 :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R_1 < ‖x‖ →
+        ↑(↑param_1.toPartialEquiv x) = ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x))
+  (radius_eq_1 : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R_1 < ‖x‖ → e.radius (↑param_1.toPartialEquiv x) = ‖x‖)
+  (gram_1 :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R_1 < ‖x‖ →
+        ∀ (i j : Fin 4),
+          let T := mfderiv% ↑param_1.toPartialEquiv x;
+          (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑param_1.toPartialEquiv x))
+                (T (EuclideanSpace.single i 1)))
+              (T (EuclideanSpace.single j 1)) =
+            SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j)
+  (compact_core_1 : ∀ L ≥ R_1, IsCompact (↑param_1.toPartialEquiv '' {x | L < ‖x‖})ᶜ),
+  ({ param := param, R := R, positive := positive, source_mem := source_mem, marked := marked, radius_eq := radius_eq,
+        gram := gram, compact_core := compact_core } =
+      { param := param_1, R := R_1, positive := positive_1, source_mem := source_mem_1, marked := marked_1,
+        radius_eq := radius_eq_1, gram := gram_1, compact_core := compact_core_1 }) =
+    (param = param_1 ∧ R = R_1)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.noConfusion : {H : Type u_2} →
+  {M : Type u_3} →
+    {inst : TopologicalSpace H} →
+      {inst_1 : TopologicalSpace M} →
+        {inst_2 : ChartedSpace H M} →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            {inst_3 : IsManifold I (↑⊤) M} →
+              {p : M} →
+                {inst_4 : T2Space M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        {P : Sort u_1} →
+                          {param :
+                              PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                                SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤} →
+                            {R : ℝ} →
+                              {positive : 0 < R} →
+                                {source_mem : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source} →
+                                  {marked :
+                                      ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                        R < ‖x‖ →
+                                          ↑(↑param.toPartialEquiv x) =
+                                            ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x)} →
+                                    {radius_eq :
+                                        ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                          R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖} →
+                                      {gram :
+                                          ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                            R < ‖x‖ →
+                                              ∀ (i j : Fin 4),
+                                                let T := mfderiv% ↑param.toPartialEquiv x;
+                                                (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner
+                                                        (↑param.toPartialEquiv x))
+                                                      (T (EuclideanSpace.single i 1)))
+                                                    (T (EuclideanSpace.single j 1)) =
+                                                  SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j} →
+                                        {compact_core : ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ} →
+                                          {param' :
+                                              PartialDiffeomorph
+                                                (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                                                SmoothPoincare.MasterTwo.PoleModel
+                                                ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤} →
+                                            {R' : ℝ} →
+                                              {positive' : 0 < R'} →
+                                                {source_mem' :
+                                                    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                                      R' < ‖x‖ → x ∈ param'.source} →
+                                                  {marked' :
+                                                      ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                                        R' < ‖x‖ →
+                                                          ↑(↑param'.toPartialEquiv x) =
+                                                            ↑C.chart.symm.toPartialEquiv
+                                                              (SmoothPoincare.MasterTwo.poleInversion x)} →
+                                                    {radius_eq' :
+                                                        ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                                          R' < ‖x‖ → e.radius (↑param'.toPartialEquiv x) = ‖x‖} →
+                                                      {gram' :
+                                                          ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                                            R' < ‖x‖ →
+                                                              ∀ (i j : Fin 4),
+                                                                let T := mfderiv% ↑param'.toPartialEquiv x;
+                                                                (((SmoothPoincare.MasterTwo.poleEndMetric I g p
+                                                                            e.logFactor ⋯).inner
+                                                                        (↑param'.toPartialEquiv x))
+                                                                      (T (EuclideanSpace.single i 1)))
+                                                                    (T (EuclideanSpace.single j 1)) =
+                                                                  SmoothPoincare.MasterTwo.invertedCartesianGram g C x i
+                                                                    j} →
+                                                        {compact_core' :
+                                                            ∀ L ≥ R',
+                                                              IsCompact (↑param'.toPartialEquiv '' {x | L < ‖x‖})ᶜ} →
+                                                          { param := param, R := R, positive := positive,
+                                                                source_mem := source_mem, marked := marked,
+                                                                radius_eq := radius_eq, gram := gram,
+                                                                compact_core := compact_core } =
+                                                              { param := param', R := R', positive := positive',
+                                                                source_mem := source_mem', marked := marked',
+                                                                radius_eq := radius_eq', gram := gram',
+                                                                compact_core := compact_core' } →
+                                                            (param ≍ param' → R = R' → P) → P
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.noConfusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.sizeOf_spec : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  [inst_5 : SizeOf H] [inst_6 : SizeOf M]
+  (param :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤)
+  (R : ℝ) (positive : 0 < R) (source_mem : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source)
+  (marked :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R < ‖x‖ → ↑(↑param.toPartialEquiv x) = ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x))
+  (radius_eq : ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖)
+  (gram :
+    ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+      R < ‖x‖ →
+        ∀ (i j : Fin 4),
+          let T := mfderiv% ↑param.toPartialEquiv x;
+          (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑param.toPartialEquiv x))
+                (T (EuclideanSpace.single i 1)))
+              (T (EuclideanSpace.single j 1)) =
+            SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j)
+  (compact_core : ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ),
+  sizeOf
+      { param := param, R := R, positive := positive, source_mem := source_mem, marked := marked,
+        radius_eq := radius_eq, gram := gram, compact_core := compact_core } =
+    1 + sizeOf param + sizeOf R + sizeOf positive
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.noConfusion : {P : Sort u_1} →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      {inst : TopologicalSpace H} →
+        {inst_1 : TopologicalSpace M} →
+          {inst_2 : ChartedSpace H M} →
+            {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+              {inst_3 : IsManifold I (↑⊤) M} →
+                {p : M} →
+                  {inst_4 : T2Space M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                          {t : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g} →
+                            {H' : Type u_2} →
+                              {M' : Type u_3} →
+                                {inst' : TopologicalSpace H'} →
+                                  {inst'_1 : TopologicalSpace M'} →
+                                    {inst'_2 : ChartedSpace H' M'} →
+                                      {I' : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H'} →
+                                        {inst'_3 : IsManifold I' (↑⊤) M'} →
+                                          {p' : M'} →
+                                            {inst'_4 : T2Space M'} →
+                                              {C' : SmoothPoincare.MasterTwo.SmoothPoleChart I' M' p'} →
+                                                {e' : SmoothPoincare.MasterTwo.MarkedEndRadius I' C'} →
+                                                  {g' : DifferentialGeometry.SmoothRiemannianMetric I' M'} →
+                                                    {t' : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C' e' g'} →
+                                                      H = H' →
+                                                        M = M' →
+                                                          inst ≍ inst' →
+                                                            inst_1 ≍ inst'_1 →
+                                                              inst_2 ≍ inst'_2 →
+                                                                I ≍ I' →
+                                                                  inst_3 ≍ inst'_3 →
+                                                                    p ≍ p' →
+                                                                      inst_4 ≍ inst'_4 →
+                                                                        C ≍ C' →
+                                                                          e ≍ e' →
+                                                                            g ≍ g' →
+                                                                              t ≍ t' →
+                                                                                SmoothPoincare.MasterTwo.MarkedCartesianAtlas.noConfusionType
+                                                                                  P t t'
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.MarkedCartesianAtlas.noConfusionType : Sort u_1 →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      [inst : TopologicalSpace H] →
+        [inst_1 : TopologicalSpace M] →
+          [inst_2 : ChartedSpace H M] →
+            {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+              [inst_3 : IsManifold I (↑⊤) M] →
+                {p : M} →
+                  [inst_4 : T2Space M] →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                          SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                            {H' : Type u_2} →
+                              {M' : Type u_3} →
+                                [inst' : TopologicalSpace H'] →
+                                  [inst'_1 : TopologicalSpace M'] →
+                                    [inst'_2 : ChartedSpace H' M'] →
+                                      {I' : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H'} →
+                                        [inst'_3 : IsManifold I' (↑⊤) M'] →
+                                          {p' : M'} →
+                                            [inst'_4 : T2Space M'] →
+                                              {C' : SmoothPoincare.MasterTwo.SmoothPoleChart I' M' p'} →
+                                                {e' : SmoothPoincare.MasterTwo.MarkedEndRadius I' C'} →
+                                                  {g' : DifferentialGeometry.SmoothRiemannianMetric I' M'} →
+                                                    SmoothPoincare.MasterTwo.MarkedCartesianAtlas C' e' g' → Sort u_1
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.noConfusionType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.param : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                          PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                            SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.param' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.positive : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (self : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g), 0 < self.R
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.radius_eq : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (self : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (x : SmoothPoincare.MasterTwo.PoleModel),
+  self.R < ‖x‖ → e.radius (↑self.param.toPartialEquiv x) = ‖x‖
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.radius_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rec : {H : Type u_2} →
+  {M : Type u_3} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        {motive : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g → Sort u_1} →
+                          ((param :
+                                PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                                  SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤) →
+                              (R : ℝ) →
+                                (positive : 0 < R) →
+                                  (source_mem :
+                                      ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source) →
+                                    (marked :
+                                        ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                          R < ‖x‖ →
+                                            ↑(↑param.toPartialEquiv x) =
+                                              ↑C.chart.symm.toPartialEquiv (SmoothPoincare.MasterTwo.poleInversion x)) →
+                                      (radius_eq :
+                                          ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                            R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖) →
+                                        (gram :
+                                            ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                              R < ‖x‖ →
+                                                ∀ (i j : Fin 4),
+                                                  let T := mfderiv% ↑param.toPartialEquiv x;
+                                                  (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner
+                                                          (↑param.toPartialEquiv x))
+                                                        (T (EuclideanSpace.single i 1)))
+                                                      (T (EuclideanSpace.single j 1)) =
+                                                    SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j) →
+                                          (compact_core :
+                                              ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ) →
+                                            motive
+                                              { param := param, R := R, positive := positive, source_mem := source_mem,
+                                                marked := marked, radius_eq := radius_eq, gram := gram,
+                                                compact_core := compact_core }) →
+                            (t : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) → motive t
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.recOn : {H : Type u_2} →
+  {M : Type u_3} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                [inst_4 : T2Space M] →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        {motive : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g → Sort u_1} →
+                          (t : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) →
+                            ((param :
+                                  PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                                    SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤) →
+                                (R : ℝ) →
+                                  (positive : 0 < R) →
+                                    (source_mem :
+                                        ∀ (x : SmoothPoincare.MasterTwo.PoleModel), R < ‖x‖ → x ∈ param.source) →
+                                      (marked :
+                                          ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                            R < ‖x‖ →
+                                              ↑(↑param.toPartialEquiv x) =
+                                                ↑C.chart.symm.toPartialEquiv
+                                                  (SmoothPoincare.MasterTwo.poleInversion x)) →
+                                        (radius_eq :
+                                            ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                              R < ‖x‖ → e.radius (↑param.toPartialEquiv x) = ‖x‖) →
+                                          (gram :
+                                              ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                                                R < ‖x‖ →
+                                                  ∀ (i j : Fin 4),
+                                                    let T := mfderiv% ↑param.toPartialEquiv x;
+                                                    (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner
+                                                            (↑param.toPartialEquiv x))
+                                                          (T (EuclideanSpace.single i 1)))
+                                                        (T (EuclideanSpace.single j 1)) =
+                                                      SmoothPoincare.MasterTwo.invertedCartesianGram g C x i j) →
+                                            (compact_core :
+                                                ∀ L ≥ R, IsCompact (↑param.toPartialEquiv '' {x | L < ‖x‖})ᶜ) →
+                                              motive
+                                                { param := param, R := R, positive := positive,
+                                                  source_mem := source_mem, marked := marked, radius_eq := radius_eq,
+                                                  gram := gram, compact_core := compact_core }) →
+                              motive t
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.source_mem : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  (self : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (x : SmoothPoincare.MasterTwo.PoleModel),
+  self.R < ‖x‖ → x ∈ self.param.source
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.source_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedEndRadius.nonempty_cartesianAtlas : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] [CompactSpace M] [I.Boundaryless] (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p)
+  (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C) (g : DifferentialGeometry.SmoothRiemannianMetric I M),
+  Nonempty (SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+'SmoothPoincare.MasterTwo.MarkedEndRadius.nonempty_cartesianAtlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedEndRadius.nonempty_cartesianAtlas.match_1_1 : ∀ {M : Type u_1}
+  [inst : TopologicalSpace M] {p : M} [inst_1 : T2Space M] (U' : Set M) (q : M)
+  (motive : q ∈ Subtype.val '' Subtype.val ⁻¹' U'ᶜ → Prop) (x : q ∈ Subtype.val '' Subtype.val ⁻¹' U'ᶜ),
+  (∀ (y : ↥(SmoothPoincare.MasterTwo.poleOpen p)) (hy : y ∈ Subtype.val ⁻¹' U'ᶜ) (he : ↑y = q), motive ⋯) → motive x
+'SmoothPoincare.MasterTwo.MarkedEndRadius.nonempty_cartesianAtlas.match_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.integratedTestNormSq_cylinder : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {V : Type u_3} [inst_9 : AddCommGroup V] [inst_10 : Module ℝ V]
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (u v : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F u)) (F v) = inner ℝ u v) →
+      ∀ (P : SmoothPoincare.MasterTwo.IntegratedTestPairing (↥(SmoothPoincare.MasterTwo.poleOpen p)) V),
+        ∃ R ≥ A.R,
+          ∀ L ≥ R,
+            ∀ (δ : ℝ)
+              (a : SmoothPoincare.MasterTwo.IntegratedTestSpace P (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+              (J : SmoothPoincare.MasterTwo.PoleModel → ℝ),
+              (∀ (x : SmoothPoincare.MasterTwo.PoleModel), L < ‖x‖ → 0 ≤ J x) →
+                (∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                    L < ‖x‖ →
+                      ((P.pairing (↑A.param.toPartialEquiv x)) a) a =
+                        ‖x‖ ^ (-4) * (‖x‖ ^ (-δ)) ^ 2 /
+                            SmoothPoincare.MasterTwo.cartesianVolumeRatio
+                              (SmoothPoincare.MasterTwo.invertedCartesianGram g C x) *
+                          J x) →
+                  ENNReal.ofReal
+                      (‖(SmoothPoincare.MasterTwo.integratedTestInclusion P
+                              (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+                            a‖ ^
+                        2) =
+                    ∫⁻ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)) in (↑A.param.toPartialEquiv '' {x | L < ‖x‖})ᶜ,
+                        ENNReal.ofReal (((P.pairing q) a) a) ∂SmoothPoincare.MasterTwo.poleGaugeVolume I e g +
+                      ∫⁻ (θ : ↑(Metric.sphere 0 1)),
+                        ∫⁻ (z : ℝ) in Set.Ioi (Real.log L),
+                          have x := Real.exp z • ↑θ;
+                          ENNReal.ofReal (Real.exp (-(2 * δ) * z)) * ENNReal.ofReal (J x) ∂MeasureTheory.volume.toSphere
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.integratedTestNormSq_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalCylinderIntegral : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (u v : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F u)) (F v) = inner ℝ u v) →
+      ∃ R ≥ A.R,
+        ∀ L ≥ R,
+          ∀ (γ : ℝ) (f : ↥(SmoothPoincare.MasterTwo.poleOpen p) → ENNReal),
+            Measurable f →
+              ∫⁻ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)) in ↑A.param.toPartialEquiv '' {x | L < ‖x‖},
+                  ENNReal.ofReal (e.radius q ^ 4)⁻¹ * ENNReal.ofReal (e.radius q ^ γ) *
+                    f
+                      q ∂DifferentialGeometry.Integral.Measure.riemannianVolumeMeasure I
+                    (↥(SmoothPoincare.MasterTwo.poleOpen p))
+                    (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯) =
+                ∫⁻ (θ : ↑(Metric.sphere 0 1)),
+                  ∫⁻ (z : ℝ) in Set.Ioi (Real.log L),
+                    have x := Real.exp z • ↑θ;
+                    ENNReal.ofReal (Real.exp (γ * z)) *
+                        ENNReal.ofReal
+                          (SmoothPoincare.MasterTwo.cartesianVolumeRatio
+                            (SmoothPoincare.MasterTwo.invertedCartesianGram g C x)) *
+                      f (↑A.param.toPartialEquiv x) ∂MeasureTheory.volume.toSphere
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalCylinderIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalCylinderIntegral_invDensity : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (u v : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F u)) (F v) = inner ℝ u v) →
+      ∃ R ≥ A.R,
+        ∀ L ≥ R,
+          ∀ (γ : ℝ) (f : ↥(SmoothPoincare.MasterTwo.poleOpen p) → ENNReal),
+            Measurable f →
+              ∫⁻ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)) in ↑A.param.toPartialEquiv '' {x | L < ‖x‖},
+                  ENNReal.ofReal (e.radius q ^ 4)⁻¹ * ENNReal.ofReal (e.radius q ^ γ) *
+                    ((ENNReal.ofReal
+                          (SmoothPoincare.MasterTwo.cartesianVolumeRatio
+                            (SmoothPoincare.MasterTwo.invertedCartesianGram g C (↑A.param.symm.toPartialEquiv q))))⁻¹ *
+                      f
+                        q) ∂DifferentialGeometry.Integral.Measure.riemannianVolumeMeasure I
+                    (↥(SmoothPoincare.MasterTwo.poleOpen p))
+                    (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯) =
+                ∫⁻ (θ : ↑(Metric.sphere 0 1)),
+                  ∫⁻ (z : ℝ) in Set.Ioi (Real.log L),
+                    have x := Real.exp z • ↑θ;
+                    ENNReal.ofReal (Real.exp (γ * z)) * f (↑A.param.toPartialEquiv x) ∂MeasureTheory.volume.toSphere
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalCylinderIntegral_invDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.markedCylinderTargetWeight_shift : ∀ (δ z : ℝ) (E : ENNReal),
+  ENNReal.ofReal (Real.exp (-(2 * (δ - 1)) * z)) * E =
+    ENNReal.ofReal (Real.exp (-(2 * δ) * z)) * (ENNReal.ofReal (Real.exp (2 * z)) * E)
+'SmoothPoincare.MasterTwo.markedCylinderTargetWeight_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.MarkedCartesianAtlas.alternatingJet : (Fin 4 × Fin 4 → ℝ) → Fin 6 → ℝ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.alternatingJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.scalarFlux : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    SmoothPoincare.MasterTwo.poleGaugeCodifferential I (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯) a
+        (↑A.param.toPartialEquiv x) =
+      (-∑ i,
+            (fderiv ℝ
+                (fun y =>
+                  ∑ j,
+                    SmoothPoincare.MasterTwo.cartesianGaugeFlux (SmoothPoincare.MasterTwo.invertedCartesianGram g C y) i
+                        j *
+                      A.potentialValue a y j)
+                x)
+              (EuclideanSpace.single i 1)) /
+        SmoothPoincare.MasterTwo.cartesianVolumeRatio (SmoothPoincare.MasterTwo.invertedCartesianGram g C x)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.scalarFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.scaledGaugeRows : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  [inst_6 : T2Space (TangentBundle I M)] (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (u v : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F u)) (F v) = inner ℝ u v) →
+      0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+        ∀ᶠ (x : SmoothPoincare.MasterTwo.PoleModel) in SmoothPoincare.MasterTwo.poleCoordinateInfinity,
+          ∀ (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1),
+            have out := SmoothPoincare.MasterTwo.poleGaugeOperator I d e.logFactor ⋯ a (↑A.param.toPartialEquiv x);
+            have w := A.potentialJet a x;
+            have Q := SmoothPoincare.MasterTwo.invertedCartesianGram g C x;
+            ‖x‖ * out.1 =
+                -∑ i, ∑ j, SmoothPoincare.MasterTwo.cartesianCometric Q i j * w (i, j) +
+                  ∑ j,
+                    SmoothPoincare.MasterTwo.cylindricalGaugeDrift (SmoothPoincare.MasterTwo.invertedCartesianGram g C)
+                        j x *
+                      A.potentialValue a x j ∧
+              ‖x‖ •
+                  SmoothPoincare.MasterTwo.flatCoordinateFormEquiv
+                    (ContinuousAlternatingMap.compContinuousLinearMap out.2 (mfderiv% ↑A.param.toPartialEquiv x)) =
+                √2 •
+                  SmoothPoincare.MasterTwo.cartesianEndNegativePart Q
+                    (SmoothPoincare.MasterTwo.MarkedCartesianAtlas.alternatingJet w)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.scaledGaugeRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.RiemannianHodgeContract.invertedFormStar.congr_simp : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d d_1 : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s),
+  d = d_1 →
+    ∀ (C C_1 : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) (e_C : C = C_1)
+      (x x_1 : SmoothPoincare.MasterTwo.PoleModel) (e_x : x = x_1) (hx : x ≠ 0)
+      (hC : SmoothPoincare.MasterTwo.poleInversion x ∈ C.chart.target),
+      d.invertedFormStar C x hx hC = d_1.invertedFormStar C_1 x_1 ⋯ ⋯
+'SmoothPoincare.MasterTwo.RiemannianHodgeContract.invertedFormStar.congr_simp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.SmoothPoleChart.invertedFormPullback.congr_simp : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} {p : M}
+  (C C_1 : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) (e_C : C = C_1) (x x_1 : SmoothPoincare.MasterTwo.PoleModel)
+  (e_x : x = x_1) (hx : x ≠ 0) (hC : SmoothPoincare.MasterTwo.poleInversion x ∈ C.chart.target),
+  C.invertedFormPullback x hx hC = C_1.invertedFormPullback x_1 ⋯ ⋯
+'SmoothPoincare.MasterTwo.SmoothPoleChart.invertedFormPullback.congr_simp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.HasFlatGaugeMode : ℂ → Prop
+'SmoothPoincare.MasterTwo.HasFlatGaugeMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedGaugeInverse_of_pencil_stability_midpoint : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C)
+  (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      ∀ (exceptional : Set ℝ),
+        (∀ t ∈ exceptional, ∃ freq, t = -freq.im ∧ SmoothPoincare.MasterTwo.HasFlatGaugeMode (Complex.I * freq)) →
+          (∀ t ∉ exceptional, (SmoothPoincare.MasterTwo.markedGaugeRealization d e t).IsFredholm) →
+            ((∀ t ∈ Set.uIcc (-(3 / 2)) δ, t ∉ exceptional) →
+                ((↑(SmoothPoincare.MasterTwo.markedGaugeRealization d e (-(3 / 2)))).ker = ⊥ →
+                    (↑(SmoothPoincare.MasterTwo.markedGaugeRealization d e δ)).ker = ⊥) ∧
+                  ((↑(SmoothPoincare.MasterTwo.markedGaugeRealization d e (-(3 / 2)))).rangeᗮ = ⊥ →
+                    (↑(SmoothPoincare.MasterTwo.markedGaugeRealization d e δ)).rangeᗮ = ⊥)) →
+              (↑(SmoothPoincare.MasterTwo.markedGaugeRealization d e (-(3 / 2)))).ker = ⊥ →
+                (↑(SmoothPoincare.MasterTwo.markedGaugeRealization d e (-(3 / 2)))).rangeᗮ = ⊥ →
+                  ∃ E, ↑E = SmoothPoincare.MasterTwo.markedGaugeRealization d e δ
+'SmoothPoincare.MasterTwo.markedGaugeInverse_of_pencil_stability_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.markedGaugeRealization : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [I.Boundaryless] →
+                [inst_5 : T2Space M] →
+                  {p : M} →
+                    {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                      {ν :
+                          DifferentialGeometry.DifferentialForm I M
+                            (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} →
+                        {s : SmoothPoincare.MasterTwo.PoleFibreScale} →
+                          {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                            [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] →
+                              (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) →
+                                (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C) →
+                                  (δ : ℝ) →
+                                    SmoothPoincare.MasterTwo.PoleGaugeSobolevCompletion I e g δ →L[ℝ]
+                                      SmoothPoincare.MasterTwo.PoleGaugeL2Completion I d e δ
+'SmoothPoincare.MasterTwo.markedGaugeRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedGaugeRealization_test : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C)
+  (δ : ℝ) (a : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+  (SmoothPoincare.MasterTwo.markedGaugeRealization d e δ)
+      ((SmoothPoincare.MasterTwo.integratedTestInclusion (SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g δ)
+          (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+        a) =
+    (SmoothPoincare.MasterTwo.integratedTestInclusion (SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ)
+        (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+      ((SmoothPoincare.MasterTwo.poleGaugeDifferential I d e) a)
+'SmoothPoincare.MasterTwo.markedGaugeRealization_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.noFlatGaugeMode : ∀ {q : ℂ},
+  -3 < q.re → q.re < 0 → ¬SmoothPoincare.MasterTwo.HasFlatGaugeMode q
+'SmoothPoincare.MasterTwo.noFlatGaugeMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.IsMarkedProductNorm : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        {V : Type u_3} →
+                          [inst_5 : AddCommGroup V] →
+                            [inst_6 : Module ℝ V] →
+                              SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                                {P :
+                                    SmoothPoincare.MasterTwo.IntegratedTestPairing
+                                      (↥(SmoothPoincare.MasterTwo.poleOpen p)) V} →
+                                  SmoothPoincare.MasterTwo.OverlapTestPairing P →
+                                    (SmoothPoincare.MasterTwo.PoleModel → V →ₗ[ℝ] V →ₗ[ℝ] ℝ) → Prop
+'SmoothPoincare.MasterTwo.IsMarkedProductNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.IsMarkedProductNorm.far_pairing : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {V : Type u_3} [inst_5 : AddCommGroup V] [inst_6 : Module ℝ V]
+  {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing (↥(SmoothPoincare.MasterTwo.poleOpen p)) V}
+  {O : SmoothPoincare.MasterTwo.OverlapTestPairing P} {B : SmoothPoincare.MasterTwo.PoleModel → V →ₗ[ℝ] V →ₗ[ℝ] ℝ},
+  SmoothPoincare.MasterTwo.IsMarkedProductNorm A O B →
+    ∀ᶠ (x : SmoothPoincare.MasterTwo.PoleModel) in SmoothPoincare.MasterTwo.poleCoordinateInfinity,
+      ∀ (a b : V), ((O.pairing.pairing (↑A.param.toPartialEquiv x)) a) b = ((B x) a) b
+'SmoothPoincare.MasterTwo.IsMarkedProductNorm.far_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.existsProductNorm : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {V : Type u_3} [inst_5 : AddCommGroup V] [inst_6 : Module ℝ V]
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (P : SmoothPoincare.MasterTwo.IntegratedTestPairing (↥(SmoothPoincare.MasterTwo.poleOpen p)) V)
+  (B : SmoothPoincare.MasterTwo.PoleModel → V →ₗ[ℝ] V →ₗ[ℝ] ℝ) {K : ℝ},
+  1 ≤ K →
+    (∀ᶠ (x : SmoothPoincare.MasterTwo.PoleModel) in SmoothPoincare.MasterTwo.poleCoordinateInfinity,
+        (∀ (a b : V), ContinuousAt (fun y => ((B y) a) b) x ∧ ((B x) a) b = ((B x) b) a) ∧
+          ∀ (a : V),
+            ((B x) a) a ≤ K * ((P.pairing (↑A.param.toPartialEquiv x)) a) a ∧
+              ((P.pairing (↑A.param.toPartialEquiv x)) a) a ≤ K * ((B x) a) a) →
+      ∃ O, SmoothPoincare.MasterTwo.IsMarkedProductNorm A O B
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.existsProductNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.existsSourceProductNorm : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)]
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ (δ : ℝ), ∃ O, SmoothPoincare.MasterTwo.IsMarkedProductNorm A O (A.sourceEndPairing δ)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.existsSourceProductNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.overlapOfEnd : ∀ {H : Type u_1} {M : Type u_2} {V : Type u_3}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  [inst_4 : T2Space M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  [inst_5 : AddCommGroup V] [inst_6 : Module ℝ V] (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (P : SmoothPoincare.MasterTwo.IntegratedTestPairing (↥(SmoothPoincare.MasterTwo.poleOpen p)) V) (L : ℝ),
+  A.R ≤ L →
+    ∀ (B : SmoothPoincare.MasterTwo.PoleModel → V →ₗ[ℝ] V →ₗ[ℝ] ℝ),
+      (∀ (a b : V), ContinuousOn (fun x => ((B x) a) b) {x | L < ‖x‖}) →
+        (∀ (x : SmoothPoincare.MasterTwo.PoleModel), L < ‖x‖ → ∀ (a b : V), ((B x) a) b = ((B x) b) a) →
+          ∀ (K : ℝ),
+            1 ≤ K →
+              (∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                  L < ‖x‖ →
+                    ∀ (a : V),
+                      ((B x) a) a ≤ K * ((P.pairing (↑A.param.toPartialEquiv x)) a) a ∧
+                        ((P.pairing (↑A.param.toPartialEquiv x)) a) a ≤ K * ((B x) a) a) →
+                ∃ O T,
+                  L < T ∧
+                    ContMDiff I (modelWithCornersSelf ℝ ℝ) (↑⊤) O.cutoff ∧
+                      tsupport O.cutoff ⊆ ↑A.param.toPartialEquiv '' {x | L < ‖x‖} ∧
+                        (HasCompactSupport fun q => 1 - O.cutoff q) ∧
+                          (∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                              T ≤ ‖x‖ → O.cutoff (↑A.param.toPartialEquiv x) = 1) ∧
+                            ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                              L < ‖x‖ → O.endPairing (↑A.param.toPartialEquiv x) = B x
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.overlapOfEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.HasMarkedCylinderNorm : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        [SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] →
+                          {V : Type u_3} →
+                            [inst_6 : AddCommGroup V] →
+                              [inst_7 : Module ℝ V] →
+                                SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                                  SmoothPoincare.MasterTwo.IntegratedTestPairing
+                                      (↥(SmoothPoincare.MasterTwo.poleOpen p)) V →
+                                    ℝ → (V → SmoothPoincare.MasterTwo.PoleModel → ℝ) → Prop
+'SmoothPoincare.MasterTwo.HasMarkedCylinderNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.IsMarkedProductNorm.sourceCylinder : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ {δ : ℝ}
+        {O : SmoothPoincare.MasterTwo.OverlapTestPairing (SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g δ)},
+        SmoothPoincare.MasterTwo.IsMarkedProductNorm A O (A.sourceEndPairing δ) →
+          SmoothPoincare.MasterTwo.HasMarkedCylinderNorm A O.pairing δ fun a x =>
+            SmoothPoincare.MasterTwo.cartesianEnergy (A.potentialValue (↑a) x) +
+              SmoothPoincare.MasterTwo.cartesianEnergy (A.potentialJet (↑a) x)
+'SmoothPoincare.MasterTwo.IsMarkedProductNorm.sourceCylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.IsMarkedProductNorm.targetCylinder : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ {δ : ℝ}
+        {N : SmoothPoincare.MasterTwo.OverlapTestPairing (SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ)},
+        SmoothPoincare.MasterTwo.IsMarkedProductNorm A N (SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ) →
+          SmoothPoincare.MasterTwo.HasMarkedCylinderNorm A N.pairing δ fun u x =>
+            (‖x‖ * (↑u).1 (↑A.param.toPartialEquiv x)) ^ 2 +
+              SmoothPoincare.MasterTwo.cartesianEnergy fun i =>
+                ‖x‖ *
+                  SmoothPoincare.MasterTwo.flatCoordinateFormEquiv
+                    (SmoothPoincare.MasterTwo.markedTargetForm A (↑u).2 x) i
+'SmoothPoincare.MasterTwo.IsMarkedProductNorm.targetCylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.completedGaugeTransport : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} [inst_7 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ (δ : ℝ),
+        ∃ O N,
+          SmoothPoincare.MasterTwo.IsMarkedProductNorm A O (A.sourceEndPairing δ) ∧
+            SmoothPoincare.MasterTwo.IsMarkedProductNorm A N (SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ) ∧
+              let μ := SmoothPoincare.MasterTwo.poleGaugeVolume I e g;
+              have S :=
+                SmoothPoincare.MasterTwo.integratedOverlapOperator O μ N
+                  (SmoothPoincare.MasterTwo.markedGaugeRealization d e δ);
+              (∀ (a : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+                  S ((SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing μ) a) =
+                    (SmoothPoincare.MasterTwo.integratedTestInclusion N.pairing μ)
+                      ((SmoothPoincare.MasterTwo.poleGaugeDifferential I d e) a)) ∧
+                ∀
+                  (T :
+                    SmoothPoincare.MasterTwo.IntegratedTestCompletion O.pairing μ →L[ℝ]
+                      SmoothPoincare.MasterTwo.IntegratedTestCompletion N.pairing μ),
+                  (∀ (a : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+                      T ((SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing μ) a) =
+                        (SmoothPoincare.MasterTwo.integratedTestInclusion N.pairing μ)
+                          ((SmoothPoincare.MasterTwo.poleGaugeDifferential I d e) a)) →
+                    T = S
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.completedGaugeTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.existsTargetProductNorm : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ (δ : ℝ),
+        ∃ N, SmoothPoincare.MasterTwo.IsMarkedProductNorm A N (SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.existsTargetProductNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity.eq_1 : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} (δ : ℝ)
+  (x : SmoothPoincare.MasterTwo.PoleModel),
+  SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity δ x =
+    ‖x‖ ^ (-4) * (‖x‖ ^ (-δ)) ^ 2 /
+      SmoothPoincare.MasterTwo.cartesianVolumeRatio (SmoothPoincare.MasterTwo.invertedCartesianGram g C x)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exteriorJet_eq : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    ∀ (i j : Fin 4),
+      ‖x‖ *
+          (a.exteriorDerivative (↑A.param.toPartialEquiv x))
+            ![SmoothPoincare.MasterTwo.parametricCartesianVector A.param x i,
+              SmoothPoincare.MasterTwo.parametricCartesianVector A.param x j] =
+        A.potentialJet a x (i, j) - A.potentialJet a x (j, i)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exteriorJet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.gram_germ : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    SmoothPoincare.MasterTwo.parametricCartesianGram (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯)
+        A.param =ᶠ[nhds x]
+      SmoothPoincare.MasterTwo.invertedCartesianGram g C
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.gram_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.intrinsicJet_eq : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [I.Boundaryless] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    ∀ (i j : Fin 4),
+      ‖x‖ *
+          (((SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯).inner (↑A.param.toPartialEquiv x))
+              ((↑(DifferentialGeometry.Geometry.Connection.leviCivitaConnectionOfMetric
+                      (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯))
+                  (SmoothPoincare.MasterTwo.polePotentialSharp I
+                    (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯) a)
+                  (↑A.param.toPartialEquiv x))
+                (SmoothPoincare.MasterTwo.parametricCartesianVector A.param x i)))
+            (SmoothPoincare.MasterTwo.parametricCartesianVector A.param x j) =
+        A.potentialJet a x (i, j) -
+          ∑ l,
+            SmoothPoincare.MasterTwo.scaledCartesianChristoffel (SmoothPoincare.MasterTwo.invertedCartesianGram g C) x l
+                i j *
+              A.potentialValue a x l
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.intrinsicJet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialJet : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                          DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1 →
+                            SmoothPoincare.MasterTwo.PoleModel → Fin 4 × Fin 4 → ℝ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialJet_cylinder : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    ∀ (i j : Fin 4),
+      have f := fun z => A.potentialValue a (Real.exp z.1 • z.2) j;
+      A.potentialJet a x (i, j) =
+        (fderiv ℝ f (SmoothPoincare.MasterTwo.endCylinderChart 1 x))
+          (SmoothPoincare.MasterTwo.endCylinderDirection (‖x‖⁻¹ • x) (EuclideanSpace.single i 1))
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialJet_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialValue : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                          DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1 →
+                            SmoothPoincare.MasterTwo.PoleModel → Fin 4 → ℝ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialValue_smooth : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ A.param.source → ∀ (j : Fin 4), ContDiffAt ℝ (↑⊤) (fun y => A.potentialValue a y j) x
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialValue_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sobolevIntegrand_eq : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [I.Boundaryless] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    have Q := SmoothPoincare.MasterTwo.invertedCartesianGram g C x;
+    have B := fun i j =>
+      SmoothPoincare.MasterTwo.cartesianCometric Q i.1 j.1 * SmoothPoincare.MasterTwo.cartesianCometric Q i.2 j.2;
+    have v := A.potentialValue a x;
+    have b := fun ij =>
+      A.potentialJet a x ij -
+        ∑ l,
+          SmoothPoincare.MasterTwo.scaledCartesianChristoffel (SmoothPoincare.MasterTwo.invertedCartesianGram g C) x l
+              ij.1 ij.2 *
+            v l;
+    SmoothPoincare.MasterTwo.poleGaugeSobolevIntegrand I e g δ a a (↑A.param.toPartialEquiv x) =
+      ‖x‖ ^ (-4) * (‖x‖ ^ (-δ)) ^ 2 *
+        (SmoothPoincare.MasterTwo.cartesianContraction (SmoothPoincare.MasterTwo.cartesianCometric Q) v +
+          SmoothPoincare.MasterTwo.cartesianContraction B b)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sobolevIntegrand_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} → ℝ → SmoothPoincare.MasterTwo.PoleModel → ℝ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                          ℝ →
+                            SmoothPoincare.MasterTwo.PoleModel →
+                              ↥(SmoothPoincare.MasterTwo.poleGaugeTests I) →ₗ[ℝ]
+                                ↥(SmoothPoincare.MasterTwo.poleGaugeTests I) →ₗ[ℝ] ℝ
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing.eq_1 : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ)
+  (x : SmoothPoincare.MasterTwo.PoleModel),
+  A.sourceEndPairing δ x =
+    if hx : x ∈ A.param.source then
+      SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity δ x •
+        (∑ j,
+            SmoothPoincare.MasterTwo.MarkedCartesianAtlas.slotProduct✝
+              (SmoothPoincare.MasterTwo.MarkedCartesianAtlas.valueSlot✝ A x j) +
+          ∑ ij,
+            SmoothPoincare.MasterTwo.MarkedCartesianAtlas.slotProduct✝
+              (SmoothPoincare.MasterTwo.MarkedCartesianAtlas.jetSlot✝ A x hx ij))
+    else 0
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing_apply : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ A.param.source →
+    ∀ (a b : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+      ((A.sourceEndPairing δ x) a) b =
+        SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceDensity δ x *
+          (∑ j, A.potentialValue (↑a) x j * A.potentialValue (↑b) x j +
+            ∑ ij, A.potentialJet (↑a) x ij * A.potentialJet (↑b) x ij)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing_bounds : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  [inst_5 : I.Boundaryless] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) [inst_6 : T2Space (TangentBundle I M)]
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ᶠ (x : SmoothPoincare.MasterTwo.PoleModel) in SmoothPoincare.MasterTwo.poleCoordinateInfinity,
+        ∀ (δ : ℝ) (a : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+          ((A.sourceEndPairing δ x) a) a ≤
+              132 *
+                (((SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g δ).pairing (↑A.param.toPartialEquiv x)) a)
+                  a ∧
+            (((SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g δ).pairing (↑A.param.toPartialEquiv x)) a) a ≤
+              132 * ((A.sourceEndPairing δ x) a) a
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing_continuousAt : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ)
+  (a b : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)) {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    SmoothPoincare.MasterTwo.cartesianVolumeRatio (SmoothPoincare.MasterTwo.invertedCartesianGram g C x) ≠ 0 →
+      ContinuousAt (fun y => ((A.sourceEndPairing δ y) a) b) x
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sourceEndPairing_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.endCylinderChart.eq_1 : ∀ (R : ℝ) (x : SmoothPoincare.MasterTwo.PoleModel),
+  SmoothPoincare.MasterTwo.endCylinderChart R x = (Real.log ‖x‖ - Real.log R, ‖x‖⁻¹ • x)
+'SmoothPoincare.MasterTwo.endCylinderChart.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianBasis.congr_simp : ∀ {H : Type u_1} {N : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H}
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  {x : SmoothPoincare.MasterTwo.PoleModel} (hx : x ∈ Φ.source),
+  SmoothPoincare.MasterTwo.parametricCartesianBasis Φ hx = SmoothPoincare.MasterTwo.parametricCartesianBasis Φ hx
+'SmoothPoincare.MasterTwo.parametricCartesianBasis.congr_simp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetEndPairing : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        {ν :
+                            DifferentialGeometry.DifferentialForm I M
+                              (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} →
+                          {s : SmoothPoincare.MasterTwo.PoleFibreScale} →
+                            (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) →
+                              SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                                ℝ →
+                                  SmoothPoincare.MasterTwo.PoleModel →
+                                    ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d) →ₗ[ℝ]
+                                      ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d) →ₗ[ℝ] ℝ
+'SmoothPoincare.MasterTwo.markedTargetEndPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetEndPairing_apply : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ) (x : SmoothPoincare.MasterTwo.PoleModel)
+  (u v : ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d)),
+  ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) v =
+    ‖x‖ ^ (-4) * (‖x‖ ^ (-δ)) ^ 2 /
+        SmoothPoincare.MasterTwo.cartesianVolumeRatio (SmoothPoincare.MasterTwo.invertedCartesianGram g C x) *
+      (‖x‖ * (↑u).1 (↑A.param.toPartialEquiv x) * (‖x‖ * (↑v).1 (↑A.param.toPartialEquiv x)) +
+        ∑ i,
+          ‖x‖ *
+              SmoothPoincare.MasterTwo.flatCoordinateFormEquiv (SmoothPoincare.MasterTwo.markedTargetForm A (↑u).2 x)
+                i *
+            (‖x‖ *
+              SmoothPoincare.MasterTwo.flatCoordinateFormEquiv (SmoothPoincare.MasterTwo.markedTargetForm A (↑v).2 x)
+                i))
+'SmoothPoincare.MasterTwo.markedTargetEndPairing_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetEndPairing_comm : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ) (x : SmoothPoincare.MasterTwo.PoleModel)
+  (u v : ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d)),
+  ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) v =
+    ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) v) u
+'SmoothPoincare.MasterTwo.markedTargetEndPairing_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetEndPairing_continuousAt : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) (δ : ℝ)
+  (u v : ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d)) {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    ContinuousAt (SmoothPoincare.MasterTwo.invertedCartesianGram g C) x →
+      SmoothPoincare.MasterTwo.cartesianVolumeRatio (SmoothPoincare.MasterTwo.invertedCartesianGram g C x) ≠ 0 →
+        ContinuousAt (fun y => ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ y) u) v) x
+'SmoothPoincare.MasterTwo.markedTargetEndPairing_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetEndPairing_eventually_compare : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)]
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ᶠ (x : SmoothPoincare.MasterTwo.PoleModel) in SmoothPoincare.MasterTwo.poleCoordinateInfinity,
+        ∀ (δ : ℝ) (u : ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d)),
+          ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) u ≤
+              4 *
+                (((SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ).pairing (↑A.param.toPartialEquiv x)) u) u ∧
+            (((SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ).pairing (↑A.param.toPartialEquiv x)) u) u ≤
+              4 * ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) u
+'SmoothPoincare.MasterTwo.markedTargetEndPairing_eventually_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetEndPairing_exists_exterior : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} [inst_5 : I.Boundaryless] [inst_6 : T2Space (TangentBundle I M)]
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∃ L ≥ A.R,
+        ∀ (δ : ℝ),
+          (∀ (u v : ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d)),
+              ContinuousOn (fun x => ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) v) {x | L < ‖x‖}) ∧
+            ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+              L < ‖x‖ →
+                ∀ (u : ↥(SmoothPoincare.MasterTwo.poleGaugeTargetTests I d)),
+                  ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) u ≤
+                      4 *
+                        (((SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ).pairing (↑A.param.toPartialEquiv x))
+                            u)
+                          u ∧
+                    (((SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ).pairing (↑A.param.toPartialEquiv x)) u)
+                        u ≤
+                      4 * ((SmoothPoincare.MasterTwo.markedTargetEndPairing d A δ x) u) u
+'SmoothPoincare.MasterTwo.markedTargetEndPairing_exists_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetForm : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} →
+                      {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                        SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g →
+                          DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2 →
+                            SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleTwoForm
+'SmoothPoincare.MasterTwo.markedTargetForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetForm_continuousOn : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (b : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2),
+  ContinuousOn (SmoothPoincare.MasterTwo.markedTargetForm A b) {x | A.R < ‖x‖}
+'SmoothPoincare.MasterTwo.markedTargetForm_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.markedTargetForm_pairing : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) {x : SmoothPoincare.MasterTwo.PoleModel},
+  A.R < ‖x‖ →
+    ∀ (u v : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2),
+      (((d.scale ↑(↑A.param.toPartialEquiv x)).conformal (e.logFactor (↑A.param.toPartialEquiv x))).formMetric
+            (u (↑A.param.toPartialEquiv x)))
+          (v (↑A.param.toPartialEquiv x)) =
+        ∑ i,
+          ∑ j,
+            SmoothPoincare.MasterTwo.cartesianExteriorCometric (SmoothPoincare.MasterTwo.invertedCartesianGram g C x) i
+                  j *
+                SmoothPoincare.MasterTwo.flatCoordinateFormEquiv (SmoothPoincare.MasterTwo.markedTargetForm A u x) i *
+              SmoothPoincare.MasterTwo.flatCoordinateFormEquiv (SmoothPoincare.MasterTwo.markedTargetForm A v x) j
+'SmoothPoincare.MasterTwo.markedTargetForm_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.formPairing_eq_exteriorContraction : ∀
+  (B : SmoothPoincare.MasterTwo.PoleTwoForm →L[ℝ] SmoothPoincare.MasterTwo.PoleTwoForm →L[ℝ] ℝ)
+  (Q : SmoothPoincare.MasterTwo.PoleCartesianGram),
+  (∀ (i j : Fin 6),
+      (B (SmoothPoincare.MasterTwo.flatCartesianWedgeForm i)) (SmoothPoincare.MasterTwo.flatCartesianWedgeForm j) =
+        SmoothPoincare.MasterTwo.cartesianExteriorCometric Q i j) →
+    ∀ (u v : SmoothPoincare.MasterTwo.PoleTwoForm),
+      (B u) v =
+        ∑ i,
+          ∑ j,
+            SmoothPoincare.MasterTwo.cartesianExteriorCometric Q i j *
+                SmoothPoincare.MasterTwo.flatCoordinateFormEquiv u i *
+              SmoothPoincare.MasterTwo.flatCoordinateFormEquiv v j
+'SmoothPoincare.MasterTwo.formPairing_eq_exteriorContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] → SmoothPoincare.MasterTwo.IntegratedTestPairing X V → Type (max u_1 u_2)
+'SmoothPoincare.MasterTwo.OverlapTestPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.casesOn : {X : Type u_2} →
+  {V : Type u_3} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            {motive : SmoothPoincare.MasterTwo.OverlapTestPairing P → Sort u_1} →
+              (t : SmoothPoincare.MasterTwo.OverlapTestPairing P) →
+                ((cutoff : X → ℝ) →
+                    (cutoff_continuous : Continuous cutoff) →
+                      (cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x) →
+                        (cutoff_le_one : ∀ (x : X), cutoff x ≤ 1) →
+                          (endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ) →
+                            (end_symmetric :
+                                ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a) →
+                              (end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b) →
+                                (constant : ℝ) →
+                                  (one_le_constant : 1 ≤ constant) →
+                                    (compare :
+                                        ∀ (x : X),
+                                          cutoff x ≠ 0 →
+                                            ∀ (a : V),
+                                              ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧
+                                                ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a) →
+                                      motive
+                                        { cutoff := cutoff, cutoff_continuous := cutoff_continuous,
+                                          cutoff_nonneg := cutoff_nonneg, cutoff_le_one := cutoff_le_one,
+                                          endPairing := endPairing, end_symmetric := end_symmetric,
+                                          end_continuous := end_continuous, constant := constant,
+                                          one_le_constant := one_le_constant, compare := compare }) →
+                  motive t
+'SmoothPoincare.MasterTwo.OverlapTestPairing.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.compare : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (self : SmoothPoincare.MasterTwo.OverlapTestPairing P) (x : X),
+  self.cutoff x ≠ 0 →
+    ∀ (a : V),
+      ((self.endPairing x) a) a ≤ self.constant * ((P.pairing x) a) a ∧
+        ((P.pairing x) a) a ≤ self.constant * ((self.endPairing x) a) a
+'SmoothPoincare.MasterTwo.OverlapTestPairing.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.constant : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} → SmoothPoincare.MasterTwo.OverlapTestPairing P → ℝ
+'SmoothPoincare.MasterTwo.OverlapTestPairing.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.ctorIdx : {X : Type u_1} →
+  {V : Type u_2} →
+    {inst : TopologicalSpace X} →
+      {inst_1 : AddCommGroup V} →
+        {inst_2 : Module ℝ V} →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} → SmoothPoincare.MasterTwo.OverlapTestPairing P → ℕ
+'SmoothPoincare.MasterTwo.OverlapTestPairing.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            SmoothPoincare.MasterTwo.OverlapTestPairing P → X → ℝ
+'SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff_continuous : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (self : SmoothPoincare.MasterTwo.OverlapTestPairing P),
+  Continuous self.cutoff
+'SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff_le_one : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (self : SmoothPoincare.MasterTwo.OverlapTestPairing P) (x : X), self.cutoff x ≤ 1
+'SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff_nonneg : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (self : SmoothPoincare.MasterTwo.OverlapTestPairing P) (x : X), 0 ≤ self.cutoff x
+'SmoothPoincare.MasterTwo.OverlapTestPairing.cutoff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.endPairing : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            SmoothPoincare.MasterTwo.OverlapTestPairing P → X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ
+'SmoothPoincare.MasterTwo.OverlapTestPairing.endPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.end_continuous : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (self : SmoothPoincare.MasterTwo.OverlapTestPairing P)
+  (a b : V), Continuous fun x => self.cutoff x * ((self.endPairing x) a) b
+'SmoothPoincare.MasterTwo.OverlapTestPairing.end_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.end_symmetric : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (self : SmoothPoincare.MasterTwo.OverlapTestPairing P) (x : X),
+  self.cutoff x ≠ 0 → ∀ (a b : V), ((self.endPairing x) a) b = ((self.endPairing x) b) a
+'SmoothPoincare.MasterTwo.OverlapTestPairing.end_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.mk : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            (cutoff : X → ℝ) →
+              Continuous cutoff →
+                (∀ (x : X), 0 ≤ cutoff x) →
+                  (∀ (x : X), cutoff x ≤ 1) →
+                    (endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ) →
+                      (∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a) →
+                        (∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b) →
+                          (constant : ℝ) →
+                            1 ≤ constant →
+                              (∀ (x : X),
+                                  cutoff x ≠ 0 →
+                                    ∀ (a : V),
+                                      ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧
+                                        ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a) →
+                                SmoothPoincare.MasterTwo.OverlapTestPairing P
+'SmoothPoincare.MasterTwo.OverlapTestPairing.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.mk.inj : ∀ {X : Type u_1} {V : Type u_2} {inst : TopologicalSpace X}
+  {inst_1 : AddCommGroup V} {inst_2 : Module ℝ V} {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  {cutoff : X → ℝ} {cutoff_continuous : Continuous cutoff} {cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x}
+  {cutoff_le_one : ∀ (x : X), cutoff x ≤ 1} {endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ}
+  {end_symmetric : ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a}
+  {end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b} {constant : ℝ}
+  {one_le_constant : 1 ≤ constant}
+  {compare :
+    ∀ (x : X),
+      cutoff x ≠ 0 →
+        ∀ (a : V),
+          ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧ ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a}
+  {cutoff_1 : X → ℝ} {cutoff_continuous_1 : Continuous cutoff_1} {cutoff_nonneg_1 : ∀ (x : X), 0 ≤ cutoff_1 x}
+  {cutoff_le_one_1 : ∀ (x : X), cutoff_1 x ≤ 1} {endPairing_1 : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ}
+  {end_symmetric_1 : ∀ (x : X), cutoff_1 x ≠ 0 → ∀ (a b : V), ((endPairing_1 x) a) b = ((endPairing_1 x) b) a}
+  {end_continuous_1 : ∀ (a b : V), Continuous fun x => cutoff_1 x * ((endPairing_1 x) a) b} {constant_1 : ℝ}
+  {one_le_constant_1 : 1 ≤ constant_1}
+  {compare_1 :
+    ∀ (x : X),
+      cutoff_1 x ≠ 0 →
+        ∀ (a : V),
+          ((endPairing_1 x) a) a ≤ constant_1 * ((P.pairing x) a) a ∧
+            ((P.pairing x) a) a ≤ constant_1 * ((endPairing_1 x) a) a},
+  { cutoff := cutoff, cutoff_continuous := cutoff_continuous, cutoff_nonneg := cutoff_nonneg,
+        cutoff_le_one := cutoff_le_one, endPairing := endPairing, end_symmetric := end_symmetric,
+        end_continuous := end_continuous, constant := constant, one_le_constant := one_le_constant,
+        compare := compare } =
+      { cutoff := cutoff_1, cutoff_continuous := cutoff_continuous_1, cutoff_nonneg := cutoff_nonneg_1,
+        cutoff_le_one := cutoff_le_one_1, endPairing := endPairing_1, end_symmetric := end_symmetric_1,
+        end_continuous := end_continuous_1, constant := constant_1, one_le_constant := one_le_constant_1,
+        compare := compare_1 } →
+    cutoff = cutoff_1 ∧ endPairing = endPairing_1 ∧ constant = constant_1
+'SmoothPoincare.MasterTwo.OverlapTestPairing.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.mk.injEq : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (cutoff : X → ℝ) (cutoff_continuous : Continuous cutoff) (cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x)
+  (cutoff_le_one : ∀ (x : X), cutoff x ≤ 1) (endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ)
+  (end_symmetric : ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a)
+  (end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b) (constant : ℝ)
+  (one_le_constant : 1 ≤ constant)
+  (compare :
+    ∀ (x : X),
+      cutoff x ≠ 0 →
+        ∀ (a : V),
+          ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧ ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a)
+  (cutoff_1 : X → ℝ) (cutoff_continuous_1 : Continuous cutoff_1) (cutoff_nonneg_1 : ∀ (x : X), 0 ≤ cutoff_1 x)
+  (cutoff_le_one_1 : ∀ (x : X), cutoff_1 x ≤ 1) (endPairing_1 : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ)
+  (end_symmetric_1 : ∀ (x : X), cutoff_1 x ≠ 0 → ∀ (a b : V), ((endPairing_1 x) a) b = ((endPairing_1 x) b) a)
+  (end_continuous_1 : ∀ (a b : V), Continuous fun x => cutoff_1 x * ((endPairing_1 x) a) b) (constant_1 : ℝ)
+  (one_le_constant_1 : 1 ≤ constant_1)
+  (compare_1 :
+    ∀ (x : X),
+      cutoff_1 x ≠ 0 →
+        ∀ (a : V),
+          ((endPairing_1 x) a) a ≤ constant_1 * ((P.pairing x) a) a ∧
+            ((P.pairing x) a) a ≤ constant_1 * ((endPairing_1 x) a) a),
+  ({ cutoff := cutoff, cutoff_continuous := cutoff_continuous, cutoff_nonneg := cutoff_nonneg,
+        cutoff_le_one := cutoff_le_one, endPairing := endPairing, end_symmetric := end_symmetric,
+        end_continuous := end_continuous, constant := constant, one_le_constant := one_le_constant,
+        compare := compare } =
+      { cutoff := cutoff_1, cutoff_continuous := cutoff_continuous_1, cutoff_nonneg := cutoff_nonneg_1,
+        cutoff_le_one := cutoff_le_one_1, endPairing := endPairing_1, end_symmetric := end_symmetric_1,
+        end_continuous := end_continuous_1, constant := constant_1, one_le_constant := one_le_constant_1,
+        compare := compare_1 }) =
+    (cutoff = cutoff_1 ∧ endPairing = endPairing_1 ∧ constant = constant_1)
+'SmoothPoincare.MasterTwo.OverlapTestPairing.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.mk.noConfusion : {X : Type u_2} →
+  {V : Type u_3} →
+    {inst : TopologicalSpace X} →
+      {inst_1 : AddCommGroup V} →
+        {inst_2 : Module ℝ V} →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            {P_1 : Sort u_1} →
+              {cutoff : X → ℝ} →
+                {cutoff_continuous : Continuous cutoff} →
+                  {cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x} →
+                    {cutoff_le_one : ∀ (x : X), cutoff x ≤ 1} →
+                      {endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ} →
+                        {end_symmetric :
+                            ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a} →
+                          {end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b} →
+                            {constant : ℝ} →
+                              {one_le_constant : 1 ≤ constant} →
+                                {compare :
+                                    ∀ (x : X),
+                                      cutoff x ≠ 0 →
+                                        ∀ (a : V),
+                                          ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧
+                                            ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a} →
+                                  {cutoff' : X → ℝ} →
+                                    {cutoff_continuous' : Continuous cutoff'} →
+                                      {cutoff_nonneg' : ∀ (x : X), 0 ≤ cutoff' x} →
+                                        {cutoff_le_one' : ∀ (x : X), cutoff' x ≤ 1} →
+                                          {endPairing' : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ} →
+                                            {end_symmetric' :
+                                                ∀ (x : X),
+                                                  cutoff' x ≠ 0 →
+                                                    ∀ (a b : V), ((endPairing' x) a) b = ((endPairing' x) b) a} →
+                                              {end_continuous' :
+                                                  ∀ (a b : V), Continuous fun x => cutoff' x * ((endPairing' x) a) b} →
+                                                {constant' : ℝ} →
+                                                  {one_le_constant' : 1 ≤ constant'} →
+                                                    {compare' :
+                                                        ∀ (x : X),
+                                                          cutoff' x ≠ 0 →
+                                                            ∀ (a : V),
+                                                              ((endPairing' x) a) a ≤ constant' * ((P.pairing x) a) a ∧
+                                                                ((P.pairing x) a) a ≤
+                                                                  constant' * ((endPairing' x) a) a} →
+                                                      { cutoff := cutoff, cutoff_continuous := cutoff_continuous,
+                                                            cutoff_nonneg := cutoff_nonneg,
+                                                            cutoff_le_one := cutoff_le_one, endPairing := endPairing,
+                                                            end_symmetric := end_symmetric,
+                                                            end_continuous := end_continuous, constant := constant,
+                                                            one_le_constant := one_le_constant, compare := compare } =
+                                                          { cutoff := cutoff', cutoff_continuous := cutoff_continuous',
+                                                            cutoff_nonneg := cutoff_nonneg',
+                                                            cutoff_le_one := cutoff_le_one', endPairing := endPairing',
+                                                            end_symmetric := end_symmetric',
+                                                            end_continuous := end_continuous', constant := constant',
+                                                            one_le_constant := one_le_constant', compare := compare' } →
+                                                        (cutoff ≍ cutoff' →
+                                                            endPairing ≍ endPairing' → constant = constant' → P_1) →
+                                                          P_1
+'SmoothPoincare.MasterTwo.OverlapTestPairing.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.mk.sizeOf_spec : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} [inst_3 : SizeOf X] [inst_4 : SizeOf V] (cutoff : X → ℝ)
+  (cutoff_continuous : Continuous cutoff) (cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x)
+  (cutoff_le_one : ∀ (x : X), cutoff x ≤ 1) (endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ)
+  (end_symmetric : ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a)
+  (end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b) (constant : ℝ)
+  (one_le_constant : 1 ≤ constant)
+  (compare :
+    ∀ (x : X),
+      cutoff x ≠ 0 →
+        ∀ (a : V),
+          ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧
+            ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a),
+  sizeOf
+      { cutoff := cutoff, cutoff_continuous := cutoff_continuous, cutoff_nonneg := cutoff_nonneg,
+        cutoff_le_one := cutoff_le_one, endPairing := endPairing, end_symmetric := end_symmetric,
+        end_continuous := end_continuous, constant := constant, one_le_constant := one_le_constant,
+        compare := compare } =
+    1 + sizeOf cutoff_continuous + sizeOf constant + sizeOf one_le_constant
+'SmoothPoincare.MasterTwo.OverlapTestPairing.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.noConfusion : {P : Sort u_1} →
+  {X : Type u_2} →
+    {V : Type u_3} →
+      {inst : TopologicalSpace X} →
+        {inst_1 : AddCommGroup V} →
+          {inst_2 : Module ℝ V} →
+            {P_1 : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+              {t : SmoothPoincare.MasterTwo.OverlapTestPairing P_1} →
+                {X' : Type u_2} →
+                  {V' : Type u_3} →
+                    {inst' : TopologicalSpace X'} →
+                      {inst'_1 : AddCommGroup V'} →
+                        {inst'_2 : Module ℝ V'} →
+                          {P' : SmoothPoincare.MasterTwo.IntegratedTestPairing X' V'} →
+                            {t' : SmoothPoincare.MasterTwo.OverlapTestPairing P'} →
+                              X = X' →
+                                V = V' →
+                                  inst ≍ inst' →
+                                    inst_1 ≍ inst'_1 →
+                                      inst_2 ≍ inst'_2 →
+                                        P_1 ≍ P' →
+                                          t ≍ t' → SmoothPoincare.MasterTwo.OverlapTestPairing.noConfusionType P t t'
+'SmoothPoincare.MasterTwo.OverlapTestPairing.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.OverlapTestPairing.noConfusionType : Sort u_1 →
+  {X : Type u_2} →
+    {V : Type u_3} →
+      [inst : TopologicalSpace X] →
+        [inst_1 : AddCommGroup V] →
+          [inst_2 : Module ℝ V] →
+            {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+              SmoothPoincare.MasterTwo.OverlapTestPairing P →
+                {X' : Type u_2} →
+                  {V' : Type u_3} →
+                    [inst' : TopologicalSpace X'] →
+                      [inst'_1 : AddCommGroup V'] →
+                        [inst'_2 : Module ℝ V'] →
+                          {P' : SmoothPoincare.MasterTwo.IntegratedTestPairing X' V'} →
+                            SmoothPoincare.MasterTwo.OverlapTestPairing P' → Sort u_1
+'SmoothPoincare.MasterTwo.OverlapTestPairing.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.one_le_constant : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (self : SmoothPoincare.MasterTwo.OverlapTestPairing P),
+  1 ≤ self.constant
+'SmoothPoincare.MasterTwo.OverlapTestPairing.one_le_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.pairing : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            SmoothPoincare.MasterTwo.OverlapTestPairing P → SmoothPoincare.MasterTwo.IntegratedTestPairing X V
+'SmoothPoincare.MasterTwo.OverlapTestPairing.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.pairing_apply : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) (x : X) (a b : V),
+  ((O.pairing.pairing x) a) b = (1 - O.cutoff x) * ((P.pairing x) a) b + O.cutoff x * ((O.endPairing x) a) b
+'SmoothPoincare.MasterTwo.OverlapTestPairing.pairing_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.pairing_bounds : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) (x : X)
+  (a : V),
+  ((O.pairing.pairing x) a) a ≤ O.constant * ((P.pairing x) a) a ∧
+    ((P.pairing x) a) a ≤ O.constant * ((O.pairing.pairing x) a) a
+'SmoothPoincare.MasterTwo.OverlapTestPairing.pairing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.rec : {X : Type u_2} →
+  {V : Type u_3} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            {motive : SmoothPoincare.MasterTwo.OverlapTestPairing P → Sort u_1} →
+              ((cutoff : X → ℝ) →
+                  (cutoff_continuous : Continuous cutoff) →
+                    (cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x) →
+                      (cutoff_le_one : ∀ (x : X), cutoff x ≤ 1) →
+                        (endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ) →
+                          (end_symmetric :
+                              ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a) →
+                            (end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b) →
+                              (constant : ℝ) →
+                                (one_le_constant : 1 ≤ constant) →
+                                  (compare :
+                                      ∀ (x : X),
+                                        cutoff x ≠ 0 →
+                                          ∀ (a : V),
+                                            ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧
+                                              ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a) →
+                                    motive
+                                      { cutoff := cutoff, cutoff_continuous := cutoff_continuous,
+                                        cutoff_nonneg := cutoff_nonneg, cutoff_le_one := cutoff_le_one,
+                                        endPairing := endPairing, end_symmetric := end_symmetric,
+                                        end_continuous := end_continuous, constant := constant,
+                                        one_le_constant := one_le_constant, compare := compare }) →
+                (t : SmoothPoincare.MasterTwo.OverlapTestPairing P) → motive t
+'SmoothPoincare.MasterTwo.OverlapTestPairing.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.OverlapTestPairing.recOn : {X : Type u_2} →
+  {V : Type u_3} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : AddCommGroup V] →
+        [inst_2 : Module ℝ V] →
+          {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+            {motive : SmoothPoincare.MasterTwo.OverlapTestPairing P → Sort u_1} →
+              (t : SmoothPoincare.MasterTwo.OverlapTestPairing P) →
+                ((cutoff : X → ℝ) →
+                    (cutoff_continuous : Continuous cutoff) →
+                      (cutoff_nonneg : ∀ (x : X), 0 ≤ cutoff x) →
+                        (cutoff_le_one : ∀ (x : X), cutoff x ≤ 1) →
+                          (endPairing : X → V →ₗ[ℝ] V →ₗ[ℝ] ℝ) →
+                            (end_symmetric :
+                                ∀ (x : X), cutoff x ≠ 0 → ∀ (a b : V), ((endPairing x) a) b = ((endPairing x) b) a) →
+                              (end_continuous : ∀ (a b : V), Continuous fun x => cutoff x * ((endPairing x) a) b) →
+                                (constant : ℝ) →
+                                  (one_le_constant : 1 ≤ constant) →
+                                    (compare :
+                                        ∀ (x : X),
+                                          cutoff x ≠ 0 →
+                                            ∀ (a : V),
+                                              ((endPairing x) a) a ≤ constant * ((P.pairing x) a) a ∧
+                                                ((P.pairing x) a) a ≤ constant * ((endPairing x) a) a) →
+                                      motive
+                                        { cutoff := cutoff, cutoff_continuous := cutoff_continuous,
+                                          cutoff_nonneg := cutoff_nonneg, cutoff_le_one := cutoff_le_one,
+                                          endPairing := endPairing, end_symmetric := end_symmetric,
+                                          end_continuous := end_continuous, constant := constant,
+                                          one_le_constant := one_le_constant, compare := compare }) →
+                  motive t
+'SmoothPoincare.MasterTwo.OverlapTestPairing.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.continuous_cutoff_mul_of_tsupport_subset : ∀ {X : Type u_1} [inst : TopologicalSpace X]
+  {χ f : X → ℝ} {U : Set X}, Continuous χ → IsOpen U → tsupport χ ⊆ U → ContinuousOn f U → Continuous fun x => χ x * f x
+'SmoothPoincare.MasterTwo.continuous_cutoff_mul_of_tsupport_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.existsUnique_poleGaugeOverlapRealization : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C)
+  (δ : ℝ) (O : SmoothPoincare.MasterTwo.OverlapTestPairing (SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g δ))
+  (N : SmoothPoincare.MasterTwo.OverlapTestPairing (SmoothPoincare.MasterTwo.poleGaugeTargetPairing I d e δ)),
+  ∃! S,
+    ∀ (a : SmoothPoincare.MasterTwo.IntegratedTestSpace O.pairing (SmoothPoincare.MasterTwo.poleGaugeVolume I e g)),
+      S
+          ((SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+            a) =
+        (SmoothPoincare.MasterTwo.integratedTestInclusion N.pairing (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+          ((SmoothPoincare.MasterTwo.poleGaugeDifferential I d e) a)
+'SmoothPoincare.MasterTwo.existsUnique_poleGaugeOverlapRealization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapEquiv : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : MeasurableSpace X] →
+        [inst_2 : BorelSpace X] →
+          [inst_3 : AddCommGroup V] →
+            [inst_4 : Module ℝ V] →
+              {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+                (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) →
+                  (μ : MeasureTheory.Measure X) →
+                    [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] →
+                      [inst_6 : μ.IsOpenPosMeasure] →
+                        SmoothPoincare.MasterTwo.IntegratedTestCompletion P μ ≃L[ℝ]
+                          SmoothPoincare.MasterTwo.IntegratedTestCompletion O.pairing μ
+'SmoothPoincare.MasterTwo.integratedOverlapEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapEquiv_apply_test : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : MeasurableSpace X] [inst_2 : BorelSpace X] [inst_3 : AddCommGroup V]
+  [inst_4 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) (μ : MeasureTheory.Measure X)
+  [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] [inst_6 : μ.IsOpenPosMeasure]
+  (a : SmoothPoincare.MasterTwo.IntegratedTestSpace P μ),
+  (SmoothPoincare.MasterTwo.integratedOverlapEquiv O μ) ((SmoothPoincare.MasterTwo.integratedTestInclusion P μ) a) =
+    (SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing μ) a
+'SmoothPoincare.MasterTwo.integratedOverlapEquiv_apply_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapEquiv_symm_apply_test : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : MeasurableSpace X] [inst_2 : BorelSpace X] [inst_3 : AddCommGroup V]
+  [inst_4 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) (μ : MeasureTheory.Measure X)
+  [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] [inst_6 : μ.IsOpenPosMeasure]
+  (a : SmoothPoincare.MasterTwo.IntegratedTestSpace O.pairing μ),
+  (SmoothPoincare.MasterTwo.integratedOverlapEquiv O μ).symm
+      ((SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing μ) a) =
+    (SmoothPoincare.MasterTwo.integratedTestInclusion P μ) a
+'SmoothPoincare.MasterTwo.integratedOverlapEquiv_symm_apply_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapOperator : {X : Type u_1} →
+  {V : Type u_2} →
+    [inst : TopologicalSpace X] →
+      [inst_1 : MeasurableSpace X] →
+        [inst_2 : BorelSpace X] →
+          [inst_3 : AddCommGroup V] →
+            [inst_4 : Module ℝ V] →
+              {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} →
+                (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) →
+                  (μ : MeasureTheory.Measure X) →
+                    [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] →
+                      [inst_6 : μ.IsOpenPosMeasure] →
+                        {A : Type u_3} →
+                          [inst_7 : AddCommGroup A] →
+                            [inst_8 : Module ℝ A] →
+                              {Q : SmoothPoincare.MasterTwo.IntegratedTestPairing X A} →
+                                (N : SmoothPoincare.MasterTwo.OverlapTestPairing Q) →
+                                  (SmoothPoincare.MasterTwo.IntegratedTestCompletion P μ →L[ℝ]
+                                      SmoothPoincare.MasterTwo.IntegratedTestCompletion Q μ) →
+                                    SmoothPoincare.MasterTwo.IntegratedTestCompletion O.pairing μ →L[ℝ]
+                                      SmoothPoincare.MasterTwo.IntegratedTestCompletion N.pairing μ
+'SmoothPoincare.MasterTwo.integratedOverlapOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapOperator_apply_test : ∀ {X : Type u_1} {V : Type u_2}
+  [inst : TopologicalSpace X] [inst_1 : MeasurableSpace X] [inst_2 : BorelSpace X] [inst_3 : AddCommGroup V]
+  [inst_4 : Module ℝ V] {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V}
+  (O : SmoothPoincare.MasterTwo.OverlapTestPairing P) (μ : MeasureTheory.Measure X)
+  [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] [inst_6 : μ.IsOpenPosMeasure] {A : Type u_3}
+  [inst_7 : AddCommGroup A] [inst_8 : Module ℝ A] {Q : SmoothPoincare.MasterTwo.IntegratedTestPairing X A}
+  (N : SmoothPoincare.MasterTwo.OverlapTestPairing Q) (D : V →ₗ[ℝ] A)
+  (T :
+    SmoothPoincare.MasterTwo.IntegratedTestCompletion P μ →L[ℝ] SmoothPoincare.MasterTwo.IntegratedTestCompletion Q μ),
+  (∀ (a : SmoothPoincare.MasterTwo.IntegratedTestSpace P μ),
+      T ((SmoothPoincare.MasterTwo.integratedTestInclusion P μ) a) =
+        (SmoothPoincare.MasterTwo.integratedTestInclusion Q μ) (D a)) →
+    ∀ (a : SmoothPoincare.MasterTwo.IntegratedTestSpace O.pairing μ),
+      (SmoothPoincare.MasterTwo.integratedOverlapOperator O μ N T)
+          ((SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing μ) a) =
+        (SmoothPoincare.MasterTwo.integratedTestInclusion N.pairing μ) (D a)
+'SmoothPoincare.MasterTwo.integratedOverlapOperator_apply_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapOperator_comp : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : MeasurableSpace X] [inst_2 : BorelSpace X] [inst_3 : AddCommGroup V] [inst_4 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (O : SmoothPoincare.MasterTwo.OverlapTestPairing P)
+  (μ : MeasureTheory.Measure X) [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] [inst_6 : μ.IsOpenPosMeasure]
+  {A : Type u_3} [inst_7 : AddCommGroup A] [inst_8 : Module ℝ A]
+  {Q : SmoothPoincare.MasterTwo.IntegratedTestPairing X A} (N : SmoothPoincare.MasterTwo.OverlapTestPairing Q)
+  (T :
+    SmoothPoincare.MasterTwo.IntegratedTestCompletion P μ →L[ℝ] SmoothPoincare.MasterTwo.IntegratedTestCompletion Q μ),
+  SmoothPoincare.MasterTwo.integratedOverlapOperator O μ N T ∘SL
+      ↑(SmoothPoincare.MasterTwo.integratedOverlapEquiv O μ) =
+    ↑(SmoothPoincare.MasterTwo.integratedOverlapEquiv N μ) ∘SL T
+'SmoothPoincare.MasterTwo.integratedOverlapOperator_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlapOperator_unique : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : MeasurableSpace X] [inst_2 : BorelSpace X] [inst_3 : AddCommGroup V] [inst_4 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (O : SmoothPoincare.MasterTwo.OverlapTestPairing P)
+  (μ : MeasureTheory.Measure X) [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] [inst_6 : μ.IsOpenPosMeasure]
+  {A : Type u_3} [inst_7 : AddCommGroup A] [inst_8 : Module ℝ A]
+  {Q : SmoothPoincare.MasterTwo.IntegratedTestPairing X A} (N : SmoothPoincare.MasterTwo.OverlapTestPairing Q)
+  (D : V →ₗ[ℝ] A)
+  (T :
+    SmoothPoincare.MasterTwo.IntegratedTestCompletion P μ →L[ℝ] SmoothPoincare.MasterTwo.IntegratedTestCompletion Q μ),
+  (∀ (a : SmoothPoincare.MasterTwo.IntegratedTestSpace P μ),
+      T ((SmoothPoincare.MasterTwo.integratedTestInclusion P μ) a) =
+        (SmoothPoincare.MasterTwo.integratedTestInclusion Q μ) (D a)) →
+    ∃! S,
+      ∀ (a : SmoothPoincare.MasterTwo.IntegratedTestSpace O.pairing μ),
+        S ((SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing μ) a) =
+          (SmoothPoincare.MasterTwo.integratedTestInclusion N.pairing μ) (D a)
+'SmoothPoincare.MasterTwo.integratedOverlapOperator_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.integratedOverlap_norm_sq : ∀ {X : Type u_1} {V : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : MeasurableSpace X] [inst_2 : BorelSpace X] [inst_3 : AddCommGroup V] [inst_4 : Module ℝ V]
+  {P : SmoothPoincare.MasterTwo.IntegratedTestPairing X V} (O : SmoothPoincare.MasterTwo.OverlapTestPairing P)
+  (μ : MeasureTheory.Measure X) [inst_5 : MeasureTheory.IsFiniteMeasureOnCompacts μ] [inst_6 : μ.IsOpenPosMeasure]
+  (a : SmoothPoincare.MasterTwo.IntegratedTestSpace O.pairing μ),
+  ‖a‖ ^ 2 = ∫ (x : X), (1 - O.cutoff x) * ((P.pairing x) a) a ∂μ + ∫ (x : X), O.cutoff x * ((O.endPairing x) a) a ∂μ
+'SmoothPoincare.MasterTwo.integratedOverlap_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.cartesianGaugeFlux.eq_1 : ∀ (G : SmoothPoincare.MasterTwo.PoleCartesianGram) (i j : Fin 4),
+  SmoothPoincare.MasterTwo.cartesianGaugeFlux G i j =
+    SmoothPoincare.MasterTwo.cartesianVolumeRatio G * SmoothPoincare.MasterTwo.cartesianCometric G i j
+'SmoothPoincare.MasterTwo.cartesianGaugeFlux.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.norm_mul_poleGaugeCodifferential_eq_parametricPrincipal_add_drift : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} (h : DifferentialGeometry.SmoothRiemannianMetric I ↥(SmoothPoincare.MasterTwo.poleOpen p))
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ Φ.source →
+    ∀ (G : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleCartesianGram),
+      (∀ᶠ (y : SmoothPoincare.MasterTwo.PoleModel) in nhds x,
+          ∀ (i j : Fin 4),
+            G y i j =
+              ((h.inner (↑Φ.toPartialEquiv y)) ((mfderiv% ↑Φ.toPartialEquiv y) (EuclideanSpace.single i 1)))
+                ((mfderiv% ↑Φ.toPartialEquiv y) (EuclideanSpace.single j 1))) →
+        DifferentiableAt ℝ G x →
+          0 < SmoothPoincare.MasterTwo.cartesianVolumeRatio (G x) →
+            (∀ (j : Fin 4), DifferentiableAt ℝ (SmoothPoincare.MasterTwo.parametricPotentialComponent Φ a j) x) →
+              ‖x‖ * SmoothPoincare.MasterTwo.poleGaugeCodifferential I h a (↑Φ.toPartialEquiv x) =
+                -∑ i,
+                      ∑ j,
+                        SmoothPoincare.MasterTwo.cartesianCometric (G x) i j *
+                          (fderiv ℝ (SmoothPoincare.MasterTwo.parametricPotentialComponent Φ a j) x)
+                            (‖x‖ • EuclideanSpace.single i 1) +
+                  ∑ j,
+                    SmoothPoincare.MasterTwo.cylindricalGaugeDrift G j x *
+                      SmoothPoincare.MasterTwo.parametricPotentialComponent Φ a j x
+'SmoothPoincare.MasterTwo.norm_mul_poleGaugeCodifferential_eq_parametricPrincipal_add_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.parametricPotentialComponent : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : T2Space M] →
+                {p : M} →
+                  PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                      SmoothPoincare.MasterTwo.PoleModel ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤ →
+                    DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1 →
+                      Fin 4 → SmoothPoincare.MasterTwo.PoleModel → ℝ
+'SmoothPoincare.MasterTwo.parametricPotentialComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.poleGaugeCodifferential_eq_parametricFlux : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} (h : DifferentialGeometry.SmoothRiemannianMetric I ↥(SmoothPoincare.MasterTwo.poleOpen p))
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      ↥(SmoothPoincare.MasterTwo.poleOpen p) ↑⊤)
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ Φ.source →
+    ∀ (G : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleCartesianGram),
+      (∀ᶠ (y : SmoothPoincare.MasterTwo.PoleModel) in nhds x,
+          ∀ (i j : Fin 4),
+            G y i j =
+              ((h.inner (↑Φ.toPartialEquiv y)) ((mfderiv% ↑Φ.toPartialEquiv y) (EuclideanSpace.single i 1)))
+                ((mfderiv% ↑Φ.toPartialEquiv y) (EuclideanSpace.single j 1))) →
+        SmoothPoincare.MasterTwo.poleGaugeCodifferential I h a (↑Φ.toPartialEquiv x) =
+          (-∑ i,
+                (fderiv ℝ
+                    (fun y =>
+                      ∑ j,
+                        SmoothPoincare.MasterTwo.cartesianGaugeFlux (G y) i j *
+                          SmoothPoincare.MasterTwo.parametricPotentialComponent Φ a j y)
+                    x)
+                  (EuclideanSpace.single i 1)) /
+            SmoothPoincare.MasterTwo.cartesianVolumeRatio (G x)
+'SmoothPoincare.MasterTwo.poleGaugeCodifferential_eq_parametricFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.polePotentialSharp.eq_1 : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} (h : DifferentialGeometry.SmoothRiemannianMetric I ↥(SmoothPoincare.MasterTwo.poleOpen p))
+  (a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1)
+  (z : ↥(SmoothPoincare.MasterTwo.poleOpen p)),
+  SmoothPoincare.MasterTwo.polePotentialSharp I h a z =
+    DifferentialGeometry.Geometry.Operator.metricSharp h z ↑((ContinuousAlternatingMap.ofSubsingletonLIE 0).symm (a z))
+'SmoothPoincare.MasterTwo.polePotentialSharp.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.contDiffAt_parametricCartesianCovector : ∀ {H : Type u_1} {N : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) N] [T2Space N]
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  (h : DifferentialGeometry.SmoothRiemannianMetric I N)
+  (A : ContMDiffSection I SmoothPoincare.MasterTwo.PoleModel (↑⊤) (TangentSpace I))
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ Φ.source →
+    ∀ (j : Fin 4), ContDiffAt ℝ (↑⊤) (fun y => SmoothPoincare.MasterTwo.parametricCartesianCovector h Φ (⇑A) y j) x
+'SmoothPoincare.MasterTwo.contDiffAt_parametricCartesianCovector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.contDiffAt_parametricCartesianGram : ∀ {H : Type u_1} {N : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) N] [T2Space N]
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  (h : DifferentialGeometry.SmoothRiemannianMetric I N) {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ Φ.source → ContDiffAt ℝ (↑⊤) (SmoothPoincare.MasterTwo.parametricCartesianGram h Φ) x
+'SmoothPoincare.MasterTwo.contDiffAt_parametricCartesianGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianBasis : {H : Type u_1} →
+  {N : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace N] →
+        [inst_2 : ChartedSpace H N] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            (Φ :
+                PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                  SmoothPoincare.MasterTwo.PoleModel N ↑⊤) →
+              {x : SmoothPoincare.MasterTwo.PoleModel} →
+                x ∈ Φ.source → Module.Basis (Fin 4) ℝ (TangentSpace I (↑Φ.toPartialEquiv x))
+'SmoothPoincare.MasterTwo.parametricCartesianBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianBasis_apply : ∀ {H : Type u_1} {N : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H}
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  {x : SmoothPoincare.MasterTwo.PoleModel} (hx : x ∈ Φ.source) (i : Fin 4),
+  (SmoothPoincare.MasterTwo.parametricCartesianBasis Φ hx) i = SmoothPoincare.MasterTwo.parametricCartesianVector Φ x i
+'SmoothPoincare.MasterTwo.parametricCartesianBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.parametricCartesianChristoffel : (SmoothPoincare.MasterTwo.PoleModel →
+    SmoothPoincare.MasterTwo.PoleCartesianGram) →
+  SmoothPoincare.MasterTwo.PoleModel → Fin 4 → Fin 4 → Fin 4 → ℝ
+'SmoothPoincare.MasterTwo.parametricCartesianChristoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.parametricCartesianChristoffel.eq_1 : ∀
+  (G : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleCartesianGram)
+  (x : SmoothPoincare.MasterTwo.PoleModel) (l i j : Fin 4),
+  SmoothPoincare.MasterTwo.parametricCartesianChristoffel G x l i j =
+    1 / 2 *
+      ∑ k,
+        SmoothPoincare.MasterTwo.cartesianCometric (G x) l k *
+          (SmoothPoincare.MasterTwo.cartesianGramPartial✝ G x i j k +
+              SmoothPoincare.MasterTwo.cartesianGramPartial✝ G x j i k -
+            SmoothPoincare.MasterTwo.cartesianGramPartial✝ G x k i j)
+'SmoothPoincare.MasterTwo.parametricCartesianChristoffel.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianCometric_isInverse : ∀ {H : Type u_1} {N : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) N]
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  (h : DifferentialGeometry.SmoothRiemannianMetric I N) {x : SmoothPoincare.MasterTwo.PoleModel} (hx : x ∈ Φ.source),
+  DifferentialGeometry.Tensor0SBundle.MetricInverseInBasis h (↑Φ.toPartialEquiv x)
+    (SmoothPoincare.MasterTwo.parametricCartesianBasis Φ hx)
+    (SmoothPoincare.MasterTwo.cartesianCometric (SmoothPoincare.MasterTwo.parametricCartesianGram h Φ x))
+'SmoothPoincare.MasterTwo.parametricCartesianCometric_isInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianCovector : {H : Type u_1} →
+  {N : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace N] →
+        [inst_2 : ChartedSpace H N] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) N] →
+              DifferentialGeometry.SmoothRiemannianMetric I N →
+                PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                    SmoothPoincare.MasterTwo.PoleModel N ↑⊤ →
+                  ((q : N) → TangentSpace I q) → SmoothPoincare.MasterTwo.PoleModel → Fin 4 → ℝ
+'SmoothPoincare.MasterTwo.parametricCartesianCovector' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianCovectorJet : ∀ {H : Type u_1} {N : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) N] [T2Space N]
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  [I.Boundaryless] (h : DifferentialGeometry.SmoothRiemannianMetric I N)
+  (A : ContMDiffSection I SmoothPoincare.MasterTwo.PoleModel (↑⊤) (TangentSpace I))
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ Φ.source →
+    ∀ (i j : Fin 4) (G : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleCartesianGram),
+      SmoothPoincare.MasterTwo.parametricCartesianGram h Φ =ᶠ[nhds x] G →
+        ((h.inner (↑Φ.toPartialEquiv x))
+              ((↑(DifferentialGeometry.Geometry.Connection.leviCivitaConnectionOfMetric h) (⇑A) (↑Φ.toPartialEquiv x))
+                (SmoothPoincare.MasterTwo.parametricCartesianVector Φ x i)))
+            (SmoothPoincare.MasterTwo.parametricCartesianVector Φ x j) =
+          (fderiv ℝ (fun q => SmoothPoincare.MasterTwo.parametricCartesianCovector h Φ (⇑A) q j) x)
+              (EuclideanSpace.single i 1) -
+            ∑ l,
+              SmoothPoincare.MasterTwo.parametricCartesianChristoffel G x l i j *
+                SmoothPoincare.MasterTwo.parametricCartesianCovector h Φ (⇑A) x l
+'SmoothPoincare.MasterTwo.parametricCartesianCovectorJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianGram : {H : Type u_1} →
+  {N : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace N] →
+        [inst_2 : ChartedSpace H N] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) N] →
+              DifferentialGeometry.SmoothRiemannianMetric I N →
+                PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                    SmoothPoincare.MasterTwo.PoleModel N ↑⊤ →
+                  SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleCartesianGram
+'SmoothPoincare.MasterTwo.parametricCartesianGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.parametricCartesianVector : {H : Type u_1} →
+  {N : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace N] →
+        [inst_2 : ChartedSpace H N] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            (Φ :
+                PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I
+                  SmoothPoincare.MasterTwo.PoleModel N ↑⊤) →
+              (x : SmoothPoincare.MasterTwo.PoleModel) → Fin 4 → TangentSpace I (↑Φ.toPartialEquiv x)
+'SmoothPoincare.MasterTwo.parametricCartesianVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.scaledParametricCovectorJet : ∀ {H : Type u_1} {N : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace N] [inst_2 : ChartedSpace H N]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) N] [T2Space N]
+  (Φ :
+    PartialDiffeomorph (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) I SmoothPoincare.MasterTwo.PoleModel
+      N ↑⊤)
+  [I.Boundaryless] (h : DifferentialGeometry.SmoothRiemannianMetric I N)
+  (A : ContMDiffSection I SmoothPoincare.MasterTwo.PoleModel (↑⊤) (TangentSpace I))
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  x ∈ Φ.source →
+    ∀ (i j : Fin 4) (G : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleCartesianGram),
+      SmoothPoincare.MasterTwo.parametricCartesianGram h Φ =ᶠ[nhds x] G →
+        ‖x‖ *
+            ((h.inner (↑Φ.toPartialEquiv x))
+                ((↑(DifferentialGeometry.Geometry.Connection.leviCivitaConnectionOfMetric h) (⇑A) (↑Φ.toPartialEquiv x))
+                  (SmoothPoincare.MasterTwo.parametricCartesianVector Φ x i)))
+              (SmoothPoincare.MasterTwo.parametricCartesianVector Φ x j) =
+          ‖x‖ *
+              (fderiv ℝ (fun q => SmoothPoincare.MasterTwo.parametricCartesianCovector h Φ (⇑A) q j) x)
+                (EuclideanSpace.single i 1) -
+            ∑ l,
+              SmoothPoincare.MasterTwo.scaledCartesianChristoffel G x l i j *
+                SmoothPoincare.MasterTwo.parametricCartesianCovector h Φ (⇑A) x l
+'SmoothPoincare.MasterTwo.scaledParametricCovectorJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VectorField.mlieBracket.eq_1 : ∀ {𝕜 : Type u_1} [inst : NontriviallyNormedField 𝕜] {H : Type u_2}
+  [inst_1 : TopologicalSpace H] {E : Type u_3} [inst_2 : NormedAddCommGroup E] [inst_3 : NormedSpace 𝕜 E]
+  (I : ModelWithCorners 𝕜 E H) {M : Type u_4} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace H M]
+  (V W : (x : M) → TangentSpace I x) (x₀ : M),
+  VectorField.mlieBracket I V W x₀ = VectorField.mlieBracketWithin I V W Set.univ x₀
+'VectorField.mlieBracket.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]

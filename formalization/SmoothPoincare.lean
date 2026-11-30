@@ -372,5 +372,6 @@ import SmoothPoincare.MasterTwo.WeightedPunctureCompletionChiral
 import SmoothPoincare.MasterTwo.WeightedScalarResolution
 import SmoothPoincare.MasterTwo.WeightedScalarResolutionDirect
 import SmoothPoincare.MasterTwo.WeightedScalarResolutionEnergy
+import SmoothPoincare.MasterTwo.WeightedMarkedRealization
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

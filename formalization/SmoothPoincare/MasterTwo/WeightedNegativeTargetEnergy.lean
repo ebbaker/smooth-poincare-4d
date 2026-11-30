@@ -56,7 +56,8 @@ private theorem expand_cartesianWedge (u : PoleTwoForm) :
   funext j
   simp [Finset.sum_apply, Pi.smul_apply, Pi.single_apply, smul_eq_mul, mul_ite]
 
-private theorem formPairing_eq_exteriorContraction
+/-- Exterior Gram entries recover the bilinear pairing on all two-form components. -/
+theorem formPairing_eq_exteriorContraction
     (B : PoleTwoForm →L[ℝ] PoleTwoForm →L[ℝ] ℝ) (Q : PoleCartesianGram)
     (hB : ∀ i j, B (flatCartesianWedgeForm i) (flatCartesianWedgeForm j) = cartesianExteriorCometric Q i j)
     (u v : PoleTwoForm) :

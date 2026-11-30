@@ -586,9 +586,85 @@ The barrier gives $\Delta F\le4\alpha(\alpha+1)F$. A positive maximum
 would imply $\alpha(\alpha+3)\ge0$.
 \end{proof}
 
+\begin{theorem}[The intrinsic differential in the marked Cartesian frame]
+\label{m2:pole-marked-jet}
+\uses{m2:pole-cartesian-metric,m2:pole-negative-frame,m2:pole-cylinder-coefficients,m2:pole-global-completion}
+\lean{SmoothPoincare.MasterTwo.MarkedEndRadius.nonempty_cartesianAtlas, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.intrinsicJet_eq, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exteriorJet_eq, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.scalarFlux, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.scaledGaugeRows}
+\leanok
+Let $\Phi(x)=C^{-1}(x/|x|^2)$ parametrize the puncture in the marked chart,
+let $H=\Phi^*h$ in Cartesian coordinates, and put $\rho=\sqrt{\det H}$.
+On one exterior, for every smooth one-form $a$, set
+$a_j=a(d\Phi\,e_j)$ and $w_{ij}=r\partial_i a_j$. Then
+\[
+ r(\nabla_i a)_j=w_{ij}-r\Gamma^l_{ij}a_l,\qquad
+ d_h^*a=-\rho^{-1}\partial_i(\rho H^{ij}a_j).
+\]
+In a positive original normal frame the six increasing coefficients of the
+physical chiral row of $rD$ equal $\sqrt2 P(H)$ applied to
+$(w_{ij}-w_{ji})_{i<j}$, with the inverted signed projection of
+Lemma~\ref{m2:pole-negative-frame}.
+\end{theorem}
+\begin{proof}
+\leanok
+The inverse chart and the given radius determine a smooth parametrization
+with compact complement beyond every larger cut. The Gram agrees on an open
+neighborhood, so its derivative agrees there as well. The pushed Cartesian
+fields commute. The Koszul formula computes their connection, and metric
+compatibility differentiates the covector evaluation. Torsion freedom gives
+the alternating row. Transport the divergence formula through the same
+diffeomorphism and express its vector entries using the inverse Gram.
+\end{proof}
+
+\begin{theorem}[The weighted Hilbert norms across the overlap]
+\label{m2:pole-marked-overlap}
+\uses{m2:pole-marked-jet,m2:pole-global-completion}
+\lean{SmoothPoincare.MasterTwo.MarkedCartesianAtlas.potentialJet_cylinder, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.sobolevIntegrand_eq, SmoothPoincare.MasterTwo.IsMarkedProductNorm.sourceCylinder, SmoothPoincare.MasterTwo.IsMarkedProductNorm.targetCylinder, SmoothPoincare.MasterTwo.MarkedCartesianAtlas.completedGaugeTransport}
+\leanok
+For each real $\delta$ the identity on global compactly supported smooth
+tests extends to bounded linear isomorphisms of the physical and patched
+Hilbert completions in both degrees. Beyond a sufficiently large cut the
+source energy in $dS\,dz$, $z=\log r$, is
+$e^{-2\delta z}(\sum_j |a_j|^2+\sum_{ij}|w_{ij}|^2)$.
+For a negative-target test $(f,\beta)$ it is
+$e^{-2\delta z}(|rf|^2+\sum_{i<j}|r(\Phi^*\beta)_{ij}|^2)$.
+The conjugated bounded operator is determined uniquely by its values on
+all the original global tests.
+\end{theorem}
+\begin{proof}
+\leanok
+Contract the lowered derivative with two inverse Gram factors. The local
+squared source energies bound one another by a factor of 132. On the target
+the exterior Gram minors and volume comparison give a factor of four.
+Weight the energy densities with a smooth cutoff of the original radius on
+the overlap. Its complementary cutoff has compact support. On a farther
+end the reciprocal density cancels the Jacobian exactly. The bounded identity
+and its inverse extend by density, and the extensions conjugate the operator.
+The six target entries continue to satisfy the physical negative-fibre equation.
+\end{proof}
+
+\begin{lemma}[Conditional inverse for the marked family]
+\label{m2:pole-marked-conditional}
+\uses{m2:pole-marked-overlap,m2:pole-direct-strip,m2:pole-fredholm-criterion}
+\lean{SmoothPoincare.MasterTwo.HasFlatGaugeMode, SmoothPoincare.MasterTwo.noFlatGaugeMode, SmoothPoincare.MasterTwo.markedGaugeInverse_of_pencil_stability_midpoint}
+\leanok
+Suppose each exceptional Euclidean weight $t$ supplies a nonzero frozen mode
+of degree $i\lambda$ with $t=-\operatorname{Im}\lambda$. Suppose the actual
+marked map is Fredholm off those weights and that vanishing of its kernel and
+range annihilator propagates from $-3/2$ across any intervening closed segment
+free of exceptional weights. If each of the two midpoint spaces vanishes, the
+marked map has a bounded inverse for $-3<\delta<0$.
+\end{lemma}
+\begin{proof}
+\leanok
+The flat strip excludes every weight of the closed segment joining the
+midpoint to $\delta$. Apply the two stability implications and the midpoint
+hypotheses. The Fredholm range is closed, its orthogonal complement is zero,
+and the kernel is zero.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-fredholm-criterion}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-marked-conditional}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -598,10 +674,10 @@ $L^2_{\delta-1}$. The end uses the inherited orientation and the
 norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
 \end{lemma}
 \begin{proof}
-To apply the cylinder theorem to the completed $rD$, identify its intrinsic
-action with the coordinate system on the whole end, compare the completed
-norms, construct the elliptic comparison, and match the translation-invariant
-pencil to the homogeneous flat equation. Lockhart--McOwen,
+The two preceding marked theorems identify the first-order action and transport
+the completed map in the product norms. To apply the cylinder theorem,
+construct the elliptic comparison on the smooth bundles and identify its
+translation-invariant pencil with the homogeneous flat equation. Lockhart--McOwen,
 Theorem~6.2 and Lemma~7.1, supply Fredholmness and stability. At
 $\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
 the differential of a harmonic function with a common limit at infinity.
