@@ -1,4 +1,5 @@
 import SmoothPoincare.MasterTwo.WeightedPotentialRepresentative
+import DifferentialGeometry.Geometry.Metric.VectorBundle.Evaluation
 
 /-! # Physical covariant first jets of completed marked potentials
 
@@ -51,20 +52,22 @@ def markedJetDistance (δ : ℝ) (x : poleOpen p)
     (A B : TangentSpace I x) (J K : TangentSpace I x →L[ℝ] TangentSpace I x) : ℝ :=
   dist (coordinates g e δ x A J) (coordinates g e δ x B K)
 
-private def value (a : poleGaugeTests I (p := p)) (x : poleOpen p) : TangentSpace I x :=
+/-- The physical metric dual of an original smooth potential. -/
+def markedSmoothPotentialValue (a : poleGaugeTests I (p := p)) (x : poleOpen p) : TangentSpace I x :=
   polePotentialSharp I h a.val x
 
 /-- On the original smooth domain the tensor is the actual physical Levi-Civita
 derivative of the metric dual of the potential. -/
 def markedSmoothCovariantJet (a : poleGaugeTests I (p := p)) (x : poleOpen p) :
     TangentSpace I x →L[ℝ] TangentSpace I x :=
-  cov (value g e a) x
+  cov (markedSmoothPotentialValue g e a) x
 
 private def smoothCoordinates (δ : ℝ) (a : poleGaugeTests I (p := p)) (x : poleOpen p) :=
-  coordinates g e δ x (value g e a x) (markedSmoothCovariantJet g e a x)
+  coordinates g e δ x (markedSmoothPotentialValue g e a x) (markedSmoothCovariantJet g e a x)
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem value_sub (a b : poleGaugeTests I (p := p)) :
-    value g e (a - b) = value g e a - value g e b := by
+    markedSmoothPotentialValue g e (a - b) = markedSmoothPotentialValue g e a - markedSmoothPotentialValue g e b := by
   apply funext
   intro x
   let L := (ContinuousAlternatingMap.ofSubsingletonLIE
@@ -80,38 +83,43 @@ private theorem value_sub (a b : poleGaugeTests I (p := p)) :
     (metricFlatMap h x).symm (L (b.val x)).toLinearMap
   rw [hs, map_sub, ContinuousLinearMap.toLinearMap_sub, map_sub]
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem smoothJet_sub (a b : poleGaugeTests I (p := p)) (x : poleOpen p) :
     markedSmoothCovariantJet g e (a - b) x =
       markedSmoothCovariantJet g e a x - markedSmoothCovariantJet g e b x := by
   unfold markedSmoothCovariantJet
   rw [value_sub]
-  have hAs : CMDiff ∞ (T% (value g e a)) := contMDiff_polePotentialSharp I h a.val
-  have hBs : CMDiff ∞ (T% (value g e b)) := contMDiff_polePotentialSharp I h b.val
+  have hAs : CMDiff ∞ (T% (markedSmoothPotentialValue g e a)) := contMDiff_polePotentialSharp I h a.val
+  have hBs : CMDiff ∞ (T% (markedSmoothPotentialValue g e b)) := contMDiff_polePotentialSharp I h b.val
   have ha := (hAs x).mdifferentiableAt (by simp)
   have hb := (hBs x).mdifferentiableAt (by simp)
   have hnb := (hBs.const_smul_section (a := (-1 : ℝ)) x).mdifferentiableAt (by simp)
-  rw [sub_eq_add_neg, ← neg_one_smul ℝ (value g e b),
+  rw [sub_eq_add_neg, ← neg_one_smul ℝ (markedSmoothPotentialValue g e b),
     (cov).isCovariantDerivativeOnUniv.add ha hnb,
     (cov).isCovariantDerivativeOnUniv.smul_const (-1 : ℝ) hb,
     neg_one_smul, sub_eq_add_neg]
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem smoothCoordinates_sub (δ : ℝ) (a b : poleGaugeTests I (p := p)) (x : poleOpen p) :
     smoothCoordinates g e δ (a - b) x = smoothCoordinates g e δ a x - smoothCoordinates g e δ b x := by
   apply PiLp.ext
   intro i
   cases i <;> simp [smoothCoordinates, coordinates, value_sub, smoothJet_sub, smul_sub]
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem frame_norm_sq (x : poleOpen p) (v : TangentSpace I x) :
     ‖(euclideanNormalFrame h x).symm v‖ ^ 2 = (h).inner x v v := by
   rw [← real_inner_self_eq_norm_sq, ← euclideanNormalFrame_inner h x,
     ContinuousLinearEquiv.apply_symm_apply]
 
+omit [IsManifold I ∞ M] [SigmaCompactSpace (poleOpen p)] in
 private theorem valueWeight_sq (δ : ℝ) (x : poleOpen p) :
     valueWeight e δ x ^ 2 = e.radius x ^ (-4 : ℝ) * (e.radius x ^ (-δ)) ^ 2 := by
   simp only [valueWeight, pow_two, ← Real.rpow_add (e.positive x)]
   congr 1
   ring
 
+omit [IsManifold I ∞ M] [SigmaCompactSpace (poleOpen p)] in
 private theorem derivativeWeight_sq (δ : ℝ) (x : poleOpen p) :
     derivativeWeight e δ x ^ 2 =
       e.radius x ^ (-4 : ℝ) * (e.radius x ^ (-(δ - 1))) ^ 2 := by
@@ -119,6 +127,7 @@ private theorem derivativeWeight_sq (δ : ℝ) (x : poleOpen p) :
   congr 1
   ring
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem norm_coordinates_sq (δ : ℝ) (x : poleOpen p) (A : TangentSpace I x)
     (J : TangentSpace I x →L[ℝ] TangentSpace I x) :
     ‖coordinates g e δ x A J‖ ^ 2 =
@@ -129,6 +138,7 @@ private theorem norm_coordinates_sq (δ : ℝ) (x : poleOpen p) (A : TangentSpac
   simp only [coordinates, PiLp.toLp_apply, norm_smul, Real.norm_eq_abs, mul_pow, sq_abs,
     frame_norm_sq, Finset.mul_sum]
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem norm_smoothCoordinates_sq (δ : ℝ) (a : poleGaugeTests I (p := p)) (x : poleOpen p) :
     ‖smoothCoordinates g e δ a x‖ ^ 2 = (poleGaugePotentialPairing I e g δ).pairing x a a := by
   rw [smoothCoordinates, norm_coordinates_sq, poleGaugePotentialPairing_eq,
@@ -172,6 +182,7 @@ private def recoveredJet (δ : ℝ) (x : poleOpen p) (u : JetCoordinates) :
     (fun i => (derivativeWeight e δ x)⁻¹ • euclideanNormalFrame h x (u (some i)))
       |>.toContinuousLinearMap
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem coordinates_recovered (δ : ℝ) (x : poleOpen p) (u : JetCoordinates) :
     coordinates g e δ x (recoveredValue g e δ x u) (recoveredJet g e δ x u) = u := by
   have hv : valueWeight e δ x ≠ 0 := (Real.rpow_pos_of_pos (e.positive x) _).ne'
@@ -251,12 +262,12 @@ def RepresentsMarkedCovariantJet (δ : ℝ) (z : PoleGaugeSobolevCompletion I e 
     (A : (x : poleOpen p) → TangentSpace I x)
     (J : (x : poleOpen p) → TangentSpace I x →L[ℝ] TangentSpace I x) : Prop :=
   (∃ a : ℕ → poleGaugeTests I (p := p), Tendsto (fun n => ι(δ) (a n)) atTop (𝓝 z) ∧
-    ∀ᵐ x ∂μ, Tendsto (fun n => coordinates g e δ x (value g e (a n) x)
+    ∀ᵐ x ∂μ, Tendsto (fun n => coordinates g e δ x (markedSmoothPotentialValue g e (a n) x)
       (markedSmoothCovariantJet g e (a n) x)) atTop (𝓝 (coordinates g e δ x (A x) (J x)))) ∧
   ∀ b : poleGaugeTests I (p := p),
-    MemLp (fun x => markedJetDistance g e δ x (value g e b x) (A x)
+    MemLp (fun x => markedJetDistance g e δ x (markedSmoothPotentialValue g e b x) (A x)
       (markedSmoothCovariantJet g e b x) (J x)) 2 μ ∧
-    ∫ x, markedJetDistance g e δ x (value g e b x) (A x)
+    ∫ x, markedJetDistance g e δ x (markedSmoothPotentialValue g e b x) (A x)
       (markedSmoothCovariantJet g e b x) (J x) ^ 2 ∂μ = ‖ι(δ) b - z‖ ^ 2
 
 set_option maxHeartbeats 600000 in
@@ -305,6 +316,7 @@ theorem exists_representsMarkedCovariantJet (δ : ℝ) (z : PoleGaugeSobolevComp
       (hI.congr fun n => integral_smoothDistance_sq g e δ b (a n)) hH
 
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem coordinates_injective (δ : ℝ) (x : poleOpen p) {A B : TangentSpace I x}
     {J K : TangentSpace I x →L[ℝ] TangentSpace I x}
     (he : coordinates g e δ x A J = coordinates g e δ x B K) : A = B ∧ J = K := by
@@ -333,7 +345,7 @@ theorem RepresentsMarkedCovariantJet.tendsto_error_sq (δ : ℝ)
     {J : (x : poleOpen p) → TangentSpace I x →L[ℝ] TangentSpace I x}
     (rep : RepresentsMarkedCovariantJet g e δ z A J) {a : ℕ → poleGaugeTests I (p := p)}
     (ha : Tendsto (fun n => ι(δ) (a n)) atTop (𝓝 z)) :
-    Tendsto (fun n => ∫ x, markedJetDistance g e δ x (value g e (a n) x) (A x)
+    Tendsto (fun n => ∫ x, markedJetDistance g e δ x (markedSmoothPotentialValue g e (a n) x) (A x)
       (markedSmoothCovariantJet g e (a n) x) (J x) ^ 2 ∂μ) atTop (𝓝 0) := by
   have ht := ((tendsto_iff_norm_sub_tendsto_zero.mp ha).pow 2)
   rw [zero_pow (by decide : 2 ≠ 0)] at ht
@@ -342,7 +354,7 @@ theorem RepresentsMarkedCovariantJet.tendsto_error_sq (δ : ℝ)
 /-- The genuine completed jet on an original test is represented by its
 original physical value and its Levi-Civita derivative. -/
 theorem representsMarkedCovariantJet_smooth (δ : ℝ) (a : poleGaugeTests I (p := p)) :
-    RepresentsMarkedCovariantJet g e δ (ι(δ) a) (value g e a) (markedSmoothCovariantJet g e a) := by
+    RepresentsMarkedCovariantJet g e δ (ι(δ) a) (markedSmoothPotentialValue g e a) (markedSmoothCovariantJet g e a) := by
   exact ⟨⟨fun _ => a, tendsto_const_nhds, Eventually.of_forall fun _ => tendsto_const_nhds⟩,
     fun b => ⟨smoothDistance_memLp g e δ b a, integral_smoothDistance_sq g e δ b a⟩⟩
 
@@ -352,9 +364,9 @@ private theorem ae_error_tendsto (δ : ℝ) {z : PoleGaugeSobolevCompletion I e 
     (rep : RepresentsMarkedCovariantJet g e δ z A J)
     (a : ℕ → poleGaugeTests I (p := p))
     (ha : ∀ n, ‖ι(δ) (a n) - z‖ ≤ (1/2 : ℝ) ^ n) :
-    ∀ᵐ x ∂μ, Tendsto (fun n => markedJetDistance g e δ x (value g e (a n) x) (A x)
+    ∀ᵐ x ∂μ, Tendsto (fun n => markedJetDistance g e δ x (markedSmoothPotentialValue g e (a n) x) (A x)
       (markedSmoothCovariantJet g e (a n) x) (J x)) atTop (𝓝 0) := by
-  let E (n : ℕ) := fun x => markedJetDistance g e δ x (value g e (a n) x) (A x)
+  let E (n : ℕ) := fun x => markedJetDistance g e δ x (markedSmoothPotentialValue g e (a n) x) (A x)
     (markedSmoothCovariantJet g e (a n) x) (J x)
   let w (n : ℕ) : Lp ℝ 2 μ := (rep.2 (a n)).1.toLp (E n)
   have hw (n : ℕ) : ‖w n‖ = ‖ι(δ) (a n) - z‖ := by
@@ -418,7 +430,7 @@ private theorem pairing_limit (δ : ℝ)
   let U x := coordinates g e δ x (A x) (J x)
   let F b x := T x (smoothCoordinates g e δ b x)
   let G x := T x (U x)
-  let E b x := markedJetDistance g e δ x (value g e b x) (A x)
+  let E b x := markedJetDistance g e δ x (markedSmoothPotentialValue g e b x) (A x)
     (markedSmoothCovariantJet g e b x) (J x)
   have hGm : AEStronglyMeasurable G μ := aestronglyMeasurable_of_tendsto_ae atTop
     (fun n => (hT (a n)).aestronglyMeasurable)
@@ -459,8 +471,9 @@ abbrev MarkedSmoothTangentField :=
   Cₛ^∞⟮I; PoleModel, (TangentSpace I : poleOpen p → Type _)⟯
 
 private def valueField (a : poleGaugeTests I (p := p)) : MarkedSmoothTangentField (I := I) (p := p) :=
-  ⟨value g e a, contMDiff_polePotentialSharp I h a.val⟩
+  ⟨markedSmoothPotentialValue g e a, contMDiff_polePotentialSharp I h a.val⟩
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem valueField_compact (a : poleGaugeTests I (p := p)) :
     HasCompactSupport (valueField g e a) := by
   refine HasCompactSupport.of_support_subset_isCompact
@@ -471,32 +484,39 @@ private theorem valueField_compact (a : poleGaugeTests I (p := p)) :
     by_contra hne
     exact hnot (subset_closure hne)
   apply hx
-  change value g e a x = 0
-  unfold value polePotentialSharp metricSharp
+  change markedSmoothPotentialValue g e a x = 0
+  unfold markedSmoothPotentialValue polePotentialSharp metricSharp
   rw [hz, map_zero, ContinuousLinearMap.toLinearMap_zero, map_zero]
 
 private def lengthAt (x : poleOpen p) (v : TangentSpace I x) : ℝ :=
   Real.sqrt ((h).inner x v v)
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem lengthAt_eq (x : poleOpen p) (v : TangentSpace I x) :
     lengthAt g e x v = ‖(euclideanNormalFrame h x).symm v‖ := by
   rw [lengthAt, ← frame_norm_sq, Real.sqrt_sq (norm_nonneg _)]
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem continuous_length (B : MarkedSmoothTangentField (I := I) (p := p)) : Continuous (fun x => lengthAt g e x (B x)) :=
   Real.continuous_sqrt.comp (TangentBundle.continuous_g_inner_of_smooth_sections h B B)
 
+omit [IsManifold I ∞ M] [SigmaCompactSpace (poleOpen p)] in
 private theorem valueWeight_pos (δ : ℝ) (x : poleOpen p) : 0 < valueWeight e δ x :=
   Real.rpow_pos_of_pos (e.positive x) _
 
+omit [IsManifold I ∞ M] [SigmaCompactSpace (poleOpen p)] in
 private theorem derivativeWeight_pos (δ : ℝ) (x : poleOpen p) : 0 < derivativeWeight e δ x :=
   Real.rpow_pos_of_pos (e.positive x) _
 
+omit [IsManifold I ∞ M] [SigmaCompactSpace (poleOpen p)] in
 private theorem valueWeight_continuous (δ : ℝ) : Continuous (valueWeight e δ) :=
   e.smooth.continuous.rpow continuous_const (fun x => Or.inl (e.positive x).ne')
 
+omit [IsManifold I ∞ M] [SigmaCompactSpace (poleOpen p)] in
 private theorem derivativeWeight_continuous (δ : ℝ) : Continuous (derivativeWeight e δ) :=
   e.smooth.continuous.rpow continuous_const (fun x => Or.inl (e.positive x).ne')
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem recoveredValue_coordinates (δ : ℝ) (x : poleOpen p)
     (A : TangentSpace I x) (J : TangentSpace I x →L[ℝ] TangentSpace I x) :
     recoveredValue g e δ x (coordinates g e δ x A J) = A := by
@@ -504,6 +524,7 @@ private theorem recoveredValue_coordinates (δ : ℝ) (x : poleOpen p)
     ContinuousLinearEquiv.apply_symm_apply, smul_smul]
   rw [inv_mul_cancel₀ (valueWeight_pos e δ x).ne', one_smul]
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem recoveredJet_coordinates (δ : ℝ) (x : poleOpen p)
     (A : TangentSpace I x) (J : TangentSpace I x →L[ℝ] TangentSpace I x) :
     recoveredJet g e δ x (coordinates g e δ x A J) = J := by
@@ -513,6 +534,7 @@ private theorem recoveredJet_coordinates (δ : ℝ) (x : poleOpen p)
   simp only [recoveredJet, LinearMap.coe_toContinuousLinearMap, Module.Basis.constr_basis,
     coordinates, PiLp.toLp_apply, map_smul, ContinuousLinearEquiv.apply_symm_apply, smul_smul]
   rw [inv_mul_cancel₀ (derivativeWeight_pos e δ x).ne', one_smul]
+  rfl
 
 private def readValue (δ : ℝ) (x : poleOpen p) : JetCoordinates →L[ℝ] TangentSpace I x :=
   (valueWeight e δ x)⁻¹ •
@@ -521,11 +543,13 @@ private def readValue (δ : ℝ) (x : poleOpen p) : JetCoordinates →L[ℝ] Tan
 private def valueTest (δ : ℝ) (B : MarkedSmoothTangentField (I := I) (p := p)) (x : poleOpen p) : JetCoordinates →L[ℝ] ℝ :=
   ((h).inner x (B x)).comp (readValue g e δ x)
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem valueTest_eq (δ : ℝ) (B : MarkedSmoothTangentField (I := I) (p := p)) (x : poleOpen p) (u : JetCoordinates) :
     valueTest g e δ B x u = (h).inner x (recoveredValue g e δ x u) (B x) := by
   change (h).inner x (B x) (recoveredValue g e δ x u) = _
   exact (h).symm x _ _
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem valueTest_bound (δ : ℝ) (B : MarkedSmoothTangentField (I := I) (p := p)) (x : poleOpen p) (u : JetCoordinates) :
     ‖valueTest g e δ B x u‖ ≤ ((valueWeight e δ x)⁻¹ * lengthAt g e x (B x)) * ‖u‖ := by
   have hp := (valueWeight_pos e δ x).le
@@ -549,7 +573,7 @@ private theorem value_pairing_limit (δ : ℝ)
       (𝓝 (coordinates g e δ x (A x) (J x))))
     (B : MarkedSmoothTangentField (I := I) (p := p)) (hB : HasCompactSupport B) :
     Integrable (fun x => (h).inner x (A x) (B x)) μ ∧
-    Tendsto (fun n => ∫ x, (h).inner x (value g e (a n) x) (B x) ∂μ) atTop
+    Tendsto (fun n => ∫ x, (h).inner x (markedSmoothPotentialValue g e (a n) x) (B x) ∂μ) atTop
       (𝓝 (∫ x, (h).inner x (A x) (B x) ∂μ)) := by
   have hcomp : HasCompactSupport (fun x => lengthAt g e x (B x)) := by
     refine HasCompactSupport.of_support_subset_isCompact hB ?_
@@ -565,15 +589,16 @@ private theorem value_pairing_limit (δ : ℝ)
   have hj := pairing_limit δ rep a ha hae (valueTest g e δ B) hw (valueTest_bound g e δ B)
     (fun b => by
       simp only [valueTest_eq, smoothCoordinates, recoveredValue_coordinates]
-      exact (TangentBundle.continuous_g_inner_of_smooth_sections h (valueField g e b) B)
-        .integrable_of_hasCompactSupport (by
+      apply (TangentBundle.continuous_g_inner_of_smooth_sections h
+        (valueField g e b) B).integrable_of_hasCompactSupport
+      ·
           refine HasCompactSupport.of_support_subset_isCompact hB ?_
           intro x hx
           by_contra hnot
           have hz : B x = 0 := by
             by_contra hn
             exact hnot (subset_tsupport _ hn)
-          exact hx (by simp [hz])))
+          exact hx (by simp [hz]))
   simpa only [valueTest_eq, smoothCoordinates, recoveredValue_coordinates] using hj
 
 variable {g e}
@@ -599,6 +624,7 @@ private def covariantAlong (X B : MarkedSmoothTangentField (I := I) (p := p)) : 
     exact ContMDiff.clm_bundle_apply (F₁ := PoleModel) (F₂ := PoleModel)
       (E₁ := TangentSpace I) (E₂ := TangentSpace I) (b := id) hb X.contMDiff
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem coord_basis_repr (x : poleOpen p) (v : TangentSpace I x) (i : FrameIndex) :
     (normalBasis h x).equivFun v i = ((euclideanNormalFrame h x).symm v) i := by
   let L := (euclideanNormalFrame h x).symm.toLinearEquiv
@@ -613,7 +639,7 @@ private theorem coord_basis_repr (x : poleOpen p) (v : TangentSpace I x) (i : Fr
     change (if j = i then 1 else 0 : ℝ) =
       (E i) ((euclideanNormalFrame h x).symm (normalBasis h x j))
     rw [← euclideanNormalFrame_single h x j, ContinuousLinearEquiv.symm_apply_apply]
-    simp [E, EuclideanSpace.single_apply, eq_comm]
+    simp [E, eq_comm]
   exact congrArg (fun f : TangentSpace I x →ₗ[ℝ] ℝ => f v) he
 
 private def readDerivative (δ : ℝ) (x : poleOpen p) (V : TangentSpace I x) :
@@ -621,17 +647,21 @@ private def readDerivative (δ : ℝ) (x : poleOpen p) (V : TangentSpace I x) :
   ∑ i : FrameIndex, ((normalBasis h x).equivFun V i * (derivativeWeight e δ x)⁻¹) •
     (euclideanNormalFrame h x).toContinuousLinearMap.comp (PiLp.proj 2 (fun _ : Option FrameIndex => FrameModel) (some i))
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem readDerivative_eq (δ : ℝ) (x : poleOpen p) (V : TangentSpace I x)
     (u : JetCoordinates) : readDerivative g e δ x V u = recoveredJet g e δ x u V := by
-  simp only [readDerivative, recoveredJet, ContinuousLinearMap.sum_apply,
-    ContinuousLinearMap.smul_apply, ContinuousLinearMap.comp_apply, PiLp.proj_apply,
-    ContinuousLinearEquiv.coe_coe, LinearMap.coe_toContinuousLinearMap,
-    Module.Basis.constr_apply_fintype, smul_smul]
+  unfold recoveredJet
+  change _ = ((normalBasis h x).constr ℝ
+    (fun i => (derivativeWeight e δ x)⁻¹ • euclideanNormalFrame h x (u (some i)))) V
+  rw [Module.Basis.constr_apply_fintype]
+  simp only [readDerivative, sum_apply, smul_apply, ContinuousLinearMap.comp_apply,
+    PiLp.proj_apply, ContinuousLinearEquiv.coe_coe, smul_smul]
 
 private def derivativeTest (δ : ℝ) (X B : MarkedSmoothTangentField (I := I) (p := p)) (x : poleOpen p) :
     JetCoordinates →L[ℝ] ℝ :=
   ((h).inner x (B x)).comp (readDerivative g e δ x (X x))
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem derivativeTest_eq (δ : ℝ) (X B : MarkedSmoothTangentField (I := I) (p := p)) (x : poleOpen p)
     (u : JetCoordinates) :
     derivativeTest g e δ X B x u = (h).inner x (recoveredJet g e δ x u (X x)) (B x) := by
@@ -642,6 +672,7 @@ private def derivativeBound (δ : ℝ) (X B : MarkedSmoothTangentField (I := I) 
   (Fintype.card FrameIndex : ℝ) * (derivativeWeight e δ x)⁻¹ *
     (lengthAt g e x (X x) * lengthAt g e x (B x))
 
+omit [SigmaCompactSpace (poleOpen p)] in
 private theorem derivativeTest_bound (δ : ℝ) (X B : MarkedSmoothTangentField (I := I) (p := p)) (x : poleOpen p)
     (u : JetCoordinates) : ‖derivativeTest g e δ X B x u‖ ≤ derivativeBound g e δ X B x * ‖u‖ := by
   let R := (derivativeWeight e δ x)⁻¹
@@ -651,7 +682,7 @@ private theorem derivativeTest_bound (δ : ℝ) (X B : MarkedSmoothTangentField 
   have hR : 0 ≤ R := inv_nonneg.mpr (derivativeWeight_pos e δ x).le
   have he : derivativeTest g e δ X B x u = ∑ i, F i := by
     simp only [derivativeTest, readDerivative, ContinuousLinearMap.comp_apply,
-      ContinuousLinearMap.sum_apply, ContinuousLinearMap.smul_apply, PiLp.proj_apply,
+      sum_apply, smul_apply, PiLp.proj_apply,
       ContinuousLinearEquiv.coe_coe, map_sum, map_smul, smul_eq_mul, F, R, L, q]
   rw [he]
   calc
@@ -668,10 +699,13 @@ private theorem derivativeTest_bound (δ : ℝ) (X B : MarkedSmoothTangentField 
           _ ≤ lengthAt g e x (B x) * lengthAt g e x (L (u (some i))) :=
             SmoothRiemannianMetric.abs_metric_inner_le_sqrt_metric_quadratic h x _ _
           _ ≤ _ := by
-            rw [lengthAt_eq, show L = euclideanNormalFrame h x from rfl,
-              ContinuousLinearEquiv.symm_apply_apply]
+            have hL' : lengthAt g e x (L (u (some i))) = ‖u (some i)‖ := by
+              rw [lengthAt_eq]
+              exact congrArg norm (L.symm_apply_apply _)
+            rw [hL']
             exact mul_le_mul_of_nonneg_left (PiLp.norm_apply_le _ _) (Real.sqrt_nonneg _)
-      rw [F, Real.norm_eq_abs, abs_mul, abs_mul, abs_of_nonneg hR]
+      change ‖q i * R * (h).inner x (B x) (L (u (some i)))‖ ≤ _
+      rw [Real.norm_eq_abs, abs_mul, abs_mul, abs_of_nonneg hR]
       calc
         _ ≤ (lengthAt g e x (X x) * R) * (lengthAt g e x (B x) * ‖u‖) :=
           mul_le_mul (mul_le_mul_of_nonneg_right hq hR) hL (abs_nonneg _)
@@ -715,5 +749,165 @@ private theorem derivative_pairing_limit (δ : ℝ)
             exact hnot (subset_tsupport _ hn)
           exact hx (by simp [covariantAlong, hz])))
   simpa only [derivativeTest_eq, smoothCoordinates, recoveredJet_coordinates] using ht
+
+
+variable [I.Boundaryless]
+
+/-- The compact test that occurs in the negative transpose of differentiation
+in direction `X` against `B` with physical volume. -/
+def markedCovariantTransposeTest
+    (X B : MarkedSmoothTangentField (I := I) (p := p)) :
+    MarkedSmoothTangentField (I := I) (p := p) :=
+  covariantAlong g e X B +
+    smoothSmul (I := I) (divergenceG (I := I) h X) (divergence_g_contMDiff (I := I) h X) B
+
+omit [SigmaCompactSpace (poleOpen p)] in
+private theorem markedCovariantTransposeTest_compact
+    (X B : MarkedSmoothTangentField (I := I) (p := p)) (hX : HasCompactSupport X) :
+    HasCompactSupport (markedCovariantTransposeTest g e X B) := by
+  have hdiv := hasCompactSupport_divergence_g (I := I) h hX
+  refine HasCompactSupport.of_support_subset_isCompact (hX.union hdiv) ?_
+  intro x hx
+  by_contra hnot
+  have hzero : X x = 0 := by
+    by_contra hn
+    exact hnot (Or.inl (subset_tsupport _ hn))
+  have hzero' : divergenceG (I := I) h X x = 0 := by
+    by_contra hn
+    exact hnot (Or.inr (subset_tsupport _ hn))
+  exact hx (by
+    change cov B x (X x) + divergenceG (I := I) h X x • B x = 0
+    rw [hzero, hzero', map_zero, zero_smul, add_zero])
+
+private theorem smooth_covariant_green (a : poleGaugeTests I (p := p))
+    (X B : MarkedSmoothTangentField (I := I) (p := p)) (hX : HasCompactSupport X) :
+    ∫ x, (h).inner x (markedSmoothCovariantJet g e a x (X x)) (B x) ∂μ =
+      -(∫ x, (h).inner x (markedSmoothPotentialValue g e a x) (markedCovariantTransposeTest g e X B x) ∂μ) := by
+  let A := valueField g e a
+  let F x := (h).inner x (A x) (B x)
+  let P x := (h).inner x (markedSmoothCovariantJet g e a x (X x)) (B x)
+  let Q x := (h).inner x (A x) ((covariantAlong g e X B) x)
+  let R x := F x * divergenceG (I := I) h X x
+  have hF := DifferentialGeometry.Geometry.Metric.contMDiff_metric_inner h A B
+  have hDQ (x : poleOpen p) : tangentSectionAction (I := I) X F x = P x + Q x := by
+    have hA := (A.contMDiff x).mdifferentiableAt (by simp)
+    have hB := (B.contMDiff x).mdifferentiableAt (by simp)
+    exact (leviCivitaConnectionOfMetric_isMetricCompatible (I := I) h).apply hA hB (X x)
+  have hdiv := integral_tangentSectionAction_eq_neg_integral_smul_divergence (I := I) h hF X hX
+  have hP : Integrable P μ :=
+    (TangentBundle.continuous_g_inner_of_smooth_sections h
+      (covariantAlong g e X A) B).integrable_of_hasCompactSupport (by
+        refine HasCompactSupport.of_support_subset_isCompact hX ?_
+        intro x hx
+        by_contra hnot
+        have hz : X x = 0 := by
+          by_contra hn
+          exact hnot (subset_tsupport _ hn)
+        exact hx (by simp [covariantAlong, hz]))
+  have hQ : Integrable Q μ :=
+    (TangentBundle.continuous_g_inner_of_smooth_sections h A
+      (covariantAlong g e X B)).integrable_of_hasCompactSupport (by
+        refine HasCompactSupport.of_support_subset_isCompact hX ?_
+        intro x hx
+        by_contra hnot
+        have hz : X x = 0 := by
+          by_contra hn
+          exact hnot (subset_tsupport _ hn)
+        exact hx (by simp [covariantAlong, hz]))
+  have hR : Integrable R μ :=
+    (hF.continuous.mul (divergence_g_contMDiff (I := I) h X).continuous).integrable_of_hasCompactSupport
+      (hasCompactSupport_divergence_g (I := I) h hX).mul_left
+  have hsum : (∫ x, P x ∂μ) + (∫ x, Q x ∂μ) = -(∫ x, R x ∂μ) := by
+    rw [← integral_add hP hQ]
+    change _ = -(∫ x, R x ∂μ) at hdiv
+    rw [← hdiv]
+    exact integral_congr_ae (Eventually.of_forall fun x => (hDQ x).symm)
+  have hE : ∫ x, (h).inner x (markedSmoothPotentialValue g e a x) (markedCovariantTransposeTest g e X B x) ∂μ =
+      (∫ x, Q x ∂μ) + (∫ x, R x ∂μ) := by
+    rw [← integral_add hQ hR]
+    apply integral_congr_ae
+    exact Eventually.of_forall fun x => by
+      change (h).inner x (A x) (covariantAlong g e X B x +
+        divergenceG (I := I) h X x • B x) = Q x + R x
+      rw [map_add, map_smul, smul_eq_mul]
+      simp only [Q, R, F, mul_comm]
+  change (∫ x, P x ∂μ) = _
+  rw [hE]
+  linarith
+
+variable {g e}
+
+/-- The completed tensor is the weak Levi-Civita derivative of its represented
+value. A compactly supported smooth direction localizes the test. Both integrands
+are integrable for the original physical Riemannian volume. -/
+theorem RepresentsMarkedCovariantJet.integral_covariantAlong_eq_neg (δ : ℝ)
+    {z : PoleGaugeSobolevCompletion I e g δ} {A : (x : poleOpen p) → TangentSpace I x}
+    {J : (x : poleOpen p) → TangentSpace I x →L[ℝ] TangentSpace I x}
+    (rep : RepresentsMarkedCovariantJet g e δ z A J)
+    (X B : MarkedSmoothTangentField (I := I) (p := p)) (hX : HasCompactSupport X) :
+    Integrable (fun x => (h).inner x (J x (X x)) (B x)) μ ∧
+    Integrable (fun x => (h).inner x (A x) (markedCovariantTransposeTest g e X B x)) μ ∧
+    ∫ x, (h).inner x (J x (X x)) (B x) ∂μ =
+      -(∫ x, (h).inner x (A x) (markedCovariantTransposeTest g e X B x) ∂μ) := by
+  obtain ⟨a, ha, hae⟩ := rep.1
+  obtain ⟨hleft, htleft⟩ := derivative_pairing_limit g e δ rep a ha hae X B hX
+  obtain ⟨hright, htright⟩ := value_pairing_limit g e δ rep a ha hae
+    (markedCovariantTransposeTest g e X B) (markedCovariantTransposeTest_compact g e X B hX)
+  exact ⟨hleft, hright, tendsto_nhds_unique htleft
+    (htright.neg.congr fun n => (smooth_covariant_green g e (a n) X B hX).symm)⟩
+
+
+section
+omit [I.Boundaryless]
+
+omit [SigmaCompactSpace (poleOpen p)] in
+/-- The square of the original distance is the sum of the physical value
+and Hilbert–Schmidt derivative energies against the original volume density. -/
+theorem markedJetDistance_sq (δ : ℝ) (x : poleOpen p)
+    (A B : TangentSpace I x) (J K : TangentSpace I x →L[ℝ] TangentSpace I x) :
+    markedJetDistance g e δ x A B J K ^ 2 =
+      e.radius x ^ (-2 * δ - 4) * (h).inner x (A - B) (A - B) +
+        e.radius x ^ (-2 * δ - 2) *
+          ∑ i : FrameIndex,
+            (h).inner x ((J - K) (normalBasis h x i)) ((J - K) (normalBasis h x i)) := by
+  have hC : coordinates g e δ x A J - coordinates g e δ x B K =
+      coordinates g e δ x (A - B) (J - K) := by
+    apply PiLp.ext
+    intro i
+    cases i <;> simp [coordinates, smul_sub]
+  have hv : valueWeight e δ x ^ 2 = e.radius x ^ (-2 * δ - 4) := by
+    rw [valueWeight, pow_two, ← Real.rpow_add (e.positive x)]
+    congr 1
+    ring
+  have hj : derivativeWeight e δ x ^ 2 = e.radius x ^ (-2 * δ - 2) := by
+    rw [derivativeWeight, pow_two, ← Real.rpow_add (e.positive x)]
+    congr 1
+    ring
+  rw [markedJetDistance, dist_eq_norm, hC, norm_coordinates_sq, hv, hj]
+
+/-- A single approximating sequence converges in the tested pointwise slots
+almost everywhere as well as in the original Sobolev completion. -/
+theorem RepresentsMarkedCovariantJet.exists_pointwise (δ : ℝ)
+    {z : PoleGaugeSobolevCompletion I e g δ} {A : (x : poleOpen p) → TangentSpace I x}
+    {J : (x : poleOpen p) → TangentSpace I x →L[ℝ] TangentSpace I x}
+    (rep : RepresentsMarkedCovariantJet g e δ z A J) :
+    ∃ a : ℕ → poleGaugeTests I (p := p), Tendsto (fun n => ι(δ) (a n)) atTop (𝓝 z) ∧
+      ∀ᵐ x ∂μ, Tendsto (fun n => markedSmoothPotentialValue g e (a n) x) atTop (𝓝 (A x)) ∧
+        ∀ V : TangentSpace I x,
+          Tendsto (fun n => markedSmoothCovariantJet g e (a n) x V) atTop (𝓝 (J x V)) := by
+  obtain ⟨a, ha, hae⟩ := rep.1
+  refine ⟨a, ha, hae.mono fun x hx => ?_⟩
+  constructor
+  · have ht := (readValue g e δ x).continuous.continuousAt.tendsto.comp hx
+    change Tendsto (fun n => recoveredValue g e δ x
+      (coordinates g e δ x (markedSmoothPotentialValue g e (a n) x)
+        (markedSmoothCovariantJet g e (a n) x))) atTop
+        (𝓝 (recoveredValue g e δ x (coordinates g e δ x (A x) (J x)))) at ht
+    simpa only [recoveredValue_coordinates] using ht
+  · intro V
+    have ht := (readDerivative g e δ x V).continuous.continuousAt.tendsto.comp hx
+    simpa only [Function.comp_def, readDerivative_eq, recoveredJet_coordinates] using ht
+
+end
 
 end SmoothPoincare.MasterTwo

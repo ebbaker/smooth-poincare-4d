@@ -314,7 +314,7 @@ theorem midpoint_adjoint_scalar_eq_zero {L : Type*}
   exact congrFun (midpoint_eq_const_of_boundary_comparison D boundary f 0
     hE hexhaust hboundary (hmaximum hharmonic)) x
 
-private theorem polePotentialSharp_exteriorDerivative_ofFunction
+theorem polePotentialSharp_exteriorDerivative_ofFunction
     (h : SmoothRiemannianMetric I (poleOpen p)) (φ : C^∞⟮I, poleOpen p; ℝ⟯) :
     polePotentialSharp I h (DifferentialForm.exteriorDerivative
       (DifferentialForm.ofFunctionMap φ)) = gradientFun (I := I) h φ := by

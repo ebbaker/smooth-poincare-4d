@@ -1,0 +1,15 @@
+# M2F-01-E03 · Split core and end source pairing
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Frozen execution packet E-G2 at input 5d8c849, with the constructed finite partition, checked differentiated localization, and common exterior source comparison from the current tranche. Actual serving model and effort were unavailable. The fields are real one-forms on the original smooth Riemannian marked puncture. [B02 norm and weak-domain derivation](../../notes/B02_PARTITION_AND_PHYSICAL_DUAL_20261130.md) · [Independent review](../../../reviews/PARTITION_WEAK_REVIEW_20261130.md)
+
+The same family of smooth functions $χ$ multiplies each original compact test $a$ as a one-form before its first jet is taken. At each physical point the mixed pairing is the sum of $P(χ_i a,χ_i b)$ over the core indices and $O(χ_j a,χ_j b)$ over the end indices. The formula holds bilinearly at every point. Here $P$ is the original physical weighted source pairing and $O$ is the common product overlap. [Definition and formula](../../../../SmoothPoincare/MasterTwo/WeightedSplitPatchSource.lean)
+
+The upper bound combines the scaled cutoff derivative bound with the two-sided physical comparison of the product overlap. Every localized field is measured by a pairing whose quadratic form is equivalent to $P$. Finite reconstruction gives the lower bound because the same localized sections sum to the original section. The resulting pointwise bounds integrate against the physical Riemannian measure. The identity on original tests extends to the continuous linear equivalence `markedSplitSourceEquiv` on their completions. [Differentiated localization](../../../../SmoothPoincare/MasterTwo/WeightedPartitionPotential.lean) · [Completion comparison](../../../../SmoothPoincare/MasterTwo/WeightedOverlapCompletion.lean)
+
+Outside the topological support of an end cutoff its germ is zero. Both the raised localized field and its covariant derivative therefore vanish there. Comparison gives zero diagonal pairings, and polarization gives zero mixed pairings. Throughout the supplied common exterior the end term is the exact product source pairing on the original localized test, including the derivative of the cutoff. This uses the bilinear `sourceExterior` equality for the selected comparison, at each weight and on the entire exterior containing the end support. [Common exterior comparison](../../../../SmoothPoincare/MasterTwo/WeightedCommonExterior.lean)
+
+## Pinned checks
+
+`lake build SmoothPoincare.MasterTwo.WeightedSplitPatchSource` succeeded without warnings on Lean `v4.35.0-rc3`. The declaration audit reports only `propext`, `Classical.choice`, and `Quot.sound` for `markedSplitSource_pairing`, `markedSplitSource_end_eq_zero`, `markedSplitSource_end_eq`, and `markedSplitSourceEquiv`.
+
+The construction supplies the source norm for the completed marked-atlas operator. It uses the existing finite partition and original physical differential. Fredholmness and null-space stability retain their own analytic premises.

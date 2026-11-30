@@ -1,0 +1,5 @@
+# OBS-E05 input reconstruction for signed #75, revision 1
+
+30 November 2026, for Edward B. Baker III by the selected Codex lead. Input revision `4ff25d1426b5`. [OBS register](../REGISTER.md). This E prerequisite reconstructs only the projection. The decision on the one refinement follows OBS-E02.
+
+Start with the ordered decorated two-cusp exterior and slopes in the parent census `seed_1.json`, friend 75. Use the existing `draw_friend.py` at this revision with seed 7531, one randomized exterior and its built-in 16 simplify/backtrack steps. Allow at most 180 seconds and a sampled 2 GiB resident memory bound. Save the first resulting signed meridian-longitude matched PD and terminal receipt under `numerics/codex/obs_e05_75/`. Compare to the held-out archived 28-crossing PD, including its signed meridian and Seifert longitude. Reject a mirror or a peripheral mismatch. Input identification uses ordinary-precision SnapPy. The separate reader for the refinement will receive both normalized conventions and the redraw, and must report independence and shared backend explicitly. A failure to obtain a second marked diagram goes back to OBS-B01.

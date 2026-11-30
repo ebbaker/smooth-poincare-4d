@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 replay at `4ff25d1426b5`.** Both target integral groups have order-two torsion. The positive even coordinate measured zero on two signed diagrams. The row-1 disk movie and framed joint link now specify a layered recognition input, with a concrete whole-link move still open. [Case dossier](examples/K13n3162/friend_75/README.md) · [Owner return and bounds](research-progress/handoffs/RETURN_SIGNED_75_20261130.md)
+
 **30 November 2026 · Manuscript audit at `5d8c849`.** The [parent manuscript](manuscript/embedded_surfaces_and_exotic_spheres.tex) gives the signed Hopf and annulus checks, the composable negative-sum disk implication, and its application to every recorded 17-crossing friend. A disk for a path-certified knot in a specified homotopy-sphere puncture would obstruct every negative stabilization of that sphere. The parent also brings the open Table 11 inputs, ribbon examples and native Question Q into line with its two child manuscripts. [Source review](reviews/codex/GIRAUDIN_17NH0010647_20261130.md) · [Signed paths](examples/17nh_0010647/negative_chain/README.md)
 
 **30 November 2026 · Reviewed nonsliceness and directed transfers.** The [preprint audit](reviews/codex/GIRAUDIN_17NH0010647_20261130.md) and [signed-edge computations](examples/17nh_0010647/negative_chain/README.md) exclude the named 17-crossing seed and every friend in its six-row search sample.

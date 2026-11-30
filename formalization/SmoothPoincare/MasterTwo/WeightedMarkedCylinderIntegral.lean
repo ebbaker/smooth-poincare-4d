@@ -188,25 +188,21 @@ theorem markedCylinderTargetWeight_shift (δ z : ℝ) (E : ℝ≥0∞) :
   congr 3
   ring
 
-/-- Beyond the end comparison radius, the integrated norm of a test is the
-physical core energy plus its Jacobian-free product-cylinder energy. The
-Cartesian diagonal is determined by the physical pairing on that tail. -/
-theorem MarkedCartesianAtlas.integratedTestNormSq_cylinder
+/-- A single geometric radius realizes the exterior integral of every continuous
+global test pairing in polar measure. It is fixed before choosing the pairing. -/
+theorem MarkedCartesianAtlas.exists_exteriorPairingIntegral
     {V : Type*} [AddCommGroup V] [Module ℝ V]
     (A : MarkedCartesianAtlas C e g)
     (F : PoleModel ≃L[ℝ] TangentSpace I p)
     (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F).chart)
-    (ho : ∀ u v, g.inner p (F u) (F v) = inner ℝ u v)
-    (P : IntegratedTestPairing (poleOpen p) V) :
-    ∃ R ≥ A.R, ∀ L ≥ R, ∀ (δ : ℝ) (a : IntegratedTestSpace P (poleGaugeVolume I e g))
+    (ho : ∀ u v, g.inner p (F u) (F v) = inner ℝ u v) :
+    ∃ R ≥ A.R, ∀ L ≥ R, ∀ (P : IntegratedTestPairing (poleOpen p) V) (δ : ℝ) (a : IntegratedTestSpace P (poleGaugeVolume I e g))
       (J : PoleModel → ℝ),
       (∀ x, L < ‖x‖ → 0 ≤ J x) →
       (∀ x, L < ‖x‖ → P.pairing (A.param x) a a =
         ‖x‖ ^ (-4 : ℝ) * (‖x‖ ^ (-δ)) ^ 2 /
           cartesianVolumeRatio (invertedCartesianGram g C x) * J x) →
-      ENNReal.ofReal (‖integratedTestInclusion P (poleGaugeVolume I e g) a‖ ^ 2) =
-        (∫⁻ q in (A.param '' {x | L < ‖x‖})ᶜ, ENNReal.ofReal (P.pairing q a a)
-          ∂poleGaugeVolume I e g) +
+      (∫⁻ q in A.param '' {x | L < ‖x‖}, ENNReal.ofReal (P.pairing q a a) ∂poleGaugeVolume I e g) =
         ∫⁻ θ : sphere (0 : PoleModel) 1, ∫⁻ z in Ioi (Real.log L),
           let x := Real.exp z • (θ : PoleModel)
           ENNReal.ofReal (Real.exp (-(2*δ)*z)) * ENNReal.ofReal (J x)
@@ -215,7 +211,7 @@ theorem MarkedCartesianAtlas.integratedTestNormSq_cylinder
   obtain ⟨_, _, hρ⟩ := markedGaugeCoefficient_bounds g C F hn ho 0 0
   obtain ⟨R₀, hreg⟩ := eventually_atTop.mp (eventually_comap.mp hρ)
   refine ⟨max r R₀, hr.trans (le_max_left ..), ?_⟩
-  intro L hL δ a J hJ hPa
+  intro L hL P δ a J hJ hPa
   have hLr : r ≤ L := (le_max_left ..).trans hL
   have hL₀ : R₀ ≤ L := (le_max_right ..).trans hL
   have hLA := hr.trans hLr
@@ -228,19 +224,6 @@ theorem MarkedCartesianAtlas.integratedTestNormSq_cylinder
   let Q : poleOpen p → ℝ := fun q => P.pairing q a a
   let μ := poleGaugeVolume I e g
   have hQc : Continuous Q := P.continuous a a
-  have hQi : Integrable Q μ := hQc.integrable_of_hasCompactSupport (P.compact a a)
-  have hQ₀ (q) : 0 ≤ Q q := P.nonneg q a
-  have hcore :
-      ENNReal.ofReal (‖integratedTestInclusion P μ a‖ ^ 2) =
-        (∫⁻ q in Wᶜ, ENNReal.ofReal (Q q) ∂μ) +
-          ∫⁻ q in W, ENNReal.ofReal (Q q) ∂μ := by
-    rw [norm_sq_integratedTestInclusion]
-    change ENNReal.ofReal (∫ q, Q q ∂μ) = _
-    rw [ofReal_integral_eq_lintegral_ofReal hQi (Eventually.of_forall hQ₀)]
-    simpa only [compl_compl] using (lintegral_add_compl (μ := μ)
-      (fun q => ENNReal.ofReal (Q q)) hW.compl).symm
-  rw [hcore]
-  congr 1
   let f := fun q => ENNReal.ofReal (e.radius q ^ 4 * Q q)
   have hf : Measurable f := ENNReal.continuous_ofReal.measurable.comp
     ((e.smooth.continuous.pow 4).mul hQc).measurable
@@ -292,5 +275,42 @@ theorem MarkedCartesianAtlas.integratedTestNormSq_cylinder
       rw [hPa x hx, hpow, hweight]
       field_simp [ρ, hρ₀.ne', hx₀.ne']
       rfl
+
+/-- Beyond the end comparison radius, the integrated norm of a test is the
+physical core energy plus its Jacobian-free product-cylinder energy. The
+Cartesian diagonal is determined by the physical pairing on that tail. -/
+theorem MarkedCartesianAtlas.integratedTestNormSq_cylinder
+    {V : Type*} [AddCommGroup V] [Module ℝ V]
+    (A : MarkedCartesianAtlas C e g)
+    (F : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F).chart)
+    (ho : ∀ u v, g.inner p (F u) (F v) = inner ℝ u v)
+    (P : IntegratedTestPairing (poleOpen p) V) :
+    ∃ R ≥ A.R, ∀ L ≥ R, ∀ (δ : ℝ) (a : IntegratedTestSpace P (poleGaugeVolume I e g))
+      (J : PoleModel → ℝ),
+      (∀ x, L < ‖x‖ → 0 ≤ J x) →
+      (∀ x, L < ‖x‖ → P.pairing (A.param x) a a =
+        ‖x‖ ^ (-4 : ℝ) * (‖x‖ ^ (-δ)) ^ 2 /
+          cartesianVolumeRatio (invertedCartesianGram g C x) * J x) →
+      ENNReal.ofReal (‖integratedTestInclusion P (poleGaugeVolume I e g) a‖ ^ 2) =
+        (∫⁻ q in (A.param '' {x | L < ‖x‖})ᶜ, ENNReal.ofReal (P.pairing q a a)
+          ∂poleGaugeVolume I e g) +
+        ∫⁻ θ : sphere (0 : PoleModel) 1, ∫⁻ z in Ioi (Real.log L),
+          let x := Real.exp z • (θ : PoleModel)
+          ENNReal.ofReal (Real.exp (-(2*δ)*z)) * ENNReal.ofReal (J x)
+          ∂volume ∂(volume : Measure PoleModel).toSphere := by
+  obtain ⟨R,hR,h⟩ := A.exists_exteriorPairingIntegral (V := V) F hn ho
+  refine ⟨R,hR,fun L hL δ a J hJ hPa => ?_⟩
+  rw [← h L hL P δ a J hJ hPa, norm_sq_integratedTestInclusion]
+  let W := A.param '' {x | L < ‖x‖}
+  have hW : MeasurableSet W := (image_opens_isOpen A.param
+    (U := ⟨{x | L < ‖x‖}, isOpen_lt continuous_const continuous_norm⟩)
+    (fun x hx => A.source_mem x ((hR.trans hL).trans_lt hx))).measurableSet
+  let Q := fun q => P.pairing q a a
+  have hQi : Integrable Q (poleGaugeVolume I e g) :=
+    (P.continuous a a).integrable_of_hasCompactSupport (P.compact a a)
+  rw [ofReal_integral_eq_lintegral_ofReal hQi (Eventually.of_forall fun q => P.nonneg q a)]
+  exact (lintegral_add_compl (μ := poleGaugeVolume I e g) (fun q => ENNReal.ofReal (Q q)) hW.compl).symm.trans
+    (congrArg₂ (· + ·) rfl (by rw [compl_compl]))
 
 end SmoothPoincare.MasterTwo

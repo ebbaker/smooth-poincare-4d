@@ -158,9 +158,7 @@ differential, given its compact-test harmonic equation on the puncture. -/
 theorem MarkedCartesianAtlas.midpoint_exact_primitive_zero (A : MarkedCartesianAtlas C e g)
     (F : C^∞⟮I, poleOpen p; ℝ⟯) (a : DifferentialForm I (poleOpen p) 1)
     (ha : DifferentialForm.exteriorDerivative (DifferentialForm.ofFunctionMap F) = a)
-    (hw : ∀ φ : C^∞⟮I, poleOpen p; ℝ⟯, HasCompactSupport (⇑φ) →
-      (∫ x, F x * ΔG (I := I) (poleEndMetric I g p e.logFactor e.smooth_logFactor) φ x
-        ∂poleGaugeVolume I e g) = 0)
+    (hdiv : ∀ x, poleGaugeCodifferential I (poleEndMetric I g p e.logFactor e.smooth_logFactor) a x = 0)
     (θ₀ : MarkedCrossSection) {R B D : ℝ}
     (hr : ∀ r ≥ R, ∀ t ≥ r, dist (F (A.param (t • (θ₀ : PoleModel))))
       (F (A.param (r • (θ₀ : PoleModel)))) ≤ B * r ^ (-(1/2) : ℝ))
@@ -168,10 +166,23 @@ theorem MarkedCartesianAtlas.midpoint_exact_primitive_zero (A : MarkedCartesianA
       (F (A.param (r • (θ₀ : PoleModel)))) ≤ D * r ^ (-(1/2) : ℝ)) : a = 0 := by
   obtain ⟨c,hc⟩ := midpoint_primitive_common_limit θ₀
     (fun r θ => F (A.param (r • (θ : PoleModel)))) hr hθ
-  have ht := A.tendsto_of_uniform_rays F c (midpointInverseRoot_tendsto (B+D))
+  have ht := A.tendsto_of_uniform_rays F c (show Tendsto (fun r : ℝ => (B+D) * r ^ (-(1/2) : ℝ)) atTop (𝓝 0) by
+      simpa using (tendsto_rpow_neg_atTop (show (0 : ℝ) < 1/2 by norm_num)).const_mul (B+D))
     ((eventually_ge_atTop R).mono hc)
+  let h := poleEndMetric I g p e.logFactor e.smooth_logFactor
+  have hΔ (x) : ΔG (I := I) h F x = 0 := by
+    have hx := hdiv x
+    unfold poleGaugeCodifferential at hx
+    rw [← ha, polePotentialSharp_exteriorDerivative_ofFunction h F] at hx
+    exact (laplacian_levi_eq (I := I) h F.contMDiff x).symm.trans (neg_eq_zero.mp hx)
   apply midpoint_potential_eq_zero_of_const_primitive a F F.contMDiff ha c
-  exact funext (midpoint_harmonic_eq_limit _ F c hw ht)
+  apply funext
+  apply midpoint_harmonic_eq_limit h F c _ ht
+  intro φ hφ
+  have hg := green_second_identity_of_hasCompactSupport h F.contMDiff φ.contMDiff (Or.inr hφ)
+  change (∫ x, F x * ΔG (I := I) h φ x - φ x * ΔG (I := I) h F x
+    ∂riemannianVolumeMeasure I (poleOpen p) h) = 0 at hg
+  simpa only [hΔ, mul_zero, sub_zero] using hg
 
 /-- A smooth representative of the adjoint scalar with limit zero vanishes
 on the puncture. Its compact Laplace tests come directly from the mixed

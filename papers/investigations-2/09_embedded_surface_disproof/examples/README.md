@@ -1,6 +1,6 @@
 # Examples for the paired smooth four-sphere searches
 
-Start with the [native Miller–Schupp sphere](miller_schupp_native/README.md) for two tests on a fixed closed manifold. For knot-surgery constructions, [10_87, friend #862](10_87/README.md) has a saved ribbon disk and an unresolved ordinary invariant. [K13n3162, friend #75](K13n3162/README.md) has a 28-crossing diagram with a verified zero ordinary invariant and an inexpensive refinement test. [18nh_00000601](18nh_00000601/README.md) supplies a published standardness control.
+Start with the [native Miller–Schupp sphere](miller_schupp_native/README.md) for two tests on a fixed closed manifold. For knot-surgery constructions, [10_87, friend #862](10_87/README.md) has a saved ribbon disk and an unresolved ordinary invariant. [K13n3162, friend #75](K13n3162/README.md) has a measured zero positive even Sq¹ coordinate despite order-two torsion in reduced integral cohomology. The joint seed-and-lift diagram gives a separate recognition test. [18nh_00000601](18nh_00000601/README.md) supplies a published standardness control.
 
 Each folder identifies its object, the result obtained and the remaining test. These are dated evidence records. The two investigations own their live task decisions. [Obstruction search](../01_obstruction_search/README.md) · [Standard-sphere recognition](../02_standard_sphere_recognition/README.md) · [Shared inputs and gluing conventions](INPUTS.md)
 

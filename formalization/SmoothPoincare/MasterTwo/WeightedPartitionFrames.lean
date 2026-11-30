@@ -667,12 +667,139 @@ theorem exists_markedPartitionTargetFrames
 
 local notation "μ" => poleGaugeVolume I e g
 
+/-- The actual localized order-zero energy on an angular patch uses the
+product reference measure. The projected-frame coefficients are evaluated at
+the original marked point and the physical determinant cancels. -/
+theorem exists_markedPartitionTargetCylinderIntegral
+    (F : PoleModel ≃L[ℝ] TangentSpace I p)
+    (hn : C.chart =ᶠ[𝓝 p] (framedNormalPoleChart g p F).chart)
+    (ho : ∀ v w, g.inner p (F v) (F w) = inner ℝ v w)
+    (hpos : 0 < poleTopFrameValue ν F) :
+    ∃ R ≥ A.R, ∀ L ≥ R, ∀ (δ : ℝ) (u : Tests(d))
+      (χ : C^∞⟮I, X; 𝓘(ℝ), ℝ⟯), tsupport χ ⊆ A.param '' {x | L < ‖x‖} →
+      (∫⁻ q in A.param '' {x | L < ‖x‖}, ENNReal.ofReal
+        ((χ q)^2 * markedPartitionTargetEndPairing d A δ (A.param.symm q) u u) ∂μ) =
+      ∫⁻ θ : MarkedCrossSection, ∫⁻ z in Ioi (Real.log L),
+        let x := Real.exp z • (θ : PoleModel)
+        let c := markedPartitionTargetRead d A x u
+        ENNReal.ofReal (Real.exp (-(2*(δ-1))*z)) *
+          ENNReal.ofReal ((χ (A.param x))^2 * (c.1 ^ 2 + cartesianEnergy c.2))
+        ∂volume ∂(volume : Measure PoleModel).toSphere := by
+  obtain ⟨r, hr, hInt⟩ := A.physicalCylinderIntegral_invDensity F hn ho
+  obtain ⟨S, hS, _, hread, _⟩ := A.exists_smoothNegativeFrame d F hn ho hpos
+  obtain ⟨_, _, hρ⟩ := markedGaugeCoefficient_bounds g C F hn ho 0 0
+  obtain ⟨T, hT⟩ := eventually_atTop.mp (eventually_comap.mp hρ)
+  refine ⟨max r (max S T), hr.trans (le_max_left ..), ?_⟩
+  intro L hL δ u χ hχ
+  have hLr : r ≤ L := (le_max_left ..).trans hL
+  have hLS : S ≤ L := (le_max_left S T).trans ((le_max_right r _).trans hL)
+  have hLT : T ≤ L := (le_max_right S T).trans ((le_max_right r _).trans hL)
+  have hLA : A.R ≤ L := hr.trans hLr
+  let U : Set PoleModel := {x | L < ‖x‖}
+  let W : Set X := A.param '' U
+  have hsrc : U ⊆ A.param.source := fun x hx => A.source_mem x (hLA.trans_lt hx)
+  have hU : IsOpen U := isOpen_lt continuous_const continuous_norm
+  have hW : IsOpen W := image_opens_isOpen A.param (U := ⟨U, hU⟩) hsrc
+  have ht : W ⊆ A.param.target := by
+    rintro _ ⟨x, hx, rfl⟩
+    exact A.param.map_source (hsrc hx)
+  have hinv : MapsTo A.param.symm W U := by
+    rintro _ ⟨x, hx, rfl⟩
+    exact (A.param.left_inv (hsrc hx)).symm ▸ hx
+  let E : PoleModel → ℝ := fun x =>
+    let c := markedPartitionTargetRead d A x u
+    c.1 ^ 2 + cartesianEnergy c.2
+  have hE : ContinuousOn E U := by
+    intro x hx
+    have hxr : A.R < ‖x‖ := hLA.trans_lt hx
+    let f : PoleModel → Six := fun y => flatCoordinateFormEquiv (markedTargetForm A u.val.2 y)
+    have hfa : ContinuousAt f x := flatCoordinateFormEquiv.continuous.continuousAt.comp
+      ((markedTargetForm_continuousOn A u.val.2).continuousAt
+        ((isOpen_lt continuous_const continuous_norm).mem_nhds hxr))
+    have hread' : ContinuousAt
+        (fun v : PoleModel × Six => cartesianNegativeFrameRead (invertedCartesianGram g C v.1) v.2)
+        (x, f x) :=
+      hread.continuousOn.continuousAt ((isOpen_lt continuous_const
+        (continuous_norm.comp continuous_fst)).mem_nhds (hLS.trans_lt hx))
+    have hpair : ContinuousAt (fun y => (y, f y)) x := continuousAt_id.prodMk hfa
+    have hvec : ContinuousAt (fun y => cartesianNegativeFrameRead (invertedCartesianGram g C y) (f y)) x :=
+      hread'.comp (f := fun y : PoleModel => (y, f y)) hpair
+    have hs : ContinuousAt (fun y => u.val.1 (A.param y)) x :=
+      u.val.1.contMDiff.continuous.continuousAt.comp
+        ((A.param.contMDiffOn.contMDiffAt (A.param.open_source.mem_nhds (hsrc hx))).continuousAt)
+    apply ContinuousAt.continuousWithinAt
+    exact (hs.pow 2).add (tendsto_finsetSum Finset.univ
+      fun i _ => ((continuous_apply i).continuousAt.comp hvec).pow 2)
+  let f : X → ℝ≥0∞ := fun q => ENNReal.ofReal ((χ q)^2 * E (A.param.symm q))
+  have hf : Measurable f := ENNReal.continuous_ofReal.measurable.comp
+    (continuous_cutoff_sq_mul χ.contMDiff.continuous hW hχ
+      (hE.comp (A.param.symm.contMDiffOn.continuousOn.mono ht) hinv)).measurable
+  let μh := riemannianVolumeMeasure I X (poleEndMetric I g p e.logFactor e.smooth_logFactor)
+  let ρ := fun q => cartesianVolumeRatio (invertedCartesianGram g C (A.param.symm q))
+  let γ := -(2*(δ - 1))
+  have hg₀ (q : X) (hq : q ∈ W) : 0 < ρ q := by
+    have hx : A.param.symm q ∈ U := hinv hq
+    exact (by norm_num : (0 : ℝ) < 1/2).trans_le
+      (hT ‖A.param.symm q‖ (hLT.trans hx.le) (A.param.symm q) rfl).1
+  have heq (q : X) (hq : q ∈ W) :
+      ENNReal.ofReal ((χ q)^2 * markedPartitionTargetEndPairing d A δ (A.param.symm q) u u) =
+        ENNReal.ofReal ((e.radius q ^ 4)⁻¹) * ENNReal.ofReal (e.radius q ^ γ) *
+          ((ENNReal.ofReal (ρ q))⁻¹ * f q) := by
+    have hx : A.param.symm q ∈ U := hinv hq
+    have hrq : e.radius q = ‖A.param.symm q‖ := by
+      have he := A.param.right_inv (ht hq)
+      exact (congrArg e.radius he).symm.trans (A.radius_eq _ (hLA.trans_lt hx))
+    rw [markedPartitionTargetEndPairing_apply, ← hrq]
+    simp only [← pow_two]
+    change ENNReal.ofReal ((χ q)^2 * (e.radius q ^ (-4 : ℝ) *
+      (e.radius q ^ (-(δ - 1))) ^ 2 / ρ q * E (A.param.symm q))) = _
+    rw [← ENNReal.ofReal_inv_of_pos (hg₀ q hq)]
+    unfold f
+    have h4 : 0 ≤ (e.radius q ^ (4 : ℕ))⁻¹ := inv_nonneg.mpr (pow_nonneg (e.positive q).le 4)
+    rw [← ENNReal.ofReal_mul (inv_nonneg.mpr (hg₀ q hq).le), ← ENNReal.ofReal_mul h4,
+      ← ENNReal.ofReal_mul (mul_nonneg h4 (Real.rpow_nonneg (e.positive q).le γ))]
+    have hpow : e.radius q ^ (-4 : ℝ) = (e.radius q ^ (4 : ℕ))⁻¹ := by
+      rw [Real.rpow_neg (e.positive q).le]
+      congr 1
+      exact Real.rpow_natCast _ 4
+    have hweight : e.radius q ^ γ = (e.radius q ^ (-(δ - 1))) ^ 2 := by
+      rw [show γ = (-(δ - 1)) * (2 : ℝ) by dsimp [γ]; ring, Real.rpow_mul (e.positive q).le]
+      exact Real.rpow_natCast _ 2
+    congr 1
+    rw [hpow, hweight]
+    ring
+  change (∫⁻ q in W, ENNReal.ofReal
+    ((χ q)^2 * markedPartitionTargetEndPairing d A δ (A.param.symm q) u u) ∂μh) = _
+  calc
+    _ = ∫⁻ q in W, ENNReal.ofReal ((e.radius q ^ 4)⁻¹) *
+        ENNReal.ofReal (e.radius q ^ γ) * ((ENNReal.ofReal (ρ q))⁻¹ * f q) ∂μh :=
+      setLIntegral_congr_fun hW.measurableSet heq
+    _ = _ := by
+      rw [hInt L hLr γ f hf]
+      apply lintegral_congr
+      intro θ
+      apply setLIntegral_congr_fun measurableSet_Ioi
+      intro z hz
+      let x : PoleModel := Real.exp z • (θ : PoleModel)
+      have hn' : ‖x‖ = Real.exp z := by
+        simp [x, norm_smul, norm_eq_of_mem_sphere θ, abs_of_pos (Real.exp_pos _)]
+      have hx : x ∈ U := by
+        change L < ‖x‖
+        rw [hn', ← Real.log_lt_iff_lt_exp (A.positive.trans_le hLA)]
+        exact hz
+      have he : A.param.symm.toPartialEquiv (A.param.toPartialEquiv x) = x :=
+        A.param.left_inv (hsrc hx)
+      change ENNReal.ofReal (Real.exp (γ*z)) *
+        ENNReal.ofReal ((χ (A.param x))^2 * E (A.param.symm.toPartialEquiv (A.param x))) = _
+      rw [he]
+
 /-- Identity on the original smooth compact tests extends to equivalent Hilbert
 completions for the physical and coordinate order-zero norms. -/
 def markedPartitionTargetFramesEquiv (δ : ℝ) (B : OverlapTestPairing Physical(d, e, δ)) :
     PoleGaugeL2Completion I d e δ ≃L[ℝ] IntegratedTestCompletion B.pairing μ :=
   integratedOverlapEquiv B μ
 
+omit [I.Boundaryless] [CompactSpace M] [T2Space (TangentBundle I M)] in
 @[simp] theorem markedPartitionTargetFramesEquiv_apply_test (δ : ℝ)
     (B : OverlapTestPairing Physical(d, e, δ))
     (u : IntegratedTestSpace Physical(d, e, δ) μ) :

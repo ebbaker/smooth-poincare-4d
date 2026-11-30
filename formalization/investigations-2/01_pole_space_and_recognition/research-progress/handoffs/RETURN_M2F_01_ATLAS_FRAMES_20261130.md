@@ -1,0 +1,20 @@
+# M2F-01-E03-F · Order-zero frames and density on the marked partition
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Frozen input `5d8c849`. The task is bounded execution with the frame and density conventions from B02. Actual serving model and effort are unavailable. The calculation is real and uses the original smooth puncture with the positive normal-coordinate germ, the conformally rescaled Riemannian metric, and the physical negative eigenspace in its original orientation. [Owning register](../REGISTER.md) · [B02 derivation](../../notes/B02_PARTITION_AND_PHYSICAL_DUAL_20261130.md)
+
+## Returned declarations
+
+- `markedPartitionTargetRead` reads the scalar and exactly three signed coefficients of the original negative test at the marked point. The eventual estimate `markedPartitionTargetEndPairing_eventually_compare` gives factor four in both directions, uniformly in every target weight and every original test beyond a common radius. Its proof reconstructs every negative test through the actual three-column frame, contracts the physical exterior-minor pairing to that frame's Gram, and includes the reciprocal determinant density.
+- `PoleFibreScale.exists_negativeOrthonormalCoordinates` chooses a rank-three linear readout with the exact physical inner product on each negative fibre. `markedCorePartitionTarget_integral` pulls each compact cutoff patch through its actual extended chart, cancels the physical chart density against chart Haar measure, and gives the unweighted scalar and three-coefficient energy there. The pointwise orthonormal readout is a choice in each fibre. The mixed dot product equals the smooth physical pairing, which supplies measurability of the integrand.
+- `exists_markedPartitionTargetCylinderIntegral` pulls each cutoff-supported exterior energy through the actual polar/log parameterization. It cancels \(r^4\rho\), giving the weight \(e^{-2(\delta-1)z}\) for Lean target index \(\delta\), against \(dz\,d\theta\) with the sphere measure induced by Cartesian volume. At target index \(\delta+1\) for \(rD\), the exponent is \(-2\delta z\). This holds for any smooth cutoff with support in the selected exterior. For the actual partition, the cutoff formula in `exists_markedPartitionTargetFrames` specializes it to the radial changeover times the stationary angular cutoff.
+- `exists_markedCoordinateTargetPairing` permits the lead to use the same finite partition for the source and target. Its local end continuity and estimates are supplied by `markedPartitionTargetEndPairing_exterior` on any larger exterior. `exists_markedPartitionTargetFrames` also selects a cover and gives an explicit sum formula for its order-zero pairing. `markedPartitionTargetFramesEquiv` and its test theorem extend the identity on these same compact smooth tests in both weighted completions.
+
+[Lean module](../../../../SmoothPoincare/MasterTwo/WeightedPartitionFrames.lean) · [Lockhart–McOwen, (1.1)–(1.4), pp. 414–415](https://www.numdam.org/article/ASNSP_1985_4_12_3_409_0.pdf#page=7)
+
+## Scope
+
+The compact orthonormal coordinates are pointwise. A smooth compact-core target trivialization for local coefficient regularity and a separate comparison from the intrinsic sphere measure to angular-coordinate Lebesgue density remain outside these declarations. The common source first-jet pairing and the analytic Fredholm and stability import are separate tasks. The coefficient test for this packet is the mixed pairing in an arbitrary physical negative fibre, before taking its diagonal. On the end the independent density check uses the actual radial factor and tests supported at the changeover as well as translations beyond it.
+
+## Verification
+
+The pinned module build completed successfully with 9,546 jobs. A separate probe importing only the built module audited the comparison, orthonormal coordinates, both integral formulas, both constructors and the test inclusion identity. All seven kernel reports listed exactly `propext`, `Classical.choice` and `Quot.sound`.

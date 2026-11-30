@@ -897,9 +897,119 @@ the real component. The physical midpoint conclusions give injectivity
 and zero range annihilator, hence surjectivity.
 \end{proof}
 
+\begin{lemma}[The finite atlas norms on the original tests]
+\label{m2:pole-atlas-norms}
+\uses{m2:pole-partition-cover,m2:pole-partition-complex,m2:pole-smooth-pencil}
+\lean{SmoothPoincare.MasterTwo.nonempty_markedFiniteAtlasNorms,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.source_pairing,SmoothPoincare.MasterTwo.coreOrdinaryJet_energy,SmoothPoincare.MasterTwo.coreJetQuadratic_compact_bounds,SmoothPoincare.MasterTwo.exists_markedCoreProjectedFrame,SmoothPoincare.MasterTwo.markedCoreProjectedRead_reconstructs,SmoothPoincare.MasterTwo.markedCoreTargetGram_compact_bounds,SmoothPoincare.MasterTwo.exists_markedPartitionTargetCylinderIntegral}
+\leanok
+One finite cover and one exterior radius work for every weight. Its
+source norm differentiates the cutoff times each global potential.
+Its target norm reads a scalar and three negative coefficients.
+Both completions are equivalent to the original physical completions.
+\end{lemma}
+\begin{proof}
+\leanok
+On compact chart supports the connection subtracts $\Gamma^k_{ij}u_k$
+from the ordinary first partials. The resulting quadratic form on twenty
+entries has positive minimum on the compact unit sphere bundle.
+The three projections of $dx^0\wedge dx^j$ give a smooth negative
+frame near each support. Its inverse Gram matrix reads its coefficients.
+The core source retains the physical chart density relative to model Haar
+measure. The reciprocal density in the target pairing cancels that Jacobian. The angular cutoffs are stationary on the far end, so scaling a
+single sphere bounds $r|d\chi|$. Their target integrals have density
+$e^{-2(\eta-1)z}\,dz\,d\sigma$ for $z=\log r$, with polar measure
+$d\sigma$ and target label $\eta$.
+\end{proof}
+
+\begin{lemma}[The physical weak covariant jet]
+\label{m2:pole-covariant-jet}
+\uses{m2:pole-distribution-tests}
+\lean{SmoothPoincare.MasterTwo.exists_representsMarkedCovariantJet,SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.ae_unique,SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.integral_covariantAlong_eq_neg}
+\leanok
+Every completed source vector has a physical value $V$ and a weak
+Levi--Civita derivative $J$, jointly unique almost everywhere.
+\end{lemma}
+\begin{proof}
+\leanok
+One sequence of original global tests recovers both weighted slots.
+For every compact smooth direction $U$ and every smooth field $B$, the
+integral of $h(JU,B)$ is the negative of the integral of
+$h(V,\nabla_U B+(\operatorname{div}_h U)B)$ against $dV_h$.
+\end{proof}
+
+\begin{lemma}[Full physical Green identity]
+\label{m2:pole-full-green}
+\uses{m2:pole-covariant-jet,m2:pole-distribution-tests}
+\lean{SmoothPoincare.MasterTwo.markedCompactStokes,SmoothPoincare.MasterTwo.markedFullTranspose_green,SmoothPoincare.MasterTwo.markedGauge_jet_and_transpose}
+\leanok
+For every compact scalar and negative two-form test $(u,\gamma)$, the
+transpose is $du+\sqrt{2}\,d_h^*\gamma$. Its unweighted pairing with
+the physical value detects the kernel of the completed operator.
+\end{lemma}
+\begin{proof}
+\leanok
+The chiral Green defect is the exterior derivative of a compact
+three-form with the inherited sign. Contract the physical volume with
+its flux field and apply the compact-support divergence theorem on the
+puncture. Pass to the represented value on each compact test.
+\end{proof}
+
+\begin{lemma}[Harmonic uniqueness on the puncture]
+\label{m2:pole-punctured-harmonic}
+\uses{m2:pole-primal-limit,m2:pole-compact-adjoint}
+\lean{SmoothPoincare.MasterTwo.midpoint_harmonic_eq_limit,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.midpoint_exact_primitive_zero,SmoothPoincare.MasterTwo.midpoint_adjoint_scalar_zero_of_limit}
+\leanok
+A smooth weakly harmonic function with one limit outside compact sets
+on the connected noncompact puncture is constant. A supplied exact
+midpoint primitive with the radial and angular bounds has zero differential.
+A smooth adjoint scalar tending to zero vanishes there.
+\end{lemma}
+\begin{proof}
+\leanok
+A smooth monotone truncation supported away from the limiting value
+provides a compact test. Its gradient energy vanishes. Connectedness
+and the end limit fix the constant. Test the mixed adjoint equation
+against exact one-forms before applying this result to its scalar.
+\end{proof}
+
+\begin{lemma}[Weak tests in the compact pole chart]
+\label{m2:pole-compact-chart-test}
+\uses{m2:pole-compact-adjoint}
+\lean{SmoothPoincare.MasterTwo.compactPoleJacobian_lintegral,SmoothPoincare.MasterTwo.compactPoleCutoff_derivative_bound,SmoothPoincare.MasterTwo.compactPoleBallVolume_cutoff_estimates,SmoothPoincare.MasterTwo.compactPoleBallVolume_weak_test}
+\leanok
+After scalar elimination, use the original compact metric in the pole
+chart. Finite $s$-weighted square mass gives the uncut test identity
+from the localized wedge tests and their indicated coefficient bounds.
+\end{lemma}
+\begin{proof}
+\leanok
+Here $s=|y|$. The smooth compact metric gives a bounded Jacobian on
+a smaller closed ball. The cutoff derivative costs $C/\epsilon$ on an
+annulus of volume $O(\epsilon^4)$. Cauchy--Schwarz gives an error at
+most $C\sqrt{\epsilon}$ times the square root of the annular weighted mass.
+\end{proof}
+
+\begin{lemma}[Analytic inputs for the concrete atlas operator]
+\label{m2:pole-atlas-import}
+\uses{m2:pole-atlas-norms,m2:pole-full-green,m2:pole-punctured-harmonic,m2:pole-compact-chart-test,m2:pole-physical-stability}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_test,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexFredholm_iff,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_physical_inputs}
+\leanok
+Complex Fredholmness of the atlas realization of $rD$, interval
+stability of the same physical null distributions, smooth primal
+representation and both midpoint vanishings imply invertibility of
+the original real completed $D$ for $-3<\delta<0$.
+\end{lemma}
+\begin{proof}
+\leanok
+Conjugate by the two completion equivalences. The target shift multiplies
+by $r$ and both complex components act on original tests. The physical
+adjoint weight is $-3-\delta$. The two external analytic inputs remain
+explicit in the implication.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-physical-stability}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-atlas-import}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -910,8 +1020,8 @@ norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
 \end{lemma}
 \begin{proof}
 The smooth comparison and separated sphere pencil above identify the end
-system. Assemble the chart frame and first-jet comparisons into the
-finite-partition data, supply primal regularity and apply Lockhart--McOwen,
+system. Match the finite atlas operator and its physical transpose to the
+analytic domains, supply null regularity and apply Lockhart--McOwen,
 Theorem~6.2 and Lemma~7.1. For the remaining geometric vanishings at
 $\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
 the differential of a harmonic function with a common limit at infinity.

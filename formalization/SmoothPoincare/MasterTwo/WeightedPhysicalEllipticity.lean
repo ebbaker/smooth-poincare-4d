@@ -187,7 +187,7 @@ def polePotentialMul (f : poleOpen p → ℝ) (hf : ContMDiff I 𝓘(ℝ) ∞ f)
   ⟨fun x => f x • a x, hf.smul_section a.contMDiff_toFun⟩
 
 set_option backward.isDefEq.respectTransparency false in
-private theorem polePotentialSharp_mul (h : SmoothRiemannianMetric I (poleOpen p))
+theorem polePotentialSharp_mul (h : SmoothRiemannianMetric I (poleOpen p))
     (f : poleOpen p → ℝ) (hf : ContMDiff I 𝓘(ℝ) ∞ f)
     (a : DifferentialForm I (poleOpen p) 1) :
     polePotentialSharp I h (polePotentialMul f hf a) = f • polePotentialSharp I h a := by

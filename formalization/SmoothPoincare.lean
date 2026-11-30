@@ -383,4 +383,9 @@ import SmoothPoincare.MasterTwo.WeightedPotentialRepresentative
 import SmoothPoincare.MasterTwo.WeightedCylinderAdjoint
 import SmoothPoincare.MasterTwo.WeightedMidpointGeometry
 
+-- Concrete atlas norms, physical weak first jets and the two midpoint manifolds.
+import SmoothPoincare.MasterTwo.WeightedAtlasApplication
+import SmoothPoincare.MasterTwo.WeightedCoreChartBounds
+import SmoothPoincare.MasterTwo.WeightedCoreTargetTrivialization
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/
