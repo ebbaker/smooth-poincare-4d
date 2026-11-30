@@ -1,0 +1,5 @@
+# E04 arbitrary collar primitive and the degree-one trace
+
+30 November 2026, New York. For Edward B. Baker III with OpenAI Codex assistance. Selected lead Astra/ultra, bounded helper configured Sol 6.2/ultra, actual serving settings unavailable. Input 6f2dc19b with EnclosingOutwardPrimitive and EnclosingBoundaryGauge at this milestone.
+
+If the actual boundary H has zero smooth de Rham cohomology of degree one, show that any smooth collar primitive λ with dλ=dα has exact trace difference i*λ-i*α=df on that very H. With S : EnclosingOutwardFrames C, prove the equivalence of positivity for all invariant probabilities and existence of such a collar primitive with strictly outward Liouville vectors along H. For reverse use trace exactness, the same includedQ and the previous gauge theorem; do not demand λ−α exact on all of U. Use the arbitrary-model helper in WeightedDeRhamPrimitives if applicable, otherwise the generic de Rham API. Claim H¹ of a particular H only if the pinned package proves it from the supplied data. Work in EnclosingPrimitiveTrace.lean and its matching return only. Check types/axioms, stop at the conditional geometry. Lead owns public files.

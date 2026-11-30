@@ -1,4 +1,6 @@
-# Continue M2F-06 after the least boundary action theorem
+# Continue M2F-06 after the measured tube bound
+
+**30 November 2026.** The measured tube covers the seam, cutoff band and full exterior. Supply the central jet and measurements on the actual boundary; the positive bound gives outwardness for this gauge. [Current two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 
 **30 November 2026 · After E01.** The [proof return](../research-progress/handoffs/RETURN_M2F_06_E01_20261130.md) gives the public physical-time limit, the smooth-gauge supremum, the positive-clock correspondence and the exact Hopf tests. The [whole formalization continuation](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_BOUNDARY_ACTION_20261130.md) links both master editions and all six master-2 owners.
 

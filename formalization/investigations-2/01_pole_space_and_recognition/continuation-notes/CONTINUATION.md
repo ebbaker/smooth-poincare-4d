@@ -1,6 +1,6 @@
 # First formalization decision
 
-**Current handoff, 30 November 2026.** Continue from the [represented primal chart milestone](../../continuation-notes/PRIMAL_CHART_SYSTEM_20261130.md) with compact Hodge regularity of the integrable negative form. The earlier prompt below records the setup.
+**30 November 2026.** Start from the compact full-ball flux, its negative-order entry and the true cutoff equation. Derive the variable-coefficient interior gain for this same F on a smaller ball. [Current two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Source checkout `1abe9c8`. This route awaits activation.
 

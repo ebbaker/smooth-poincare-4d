@@ -1,0 +1,5 @@
+# Compact flux equation as an equality of tempered distributions
+
+30 November 2026, New York. For Edward B. Baker III, OpenAI Codex assistance. Lead selection GPT-6.2 Astra/ultra, bounded helper configured GPT-6.2 Sol/ultra. Actual serving settings unavailable. Input 6f2dc19b and the checked CompactHodgeLocalizedFlux and CompactHodgeFourierEntry modules.
+
+Using the whole-space identity, derive the finite sum of physical localized column derivatives as an equality to the cutoff flux in the complex tempered-distribution space. Take constant test for the commutator and linear probes for each localized column to get integrability and H⁻³ membership. Use the minus sign in the definition of a distributional derivative and split a complex Schwartz test if needed. On the inner ball the same cutoff equals one and its error vanishes by the existing theorem. In CompactHodgeTemperedFlux.lean and a matching return, give the full distribution equality if feasible, or the exact coefficient and commutator H⁻³ entry plus the precise remaining test equivalence. No variable-coefficient Sobolev gain or smoothness premise. Public imports and registers remain under lead ownership.

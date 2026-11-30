@@ -164,18 +164,16 @@ private theorem cutoffThreeForm_derivative (χ : C^∞⟮I, poleOpen p; ℝ⟯)
     rw [show f = DifferentialForm.ofFunctionMap χ from rfl, wedge_zero_degree_at]
     rfl]
 
+/-- The signed top coefficient of `da ∧ da` in the physical orientation. -/
+def midpointPrimalSignedBulk (a : DifferentialForm I (poleOpen p) 1) (x : poleOpen p) : ℝ :=
+  (tₑ x).formWedge (a.exteriorDerivative x) (a.exteriorDerivative x)
+
 private theorem cutoffThreeForm_signed_derivative (χ : C^∞⟮I, poleOpen p; ℝ⟯)
     (a : DifferentialForm I (poleOpen p) 1)
-    (hdual : ∀ x, (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x)
     (x : poleOpen p) :
     markedTopCoefficient d e (cutoffThreeForm χ a).exteriorDerivative x =
-      midpointPrimalCutoffError d e χ a x +
-        χ x * (tₑ x).formMetric (a.exteriorDerivative x) (a.exteriorDerivative x) := by
-  have hw : (tₑ x).formWedge (a.exteriorDerivative x) (a.exteriorDerivative x) =
-    (tₑ x).formMetric (a.exteriorDerivative x) (a.exteriorDerivative x) := by
-    rw [← DFunLike.congr_fun ((tₑ x).formMetric_formStar (a.exteriorDerivative x))
-      (a.exteriorDerivative x), hdual x]
-  simp only [midpointPrimalCutoffError, ← hw, ← markedTopCoefficient_wedge d e]
+      midpointPrimalCutoffError d e χ a x + χ x * midpointPrimalSignedBulk d e a x := by
+  simp only [midpointPrimalCutoffError, midpointPrimalSignedBulk, ← markedTopCoefficient_wedge d e]
   simp only [markedTopCoefficient_eq_apply, cutoffThreeForm_derivative,
     ContinuousAlternatingMap.domDomCongr_add]
   have hs (c : ℝ) (u : PoleModel [⋀^Fin 4]→L[ℝ] ℝ) :
@@ -213,10 +211,9 @@ private theorem continuous_physical_wedge (a b : DifferentialForm I (poleOpen p)
     (E.symmL ℝ x (E ⟨x, b x⟩).2) = _
   rw [he, he]
 
-private theorem cutoffDifferential_eq_zero
+private theorem cutoffDifferential_eq_zero_of_eventuallyEq
     (χ : C^∞⟮I, poleOpen p; ℝ⟯) {x : poleOpen p}
-    (hx : x ∉ tsupport (⇑χ)) : cutoffDifferential χ x = 0 := by
-  have he : (⇑χ) =ᶠ[𝓝 x] (fun _ => 0) := notMem_tsupport_iff_eventuallyEq.mp hx
+    {c : ℝ} (he : (⇑χ) =ᶠ[𝓝 x] (fun _ => c)) : cutoffDifferential χ x = 0 := by
   ext v
   have hv : v = fun _ => v 0 := by
     funext i
@@ -228,7 +225,8 @@ private theorem cutoffDifferential_eq_zero
     mvfderiv_real_eq_mfderiv, he.mfderiv_eq, mfderiv_const]
   simp
 
-private theorem midpointPrimalCutoffError_continuous
+/-- The signed cutoff error is continuous on the original puncture. -/
+theorem midpointPrimalCutoffError_continuous
     (χ : C^∞⟮I, poleOpen p; ℝ⟯) (a : DifferentialForm I (poleOpen p) 1) :
     Continuous (midpointPrimalCutoffError d e χ a) := by
   change Continuous (fun x => markedTopCoefficient d e
@@ -236,28 +234,42 @@ private theorem midpointPrimalCutoffError_continuous
   simp_rw [markedTopCoefficient_wedge]
   exact continuous_physical_wedge d e _ _
 
-private theorem midpointPrimalBulk_continuous
+/-- The signed top coefficient is continuous for any smooth correction. -/
+theorem midpointPrimalSignedBulk_continuous (a : DifferentialForm I (poleOpen p) 1) :
+    Continuous (midpointPrimalSignedBulk d e a) :=
+  continuous_physical_wedge d e a.exteriorDerivative a.exteriorDerivative
+
+private theorem midpointPrimalSignedBulk_eq_bulk
     (a : DifferentialForm I (poleOpen p) 1)
     (hdual : ∀ x, (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x) :
-    Continuous (midpointPrimalBulk d e a) := by
-  convert continuous_physical_wedge d e a.exteriorDerivative a.exteriorDerivative using 1
+    midpointPrimalSignedBulk d e a = midpointPrimalBulk d e a := by
   ext x
-  unfold midpointPrimalBulk
+  unfold midpointPrimalSignedBulk midpointPrimalBulk
   rw [← DFunLike.congr_fun ((tₑ x).formMetric_formStar (a.exteriorDerivative x))
     (a.exteriorDerivative x), hdual x]
 
+omit [I.Boundaryless] in
+/-- The physical metric pairing of two smooth two-forms is continuous. -/
+theorem continuous_physical_formMetric (a b : DifferentialForm I (poleOpen p) 2) :
+    Continuous (fun x => (tₑ x).formMetric (a x) (b x)) := by
+  let α := (poleGaugeConformalScale_smooth I d e).star I a
+  convert continuous_physical_wedge d e α b using 1
+  funext x
+  rw [show α x = (tₑ x).formStar (a x) from rfl,
+    ← DFunLike.congr_fun ((tₑ x).formMetric_formStar ((tₑ x).formStar (a x))) (b x),
+    (tₑ x).formStar_formStar]
+
 variable [SigmaCompactSpace (poleOpen p)]
 
-/-- Compact Stokes on the original puncture for the actual smooth three-form
-`χ (a ∧ da)`. For self-dual `da` the bulk uses its physical squared length. -/
-theorem midpoint_primal_cutoff_stokes
+/-- Compact Stokes on the original puncture for the actual smooth three-form `χ (a ∧ da)`
+with the signed bulk coefficient of `da ∧ da`. -/
+theorem midpoint_primal_cutoff_stokes_signed
     (χ : C^∞⟮I, poleOpen p; ℝ⟯) (hχ : HasCompactSupport (⇑χ))
-    (a : DifferentialForm I (poleOpen p) 1)
-    (hdual : ∀ x, (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x) :
-    (∫ x, χ x * midpointPrimalBulk d e a x ∂μ) =
+    (a : DifferentialForm I (poleOpen p) 1) :
+    (∫ x, χ x * midpointPrimalSignedBulk d e a x ∂μ) =
       -(∫ x, midpointPrimalCutoffError d e χ a x ∂μ) := by
   let E := midpointPrimalCutoffError d e χ a
-  let B := fun x => χ x * midpointPrimalBulk d e a x
+  let B := fun x => χ x * midpointPrimalSignedBulk d e a x
   have hτ : HasCompactSupport
       (fun x : poleOpen p => (show PoleModel [⋀^Fin 3]→L[ℝ] ℝ from cutoffThreeForm χ a x)) := by
     apply HasCompactSupport.of_support_subset_isCompact hχ
@@ -266,7 +278,7 @@ theorem midpoint_primal_cutoff_stokes
     contrapose! hx
     exact Function.notMem_support.mpr (by rw [cutoffThreeForm_apply, Function.notMem_support.mp hx, zero_smul])
   have hs := markedCompactStokes d e (cutoffThreeForm χ a) hτ
-  rw [integral_congr_ae (Eventually.of_forall (cutoffThreeForm_signed_derivative d e χ a hdual))] at hs
+  rw [integral_congr_ae (Eventually.of_forall (cutoffThreeForm_signed_derivative d e χ a))] at hs
   change (∫ x, E x + B x ∂μ) = 0 at hs
   have hE : Integrable E μ := by
     apply Continuous.integrable_of_hasCompactSupport_riemannianVolumeMeasure gₑ
@@ -281,14 +293,25 @@ theorem midpoint_primal_cutoff_stokes
       change (tₑ x).formWedge
         (ContinuousAlternatingMap.wedgeProduct u v (ContinuousLinearMap.mul ℝ ℝ))
         (a.exteriorDerivative x) = 0
-      rw [show u = 0 from cutoffDifferential_eq_zero χ hx,
+      rw [show u = 0 from cutoffDifferential_eq_zero_of_eventuallyEq χ
+        (notMem_tsupport_iff_eventuallyEq.mp hx),
         ← ContinuousAlternatingMap.wedge_productL_apply, map_zero, zero_apply, map_zero, zero_apply])
   have hB : Integrable B μ := by
     apply Continuous.integrable_of_hasCompactSupport_riemannianVolumeMeasure gₑ
-      (χ.contMDiff.continuous.mul (midpointPrimalBulk_continuous d e a hdual))
+      (χ.contMDiff.continuous.mul (midpointPrimalSignedBulk_continuous d e a))
     exact hχ.mul_right
   rw [integral_add hE hB] at hs
   linarith
+
+/-- For self-dual `da` the signed Stokes bulk is its physical squared length. -/
+theorem midpoint_primal_cutoff_stokes
+    (χ : C^∞⟮I, poleOpen p; ℝ⟯) (hχ : HasCompactSupport (⇑χ))
+    (a : DifferentialForm I (poleOpen p) 1)
+    (hdual : ∀ x, (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x) :
+    (∫ x, χ x * midpointPrimalBulk d e a x ∂μ) =
+      -(∫ x, midpointPrimalCutoffError d e χ a x ∂μ) := by
+  rw [← midpointPrimalSignedBulk_eq_bulk d e a hdual]
+  exact midpoint_primal_cutoff_stokes_signed d e χ hχ a
 
 private abbrev asCovector (a : PoleModel [⋀^Fin 1]→L[ℝ] ℝ) : PoleCovector :=
   ((ContinuousAlternatingMap.ofSubsingletonLIE (𝕜 := ℝ) (E := PoleModel)
@@ -354,6 +377,15 @@ private theorem formMetric_abs_le (t : PoleFibreScale) (a b : PoleTwoForm) :
       Real.sqrt (t.formMetric a a) * Real.sqrt (t.formMetric b b) :=
   @InnerProductSpace.Core.norm_inner_le_norm ℝ PoleTwoForm _ _ _ (formMetricCore t).toCore a b
 
+/-- Hodge star is an isometry for the physical metric, so the wedge pairing
+satisfies Cauchy–Schwarz in that metric. -/
+theorem PoleFibreScale.formWedge_abs_le (t : PoleFibreScale) (a b : PoleTwoForm) :
+    |t.formWedge a b| ≤
+      Real.sqrt (t.formMetric a a) * Real.sqrt (t.formMetric b b) := by
+  rw [← DFunLike.congr_fun (t.formMetric_formStar a) b]
+  simpa only [t.formStar_symmetric a (t.formStar a), t.formStar_formStar] using
+    formMetric_abs_le t (t.formStar a) b
+
 /-- The physical one-form length of the differential of the actual cutoff. -/
 def midpointPrimalCutoffDerivativeLength (G : SmoothRiemannianMetric I M)
     (χ : C^∞⟮I, poleOpen p; ℝ⟯) (x : poleOpen p) : ℝ :=
@@ -364,9 +396,8 @@ def midpointPrimalCutoffDerivativeLength (G : SmoothRiemannianMetric I M)
 omit [SigmaCompactSpace (poleOpen p)] in
 /-- The physical exterior product estimate has constant one, measured with
 the dual metric on the one-form factors and the degree-two metric on `da`. -/
-theorem midpoint_primal_cutoff_error_abs_le
-    (χ : C^∞⟮I, poleOpen p; ℝ⟯) (a : DifferentialForm I (poleOpen p) 1) (x : poleOpen p)
-    (hdual : (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x) :
+theorem midpoint_primal_cutoff_error_abs_le_signed
+    (χ : C^∞⟮I, poleOpen p; ℝ⟯) (a : DifferentialForm I (poleOpen p) 1) (x : poleOpen p) :
     |midpointPrimalCutoffError d e χ a x| ≤
       midpointPrimalCutoffDerivativeLength e g χ x *
       Real.sqrt ((gₑ).inner x (polePotentialSharp I gₑ a x) (polePotentialSharp I gₑ a x)) *
@@ -376,25 +407,36 @@ theorem midpoint_primal_cutoff_error_abs_le
   let u := asCovector (a x)
   let b := physicalPrincipalWedge ξ u
   let β := a.exteriorDerivative x
-  have herror : midpointPrimalCutoffError d e χ a x = t.formMetric b β := by
+  have herror : midpointPrimalCutoffError d e χ a x = t.formWedge b β := by
     unfold midpointPrimalCutoffError
     rw [markedTopCoefficient_wedge]
     change t.formWedge
       (ContinuousAlternatingMap.wedgeProduct (cutoffDifferential χ x) (a x) (ContinuousLinearMap.mul ℝ ℝ))
       β = _
-    rw [oneFormWedge, ← DFunLike.congr_fun (t.formMetric_formStar b) β,
-      t.formStar_symmetric, show t.formStar β = β from hdual]
+    rw [oneFormWedge]
   have hx := poleGaugeConformalScale_cometric I d e x ξ ξ
   have hu := poleGaugeConformalScale_cometric I d e x u u
   rw [herror]
   calc
     _ ≤ Real.sqrt (t.formMetric b b) * Real.sqrt (t.formMetric β β) :=
-      formMetric_abs_le t b β
+      t.formWedge_abs_le b β
     _ ≤ Real.sqrt (t.dualMetric ξ ξ * t.dualMetric u u) * Real.sqrt (t.formMetric β β) :=
       mul_le_mul_of_nonneg_right (Real.sqrt_le_sqrt (principalWedge_sq_le t ξ u)) (Real.sqrt_nonneg _)
     _ = _ := by
       rw [Real.sqrt_mul (by rw [hx]; exact metric_inner_self_nonneg gₑ x _), hx, hu]
       rfl
+
+omit [SigmaCompactSpace (poleOpen p)] in
+set_option linter.unusedVariables false in
+/-- The physical exterior product bound, in the form used by the primal null argument. -/
+theorem midpoint_primal_cutoff_error_abs_le
+    (χ : C^∞⟮I, poleOpen p; ℝ⟯) (a : DifferentialForm I (poleOpen p) 1) (x : poleOpen p)
+    (hdual : (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x) :
+    |midpointPrimalCutoffError d e χ a x| ≤
+      midpointPrimalCutoffDerivativeLength e g χ x *
+      Real.sqrt ((gₑ).inner x (polePotentialSharp I gₑ a x) (polePotentialSharp I gₑ a x)) *
+      Real.sqrt (midpointPrimalBulk d e a x) :=
+  midpoint_primal_cutoff_error_abs_le_signed d e χ a x
 
 private abbrev oneFormLength (a : DifferentialForm I (poleOpen p) 1) (x : poleOpen p) : ℝ :=
   let v := polePotentialSharp I gₑ a x
@@ -573,6 +615,33 @@ theorem midpointPrimalRadialCutoff_zero {R : ℝ} (hR : 0 < R) {x : poleOpen p}
   apply Real.smoothTransition.zero_of_nonpos
   linarith only [(le_div_iff₀ hR).mpr hx]
 
+omit [SigmaCompactSpace (poleOpen p)] in
+/-- The cutoff derivative vanishes away from the closed physical annulus. -/
+theorem midpointPrimalRadialCutoffDerivativeLength_zero {R : ℝ} (hR : 0 < R) (x : poleOpen p)
+    (hx : e.radius x < R ∨ 2 * R < e.radius x) :
+    midpointPrimalCutoffDerivativeLength e g (midpointPrimalRadialCutoff e R) x = 0 := by
+  let χ := midpointPrimalRadialCutoff e R
+  have hdiff : cutoffDifferential χ x = 0 := by
+    rcases hx with hi | ho
+    · apply cutoffDifferential_eq_zero_of_eventuallyEq χ (c := 1)
+      filter_upwards [e.smooth.continuous.continuousAt (x := x).eventually_lt_const hi] with y hy
+      exact midpointPrimalRadialCutoff_one e hR hy.le
+    · apply cutoffDifferential_eq_zero_of_eventuallyEq χ (c := 0)
+      filter_upwards [e.smooth.continuous.continuousAt (x := x).eventually_const_lt ho] with y hy
+      exact midpointPrimalRadialCutoff_zero e hR hy.le
+  change Real.sqrt ((gₑ).inner x (polePotentialSharp I gₑ (cutoffDifferential χ) x)
+    (polePotentialSharp I gₑ (cutoffDifferential χ) x)) = 0
+  have hz : polePotentialSharp I gₑ (cutoffDifferential χ) x = 0 := by
+    let L := ContinuousAlternatingMap.ofSubsingletonLIE (𝕜 := ℝ)
+      (E := TangentSpace I x) (F := ℝ) (0 : Fin 1)
+    have hL : L.symm (cutoffDifferential χ x) = 0 := by rw [hdiff, map_zero]
+    unfold polePotentialSharp
+    change metricSharp gₑ x (L.symm (cutoffDifferential χ x)).toLinearMap = 0
+    rw [hL]
+    simp
+  rw [hz]
+  simp
+
 omit [I.Boundaryless] [SigmaCompactSpace (poleOpen p)] in
 /-- The radial cutoff has compact support on the original marked puncture. -/
 theorem midpointPrimalRadialCutoff_compact (A : MarkedCartesianAtlas C e g)
@@ -591,12 +660,11 @@ theorem midpointPrimalRadialCutoff_compact (A : MarkedCartesianAtlas C e g)
   exact hx (midpointPrimalRadialCutoff_zero e hR h2)
 
 private theorem midpointPrimalRadialCutoff_bulk_integrable (A : MarkedCartesianAtlas C e g)
-    {R : ℝ} (hR : 0 < R) (a : DifferentialForm I (poleOpen p) 1)
-    (hdual : ∀ x, (tₑ x).formStar (a.exteriorDerivative x) = a.exteriorDerivative x) :
+    {R : ℝ} (hR : 0 < R) (a : DifferentialForm I (poleOpen p) 1) :
     Integrable (fun x => midpointPrimalRadialCutoff e R x * midpointPrimalBulk d e a x) μ :=
   Continuous.integrable_of_hasCompactSupport_riemannianVolumeMeasure gₑ
     ((midpointPrimalRadialCutoff e R).contMDiff.continuous.mul
-      (midpointPrimalBulk_continuous d e a hdual))
+      (continuous_physical_formMetric d e a.exteriorDerivative a.exteriorDerivative))
     (midpointPrimalRadialCutoff_compact e A hR).mul_right
 
 /-- The actual radial cutoffs exhaust the puncture. Once their differentials
@@ -638,8 +706,8 @@ theorem midpoint_primal_exteriorDerivative_zero_of_radial_cutoff_bound
     apply le_of_tendsto_of_tendsto tendsto_const_nhds hlim
     filter_upwards [eventually_ge_atTop (2 * R₀)] with R hR
     have hRp : 0 < R := (by positivity : 0 < 2 * R₀).trans_le hR
-    apply integral_mono (midpointPrimalRadialCutoff_bulk_integrable d e A hR₀ a hdual)
-      (midpointPrimalRadialCutoff_bulk_integrable d e A hRp a hdual)
+    apply integral_mono (midpointPrimalRadialCutoff_bulk_integrable d e A hR₀ a)
+      (midpointPrimalRadialCutoff_bulk_integrable d e A hRp a)
     intro y
     by_cases hy : e.radius y ≤ 2 * R₀
     · have hone := midpointPrimalRadialCutoff_one e hRp (hy.trans hR)
@@ -652,9 +720,9 @@ theorem midpoint_primal_exteriorDerivative_zero_of_radial_cutoff_bound
   let : (μ).IsOpenPosMeasure := riemannianVolumeMeasure_isOpenPosMeasure _
   have hb : bulk R₀ = 0 := Measure.eq_of_ae_eq
     ((integral_eq_zero_iff_of_nonneg_ae (Eventually.of_forall (hn R₀))
-      (midpointPrimalRadialCutoff_bulk_integrable d e A hR₀ a hdual)).mp hz)
+      (midpointPrimalRadialCutoff_bulk_integrable d e A hR₀ a)).mp hz)
     ((midpointPrimalRadialCutoff e R₀).contMDiff.continuous.mul
-      (midpointPrimalBulk_continuous d e a hdual)) continuous_zero
+      (continuous_physical_formMetric d e a.exteriorDerivative a.exteriorDerivative)) continuous_zero
   have hx : midpointPrimalRadialCutoff e R₀ x * B x = 0 := congrFun hb x
   rw [midpointPrimalRadialCutoff_one e hR₀ (by dsimp [R₀]; linarith), one_mul] at hx
   by_contra hne

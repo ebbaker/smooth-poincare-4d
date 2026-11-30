@@ -401,4 +401,16 @@ import SmoothPoincare.MasterTwo.WeightedScalarInteriorInverse
 import SmoothPoincare.MasterTwo.WeightedPrimalInteriorRegularity
 import SmoothPoincare.MasterTwo.BoundaryAction
 
+-- Compact weak Hodge fields, fixed-frontier action and signed geometric estimates.
+import SmoothPoincare.MasterTwo.CompactHodgeInterior
+import SmoothPoincare.MasterTwo.CompactHodgeFluxSquare
+import SmoothPoincare.MasterTwo.CompactHodgeTemperedFlux
+import SmoothPoincare.MasterTwo.CompactHodgeFlatGain
+import SmoothPoincare.MasterTwo.EnclosingPrimitiveTrace
+import SmoothPoincare.MasterTwo.EnclosingMeasuredTube
+import SmoothPoincare.MasterTwo.ChamberWeights
+import SmoothPoincare.MasterTwo.BranchedMoveRanks
+import SmoothPoincare.MasterTwo.SignedResidual
+import SmoothPoincare.MasterTwo.SignedKernelTranslation
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

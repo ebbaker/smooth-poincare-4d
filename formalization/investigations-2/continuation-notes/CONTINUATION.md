@@ -1,6 +1,6 @@
 # Continue the master-2 formalization
 
-**Current handoff, 30 November 2026.** Use the [current manuscript intake and next-session prompt](CURRENT_MANUSCRIPT_INTAKE_20261130.md). Active formal 01 resumes at compact Hodge regularity after the [represented primal chart theorem](PRIMAL_CHART_SYSTEM_20261130.md). New 06 has a separate first boundary-action packet. The earlier prompt below records the setup.
+**Current handoff, 30 November 2026.** The [compact flux and enclosing-frontier handoff](WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) gives the next variable-coefficient step and the six owners’ applications, with the first master retained at E54. The earlier prompt below records the setup.
 
 ## Original setup handoff
 

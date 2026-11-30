@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 through move 12.** Nine elementary isotopies carry the marked link to 63 crossings. The two births place first the trefoil and then the upper saddle below the pure strand. The closed type and the lower-strip placement remain open. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE12_20261130.md)
+
 **30 November 2026 · Signed #75 through move 11.** The interior mixed III exposed the negative curl. Removing it gave 59 crossings while preserving the twelve ports, seven signed disk intersections, both feet and their intervals. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE11_20261130.md)
 
 **30 November 2026 · Signed #75 through move 10.** A six-move word from B removes both upper-circle visits, passes the trefoil through three corners and carries the marked pure III to 60 crossings. The two unsurgered arcs each retain two disk intersections. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE10_20261130.md)

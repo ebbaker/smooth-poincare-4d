@@ -2,17 +2,19 @@
 
 Sole live register for zero circles, the geometric enclosing-sphere application and the matched birth core. Prepared for Edward B. Baker III, 29 November 2026 (New York), with OpenAI Codex assistance. Exact serving configuration unavailable. Setup on checkout `1abe9c8`. [Task-to-source and declaration map](../research-plan/PLAN.md) · [Next packet](../continuation-notes/CONTINUATION.md)
 
+**30 November 2026 · Current milestone.** E01 of formal 06 now applies on the embedded frontier of the specified compact side. Corrected primitives preserve the original two-form on the collar. Vanishing of smooth H¹ on H gives the converse for arbitrary collar primitives. The outward sign is proved pointwise. The actual inside parametrization, pole-side exterior, relative replacement and universal existence retain their own tasks. [Independent review](../../reviews/OUTWARD_SIGN_AND_ROUTED_APPLICATIONS_20261130.md)
+
 **30 November 2026 manuscript intake.** E09–E12 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.
 
 | Task | Current state | Release condition or evidence to record |
 | --- | --- | --- |
 | B01 | Activated; shared geometric interface pending | Agree with 01 on end markings, transversality and realizability. |
-| B02 | Ready after activation | Use 06 for the least-action identity and freeze the oriented cobordism and filling interfaces. |
+| B02 | Oriented fixed-frontier action interface integrated | Actual embedded frontier, smooth collar retraction, inside-defining function and outward-first frames; the cobordism and filling interfaces are separate. [Derivation](../notes/B02_ACTUAL_FRONTIER_AND_OUTWARD_SIGN_20261130.md) |
 | B03 | Ready after activation | Fix the scaled model, closed support and initial form. |
 | E01 | Accepted in Lean and independently reviewed | `saddleNormalForm_pos`, both weak 1/4 bounds, every nonzero triple; coefficient lower bound 11/16. |
 | E02 | Planned | B01, pole interface, Gerig/Perutz and geometric positive-plane realization. |
 | E03 | Planned | E02, A2 and the round zero-free input. |
-| E04 | Planned | B02 and the common-time/gauge identity supplied by 06. |
+| E04 | Both directions proved for exact corrections; arbitrary collar primitives covered under boundary degree-one de Rham vanishing | Supply this enclosing sphere’s collar, outward frames and vanishing to specialize. The smooth collar flow for later gluing is separate. [Closed-trace return](handoffs/RETURN_M2F_02_CLOSED_TRACE_20261130.md) |
 | E05 | Planned | E04, end straightening, homology cobordism, Floer/contact/filling and smooth isotopy inputs. |
 | E06 | Planned | E05, asymptotic outward transversality, actual inside ball and boundary extension. |
 | E07 | Planned | B03, disk area, model square density and physical four-ball measure. |

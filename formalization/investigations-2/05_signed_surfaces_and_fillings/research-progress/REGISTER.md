@@ -2,6 +2,8 @@
 
 29 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual lead serving model and effort unavailable. **Activated; marked transport, smooth collar and outward-first frame criterion accepted.** The full geometric theorem declarations remain proposed. The [plan](../research-plan/PLAN.md) maps each ID to the manuscript, blueprint, declaration and module.
 
+**30 November 2026 · Current milestone.** Rank-nullity over the three-element field for a supplied surjection with kernel rank at most one gives both directed move inequalities. Equal-genus endpoints require at least the absolute rank difference in each move count. An addition-only common stabilization has the corresponding genus lower bound. The checked #75 move-12 movie still requires relative placement and marked cancellation. [Geometric review](../../reviews/OUTWARD_SIGN_AND_ROUTED_APPLICATIONS_20261130.md) · [Scientific return](../../../../papers/investigations-2/09_embedded_surface_disproof/research-progress/handoffs/RETURN_SSR_E03_MOVE12_20261130.md)
+
 **30 November 2026 manuscript intake.** B03 and E06–E08 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.
 
 | Task | Readiness | First prerequisite or acceptance boundary |
@@ -13,8 +15,8 @@
 | M2F-05-B02 | Ready after activation, not executed in this milestone | Check the signed surgery row and the contact and filling imports before freezing the trace. |
 | M2F-05-E04 | After B02 | Construct the companion trace including its marked core disk. |
 | M2F-05-E05 | After E04 and filling inputs | Actual ribbon movie and oriented Stein contradiction. |
-| M2F-05-B03 | Proposed on 801ea19 | Type the signed branched trace with its collar and the two relative handles. |
-| M2F-05-E06 | Proposed | B03. Separate path move counts from common stabilization genus. |
+| M2F-05-B03 | Relative branched trace and both handle directions specified | Construct the actual orientable signed collar and relative branched cobordism inducing the stated homology maps. [Decision](../brainstorm/notes/B03_RELATIVE_BRANCHED_TRACE_20261130.md) |
+| M2F-05-E06 | Two rank directions, path count and common stabilization genus proved from supplied maps | Geometric tube and compression, endpoint identifications and relative placements remain. [Rank and path return](handoffs/RETURN_M2F_05_RELATIVE_RANK_COUNT_20261130.md) |
 | M2F-05-E07 | Proposed | Both seam sectors, signed genus-one source theorem, marked geometry and E06. |
 | M2F-05-E08 | Proposed | Ordinary annulus construction with boundary map, and conditional core-contact implications for an actual marked placement. |
 

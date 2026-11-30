@@ -2,6 +2,8 @@
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact lead serving variant and effort unavailable. Research activated; the abstract finite-net lemma is checked. Setup source and manuscript blob are recorded in the [overview](../research-overview/OVERVIEW.md); execution used `11a908a`. The [plan](../research-plan/PLAN.md) fixes the manuscript–blueprint–Lean mapping and acceptance checks.
 
+**30 November 2026 · Current milestone.** For a finite positive integral decomposition with the signed period-area relation and total ±1, exactly one component occurs and its multiplicity is one. Determining this decomposition and its degrees by Stokes on the actual marked current remains geometric work. [Independent review](../../reviews/COMPACT_FLUX_AND_CHAMBER_REVIEW_20261130.md)
+
 **30 November 2026 manuscript intake.** E10–E12 entered as proposed formal tasks at checkout `801ea19`. The [overview](../research-overview/OVERVIEW.md) gives the source digest and precise scope. Existing checked milestones retain their recorded types.
 
 | Task | Status | First prerequisite or deliverable |
@@ -9,7 +11,7 @@
 | M2F-04-B01 | Activated, geometric interface open | Marked current, degree, measure and orientation interface shared on one cap. |
 | M2F-04-B02 | Planned | Evidence and typed suppliers for each analytic import, after B01. |
 | M2F-04-E01 | Accepted in Lean and independently reviewed | Both implications of `densityNetCriterion` on a nonempty compact metric space. |
-| M2F-04-E02 | Planned | Cap model, determinant-$3h_L$ chamber and Stokes inputs; first bounded consequence is the positive-integer weight argument. |
+| M2F-04-E02 | Signed unit-weight arithmetic proved, chamber input open | Supply the actual finite component decomposition, signed primitive cap degree, aligned positive area and total degree. [Weight return](handoffs/RETURN_M2F_04_WEIGHT_ONE_20261130.md) |
 | M2F-04-E03 | Planned | E01–02 and exact-model regularity, descent and cone gap. |
 | M2F-04-E04 | Planned | Marked cap, wall jump with $U^2$ and the two successive compactness inputs. |
 | M2F-04-E05 | Planned | E02 and E04, lifted adjunction and positivity. |

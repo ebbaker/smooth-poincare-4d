@@ -1,0 +1,5 @@
+# E06 rank count after the branched trace decision
+
+30 November 2026, New York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input 6f2dc19b plus B03_RELATIVE_BRANCHED_TRACE_20261130.md; unchanged pins. Selected lead Astra/ultra; bounded helper configured Sol 6.2/ultra; actual serving settings unavailable.
+
+Prove the algebraic part in BranchedMoveRanks.lean: on finite-dimensional first homology over ZMod 3, a supplied surjection with kernel dimension at most one gives the two inequalities for a tube, and a reversed one for compression. Count a finite path, using genus +1,-1,0 and preserving rank on isotopies, to prove each common count is at least the absolute endpoint rank difference for equal genus; for a common higher-genus stabilization deduce q≥g+|h(F)-h(G)|. Express signed changes or Nat.dist explicitly with no unidirectional absolute-value error. The cap/trace/placements are not constructed by the count; keep those geometric inputs in B03. Use only this module and the matching return. Independently check a direction reversal and equal-rank case, build and audit public declarations. Lead owns shared files.

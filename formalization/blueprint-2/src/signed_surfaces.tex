@@ -221,6 +221,25 @@ The ribbon disk and a strict genus witness on the original reflected
 Miller--Schupp puncture are open constructions with different inputs.
 Neither is needed to state the implications.
 
+
+\begin{lemma}[Rank bounds from relative homology maps]\label{m2:surf-rank-count}
+\lean{SmoothPoincare.MasterTwo.branchedRank_tube_of_surjective,SmoothPoincare.MasterTwo.branchedRank_compression_of_surjective,SmoothPoincare.MasterTwo.branchedRank_moveDistance,SmoothPoincare.MasterTwo.branchedRank_commonStabilization}
+\leanok
+Over $\mathbb F_3$, a surjective tube map with kernel of dimension at most one
+drops first homology rank by at most one. A compression with the reversed
+map raises it by at most one. In a finite path with these rank changes,
+ordinary genus changes and relative isotopies preserving both ranks,
+equal genus at the endpoints implies that each move count is at least
+the absolute rank difference. A common stabilization has genus at least
+the original genus plus this difference.
+\end{lemma}
+\begin{proof}
+\leanok
+Rank-nullity gives the single-move inequalities. Sum the genus changes
+and the two one-sided rank inequalities separately along the path and
+compare both additions-only paths to their common terminal rank.
+\end{proof}
+
 \begin{proposition}[Distance to a common stabilization]\label{m2:surf-move-distance}
 Let $F,G$ be connected oriented properly embedded surfaces of the
 same genus $g$ in the ordinary $B^4$, with the same signed knot collar.
@@ -231,6 +250,7 @@ $|h(F)-h(G)|$ additions and equally many compressions. Every common
 stabilization by additions has genus at least $g+|h(F)-h(G)|$.
 \end{proposition}
 \begin{proof}
+\uses{m2:surf-rank-count}
 Take the meridional double branched cover of the trace with product
 vertical boundary. A tube has one index-two handle forward and an
 index-three dual handle. It can decrease first-homology rank by at most

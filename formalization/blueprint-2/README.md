@@ -1,5 +1,7 @@
 # Lean blueprint for the second master manuscript
 
+The 30 November compact Hodge and enclosing-frontier milestone adds checked local analysis, action, signed residual, multiplicity and move-count results. The compact variable-coefficient regularity node and the geometric existence nodes remain open. [Milestone and types](../investigations-2/numerics/COMPACT_FLUX_VERIFICATION_20261130.md)
+
 The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the six [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
 
 | Chapter source | Principal manuscript entries | Lean proof owner |

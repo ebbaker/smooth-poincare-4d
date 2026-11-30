@@ -1,7 +1,26 @@
 \section{Signed local estimates and a definite pole triple}
 
+\begin{lemma}[Residual identity on the original marked normal end]\label{m2:est-marked-residual}
+\lean{SmoothPoincare.MasterTwo.midpoint_primal_cutoff_stokes_signed,SmoothPoincare.MasterTwo.signedResidual_annulus_volume_le,SmoothPoincare.MasterTwo.signedResidual_cutoff_error_bound,SmoothPoincare.MasterTwo.poleResidualNormEq}
+\leanok
+Take the physical metric of the marked normal-end atlas and its oriented Hodge
+star. For a supplied smooth self-dual form $w=d(A+a)$, assume that
+$|a|=O(r^{-3/2})$ and $|da|=O(r^{-5/2})$ in that metric. Then both
+$w-P^+dA$ and $P^-dA$ have finite squared energy on the original puncture
+and their physical $L^2$ norms agree.
+\end{lemma}
+\begin{proof}
+\leanok
+The complete cutoff annulus has volume $O(R^4)$. The derivative of the
+radial cutoff costs $O(R^{-1})$, so its integrated error against
+$a\wedge da$ is $O(R^{-1})$. The decay of $|da|^2$ gives an integrable tail.
+Compact Stokes yields $\int da\wedge da=0$. The two orthogonal projections
+of this same $da$ give the stated residuals with the negative sign on the
+second projection.
+\end{proof}
+
 \begin{proposition}[Global residual identity]\label{m2:est-error}
-\uses{m2:pole-space}
+\uses{m2:pole-space,m2:est-marked-residual}
 Fix the pole form $\omega_u$ with one unit incoming coefficient $u$ on the
 puncture $X$ and an asymptotically Euclidean representative $h$. Put
 $P^\pm=(1\pm *_h)/2$. Suppose that $\omega_u=d(A+a)$ for smooth
@@ -47,8 +66,26 @@ Parseval identity. The checked derivative formula holds off the
 volume-null boundary sphere, which suffices for the exact integral.
 \end{proof}
 
+\begin{lemma}[Translation of the quartic kernel]\label{m2:est-kernel-translation}
+\uses{m2:est-kernel}
+\lean{SmoothPoincare.MasterTwo.quarticBallKernel_fderiv_onSphere,SmoothPoincare.MasterTwo.quarticBallKernel_centers_l2}
+\leanok
+For $\ell>0$ and any two centers $x,y\in\mathbb R^4$,
+\[
+  \|k_\ell(\cdot-x)-k_\ell(\cdot-y)\|_2
+  \le |x-y|\,\frac{\sqrt{96/5}}{\pi\ell^3}.
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+The first derivative vanishes at the cutoff sphere. Integrate the directional
+derivative along the segment between the centers, apply Cauchy--Schwarz on
+the unit time interval, and integrate in space. Translation invariance
+and the unit-direction moment give the stated constant, also at $x=y$.
+\end{proof}
+
 \begin{proposition}[Signed lower bound from a boundary net]\label{m2:est-signed}
-\uses{m2:est-error,m2:est-kernel}
+\uses{m2:est-error,m2:est-kernel,m2:est-kernel-translation}
 Retain the residual data and the same $u$. Let $\overline\Omega$ be a
 compact domain in an oriented conformally Euclidean chart of $X$. Every
 Euclidean ball of radius $\ell>0$ centered on its boundary lies in a shell

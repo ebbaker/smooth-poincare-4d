@@ -201,9 +201,11 @@ private theorem covectorWedge_eq_wedgeProduct (ξ : PoleModel →L[ℝ] ℝ) (b 
   obtain ⟨u, rfl⟩ := (covariantExteriorBridge PoleModel 2).surjective b
   exact DFunLike.congr_fun h u
 
-private theorem wedge_one_one (ξ η : PoleModel →L[ℝ] ℝ) :
-    ContinuousAlternatingMap.wedgeProduct (oneFormEquiv ξ) (oneFormEquiv η)
-        (ContinuousLinearMap.mul ℝ ℝ) =
+/-- Wedge of two one-slot covectors with the physical determinant normalization. -/
+theorem wedge_oneForms_eq_physicalPrincipalWedge (ξ η : PoleModel →L[ℝ] ℝ) :
+    ContinuousAlternatingMap.wedgeProduct
+      (ContinuousAlternatingMap.ofSubsingletonLIE (0 : Fin 1) ξ)
+      (ContinuousAlternatingMap.ofSubsingletonLIE (0 : Fin 1) η) (ContinuousLinearMap.mul ℝ ℝ) =
       physicalPrincipalWedge ξ.toLinearMap η.toLinearMap := by
   rw [← poleOneForm_bridge ξ, ← poleOneForm_bridge η, ← covariantExteriorBridge_wedge,
     poleWedge_ιMulti_append]
@@ -342,7 +344,7 @@ theorem markedTransposePrincipal_pair (x : Y) (k : ℝ) (b : PoleTwoForm)
     (ContinuousAlternatingMap.wedgeProduct (oneFormEquiv η)
       (ContinuousAlternatingMap.wedgeProduct (oneFormEquiv ξ) b (ContinuousLinearMap.mul ℝ ℝ))
       (ContinuousLinearMap.mul ℝ ℝ)) = _
-  rw [ha, wedge_one_one, wedge_one_one_swap (ξ : PoleModel →L[ℝ] ℝ) η,
+  rw [ha, wedge_oneForms_eq_physicalPrincipalWedge, wedge_one_one_swap (ξ : PoleModel →L[ℝ] ℝ) η,
     ← ContinuousAlternatingMap.wedge_productL_apply, map_neg, _root_.neg_apply,
     ContinuousAlternatingMap.wedge_productL_apply, map_neg, neg_neg,
     poleVolumeCoefficientAt_wedge_two_two, hch,

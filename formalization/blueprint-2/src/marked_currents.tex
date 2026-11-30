@@ -23,6 +23,7 @@ currents under consideration, of cap degree $b=C\cdot L$ and
 meridian degree $n=C\cdot S$, its form area is $ba+nP$.
 \end{proposition}
 \begin{proof}
+\uses{m2:cur-unit-weight}
 On the negative side the displaced complex line would pair to $-3$.
 Positivity rules this out. Apply the wall jump for $b_1=0$, $b^+=1$,
 then Taubes's relative class formula on the positive side. The cap degree
@@ -36,6 +37,22 @@ each component has area $nP$. Since each has positive area and their weighted
 degrees sum to one, $P>0$ and exactly one component occurs once.
 The imports are Li--Liu, Proposition~1.1, and Taubes (1999),
 Theorem~2.2 and Section~7(f), with fixed-parameter compactness.
+\end{proof}
+
+
+\begin{lemma}[Unit component and its signed meridian degree]\label{m2:cur-unit-weight}
+\lean{SmoothPoincare.MasterTwo.chamberWeights_eq_one,SmoothPoincare.MasterTwo.chamberWeights_of_positive_component_area}
+\leanok
+Let each member of a finite set of components have positive integral
+multiplicity $m_i$ and positive area $n_iP$ for a single real $P$.
+If $\sum m_i n_i=\epsilon$ with $\epsilon\in\{1,-1\}$, precisely one
+component occurs, with multiplicity one, degree $\epsilon$, and area $|P|$.
+\end{lemma}
+\begin{proof}
+\leanok
+The total weighted area has sign fixed by $\epsilon P>0$.
+After orienting the degrees accordingly, every summand is a positive
+integer and their sum is one.
 \end{proof}
 
 \begin{lemma}[One scale controls all centers]\label{m2:cur-net}

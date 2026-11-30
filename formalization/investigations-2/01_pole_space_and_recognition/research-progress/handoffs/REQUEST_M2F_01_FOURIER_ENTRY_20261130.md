@@ -1,0 +1,5 @@
+# Fourier entry for the compact chart coefficients
+
+30 November 2026, New York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input 6f2dc19b, pinned Lean 4.35.0-rc3, mathlib c55e6e7, DifferentialGeometry 788efe9. Selected lead Astra/ultra. E helper configured Sol 6.2/ultra. Actual serving settings unavailable.
+
+In CompactHodgeFourierEntry.lean prove that any Lebesgue-integrable scalar on the Euclidean four-dimensional chart has a complex Fourier transform with finite integral of its squared magnitude weighted by the order minus-three Bessel weight, or the equivalent squared weight (1+|ξ|)⁻⁶. Prove a quantitative estimate in terms of the L¹ norm, and specialize it to the zero extension of an integrable coefficient on a ball. Prefer the actual tempered-distribution Sobolev membership if available in the pin. The lead will connect it to compactHodgeFlux. No L² hypothesis on the field and no elliptic bootstrap assertion. Failure goes to the exact harmonic-analysis API. Own only that module and matching return. Check the elaborated statements and standard axioms then stop. No capture or public integration edits.

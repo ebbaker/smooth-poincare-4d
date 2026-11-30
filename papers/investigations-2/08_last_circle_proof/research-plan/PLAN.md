@@ -88,3 +88,7 @@ B38 tests a cutoff whose support reaches the negative terminal orbit and changes
 ## B39 return and B40 · 30 November
 
 The positive second-gap annulus passed the geometric test before one angular step was issued. B40 asks how much of the measured deficit a general azimuth-independent graph integral on that collar could recover when its derivative also controls the winding. Check actual height and time extent, the primitive at both ends, and survival of closure separately. [B39 evidence and B40 scope](../research-progress/REGISTER.md#b39--the-common-positive-second-gap-annulus-30-november) · [Next session](../continuation-notes/JOINT_ANGULAR_STEP_20261130.md)
+
+## B40 return and B41 · 30 November
+
+B40 settles the action budget in the certified strips and exhibits both positive selected returns and a negative original-disk orbit on one outward graph. B41 tests whether the old physical passages give two common height bands with sufficient signed width to force closure without a slope bound. Compare the product margins with the actual oscillation of the graph integral. The competing test follows the height-closing locus through a prescribed winding correction. Execution and replay depend on a specific admitted rectangle or path. [Register](../research-progress/REGISTER.md#b40--the-graph-integral-and-the-winding-30-november) · [Inputs and routing](../continuation-notes/LATE_GAP_COST_20261130.md)

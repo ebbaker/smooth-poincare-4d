@@ -1337,10 +1337,92 @@ weak test and holds everywhere on a smooth representative. Use the exact
 primitive in the original global wedge test to obtain zero signed energy.
 \end{proof}
 
+
+\begin{lemma}[Compact chart flux, including the pole]\label{m2:pole-compact-flux}
+\uses{m2:pole-compact-hodge-tests}
+\lean{SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.chartTests,SmoothPoincare.MasterTwo.compactHodgeFlux_symbol_injective,SmoothPoincare.MasterTwo.compactHodgeFlux_ae_eq_of_columns,SmoothPoincare.MasterTwo.PoleFibreScale.compactHodgeFlux_square,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.localizedFlux,SmoothPoincare.MasterTwo.compactHodgeFlux_localized_eq_and_error_zero_on_ball}
+\leanok
+In any full compact coordinate ball, pair the given field against two
+coordinate covectors using either its wedge or metric pairing and multiply
+by the compact Riemannian density. The constant coefficients are integrable.
+Each row annihilates differentials of smooth scalar tests supported in
+the ball. At a fixed nonzero covector the wedge symbol is injective on the
+negative fibre. Four column equalities almost everywhere determine the same
+negative field for the restricted compact Riemannian volume.
+The physical cometric representative of the unscaled wedge row at $\xi$
+has squared length $|\xi|^2|F|^2/2$. For a smooth interior cutoff $\chi$,
+testing $\chi F$ against $d\psi$ gives the negative of the integral
+against $\psi$ of the flux at $d\chi$. This error vanishes wherever
+$\chi$ is locally one.
+\end{lemma}
+\begin{proof}
+\leanok
+Test with one continued coordinate times the differential of another and
+then with a compactly supported scalar times that differential. Transport
+Lebesgue measure with the original chart Jacobian. Surjectivity of the
+physical gauge symbol and the negative Hodge sign force a vector
+annihilated by every column to have zero squared length. Intersect the four
+full-measure sets and return through the same chart. The scalar square
+of the normalized gauge symbol gives the factor $1/2$ on its negative target
+after undoing the $\sqrt{2}$ normalization. The product test $\chi\psi$
+gives the cutoff identity.
+\end{proof}
+
+\begin{lemma}[Negative Sobolev entry and the flat Laplacian]\label{m2:pole-compact-fourier}
+\uses{m2:pole-compact-flux}
+\lean{SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.flux_memSobolev,SmoothPoincare.MasterTwo.CompactPoleL1WeakNegative.temperedFlux,SmoothPoincare.MasterTwo.compactHodgeTemperedFlux_eq_and_zero_on_ball,SmoothPoincare.MasterTwo.compactHodgeFlatGain,SmoothPoincare.MasterTwo.compactHodgeFlatGain_one}
+\leanok
+The complexified zero extension of each such scalar density is in
+$H^{-3}(\mathbb R^4)$. Its squared Fourier integral with weight
+$(1+|k|^2)^{-3}$ is bounded by the squared $L^1$ mass on the ball times
+the integral of the weight. For either physical pairing and each fixed row,
+write $a_i=\chi K(dx_i,\eta)$ and $k=K(d\chi,\eta)$. Then
+$\sum_i\partial_i T_{a_i}=T_k$ as complex tempered distributions,
+with all four columns and the source in $H^{-3}$. For the flat Laplacian, if $u$ and
+$\Delta u$ belong to $H^s$, then $u$ belongs to $H^{s+2}$.
+\end{lemma}
+\begin{proof}
+\leanok
+The Fourier transform is bounded by the mass; the squared Bessel weight
+is integrable in four dimensions. Identify the resulting $L^2$ function
+in tempered distributions. Apply the cutoff product identity to the real and
+imaginary parts of a Schwartz test and use the sign in the distributional
+derivative. The order-two Bessel operator on $u$ is
+$u-(2\pi)^{-2}\Delta u$ in the pinned Fourier convention.
+\end{proof}
+
+\begin{lemma}[Same-field gluing for compact Hodge germs]\label{m2:pole-compact-germs}
+\uses{m2:pole-compact-hodge-tests}
+\lean{SmoothPoincare.MasterTwo.compactHodgeLocalRepresentative_iff_subtype,SmoothPoincare.MasterTwo.compactHodge_globalRepresentative_unique,SmoothPoincare.MasterTwo.compactHodge_hasLocalRepresentatives_iff_exists_global}
+\leanok
+A local smooth closed representative equal almost everywhere to the same
+field near every point, including the pole, is equivalent to one global smooth
+closed representative for the original compact volume. This representative is unique.
+\end{lemma}
+\begin{proof}
+\leanok
+Continuous local bundle coordinates and positive measure on nonempty open
+sets identify smooth representatives pointwise on overlaps. Glue the forms
+there and use a finite cover for the global almost-everywhere equality.
+\end{proof}
+
+\begin{lemma}[Interior regularity on a compact chart]\label{m2:pole-compact-regularity}
+\uses{m2:pole-compact-flux,m2:pole-compact-fourier,m2:pole-compact-germs}
+On a closed oriented Riemannian four-manifold a compact integrable weak
+negative two-form satisfying the two Hodge tests has a smooth closed
+representative for the specified metric volume.
+\end{lemma}
+\begin{proof}
+The full complexified de Rham operator is elliptic and its distributional
+right-hand side is zero. Vector-bundle elliptic regularity applies across the
+chart center. For a constructive proof, a localized variable-coefficient gain
+at negative Sobolev orders is needed before using positive-order estimates.
+\end{proof}
+
 \begin{lemma}[Conditional inverse from chart and compact inputs]
 \label{m2:pole-interior-inverse}
-\uses{m2:pole-primal-smooth-germ,m2:pole-scalar-weak-entry,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions}
-\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_and_annular_inputs}
+\uses{m2:pole-primal-smooth-germ,m2:pole-scalar-weak-entry,m2:pole-primitive-decay,m2:pole-compact-hodge-tests,m2:pole-null-distributions,m2:pole-compact-germs}
+\lean{SmoothPoincare.MasterTwo.MarkedPrimalInteriorEntry,SmoothPoincare.MasterTwo.marked_midpoint_nulls_of_primal_and_compact_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_and_annular_inputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_local_compact_hodge_germs}
 \leanok
 Assume the fixed Euclidean annular estimates, the compact $L^1$ Hodge regularity implication,
 and zero smooth de Rham objects in degrees one on $X$ and two on $M$.
@@ -1358,7 +1440,7 @@ null-distribution inverse to these two midpoint vanishings.
 
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-interior-inverse}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-interior-inverse,m2:pole-compact-regularity}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,

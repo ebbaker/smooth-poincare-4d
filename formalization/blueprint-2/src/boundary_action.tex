@@ -39,9 +39,29 @@ Substitution on these same orbits gives the normalized density
 and reciprocal weighting gives its inverse.
 \end{proof}
 
+
+\begin{lemma}[Measured tube bound on the original clock]\label{m2:boundary-measured-tube}
+\uses{m2:boundary-minimum}
+\lean{SmoothPoincare.MasterTwo.BoundaryAction.TubeBounds.cutoffBand_lower,SmoothPoincare.MasterTwo.boundarySegmentAction_ge_tubeBound,SmoothPoincare.MasterTwo.leastBoundaryAction_ge_tubeBound}
+\leanok
+Let the corrected observable for one global smooth gauge have center value
+at least $a$, transverse derivative norm at most $D$, and transverse Hessian
+at least $\kappa I$ on the closed core of the given tube, where $\kappa>0$.
+Require a lower bound $e$ on every boundary point outside the open core.
+For $q=\min(e,a-D^2/(2\kappa))$ one has
+$m\ge q$ and $A_T(x)\ge qT+f(x)-f(\Phi_Tx)$ for $T\ge0$.
+\end{lemma}
+\begin{proof}
+\leanok
+Taylor expansion on each transverse ray and completion of the square
+give the core bound. Its complement includes the core seam and the
+whole cutoff band. Integrate on the original orbit and use invariance
+to cancel the exact correction in the mean.
+\end{proof}
+
 \begin{proposition}[Two lower bounds on whole-boundary action]
 \label{m2:boundary-lower-bounds}
-\uses{m2:boundary-minimum}
+\uses{m2:boundary-minimum,m2:boundary-measured-tube}
 Suppose a smooth exact gauge gives $S=(\alpha+df)(Q)$ on a tube about
 a trial loop, with $S\ge c\omega_0$ and $|D_yS|\le D$ on its center,
 $D_y^2S\ge\kappa I$ on $|y|\le r$, $\kappa>0$, and $S\ge e$

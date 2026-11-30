@@ -2,14 +2,16 @@
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance on `1abe9c8`. The exact serving model and reasoning effort are unavailable.
 
+**30 November 2026 · Current milestone.** Cutoff Stokes now gives a vanishing signed square and finite, equal chiral residual norms of the same supplied self-dual field. The measured annulus has volume O(R⁴) and the cutoff error is O(R⁻¹). The proof uses the original marked normal chart and its physical scale. [Independent review](../../reviews/OUTWARD_SIGN_AND_ROUTED_APPLICATIONS_20261130.md)
+
 **Activated.** The two manuscript propositions have mathematical proofs and independent readings. The Euclidean kernel-moment packet is now checked in Lean. The full signed residual, boundary estimate and profile declarations in the [plan](../research-plan/PLAN.md) remain prospective. The [first handoff](../continuation-notes/CONTINUATION.md) is the historical setup prompt.
 
 | Task | Current status | Recording condition |
 | --- | --- | --- |
 | M2F-03-B01 | Euclidean conventions fixed; geometric/certificate interfaces open | `EuclideanSpace ℝ (Fin 4)`, norm radius ℓ>0 and standard `volume`; same pole input remains required for residual and all domains. |
-| M2F-03-E01 | Planned | Stokes limit for the supplied decaying correction. |
+| M2F-03-E01 | Physical residual identity proved on the original marked normal end | Arbitrary smooth mixed correction, both physical decay assumptions, finite squared residuals and equality. [Public proof](../../../SmoothPoincare/MasterTwo/SignedResidual.lean) |
 | M2F-03-E02 | Accepted in Lean and independently reviewed | `quarticBallKernelMoments`: mass 1, squared mass 24/(5π²ℓ⁴), squared unit-direction derivative 96/(5π²ℓ⁶). |
-| M2F-03-E03 | E02 complete; E01 and harmonic/translation inputs remain | Signed boundary estimate and extension to the original closed domain. |
+| M2F-03-E03 | E01 and sharp Euclidean kernel translation proved, including the cutoff sphere and zero shift | [Translation return](handoffs/RETURN_M2F_03_KERNEL_TRANSLATION_20261130.md). Transfer the shell integral to the actual physical norm, identify the harmonic component and propagate through the whole closed domain. |
 | M2F-03-E04 | Planned after B01 | Fourier estimate and identification with the marked physical pole, with angular input named explicitly. |
 | M2F-03-E05 | Planned after B01 | Exact angular and spatial verifier, full subdivision, exterior and continuum implications. |
 | M2F-03-E06 | Depends on E04 and E05 | Uniform bound on the original family and all directions. |

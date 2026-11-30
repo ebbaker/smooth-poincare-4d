@@ -61,8 +61,38 @@ attained zero count to a diffeomorphism. The round stereographic form
 supplies the converse.
 \end{proof}
 
+
+\begin{lemma}[An outward exact correction on the given frontier]\label{m2:zero-outward-collar}
+\uses{m2:boundary-minimum,m2:boundary-measured-tube}
+\lean{SmoothPoincare.MasterTwo.exists_weightedCollarGauge_of_positiveAction,SmoothPoincare.MasterTwo.enclosingFrame_wedge_square,SmoothPoincare.MasterTwo.EnclosingOutwardFrames.positiveAction_iff_exists_outwardPrimitive,SmoothPoincare.MasterTwo.EnclosingOutwardFrames.liouville_curve_eventually_outside,SmoothPoincare.MasterTwo.EnclosingOutwardFrames.positiveAction_iff_exists_outwardCollarPrimitive,SmoothPoincare.MasterTwo.EnclosingOutwardFrames.outward_of_measured_tube}
+\leanok
+Identify the embedded physical boundary with the frontier of its compact inside
+and supply a smooth projection from its open collar. There the inside is the
+nonpositive side of a smooth defining function. Along the boundary supply
+outward-first frames positive for the symplectic square, with the included
+clock and a positive clock-volume tangent frame. All invariant means are
+positive exactly when one smooth exact correction of the given ambient
+primitive has strictly outward Liouville vector at every boundary point.
+If the smooth degree-one de Rham cohomology of this boundary vanishes,
+the equivalence holds for an arbitrary collar primitive of the same two-form.
+A strictly positive measured tube bound on this boundary makes its given
+trial gauge itself outward after extension by the collar projection.
+\end{lemma}
+\begin{proof}
+\leanok
+Extend the common-time weighted gauge by the collar projection.
+Naturality of the exterior derivative identifies the actual two-form on
+tangent vectors. In the adapted frame $(n,Q,u,v)$ the Pfaffian is
+$\omega(n,Q)\omega(u,v)>0$. Thus $\lambda(Q)$ gives the sign of the
+outward coordinate of the unique solution of $\iota_L\omega=\lambda$.
+A differentiable curve with this outward initial velocity enters the
+complement at sufficiently small positive times. Invariance gives the converse.
+The difference of any two primitive traces is closed on the boundary. Under
+the cohomology hypothesis it is exact there, so its invariant mean vanishes.
+\end{proof}
+
 \begin{lemma}[Action and a finite-time test]\label{m2:zero-average}
-\uses{m2:boundary-minimum}
+\uses{m2:boundary-minimum,m2:zero-outward-collar}
 Orient a compact smooth enclosing three-sphere $H$ as the boundary of
 its compact inside. Suppose $\omega=d\alpha$ is symplectic near $H$.
 Fix a positive volume form $v$, put $\iota_Q v=\omega|_H$, and write

@@ -1,0 +1,5 @@
+# Bounded E packet for compact Hodge localization
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Lead selected Astra/ultra, bounded helper configured GPT-6.2 Sol/ultra, serving details unavailable. Input 6f2dc19b and CompactHodgeChartTests.lean, CompactHodgeInterior.lean in this working tree.
+
+In CompactHodgeLocalizedFlux.lean prove the exact cutoff product identity for each of the two actual chart flux pairings of the same compact weak field. Take smooth χ with support compactly contained in the full ball, allow any smooth test ψ (or Schwartz test), including ψ(0)≠0. The localized flux acts on dψ as minus the integral of ψ times the flux acting on dχ. Prove integrability where needed from the actual column L¹ or original compact tests. Include the pole. If possible show the latter cutoff term vanishes on smaller balls with χ=1 near them. This supplies the true commutator for nested cutoffs only. No elliptic gain or closed smooth germ can be assumed. Own this module and matching return only; lead handles shared imports and registers. Stop after this packet with public names and checked scope.

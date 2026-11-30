@@ -1,0 +1,5 @@
+# Independent compact Hodge and chamber review
+
+30 November 2026, New York. For Edward B. Baker III with OpenAI Codex assistance. Input 6f2dc19b with the current compact chart, Fourier, germ and marked chamber code and pinned packages. Bounded Sol 6.2/ultra reviewer, selected lead Astra/ultra. Actual serving configuration unavailable.
+
+Independently compare the compact chart tests, symbol, Fourier entry, germ glue and chamber weight application to their owner manuscripts. Check actual data: compact physical volume and density, support containing p, algebraic orientation, regularity and existence distinctions; signed vs nonsigned degrees. For the new chart and Fourier files independently instantiate meaningful cases or compare calculation and library semantics; report skipped or open steps exactly. Assess later additions to CompactHodgeSymbol/CompactHodgeInterior once lead reports them. Write only investigations-2/reviews/COMPACT_FLUX_AND_CHAMBER_REVIEW_20261130.md. Do not edit proofs or preempt audit. Lead owns boundary review and registers.
