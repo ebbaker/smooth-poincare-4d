@@ -467,9 +467,128 @@ The Fredholm range is closed, giving surjectivity, and the bounded inverse
 theorem applies.
 \end{proof}
 
+\begin{theorem}[The marked Cartesian end and its measure]
+\label{m2:pole-cartesian-metric}
+\uses{m2:pole-end-operator,m2:pole-positive-chart}
+\lean{SmoothPoincare.MasterTwo.MarkedEndRadius.exists_cartesianTail, SmoothPoincare.MasterTwo.markedNormalMetric_jet, SmoothPoincare.MasterTwo.MarkedEndRadius.invertedMetricEntry_eq, SmoothPoincare.MasterTwo.invertedCartesianGram_bounds, SmoothPoincare.MasterTwo.MarkedEndRadius.physicalTailVolume, SmoothPoincare.MasterTwo.cylinderPolarEnergy, SmoothPoincare.MasterTwo.MarkedEndRadius.physicalCylinderIntegral}
+\leanok
+The original inverse chart on a full exterior sends $\sqrt{\det H}\,d^4x$
+to physical volume, also after restricting to any measurable part of that exterior.
+In an orthonormal normal germ the Gram matrix of $h$ is
+$H(x)=R_x^\top G(x/|x|^2)R_x$, with $H-I=O(r^{-2})$ and
+$\partial H=O(r^{-3})$ uniformly in direction. The compact complement of
+the filled chart neighborhood lies away from the pole. The renormalized
+Euclidean measure $r^{-4}d^4x$ becomes $dS\,dz$ for arbitrary nonnegative
+measurable angular profiles, with $z=\log r$. On one marked exterior,
+for every real $\gamma$ the physical measure $r^{\gamma-4}dV_h$ integrates
+every nonnegative measurable test as $e^{\gamma z}\sqrt{\det H}\,dS\,dz$.
+\end{theorem}
+\begin{proof}
+\leanok
+The positive smooth radius agrees with inverse chart radius on a smaller
+deleted ball. The pullback through inversion cancels the factor $r^4$ in
+the metric. The exponential Gram matrix has zero first jet in the given
+frame. Differentiate the Taylor error and the degree-zero reflection
+multiplier. Use the area formula and change the Gram determinant from the
+model Haar basis to the Euclidean orthonormal basis. Polar coordinates give
+$r^3dr\,dS$, and $r^{-1}dr=dz$.
+\end{proof}
+
+\begin{lemma}[The negative projection in the inverted frame]
+\label{m2:pole-negative-frame}
+\uses{m2:pole-end-operator,m2:pole-cartesian-metric,m2:pole-flat-operator}
+\lean{SmoothPoincare.MasterTwo.RiemannianHodgeContract.invertedNegativeFrame, SmoothPoincare.MasterTwo.negativeHodgeFrameEquiv_project_error, SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_invertedFormMetric_eq_minors, SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_atInfinity_invertedProjection_eq_cartesian, SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_atInfinity_chiralOutput_reconstructs, SmoothPoincare.MasterTwo.RiemannianHodgeContract.eventually_atInfinity_negativeGaugeEnergy}
+\leanok
+The pullback of the physical negative projection uses the original signed
+scale. If the signed top form is positive on the original normal frame at the pole,
+its projection throughout a sufficiently distant exterior is $(1+\sqrt{\det H}\,J\bigwedge^2H^{-1})/2$,
+where $J$ is the ordinary Cartesian star. For physical and frozen involutions
+at distance at most $2\epsilon$, $0\le\epsilon<1$, the projection from
+the frozen negative fibre onto the physical negative fibre has inverse norm
+at most $(1-\epsilon)^{-1}$. The three projected normalized frozen basis
+forms reconstruct the physical projection on every two-form input. For the
+chiral output of every smooth potential the physical squared norm lies between
+one half and twice the sum of its three squared coefficients on one exterior.
+\end{lemma}
+\begin{proof}
+\leanok
+Inversion reverses the top sign. The determinant pairings give the inverse
+Gram minors on two-forms and the signed inverse volume on wedges. The
+restricted projection changes each vector by at most $\epsilon$ times its
+norm. Both spaces have dimension three, so the lower bound gives bijectivity.
+\end{proof}
+
+\begin{lemma}[Coefficients of the cylindrical first-order system]
+\label{m2:pole-cylinder-coefficients}
+\uses{m2:pole-cartesian-metric,m2:pole-negative-frame,m2:pole-flat-operator}
+\lean{SmoothPoincare.MasterTwo.markedGaugeCoefficient_bounds, SmoothPoincare.MasterTwo.cartesianChiralOutput_of_representation, SmoothPoincare.MasterTwo.markedGaugeAndChiralCoefficient_uniform, SmoothPoincare.MasterTwo.endCylinderChart_scaledDerivative, SmoothPoincare.MasterTwo.flatWeightedD0_in_cylinder, SmoothPoincare.MasterTwo.markedConnectionCorrection_bound, SmoothPoincare.MasterTwo.markedCoordinateSobolevEnergy_bounds}
+\leanok
+In the coordinate divergence formula the inverse Gram principal error and
+the $r$-scaled flux derivative are $O(r^{-2})$. In the projected normalized
+negative frame all three rows differ from the flat signed rows by at most
+$Kr^{-2}|u|_\infty$ on any wedge input $u$. The first Cartesian derivatives
+of all eighteen matrix entries are $O(r^{-3})$ on the same exterior. The scaled Gram-formula Christoffel correction on any covector is at most
+$Cr^{-2}|a|$. On a common exterior the resulting coordinate first-jet
+energy, including density and both inverse-metric contractions, is between
+$1/132$ and $132$ times the Euclidean squared first-jet norm. For $x=r\theta$, the vector $rv$ differentiates a function
+in the logarithmic chart along
+$(\langle\theta,v\rangle,v-\langle\theta,v\rangle\theta)$.
+\end{lemma}
+\begin{proof}
+\leanok
+The density, the cometric and the inverse of the projected frame minor
+are smooth near the identity matrix. Differentiate the flux
+$\sqrt{\det H}\,H^{ij}$ and use the first-jet bounds. The three leading
+slots of the projected raw basis give the identity minor at the Euclidean
+metric. The two factors of $\sqrt2$ come from basis normalization and the
+operator. Differentiating $x\mapsto(\log(r/R_0),x/r)$ gives the claimed
+radial and tangential directions and a translation-invariant frozen system.
+\end{proof}
+
+\begin{theorem}[Global weighted test completions]
+\label{m2:pole-global-completion}
+\uses{m2:pole-end-operator}
+\lean{SmoothPoincare.MasterTwo.PoleGaugeSobolevCompletion, SmoothPoincare.MasterTwo.PoleGaugeL2Completion, SmoothPoincare.MasterTwo.denseRange_poleGaugeSobolevTests, SmoothPoincare.MasterTwo.norm_sq_poleGaugeSobolevTest, SmoothPoincare.MasterTwo.poleGaugeChiral_sq_le, SmoothPoincare.MasterTwo.existsUnique_poleGaugeBoundedRealization}
+\leanok
+For real $\delta$ complete the compactly supported smooth one-forms on the
+whole puncture with squared norm
+$\int_X r^{-2\delta-4}(|a|_h^2+r^2|\nabla^h a|_h^2)\,dV_h$,
+and complete the global smooth scalar and negative two-form tests in the
+physical $L^2_{\delta-1}$ norm. The test inclusions have dense range.
+On a boundaryless, sigma-compact puncture the original $D$ extends uniquely and boundedly
+between these Hilbert spaces.
+\end{theorem}
+\begin{proof}
+\leanok
+Integrate the physical pairings, using compact support and positivity on
+nonempty open sets. Complete the resulting inner product spaces. Taking the
+negative trace bounds the scalar square by $4|\nabla^h a|^2$.
+Torsion freeness identifies $da$ with covariant antisymmetrization. The
+normalized negative slot has squared norm at most $4|\nabla^h a|^2$. The
+total squared bound is eight. Integrate and use density for uniqueness.
+\end{proof}
+
+\begin{theorem}[Direct exclusion of the full open strip]
+\label{m2:pole-direct-strip}
+\uses{m2:pole-flat-operator}
+\lean{SmoothPoincare.MasterTwo.flatWeighted_radial_derivative_bound, SmoothPoincare.MasterTwo.flatIndicial_openStrip}
+\leanok
+Every complex homogeneous $C^2$ null field of $D_0$ with
+$-3<\operatorname{Re}q<0$ vanishes off the origin.
+\end{theorem}
+\begin{proof}
+\leanok
+At a unit-sphere maximum of $F=|a|^2$, compare it with the touching function
+$F(\theta)r^{2\alpha}$ for $\alpha=\operatorname{Re}q$.
+Harmonicity gives $\Delta F=2|\nabla a|^2$. Tangential Cauchy--Schwarz
+in the first-order equation gives $4|q|^2F\le3|\nabla a|^2$.
+The barrier gives $\Delta F\le4\alpha(\alpha+1)F$. A positive maximum
+would imply $\alpha(\alpha+3)\ge0$.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-end-operator,m2:pole-indicial-strip,m2:pole-weight-cutoff,m2:pole-fredholm-criterion}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-fredholm-criterion}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -479,9 +598,10 @@ $L^2_{\delta-1}$. The end uses the inherited orientation and the
 norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
 \end{lemma}
 \begin{proof}
-For $rD$ on the logarithmic cylinder, identify the physical negative bundle
-in the inverted end frame, prove convergence of the coefficients with their
-derivatives, and supply scalar spherical separation for the limiting operator. Lockhart--McOwen,
+To apply the cylinder theorem to the completed $rD$, identify its intrinsic
+action with the coordinate system on the whole end, compare the completed
+norms, construct the elliptic comparison, and match the translation-invariant
+pencil to the homogeneous flat equation. Lockhart--McOwen,
 Theorem~6.2 and Lemma~7.1, supply Fredholmness and stability. At
 $\delta=-3/2$, Stokes and $H^1(X;\mathbb R)=0$ reduce a kernel element to
 the differential of a harmonic function with a common limit at infinity.

@@ -1,6 +1,6 @@
 # First handoff for the master-2 formalization
 
-**Current handoff, 29 November 2026.** Continue from the [weighted operator milestone](WEIGHTED_OPERATOR_MILESTONE_20261129.md) and the six owning registers. The [geometric supplier milestone](GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md) records the preceding boundary.
+**Current handoff, 30 November 2026.** Continue from the [physical realization milestone](WEIGHTED_REALIZATION_MILESTONE_20261130.md) and the six owning registers. The [geometric supplier milestone](GEOMETRIC_SUPPLIERS_MILESTONE_20261129.md) records the preceding boundary.
 
 ## Original setup handoff
 

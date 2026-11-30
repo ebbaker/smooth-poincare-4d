@@ -348,4 +348,29 @@ import SmoothPoincare.MasterTwo.WeightedFlatRemovability
 import SmoothPoincare.MasterTwo.WeightedFlatProjection
 import SmoothPoincare.MasterTwo.WeightedFredholmCriterion
 
+-- Master-2 physical weighted realization and the full flat indicial strip.
+import SmoothPoincare.MasterTwo.WeightedChiralCoefficients
+import SmoothPoincare.MasterTwo.WeightedChiralUniform
+import SmoothPoincare.MasterTwo.WeightedCylinderComparison
+import SmoothPoincare.MasterTwo.WeightedCylinderConnection
+import SmoothPoincare.MasterTwo.WeightedCylinderEnergy
+import SmoothPoincare.MasterTwo.WeightedCylinderMeasure
+import SmoothPoincare.MasterTwo.WeightedGaugeCoefficients
+import SmoothPoincare.MasterTwo.WeightedInvertedMetric
+import SmoothPoincare.MasterTwo.WeightedMarkedTail
+import SmoothPoincare.MasterTwo.WeightedNegativeFrame
+import SmoothPoincare.MasterTwo.WeightedNegativeFrameGram
+import SmoothPoincare.MasterTwo.WeightedNegativeFrameMarked
+import SmoothPoincare.MasterTwo.WeightedNegativeFrameRepresentation
+import SmoothPoincare.MasterTwo.WeightedNegativeTargetEnergy
+import SmoothPoincare.MasterTwo.WeightedNormalMetric
+import SmoothPoincare.MasterTwo.WeightedPhysicalTailMeasure
+import SmoothPoincare.MasterTwo.WeightedPhysicalCylinder
+import SmoothPoincare.MasterTwo.WeightedPunctureCompletion
+import SmoothPoincare.MasterTwo.WeightedPunctureCompletionTarget
+import SmoothPoincare.MasterTwo.WeightedPunctureCompletionChiral
+import SmoothPoincare.MasterTwo.WeightedScalarResolution
+import SmoothPoincare.MasterTwo.WeightedScalarResolutionDirect
+import SmoothPoincare.MasterTwo.WeightedScalarResolutionEnergy
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/
