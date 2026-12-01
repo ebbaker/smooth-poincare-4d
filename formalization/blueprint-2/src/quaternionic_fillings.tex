@@ -1,8 +1,10 @@
 \section{Quaternionic annular fillings}
 These are formalization targets from Baker's manuscript of 1 December 2026.
-The five owners of these targets are investigations 07--11. The statements
-use the given smooth compactification at the pole. The relative splitting
-and puncture-extension steps have the same owners as in the first chapter.
+Investigations 07--11 own the original reduction's local and exterior
+inputs. Investigation 12 owns characteristic passage and absolute exit
+action, and 13 owns comparison with a fixed trace and transport of the
+cut. All use the given smooth compactification at the pole. Relative
+splitting and puncture extension retain their owners from the first chapter.
 
 \begin{definition}[The marked primitive and its curvature]
 \label{qaf:real-curvature}
@@ -710,6 +712,175 @@ replacement on the very exterior whose shell satisfies the estimate and
 paste along its open outer plateau.
 \end{proof}
 
+\subsection{Passage and comparison on the named cut}
+
+Take the original twice-punctured minus Miller--Schupp member with its pole
+and both attachments, $q=((0,3),e_3)$, $s=1/128$, $c=1$ and
+$D=B_{1/16}(e_1)$. The following manuscript results are formalization
+targets. The first adverse exterior is $A_*$, the rematched native exterior
+is $A'$, and $B_U$ is an ordinary comparison ball for that fixed $A'$.
+
+\begin{proposition}[A periodic characteristic at model flux]
+\label{qaf:periodic-action}
+\uses{qaf:flux-budget,qaf:two-punctures}
+One can choose $A_*$ with the prescribed end, caps, sector and signed Hopf
+flux so that a closed characteristic in the free disk has action
+$-2\pi s^2$. Its tube primitive is $s^2((u-1)d\phi-v\,dt)$.
+For every orientation-preserving disk-supported reparametrization $g$
+and every scale $c'>0$, the normalized disk error
+$\|g^*b/(c's^2)-d\alpha\|_{\infty,D}$ exceeds $\cos(1/16)$.
+\end{proposition}
+
+\begin{proposition}[The marked exit of a traversing box]
+\label{qaf:marked-exit}
+\uses{qaf:collar}
+Assume positive transverse area on every slice of the marked cut box,
+full passage, the specified primitive and area data at both ordered
+faces and the side, and the round trace off the box.
+Let the absolute exit $(Q,P)$ be the identity outside radius $l<L$.
+If $P_y>0$ and a stationary-end monotone ramp on $[-T,T]$ has
+$2l^2\|\tau'\|_\infty<(s^2-L^2)/2$, there is a positive exact
+ball matching this exterior at the cut.
+\end{proposition}
+
+\begin{proposition}[Passage on the original native member]
+\label{qaf:native-passage}
+On the physical prism of $A'$ write $I=r^2/2$,
+$F=dI\wedge p+b$, $\iota_X\nu=b$, and $p(X)>0$, with literal face
+and side germs. At $I_0=s^2/2$, full passage is equivalent to
+emptiness of the confined invariant set, a uniform bound on the finite
+entrance hit times, or a smooth increasing clock equal to $t$ near the
+side and both faces. Equivalently the improper integral of
+$|(D_w\psi)^{-1}\partial_I\psi|^2$ over the finite entry domain in
+marked area is finite. The exit and its radial derivative are measured
+on the actual relocated primitive in the given marking.
+\end{proposition}
+
+\begin{corollary}[Action and clearance at the rounded held set]
+\label{qaf:rounded-action-cap}
+\uses{qaf:native-passage,qaf:collar}
+Keep the matched exterior on a two-sided collar outside the gate and
+assume full passage of the fixed native gate. Normalize the absolute
+action $S$ to zero on the literal side. Choose a literal shorter prism
+with half-time $T_0$ and inward $I$-width $d$ throughout its support,
+clear of the entire rounded held set $C$, with the prescribed curved
+face and side germs. If $-\min S<2T_0d$, a positive cap matches the
+given exterior on a collar while retaining $C$. A two-sided graph
+construction also pays the outward action in its own available width.
+\end{corollary}
+
+\begin{theorem}[An ordinary ball agreeing with a fixed exterior off one disk]
+\label{qaf:fixed-trace-ball}
+\uses{qaf:two-punctures,qaf:flux-budget}
+An ordinary filled ball can realize the prescribed adverse tube. Rematch
+the native exterior to get $A'$ and keep it fixed. There is $e>0$ such
+that for every round $U$ compactly contained in the remaining opening
+there is a smooth positive exact ball $B_U$ with primitive $A'$ near
+$C$ and near $[s-e,s+e]\times(S^3\setminus U)$. It has the prescribed
+central germ near $J=\overline B_{s/4}$ and helicity $\pi^2s^4$ at $s$.
+The residual trace on $U$ belongs to this particular $B_U$.
+\end{theorem}
+
+\begin{proposition}[A measured repair on the residual disk]
+\label{qaf:residual-disk-repair}
+\uses{qaf:fixed-trace-ball,qaf:matched-pasting}
+Use $F_i=dr\wedge p_i+b_i$ for $B_U,A'$ on the common physical
+inner band of width $e$ and the free coordinate patch $|u|\le3\epsilon$.
+Let $p_v,b_v$ be the affine interpolants, $M=\sup|b_1-b_0|$ and
+$L=\max_i\sup|b_i|$ in the specified positive angular frame.
+If $\inf[p_v\wedge b_v]>8(\epsilon/e)ML$ throughout, the ball joins
+to $A'$ with literal agreement through the cut and retains $C$ and $J$.
+\end{proposition}
+
+\begin{proposition}[Inverting the comparison exit in a later slot]
+\label{qaf:inlet-inverse}
+\uses{qaf:fixed-trace-ball,qaf:collar}
+Place the residual disk in a regular straight inlet. Keep the original
+curved box, and reserve a disjoint literal slot of duration $2T_*$
+and inward width $d_*$ in physical $I$. If the first comparison box
+traverses completely and its side-normalized forward action in the
+centered transverse primitive is $S_*$ with $\max S_*<2T_*d_*$,
+the inverse fits the slot and gives a repair of the original cut.
+The two curved-face restrictions are $\eta\mp I_0\,da_b$.
+\end{proposition}
+
+\begin{theorem}[Constant flux along a genuine positive band]
+\label{qaf:constant-flux-path}
+\uses{qaf:fixed-trace-ball,qaf:flux-budget}
+In the regular inlet, the given comparison ball and the fixed $A'$ are
+the stationary endpoints of a smooth positive path on a common radial
+band, relative to the prescribed primitive germs, with marked helicity
+$\pi^2s^4$ at the fixed physical cut for every parameter. Transport of
+an entire traversing cut at fixed radius requires the individual
+relative chord equations. The scalar identity gives their mean.
+\end{theorem}
+
+\begin{proposition}[A displaced cut and its absolute inverse]
+\label{qaf:displaced-cut}
+\uses{qaf:inlet-inverse,qaf:fixed-trace-ball}
+On a supported first graph $I=I_0+D$ inside both physical widths
+use the actual trace $b+dD\wedge p$, with $b,p$ evaluated at
+$I_0+D(t,x,y)$ in the original physical coordinates. Its longitudinal
+slice coefficient is $\rho_D$ and its mixed coefficient is $q_D$. Strict $\rho_D>0$
+and the signed column cost below the available later-slot budget give
+a marked repair when the graph has a relative ambient extension.
+The inverse is on the same labels and restores the displaced flux.
+\end{proposition}
+
+\begin{proposition}[Joining the two endpoint collars near stationary columns]
+\label{qaf:middle-overlap}
+\uses{qaf:constant-flux-path}
+For the zero-gauge Moser field on the original comparison path, let $K$
+be the directions stationary at every tested radius and parameter.
+A terminal collar over a neighborhood of $K$ sweeps compactly through
+the path and sits strictly inside the collar transported from this ball
+at every intermediate parameter. For the remaining directions a full
+join still needs strict two-face clearance and entry into the actual
+receiving collar at a common parameter, or clearance to the ball endpoint.
+\end{proposition}
+
+\begin{proposition}[Physical rim time on the normalization column]
+\label{qaf:normalization-rim}
+\uses{qaf:constant-flux-path}
+In the literal normalization column of the same path, write
+$A_v=I\,dt+\eta+c(v)\beta(t,W)\,dt$ with $\beta\ge0$ supported
+before a free physical time rim of length $\ell>0$.
+Set $b_*=\max\beta>0$, $J_t=\int\max_W\beta(t,W)\,dt$ and
+$R=b_*J_t/(J_t+b_*\ell)$. If the true inward and outward widths satisfy
+$R\max[c]_+<d_-$ and $R\max[-c]_+<d_+$, respectively, reversing
+a fraction of the pulse in that rim transports a whole smaller
+two-sided collar of this column. The primitive path has constant
+marked flux on its original flat cut. A global displaced cut still
+requires a compatible transport on the complement.
+\end{proposition}
+
+\begin{proposition}[A first cut swept from the side]
+\label{qaf:side-sweep}
+\uses{qaf:inlet-inverse,qaf:displaced-cut}
+In the literal first product use $\iota_ZF=-dx$. Assume every lower
+side label reaches the upper rim with strict two-sided radial clearance.
+When the upper time projection is increasing, the signed inverse height
+is bounded, up to arbitrarily small error, by the time integral of the
+supremum of the absolute upper radial displacement. When $p_t>0$ a
+folded upper arc also admits a relative replay if the reverse arcs fit
+strictly in the free upper rim and their signed inverse cost fits
+strictly in $2T_*d_*$. A whole repair requires the entire entrance.
+\end{proposition}
+
+\begin{proposition}[Actual exits on an outer strip of the comparison box]
+\label{qaf:edge-exits}
+\uses{qaf:displaced-cut,qaf:inlet-inverse}
+On the original $B_U$, let $x_*$ be the outer edge of the nonempty
+support of its difference from the literal primitive over the full
+first product. There is $w>0$ and a supported displaced cut on which
+the true exits and actions for starts $x>x_*-w$ can be canceled in
+the reserved slot. The correction restores the original flux $V$ on
+the entire cut. A reference three-dimensional trace supplies the
+generator and agrees with the true flights on the tested strip.
+The interior residual still requires its own exit or collar data.
+\end{proposition}
+
+\subsection{Marked recognition and selection}
 \begin{proposition}[Recognition from a marked filling]
 \label{qaf:recognition}
 \uses{qaf:real-curvature,m2:pole-splitting,m2:pole-inversion,m2:pole-extension}
@@ -737,4 +908,8 @@ sufficient input is $b_E=d(h\alpha)$ on the entire sphere for smooth
 $h>0$, with the closed $s$-ball free. A thick complement prescribes the
 off-disk term. Equality of the signed disk integral leaves the on-disk
 derivative estimate open, even with uniform approximation of the primitive.
+On the named member, full native passage with the shorter action budget,
+or a complete repair on one actual comparison ball, gives another
+route to a whole seam. The regional middle collar and the strip of
+matched exits leave an interior set to be tested on that same member.
 \end{openproblem}

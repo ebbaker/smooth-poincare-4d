@@ -505,3 +505,41 @@ box at positive \(t\) is disjoint from the negative-\(t\) residual
 disk. The one-disk ball inherits the same unspecified native seed on
 that box. The finite test still lacks entries on part of
 the original marked domain.
+
+A finite test can also use uniform errors for the actual field. Suppose
+$\tilde X$ has Lipschitz constant $L$ and $\|X-\tilde X\|\le\delta$
+on a region containing the required straight-extended trajectories.
+For a cell about $z_i$ of radius $\epsilon_i$, let $\tilde z_i$ have
+initial error $e_i$ and integration residual bounded by $r_i(u)$.
+Comparison up to any first escape gives
+\[
+ E_i(\ell)=e^{L\ell}(\epsilon_i+e_i)
+       +\int_0^\ell e^{L(\ell-u)}(\delta+r_i(u))\,du
+\]
+as a positional error. Strict enclosure of these tubes validates the
+comparison. If every entrance cell satisfies $t(\tilde z_i(H))-T>E_i(H)$,
+then $H$ is a physical horizon. For the all-start increment, a surrogate
+potential $\widetilde C_1$ of Lipschitz constant $L_C$ and uniform
+error $\delta_C$ gives the lower bound
+\[
+ \widetilde C_1(\tilde z_i(H))-\widetilde C_1(z_i)
+       -2\delta_C-L_C(E_i(H)+\epsilon_i).
+\]
+Both estimates permit value errors for the true curvature. The
+regularity bound is on the known surrogate. After a verified horizon,
+the normalized crossing action can be evaluated using the actual
+cut primitive $a$:
+\[
+ S(w)=\int_0^H(a(X)-I_0)(\Phi_\ell(-T,w))\,d\ell
+                          +I_0(\tau(w)-2T).
+\]
+The extended straight tail contributes zero to the integral. This
+also tests a folded absolute exit if the trajectory and integrand
+errors give the strict shorter-cap bound. On the unmoved subbox the
+seed values are still unspecified. Elsewhere the full inverse relocation
+enters both columns of the curvature evaluation. The protected orbit
+has oriented action $-2\pi s^2$. All primitives of the cut curvature
+on $S^3$ have that same period. This excludes whole-cut criteria
+which require a primitive positive on every oriented characteristic,
+including the exact Hopf and uniform pinch criteria of the ball construction above. The filled periodic-tube
+example has the same negative action.

@@ -38,3 +38,5 @@ After R19–R22 use the [one-disk comparison and repair handoff](RESUME_ONE_FREE
 After R23–R27 use [the constant-flux path and individual marked crossings](RESUME_CONSTANT_FLUX_PATH_20261201.md).
 
 After R28–R32 use the [terminal sweep and displaced first-cut handoff](RESUME_DISPLACED_CUTS_20261201.md).
+
+After R33–R37 use the [middle overlap, outer flights and folded side-cut handoff](RESUME_MIDDLE_AND_SIDE_CUTS_20261201.md).

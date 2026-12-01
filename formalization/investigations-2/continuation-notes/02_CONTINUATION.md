@@ -1,6 +1,6 @@
 # Activate the quaternionic annular fillings formalization
 
-This is the historical setup prompt. Continue active work from the [marked clutch handoff](02_AFTER_CLUTCH_EXTENSION_20261201.md).
+This is the historical R01–R09 setup prompt. The [current manuscript alignment and continuation](02_AFTER_MANUSCRIPT_ALIGNMENT_20261201.md) joins the two later investigations to the existing program. The [marked clutch handoff](02_AFTER_CLUTCH_EXTENSION_20261201.md) gives the next bounded packet on the original route.
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance on 1 December 2026 (America/New_York). Exact setup model and effort unavailable. The next session starts from the [numbered project register](../research-progress/02_REGISTER.md), [proof plan](../research-plan/02_PLAN.md) and [source inventory](../research-overview/02_OVERVIEW.md). This setup issued no proof packets.
 

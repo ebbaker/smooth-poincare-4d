@@ -1,0 +1,262 @@
+\subsection{A comparison cut swept from the side}\label{sec:side-swept-cut}
+
+In the first physical box fix a closed product of strictly positive
+width on both sides of $I_0$, with literal time faces and literal
+$x,y$ sides. Reserve two literal rims below $y=a$ and above $y=b$
+inside the transverse rectangle for the later slot. Its radial lift
+lies in the free inlet; this uses $W(r,n)=(r/s)W(s,n)$ at fixed
+angular mark. Use $B$ for the actual ball primitive and write
+$F=dB=dI\wedge p+b_0$, with
+$\rho=(b_0)_{xy}$, $q=(b_0)_{ty}$, $m=(b_0)_{tx}$.
+Here $h=p_t\rho-p_xq+p_y m>0$ is the coefficient of $F^2/2$.
+The Hamiltonian field defined by $\iota_ZF=-dx$ is
+\[
+             Z=(q\partial_I-p_y\partial_t+p_t\partial_y)/h .
+\]
+It holds $x$ fixed and agrees with $\partial_y$ in the rims.
+
+\begin{proposition}\label{prop:side-sweep}
+Suppose every label $(I_0,T,x,a)$ reaches $y=b$ under $Z$, with
+uniform clearance from both radial faces until its first hit and
+within the actual product. Write the upper arc as
+$(I_b(T,x),t_b(T,x))$. If $\partial_T t_b>0$, set
+$F_{\rm out}(t_b(T,x),x)=I_b(T,x)-I_0$.
+There is a relative comparison cut with positive longitudinal slice
+coefficient whose absolute inverse has integrated negative height,
+up to arbitrarily small error, at most
+\begin{equation}\label{eq:side-graph-height}
+               \int_{t_0}^{t_1}\sup_x|F_{\rm out}(t,x)|\,dt .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Parametrize each orbit by a smooth increasing clock
+$\tau(T,x,Y)$ from zero to its true hit time, for $a\le Y\le b$.
+The latter is smooth by transversality and has positive minimum on
+the compact labels. One can take unit slope near the rims, and the
+identity elapsed clock $Y-a$ on literal boundary labels, by
+interpolating the time difference from $b-a$ with a step whose maximum
+slope is arbitrarily close to $1/(b-a)$. Literal transversality at
+$a$ prevents a second lower hit before the upper hit. Flow uniqueness
+and transversality of the launch surface thus give an embedded swept
+piece. Invariance of $F$ and its vanishing on the two initial label
+directions give the full trace
+\[
+                      j^*F=dx\wedge d\tau .
+\]
+In these coordinates $\rho=\tau_Y>0$ and the mixed $TY$ coefficient
+vanishes. A turn of $y$ or of $t$ inside the sweep is allowed.
+
+Write $k(T,x)$ for the inverse of the upper time map at fixed $x$.
+Precompose the core by $(T,x,Y)\mapsto(k(T,x),x,Y)$, which keeps its
+trace of the displayed form. In the lower literal rim join $t=T$ to
+$t=k(T,x)$ by a convex interpolation at $I=I_0$. In the upper rim
+use $t=T$, $y=Y$, $I=I_0+\kappa(Y)F_{\rm out}(T,x)$ with $\kappa$
+decreasing from one to zero. Both joins agree on collars. The lower
+rim has curvature $dx\wedge dY$. In the upper rim $\rho=1$ and
+$q=-\kappa'F_{\rm out}$. The spatial integral of $q$ in each column
+is $(1-\kappa)F_{\rm out}$ there and zero before it. Subtracting
+the normalized column mass fraction times its terminal value, as in
+Proposition~\ref{prop:slice-inverse}, gives absolute value at most
+$|F_{\rm out}|$. This yields~\eqref{eq:side-graph-height} in the
+original time labels. All physical interpolation radii lie between
+$I_b$ and $I_0$.
+
+At each $x$ the piece with its two rims is a parametrized proper disk in
+the $(I,t,y)$ three-ball, standard on a common boundary collar, and
+standard for $x$ near either end. The family defines a based loop.
+Contractibility of the smooth relative disk embedding space
+\cite[Appendix (5), p.~605]{Hatcher1983Smale} contracts it. One can
+keep the common collars by rounding and removing smaller fixed collars
+before applying the relative statement, then straightening the collar
+in the inward normal coordinate and extending by the fixed collar.
+A contraction can be smoothed in its compact parameter disk, relative
+to the given family, by approximation in the $C^1$-open space of
+embeddings with those collars. Isotopy extension at fixed $x$ integrates
+the resulting disk velocities on tubular neighborhoods, with a cutoff
+inside the true physical product. Thus the cut is an ambient pullback
+on the same ball, relative to the center and all exterior faces.
+\end{proof}
+
+A direct test uses $p_t>0$ on the product. At successive physical
+$y$ the planar arc solves
+\[
+ \partial_y(I,t)=(q/p_t,-p_y/p_t),\qquad
+                 \partial_y\tau=h/p_t .
+\]
+For each sign, $\int_a^b\sup[\pm q/p_t]_+\,dy<d_\pm$ prevents radial
+escape, where $d_\pm$ now denote the two available widths of this
+box. Time-face collars are invariant. The elapsed time is bounded by
+$\int_a^b\sup(h/p_t)\,dy$. In fixed scaled $(I,t)$ coordinates, an
+integral bound $<\log 2$ on the norm of the planar derivative of the
+right-hand side of the planar equation gives $\partial_T t_b>0$:
+the first-variation matrix differs from identity by less than one.
+With $p_y=0$ on the swept slab the core is the physical graph
+$I=I_0+D(t,x,y)$, $D_y=q/p_t$. Its mixed coefficient vanishes and
+its slice coefficient is $h/p_t$. In this case
+\[
+                 F_{\rm out}(t,x)=\int_a^b q(I_0,t,x,y)\,dy .
+\]
+Indeed, differentiate $\int_{I_0}^{I_0+D}p_t\,dI$ in $y$ and use
+$\partial_I q=-\partial_y p_t$. The upper literal germ has $p_t=1$.
+For general complete side passage the signed area of each upper arc
+relative to $I_0$ is zero:
+$\int(I_b-I_0)\partial_T t_b\,dT=0$.
+Apply Stokes at fixed $x$ to the swept disk where $j^*F=0$ and use
+the literal lower and time edges. This cancellation alone does not
+control either physical excursion.
+
+\begin{proposition}\label{prop:reverse-folded-side}
+Suppose $p_t>0$ and the planar side flights have the strict two-sided
+clearance above. Write $\Gamma(x,T,z)$ for their $(I,t)$ coordinates
+as $y$ runs from $a$ to $b$ with affine parameter $0\le z\le1$.
+Put $C(x,T,z)=\Gamma(x,T,1-z)$ and, with $\omega_p=dI\wedge dt$, set
+\[
+ c_x=\omega_p(C_x,C_z),\quad c_T=\omega_p(C_T,C_z),\quad
+ K(T,x,z)=\int_0^z c_T(T,x,w)\,dw .
+\]
+If the first quantity below fits strictly inside the free upper
+$y$-rim width and the second is strictly below $2T_*d_*$, the
+displaced cut has positive slice speed and its absolute inverse fits
+in the later literal slot, including when the upper arc folds over
+physical time:
+\begin{equation}\label{eq:side-replay-budgets}
+ \int_0^1\sup_{T,x}[-c_x]_+\,dz,\qquad
+ \int_{t_0}^{t_1}\max_{x,z}
+       \max\{-K(T,x,z),\,K(T,x,1)-K(T,x,z)\}\,dT .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+In the upper rim put $y=Y$ and follow $C(x,T,z(Y))$ from the actual
+hit back to the original flat arc. The rim has
+$\rho=1+z'c_x$ and $q=z'c_T$. Allocate $dY/dz$ strictly larger than
+$\sup[-c_x]_+$ in the moving part and leave collars at both ends.
+The side arcs are stationary on the end collars in their planar
+coordinates, so the schedule can be smoothed there. This gives strict
+slice positivity. In the core $j^*F=dx\wedge d\tau$, where now $Y=y$.
+The column integral of $q$ is $K$ on the rim, zero before it. Subtracting
+the column mass fraction times $K(T,x,1)$ proves the signed bound
+in~\eqref{eq:side-replay-budgets}. The physical later slot has length
+$2T_*$; strictness permits stationary time ends and the support
+correction of Proposition~\ref{prop:slice-inverse}. The negative
+height is below its actual inward width $d_*$.
+
+There is an explicit ambient isotopy here. Choose a smooth stage
+$A(Y)$ rising from zero to one through the original core, and
+returning to zero on the replay. Smooth only on the stationary stage
+collars. The planar arc $\Gamma(x,T,\lambda A(Y))$, $0\le\lambda\le1$,
+is embedded at fixed $x,Y$ since it is a planar flow of the launch
+line. Extending that planar field by a cutoff equal to one on the
+compact swept arcs gives an ambient family of planar diffeomorphisms
+at fixed $x,Y$, supported inside the first box. No inversion of the
+folded $t$ projection is involved.
+\end{proof}
+
+Both constructions use the whole first-box entrance if they are to repair
+the whole cut. The signed generator uses an inward radial cutoff
+with $1+\chi' H>0$ and the allowed outward plateau; the two slot
+interfaces, time faces and transverse sides retain open literal
+$I\,dt+\eta$ germs. The curved faces downstream have restrictions
+$\eta-I_0\,da_b$ and $\eta+I_0\,da_b$ on the marked cut. Their box,
+the rounded held set, both attachments, the marked end and the
+Cartesian center keep their full neighborhoods. The displaced first
+cut can change its flux. For complete passage the absolute inverse
+on the same labels cancels that change by
+Proposition~\ref{prop:displaced-slice}.
+
+\paragraph{A folded upper arc with identity absolute exit.}
+On a literal cylinder separated from a smaller residual disk, consider
+the comparison obtained by adding
+$\beta(x)g(y)G(I-I_0,t-t_c)\,dy$, with compact support,
+$0\le\beta\le1$, $\beta=1$ on an interval and $\int g\,dy=1$, $g\ge0$.
+Take $G(u,v)=e_I e_t G_0(u/e_I,v/e_t)$ for a smooth radial profile
+whose planar flow is a half-turn near zero and the identity off the unit
+disk. Choose the scales inside the actual $I,t$ clearances and so that
+$\|\beta' gG\|_\infty<1$. The half-square is $1+\beta'gG$,
+$p_t=1$, and the flat-cut flux is unchanged since the added trace and
+its derivative both contain $dy$ and the original cut curvature is
+$dx\wedge dy$ there. This defines an admissible one-disk comparator
+on the larger prescribed opening. The upper time projection reverses
+near its center and is the identity on its outer collars, hence has
+critical points. The planar side arcs themselves stay embedded.
+
+The stage of the planar Hamiltonian flow through the core is
+$\beta(x)\int_a^y g$. On the replay $C_x$ and $C_z$ are parallel, so
+$c_x=0$. With $S(T)=G(0,T-t_c)$ the second cost
+in~\eqref{eq:side-replay-budgets} is at most
+$\|\beta\|_\infty\int |S'|\,dT=O(e_I e_t)$. In fact the full
+longitudinal exit of the closed piece is the identity on these labels.
+Let $L(Y)$ be $\int_a^Y g$ in the core and its replay back to zero in
+the rim, extending $g$ by zero outside the core. In the reference cut
+the transverse ODE in time $T$ is
+\[
+ \frac{d(x,Y)}{dT}
+ =S'(T)\frac{(\beta(L'-g),-\beta' L)}
+                   {1+\beta'gS(T)} .
+\]
+This follows from $dx\wedge d\tau$ in the core, where
+$\tau=Y-a+\beta' LS$, and from the replay trace in the rim. Solve
+the smooth relative ODE using the value of $S$ as independent scalar
+and initial value at zero. Its composition with $S(T)$ solves this
+equation even through a turn of $S$. The two physical time ends have
+$S=0$, which proves the identity and gives zero inverse cost.
+This control certifies its separated cylinder. For the original
+ball the full residual side return and its two budgets are open.
+
+\paragraph{A positive-width strip of actual marked exits.}
+There is also a regional conclusion on the original $B$ without any
+inserted first pulse. Let $x_*$ be the maximum $x$-projection of the
+support of $B-\lambda$ on the compact first product. If this support
+is empty the whole product is literal. Otherwise it has strict side
+margin. For any fixed derivative order and any $N$, the corresponding
+jets of $B-\lambda$ on $x\ge x_*-5w$ are $O(w^N)$ as $w\downarrow0$.
+Taylor's formula at the plane $x=x_*$ gives this uniformly on the
+compact product. This uses the support over the whole radial band.
+
+Put the primitive in radial gauge by subtracting
+$d\int_{I_0}^I B_I\,dI$. Its time coefficient $a_t$ then satisfies
+$\partial_I a_t=p_t=1+O(w^N)$ in the strip. The equation
+$a_t(I_0+D,t,x,y)=I_0$ has a unique small root there, with all
+fixed jets small to arbitrary order. Cut it off in $x$ before leaving
+the strip and use the flat graph in the rest of the box.
+It stays clear of both actual radial faces and is flat on all marked
+collars. The root can be zero even if the support is nonempty away
+from the tested cut.
+
+Let $a_D$ be the true graph trace in this gauge. To construct a later
+inverse on the outer labels, form a reference \emph{three-dimensional
+trace} which equals $a_D$ for $x\ge x_*-3w$ and equals the flat trace
+farther to the left. Use a smooth cutoff with derivatives of order
+$k$ bounded by $O(w^{-k})$ within the controlled strip. The resulting
+trace differs from the flat one by $O(w^N)$ in each fixed norm for
+every $N$. Its flux excess can be matched exactly to the true graph
+defect
+\[
+ \Delta=\int \left(\int_{I_0}^{I_0+D}2h(I,t,x,y)\,dI\right)
+                        dt\,dx\,dy .
+\]
+This is Stokes on the graph track with its signed orientation and
+uses only the small radial displacement. On a fixed literal portion
+of the \emph{reference} trace to the left, insert $k(t,x,y)\,dt$
+with integral half the remaining flux discrepancy. The added trace
+has zero quadratic flux and can have $C^j$ norm $O(w^N)$ for each
+fixed $j,N$ using a fixed profile of integral one. It misses every
+outer flight tested below.
+
+The reference slice coefficient exceeds $1/2$ everywhere for small
+$w$. Its physical characteristic time is at most twice the first-box
+length and its transverse drift is $O(w^N)$. In particular, starts
+with $x>x_*-w$ remain in the agreement strip with spare $x$-margin.
+Uniqueness there identifies the reference flight, exit, and action
+with the actual ones on the displaced cut. A nearby-radius collar
+of these starts also traverses by compact clearance. The reference
+mixed coefficient tends uniformly to zero, so the signed column cost
+fits the actual slot. Use its normalized absolute inverse in that
+slot on the actual ball. It cancels the genuine exits and actions
+on the tested outer labels. On the entire cut the slot contributes
+$-\Delta$ by its integral, whether or not the left-hand actual
+trajectories traverse. Thus the corrected flux is precisely $V$.
+This construction uses the reference trace only to specify the
+later generator. It does not identify exits or actions in the
+discarded region, nor give a full primitive collar there.

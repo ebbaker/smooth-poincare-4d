@@ -1,0 +1,194 @@
+\subsection{Where the endpoint collars overlap}\label{sec:middle-transport}
+
+Keep the particular ball of Theorem~\ref{thm:one-free-disk} and its
+constant-flux path to the fixed native $A'$. Use backward parameter
+$u=1-v$ and the zero-gauge field $\iota_{\Xi_u}F_{1-u}=\dot A_{1-u}$,
+where the dot denotes the forward $v$ derivative. All widths below
+refer to one compact band $[I_-,I_+]\times S^3$ inside the band on
+which this path is defined. Write $d_-=I_0-I_-$ and $d_+=I_+-I_0$.
+The comparison-end collar and the native terminal sweep in
+Section~\ref{sec:displaced-inlet} refer to this same band.
+
+\begin{proposition}\label{prop:stationary-overlap}
+Let $K$ consist of the angular directions on whose entire column
+$\Xi_u(I,n)=0$ for every $u$. There is an angular neighborhood of $K$
+on which a closed terminal collar sweeps compactly through the whole
+path. At every intermediate parameter its image lies strictly inside
+the image of a collar transported from the ball. If $K$ is proper,
+the neighborhood contains directions of actual variation somewhere
+on the tested band.
+\end{proposition}
+
+\begin{proof}
+The fixed angular complement belongs to $K$, which is closed. In the
+original angular metric put $d(n)=\operatorname{dist}(n,K)$ and
+$b=dI(\Xi_u)$. Smoothness on the compact band gives constants $L,B$
+with $|\Xi_u^{\rm ang}|\le Ld(n)$ and $|b|\le Bd(n)$. Integrate the
+angular derivatives from a closest point of $K$ at the same radius
+and parameter. In either direction of time, up to first exit,
+$d(n(u))\le Gd(n(a))$ and
+$|I(u)-I(a)|\le M d(n(a))$, where $G=e^L$ and $M=GB$.
+
+Write $T(r,\alpha,\beta)$ for the closed tube $d(n)\le r$,
+$I_0-\alpha\le I\le I_0+\beta$. Choose $\epsilon>0$ with
+$2G\epsilon M<\min(d_-,d_+)/8$. Use the native, middle, and ball
+tubes
+\[
+ \begin{split}
+ N&=T(\epsilon/(2G),d_-/4,d_+/4),\\
+ D&=T(\epsilon,d_-/2,d_+/2),\\
+ P&=T(2G\epsilon,3d_-/4,3d_+/4).
+ \end{split}
+\]
+Even on $P$ the radial estimate leaves at least an eighth of each
+physical width. For the flow $\Phi_{u,a}$ from $a$ to $u$,
+\[
+ \Phi_{u,0}(N)\Subset\operatorname{int}D,\qquad
+ D\Subset\Phi_{u,1}(\operatorname{int}P).
+\]
+For the second inclusion, flow $D$ to time one. Its angles have
+$d\le G\epsilon$ and its radial excursions from $I_0$ are bounded
+by $5d_\pm/8$. Uniqueness gives the stated inclusion in the actual
+image. By uniqueness the two segments concatenate there to a single
+transport. Integrating the Moser primitive correction along this one
+flow gives the relative primitive on the overlap.
+The boundary of a proper nonempty $K$ in the connected angular sphere
+is approached by its complement. This proves the last assertion at
+the level of angular projection.
+\end{proof}
+
+The compact set $d(n)\ge\epsilon/(4G)$ of terminal directions remains
+to be tested. With the same field it suffices that every one of these
+trajectories stay strictly inside both radial faces until it reaches
+$\operatorname{int}D$ or the ball endpoint. Compactness then gives a
+full collar. Different gauges used on different labels would also
+require a common smooth transport on their overlap.
+
+There is a signed estimate that retains cancellation in the middle.
+Put $S(u,z)=\int_0^u b(w,z)\,dw$ at fixed physical position. For the
+true trajectory starting at $I_0$ one has
+\begin{equation}\label{eq:middle-phase}
+ I(z(u))-I_0=S(u,z(u))-\int_0^u(\Xi_w S)(w,z(w))\,dw .
+\end{equation}
+This follows by differentiating $S(u,z(u))$. The outward cost through
+time $u$ is bounded by $\sup[S(u)]_++\int_0^u\sup[-\Xi_wS]_+\,dw$,
+and the inward cost by the same expression with $S$ replaced by $-S$.
+Suprema may be taken on the whole band or on a verified enclosure of
+the trajectories. Strict bounds below $d_+,d_-$, respectively, for
+all partial times exclude first escape. In the actual normalization
+column of Theorem~\ref{thm:constant-flux-path},
+$A_v=I\,dt+\eta+c(v)\beta(t,W)\,dt$. At fixed $(t,W)$ of \emph{that}
+unitary chart the motion is $I(u)-I(0)=-c(1-u)\beta$, and
+$\Xi_u S=0$. Thus only the two signed amplitudes of $c\beta$ consume
+width there. The physical transverse coordinate in this formula varies
+with radius on a fixed angular ray. The remaining interpolation has
+no measured bound of this kind.
+
+\paragraph{Using the literal time left in the normalization column.}
+There is a less restrictive two-sided width test for the \emph{same}
+path on this column. Use its own physical $(t,W)$ product and reserve
+a literal time interval of length $\ell>0$ after the support of
+$\beta$, within the same product and before leaving it. Put
+$b_*=\max\beta>0$ and $J_t=\int\max_W\beta(t,W)\,dt$.
+Then up to arbitrarily small strict slack the required amplitude
+factor in each radial direction is
+\begin{equation}\label{eq:split-column-rate}
+                    R=\frac{b_*J_t}{J_t+b_*\ell}.
+\end{equation}
+The full column admits a collar sweep if its physical widths satisfy
+\[
+             R\max_v[c(v)]_+<d_-,\qquad R\max_v[-c(v)]_+<d_+ .
+\]
+
+Indeed choose a fixed $0\le\alpha\le1$. During the pulse take the cut
+at displacement $D_v=-(1-\alpha)c(v)\beta(t,W)$, leaving trace
+Hamiltonian $\alpha c(v)\beta$. In the free rim replay it backwards:
+if $k(t)$ runs from the final to the initial pulse time, take
+$D_v=\alpha c(v) k'(t)\beta(k(t),W)$. A smooth schedule supported
+with end margins makes $\sup |k'|\max_W\beta(k,\cdot)$ arbitrarily
+close from above to $J_t/\ell$. To construct it allocate time per
+unit pulse parameter proportional to a positive smooth majorant
+of $\max_W\beta$, reserving small stationary ends in its zero
+collars. The two radial costs at each parameter are bounded using
+$\max\{(1-\alpha)b_*,\alpha J_t/\ell\}$ times the appropriate sign
+of $c$. Equalizing the terms gives~\eqref{eq:split-column-rate}.
+Both inequalities leave a common positive width to transport a
+neighborhood of the cut.
+
+For each $v$ let $g_{v,t}$ be the transverse Hamiltonian flow of
+$c(v)\beta+D_v$ through the combined physical time interval, with
+$\iota_{X_H}\omega=d_WH$. It is the identity before and after it,
+and on the side collars, since the second leg exactly inverts the first.
+On the whole smaller radial collar the map
+\[
+ (I,t,W)\longmapsto
+ (I+D_v(t,g_{v,t}W),\,t,\,g_{v,t}W)
+\]
+pulls the true curvature back to $dI\wedge dt+\omega$: the graph
+translation adds $dD_v\wedge dt$, and the transverse flow straightens
+the resulting suspended curvature. The difference of primitives is
+exact on the product and has a potential zero near its connected
+angular boundary. Hence this is a relative Moser transport there,
+equal to the identity on that boundary and at both parameter endpoints.
+Its gauge can be cut off outside the transported smaller collar and
+patched to zero over the surrounding stationary margin. The original
+path of primitives and its prescribed flux on the original flat cut
+are fixed throughout. Moving just this column and leaving the rest
+of the cut flat would change the flux by $-2c(v)\int\beta\,dt\,\omega$,
+since the two displacements integrate to that signed volume with the
+factor two. A full sweep also needs the complementary region.
+The original $c(v)$ is specified by a flux
+difference of the uncorrected interpolation. Its two extrema have
+no recorded enclosure on this member.
+
+\paragraph{Walls with folded angular projection.}
+On two disjoint separating walls in the true open band take defining
+functions $\sigma_\pm$ increasing toward the outer face. Suppose
+their intervening slab strictly contains the whole terminal cut at
+$u=0$. Put $\iota_{Y_\pm}F=-d_x\sigma_\pm$ and
+$e_\pm=\partial_u\sigma_\pm+\dot A_{1-u}(Y_\pm)$. The backward field
+in a relative gauge $f$ has normal velocity
+$(\partial_u+\Xi_u^f)\sigma_\pm=e_\pm-Y_\pm f$.
+The lower defect must be positive, the upper negative. As
+in~\eqref{eq:two-wall-measures}, at each $u$ this is feasible exactly
+when the integrals of $e_-$ and $-e_+$ have strictly positive minima
+over probabilities annihilating $Y_\pm\phi$ for all smooth $\phi$
+supported in the free wall patch. Separation from the open positive
+cone proves sufficiency. Smoothness and strictness allow choices at
+nearby parameters to be combined by a partition in $u$, then extended
+on disjoint wall tubes. On a fully traversing patch this tests the
+\emph{individual} directed chord integrals, with strict signs on the
+held part; characteristic measures also test confined components.
+First contact gives compact transport inside the walls. Conversely,
+given a compact full sweep, a true neighborhood of the cut sweeps too.
+Use $I\circ\Phi_{0,u}-I_0$ as its material coordinate and take levels
+$-\lambda_-(u),\lambda_+(u)$ with both $\lambda_\pm$ positive, small
+and strictly increasing. These walls have the required strict signs
+even through folds. Their motion in a fixed region is motion of the
+test surfaces.
+
+\paragraph{A finite test for a join in a fixed gauge.}
+On a closed middle interval $[a,b_1]$, let $H$ be the compact incoming
+image and $O$ a certified open comparison-reachable output at $b_1$.
+The bad set $D_{\rm bad}$ consists of both radial faces at all times
+and the complement of $O$ at $b_1$. The entire incoming set avoids
+those faces and reaches $O$ if and only if there is a smooth $P$ with
+\[
+ P(a,H)<0,\qquad P|_{D_{\rm bad}}>0,\qquad
+ (\partial_u+\Xi_u)P<0 .
+\]
+The inequalities denote strict pointwise signs on compact sets.
+For necessity extend the field smoothly using a cutoff equal to one
+on the closed band. The compact set of initial labels obtained by
+pulling $D_{\rm bad}$ back under this flow is disjoint from $H$:
+any trajectory entering the bad set after leaving the band has already
+met a radial face. Smoothly separate the two compact sets by a function
+of the initial label. Transport it and subtract a sufficiently small
+positive multiple of $u-a$. Sufficiency follows by evaluating along
+each trajectory. On a physical rectangular product with invariant
+literal side and time faces, approximation in $C^1$ by a polynomial
+with rational coefficients in rescaled coordinates preserves all three
+signs. The stationary exterior is tested in its actual marking.
+This gives a finite possible certificate for the residual. Its
+verification requires the angular as well as radial field, the actual
+incoming image and an open receiving set of known width.

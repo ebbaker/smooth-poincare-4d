@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Characteristic passage and fixed-trace comparison.** Reviewed the QAF manuscript through R37. Opened investigation 12 for native passage and absolute exit action and investigation 13 for the one-disk comparator, supported repair and cut transport. The new blueprint statements carry manuscript status. The interior residual and the original compact-carrier reconstruction remain open. [Manuscript review](reviews/02_QAF_MANUSCRIPT_ALIGNMENT_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_MANUSCRIPT_ALIGNMENT_20261201.md)
+
 **1 December 2026 · Relative clutch in the original pole chart.** Owner 09 checked the compact-side topology, the ordered sphere-map degrees and a smooth frame with literal reflected columns on the held neighborhood given the compact frame and clutch homotopy. Parent B03 records the same-exterior whole-trace inputs. [Verification](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_CLUTCH_EXTENSION_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_CLUTCH_EXTENSION_20261201.md)
 
 **1 December 2026 · Exact Hopf and inclusive tangential pinching fills.** Owner 10 completed the two one-sphere criteria, including both quantitative preliminary density bounds, the center germs and literal same-exterior matching. Parent B03 retains whole-trace selection after disk and scale. [Verification](reviews/02_QAF_ONE_SPHERE_FILLS_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_ONE_SPHERE_FILLS_20261201.md)
