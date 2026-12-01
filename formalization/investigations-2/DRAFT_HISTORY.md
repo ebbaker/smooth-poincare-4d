@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Relative clutch in the original pole chart.** Owner 09 checked the compact-side topology, the ordered sphere-map degrees and a smooth frame with literal reflected columns on the held neighborhood given the compact frame and clutch homotopy. Parent B03 records the same-exterior whole-trace inputs. [Verification](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_CLUTCH_EXTENSION_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_CLUTCH_EXTENSION_20261201.md)
+
 **1 December 2026 · Exact Hopf and inclusive tangential pinching fills.** Owner 10 completed the two one-sphere criteria, including both quantitative preliminary density bounds, the center germs and literal same-exterior matching. Parent B03 retains whole-trace selection after disk and scale. [Verification](reviews/02_QAF_ONE_SPHERE_FILLS_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_ONE_SPHERE_FILLS_20261201.md)
 
 **1 December 2026 · A whole tangential trace matches the original cap and exterior.** QAF-F10-E03 constructs the common positive band, signed radial primitive, supported Moser flow through time one and single-valued gauge. The marked theorem preserves the original center germ and the given exterior through the cut. [Verification](reviews/02_QAF_TWO_SIDED_COLLAR_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_TWO_SIDED_COLLAR_20261201.md)

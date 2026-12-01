@@ -173,15 +173,34 @@ $u=75/64$ is then at most $128\pi^2$. Whole-exterior assembly would
 also require compatible fields on the first cap and remaining faces.
 \end{proposition}
 
+\begin{lemma}[Topology of the compact side in the marked pole chart]
+\label{qaf:marked-compact-side}
+\lean{SmoothPoincare.QAF.MarkedEnd.compactSide_inclusion_and_homology}
+\leanok
+For $r_{\rm held}<r\le r_{\rm outer}$ let $K$ be the complement in $M$
+of the open $r$-ball in the given positive pole coordinates. On a
+closed smooth homotopy four-sphere $K$ is compact and disjoint from the
+held tail. The inclusion $K\hookrightarrow M\setminus\{p\}$ is a homotopy
+equivalence. The compact side is simply connected and integrally acyclic.
+\end{lemma}
+\begin{proof}
+\leanok
+Use $v\mapsto y^{-1}(rv)$ as the chart disk. Its center is the marked
+pole; its open interior is precisely the removed ball. Apply the
+chart-disk complement homotopy and integral homology theorems to this disk.
+\end{proof}
+
 \begin{proposition}[End-relative tangent frame]
 \label{qaf:relative-frame}
-\uses{qaf:real-curvature,m2:pole-inversion}
+\uses{qaf:real-curvature,m2:pole-inversion,qaf:marked-compact-side,qaf:clutch-degrees,qaf:clutch-collar}
 The oriented frame $(\partial_{x^1},\partial_{x^2},
 \partial_{x^3},-\partial_{x^4})$ extends smoothly over $X$ with literal
 agreement on the held tail, allowing collar room. In the ordered
 spin action $v\mapsto avb^{-1}$ the two clutch degrees are $(1,-1)$.
 The corresponding pointwise positive tensor provides the alternating
-symbol of a formal jet.
+symbol of a formal jet. The compact trivialization, characteristic-number
+comparison for its clutch and smooth realization of the comparison homotopy
+remain geometric inputs to the checked pieces below.
 \end{proposition}
 
 \begin{lemma}[The reflected clutch in a single fiber]
@@ -199,6 +218,49 @@ $\rho^{-2}QS_u$.
 \leanok
 Use $S_u(v)=-u\bar v u$, evaluate $S_k$ on the ordered basis, and apply
 the derivative of inversion in the two directions.
+\end{proof}
+
+\begin{lemma}[Ordered degrees of the reflected tangent clutch]
+\label{qaf:clutch-degrees}
+\uses{qaf:reflected-fiber}
+\lean{SmoothPoincare.QAF.reflectedClutchSphere_degrees,SmoothPoincare.QAF.reversedReflectedClutchSphere_degrees,SmoothPoincare.QAF.clutchSphere_factors_homotopic_to_reflected}
+\leanok
+On the outward unit quaternion sphere the factors $u\mapsto uk$ and
+$u\mapsto-\bar u k$ have degrees $(1,-1)$. Inverting the clutch gives
+$(-1,1)$. Given two unit-quaternion maps of degrees $m,n$ with
+$m-n=2$ and $2(m+n)=0$, each is homotopic to the corresponding reflected
+factor. Applying these equations to the compact frame requires its actual
+spin lift and its characteristic-number comparison.
+\end{lemma}
+\begin{proof}
+\leanok
+On $H_3(S^3;\mathbb Z)$ the action of a real linear isometry restricted
+to the sphere is multiplication by its determinant sign. Use the
+connecting isomorphism for the punctured quaternionic vector space and
+radial retraction. Evaluate both determinants in the ordered basis,
+solve the two integer equations and apply degree classification on this sphere.
+\end{proof}
+
+\begin{lemma}[A smooth clutch homotopy gives the marked frame]
+\label{qaf:clutch-collar}
+\uses{qaf:reflected-fiber}
+\lean{SmoothPoincare.QAF.clutchCollarCartesianColumn_det_pos,SmoothPoincare.QAF.clutchCollarCartesianColumn_eq_reflectedTangent,SmoothPoincare.QAF.MarkedEnd.existsFrame_of_clutchHomotopy}
+\leanok
+Fix $r_{\rm held}<a<b<r_{\rm outer}$. Supply a smooth positive tangent
+frame on the open exterior of the closed $b$-ball whose coefficients on
+the chart overlap equal the compact-to-ball matrix $g(u)$. Supply a
+smooth matrix homotopy from $S_uQ$ to $g(u)$ with positive determinant
+throughout. There is a smooth positive frame on the original puncture
+equal to the compact frame on its domain and to the reflected inverted
+coordinate frame on the open inner $a$-collar containing the closed tail.
+\end{lemma}
+\begin{proof}
+\leanok
+Use a smooth time cutoff stationary for $\rho\le a$ and $\rho\ge b$.
+At time $t$ multiply the matrix by $(1-t)\rho^2+t>0$.
+The inner columns are exactly the inverse inversion derivative on
+the Cartesian basis with the last column negated. Push all columns
+through the inverse marked chart and paste on the outer open overlap.
 \end{proof}
 
 \begin{theorem}[A marked primitive on two punctures]
@@ -664,9 +726,15 @@ global splitting and marked pasting are outstanding formal prerequisites.
 \begin{openproblem}[A fillable trace on each smooth type]
 \label{qaf:selection}
 \uses{qaf:two-punctures,qaf:one-cut,qaf:whole-trace-input,qaf:hopf-flux,qaf:oscillation,qaf:reduction,qaf:recognition}
-Can one select, on every smooth type, an exterior with one fillable
-whole trace, with the prescribed pole primitive on that same exterior?
-A verified whole-disk pinching estimate on a solution already fixed on
-the complement would suffice. The signed disk integral leaves the three
-pointwise tangential components uncontrolled.
+In the original ordinary chart fix the disk $D$, a positive scale $c$,
+and an eligible radius $s$ before selecting the exterior $E$. Write
+$b_E=j_s^*dE$ and $e_E=b_E/(cs^2)-d\alpha$. Can one produce, on each
+marked smooth type, such an $E$ with $e_E=0$ off $D$ and
+$|e_E(u,v)|\le\|u\|\,\|v\|/10$ for every tangent pair at every point of
+$D$ in the unit round metric? These two measurements on one member
+suffice by the disk corollary when the closed $2s$-ball is free. Another
+sufficient input is $b_E=d(h\alpha)$ on the entire sphere for smooth
+$h>0$, with the closed $s$-ball free. A thick complement prescribes the
+off-disk term. Equality of the signed disk integral leaves the on-disk
+derivative estimate open, even with uniform approximation of the primitive.
 \end{openproblem}
