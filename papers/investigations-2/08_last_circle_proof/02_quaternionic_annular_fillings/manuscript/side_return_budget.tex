@@ -1,0 +1,225 @@
+\subsection{Physical return and the action of a displaced side entry}
+\label{sec:side-return-budget}
+
+For the side field $Z$ of Section~\ref{sec:side-swept-cut}, let $K$
+be the projection onto $(t,x)$ of the support of $B-\lambda$ in the
+closed physical $(I,t,x,y)$ product. Each label outside $K$ returns
+on its straight $y$-line. There is a uniform collar on the
+\emph{inside} of $\partial K$ with true complete side flights. Indeed
+on each fiber above $\partial K$ the full finite jets of $B-\lambda$
+vanish by continuity from the exterior. Taylor's formula in the
+$(t,x)$ variables gives $O(w^N)$ in every fixed jet order where
+$\operatorname{dist}((t,x),\partial K)<2w$ on the active side,
+uniformly for the entire $I,y$ product. Use the literal extension at
+the box faces. Up to first exit, $x$ is fixed, $p_t=1+O(w^N)$,
+and the $y$-ODE moves $I,t$ by $O(w^N)$. Starting in the inner
+$w$-collar therefore preserves the larger collar and both radial
+margins for small $w$. The hit time is $b-a+O(w^N)$, and the
+linearized planar ODE gives arbitrarily small deviations of the
+upper-arc jets from their literal values. This covers boundary
+components of the projected support inside the old $x$-range as
+well as its outer $x$ edge. A perturbation of the full band there
+can still induce the straight flight on $I_0$.
+
+A scalar test for the remaining side flights allows $y$ to turn in
+the interior. On the compact slab $a\le y\le b$ seek a smooth $v$
+negative on the compact launch surface, positive on both radial
+faces, with $Zv\le-c<0$ everywhere in $\{v\le0\}$. The $t$ faces
+are invariant and $Z=\partial_y$ on both $y$ collars. Any launch
+must reach $y=b$ within $\operatorname{osc}(v)/c$: a first zero
+or radial contact is excluded and the minimum of $v$ is finite.
+Conversely, strictly cleared first hits on the entire launch
+surface give a slightly thicker compact family of such hits
+by transversality. In its flow coordinates $(p,\ell)$, with $p$
+the lower label and $\ell$ the true elapsed time, take
+$v=\phi(p)-\ell$. Choose $\phi<0$ on the tested launch and
+larger than the uniform flight horizon near the edges of its
+thickening in the label directions that are free. Extend the
+positive part smoothly by a positive constant, leaving
+$\{v\le0\}$ in the flow tube. The temporal boundary is treated in
+its genuine straight extension. This construction requires no
+clock on an unrelated confined component. Neither the sign
+certificate nor a uniform side horizon on the entire core has been
+verified on $B_U$.
+
+\paragraph{Radial contraction of the upper arc.}
+First assume complete, strictly cleared return from the original
+lower line $I=I_0$. Write the upper arc as $(I_0+U(x,p),V(x,p))$
+in physical coordinates, with $p$ its original time label. It is
+$(I_0,p)$ near the time and $x$ edges. Retiming below the core
+means replacing $p$ by an increasing $k(x,T)$ equal to $T$ on
+all those collars. Interpolate to $k$ in a lower literal rim at
+constant radius. The core still has trace $dx\wedge d\tau$.
+In the upper literal rim use
+\[
+ C(x,T,w)=\big(I_0+(1-w)U(x,k),\,V(x,k)\big),
+ \qquad 0\le w\le 1-\varepsilon,\quad \varepsilon>0 .
+\]
+Each plane arc is embedded through these positive scales, including
+at a fold of $V$. End with the smooth contraction used in
+Proposition~\ref{prop:upper-arc}, scaling only its radial coordinate
+by $\varepsilon$. The extra width and integrated column cost are
+$O(\varepsilon)$ on the fixed time interval. Both stages stay inside
+the real radial and time product. The parameter collars may be
+stationary, and the joined disk has the same relative ambient
+extension as there.
+
+Set $B_1=UV_x$ and $P=UV_p$ in the original launch labels.
+For the first stage $\Omega(C_x,C_w)=B_1(x,k)+P(x,k)k_x$ and
+$\Omega(C_T,C_w)=P(x,k)k_T$. The integrated mixed coefficient
+runs from zero to $(1-\varepsilon)P(x,k)k_T$. Thus two sufficient
+strict conditions on a \emph{single} clock are
+\begin{align}
+ \max_{x,T}[-B_1(x,k)-P(x,k)k_x]_+ &< L_r, \label{eq:side-clock-width}\\
+ \int\max_x |P(x,k)k_T|\,dT &< 2T_*d_* . \label{eq:side-clock-cost}
+\end{align}
+In this class the first expression is the zero-scale width infimum
+at fixed $k$; the second is the limiting signed-column envelope
+from~\eqref{eq:side-replay-budgets}. A smaller Hamiltonian cost can
+be possible. If $\mathcal A$ is the normalized physical side action,
+then $P=\mathcal A_p$ and $B_1=\mathcal A_x-(\tau_b-(b-a))$.
+All quantities refer to true upper hits, even if the time projection
+folds.
+
+Optimizing just the rim width over retimings gives
+\[
+               \max_{\{P=0\}}[-B_1]_+ .
+\]
+Indeed write $k_x=v(x,k)$; the value of $B_1+Pv$ is fixed at each
+zero of $P$. For any strict larger width choose $v=C P$ with $C$
+large. Compactness first gives the strict gap near the zero set,
+and then positivity of $CP^2$ supplies it on the complement.
+Integrate this ordinary $x$-equation with initial time map the
+identity. Undo its end diffeomorphism on a literal $x$-margin where
+$B_1=P=0$, by interpolating increasing time maps. In particular
+the actual $x$ edges and all time collars stay fixed.
+
+Optimizing just~\eqref{eq:side-clock-cost} gives
+$\max_x\int |P(x,p)|\,dp$. Each individual column gives the lower
+bound by change of variables. For the converse take a smooth
+nonnegative upper approximation $m(x,p)$ to $|P|$, with arbitrarily
+small uniform error, supported away from the temporal and $x$
+collars. Let $M>\max_x\int m\,dp$ and add
+$(M-\int m(x,p)\,dp)\,\gamma(p)$ to the density in each column,
+where $\gamma$ is a smooth interior probability density. Add the
+same positive constant $\epsilon$ to each density. Send the common
+density $M\gamma(T)+\epsilon$ to this new density by increasing
+cumulative integrals. The resulting $k$ is the identity on the
+literal collars and has $|P(x,k)|k_T\le M\gamma(T)+\epsilon$.
+Taking the strict slacks to zero proves the infimum. The two
+individual infima can require different clocks.
+
+There is a joint test in terms of the inverse clock
+$\xi(x,p)=k(x,\cdot)^{-1}(p)$. On a fixed time interval $J_t$
+containing the activity in its interior, for $L=L_r$ and
+$C_0=2T_*d_*$ seek an increasing $\xi$ equal to $p$ on the collars,
+with
+\[
+       (B_1+L)\xi_p-P\xi_x>0,\qquad
+       \xi_p>|J_t|\,|P|/C_0 .
+\]
+These are linear strict first-derivative inequalities. They imply
+both tests. Conversely a successful clock in~\eqref{eq:side-clock-width}
+and~\eqref{eq:side-clock-cost} can undergo one increasing change of
+the reference time. Choose its derivative strictly above
+$|J_t|\max_x|P(x,k)k_T|/C_0$, with mean one and equal to one on
+small end collars. Strictness and the empty end margins allow this
+choice. Postcompose $\xi$ by this change; the width inequality is
+multiplied by a positive factor. Restore $\xi=p$ near the $x$
+ends by convex interpolation within the literal $x$ margin.
+The strict inequalities persist there.
+
+On the separate folded rotation of Section~\ref{sec:side-swept-cut},
+isotropic dilation gave zero limiting transverse-width cost. Radial
+contraction can have a positive minimum on the same example. At a
+regular transverse cutoff value close to its central plateau, the
+same terminal arc occurs on a rising and a falling $x$-taper. Its
+time projection has a fold between the central reversal and the
+straight tail. In the notation $r(\epsilon_I\sin\theta,\epsilon_t
+\cos\theta)$, $\theta=\beta(x)\theta_0(r)$, one has $P=0$ there,
+while $B_1=-\epsilon_I\epsilon_t r^2\sin^2\theta\,\theta_x$
+has opposite nonzero signs on the two tapers (up to the common
+choice of angular sign). Indeed $r\ne0$ and $\sin\theta\ne0$ at
+this critical point. This distinguishes the two width tests on those
+separated labels. The identity of their final longitudinal exit is
+unchanged.
+
+\begin{proposition}[A displaced lower entry]\label{prop:displaced-side-entry}
+Suppose that, in the true lower literal rim, each $(T,x)$ admits
+a smoothly selected starting height $D(T,x)$, zero on the time and
+$x$ collars, such that the physical side flight from
+$(I_0+D,T,x,a)$ reaches $b$ with strict two-sided clearance.
+Measure its possibly folded upper arc $(I_0+U,V)$ in these original
+$T,x$ labels and put $P=UV_T$. Sufficient rim and inverse budgets are
+\begin{equation}\label{eq:two-side-entry-budgets}
+       \max[-UV_x]_+<L_r,\qquad
+       \int\max_x\max\{0,D,P,|P-D|\}\,dT<2T_*d_* .
+\end{equation}
+\end{proposition}
+\begin{proof}
+In the lower rim, raise the radius to $I_0+\chi(Y)D(T,x)$ at fixed
+physical time $T$, keeping unit $Y$-speed in its parametrization.
+The slice coefficient is one and the mixed column integral is
+$-\chi D$. The whole radial segment has the clearance of its two
+ends. On the side-swept core the lower section contributes
+$-D_x\,dT\wedge dx$ to the transported trace
+$dx\wedge d\tau-D_x\,dT\wedge dx$. In particular its slice
+coefficient is $\tau_Y>0$ and its $TY$ coefficient is zero.
+Compactness and upper transversality give a finite common physical
+side time. Neither $y$ in the interior nor $V$ at exit needs to be
+monotone.
+
+Use radial contraction above the core at the original time label.
+Its limiting width cost is $\max[-UV_x]_+$ and the terminal
+mixed integral is $P-D$. Along the two rims the successive column
+values are $0,-D,P-D$, joined linearly in their respective stage
+parameters. The signed envelope $\max\{-K,(P-D)-K\}$ takes its
+maximum at these endpoints, giving the second expression
+in~\eqref{eq:two-side-entry-budgets}. The small-scale smooth finish
+costs arbitrarily little by the two strict margins. The lower
+literal rim only needs positive physical width with genuine collars
+at both joins. The argument for a proper family of disks in the
+three-ball, its ambient extension, positive longitudinal slice speed
+and the flux-correcting absolute inverse on the same comparison
+then applies. The later slot uses $1+\chi'H>0$ on its inward cutoff
+and $\chi=1$ on a true outward plateau. The curved lower and upper
+restrictions remain $\eta-I_0\,da_b$ and $\eta+I_0\,da_b$, with
+all their side and corner neighborhoods outside the operation.
+\end{proof}
+
+To select $D$ it suffices to exhibit an open subsystem of good
+lower heights whose fiber at every $(T,x)$ is a nonempty interval
+and which contains the flat choice near the literal collars.
+Local constant choices cover the compact label rectangle.
+A smooth partition with the zero choice on smaller held collars
+takes convex combinations in the corresponding interval. The
+resulting compact graph has strictly cleared true return by
+openness and transversality. Arbitrary disconnected good-height
+fibers need a consistent selection; a count at individual labels
+alone does not produce it.
+
+For a check, on the separated literal cylinder of an admissible
+comparison add the compact primitive
+$\chi_0(I)\beta(x)g(y)F(t)\,dy$, with $\chi_0=1$ on the entire
+tested slab, $g\ge0$ and support away from its two $y$ rims.
+In the slab $p_t=1,\ p_y=0,\ h=1+\beta' gF>0$, and the side
+path at fixed $t,x$ accumulates
+$A=\beta F'(T)\int_a^b g(y)\,dy$ monotonically in $I$. In the
+radial transition the same positive square is retained by taking
+$\|F\|_\infty$ small; the factor there is $1+\chi_0\beta'gF$.
+The added one-form and its differential give zero change in flat
+cut flux by integration by parts. With equal physical margins
+$d$ and $d<\max A<2d$, $d<-\min A<2d$, the flat launch has
+finite escapes of both signs. Taking $D=-A/2$ keeps the whole
+flight strictly inside both faces. Its upper data are
+$U=A/2,\ V=T$, the upper width cost is zero, and the signed
+bound is $\int\max_x|A|\,dT$. Smooth narrow profiles with given
+positive and negative slopes make this integral as small as
+needed; the physical side time is the integral of $h$ in $y$.
+If instead $|A|\ge d_-+d_+$ at one $(T,x)$ on the full plateau,
+no start at that time in the open tested radial band can clear
+both faces. A proper folded lower arc at that $x$ must also meet
+that physical time. These are different choices on separated
+control cylinders with the smaller residual still present. A
+globally selected returning height and its costs on the original
+$B_U$ remain open.

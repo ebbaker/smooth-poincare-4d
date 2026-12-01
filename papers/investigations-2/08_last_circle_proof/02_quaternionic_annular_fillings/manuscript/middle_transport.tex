@@ -192,3 +192,217 @@ signs. The stationary exterior is tested in its actual marking.
 This gives a finite possible certificate for the residual. Its
 verification requires the angular as well as radial field, the actual
 incoming image and an open receiving set of known width.
+
+\paragraph{Confining the possible radial loss to a chosen time interval.}
+In the physical normalization column fix any closed interval $J_r$ of
+positive length strictly inside the spare literal rim. For the original
+path, every time outside $J_r$, including the entire support of the
+original pulse, admits a common collar sweep at \emph{unchanged} $I$.
+This assertion holds for both signs and every size of $c(v)$.
+
+In the preceding construction retain the entire Hamiltonian $c(v)\beta$
+on its original interval, and run the exact reverse with $k$ changing
+only in the interior of $J_r$. Then $D_v=0$ off $J_r$. The transverse
+map after the pulse is its actual time-one map, carried through the
+literal connector until reversed; the two exterior time and side germs
+are the identity. To define a single gauge even when the translated
+graph in $J_r$ would exceed a radial face, perform the displayed
+translation and transverse flow temporarily on the product with real
+$I$. Their primitive difference is exact relative to the lateral
+boundary. Both that difference and the contraction of the primitive
+with the parameter velocity are independent of $I$, since $t$ is fixed.
+Differentiating the pullback gives a smooth Moser gauge on this model.
+Restrict the gauge to the true product, with a radial cutoff equal to
+one on a smaller closed collar of $I_0$. Extend by zero on the literal
+lateral margin. Off $J_r$ the model trajectories stay at their original
+$I$ at every parameter, so uniqueness identifies them with the physical
+flow throughout that collar. This gives strict containment in the
+corresponding comparison-end tube in the same gauge by starting with
+a smaller collar. The unresolved interval can be arbitrarily short;
+the gauge depends on its location. Using two different locations
+does not give one gauge across their union.
+
+A sharper test for including the interval itself uses a smooth retained
+profile $0\le h_0(t,W)\le\beta(t,W)$, replayed with the same negative
+time change. Write $a(t)=\max_W\beta(t,W)$ and let $m_0$ be the unique
+positive solution of
+\begin{equation}\label{eq:profile-column}
+             \int(a(t)-m_0)_+\,dt=\ell m_0 .
+\end{equation}
+This is the infimum of the peak displacement per unit $|c|$ in this
+profile-and-replay class on a rim of length $\ell$. Indeed a peak
+bounded by $m$ on the first interval requires
+$h_0\ge(\beta-m)_+$. The time integral of the replay peak is
+$\int\max_W h_0(t,W)\,dt$, so it cannot exceed $\ell m$.
+Conversely take $m_0<m'<m$. Approximate $(\beta-m')_+$ by a smooth
+function of $\beta$ in $[0,\beta]$ that vanishes near zero, with error
+less than the strict margins in both inequalities. The majorant clock
+used above then fits the replay below $m$. Writing $b_*=\max a$, for
+$0<m<b_*$ one has $(a-m)_+\le(1-m/b_*)a$, strictly on a positive-length
+set where $0<a<b_*$ for the smooth compact pulse. Hence $m_0<R$
+in~\eqref{eq:split-column-rate}. With $J_\beta=\int\beta\,dt\,\omega>0$
+and $H^{\rm pre}_v$ the actual prenormalization flux at the marked cut,
+the two strict tests become
+\[
+ m_0\max_v[V-H^{\rm pre}_v]_+<2J_\beta d_-,
+ \qquad
+ m_0\max_v[H^{\rm pre}_v-V]_+<2J_\beta d_+ .
+\]
+The signs follow from $c(v)=(V-H^{\rm pre}_v)/(2J_\beta)$ and
+the displacement has sign $-c(v)$ on both legs. The input
+construction supplies no enclosure of either extremum.
+
+\begin{proposition}[Middle transport along prescribed arcs]
+\label{prop:middle-arcs}
+Choose finitely many disjoint compact smooth embedded intervals in
+the free interior of the physical cut $I=I_0$, including in its
+active residual. A single relative gauge carries a neighborhood of
+their native labels across the original path into the collar from
+the ball. It can agree with the zero gauge on the certified
+terminal interval and on a short comparison-end interval.
+\end{proposition}
+\begin{proof}
+In backward time $u$ write $\Phi^0$ for the zero-gauge flow and
+$\gamma$ for the marked union of intervals. Use $u=a$ at the end of
+the certified native sweep and $u=b>a$ in the short certified
+comparison sweep. The endpoints of this bridge have arc families
+$\Phi^0_{a,0}\gamma$ and $\Phi^0_{b,1}\gamma$. Both endpoint sweeps
+have strict clearance. Construct a smooth family of embedded arcs
+$j_u$ between them in the physical product. Continue the first
+zero-gauge isotopy a little, then retrace it to $\gamma$ by a smooth
+change of its parameter. Hold $\gamma$ in the middle, run the
+comparison isotopy from $\gamma$ to the second family, and follow
+the true zero-gauge flow near $b$. The short continuations exist
+by clearance; the two changes of parameter need no bound on their
+speed. All stages preserve disjointness and stay a positive distance
+from the two radial faces and the physical lateral boundary.
+
+For $V_u=\partial_u j_u$ put
+$\alpha_u=\dot A_{1-u}-\iota_{V_u}F_{1-u}$ along the arcs, using
+the forward derivative in the dot. Prescribe $d_x f_u=\alpha_u$
+there. On an interval, integrate $j_u^*\alpha_u$ from one endpoint
+to obtain its values. In tubular coordinates add the linear function
+of the normal variables with normal derivative $\alpha_u$, then use
+a cutoff equal to one near the interval. Smooth extensions a short
+distance past the endpoints and the compact family of disjoint
+tubes give a single smooth relative $f$. Where $j_u$ already follows
+$\Xi^0$, the covector vanishes and the normalized construction gives
+$f=0$. Thus $\iota_{\Xi^f}F=\dot A_{1-u}-d_x f$ has the prescribed
+material arcs. In a compact tube with positive angular and radial
+clearance, the flow error from a tracked arc is bounded by
+$e^{L|u-a|}$ times the initial distance for a spatial Lipschitz
+bound $L$ in fixed coordinates (or a uniform chart constant).
+Shrinking the incoming closed neighborhood therefore puts all its
+trajectories inside the true band and strictly inside the open
+comparison-reachable target at $b$. Integrating Cartan's formula
+along this same flow gives the exact primitive correction there.
+
+In particular there is a strict separator for these actual regional
+inputs. Extend the field with a cutoff beyond the working band and
+choose a smooth initial-label function $\zeta$, equal to one on the
+closed incoming neighborhood, supported in a slightly larger successful
+one, with $0\le\zeta\le1$. Then
+$P(u,z)=1-2\zeta(\Phi^f_{a,u}z)-\delta(u-a)$, with
+$0<\delta(b-a)<1$, is negative on the incoming compact, positive
+on both radial faces and the bad output, and has material derivative
+$-\delta$. Only trajectories in the verified enclosure contribute
+to the cutoff term. If the arcs avoid the stationary columns, their
+two compact zero-gauge tracks also avoid those columns by uniqueness.
+The gauge can then leave a neighborhood of the stationary columns
+untouched. Previously established zero-gauge tubes are retained in
+that gauge wherever the new support misses their tracks.
+\end{proof}
+
+For a prescribed closed curve the same construction requires the
+period of $\alpha_u$ to vanish at every $u$. Equivalently
+$\int j_u^*A_{1-u}$ on that curve must stay constant, by
+differentiation. On an interval with the gauge required to be zero
+at both ends the directed integral must likewise vanish, with its
+full prescribed jet zero on the two fixed collar germs. If the
+tangential endpoint curvatures differ at a point, choose a small
+oriented coordinate disk through it on which their difference has
+strict sign. Stokes gives unequal endpoint actions on its boundary,
+at arbitrarily small scales. A transport sending that loop to itself
+with its original parametrization is then impossible. If the two
+tangential curvatures coincide on the entire cut, the relative
+construction of Lemma~\ref{lem:ball-match} supplies a seam. The
+recorded first-box data do not decide this alternative. Thus the
+freedom used on a finite set of interior arcs does not establish the
+chord conditions on a whole separating wall. The width of a tube and
+the gauge itself depend on the chosen arcs.
+
+\paragraph{Testing a common gauge and the two signs of the volume.}
+For a proposed separator $P$ with the required incoming, radial and
+terminal signs it suffices to make its material derivative negative
+on $Z_u=\{P(u,\cdot)=0\}$. Take a smooth base gauge $f^0$, put
+$\iota_YF_{1-u}=-d_xP$, and set $p=-(\partial_u+\Xi^{f^0})P$.
+On each nonempty $Z_u$ the exact test is
+\[
+    \min_{\mu}\int_{Z_u}p\,d\mu>0,\qquad
+    \int_{Z_u}Y\varphi\,d\mu=0\ \text{for every allowed }\varphi .
+\]
+Here $\mu$ is a probability, and the allowed smooth functions have
+compact support in the free correction patch at that time. The radial
+faces have $P>0$, so $Y$ preserves the compact level, including its
+critical points. Separation in $C(Z_u)$, as for the two walls,
+gives $\phi$ with $p+Y\phi>0$. The sign persists on neighboring zero
+sets by compactness, and a partition in $u$ gives one smooth relative
+gauge $f^0+\phi$. A first zero along a trajectory from $P<0$ would
+have nonnegative material derivative. The zero-set test therefore
+suffices. It includes each directed chord with both endpoints on the
+held collars and any confined invariant probabilities. There is no
+such signed test verified for the entire compact residual.
+
+There is also a necessary width bound independent of any graph
+description. In the physical normalization product let $P_0$ denote
+its full time--transverse base, $L_0=\int_{P_0}dt\,\omega$, and
+$S=\{I=I_0\}\times P_0$. Suppose a sweep stays in this product with
+both radial margins and fixes its lateral collar in the relative
+gauge. The transported patch has constant primitive--curvature
+integral, since the transported primitive changes by an exact
+differential with potential zero at its boundary. Its embedded image
+separates the box, even if it folds. The lower region, compared with
+the one below $S$, has signed $F_v^2$-volume difference
+$-2c(v)J_\beta$ by Stokes. Since $F_v^2=2\,dI\wedge dt\wedge\omega$
+and both complementary regions have positive volume,
+\begin{equation}\label{eq:column-necessary}
+    \frac{J_\beta}{L_0}\max_v[c(v)]_+<d_-,
+    \qquad
+    \frac{J_\beta}{L_0}\max_v[-c(v)]_+<d_+ .
+\end{equation}
+If the edge moves, the time derivative of patch flux is instead
+$\int_{\partial\Phi_u S}(A_{1-u}(\Xi^f_u)-f_u)F_{1-u}$.
+Transfers through a shared edge cancel on the entire sphere.
+The lower bound thus applies to the stated fixed-edge problem.
+
+\paragraph{The two literal ends of the original normalization pulse.}
+The original compact pulse in the open normalization product leaves
+a positive length $\ell_-$ before its support as well as $\ell_+$
+after it. Both lengths are measured after reserving the outer time
+and side collars across the same two-sided physical band. They are
+separate from the later inverse slot. The profile-and-replay test
+can use $\ell=\ell_-+\ell_+$ in~\eqref{eq:profile-column}.
+
+Indeed, on the original pulse retain $c(v)h(t,W)$ with
+$0\le h\le\beta$. For a common split time $t_s$ let $F_1,F_2$ be
+the true time-ordered transverse maps of the two successive
+pieces. Run the first piece backward in the early rim, then run
+the complete retained pulse in the original order, then run the
+second piece backward in the late rim. Their composite is
+$F_2^{-1}\circ(F_2\circ F_1)\circ F_1^{-1}=\mathrm{id}$. At
+$t_s$ the original Hamiltonian is smooth; the auxiliary clocks at
+the separate rim ends can have zero speed even when $h(t_s,W)$
+is nonzero. The graph displacement has sign $-c(v)$ on each
+moving part. A peak cap $m$ per unit $|c|$ forces
+$\int(\max_W\beta-m)_+dt\le m(\ell_-+\ell_+)$, by adding the
+integrated peak budgets of the two reverse legs. Conversely, with
+strict slack choose the smooth retained profile as in the one-rim
+proof and split its integrated time maximum in the ratio
+$\ell_-:\ell_+$. Each reverse leg then fits its own smooth clock.
+This proves the infimum and gives the same full-collar relative
+comparison when $c_+m<d_-$ and $c_-m<d_+$ for some attainable
+$m$. The positive early length strictly lowers the infimum from
+the late-rim value. The fixed-edge necessary volume bound
+\eqref{eq:column-necessary} and the moving-edge transfer continue
+to apply. Evaluating the two amplitudes still requires the
+prenormalization flux extrema of the original E64 family.

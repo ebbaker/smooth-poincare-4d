@@ -34,6 +34,8 @@ Working draft of 1 December 2026, prepared for Edward B. Baker III with OpenAI C
 | Physical side return and actual outer flights, §4 | [Side cut](side_swept_cut.tex), [side sweep](../research-progress/handoffs/RETURN_E81_SIDE_SWEEP_20261201.md), [flight budgets](../research-progress/handoffs/RETURN_E84_SIDE_FLIGHT_BUDGET_20261201.md), [folded replay](../research-progress/handoffs/RETURN_E85_FOLDED_SIDE_ARCS_20261201.md) and [outer exit correction](../research-progress/handoffs/RETURN_E87_ACTUAL_EDGE_FLIGHTS_20261201.md) |
 | Native horizon and remaining implications, §§4, 8 | [Native field enclosures](../research-progress/handoffs/RETURN_E82_NATIVE_AND_SIDE_INPUTS_20261201.md) and [current handoff](../continuation-notes/RESUME_MIDDLE_AND_SIDE_CUTS_20261201.md) |
 
+The R38–R39 additions use input revision **c6c8e6e93775**. The [middle proof](middle_transport.tex) and [E94 replay](../research-progress/handoffs/RETURN_E94_MIDDLE_ARC_REPLAY_20261201.md) carry actual selected arcs across the active region. The [side proof](side_swept_cut.tex) covers [finite core flights](../research-progress/handoffs/RETURN_E90_CORE_FLIGHTS_20261201.md) and the conditional [upper-arc budgets](../research-progress/handoffs/RETURN_E93_UPPER_ARC_BUDGET_20261201.md). [Lead assessment and provenance](../notes/CORE_FLIGHTS_AND_UPPER_ARCS_20261201.md) · [R39 handoff](../continuation-notes/RESUME_CORE_FLIGHTS_AND_UPPER_ARCS_20261201.md)
+
 Build from the repository root with the following command.
 
 ```sh
@@ -41,3 +43,5 @@ python3 tools/build_manuscripts.py 08_last_circle_proof/02_quaternionic_annular_
 ```
 
 The build writes the PDF to `output/pdf/08_last_circle_proof/02_quaternionic_annular_fillings/quaternionic_annular_fillings.pdf`.
+
+The R40–R42 work uses **0c921172d494** plus the uncommitted R38–R39 input. The [middle cell proof](material_cells.tex) builds one gauge on all trimmed grid cells, gives a four-choice cover, and computes the signed error in a spatially weighted common gauge. The [physical side proof](side_return_budget.tex) treats actual return near the projected-support boundary, folded upper radial contraction, and displaced lower entry. The [native clock](radial_passage.tex) has a finite late-area bound and critical moment criterion. [Lead derivations and provenance](../notes/MIDDLE_CELLS_AND_DISPLACED_ENTRY_20261201.md) · [Dated continuation](../continuation-notes/RESUME_MIDDLE_CELLS_AND_DISPLACED_ENTRY_20261201.md)

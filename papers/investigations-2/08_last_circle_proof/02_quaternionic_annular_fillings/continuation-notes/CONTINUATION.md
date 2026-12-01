@@ -40,3 +40,7 @@ After R23–R27 use [the constant-flux path and individual marked crossings](RES
 After R28–R32 use the [terminal sweep and displaced first-cut handoff](RESUME_DISPLACED_CUTS_20261201.md).
 
 After R33–R37 use the [middle overlap, outer flights and folded side-cut handoff](RESUME_MIDDLE_AND_SIDE_CUTS_20261201.md).
+
+After R38–R39 use the [interior transport, finite core flights and upper-arc handoff](RESUME_CORE_FLIGHTS_AND_UPPER_ARCS_20261201.md).
+
+After R40–R42 use the [middle cell gauges, returning side heights and native late-area handoff](RESUME_MIDDLE_CELLS_AND_DISPLACED_ENTRY_20261201.md).

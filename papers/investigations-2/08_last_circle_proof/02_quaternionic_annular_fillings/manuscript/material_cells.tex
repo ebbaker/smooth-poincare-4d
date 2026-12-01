@@ -1,0 +1,250 @@
+\subsection{One middle transport away from the faces of a grid}
+\label{sec:material-cells}
+
+Work in the fixed E59 physical coordinates $(I,t,x,y)$, with positive
+four-volume $dI\wedge dt\wedge dx\wedge dy$ and native label measure
+$dt\,dx\,dy$ on $I=I_0$. Use the zero-gauge native and comparison
+sweeps on their certified end intervals. By compactness they act on a
+common smaller closed two-sided collar. The retracing construction of
+Proposition~\ref{prop:middle-arcs} applies to this whole collar as a
+family of \emph{trial embeddings} $\Psi_u$. Near each end use its
+actual zero-gauge flow, retrace it to the identity in the middle, and
+follow the other end's track in reverse and then forward to the ball.
+Leave a short extra interval of true native flow after the proposed
+first join. Strict clearance on the compact collar permits this
+extension, after shrinking the collar if necessary. The case of a
+previously complete sweep requires no bridge.
+
+For $V_u=\partial_u\Psi_u\circ\Psi_u^{-1}$ define on the reference collar
+\[
+ G_u=\Psi_u^*F_{1-u},\qquad
+ \alpha_u=\Psi_u^*(\dot A_{1-u}-\iota_{V_u}F_{1-u}),\qquad
+ d\alpha_u=-\partial_u G_u .
+\]
+A gauge $g$ in these coordinates is $f_u=g_u\circ\Psi_u^{-1}$ on
+the image. The true motion relative to the trial has velocity $Y_u$
+given by $\iota_{Y_u}G_u=\alpha_u-dg_u$. Along the additional native
+interval, $\alpha_u=0$ and $G_u=dI\wedge dt+dx\wedge dy$ on the
+first box. This uses the full native literal inlet germ there, even
+if the physical image of the box has already moved. In the
+comparison-end interval $\alpha_u=0$ as well.
+
+\begin{proposition}[A common gauge on trimmed cells]\label{prop:middle-cells}
+Fix a compact set of native middle labels in the free interior of
+the first box, for example the compact residual outside the
+stationary-column neighborhood. Use a sufficiently fine finite
+cubical grid covering it with a buffer in the free product. The grid
+can be fixed before the following choice. For every $0<\delta<1/2$,
+there is one smooth relative gauge which sweeps all labels in the
+concentric cubes of side $(1-2\delta)h$ inside the grid cubes of side
+$h$, and a two-sided collar about these labels, into the actual
+comparison-reachable collar. It agrees with the zero gauge on the
+prescribed endpoint intervals. The exceptional native labels lie
+within distance $\delta h$ in the coordinate normal to some grid
+face. Their measure in the compact residual can be made arbitrarily
+small.
+\end{proposition}
+
+\begin{proof}
+First consider a four-ball about a fixed material point $z_j$.
+The based primitive
+\[
+ g_j(u,z)=\int_0^1\alpha_u(z_j+s(z-z_j))[z-z_j]\,ds
+\]
+leaves the remainder $(\alpha_u-dg_j)(z)[v]
+=-\int_0^1 s\,(\partial_uG_u)(z_j+s(z-z_j))[z-z_j,v]\,ds$.
+This is radial integration of the exterior derivative. In fixed
+Euclidean coordinate norms set
+\[
+ \Lambda=\tfrac12\int_0^1
+       \sup\|(G_u^\flat)^{-1}\|\ \sup\|\partial_uG_u\|\,du ,
+       \qquad G_u^\flat X=\iota_XG_u .
+\]
+The suprema on the compact buffered reference collar are finite.
+While the based formula holds along a trajectory, its distance from
+$z_j$ is at most $e^\Lambda$ times its starting distance. This
+growth factor is independent of the ball radius and center.
+
+Choose $R>2e^\Lambda$, and an integer $n>5R$. Number the angular
+grid cubes by their three integer indices and assign the residue
+triple modulo $n$ a distinct integer $k\in\{1,\ldots,n^3\}$.
+If $w_j$ is a cube center, its assigned four-dimensional center
+is $z_j=(I_0+5Rhk,w_j)$. Centers of the same color are at least
+$nh$ apart; different colors are at least $5Rh$ apart in $I$.
+The balls of radii $2Rh$ are disjoint and avoid the reference plane
+$I=I_0$. Choose $h$ small enough that all these balls and the
+translations to them fit strictly inside the compact free coordinate
+collar. In particular $(5Rn^3+2R)h$ must fit on its outward side
+and the initial radial thickness must fit on its inward side.
+The collar and $\Lambda$ were fixed before $R,n,h$. A finite union
+of grid cubes meeting the given compact suffices, including a
+margin for these larger balls in the angular directions. Both
+physical radial margins follow from the clearance of $\Psi_u$ on
+this entire compact reference product.
+
+During the extra native interval let $l_j$ increase smoothly from
+zero to $5Rhk$, stationary near its ends. In each open angular cube
+take a cutoff equal to one on a neighborhood of its closed trimmed
+cube. There use $g=-l_j'(t-t_j)$, where the prime denotes $u$
+differentiation and $t_j$ is the center time. Multiply by the
+angular cutoff and by a radial cutoff equal to one on the required
+translation range, extended by zero within the true collar. Since
+$\alpha=0$ and $G$ is literal here, the marked pieces translate
+by $+l_j$ in $I$ with $t,x,y$ fixed. Supports of different angular
+cutoffs are disjoint. This sorting takes place in the Moser gauge
+of the given parameter path.
+
+At the end of the translation each trimmed cube, including
+$|I-I_0|\le h/4$ in its original labels, is within distance $h$ of
+its assigned center. Apply the based formula at each $z_j$, cutting
+it off in the $2Rh$ ball with plateau the $Rh$ ball. Their sum
+is one gauge; it agrees smoothly with the sorting gauge through a
+stationary interval on which both vanish. The growth estimate rules
+out a first exit from the smaller ball. When the trial follows the
+comparison zero-gauge flow, every local $g_j$ again vanishes and the
+reference label stays fixed. The bounded reference radius then puts
+all these labels strictly in the open receiving collar. Compact
+support permits extension of the physical gauge by zero. Cartan's
+formula recovers the relative primitive on the swept neighborhoods.
+The coordinate fixed faces, true exterior, old curved box and its
+corners are outside the supports. A specified stationary overlap
+can be kept wherever its tracks avoid these supports; a compact
+residual separated from the stationary columns allows a smaller
+simultaneous stationary overlap.
+
+Each full cube has certified fraction $(1-2\delta)^3$ on the native
+cut. For the fixed finite grid, the union of face strips decreases
+to a set of measure zero as $\delta$ decreases to zero. This gives
+the assertion also for a compact residual of irregular shape, with
+an absolute measure estimate. The gauge changes with $\delta$.
+No uniform bound for its derivatives in the transition strips has
+entered the proof.
+\end{proof}
+
+One can protect selected disjoint interior arcs on the grid faces in
+the same construction. The sorting cutoffs vanish on a neighborhood
+of those faces for each fixed $\delta$. After sorting, apply the jet
+extension of Proposition~\ref{prop:middle-arcs} to the fixed reference
+arcs in a thin tube about $I_0$, disjoint from all sorted balls.
+There $\alpha$ is the prescribed covector, and it vanishes on the
+endpoint-flow intervals. The sum of these gauges sweeps smaller open
+tubes about the arcs together with the trimmed cells. The intervening
+transition regions still require control.
+
+\paragraph{An explicit relative gauge on a full box.}
+There is a separate test on an entire reference rectangle with the
+defect zero on all lateral collars. Let $t_l,t_r$ be its physical
+reference time faces, $\zeta=(I,x,y)$, and put
+\[
+ J(\zeta)=\int_{t_l}^{t_r}\alpha_t\,dt,\qquad
+ g=\int_{t_l}^t\alpha_t\,dt-\chi(t)J(\zeta).
+\]
+Here $\chi$ is zero near $t_l$, one near $t_r$. This is a smooth
+relative gauge at both ends and on each transverse side. Suppressing
+$u$, let $W=(\iota_{\partial_t}\partial_uG)|_{d\zeta}$ and
+$W_{lr}=\int_{t_l}^{t_r}W\,dt$. Integration from the two literal
+faces gives $d_\zeta J=W_{lr}$ and
+\begin{equation}\label{eq:material-chord-gauge}
+   \alpha-dg=\chi'J\,dt-\int_{t_l}^t W\,dt+\chi W_{lr}.
+\end{equation}
+Thus $J$ can be recovered from the curvature variation by integration
+from a transverse side where it is zero. Exact changes of $\alpha$
+with relative potential give the same remaining covector. $J$ is the
+signed action defect on each anchored coordinate chord. A coordinate
+chord need not be characteristic on a proposed wall.
+
+Write $G=dI\wedge p+b$, $\iota_X(dt\wedge dx\wedge dy)=b$, and
+$h_G=p(X)>0$. The exact signed \emph{reference} radial rate is
+$D=(\alpha-dg)(X)/h_G$. On a lower wall $I=L(u)$ and upper wall
+$I=U(u)$ it suffices to verify $D-L'>0$ and $D-U'<0$ there. Take
+the slab initially around the incoming labels, with both walls in the
+buffered reference collar and the final slab strictly inside the
+receiving collar. First contact gives one common sweep. On each
+traversing wall the corresponding strict normal defects also have
+the required signs on every individual characteristic chord. The
+actual physical walls are their $\Psi_u$ images; checking the
+reference interval against the physical band requires that entire
+trial collar clearance. Neither these full-wall inequalities nor a
+zero-set separator on their omitted transition regions has been
+evaluated for the original middle field.
+
+\paragraph{What a surface through a face would have to preserve.}
+For a prescribed family of embedded surface patches $j_u$ with
+velocity $V$ in physical coordinates put
+$\theta_u=j_u^*(\dot A_{1-u}-\iota_V F_{1-u})$. Then
+$d\theta_u=-\partial_u(j_u^*F_{1-u})$. To prescribe the gauge
+jet on the whole surface one needs this full pullback independent
+of $u$, zero periods of $\theta_u$, and the directed integrals
+between any fixed value anchors. On held subgerms the full ambient
+jet must agree. When these conditions hold on one disk, integrate
+$\theta_u$ and extend the other covector components linearly in
+normal coordinates as in Proposition~\ref{prop:middle-arcs}.
+
+There is an actual regional application with a movable disk boundary.
+Choose native and comparison disk germs with positive curvature
+pairing and centers in the free interior. Follow the true endpoint
+isotopies near their joins, connect their centers by a cleared path,
+and join the positive tangent pairs along it. In a trivialization
+the space of positive pairs is path connected: the first vector is
+nonzero and its allowable second vectors form an open half-space.
+A smooth identification of the varying symplectic vector spaces along
+the parameter interval reduces to this fixed-form assertion.
+Small affine disks with these tangent pairs can be joined to the
+endpoint germs by cutting off their quadratic remainders. They
+have a uniform positive area density after shrinking. In each such
+disk select the concentric subdisk of the initial marked area;
+area increases strictly with radius. This gives a smooth family
+with constant total area. Reparametrize on the fixed disk to freeze
+its area form: take a primitive of the variation of the area form,
+subtract the differential of a function to kill its boundary
+tangential component (its boundary integral is zero), and prescribe
+its full value zero at the center by an interior exact correction.
+The Moser vector field is tangent at the boundary and fixes the
+center. Choose all corrections zero on the true endpoint intervals
+where the pulled-back forms are stationary. The surface jet now
+extends, giving a smooth gauge and a smaller ambient tube. A family
+of such disks filling a three-dimensional neighborhood has additional
+conditions: if its required covector is $B\,d\lambda+d_zg_\lambda$
+in leaf label $\lambda$ and disk coordinates $z$, it can be exact
+only if $d_z(B-\partial_\lambda g_\lambda)=0$. This mixed condition
+and the periods across any closed label cycle remain to be checked
+on the grid transition regions.
+
+\paragraph{Four choices and the compatibility condition for one gauge.}
+In the three angular coordinates translate the fixed grid by
+$(jh/4,jh/4,jh/4)$ for $j=0,1,2,3$, using the same buffered free
+product and decreasing $h$ for all four at the outset if needed.
+Fix $0<\delta<1/8$. In each coordinate at most one of the four
+translates has a face within $\delta h$ of a specified label.
+At most three translates are excluded. Every label of the compact
+residual therefore lies in an \emph{open} successful cell of at
+least one of four smooth relative gauges, with a two-sided radial
+neighborhood. The gauge selected in this argument depends on the
+label.
+
+There is an explicit test for using spatial weights to obtain
+one gauge. Work in physical coordinates and prescribe one level
+function $P$ with the strict initial, radial and receiving signs of
+Section~\ref{sec:middle-transport}. Set
+$\iota_{Y_P}F_{1-u}=-d_xP$. Suppose relative candidate gauges
+$f_i$ can be tested on this \emph{same} spacetime zero set. For
+a subordinate smooth partition $\theta_i$ near the level and
+spatially constant shifts $c_i(u)$ put
+$f=\sum_i\theta_i(f_i-c_i)$ there. Use only shifts and weights
+giving an admissible relative extension with the prescribed gauges
+on all held and endpoint collars. Write
+$D_i=-(\partial_u+\Xi^{f_i})P$. Since
+$d_xP(\Xi^f)=\dot A_{1-u}(Y_P)-Y_P f$, one has
+\begin{equation}\label{eq:middle-partition}
+ -(\partial_u+\Xi^{f})P
+     =\sum_i\theta_iD_i+\sum_i(f_i-c_i)Y_P\theta_i .
+\end{equation}
+A bound for the absolute value of the second sum strictly below
+the first on the zero set gives a common separator by first contact.
+Only differences of shifted potentials matter in the second sum.
+Integrating $Y_P f$ on a directed segment gives the difference of
+its anchored values; on a closed characteristic it gives zero.
+A moving boundary retains the boundary flux of the preceding
+subsection, with opposite transfers on a shared oriented edge.
+The four open inlet patches alone provide neither a common level
+on their physical tracks nor this signed defect estimate.

@@ -260,3 +260,330 @@ trajectories traverse. Thus the corrected flux is precisely $V$.
 This construction uses the reference trace only to specify the
 later generator. It does not identify exits or actions in the
 discarded region, nor give a full primitive collar there.
+
+\paragraph{The folded replay with a separate clock at each $x$.}
+For the same complete physical flights in
+Proposition~\ref{prop:reverse-folded-side}, let $L_r$ be the true
+width of the literal upper rim. Its width condition can be weakened to
+\begin{equation}\label{eq:side-width-by-x}
+       \max_x\int_0^1 \max_T[-c_x(T,x,z)]_+\,dz<L_r .
+\end{equation}
+Here $c_x$ still differentiates $C$ at fixed $T,z$. Allow the rim
+schedule $z=z(x,Y)$ to vary with $x$, keeping a common schedule
+for the whole marked time arc at each fixed $x$. In the pullback,
+the extra vector $C_z z_x$ in the $x$ derivative pairs to zero with
+$C_z z_Y$. Thus $\rho=1+z_Yc_x$ and $q=z_Yc_T$. Integrating the
+first inequality at fixed $x$ proves necessity of
+\eqref{eq:side-width-by-x} for this scheduling class. For sufficiency
+choose a smooth positive majorant $m(x,z)$ of
+$\max_T[-c_x(T,x,z)]_+$ whose $z$-integral $M(x)$ is uniformly
+less than $L_r$. This follows by uniform approximation on the compact
+rectangle and the strict slack. Invert
+\[
+  \int_0^{z(x,Y)}m(x,s)\,ds=M(x)\theta(Y),
+       \qquad M(x)\|\theta'\|_\infty<1 ,
+\]
+where $\theta$ increases from zero to one with stationary end
+collars. The column integral is still $K(T,x,z(x,Y))$; the second,
+signed bound of~\eqref{eq:side-replay-budgets} is unchanged.
+At fixed $x,Y$ all labels $T$ use one planar flow stage. Hence the
+explicit planar isotopy in the proof remains embedded even when
+$\partial_T t_b$ changes sign. The radial and time ranges are exactly
+those of the measured arcs; the $x$-dependent schedule spends only
+the stated $y$-width. Flat $x$ and time collars and their corners
+remain literal. Formula~\eqref{eq:side-width-by-x} requires the actual
+arc derivatives and the original later-slot bound on every residual
+column for a full repair.
+
+\begin{proposition}[Closing a measured upper arc]\label{prop:upper-arc}
+Assume all the physical side flights from $y=a$ have a first upper
+hit at $y=b$ with strict two-sided radial clearance. They may turn
+in $y$, and their outgoing time arcs may fold. Fix an interior time
+$t_c$, and write the measured outgoing plane arc as
+\[
+       \Gamma(x,\xi)=(I_b(t_c+\xi,x)-I_0,\ t_b(t_c+\xi,x)-t_c).
+\]
+Extend by $(0,\xi)$ on the straight tails. With
+$\Omega=dI\wedge dt$, put
+\[
+  M=\max_{x,\xi}[\Omega(\Gamma_x,\Gamma-\xi\Gamma_\xi)]_+,\qquad
+  Q(x,\xi)=\Omega(\Gamma,\Gamma_\xi),\qquad
+  K_s(x,\sigma)=\int_s^1 Q(x,\sigma/u)\,du .
+\]
+The integral at $s=0$ is the bounded limit. A sufficient pair of
+strict tests, on the actual upper rim and later slot, is
+\begin{align}
+ \tfrac12 M&<L_r,\label{eq:upper-dilation-width}\\
+ \int\max_{x,\,0\le s\le1}
+       \max\{-K_s(x,\sigma),\,K_0(x,\sigma)-K_s(x,\sigma)\}\,d\sigma
+       &<2T_*d_* .\label{eq:upper-dilation-cost}
+\end{align}
+The integral in the second test is at most
+$\tfrac12\int \max_x|Q(x,\xi)|\,d\xi$.
+\end{proposition}
+\begin{proof}
+The true compact side sweep has its physical hit time and the core
+trace $dx\wedge d\tau$ of Proposition~\ref{prop:side-sweep}. For each
+$x$ the upper map of the initial line is an embedded arc, by flow
+uniqueness and transverse hits in the literal collars. In the upper
+rim take the centered planar arc
+\[
+             C_s(x,T)=s\,\Gamma(x,(T-t_c)/s),
+             \qquad 1\ge s\ge\varepsilon>0 .
+\]
+Dilation stays between the two radial faces and preserves the literal
+time ends: a nonstraight point and its time lie between the original
+output and $(I_0,t_c)$. Each dilated arc is embedded. At
+$\xi=(T-t_c)/s$ its $s$ derivative is $\Gamma-\xi\Gamma_\xi$,
+and its $x,T$ derivatives are $s\Gamma_x,\Gamma_\xi$. Since $s$
+decreases up the rim, the required $y$-width for this leg has
+infimum $(1-\varepsilon^2)M/2$ by the schedule calculation above.
+The primitive of the $TY$ coefficient, integrated from the lower
+edge of the rim, is $K_s(x,T-t_c)$. In particular it starts at zero.
+The difference from using $s=0$ for the terminal value is uniformly
+$O(\varepsilon)$. For the simpler integral estimate each signed
+quantity in~\eqref{eq:upper-dilation-cost} is bounded above by
+$\int_0^1\max_x|Q(x,\sigma/u)|\,du$; integrate first in $\sigma$.
+
+To end smoothly, use a fixed smooth contraction of the measured
+$x$-family of parametrized arcs to the straight one in the plane
+rectangle, relative to both $x$ ends and the temporal collars.
+Here are the topology and support needed for this step.
+Lift the family, starting at the straight arc, to plane diffeomorphisms
+by extending the arc velocities with a cutoff. Its final diffeomorphism
+fixes the straight arc pointwise. Its germ can be straightened to the
+identity along that arc: normal rescaling first retracts the germ to its
+normal linear part, whose positive normal factor and tangential shear
+can be joined to those of the identity. Localize the resulting germ
+isotopy in a collar. The restrictions on the two half rectangles now
+fix their boundaries on collars. Smale's relative square contraction
+\cite[Theorem B, p.~621]{Smale1959DiskDiffeomorphisms} joins them to
+the identity there. This closes the lifted path in the stabilizer at
+the straight end. The same theorem contracts the resulting based loop
+of plane diffeomorphisms. Restrict to the arc to obtain the desired
+contraction; the closing segment projects to the constant arc and fits
+in an $x$-end collar. For a fixed common temporal collar one works
+inside a smaller rectangle in the original literal margins. Continuous
+parameter homotopies in the $C^1$ topology can be smoothed relative
+to their smooth prescribed edges by local interpolation and
+approximation: embeddings of the compact interval are $C^1$ open.
+All deformations take place with a common boundary margin.
+
+Write the resulting family as $\Psi(x,\xi,r)$ from $\Gamma$ to
+$(0,\xi)$, constant in the stage $r$ near either end and straight
+off a compact range of $\xi$. At scale $\varepsilon$ run
+$\varepsilon\Psi(x,(T-t_c)/\varepsilon,r)$, with the same center as
+before. Its $x,r$ area coefficient is $O(\varepsilon^2)$, and its
+$T,r$ coefficient is $O(\varepsilon)$ on a time interval of length
+$O(\varepsilon)$. The strict margins in the two tests absorb these
+costs and the difference from $K_0$. Both stages may be stationary
+at their joins. A positive-width literal portion remains at each end
+of the physical upper rim.
+
+At fixed $x$ the actual core lies between $a$ and its first hit at
+$b$. Below and above it the literal collar and the replay respectively
+produce a proper disk in the physical $(I,t,y)$ box, embedded also
+when $y$ turns inside the core. Its family is standard for $x$ at
+either end. The relative disk-embedding and ambient extension
+argument of Proposition~\ref{prop:side-sweep} therefore applies in
+the same four-ball. The new positive slice coefficient and signed
+column bound give a supported absolute inverse in the actual later
+slot. Complete longitudinal passage of this displaced cut identifies
+its flux defect with its action integral, and the inverse subtracts
+that defect. All time, side, radial and corner clearances used here
+are on the original physical products.
+\end{proof}
+
+The two determinants can also be checked against the physical side
+time. Write $\Gamma=(U,V_1)$ and $\tau_b$ for the elapsed side time.
+The normalized side action $\mathcal A$ satisfies
+$d\mathcal A=U\,dV_1+(\tau_b-(b-a))\,dx$. Indeed Cartan's formula
+along $\iota_ZF=-dx$ gives the difference of the upper and lower
+primitive restrictions as $d\int B-\tau_b\,dx$, after including
+the moving terminal time; subtract the literal offsets to get the
+identity. Thus $Q=\partial_\xi(2\mathcal A-U V_1)$ and
+\[
+ \Omega(\Gamma_x,\Gamma-\xi\Gamma_\xi)
+   =\partial_x(U V_1-2\mathcal A)
+           +2(\tau_b-(b-a))-\xi\,\partial_\xi\tau_b .
+\]
+In particular $\int Q(x,\xi)\,d\xi=0$ for each $x$ by the two literal
+time ends. The signed inverse bound uses partial column integrals.
+
+For the separated half-turn control above choose $t_c$ at the center
+of its rotation. Up to the sign of the angle, its upper arc has the
+form $r(\epsilon_I\sin\theta,\epsilon_t\cos\theta)$ for
+$r=\xi/\epsilon_t$, with smooth angle $\theta(x,r)$ constant in $r$
+near zero and zero off the scaled support. Both $\Gamma_x$ and
+$\Gamma-\xi\Gamma_\xi$ are multiples of the angular derivative of
+the ellipse at that point. Thus $M=0$, while
+$|Q|=\epsilon_I r^2|\partial_r\theta|$ has integrated cost
+$O(\epsilon_I\epsilon_t)$ for the fixed scaled profile. The previous
+exact identity of the longitudinal exit gives the stronger zero cost
+on that particular control cylinder.
+
+\paragraph{Physical side flights at the support edge.}
+The strip estimate above also applies to the original side field
+on the undisplaced first box. At fixed $x\ge x_*-w$,
+$p_t=1+O(w^N)$, $p_y,q=O(w^N)$ and $h=1+O(w^N)$ in every fixed
+derivative order. The $y$-equations in Proposition~\ref{prop:side-sweep}
+therefore give, uniformly in $T,x$, displacement $O(w^N)$ in both
+$I$ and $t$, elapsed physical time $b-a+O(w^N)$ and
+$\partial_T t_b=1+O(w^N)$. These estimates follow up to a possible
+first radial exit by integration, and then rule it out on both faces
+for small $w$. The time-face collars are invariant. Differentiating
+the smooth planar ODE gives the same small error about the literal
+arc in any fixed derivative order, including the $x$ derivative.
+Consequently both costs of~\eqref{eq:side-replay-budgets} tend to zero
+on these columns, including after taking the maximum over $x$ there.
+This verifies actual full side flights on a positive-width edge strip;
+variation of the full primitive somewhere in that strip need not move
+its cut at $I_0$.
+
+\begin{proposition}[Absolute correction near finite core flights]
+\label{prop:finite-core-flights}
+Keep the actual displaced graph and calibrated outer inverse above.
+In each of finitely many prescribed nonempty open patches of the
+remaining entrance one can choose a longitudinal flight and a
+positive-radius neighborhood of its marked label. More generally one
+may prescribe any finite set of distinct interior labels with finite
+first-box flight. In the same later literal slot there is a single
+correction giving identity marked exit and zero relative action on
+these neighborhoods and on the protected outer strip. The flux on
+the whole marked cut is exactly $V$.
+\end{proposition}
+\begin{proof}
+The graph is the pullback of a positive four-dimensional curvature.
+Its restricted two-form has rank two, so its characteristic $X$
+defined by contraction with $dt\,dx\,dy$ is smooth and nonvanishing.
+It preserves this volume, is standard near the faces and tangent to
+the literal sides. Distinct entrance flights up to first hit sweep
+out disjoint tubes with volume element $d\ell\,dx\,dy$, since the
+entry two-form is $dx\wedge dy$. Thus the area of labels still
+inside at time $H$ is at most the physical box volume divided by $H$.
+In an open patch of area $A>0$, any $H$ greater than the box volume
+divided by $A$ therefore gives a positive area of hits by $H$.
+The finite-hit domain is open and of full area. Each chosen flight
+and its inverse persist on smaller compact disks with bounded physical
+hit time and on a two-sided neighborhood of the cut by transversality.
+There is no uniform horizon in this argument as the labels vary.
+
+After the calibrated inverse, let $g$ be the combined exit and $S$
+its actual action minus the literal action through the two slots.
+On its finite domain $dS=g^*\eta-\eta$. It is injective there and
+fixes the closed protected right strip with $S=0$ there; take its
+left boundary strictly within the outer-flight estimate. Thus a
+chosen point $p_i$ to the left and its outgoing point $g(p_i)$
+both lie in the open left rectangle. We construct one additional
+Hamiltonian there whose end germ is $g^{-1}$ at each $g(p_i)$ and
+whose relative action at that center is $-S(p_i)$.
+
+Join the outgoing centers to the incoming centers by smooth paths of
+distinct points in that rectangle, stationary at the ends. One may
+move the points one at a time via distinct spare positions, avoiding
+the other finitely many current positions. Insert based loops in small
+free disks so that the integral of $\eta$ on the $i$th path is exactly
+$-S(p_i)$. A circle contributes its signed area, the two traversals of
+a connecting segment cancel, and repetition with an adjustable radius
+realizes any prescribed real value. Smooth stationary
+reparametrizations at the joins preserve these integrals. Along a
+path $p(t)$ translate a sufficiently small disk using
+$\omega(\dot p(t),W-p(t))$ multiplied by a radial cutoff equal to
+one near its center. This Hamiltonian vanishes at the center, has
+the prescribed velocity there and has height $O(\delta|\dot p|)$
+for support radius $\delta$. Finiteness and separation give a common
+positive radius; it can be decreased further.
+
+At each final center correct the remaining area-preserving germ $k$
+fixing it, in local coordinates centered there. Join the identity to
+$Dk(0)$ in $\mathrm{SL}(2,\mathbb R)$, then use the smooth symplectic
+germs $k(sz)/s$, $0\le s\le1$, with the derivative at $s=0$
+understood as the linear map. Here $k(0)=0$. Their generators have
+a Hamiltonian vanishing to second order at the center by radial
+integration of the contracted area form. Cutting it off in a disk of
+radius $\delta$ gives height $O(\delta^2)$ and realizes the germ on
+a smaller disk. The center action of this step is zero. The combined
+exit is now the identity on small disks and its action is constant
+there by the action differential. The specified center values make
+each constant zero.
+
+Leave a fixed spare disk away from all the final disks and the right
+strip. The additional integrated Hamiltonian can be made arbitrarily
+small in absolute height by shrinking the finitely many supports.
+In one final short time interval use a bump in the spare disk with
+opposite spacetime integral, using a fixed smooth profile of nonzero
+integral. Its height can likewise be made arbitrarily small. The
+additional contribution to the flat slot flux is consequently
+$2\int H\,dt\,\omega=0$. Compress the calibrated outer inverse
+slightly in time and put these successive operations in the freed
+time with stationary interfaces. Its original strict height bound
+allows this compression, and the new supports may be chosen after
+the time intervals are fixed. In the physical slot of duration
+$2T_*$ the negative height stays strictly below $d_*$, so the usual
+inward cutoff has $1+\chi'H>0$, with $\chi=1$ on an outward collar.
+The original graph uses both available radial clearances. The smaller
+flight neighborhoods stay in its actual product; its graph pullback
+and the slot have open time, side and corner collars. The comparison
+remains on the same filled ball and the original curved faces retain
+$\eta\mp I_0\,da_b$. The held set, center, attachments and marked
+end all retain their complete germs.
+\end{proof}
+
+The proposition supplies actual corrected longitudinal labels in any
+open core patch. The selected neighborhoods and the Hamiltonian depend
+on the finite selection. It gives neither a uniform inverse on the
+entire entrance nor upper side-return arcs in every core column.
+
+\paragraph{What would make the calibrated outer inverse uniform.}
+Keep the displaced first graph and its calibrated outer inverse
+$g_{\rm e}$ fixed. Write $E^-$ for the open full-area domain
+of finite first flights, $f$ for its physical exit, and
+$g=g_{\rm e}\circ f$. A dense set of labels with a \emph{common}
+hit-time bound $H$ gives full traversal: extend the field by its
+literal value through the top face and pass to a convergent
+subsequence of first hit times. The limit trajectory hits the
+actual face. Conversely full passage and transversality bound the
+hit time on the compact entrance. With a genuine Lipschitz bound
+$L$ in the straight extension, a $\delta$-net of the whole entrance
+hitting by $H$ suffices if
+$\delta e^{L(H+\gamma)}<\gamma$ for some $\gamma>0$. At extended
+time $H+\gamma$ each tested flight has at least $\gamma$ of
+overshoot, which is greater than the maximum neighboring error.
+
+Center the primitive $\eta$ in the remaining transverse rectangle and
+normalize the combined action $S_c$ to be zero on the side.
+Writing $\mathcal U$ for the complement of the finite flight tubes
+in the actual first box and $a_D$ for its graph trace, one obtains
+\[
+             \int_{E^-}S_c\,\omega=-\int_{\mathcal U}a_D\wedge da_D .
+\]
+Indeed the finite tubes carry volume $d\ell\,\omega$ in elapsed
+time and their incoming and outgoing labels both have full area.
+The endpoint centering terms integrate to zero. The calibrated
+first slot cancels exactly the full graph flux defect, leaving the
+omitted integral with the displayed sign. Under full traversal the
+stream coordinates fill the box (the compact image is also relatively
+open by boundary transversality). The additional correction then
+has zero mean. A sufficient bound for the inverse in the remaining
+literal slot of length $\ell$ and inward width $d_-$ is
+$\max[S_c]_+<\ell d_-$. The inverse has action $-S_c\circ g^{-1}$,
+so the positive-scale dilation and small smooth initialization apply.
+A compact outward taper additionally requires its positive-height
+bound; the original outward plateau is available.
+
+An alternative is to control a sequence of the finite corrections
+on progressively finer nets. A common first horizon, common
+compact support in the actual slot, uniform $C^k$ bounds for every
+$k$ and $1+\chi'H_n\ge\epsilon>0$ give a smooth convergent
+subsequence with the same zero mean. The flow and the action
+integral converge uniformly. Evaluating at centers approaching each
+label gives both inverse and action on all labels. The neighborhoods
+in Proposition~\ref{prop:finite-core-flights} have no such uniform
+estimates. In particular, if the residual $g$ displaces a passing
+disk of radius $r$, a single Hamiltonian $H$ correcting that
+whole disk satisfies $\int\operatorname{osc}H\,dt\ge\pi r^2$:
+its inverse displaces the disk, and the planar displacement energy
+bounds its symplectic capacity from below
+\cite[Theorem~2 and Corollary~1]{Sugimoto2019SharpCapacity}.
+This measures the full oscillation. The physical inward cutoff
+tests negative height separately.

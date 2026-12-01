@@ -11,3 +11,5 @@ The R14–R18 continuation used the same Work thread. The exact-ID source lookup
 The R19–R22 continuation is [registered in the local public-text archive](0001_2026-12-01T19-31-45Z_resume-sp4-qaf-radial-scattering.json) as “Resume SP4-QAF radial scattering”, thread `01a23317-76b3-7403-844b-85464c33eead`.
 
 The R28–R32 continuation is registered as “Resume SP4-QAF B23 investigation”, thread `01a23340-1f07-7573-9733-b301211c304f`. [Verified public-text archive](0002_2026-12-01T20-16-09Z_resume-sp4-qaf-b23-investigation.json)
+
+The R38–R39 continuation is registered as “Resume quaternionic annular fillings”, thread `01a2336c-df1c-74c1-bb31-f8645f1f5ade`. [Verified public-text archive](0003_2026-12-01T21-05-02Z_resume-quaternionic-annular-fillings.json)
