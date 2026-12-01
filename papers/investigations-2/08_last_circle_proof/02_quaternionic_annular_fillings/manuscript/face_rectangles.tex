@@ -1,0 +1,218 @@
+\subsection{Transport over rectangles on the grid faces}
+\label{sec:face-rectangles}
+
+There is useful freedom before sorting starts. At this stage the true
+native flow identifies a four-dimensional neighborhood of the cut with
+the literal reference product. An open collar of a successful cell can
+therefore receive a whole plate of new labels from the adjacent guard.
+The position and thickness of this collar may depend on the old gauge.
+
+\begin{proposition}\label{prop:face-rectangles}
+Fix the finite free grid, the closed trimmed cells and the connecting
+arcs of Proposition~\ref{prop:grid-passages}. On each shared face let
+$F^\circ$ be the open rectangle given by the two common tangential
+trim intervals. For every $\varepsilon>0$ one relative gauge on the
+original path transports the cells, the original connecting arcs, and
+two-sided neighborhoods of finitely many disjoint closed rectangles in
+each $F^\circ$. Their union misses less than $\varepsilon$ of the
+coordinate area of $F^\circ$ on each face. This includes faces normal
+to $t$, $x$ and $y$. The cell and arc motions may be retained on open
+neighborhoods of their compact label sets.
+\end{proposition}
+
+\begin{proof}
+Reserve a short interval of true native transport before the sorting
+and arc corrections. The reference here has $\alpha=0$ and
+$G=dI\wedge dt+dx\wedge dy$. The old gauge can be constructed with
+this interval free by the buffer used in Proposition~\ref{prop:grid-passages}.
+All subsequent gauges and parameter joins in that construction are kept.
+In these labels let $O_0$ be the open set carried through the band into
+the actual comparison-reachable collar by the old construction.
+
+For one face consider the prism in which its normal coordinate runs
+across the open guard, and its two tangential coordinates lie in
+$F^\circ$. Such open prisms have disjoint interiors: precisely one
+coordinate is in a guard. Discard the projections to the face of the
+protected arcs in the closed prism. They have zero planar measure,
+as follows by covering each compact smooth parametrized curve by
+$O(1/h)$ disks of radius $O(h)$. The discarded set is compact
+when the closed prism is used. In its complement choose finitely
+many separated closed rectangles compactly inside $F^\circ$ with
+area loss less than $\varepsilon$. For example exhaust the complement
+by interior mesh squares and shrink a finite union slightly to
+leave positive gaps. Additional held open regions must already be
+outside the buffered free grid. A fixed protected tube of positive
+area would instead have to be removed with its actual projection.
+
+For each rectangle $Q$ choose one of its neighboring trimmed cells.
+Its tangential copy on the boundary of that cell is a compact subset
+of $O_0$. Translate $Q$ in the normal coordinate, stopping a small
+positive distance \emph{before} this boundary, so that the translated
+copy lies in $O_0$. The entire straight sweep from the face to this
+copy is compact in the open prism. It avoids the protected arcs
+and both closed cells. Every such sweep admits a slightly larger
+support in the free four-dimensional product, with disjoint supports
+for the finite selection. Write $l(u)$ for the signed normal
+displacement, constant near both ends. For normals in order $t,x,y$
+use respectively the Hamiltonians
+\[
+ l'(u)(I-I_0),\qquad -l'(u)(y-y_c),\qquad l'(u)(x-x_c)
+\]
+times a bump equal to one on a neighborhood of the sweep. The constants
+$x_c,y_c$ may be chosen in the corresponding rectangle. Indeed
+$\iota_YG=-dg$ gives the respective velocities $l'\partial_t$,
+$l'\partial_x$, $l'\partial_y$ on the plateau. The initial plate stays
+at $I_0$, inside both physical radial faces under the true reference
+embedding. The sum of the generators fixes open germs of all the
+prescribed cells and arcs. Compactness, openness of $O_0$, and smooth
+dependence give a two-sided neighborhood of each plate that also
+passes. The subsequent physical field is the old one. Its endpoint
+acts on these new labels after the displayed translation. Cartan's
+formula for the combined gauge gives the relative primitive; on
+the protected germs the entire added jet is zero. This proves
+the simultaneous statement without equating the two endpoint
+labelings on a newly moved plate.
+\end{proof}
+
+There is an additional gain in a guard normal to the native time.
+Over any of the compact tangential rectangles just selected, fix a
+compact time interval $K$ strictly between the two trim boundaries.
+An increasing diffeomorphism $f$ of the guard interval, equal to
+the identity near both boundaries, can send $K$ into a short interval
+of the successful adjacent collar. To construct it, prescribe a
+strictly positive derivative with the required integrals on the
+two complementary intervals and on $K$, smoothing with strict slack.
+The interpolation $f_u=(1-\lambda(u))\mathrm{id}+\lambda(u) f$ has
+velocity $v_u=\partial_u f_u\circ f_u^{-1}$. Localize $v_u$ in $W=(x,y)$,
+keeping it on the rectangle, and use the compactly supported generator
+$(I-I_0)v_u(t,W)$ on a radial plateau. Along $I=I_0$ the actual
+reference equations are $\dot t=v_u$, $\dot W=0$, $\dot I=0$. On a
+neighborhood where the tangential cutoff is constant the lift is
+\[
+ (I-I_0,t,W)\longmapsto
+ \big((I-I_0)/\partial_t f_u(t), f_u(t),W\big).
+\]
+This sends the whole compact subinterval to passing labels. It has a
+strictly positive, possibly small, two-sided thickness for this one
+choice. Compression of $t$ enlarges the radial derivative by its
+reciprocal. It gives no uniform radial allowance as $K$ tends to the
+whole guard. For transverse-normal faces the translation proof gives
+the plates and some two-sided width; the same time-compression
+formula does not apply there. Portions over grid edges and the
+remaining intervals in the guards still need a common transport.
+
+\paragraph{Normal speed averaged over each wall.}
+In the coordinates of the auxiliary flow $L_u=\widehat\Phi_{u,a}$ of
+Section~\ref{sec:grid-passages}, use $K$ for its initial radial coordinate.
+These walls belong to the auxiliary gauge defining them. Including
+the new face motions in the auxiliary flow would require reading its
+cutoff and normal defects on the resulting pair.
+Set $\Lambda=L_u^*\Psi_u^*A_{1-u}$ and $\beta=L_u^*((1-\kappa)\alpha)$.
+Cartan's formula gives $\partial_u\Lambda=-\beta+dB^0$ for a scalar
+$B^0$ zero on the literal sides. Write $d\Lambda=dK\wedge\gamma+b$,
+$a=\Lambda|_K$, and $\mu=\gamma\wedge b>0$. For sign
+$\sigma\in\{-1,1\}$, the wall at $K=c_\sigma=I_0+\sigma w_\sigma$
+has characteristic $X_\sigma$ with
+$\iota_{X_\sigma}d\Lambda=-\sigma\,dK$. Thus
+$\gamma(X_\sigma)=\sigma$, $\iota_{X_\sigma}\mu=\sigma b$.
+Its signed defect under a pulled-back correction $\phi$ is
+$D_\sigma=w_\sigma'-\beta(X_\sigma)+X_\sigma\phi$.
+Let $Z$ be the angular rectangle and $|Z|=\int_Zdt\,dx\,dy$. Define
+\[
+ {\cal V}(u,K)=\tfrac12\left(\int_Z a\wedge b+K|Z|\right).
+\]
+Differentiation at fixed $K$ and Stokes give
+$\partial_u{\cal V}=-\int_Z\beta\wedge b$. Differentiation in $K$
+gives $\partial_K{\cal V}=\int_Z\mu$: the literal boundary term in
+$\partial_K\int a\wedge b$ is $-\int_{\partial Z}a\wedge dt=-|Z|$,
+and $\Lambda(\partial_K)=0$ there. Finally
+$\int X_\sigma\phi\,\mu=\sigma\int_{\partial Z}\phi b=0$ for a
+relative correction. Hence the following is a necessary signed test
+even in the presence of confined characteristics:
+\begin{equation}\label{eq:wall-volume-derivative}
+   \int_Z D_\sigma\,\mu
+       =\sigma\,\frac{d}{du}{\cal V}(u,c_\sigma(u)).
+\end{equation}
+For a uniform margin $m$ its right-hand side must be at least
+$m\int_Z\mu$ on \emph{each} wall. On a traversing free gap between
+consecutive held germs the sharp supremal margin from its two scalar
+values is
+\[
+ w_\sigma' +\frac{\phi_{\rm out}-\phi_{\rm in}
+                         -\int_{\rm gap}\beta}{T_{\rm gap}},
+\]
+with $T_{\rm gap}$ its own $X_\sigma$-time. Take the infimum over
+all gaps and the prescribed defect on the held parts. When the gaps
+form a smooth compact traversing family with transverse ends and
+compatible lateral collars, any strictly smaller margin is attained:
+keep the end defects, average the remaining defect with a cutoff
+equal to one in the free interior, and integrate the zero-integral
+change along each gap. The transition may be made inside a strictly
+positive end germ. For a closed orbit remove the scalar difference.
+A confined invariant measure likewise tests the averaged defect,
+with the relative measure criterion of Section~\ref{sec:middle-transport}.
+For a spatially weighted trial
+the pointwise signed partition term in Section~\ref{sec:grid-passages}
+must be included before testing the margin. Its integral with the
+weighted scalar derivatives telescopes to the one actual endpoint
+difference on each chord. The new transported plates do not measure
+$\beta(X_\sigma)$ on the remaining transition of either wall.
+
+\paragraph{A disk correction with both ends prescribed.}
+Suppose the trial disk strip of Section~\ref{sec:grid-passages}
+has complete characteristic transport $H_u$ between its two faces.
+Let $H_a$ be the reference transport and $a_-,a_+$ the prescribed
+face identifications from the reference to the trial, with their
+area forms matched. In characteristic coordinates on a free
+window $L$ the strip has a normal collar with form
+$dn\wedge d\ell+\omega_u$, where $\omega_u$ is its incoming
+disk form. Choose the transverse normal to pair to one with the
+characteristic tangent $\partial_\ell$ and to zero with both disk
+directions. Normal contraction and the relative Moser argument
+then give the displayed form on a thinner collar
+\cite[Theorem~7.4]{CannasDaSilva2006Lectures}. The available
+signed widths $w_-,w_+$ of this actual chart must be measured
+inside the original band. On the graph $n=h(\ell,z)$ the
+characteristic is $\partial_\ell+X_h$ with
+$\iota_{X_h}\omega_u=d_Dh$. Its disk map must be
+\[
+ C_u=H_u^{-1}a_+H_a a_-^{-1},
+\]
+since the resulting far map on the marked initial disk is $H_u C_u$.
+Use a generating path relative to the disk side, stationary at the
+slot ends, with $-w_-<h<w_+$. The full comparison on the two
+face collars, side and corners must follow that characteristic
+identification. Tangential closedness of the material gauge
+covector then follows from stationarity of the pulled-back curvature.
+A common potential further requires its closed periods and all
+anchored integrals, and agreement of its full ambient differential
+on held germs. With these checks one extends the tangential potential
+in the normal direction using the prescribed normal derivative.
+This construction compares disks on an open physical collar.
+
+There is a necessary width even if increasingly oscillatory
+Hamiltonians are allowed. For $d\theta=\omega_u$, normalize
+$dS=C_u^*\theta-\theta$ by $S=0$ on the disk side. Integrating
+$h+\theta(X_h)$ along the Hamiltonian paths gives $S$. Since
+$\theta(X_h)\omega_u=h\omega_u-d(h\theta)$ and $h=0$ near the side,
+area preservation gives
+\begin{equation}\label{eq:strip-signed-width}
+ -2\int_{L\times D}w_-\,d\ell\,\omega_u
+ <\int_D S\,\omega_u=2\int_{L\times D}h\,d\ell\,\omega_u
+ <2\int_{L\times D}w_+\,d\ell\,\omega_u .
+\end{equation}
+For an explicit check on the true native interval take two disjoint
+time bumps of equal integral, let $\delta$ be their difference, and
+$B(t)=\int_l^t\delta$. A radial graph $e(u)\delta(t)k(z)$ with
+$k$ supported away from the disk side has the ambient extension
+\[
+ (I,t,z)\longmapsto
+ (I+e\delta k,\ t,\ \varphi_k^{\,eB(t)}z).
+\]
+The extra mixed terms cancel because $\iota_{X_k}\omega=d_Dk$.
+The reference gauge $-e'(u)B(t)k(z)$ on a plateau generates this
+map and vanishes near both faces and the side. A small parameter
+bump $e$ fits both radial margins and returns the whole tube to
+its original labels. This checks the anchored disk construction on
+the native interval. Its use in the active middle needs the actual
+disk forms, both holonomies and the widths there.

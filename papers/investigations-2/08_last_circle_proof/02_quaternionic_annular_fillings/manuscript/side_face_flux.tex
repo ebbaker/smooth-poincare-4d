@@ -81,3 +81,211 @@ The physical $U,V$ and both rim and inverse estimates still have
 to be evaluated on that graph. The available core data give neither
 a sufficiently small outward flux on a pair of guard faces nor a
 certified physical derivative bound for~\eqref{eq:side-area-to-hit}.
+
+\paragraph{Displaced heights read directly from the angular aperture.}
+Let $P_s$ be the projection to $(t,x)$ of the closed E57 angular
+aperture $U$ at $I_0$ in the first E59 product. We use the whole
+aperture, including its interior; its radial lifts clear the
+side faces of the buffered product. At radius $r$ its projection is
+\begin{equation}\label{eq:side-angular-shadow}
+ P_r=\{(t,(r/s)x):(t,x)\in P_s\}.
+\end{equation}
+Indeed $W(r,n)=(r/s)W(s,n)$ at fixed marked direction and $t$ is
+unchanged. A physical column strictly outside $P_r$ lies in a
+literal neighborhood of its entire $y$ interval, so its true side
+flight is $\partial_y$ on the same ball.
+
+\begin{proposition}\label{prop:angular-side-entry}
+Choose a sign $\epsilon$ with $M=\max_{P_s}\epsilon x>0$.
+For any $I_-\!<I_*<I_0$ in the physical slab set
+$k_*=\sqrt{I_*/I_0}$. For $k_* M<\beta<M$ the region
+$\epsilon x>\beta$ admits a smooth relative inward launch, flat
+at the adjacent time and outer side collars. At every such label the
+true upper data are $(I_0+D,p)$ at elapsed time $b-a$.
+This region contains an open part of the interior of $P_s$.
+\end{proposition}
+\begin{proof}
+Put $D=(I_*-I_0)\chi_t(p)\chi_x(x)$ with smooth cutoffs in $[0,1]$.
+Choose $\chi_t=1$ about the time projection of $P_s$, and choose
+$\chi_x=1$ through $\epsilon x=M$, decreasing only beyond $M$ in
+the available outer collar. Take the cutoffs zero near their
+respective physical faces. On the plateau of both cutoffs
+$\epsilon x>k_*M$ excludes $P_{\sqrt{2I_*}}$. Off the time plateau
+the time is outside the aperture whenever the cutoff is less than
+one; beyond $M$ every used radius is at most $s$ and clears it.
+Thus the full column is literal. Projection of the open aperture
+is open and dense in $P_s$, proving the asserted interior overlap.
+Both radial margins throughout are at least
+$\min(I_*-I_-,I_+-I_0)>0$. The lower lift and upper contraction
+at fixed $p$ in their actual literal rims stay in the same radial
+interval. Here $U_{\rm out}=D\le0$, $V=p$, $P=D$, $B_1=0$.
+For the identity clock the two rim derivative costs and the later
+inward envelope $\max(0,D,P,|P-D|)$ all vanish. This is a regional
+statement; the graph has an inner edge at $\epsilon x=\beta$.
+\end{proof}
+
+There is a restriction on any attempt to continue this argument
+using only angular exclusion. For a smooth lower graph flat near
+the $x$ ends put
+\[
+ X_p(x)=sx/\sqrt{2(I_0+D(p,x))}.
+\]
+At fixed physical $p$ it fixes both endpoints of the physical
+$x$ interval. Every open interval $J$ in the original projected
+aperture at $p$ is covered. In fact
+\begin{equation}\label{eq:side-forced-shadow}
+ |X_p^{-1}(J)|\,\max_x|\partial_x X_p|\ \ge\ |J|.
+\end{equation}
+The image of a set under a Lipschitz map on the line has length
+at most the Lipschitz constant times the length of the set.
+The same bound holds for unions of open intervals, even if the
+angular projection folds. At such labels the proposed literal
+line meets the allowed aperture somewhere within the true $y$
+range by \eqref{eq:side-angular-shadow}. There is a derivative-free
+test as well: if $J=[A,B]$ lies inside this open projection and
+every physical radius has $r/s\in[k_-,k_+]$, all labels $x$ in
+the interior of $\bigcap_{k\in[k_-,k_+]}k[A,B]$ meet the aperture
+at every allowed height. This intersection may be empty for an
+off-axis interval. The surjectivity bound still forces a region
+on which angular exclusion alone gives no answer. Membership
+in the smaller actual support of $Z-\partial_y$, or loss of
+a flight there, requires additional physical information.
+
+\paragraph{Selecting both radial guards by bulk integration.}
+At fixed $x$, take disjoint closed intervals of admissible guard
+radii $G_-,G_+$ strictly inside the physical boundaries, with the
+whole proposed launch disk between them. Choose one guard uniformly
+in each interval and independently. Let
+$w(I)=\Pr(j_-\le I\le j_+)$ and integrate in $(t,y)$ over the
+reachable rectangle $R$ up to elapsed time $H>b-a$.
+The full physical rectangle always suffices. Averaging
+\eqref{eq:side-leak} and its speed-deficit version shows some
+guard pair has bad launch area on the tested disk at most
+\[
+ \begin{split}
+ &\frac{1}{|G_-|}\int_{G_-\times R}[-q]_+
+ +\frac{1}{|G_+|}\int_{G_+\times R}[q]_+\\
+ &\quad+\min\left\{\frac{\int w(I)h}{H},
+                   \frac{\int w(I)(h-p_t)_+}{H-(b-a)}\right\}.
+ \end{split}
+\]
+All integrals use $dI\,dt\,dy$ at this $x$, with the weighted
+integrals over both guard windows and the region between them,
+and over $R$. The expectation of the minimum is at most the smaller
+expectation. For a cropped $R$ one retains both signed outflows;
+the zero boundary integral used for full faces need not hold.
+Compare this bound with the area of a disk, then apply
+\eqref{eq:side-area-to-hit} with the worst original radial
+clearance of the windows. Strict overshoot and a flow derivative
+bound are essential for concluding return at the chosen center.
+No such bulk enclosure is recorded for the remaining core.
+
+\paragraph{The field tested on one entire lower graph.}
+There is a more intrinsic way to start the continuation into the core.
+Fix one smooth relative height $D(p,x)\le0$ with strict radial
+clearance. For $z=(p,x)$ consider the straight reference line
+$c_z(\ell)=(I_0+D(p,x),p,x,a+\ell)$ and set
+\[
+ \mathcal O_D=\{z:\ Z(c_z(\ell))\ne\partial_y
+                     \text{ for some }0<\ell<b-a\},\qquad
+ K_D=\overline{\mathcal O_D}.
+\]
+This projection depends on the chosen graph. It uses values of the
+actual field on its straight lines and can be smaller than the
+projection taken over the entire radial slab.
+
+\begin{proposition}\label{prop:graph-side-defect}
+There is an open neighborhood of $\partial K_D$ on which the chosen
+height returns, clears both original radial faces, and satisfies the
+three strict clock tests locally with the identity clock. If
+$\mathcal O_D$ is nonempty, this neighborhood contains open sets of
+flights that actually encounter $Z\ne\partial_y$. If
+$\mathcal O_D$ is empty the graph returns everywhere with
+$U_{\rm out}=D$, $V=p$, and zero later inward envelope.
+\end{proposition}
+\begin{proof}
+The nonzero set is open in the label rectangle. Its closure is compact
+in the free interior by the literal time and transverse collars.
+Outside $K_D$ and at its boundary the entire reference line is a
+solution. It reaches $b$ at elapsed time $b-a$ and overshoots in the
+real straight upper rim. Two-sided radial clearance and transversality
+give smooth first-hit data on an open neighborhood of the compact
+boundary. On the open exterior of $K_D$ the three smooth differences
+$U_{\rm out}-D,\ V-p,\ \tau-(b-a)$ vanish. All their jets vanish on
+$\partial K_D$ by continuity, regardless of the regularity of that
+boundary. There $P=D$, $B_1=0$ and $M=0$. Compactness gives a
+smaller neighborhood with strict margins in
+\eqref{eq:displaced-joint-clock}, with $\xi=p$ and the true positive
+rim widths and later-slot budget. Each boundary neighborhood meets
+$\mathcal O_D$. At a returning label in that open set the physical
+orbit must encounter a nonliteral vector before the hit: a flight
+with vector constantly $\partial_y$ follows exactly $c_z$ by
+integration, contradicting its defining defect.
+\end{proof}
+
+There is also a complete transverse section in this argument. If
+$\mathcal O_D$ is nonempty, take $x_e=\sup\{x:(p,x)\in\mathcal O_D\}$.
+Every label on $x=x_e$ is a straight return and all jets of its
+exit agree with the model by the open exterior half-strip.
+Compactness over the entire physical time interval gives a strip
+about $x_e$ with all times returning and strict identity-clock
+margins. There are genuinely nonliteral flights on the inner side
+arbitrarily close to $x_e$. This does not determine the width of
+this strip or place it a measured distance beyond the earlier
+full-slab collar. On the rest of the graph a finite sufficient
+test uses ordinary physical elapsed time. For a short upper
+extension $\gamma>0$ let $H=b-a+\gamma$ and take a growth bound
+$K$ for the physical field on a tube about $c_z([0,H])$. Up to
+first failure, variation of the flow gives
+\begin{equation}\label{eq:straight-flight-defect}
+ |\Phi_\ell(c_z(0))-c_z(\ell)|
+ \le\int_0^\ell e^{K(\ell-s)}
+                  |Z(c_z(s))-\partial_y|\,ds .
+\end{equation}
+It follows by subtracting the reference velocity and applying
+Gr\"onwall's inequality. If this bound for all $\ell\le H$ is strictly
+less than the two radial margins, the tube radius and the overshoot,
+the true label hits by $H$ with both radial clearances. Use the
+straight extension and the invariant time faces in making the
+comparison up to first hit. To read the jets at the same $H$, also
+reserve room for the resulting error beyond the reference endpoint
+in the genuine upper rim. In the coordinate order $(I,t,y)$ at
+fixed $x$ the line residual is $(q,-p_y,p_t-h)/h$.
+Suppose the bound gives $\varepsilon$ on a buffered set of launch
+labels, and a bound $B_2$ for the label Hessian of the endpoint
+error is available there from the actual second variational equation.
+A centered difference with both labels in the buffer bounds each
+first error derivative by $\varepsilon/l+B_2l/2$ for step $l$.
+In physical units let $e_0$ bound $|U_{\rm out}-D|$ and $e_1$ bound
+both $|V_p-1|$ and $|V_x|$. With $d=\sup|D|+e_0$ the identity
+clock needs only
+\[
+ d e_1<L_r,\qquad W(e_0+d e_1)<2T_*d_* .
+\]
+Indeed its lower load vanishes, $|U_{\rm out}V_x|\le d e_1$,
+and for $D\le0$ the exact inward envelope is $|U_{\rm out}V_p-D|$.
+These are sufficient estimates for the actual possibly folded
+arcs, with $W$ the tested time length. Neither the line defect
+nor the two guard-window fluxes have a certified enclosure on the
+whole remaining graph.
+
+For flat entry a zero of the measured outgoing height is useful even
+at an upper fold. At any returning $D=0$ label with $U_{\rm out}=0$,
+both $P=U_{\rm out}V_p$ and $B_1=U_{\rm out}V_x$ vanish, independently
+of the derivatives of $V$. Strict return and the three identity-clock
+margins persist on a neighborhood. Moreover, on any fixed $x$ for
+which the entire flat time section is known to return, its embedded
+upper arc either lies on $I=I_0$ or has heights of both signs. Indeed
+Stokes on the swept section gives $\int U_{\rm out}\,dV=0$.
+Close the embedded arc to a Jordan curve along the two time faces
+and a horizontal segment strictly below its minimum height and the
+baseline. The literal end germs give the same closing path for the
+flat arc. Green's formula identifies their signed area difference
+with $\int U_{\rm out}\,dV$, with the common orientation. If the
+arc is entirely above the baseline with a strictly higher point,
+its lower region contains the flat lower region and also an open
+set above the baseline. The difference is strictly positive.
+Reflection gives the other sign. The argument allows reversals of
+$V$. A nonflat complete section thus has a zero between positive
+and negative interior labels. The original ball has no measured
+nonflat upper arc on the unresolved core.

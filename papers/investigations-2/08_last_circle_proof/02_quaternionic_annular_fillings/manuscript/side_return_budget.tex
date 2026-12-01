@@ -279,3 +279,49 @@ inequalities test both rims and the envelope with the same clock,
 even where $V_p=0$. At $P=0$ the upper test requires
 $B_1>-L_r$. The actual folded arcs on a full core graph remain
 unmeasured.
+
+\paragraph{A simultaneous test for the three clock budgets.}
+Fix a strictly returning graph and its two upper derivatives on
+$Q=J_x\times J_0$. Here $W=|J_0|$ is the active time length, with
+spare literal ends for retiming. If positive-width time collars are
+fixed in advance, use the free interval in the retiming argument.
+Set $m=WM/C_*$ and use coordinate order $(x,p)$. For $\xi=p+u$
+the normalized margins in \eqref{eq:displaced-joint-clock} are
+$b_i+v_i\cdot\nabla u$, with
+\[
+\begin{array}{c|c|c}
+ i&v_i&b_i\\ \hline
+ \ell&(D/L_\ell,1)&1\\
+ r&(-P/L_r,1+B_1/L_r)&1+B_1/L_r\\
+ s&(0,1)&1-m .
+\end{array}
+\]
+Let $\mathcal U$ consist of smooth variations zero on the held collars.
+A necessary and sufficient test for a strict common clock is
+\begin{equation}\label{eq:clock-three-measures}
+ \min_\mu\sum_i\int_Q b_i\,d\mu_i>0,\qquad
+ \sum_i\int_Q v_i\cdot\nabla u\,d\mu_i=0\quad(u\in\mathcal U).
+\end{equation}
+The minimum runs over nonnegative measures of combined mass one
+satisfying the second condition. A strict clock has a uniform positive
+margin. Conversely, if its affine space of residuals misses the open
+positive cone in $C(Q)^3$, separation supplies a nonzero positive
+functional annihilating all the allowed derivatives and with
+nonpositive baseline value. Represent it by measures and normalize.
+The feasible measures form a weakly compact set containing a point
+mass on a held collar, so the minimum exists.
+
+For example a path joining held points $A,B$ with velocity
+$\sum_i a_i v_i$, $a_i\ge0$, and positive total weight must satisfy
+\[
+ p(B)-p(A)>\int a_s m\,d\ell .
+\]
+This follows by integrating the three strict inequalities. A closed
+path uses zero on the left. One path can test the slot cost on
+different $x$ columns and cross an upper fold where $V_p=0$.
+The identity clock works on the regional
+Proposition~\ref{prop:angular-side-entry} and, by the small upper
+jets, on a sufficiently narrow original projected collar. The
+remaining core needs the full returning graph and its upper
+derivatives. Proposition~\ref{prop:displaced-slice} gives a separate
+criterion for a bounded absolute inverse on a full displaced graph.

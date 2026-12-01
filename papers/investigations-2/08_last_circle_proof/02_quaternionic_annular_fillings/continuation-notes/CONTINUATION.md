@@ -44,3 +44,5 @@ After R33–R37 use the [middle overlap, outer flights and folded side-cut hando
 After R38–R39 use the [interior transport, finite core flights and upper-arc handoff](RESUME_CORE_FLIGHTS_AND_UPPER_ARCS_20261201.md).
 
 After R40–R42 use the [middle cell gauges, returning side heights and native late-area handoff](RESUME_MIDDLE_CELLS_AND_DISPLACED_ENTRY_20261201.md).
+
+For work after R48 use the [face rectangles and actual graph-return handoff](RESUME_FACE_RECTANGLES_AND_GRAPH_RETURN_20261201.md). It supersedes the [R45 grid and side-flux handoff](RESUME_GRID_PASSAGES_AND_SIDE_FACE_FLUX_20261201.md).
