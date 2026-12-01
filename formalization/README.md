@@ -8,6 +8,8 @@ recognition, zero circles and enclosing spheres, signed estimates, marked
 currents, signed surface tests, and boundary action under deformation. Both series use the pinned Lake package. The [original blueprint](blueprint/README.md) follows the
 curvature and marked-cut program.
 
+The second series also has a dedicated [quaternionic annular fillings project](investigations-2/research-overview/02_OVERVIEW.md), with five proof investigations and a [numbered progress register](investigations-2/research-progress/02_REGISTER.md).
+
 **Edition 07 · FOT-E54 · 27 November 2026.** The wider native switch exceeds the entry budget. The returned HMP tube admits a relative trace comparison and the capped Euclidean core has a directly computed Euler integral. [Assessment](investigations/reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Verification](investigations/research-progress/handoffs/ED07_E54_VERIFICATION_20261127.md)
 
 **27 November 2026 · Edition 07, FOT-E53.** The exact long-cuff width-1/16 trial exceeds both signed energy budgets. The marked meridian, two positive round caps and one buffered Euclidean truncation have geometric realizations. [Assessment](investigations/reviews/ED07_E53_GEOMETRIC_INSTANCES_AND_FIXED_WIDTH.md) · [Public verification](investigations/research-progress/handoffs/ED07_E53_VERIFICATION_20261127.md)

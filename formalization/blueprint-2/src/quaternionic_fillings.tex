@@ -1,0 +1,293 @@
+\section{Quaternionic annular fillings}
+These are formalization targets from Baker's manuscript of 1 December 2026.
+The five owners of these targets are investigations 07--11. The statements
+use the given smooth compactification at the pole. The relative splitting
+and puncture-extension steps have the same owners as in the first chapter.
+
+\begin{definition}[The marked primitive and its curvature]
+\label{qaf:real-curvature}
+Let $p$ have a positive chart $y$ on a closed oriented smooth homotopy
+four-sphere $M$. Put $X=M\setminus\{p\}$ and $x=y/|y|^2$. In increasing
+raw coordinates put $\beta=(dx^{12}-dx^{34})/\sqrt2$ and
+$\lambda_\infty=\iota_{E_x}\beta/2$.
+A marked filling is a smooth real one-form $A$ on $X$ equal to this
+primitive on the held tail, with $dA\wedge dA>0$ in the orientation of $M$.
+Inversion reverses orientation, so $\beta^2=-d^4x$ has positive physical sign.
+On an overlap with transition $T$, the transported curvature is $T^*dA$.
+Adding $df$ preserves it. Recovering a gauge from equal curvatures requires
+exactness of the closed primitive difference on that overlap.
+\end{definition}
+
+In a positive flat chart the three radial Hopf primitives $\lambda_j$
+also give
+\[
+ \left(d\sum_j u_j(r)\lambda_j\right)^2
+   =(2|u|^2+r\langle u,u'\rangle)\,d^4z .
+\]
+A path of constant nonzero length may rotate its direction. To glue a
+whole atlas, equality of all overlap curvatures gives a smooth closed
+form. Vanishing of $H^2_{\rm dR}(X)$ supplies a global primitive.
+If the glued curvature equals $\beta$ on a neighborhood of the held
+tail with room for a cutoff, its primitive differs there from
+$\lambda_\infty$ by a closed one-form. Vanishing of $H^1_{\rm dR}$
+on the end collar gives a single-valued gauge restoring the prescribed
+primitive on the tail.
+
+\begin{lemma}[Two Euclidean Hodge stars]
+\label{qaf:two-stars}
+\uses{qaf:real-curvature}
+For an orientation-preserving invertible transition derivative with
+singular values $s_1\ge s_2\ge s_3\ge s_4>0$, a nonzero curvature
+self-dual for both flat stars exists at that point if and only if
+$s_1s_4=s_2s_3$. For a specified incoming curvature the test is its
+own negative projection after pullback.
+\end{lemma}
+
+\begin{proposition}[Right Fueter equation and integral]
+\label{qaf:fueter}
+\uses{qaf:real-curvature}
+Encode $A$ in positive coordinates by $a=A_0-\sum_{i=1}^3 A_i e_i$.
+The real row of $D_R a=\partial_0a+\sum_i(\partial_i a)e_i$ is the
+divergence and its cyclic imaginary rows are $-F_{0i}+F_{jk}$.
+For a $C^1$ field near the closure of a bounded smooth Euclidean domain,
+the right Cauchy--Fueter formula with $K(w)=\bar w/(2\pi^2|w|^4)$ gives
+the boundary integral of $a n K$ minus the volume integral of $(D_Ra)K$
+at each interior point. A construction from freely supplied data would
+add a compatible trace, agreement on the incoming open collar and
+first-derivative control of the decoded real field.
+\end{proposition}
+
+\begin{proposition}[Transport to the original second belt]
+\label{qaf:native-seam}
+\uses{qaf:real-curvature}
+On the original minus Miller--Schupp north chart the transported end
+curvature has a nonzero negative projection for the receiving Euclidean
+star, and strictly positive square throughout the opening box, whose
+open subbox $\xi>17/64$ extends past the pole chart. In the second signed attachment, put $u=1+s$, $\epsilon=1/16$,
+$\phi=2\pi/3+\epsilon u n_3$, $\rho^2=|q_{\rm planar}|^2+\phi^2$.
+Its square in $ds\wedge dt\wedge dA_n$ has coefficient
+$2\pi\epsilon^3\phi u^2\rho^{-8}$, above $10^{-7}$ throughout
+$-1/32\le s\le1/8$. It extends over the restored cradle. In the original
+disk--sphere cap its norm is unbounded near every point of the second belt.
+\end{proposition}
+
+\begin{proposition}[Failure of the specified native cutoff]
+\label{qaf:native-cutoff}
+\uses{qaf:native-seam}
+For the manuscript's primitive interpolation from the Cartesian cap
+$J_-((a,b),n)=((2+a)n,-b)$ to the north primitive, with its fixed flat
+step and gauge, the square is negative at $(s,t,n)=(-1/64,0,e_3)$.
+The derivative of the cutoff multiplies the full primitive difference.
+\end{proposition}
+
+\begin{proposition}[Classes on the complete marked surgery cut]
+\label{qaf:cradle-cap}
+\uses{qaf:real-curvature}
+In the signed product marking of $T=S^1\times S^2$, the full boundary
+tensors of positive two-forms on $S^1\times D^3$ and $D^2\times S^2$
+have disjoint positive homotopy classes. Their tangential traces likewise
+belong to disjoint homotopy classes of nowhere-zero two-forms. This
+topological obstruction already holds without closedness. The comparison
+glues to the ordinary auxiliary $S^4$, whose tangent bundle admits no
+almost complex structure.
+\end{proposition}
+
+\begin{proposition}[Changing the cap on a specified sector]
+\label{qaf:changed-cap}
+\uses{qaf:native-seam}
+A change of Cartesian cap chart gives one smooth primitive of positive
+square on a connected open region containing the marked end, opening box
+and entire original second cap. It agrees literally with the incoming
+primitive on a neighborhood of the sector $-1/32\le s\le1/8$,
+$3/56\le t\le5/56$, $n_3>0$, $n_1^2+n_2^2\le1/64$. The target isotopy
+can be supported in the ball of radius $7/2$ and the cap volume through
+$u=75/64$ is then at most $128\pi^2$. Whole-exterior assembly would
+also require compatible fields on the first cap and remaining faces.
+\end{proposition}
+
+\begin{proposition}[End-relative tangent frame]
+\label{qaf:relative-frame}
+\uses{qaf:real-curvature,m2:pole-inversion}
+The oriented frame $(\partial_{x^1},\partial_{x^2},
+\partial_{x^3},-\partial_{x^4})$ extends smoothly over $X$ with literal
+agreement on the held tail, allowing collar room. In the ordered
+spin action $v\mapsto avb^{-1}$ the two clutch degrees are $(1,-1)$.
+The corresponding pointwise positive tensor provides the alternating
+symbol of a formal jet.
+\end{proposition}
+
+\begin{theorem}[A marked primitive on two punctures]
+\label{qaf:two-punctures}
+\uses{qaf:relative-frame}
+For each ordinary $q$ outside a slightly enlarged closed tail there is
+a smooth real $A$ on $M\setminus\{p,q\}$, fixed near the tail, with
+$(dA)^2>0$. On the stated native example both disjoint cap primitives
+may also be prescribed near their closed caps at the specified choice of $q$.
+Use the relative open invariant first-jet theorem with nondegeneracy of
+either sign, a positive starting section genuine near the closed held
+sets, and an exit to infinity in every free component. Positivity then
+persists along the homotopy.
+\end{theorem}
+
+\begin{lemma}[Exit after restoring the point]
+\label{qaf:one-ended-obstruction}
+In $X$, the free component behind the held tail has compact closure.
+Filling $q$ removes the exit used by the relative theorem. This proves
+failure of that hypothesis for these data.
+\end{lemma}
+
+\begin{lemma}[A primitive on a round sphere]
+\label{qaf:averaged-primitive}
+A smooth closed two-form $\omega$ on the round $S_s^3$ has a smooth
+primitive $a$ with $\|a\|_\infty\le\pi s\|\omega\|_\infty$ in the
+physical metric.
+\end{lemma}
+
+\begin{proposition}[A dyadic shell in a positive chart at the ordinary point]
+\label{qaf:shell}
+\uses{qaf:averaged-primitive,qaf:real-curvature}
+Let $A_e$ be a smooth positive exact exterior primitive. On
+$s\le r\le2s$ assume $\|dA_e-F_0\|_{\rm op}\le\varepsilon$ with
+constant $F_0^2>0$ and $(1+2\pi)\varepsilon<s_{\min}(F_0)$. There is a
+smooth positive replacement equal to $\iota_EF_0/2$ near the closed
+inner ball and to $A_e$ near the outer sphere and beyond.
+\end{proposition}
+
+\begin{lemma}[Matching tangential curvatures on a sphere]
+\label{qaf:collar}
+\uses{qaf:real-curvature}
+If a smooth positive cap on a neighborhood of the closed ball and a
+smooth positive exterior have equal pulled-back tangential curvature on
+$S_s^3$, a two-sided collar Moser flow and a single-valued gauge give a
+positive replacement with literal exterior primitive on an open collar,
+preserving the cap germ at the center.
+\end{lemma}
+
+\begin{proposition}[An exact Hopf trace]
+\label{qaf:hopf-ball}
+\uses{qaf:collar}
+Put $\sigma=dx^{12}+dx^{34}$ in the positive chart at $q$,
+$\alpha=j_1^*(\iota_E\sigma/2)$ and $j_s(n)=sn$. If
+$j_s^*dA_e=d(h\alpha)$ for a smooth positive function $h$ on the unit
+sphere, a smooth positive ball fills this cut with the given exterior
+primitive. The Hopf quotient fixes $h$ and the Reeb equations check
+the two remaining components.
+\end{proposition}
+
+\begin{theorem}[A single tangential measurement]
+\label{qaf:one-cut}
+\uses{qaf:averaged-primitive,qaf:collar}
+Let $b=j_s^*dA_e$. If for some $c>0$,
+$\|b/(cs^2)-d\alpha\|_{\infty}\le1/10$ on the whole unit angular
+sphere, there is a positive exact replacement with literal exterior
+primitive on a collar. The preliminary cap has Cartesian square
+density above $c^2/14$ before the collar diffeomorphism.
+\end{theorem}
+
+\begin{corollary}[A prescribed angular complement]
+\label{qaf:aperture}
+\uses{qaf:relative-frame,qaf:two-punctures}
+Fix a positive chart and radius with $\overline{B}_{2s}$ clear of all
+held data. For every open round angular disk $D$ of radius in $(0,\pi)$
+and every $c>0$, some twice-punctured solution has the literal primitive
+$c\iota_E\sigma/2$ near the closed sector $3s/4\le r\le5s/4$ over
+$S^3\setminus D$. The free component still has an exit through $D$.
+Its choice of primitive may depend on $D,c$.
+\end{corollary}
+
+There is a fillable ordinary example whose distortion at two angular
+points gives error at least $(k^2-1)/(k^2+1)$ for every positive
+comparison scale, even with the deformation supported in a small disk.
+Conversely, if a given disk-supported angular isotopy brings the actual
+trace within the one-cut bound, its radial extension and inverse return
+the filled primitive to the original exterior marking.
+
+\begin{proposition}[The signed volume budget]
+\label{qaf:flux-budget}
+\uses{qaf:real-curvature,qaf:averaged-primitive}
+Write $\mathcal H(b)=\int_{S^3}\gamma\wedge b$ with $d\gamma=b$ in the
+outward orientation of the ordinary ball. For the compact region $K$
+with $\partial K=H_{R_*}-S_s$,
+$\mathcal H(j_s^*dA)=\pi^2R_*^4/2-\int_K(dA)^2$.
+A positive exact ball implies strictly positive helicity. An
+orientation-preserving reparametrization preserves its value. When
+$b/\mu-d\alpha$ vanishes off $D$, where $\mu=cs^2$, its uniform
+unit-angular norm $\delta$ satisfies
+\[
+ \mathcal H(b)/\mu^2\ge \pi^2-\operatorname{vol}(D)(\delta+\pi\delta^2).
+\]
+\end{proposition}
+
+\begin{proposition}[Attainable flux on the native cut]
+\label{qaf:flux-range}
+\uses{qaf:aperture,qaf:flux-budget}
+On the original native cut at $q=((0,3),e_3)$, $s=1/128$, with $c=1$,
+the specified disk of angular radius $1/16$, and the two Cartesian
+cap primitives held on neighborhoods of variable width, the helicities
+are exactly $(-\infty,U)$, where
+\[
+ U=\pi^2R^4/2-34\pi^2-\tfrac12((5s/4)^4-s^4)\,
+          \operatorname{vol}(S^3\setminus D).
+\]
+Positive free volume excludes the upper endpoint. Prescribing a remote
+ball first forces the flux below a chosen value. Releasing this extra
+prescription and transporting finitely many free balls through the
+aperture on that same solution supplies the intermediate values.
+\end{proposition}
+
+\begin{corollary}[Realizing the signed Hopf flux]
+\label{qaf:hopf-flux}
+\uses{qaf:flux-range,qaf:flux-budget}
+Some native exterior realizes
+$\int_D j_s^*(A\wedge dA)=s^4\int_D\alpha\wedge d\alpha$ and can still
+have negative flux on every sufficiently small concentric cut. With
+only the tail and thick angular complement held, the scalar realization
+also holds on each smooth type at sufficiently small radius. The
+changed-cap variant uses its own protected-volume bound.
+\end{corollary}
+
+\begin{proposition}[Small primitive error with uncontrolled tangential derivative]
+\label{qaf:oscillation}
+On a Hopf coordinate patch compactly inside the free disk, write
+$\alpha=(dt+x\,dy)/2$. There are smooth disk-supported diffeomorphisms
+$g_N$ with exact Hopf disk flux and
+$\|g_N^*\alpha-\alpha\|_\infty=O(N^{-1/2})$, yet at one fixed point
+$g_N^*d\alpha-d\alpha=\sqrt N\,dt\wedge dy/2$. These examples extend
+across the ordinary ball by a radial cutoff. They test what a scalar
+flux and a uniform primitive estimate can certify.
+\end{proposition}
+
+\begin{theorem}[Reduction to one measured shell]
+\label{qaf:reduction}
+\uses{qaf:real-curvature,qaf:shell}
+Fix $M,p$, an eligible $q$, and any positive smooth coordinates at $q$.
+A marked filling on $X$ exists if and only if some marked twice-punctured
+primitive has a dyadic shell in this chart satisfying the strict estimate
+above for some positive constant $F_0$. For the forward implication
+restrict the smooth filling and use continuity at $q$ with $F_0=dA(q)$.
+In the reverse implication replace the inside of that measured shell.
+Disjoint prescriptions common to the two problems are retained.
+\end{theorem}
+
+\begin{proposition}[Recognition from a marked filling]
+\label{qaf:recognition}
+\uses{qaf:real-curvature,m2:pole-splitting,m2:pole-inversion,m2:pole-extension}
+A smooth marked filling on $M\setminus\{p\}$ gives a diffeomorphism
+$M\cong S^4$. The already constant end permits capping with the product
+pair, verifying its equal areas, integral spherical periods and the given
+local product. Relative splitting and pasting give the puncture map
+equal to $Lx$, $L=2^{-1/4}\operatorname{diag}(1,1,1,-1)$, on the tail.
+Thus its inverted germ is the smooth linear similarity
+$2^{1/4}\operatorname{diag}(1,1,1,-1)y$ at the original pole. The
+global splitting and marked pasting are outstanding formal prerequisites.
+\end{proposition}
+
+\begin{openproblem}[A fillable trace on each smooth type]
+\label{qaf:selection}
+\uses{qaf:two-punctures,qaf:one-cut,qaf:hopf-flux,qaf:oscillation,qaf:reduction,qaf:recognition}
+Can one select, on every smooth type, an exterior with one fillable
+whole trace, with the prescribed pole primitive on that same exterior?
+A verified whole-disk pinching estimate on a solution already fixed on
+the complement would suffice. The signed disk integral leaves the three
+pointwise tangential components uncontrolled.
+\end{openproblem}

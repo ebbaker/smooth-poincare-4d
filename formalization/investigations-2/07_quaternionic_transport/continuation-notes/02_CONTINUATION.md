@@ -1,0 +1,5 @@
+# First handoff · Quaternionic transport
+
+1 December 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. [Source and conventions](../research-overview/02_OVERVIEW.md) · [Packet plan](../research-plan/02_PLAN.md) · [Live register](../research-progress/02_REGISTER.md) · [Parent register](../../research-progress/02_REGISTER.md)
+
+> Upon activation, take QAF-F07-B01. Inspect the pinned real differential-form and flat six-coordinate star APIs. Freeze the ordered four Euclidean covectors, the six alternating coefficients and the right quaternionic encoding of a real one-form. Compare the affine radial model in a positive chart with the reflected and normalized marked end. Give one precise local smooth-form signature for E01 and the finite first-jet signature for E02. Record the imports, all signs, what is supplied by the chart, and the first missing adapter. Stop the decision packet when the two signatures and independent sign checks are specified. Keep the integral formula for B02 and native attachment claims with their source owner. Update the numbered register.

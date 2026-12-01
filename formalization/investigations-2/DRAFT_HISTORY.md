@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Quaternionic annular fillings setup.** Opened the numbered QAF project with five proof investigations and a [blueprint chapter](../blueprint-2/src/quaternionic_fillings.tex). The [source inventory](research-overview/02_OVERVIEW.md) fixes the working manuscript through R09. The [new register](research-progress/02_REGISTER.md) records the opening tasks, deferred imports and whole-trace selection problem.
+
 **1 December 2026 · Signed cylinder, compact core and first-cap corner.** Checked the two Schur masses, both regularized test laws, exact radial mass, local first jet and compact model and partition lemmas. The written completions and curved gain serve the original atlas. The new exterior direction reduces the corner radius. [Both editions](continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md)
 
 **1 December 2026 · Single-weight Fredholm comparison and signed corner.** Matched the original marked operator to the classical theorem, proved the local-parametrix gluing and one-sided primal/adjoint null comparisons, and tested two overlapping compact directions on the original first cap. [Two-edition handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_SINGLE_WEIGHT_20261201.md)
