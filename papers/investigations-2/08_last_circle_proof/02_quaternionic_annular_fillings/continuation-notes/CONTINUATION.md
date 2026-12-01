@@ -30,3 +30,5 @@ The activation prompt above is historical. Resume activated work from [the measu
 After the first manuscript and R08–R09, use the [exact signed Hopf flux handoff](RESUME_HOPF_FLUX_20261201.md).
 
 After R10–R13 use [the matched opening and exit-map handoff](RESUME_MATCHED_OPENING_20261201.md).
+
+After R14–R18 resume B22 from [radial scattering and the native crossing actions](RESUME_RADIAL_SCATTERING_20261201.md).

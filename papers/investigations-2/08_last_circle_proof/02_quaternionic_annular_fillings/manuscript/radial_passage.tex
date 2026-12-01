@@ -1,0 +1,392 @@
+\subsection{Passage through the fixed native opening}\label{sec:native-passage}
+
+Fix the native exterior \(A'\) of Proposition~\ref{prop:matched-small-gate}
+on the twice-punctured minus Miller--Schupp specimen at \(s=1/128\).
+Keep its seed, relocation and first signed-flux crossing fixed.
+Take the unitary chart of Section~\ref{sec:exit} about the center of
+\(D_0\), with \(I_0=s^2/2\) and
+\(Q=[-T,T]\times\overline B_L\). Write \(w=(x,y)\), \(W=x+iy\),
+\(\omega=dx\wedge dy\), \(\eta=(x\,dy-y\,dx)/2\), and
+\(\nu=dt\wedge\omega\). The physical parametrization is
+\(j(I,t,W)=e^{it}(R,W)\), \(R=\sqrt{2I-|W|^2}\).
+On a small closed radial interval about \(I_0\) the same compact
+\(Q\) lies in the regular chart. The comparator equals \(\lambda=I\,dt+\eta\)
+throughout this prism. The thick agreement away from \(D_0\) gives
+\(A'=\lambda\) on common open collars of the side and both faces.
+In particular \(\omega\) is the marked positive transverse area on
+both faces and the boundary orientation at entry is \(-\omega\).
+
+\paragraph{The actual curvature and its six coefficients.}
+Let \(g=h_{\tau_*}^{-1}\) be the fixed inverse relocation and
+\(\Omega=dA_{\rm seed}\). At \(j(I,t,W)\), the physical coordinate
+vectors, in index order \(I,t,x,y\), are
+\[
+ e_I=e^{it}(1/R,0),\qquad e_t=e^{it}(iR,iW),\qquad
+ e_x=e^{it}(-x/R,1),\qquad e_y=e^{it}(-y/R,i).
+\]
+Write \(L_j=Dg\,e_j\) and evaluate source coefficients at \(g(j(I,t,W))\).
+In an arbitrary source chart the pullback yields
+\[
+ F_{jk}=\sum_{\mu<\lambda}\Omega_{\mu\lambda}
+      (L_j^\mu L_k^\lambda-L_j^\lambda L_k^\mu),
+ \qquad A'_j=A_{\rm seed}(L_j).
+\]
+This formula includes \(F_{It},F_{Ix},F_{Iy}\) and \(F_{xy},F_{yt},F_{tx}\).
+If the source chart has a radial coordinate, its mixed coefficients
+contribute also to tangential pairs because the \(L_j\) can have normal
+components. To obtain them from a relocation velocity \(V_\tau\), solve
+\(\dot z=V_\tau(z)\) and \(\dot L=DV_\tau(z)L\) back from the physical
+point and vector at \(\tau_*\) to time zero, transporting the vectors under
+each chart change. For a cutoff field \(\chi V\) the matrix is
+\(\chi DV+V\otimes d\chi\), including the radial cutoff derivative.
+Outside its supported region the inverse and its differential are
+the identity. There the source curvature still needs evaluation unless
+the source primitive is prescribed.
+
+Write \(A'=a_I+c_I\,dI\), \(F=dA'=dI\wedge p_I+b_I\), so that
+\(b_I=d_Q a_I\) and \(p_I=\partial_I a_I-d_Qc_I\). Define
+\(\iota_{X_I}\nu=b_I\). In the indicated marking
+\[
+ p_I=F_{It}\,dt+F_{Ix}\,dx+F_{Iy}\,dy,\qquad
+ X_I=F_{xy}\partial_t+F_{yt}\partial_x+F_{tx}\partial_y .
+\]
+Closedness gives \(d_Qb_I=0\) and \(\partial_I b_I=d_Qp_I\).
+In the physical positive orientation,
+\[
+ \tfrac12 F\wedge F
+ =dI\wedge p_I\wedge b_I=\kappa_I\,dI\wedge\nu,\qquad
+ \kappa_I=p_I(X_I)>0 .
+\]
+Thus \(X_I\) is nowhere zero and \(0<m\le\kappa_I\le M\) on the compact
+prism for some constants depending on the chosen field. The literal
+germs give \(X_I=\partial_t\), \(p_I=dt\), \(c_I=0\) and \(\kappa_I=1\).
+They permit extension of \(X_I\) by \(\partial_t\) to a complete smooth
+field in the box coordinates.
+
+\paragraph{Area, residence and action.}
+The flow \(\phi_I^v\) of \(X_I\) preserves \(\nu\) and \(b_I\) by
+Cartan's formula. Integrating
+\(\partial_t F_{xy}+\partial_x F_{yt}+\partial_y F_{tx}=0\) and using
+the side collar gives signed slice area
+\(\int_{B_L}F_{xy}(t,w)\,\omega=\pi L^2\) for every \(t\).
+The longitudinal coefficient can change sign in the interior.
+
+Put \(i_\pm(w)=(\pm T,w)\) and \(z_I(v,w)=\phi_I^v(i_-(w))\).
+The side cylinder is invariant by uniqueness. An entering trajectory
+leaves forward only at \(t=T\), and then stays above \(T\) in the
+extended field. Let \(\tau_I(w)\) be its first exit time and assign
+\(+\infty\) for a missing hit. The set \(D_I^-=\{\tau_I<\infty\}\)
+is relatively open in the disk. Face transversality makes the hitting
+time and exit \(\psi_I(w)=\operatorname{pr}_w z_I(\tau_I(w),w)\)
+smooth jointly on the finite-flight domain in \((I,w)\).
+The backward hit gives the smooth inverse on the finite backward
+arrival domain \(D_I^+\). On the flight map,
+\(z_I^*\nu=dv\wedge\omega\) and \(z_I^*b_I=\omega\), since \(v\)
+is characteristic time and the entry flux is \(\omega\).
+Consequently \(\psi_I^*\omega=\omega\), with the moving hit-time term
+in the kernel of \(b_I\). The transverse side family is straight
+and its exit is the identity.
+
+The flight map is injective up to exit, also for finite durations
+from nonexiting labels, since each orbit hits the entry at most once.
+The tube truncated at \(h>0\) has volume
+\(\int_{B_L}\min(\tau_I,h)\,\omega\le |Q|_\nu=2T\pi L^2\).
+This proves full marked area of finite-hit labels in both directions.
+The two one-sided regions have zero volume by countable truncation
+of their tubes based on exceptional labels. Write \(K_I\) for the
+compact invariant set of entire trajectories confined to \(Q\).
+The straight side and end collars place \(K_I\) in the interior.
+Apart from the null one-sided regions and the faces, the through
+trajectories cover \(Q\setminus K_I\). In particular
+\begin{equation}\label{eq:native-residence}
+ \int_{D_I^-}\tau_I\,\omega=2T\pi L^2-|K_I|_\nu .
+\end{equation}
+For \(h>0\) the area of labels with \(\tau_I>h\) is at most
+\(|Q|_\nu/h\), where the exceptional labels have area zero.
+
+Let \(f_I=a_I(X_I)\), \(J_I(v,w)=\int_0^v f_I(z_I(u,w))\,du\), and
+\(S_I(w)=J_I(\tau_I(w),w)-2TI\). Cartan's formula gives
+\(\mathcal L_{X_I}a_I=d_Q f_I\), so
+\(z_I^*a_I=\eta+d_{v,w}J_I\). Restricting to the terminal graph gives
+\(d_w S_I=\psi_I^*\eta-\eta\), including the \(I\,d_w\tau_I\) contribution
+from the moving hit. The line integral fixes the action constant on
+each component of the domain, and \(S_I=0\) on the side family.
+Since \(f_I\) is bounded and the mean residence is finite, the
+action is absolutely integrable. The identity
+\(a_I\wedge b_I=f_I\nu\) gives
+\[
+ \int_Q a_I\wedge b_I
+  =\int_{D_I^-}(S_I+2TI)\,\omega+\int_{K_I} f_I\,\nu .
+\]
+At \(I_0\), the matched complement and exact signed helicity yield
+\(\int_Q a_{I_0}\wedge b_{I_0}=2TI_0\pi L^2\).
+Thus \(\int_{D_{I_0}^-} S_{I_0}\,\omega=-\int_{K_{I_0}} f_{I_0}\,\nu\).
+The residual is signed. The trapped integrand may also be written
+\(f_{I_0}-I_0 X_{I_0}(t)\), since invariance gives
+\(\int_{K_I}X_I(t)\,\nu=0\).
+
+\paragraph{The round angular opening.}
+If \(D_0\) has angular radius \(\theta_0\), then at \(I_0\) its two
+caps are \(t=\pm a(w)\) over \(|w|<l=s\sin\theta_0\), where
+\[
+ a(w)=\arccos\!\left(\frac{\cos\theta_0}{\sqrt{1-|w|^2/s^2}}\right).
+\]
+Indeed its defining inequality is
+\(\sqrt{1-|w|^2/s^2}\cos t>\cos\theta_0\).
+The collar of each curved cap is literal, so each carries the
+transverse area \(\omega\), of total area \(\pi l^2\). The rim lies
+in an invariant vertical cylinder and has zero label area. A finite
+through flight entering with \(|w|<l\) crosses the lower cap at \(w\)
+and the upper at \(\psi_{I_0}(w)\). The straight portions off the
+gate and transversality give the two directions at the caps, and
+uniqueness at the rim excludes any hit there by an interior flight.
+Every entire confined trajectory lies in \(D_0\), since each point
+outside has a straight continuation to at least one box face.
+Consequently the actual time in \(D_0\) on these through flights is
+\(\tau_{D_0}=\tau_{I_0}-2T+a(w)+a(\psi_{I_0}(w))\).
+The flight exit preserves full area up to the exceptional sets and
+is straight outside \(B_l\). Equation~\eqref{eq:native-residence} gives
+\[
+ \begin{aligned}
+ \int_{D_{I_0}^-\cap B_l}\tau_{D_0}\,\omega
+   &= 2\int_{B_l}a(w)\,\omega-|K_{I_0}|_\nu \\
+   &= \pi s^2(2\theta_0-\sin 2\theta_0)-|K_{I_0}|_\nu .
+ \end{aligned}
+\]
+For the second equality, change variables in polar coordinates
+by \(u=\sqrt{1-|w|^2/s^2}\) and integrate by parts in
+\[
+ 2\int_{B_l}a(w)\,\omega
+ =4\pi s^2\int_{\cos\theta_0}^1 u\arccos(\cos\theta_0/u)\,du .
+\]
+
+\begin{proposition}[Complete native passage]\label{prop:native-passage}
+At a fixed radial slice the following are equivalent.
+\begin{enumerate}
+\item Every characteristic in \(Q\) lies on a finite through flight,
+and the marked flights provide smooth relative flow coordinates.
+\item The entire invariant set \(K_I\) is empty.
+\item The finite entrance hit times have a common finite upper bound.
+\item There is a smooth clock equal to \(t\) near the side and both
+faces, with strictly positive \(X_I\)-derivative.
+\end{enumerate}
+A finite test for these conditions is the existence of \(h\) with
+\(\min_{w\in\overline B_L}[t(\phi_I^h(i_-(w)))-T]>0\).
+\end{proposition}
+
+\begin{proof}
+The compact sets of points that stay in \(Q\) for \(|v|\le n\)
+decrease to \(K_I\). If \(K_I\) is empty, one such set is empty.
+The midpoint of any segment of duration \(2n\) wholly in \(Q\)
+would lie in that set, so all residence times are bounded.
+Conversely, if the finite entrance hit times have a common upper
+bound, choose \(h\) larger than it. The finite flights satisfy
+\(t(\phi_I^h(i_-(w)))=T+h-\tau_I(w)\). The positive margin at time
+\(h\) persists to the closure of their dense domain, giving every
+entrance label. If every entrance label hits, smoothness and
+compactness already bound the hit times. The image of the closed
+flight domain \(0\le v\le\tau_I(w)\) is compact and relatively open
+in \(Q\), by persistence of both transverse hits and the literal
+side and corner germs. It fills the connected box. Injectivity
+and the volume Jacobian give a smooth relative flow chart, so
+there is no invariant island disjoint from entering trajectories.
+
+For the clock, let \(0\le\zeta\le1\) be one on small end collars and
+zero away from slightly larger ones in \([-T,T]\). Put
+\(J=\int_{-T}^T\zeta(r)\,dr<\min(2T,\min_w\tau_I(w))\).
+For a new parameter \(r\) running from \(-T\) to \(T\), run each
+orbit from its entrance with elapsed-time rate
+\[
+ \zeta(r)+\frac{\tau_I(w)-J}{2T-J}\,(1-\zeta(r)).
+\]
+The rate is positive, its integral is \(\tau_I(w)\), and the end
+rates and the straight side ray give precisely the physical \(t\)
+in the relative collars. The inverse parameter is the required
+clock. Any clock with positive derivative bounds the duration
+of segments by its oscillation divided by its minimum derivative.
+This proves the equivalence and the stated finite test.
+\end{proof}
+
+\paragraph{A direct clock from the radial coefficients.}
+At a fixed slice let \(C(t,w)=\int_{-T}^t p_{I,t}(u,w)\,du\), where
+\(p_{I,t}\) is the \(dt\)-coefficient of \(p_I\). The mixed closure
+equation and literal entrance give the exact residual
+\[
+ p_I-d_QC=\sum_{j=x,y}
+  \left[\int_{-T}^t(\partial_I b_I)_{tj}(u,w)\,du\right]dw^j .
+\]
+If \(\big|(p_I-d_QC)(X_I)\big|<\kappa_I\) everywhere on \(Q\), then
+\(X_IC=\kappa_I-(p_I-d_QC)(X_I)\) has a positive minimum.
+Every segment has duration at most
+\(\operatorname{osc}_Q C/\min_Q X_IC\), which gives complete
+passage by Proposition~\ref{prop:native-passage}. Near entry and
+side \(C=t+T\). Near exit \(C=t+T+D(w)\) for a possible transverse
+offset \(D\). The clock normalized on both end collars is instead
+obtained from the relative flight coordinates. This estimate needs
+the actual radial derivative of the transported curvature.
+
+\paragraph{The derivative of the marked projection.}
+At fixed elapsed time the variational vector
+\(V=D_w z_I(v,w)e_y\) satisfies \(\dot V=DX_I\,V\), \(V(0)=e_y\).
+For \(P=\operatorname{pr}_y\psi_I\), the derivative at the terminal
+point \(z_e=z_I(\tau_I(w),w)\) is
+\[
+ P_y=V^y(\tau_I)-\frac{X_I^y(z_e)}{X_I^t(z_e)}V^t(\tau_I).
+\]
+The literal terminal germ reduces it to \(V^y(\tau_I)\), or to
+\(V^y(h)\) at a verified common horizon. A derivative bound
+\(C_1\ge\|DX_I\|\) gives position error at most \(e^{h C_1}\delta\)
+when enclosing the horizon test from a \(\delta\)-net of labels.
+Checking \(P_y>0\) for the mixed projection in
+Proposition~\ref{prop:exit} also requires a variational enclosure.
+It is an independent condition: the local graph pulse
+\(H(t,w)=f(t)G(w)\), with \(f\) of integral one and \(G\) equal to
+\(\pi |w|^2/2\) near the center, turns a small core by \(-\pi\).
+A disjoint radial bump makes \(\int G\,\omega=0\), and transverse
+scaling makes the height fit the comparator band while preserving
+the core angle. This traversing example has round signed flux and
+\(P_y=-1\) on its core.
+
+\subsection{Physical radial variation and a quadratic test}\label{sec:radial-passage}
+
+Use the total flight map \(\Phi(I,v,w)=(I,z_I(v,w))\) and define
+\[
+ u(I,v,w)=\int_0^v\kappa_I(z_I(r,w))\,dr,\qquad
+ U_I(w)=u(I,\tau_I(w),w).
+\]
+At fixed \(I\) the pullback of \(F\) is \(\omega\).
+In the \(dI\wedge dv\) coefficient the term from the \(I\)-derivative
+of \(z_I\) pairs with \(X_I\) through \(b_I\), hence vanishes. Thus
+\(\Phi^*F=\omega+dI\wedge[(\kappa_I\circ z_I)\,dv+q_I]\), where
+\(q_I\) is in the transverse variables. The literal entrance gives
+\(q_I(0,w)=0\) and closedness yields
+\(\partial_v q_I=d_w(\kappa_I\circ z_I)\). Therefore
+\(\Phi^*F=\omega+dI\wedge du\).
+The roof \(U_I\) is smooth on finite-flight labels and
+\(m\tau_I\le U_I\le M\tau_I\).
+
+The graph \(v=\tau_I(w)\) contributes \(q_I(\tau_I,w)\) and the
+terminal term \(\kappa_I(z_e)d_w\tau_I=d_w\tau_I\) to \(d_wU_I\).
+The terminal map is \((I,w)\mapsto(I,T,\psi_I(w))\) and
+\(F=dI\wedge dt+\omega\) there. Comparing pullbacks gives
+\begin{equation}\label{eq:radial-roof-identity}
+ d_w U_I
+  =\omega(\partial_I\psi_I,D_w\psi_I\,\cdot)
+  =\iota_{Y_I}\omega,\qquad
+ Y_I=(D_w\psi_I)^{-1}\partial_I\psi_I .
+\end{equation}
+For direct evaluation, the fixed-time variation
+\(B=\partial_I z_I(v,w)\) solves
+\(\dot B=DX_I B+\partial_I X_I\), \(B(0)=0\).
+At the moving hit the radial derivative of \(\tau_I\) is
+\(-B^t(\tau_I)/X_I^t(z_e)\). The transverse derivative of the exit is
+\(\partial_I\psi_I=\operatorname{pr}_w B(\tau_I)\), because adding
+\(X_I(z_e)\partial_I\tau_I\) corrects only the longitudinal component.
+
+The interior term in the radial variation of the action line integral
+is \(\int F(\partial_I+B,X_I)\,dv=U_I\).
+The entry term vanishes by the fixed transverse marking and \(c_I=0\).
+The total longitudinal terminal variation vanishes, so the terminal
+term is \(\eta_{\psi_I(w)}(\partial_I\psi_I)\).
+The derivative of the normalized action is therefore
+\[
+ \partial_I S_I=U_I-2T+\eta_{\psi_I(w)}(\partial_I\psi_I).
+\]
+For the physical half-square density, the weighted change of variables
+gives
+\begin{equation}\label{eq:radial-first-moment}
+ \int_{D_I^-}U_I\,\omega+\int_{K_I}\kappa_I\,\nu
+ =\int_Q\kappa_I\,\nu .
+\end{equation}
+In particular the roof has finite first moment. Integrating this
+identity in \(I\) measures half of the curvature square-volume of the
+radial prism, with the invariant term of positive sign. For comparison
+put \(\mathcal C(I)=\int_Qa_I\wedge b_I-2TI\pi L^2\). Stokes on radial
+slabs gives \(\mathcal C'(I)=2\int_Q(\kappa_I-1)\,\nu\) because the
+lateral contributions of \(A'\wedge F-\lambda\wedge d\lambda\)
+cancel on the literal collars. The exact signed matching gives
+\(\mathcal C(I_0)=0\).
+
+On a fully traversing radial interval, the normalized generator
+\[
+ H_I=(U_I-2T)\circ\psi_I^{-1},\qquad
+ \iota_{\partial_I\psi_I\circ\psi_I^{-1}}\omega=dH_I
+\]
+vanishes on the side collar. Disjoint straight end collars of widths
+\(d_-,d_+>0\) give \(H_I\ge-2T+d_-+d_+\) for increasing \(I\).
+This controls the change \(\psi_I\circ\psi_{I_b}^{-1}\) from a base
+slice \(I_b\). Absolute realization needs a base exit with its own
+verified realization. For example, the pulse
+\(A_{\rm loc}=(I+f(t)G(w))dt+\eta\), with compactly supported \(f,G\),
+\(\int f\ne0\) and \(\int G\,\omega=0\), has \(\kappa_I=1\),
+\(U_I=2T\), and round signed flux on all slices. A small nonzero
+pulse has a nonidentity exit throughout while \(H_I=0\).
+
+\begin{theorem}[Quadratic radial scattering criterion]\label{thm:radial-energy}
+On the fixed gate at \(I_0\), the improper integral
+\(\int_{D_{I_0}^-}|Y_{I_0}|^2\,\omega\), with the Euclidean
+marked transverse norm, is finite if and only if the entire box
+traverses in the sense of Proposition~\ref{prop:native-passage}.
+A forward-nonexiting entrance label forces divergence.
+\end{theorem}
+
+\begin{proof}
+The contraction in \eqref{eq:radial-roof-identity} is an isometry in
+the marked transverse coordinates. Write \(U=U_{I_0}\) and
+\(E=\overline B_L\setminus D_{I_0}^-\). The face and side results
+make \(E\) a compact null set in the open disk. If \(E\) is empty,
+full coverage follows from Proposition~\ref{prop:native-passage}.
+The roof is then smooth on the compact disk and has finite energy.
+
+Suppose \(E\ne\varnothing\). Choose a common upper standard collar
+of width \(\varepsilon>0\). Every nonexiting orbit stays below it
+in forward time. At the exit time of a finite label \(w\), its
+distance from the orbit of a nearest label in \(E\) is therefore
+at least \(\varepsilon\). If \(C_1>0\) bounds the global Lipschitz
+constant of the extended \(X_{I_0}\), Grönwall and
+\(U\ge m\tau_{I_0}\) give
+\[
+ U(w)\ge \frac m{C_1}\log
+       \frac{\varepsilon}{\operatorname{dist}(w,E)} .
+\]
+The bound is uniform toward \(E\). Each \(U_N=\min(U,N)\)
+extends by \(N\) on \(E\), is constant on an open neighborhood
+of \(E\), and is Lipschitz on the compact disk. Its gradient
+has norm at most \(|d_w U|\) almost everywhere off \(E\).
+
+Fix \(w_*\in E\). By \eqref{eq:radial-first-moment} and polar
+integration there is a circle of radius \(R>0\) centered at
+\(w_*\), wholly in the disk, on which \(U\), extended by \(+\infty\)
+on \(E\), has finite mean \(A_R\). For any
+\(0<r<\min(R,\varepsilon)\) take
+\(N\ge (m/C_1)\log(\varepsilon/r)\).
+Every point of the inner circle has distance at most \(r\) from \(E\),
+so the circular mean of \(U_N\) there is at least
+\((m/C_1)\log(\varepsilon/r)\). Its outer mean is at most \(A_R\).
+For a Lipschitz function \(h\) with circular mean \(\bar h\),
+differentiation and Cauchy--Schwarz in polar coordinates give
+\[
+ \int_{B_R(w_*)\setminus B_r(w_*)}|\nabla h|^2\,dx\,dy
+ \ \ge\ 2\pi\int_r^R\rho\,|\bar h'(\rho)|^2\,d\rho
+ \ \ge\ \frac{2\pi(\bar h(r)-\bar h(R))^2}{\log(R/r)}.
+\]
+Applying this to \(U_N\) bounds \(\int_{D_{I_0}^-}|d_wU|^2\,\omega\)
+below by
+\[
+ \frac{2\pi[(m/C_1)\log(\varepsilon/r)-A_R]_+^2}{\log(R/r)} .
+\]
+It tends to infinity as \(r\downarrow0\). The logarithm in the
+denominator comes from the two-dimensional area element.
+\end{proof}
+
+Complete traversal at \(I_0\) would persist on a smaller radial
+interval by continuity of the strict common horizon margin.
+For the separate smooth positive exact native member with a second
+tube inside \(D_0\) in Section~\ref{sec:rematch}, the protected
+internal periodic core lies in \(K_{I_0}\). Thus its energy is
+infinite even with the same held germs and exact signed flux.
+The original tube belongs to the matched region outside this
+gate. Smoothness and signed flux alone therefore leave the
+energy open on the frozen \(A'\). Its first missing input is a
+certified enclosure of the actual transported field on the free
+gate or an equivalent bound on its exit dynamics.

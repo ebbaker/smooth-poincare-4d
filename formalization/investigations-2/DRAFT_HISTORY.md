@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Round primitive on the measured shell.** QAF-F10-E01 has a proof for every positive radius with the physical uniform comass. The same exterior now supplies the inner primitive and radial integral bound throughout its qualifying shell. [Review](reviews/02_QAF_ROUND_PRIMITIVE_20261201.md) · [Next geometric implication](continuation-notes/02_AFTER_ROUND_PRIMITIVE_20261201.md)
+
 **1 December 2026 · QAF-F activation.** Proved marked restriction and the forward shell for the same filling and ordinary chart. Open-cover assembly keeps the original exterior once a positive local cap is supplied. Nine scoped blueprint results cover the normalized end, gauges, restriction, native axis, reflected fiber, integrand, forward shell, pasting and whole-trace input. [Review](reviews/02_QAF_MARKED_SHELL_20261201.md) · [Continuation](continuation-notes/02_AFTER_MARKED_SHELL_20261201.md)
 
 **1 December 2026 · Quaternionic annular fillings setup.** Opened the numbered QAF project with five proof investigations and a [blueprint chapter](../blueprint-2/src/quaternionic_fillings.tex). The [source inventory](research-overview/02_OVERVIEW.md) fixes the working manuscript through R09. The [new register](research-progress/02_REGISTER.md) records the opening tasks, deferred imports and whole-trace selection problem.

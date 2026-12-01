@@ -22,11 +22,13 @@ variable {E H M : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
 
 variable {V : Type*} [NormedAddCommGroup V] [NormedSpace ℝ V]
 
-private def coordinatePullback {k : ℕ} (a : DifferentialForm I M k) (f : V → M)
+/-- Pull a smooth form back to coefficients on a vector-space domain. -/
+def coordinatePullback {k : ℕ} (a : DifferentialForm I M k) (f : V → M)
     (x : V) : V [⋀^Fin k]→L[ℝ] ℝ :=
   (a (f x)).compContinuousLinearMap (mfderiv 𝓘(ℝ, V) I f x)
 
-private theorem coordinatePullback_germ {k : ℕ} (a : DifferentialForm I M k)
+/-- Smoothness and naturality at every point of the open smoothness domain. -/
+theorem coordinatePullback_germ {k : ℕ} (a : DifferentialForm I M k)
     {f : V → M} {U : Set V} {x : V} (hU : IsOpen U)
     (hf : ContMDiffOn 𝓘(ℝ, V) I ∞ f U) (hx : x ∈ U) :
     ContDiffAt ℝ ∞ (coordinatePullback a f) x ∧

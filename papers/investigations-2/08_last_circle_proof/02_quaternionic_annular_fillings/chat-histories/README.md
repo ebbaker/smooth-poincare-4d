@@ -5,3 +5,5 @@ Use the [public capture workflow](../../../../../tools/CHAT_HISTORY.md) for veri
 The activated research thread also lacks an authoritative capture source. Its [unregistered partial public record](UNREGISTERED_PARTIAL_QAF_ACTIVATION_20261201.md) lists the exact thread and the app-reader error.
 
 The 1 December 2026 continuation from the Hopf-flux handoff ran in Work thread `6b0f10b1-ba94-83ea-8839-364dc43280e3`. The exact-ID local source was unavailable and the app reader returned MCP error `-32000`. The thread remains unregistered pending a verified source and title.
+
+The R14–R18 continuation used the same Work thread. The exact-ID source lookup again found no local rollout, and the app reader returned error −32000. The current turn ID and an authoritative transcript were unavailable.

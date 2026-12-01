@@ -223,14 +223,83 @@ failure of that hypothesis for these data.
 
 \begin{lemma}[A primitive on a round sphere]
 \label{qaf:averaged-primitive}
-A smooth closed two-form $\omega$ on the round $S_s^3$ has a smooth
+\lean{SmoothPoincare.QAF.exists_roundSphere_primitive_le_pi_mul}
+\leanok
+A smooth closed two-form $\omega$ on the round $S_s^3$, $s>0$, has a smooth
 primitive $a$ with $\|a\|_\infty\le\pi s\|\omega\|_\infty$ in the
 physical metric.
 \end{lemma}
+\begin{proof}
+\leanok
+Use the isometry $\mathbb H\simeq\mathbb R^4$ and pull the form back by
+radial projection. Average the rotations $x\mapsto lxr$ over the two
+unit quaternions with Haar probability. Simultaneously negating $l,r$
+preserves the rotation and lets their logarithms have total norm at most
+$\pi$. Push the measure to this compact set of generators. The negative
+integral of the time contraction is smooth and its derivative is the
+original form minus the endpoint average. Quaternionic half-turns in the
+stabilizer reverse exactly one slot of each distinct basis pair, so the
+endpoint average vanishes. The rotation paths preserve spatial lengths
+and have unit-sphere speed at most $\pi$. The differential of
+$n\mapsto sn$ supplies a factor $s$ in each physical tangent slot.
+\end{proof}
+
+\begin{lemma}[A bounded initial primitive for the measured shell]
+\label{qaf:dyadic-inner-primitive}
+\uses{qaf:averaged-primitive,qaf:marked-restriction}
+\lean{SmoothPoincare.QAF.OrdinaryCut.shellSphereError_apply,SmoothPoincare.QAF.OrdinaryCut.exists_dyadicInnerPrimitive,SmoothPoincare.QAF.OrdinaryCut.exists_dyadicRadialTracePrimitive}
+\leanok
+For the exterior $E$ and the tolerance $\varepsilon$ on a qualifying
+shell, $j_s^*(dE-F_0)$ has a smooth angular primitive of uniform norm
+at most $\pi s^2\varepsilon$ on the unit sphere. The same $\varepsilon$
+bounds the original full curvature error at every radius $s\le r\le2s$.
+For each angular vector $v$, integrating the actual mixed trace
+$(dE-F_0)_{tn}(n,t\,d\iota_n v)$ from $s$ to $r$ and adding the
+initial primitive gives a value bounded by $r\pi s\varepsilon\|d\iota_n v\|$.
+\end{lemma}
+\begin{proof}
+\leanok
+Differentiate the actual inverse-chart inclusion at $sn$. Both angular
+slots acquire a factor $s$. The curvature difference is closed, so the
+round primitive theorem gives the bound at the inner radius. The mixed
+trace is continuous along each ray and bounded by $t\varepsilon\|d\iota_n v\|$.
+Integrate this bound and divide by $r$.
+\end{proof}
+
+\begin{lemma}[The radial primitive and cutoff estimates]
+\label{qaf:radial-cutoff-estimates}
+\uses{qaf:dyadic-inner-primitive}
+\lean{SmoothPoincare.QAF.extDeriv_radialCylinderPrimitive,SmoothPoincare.QAF.dyadicRadial_primitive_norm_bound,SmoothPoincare.QAF.orientedSquare_pos_of_dyadicCutoff,SmoothPoincare.QAF.dyadicCutoff_eq_zero,SmoothPoincare.QAF.dyadicCutoff_eq_one,SmoothPoincare.QAF.dyadicCutoff_abs_deriv_le,SmoothPoincare.QAF.OrdinaryCut.exists_dyadicGauge}
+\leanok
+In smooth cylinder coordinates, let $\eta=dr\wedge p+b$ be closed and
+$d a_s=b(s)$. The angular form $a_s+\int_s^r p(t)\,dt$, extended by
+zero on the radial vector, has derivative $\eta$. If
+$|a_s|\le\pi s^2\varepsilon$ and $|p(t)|\le t\varepsilon$,
+its physical norm is at most $\pi s\varepsilon$ on the dyadic interval.
+In a Cartesian frame with $F_0^2>0$, a curvature of the form
+$F_0+\chi\Omega+d\chi\wedge a$ has positive square under the qualifying
+margin when $0\le\chi\le1$, $|\Omega|\le\varepsilon$,
+$|d\chi|\le2/s$ and $|a|\le\pi s\varepsilon$.
+There exists a smooth radial cutoff with this derivative bound, zero through
+$9s/8$ and one from $15s/8$. On the full open marked annulus, any smooth
+$a$ with $da=dE-d\lambda_0$ gives a single-valued smooth $f$ with
+$E=\lambda_0+a+df$.
+\end{lemma}
+\begin{proof}
+\leanok
+Closedness identifies the horizontal derivative of the integral with
+$b(r)-b(s)$. Its mixed derivative is $p(r)$. Divide the resulting angular
+bound by $r$. The comass of the wedge of two covectors is bounded by the
+product of their norms. Throughout the segment from $F_0$ to the new
+curvature the least singular value stays positive, so the oriented square
+keeps its sign. Normalize the integral of a smooth bump whose unit plateau
+has length $s/2$. The open annulus is simply connected, so the closed
+primitive difference has a smooth potential.
+\end{proof}
 
 \begin{proposition}[A dyadic shell in a positive chart at the ordinary point]
 \label{qaf:shell}
-\uses{qaf:averaged-primitive,qaf:real-curvature}
+\uses{qaf:averaged-primitive,qaf:real-curvature,qaf:radial-cutoff-estimates}
 Let $A_e$ be a smooth positive exact exterior primitive. On
 $s\le r\le2s$ assume $\|dA_e-F_0\|_{\rm op}\le\varepsilon$ with
 constant $F_0^2>0$ and $(1+2\pi)\varepsilon<s_{\min}(F_0)$. There is a

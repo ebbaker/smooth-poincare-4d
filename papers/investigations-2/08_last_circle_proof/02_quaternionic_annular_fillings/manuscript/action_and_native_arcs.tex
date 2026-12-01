@@ -1,0 +1,589 @@
+\subsection{Filling from a bound on the marked action}\label{sec:action-height}
+
+Use the physical prism of Proposition~\ref{prop:matched-small-gate},
+with cut box \(\mathcal B=[-T,T]\times\overline B_L\) at \(I=I_0\).
+Here \(\widehat A=\lambda=I\,dt+\eta\),
+\(\eta=(x\,dy-y\,dx)/2\), and \(\omega=dx\wedge dy\).
+Write \(a=j_s^*A'\), \(b=da\) and \(\iota_X(dt\wedge\omega)=b\).
+The full primitive has the standard germ near both faces and the
+side. Suppose every point of the box belongs to a finite
+characteristic segment from entry to exit. Transversality at these
+faces gives smooth hit times and a smooth exit map \(\psi\) in the
+fixed labels. The pullback of \(b\) to trajectory coordinates is the
+entry area \(\omega\) by \(\mathcal L_X b=0\) and \(\iota_Xb=0\).
+This also holds at the moving hit time since its contribution to an
+endpoint derivative is in the characteristic direction. In particular,
+\(\psi^*\omega=\omega\). Take \(l<L\) with the projected opening
+compactly inside \(B_l\), so \(\psi\) extends by the identity to
+the plane and is the identity off \(B_l\).
+
+For the positively oriented flight \(\gamma_w\) from \((-T,w)\) to
+\((T,\psi(w))\), set
+\[
+ S(w)=\int_{\gamma_w}a-2TI_0,\qquad
+ A_-=-\min S,\qquad A_+=\max S .
+\]
+Differentiating the action produces an interior contraction with
+\(b\), which vanishes on the flight direction. The endpoint
+contributions use the restrictions \(\eta\) on both faces, so
+\(dS=\psi^*\eta-\eta\). The subtraction is fixed by the vertical
+side flights. Thus \(S\) extends to the plane by zero and is supported
+in \(B_l\). In the flight coordinates the signed cut integral over
+\(\mathcal B\) is the area integral of \(S+2TI_0\). The signed equality
+with \(\widehat A\) gives \(\int S\,\omega=0\), leaving both extrema
+as separate measurements.
+
+\begin{proposition}[Action and available inward width]\label{prop:action-height}
+Assume complete smooth traversal on the marked box as above. Suppose
+the regular literal prism includes the inward width \(h_->0\),
+measured in \(I\), and a small strip beyond the cut. If
+\[
+                         A_-<2T h_- ,
+\]
+then the actual cut has a positive exact filling with literal
+primitive agreement on an open collar, preserving the original sector
+and periodic tube. If an outward width \(h_+>0\) is also available
+and \(A_+<2T h_+\), the filling can also be constructed by a graph
+inside the two-sided prism.
+\end{proposition}
+
+\begin{proof}
+For \(r>0\) let \(D_r(w)=rw\) and \(\psi_r=D_r\psi D_r^{-1}\).
+The scaling property of \(\omega\) makes \(\psi_r\) area preserving.
+For the planar Euler field \(E\), the Eulerian velocity is
+\(V_r=r^{-1}(E-(\psi_r)_*E)\). Since \(\iota_E\omega=2\eta\), and
+\(S_r=r^2S\circ D_r^{-1}\) satisfies \(dS_r=\psi_r^*\eta-\eta\),
+\[
+ \iota_{V_r}\omega=\frac{2}{r}d(S_r\circ\psi_r^{-1}).
+\]
+Under the change \(u=r^2\), the Hamiltonian per unit \(u\) in output
+coordinates is
+\[
+ K_u(w)=S\!\left(\psi^{-1}(w/\sqrt u)\right),\qquad
+ -A_-\le K_u\le A_+ .
+\]
+It is zero off \(B_{\sqrt u\,l}\). The inverse in this expression
+comes from taking the velocity in output coordinates.
+
+To start the path smoothly, take \(l<\rho<L\) and identify \(B_\rho\)
+with the plane by an oriented radial chart. The conjugate of \(\psi\)
+has compact support inside a square. Smale's relative square
+theorem gives a continuous \(C^1\)-path of smooth diffeomorphisms
+fixed on neighborhoods of the boundary
+\cite[Theorems B and 4]{Smale1959DiskDiffeomorphisms}.
+Sample it in finitely many sufficiently small \(C^1\) steps and
+extend the samples by the identity. Linear interpolation in
+successive steps preserves positive invertible derivative by the
+uniform least-singular-value bound on the path. The interpolants
+are proper local diffeomorphisms of the plane and hence global
+diffeomorphisms. Smooth stationary ramps give a smooth path with a
+common fixed collar. Pull back to a path \(f_v\) inside \(B_\rho\).
+The forms \(f_v^*\omega-\omega\) have zero integral and common compact
+support there. The compact-primitive formula in
+Section~\ref{sec:exit} gives a smooth family \(\gamma_v\) with
+\(d\gamma_v=f_v^*\omega-\omega\), zero on the stationary endpoint
+intervals. Moser's equation along the positive convex area path
+with contraction \(-\gamma_v\) gives \(m_v^*f_v^*\omega=\omega\),
+with \(m_v\) the identity near the endpoints. Thus \(g_v=f_v\circ m_v\)
+is an area-preserving isotopy from the identity to \(\psi\). Its
+Eulerian contraction is closed and has a smooth primitive \(J_v\)
+normalized to zero outside the common support disk. Conjugating by
+\(D_\epsilon\) gives an isotopy to \(\psi_\epsilon\) with Hamiltonian
+\(\epsilon^2J_v(w/\epsilon)\), supported in \(B_l\) when
+\(\epsilon\rho<l\). This initialization uses only positive scales.
+
+Choose a strict margin \(b_-<h_-\) with \(A_-<2Tb_-\). In the graph
+case also choose \(b_+<h_+\) with \(A_+<2Tb_+\).
+Allocate a final interval of length \(D<2T\) with \(A_-/b_-<D\)
+and, in the graph case, \(A_+/b_+<D\). On its interior choose a
+nonnegative smooth bump \(q\) of integral one, with supremum as
+close to \(1/D\) from above as needed. For example, normalize a bump
+equal to one outside thin endpoint strips. Set
+\(u'=(1-\epsilon^2)q\), starting at \(u=\epsilon^2\), and use
+\(H=u'K_u\) there. This gives \(H>-b_-\), and \(H<b_+\) when required.
+On the remaining initial time interval, choose a smooth nondecreasing
+ramp \(v\) from zero to one, stationary near both endpoints, and use
+\(H=v'\epsilon^2J_v(w/\epsilon)\). With the two time intervals fixed,
+choose \(\epsilon>0\) small enough for this part to satisfy the same
+strict bounds. Each generator is zero near the physical faces and
+the join. The first part reaches \(\psi_\epsilon\) and the second
+part follows \(\psi_{\sqrt u}\) from that very map. Thus the resulting
+smooth \(H\), compactly supported inside \((-T,T)\times B_L\),
+realizes the exact marked exit \(\psi\) with convention
+\(\iota_{X_H}\omega=d_WH\).
+
+For the direct inward cap choose \(b_-<d<h_-\), and let \(\chi(I)\)
+rise from zero to one within \((I_0-d,I_0)\), with
+\(\chi'\ge0\) and \(\|\chi'\|_\infty<1/b_-\). A normalized bump
+as above provides the derivative. Take \(\chi=1\) on a small strip
+through the cut, and use the primitive
+\[
+ A_{\rm cap}=\widehat A+\chi(I)H(t,W)\,dt .
+\]
+It agrees with the old cap near the center and outside the prism
+support. In the changed region,
+\[
+ (dA_{\rm cap})^2=2(1+\chi'H)\,dI\wedge dt\wedge\omega>0 .
+\]
+The factor follows by wedging
+\(\omega+(1+\chi'H)dI\wedge dt+\chi\,d_WH\wedge dt\).
+Only the negative extremum of \(H\) enters the condition. For a fixed
+\(H\) with \(\min H=-m<0\), positivity in a band of width \(d\)
+under this single cutoff requires \(m<d\), since at a spatial
+minimum it requires \(\chi'<1/m\) and \(\int\chi'=1\).
+The cap is defined through the cut with \(\chi=1\) there, as needed
+for collar matching.
+
+With both bounds available, one may instead use the graph
+\(I=I_0+H\). For sufficiently small \(\delta>0\), the ambient
+velocity
+\[
+ H(t,W)\,\zeta\big((I-I_0-vH(t,W))/\delta\big)\,\partial_I ,
+ \qquad 0\le v\le1 ,
+\]
+where \(\zeta=1\) near zero and is supported in \((-1,1)\), lies
+strictly inside the literal prism. Its flow sends the original cut
+to the graph and fixes the prescribed complement of the prism.
+The pullback of \(\widehat A\) has positive square and is a
+preliminary graph cap. Both preliminary caps have
+\[
+ a_H=(I_0+H)dt+\eta,\qquad b_H=\omega+d_WH\wedge dt,\qquad
+ \ker b_H=\mathbb R(\partial_t+X_H).
+\]
+
+We detail the relative comparison for either cap. Normalize the actual
+and model fields by contraction with \(dt\wedge\omega\), and write
+\(\tau_i(w)>0\) for their residence times. Pick one
+\(c<\min_{i,w}\tau_i(w)\). For a smooth nondecreasing \(G\) on \([0,1]\)
+equal to zero near zero and one near one, sweep each box out from
+its entry in elapsed time
+\[
+             c v+(\tau_i(w)-c)G(v),\qquad 0\le v\le1 .
+\]
+The travel time is strictly increasing in \(v\), so these are smooth
+product charts whose pullbacks of the two traces are both \(\omega\).
+The comparison from actual to model is the model chart composed
+with the inverse actual chart.
+It fixes the entry collar by the common forward field and the exit
+collar by the common backward field and the identical exit map.
+It fixes the side collar because both fields and residence times
+are standard there. Hence it is supported in a rounded three-ball
+inside the box and extends by identity to the original cut.
+
+For the extension over the four-ball, use the relative
+three-disk isotopy \cite[Appendix, (1)]{Hatcher1983Smale}.
+One can take a smooth parameter and a common fixed collar. In
+round-ball coordinates, sample a continuous smooth-topology path
+in small \(C^1\) steps, and interpolate with stationary time ramps
+relative to the boundary. The interpolants have invertible positive
+derivative and are diffeomorphisms by properness on the interior and
+degree one. In inward collar coordinates \((n,r)\) write the path
+as \((\exp_n(ra_v(n,r)),r d_v(n,r))\), \(d_v>0\). Replace \(a_v\)
+by \(\xi(r)a_v\), and \(d_v\) by \(1+\xi(r)(d_v-1)\), where \(\xi\)
+goes from zero near the boundary to one before the inner collar
+edge. On a sufficiently thin collar choose a logarithmic ramp with
+\(\sup |r\xi'|\) small. The tangential block is
+\(\mathrm{Id}+O(r)\), the tangential derivative of the new normal
+coordinate is \(O(r)\), and its normal derivative has a uniform
+positive bound from the convex combination of \(1\) and \(d_v\),
+with error \(O(r)+O(|r\xi'|)\). The modification consists of
+diffeomorphisms and leaves the two endpoint maps fixed.
+
+Extend the resulting angular isotopy by a radial cutoff, equal to
+identity near the center and constant through the cut. Pullback of
+the preliminary cap by this extension matches the full tangential
+curvature at the original cut. On a thin two-sided band the
+modification supports and the native mismatch project into a
+rounded angular buffer inside the literal region, disjoint from
+the original sector and tube. Outside the buffer the preliminary
+and actual primitives already agree. In
+Lemma~\ref{lem:ball-match} the radial difference primitive and its
+Moser field vanish in that common region. The remaining exact
+primitive difference has potential constant on the connected
+complementary angular sector. Set that constant to zero and use
+the cutoff gauge of the lemma. The resulting cap agrees literally
+with \(A'\) on an open collar and preserves the sector, tube,
+center and original exterior prescriptions.
+The interior comparison uses the buffered support. It can modify
+parts of the larger thick complement of \(D_0\) farther inside
+the cut, while the full collar and retained exterior use the
+original \(A'\).
+\end{proof}
+
+\begin{remark}[The Cartesian source of the direct cap]
+In the Cartesian encoding of Section~\ref{sec:quaternion}, let
+\(z_1=z^0+\mathbf i z^1\) and \(t=\arg z_1\) on the prism.
+The encoded coefficients are \(a_\lambda=-\bar z\mathbf i/2\)
+and \(a_{dt}=-\mathbf i/z_1\), with \(D_Ra_\lambda=D_Ra_{dt}=0\).
+For the real multiplier \(f=\chi(I)H(t,W)\) the cap source is
+\[
+ D_R(a_\lambda+f a_{dt})=a_{dt}D_R f,\qquad
+ D_R f=\chi'H\,D_R I+\chi(H_tD_Rt+H_xD_Rx+H_yD_Ry).
+\]
+Here \(x,y\) are the components of the rotating coordinate
+\(W=e^{-\mathbf i t}z_2\), so their derivatives are total
+Cartesian derivatives. Formula~\eqref{eq:cf} represents the cap
+on local domains in the prism using this source and its compatible
+boundary values.
+\end{remark}
+
+\begin{corollary}[Action bound preserving the rounded held set]\label{cor:held-action-height}
+Keep the entire rounded set \(C\) of the fixed member in
+Proposition~\ref{prop:matched-small-gate}. At the cut its complement is
+the concentric round disk \(D_{\theta_C}\) with
+\(\theta_0/2<\theta_C<\theta_0=\operatorname{radius}D_0\).
+Choose \(0<\theta_a<\theta_b<\theta_C\) so the native primitive
+agrees with the comparator on a uniform two-sided collar off
+\(D_{\theta_a}\). Put
+\[
+ a_b(W)=\arccos\!\left(
+         \frac{\cos\theta_b}{\sqrt{1-|W|^2/s^2}}\right),
+ \qquad l_a=s\sin\theta_a .
+\]
+For \(l_a<l<\rho<s\sin\theta_b\) and \(0<T_0<a_b(\rho)\),
+choose an inward width \(d\) satisfying
+\[
+ 0<d<\min\left\{\Delta,\ I_0-
+  \frac{\rho^2}{2\bigl(1-(\cos\theta_b/\cos T_0)^2\bigr)}\right\},
+\]
+where \(\Delta>0\) is the half-width of the literal regular prism.
+If complete traversal holds on the full box and its side-normalized
+action satisfies \(-\min S<2T_0d\), the actual cut admits a positive
+exact filling with literal primitive agreement on an open collar.
+The comparator remains unchanged near the entire \(C\), the
+original thick sector and the protected periodic tube.
+\end{corollary}
+
+\begin{proof}
+In the rounded-sector construction of Section~\ref{sec:aperture},
+the angular sublevel at \(I=I_0\) is
+\[
+ |z|\le (\pi-\theta_0/2)d_0^{1/(2m)}=\pi-\theta_C ,
+\]
+where \(z\) is the exponential coordinate at the antipode and
+\(d_0\) is the held level. The nonnegative radial term in the
+sublevel implies that no point of \(C\) projects into \(D_{\theta_C}\).
+Literal equality near \(C\) and compactness of its cut intersection
+give the two-sided collar agreement off a slightly smaller disk
+\(D_{\theta_a}\). Choose \(\theta_a\) with a strict margin so the
+cut mismatch is compactly inside that disk. This choice encloses the
+mismatch of the selected primitive.
+
+At an arbitrary radius in the physical prism the angular distance
+\(\theta\) to the center satisfies
+\(\cos\theta=\sqrt{1-|W|^2/(2I)}\cos t\).
+Thus on the central cylinder \(|t|\le T_0,\ |W|\le\rho\), the given
+bound on \(d\) implies \(\theta<\theta_b\) for
+\(I_0-d\le I\le I_0\). The bound has positive right-hand side by
+\(T_0<a_b(\rho)\). The inequality persists through a small outward
+strip, with positive clearance from the boundary of the literal prism
+and from \(C\). This controls angular support at the inward radii
+as well as at the cut.
+
+The full-box exit is the identity off \(B_{l_a}\), since those
+vertical lines are entirely standard. Apply the generator of
+Proposition~\ref{prop:action-height} on \([-T_0,T_0]\), with its
+initial path scaled into \(B_l\) and the dilation supported there.
+Choose a strict lower margin \(b_-<d\) with \(A_-<2T_0 b_-\).
+The stationary joins give a smooth generator \(H>-b_-\) of the
+same marked exit, compactly supported in
+\((-T_0,T_0)\times B_l\). Take the direct inward cap with a
+nonnegative cutoff derivative supported in this available width,
+the cutoff zero near its inner face and one on a band through the cut, with
+\(\|\chi'\|_\infty<1/b_-\). Its curvature square is
+\(2(1+\chi'H)dI\wedge dt\wedge\omega>0\). Its changed primitive
+is supported in the just-verified angular cylinder.
+The preliminary cap has exact Hopf flux since
+\(2\int H\,dt\wedge\omega=\int S\,\omega=0\), by the action
+identity of Section~\ref{sec:exit}.
+
+Compare in the larger curved cut region
+\[
+ \mathcal B_b=\{\,|W|\le\rho,\ -a_b(W)\le t\le a_b(W)\,\}.
+\]
+Both fields are vertical on neighborhoods of its curved faces
+and its side. An entering trajectory of the full box with label
+in \(\overline B_\rho\) meets the lower curved face after a
+straight entry tail, and meets the original exit after a straight
+tail from the upper curved face. It stays between these hits
+inside \(\mathcal B_b\) by the orientations of the two faces and
+the invariant side. Conversely full traversal covers the entire
+curved region this way. The model has the same marked exit
+\(\psi|_{\overline B_\rho}\). Both faces carry transverse area
+\(\omega\) in their labels, with boundary orientation \(-\omega\) at
+entry. Their two primitive restrictions
+are \(\eta-I_0\,da_b\) on entry and \(\eta+I_0\,da_b\) on exit.
+The curved physical action for either flight is
+\[
+ \mathcal A_b(w)=S(w)+I_0\bigl(a_b(w)+a_b(\psi(w))\bigr).
+\]
+For the actual flight this subtracts the straight tail actions
+\(I_0(T-a_b(w))\) and \(I_0(T-a_b(\psi(w)))\) from
+\(S+2TI_0\). The short-window model has normalized action \(S\)
+because the exit and the side constant agree. Its curved action
+adds the new straight tails to \(S+2T_0I_0\). Consequently
+\[
+ d\mathcal A_b
+  =\psi^*(\eta+I_0\,da_b)-(\eta-I_0\,da_b).
+\]
+The two endpoint corrections are included in the curved action.
+The short-window height uses \(S\), whose normalization and
+extrema are those of the original full box.
+
+The curved residence times are smooth and positive on the compact
+label disk. For the actual field they are the full times minus the
+two straight tail lengths. In the model they are
+\(a_b(w)+a_b(\psi(w))\). Parametrize the two curved flows by the
+increasing elapsed-time formula in Proposition~\ref{prop:action-height},
+with one positive \(c\) smaller than both minima. If \(\ell_i\)
+is that elapsed time and \(\varphi^i\) the flow of \(X_i\),
+the chart differential on \((\dot v,\dot w)\) is
+\[
+ D\varphi^i_{\ell_i}(-da_b(\dot w),\dot w)
+ + X_i\,\bigl(\partial_v\ell_i\,\dot v+d_w\ell_i(\dot w)\bigr),
+\]
+with \(X_i\) evaluated at the transported point. The second term
+is in the trace kernel, and the relative map uses the model
+chart differential composed with the inverse native chart differential.
+The actual field uses the full inverse relocation in
+Section~\ref{sec:native-passage}. The comparison
+matches the traces and is literally the identity near the two faces
+by their common transverse fields and the identical exit.
+It is also identity near the side, where the full curved times
+agree. These are uniform neighborhoods up to the edges. The cut
+supports of the native mismatch, the generator and the comparison are
+compactly inside this curved region. Indeed the mismatch is inside
+\(D_{\theta_a}\), the generator has strict time and side margins,
+and the comparison is identity near the entire boundary. Since
+\((t,W)\mapsto (t/a_b(W),W)\) puts the region in product coordinates,
+one can round a smaller product there to obtain a three-ball \(K\)
+containing all three supports and \(\overline D_{\theta_a}\) in its
+interior. Use the fixed-collar
+isotopy from Proposition~\ref{prop:action-height} on this ball.
+Its angular image, also denoted by \(K\), lies inside \(D_{\theta_b}\).
+
+Extend the angular isotopy \(g_v\) by
+\(\Xi(r,n)=(r,g_{\zeta(r)}(n))\), with \(\zeta=1\) near \(r=s\)
+and supported in a genuinely free thin two-sided radial band.
+For physical pullback the differential of this map on
+\((\dot r,\dot n)\) has angular component
+\(D_ng_{\zeta(r)}\dot n+\zeta'(r)\dot r\,\partial_v g_v|_{v=\zeta(r)}\).
+The inverse has the same formula using \(g_v^{-1}\). Thus the
+relative map agrees tangentially at the cut with the curved
+comparison, and its ambient pullback uses the full differential.
+Choose the band independently of \(d\) and thin it so the angular
+projections of the native and additive mismatches stay inside \(K\)
+throughout it. After pullback, apply Lemma~\ref{lem:ball-match} there.
+The radial difference primitive and the Moser field of the lemma vanish
+on an open neighborhood of the common region off \(K\).
+If \(m_1\) is the Moser endpoint, the corrected
+curvature is \((\Xi\circ m_1^{-1})^*dA_{\rm cap}\), evaluated using
+the full angular-extension differential composed with the inverse
+flow differential. Normalize the final difference potential to zero on the
+compact connected fixed region given by a closed thinner radial interval
+times \(S^3\setminus\operatorname{int}K\). Its angular factor contains
+the curved-face and side collars and the projection of \(C\). Thus
+the cutoff gauge vanishes near those collars and the entire held
+set, by the angular margin and radial support. The construction also fixes
+the original sector, the periodic tube and the center. The gluing uses the
+same native exterior with its marked radial end and both Cartesian cap germs.
+\end{proof}
+
+The enclosure of the mismatch uses the literal common neighborhood
+of \(C\). The traversal and the action floor in the shorter physical
+window remain conditions on the selected native member.
+If a complete native exit instead satisfies \(P_y>0\), the mixed
+interpolant \(f\) of Proposition~\ref{prop:exit} is supported in
+\(B_l\) and obeys \(\lVert f\rVert_\infty\le 2l^2\).
+The same held-set cap follows when \(-\min f<2T_0d\), in particular
+when \(2l^2<2T_0d\), by using a stationary monotone ramp with
+supremum of its derivative arbitrarily close to \(1/(2T_0)\).
+The traversal and the mixed derivative sign have yet to be verified
+on \(A'\).
+
+The action condition can hold with a folded mixed exit projection.
+For example, let \(Q_0=|W|^2/2\), let \(\zeta\in C^\infty_c((-1,1))\)
+be even and equal to one near zero, and set
+\[
+ h(Q_0)=\pi(Q_0-q_*)\,\zeta\big(4(Q_0-q_*)/q_*\big),\qquad
+ H(t,W)=\vartheta(t)h(Q_0),
+\]
+where \(q_*>0\) is small and \(\vartheta\) is a nonnegative
+interior time bump of integral one. With
+\(\omega=dQ_0\wedge d\varphi\), the exit has angle shift
+\(-h'(Q_0)\), so its mixed derivative \(P_y=-1\) on a neighborhood
+of \(Q_0=q_*\). Here \(S=h-Q_0h'\), both action extrema tend to
+zero as \(q_*\downarrow0\), and oddness gives \(\int h\,dQ_0=0\).
+Integration by parts gives \(\int S\,\omega=2\int h\,\omega=0\).
+This ordinary graph control has exact Hopf flux. Complete traversal
+and the requisite action extrema on the native member are separate
+inputs to Proposition~\ref{prop:action-height}.
+
+\subsection{Filled comparison on finitely many native crossing arcs}\label{sec:crossing-arcs}
+
+\begin{proposition}\label{prop:crossing-arcs}
+On the fixed member of Proposition~\ref{prop:matched-small-gate},
+choose any finite collection of distinct regular inward labels of
+\(D_0\) whose characteristic segments leave \(D_0\) at a regular
+outward hit. There are such labels of full measure in the true
+incoming face area. There is a positive exact ball in the original
+marking, defined through the cut, with the full primitive of \(A'\)
+on a neighborhood of each chosen segment and its nearby crossings.
+The ball retains the thick complementary primitive and the
+prescribed tube, and its signed cut integral is \(\pi^2s^4\).
+\end{proposition}
+
+\begin{proof}
+For a round cut disk of radius \(\theta\) at the prism center, its
+boundary is
+\[
+         \sqrt{1-|W|^2/s^2}\cos t=\cos\theta .
+\]
+For \(|W|<s\sin\theta\) the lower sheet is inward and the upper
+sheet outward when \(X=\partial_t\), by differentiation of this
+defining function. Each sheet has transverse area \(\omega\) in its
+vertical label. At \(\theta=\operatorname{radius}D_0\) the collars
+are literal standard and the equator lies on vertical trajectories
+outside the open disk. An entering orbit reaches the box exit
+precisely when it has a finite upper-sheet hit. After that hit it is
+vertical. To see the almost-everywhere claim, the incoming flow
+preserves \(dt\wedge\omega\) since \(\iota_X(dt\wedge\omega)=b\)
+is closed. Its sweep over labels with flight time \(>R\) for an
+elapsed time \(R\) is injective and has volume \(R\) times their
+entry area. This volume is bounded by that of the fixed box.
+Hence trapped entry labels have measure zero.
+
+The rounded sector \(C\) held in the relative construction meets
+the cut in the complement of a smaller concentric disk. Indeed
+for the sublevel \(d_0\) of Section~\ref{sec:aperture} and
+\(\theta_0=\operatorname{radius}D_0\), the angular radius at the cut is
+\(\pi-(\pi-\theta_0/2)d_0^{1/(2m)}\in(\theta_0/2,\theta_0)\).
+The primitives agree on a full neighborhood of \(C\).
+The same sheet argument applies to its smaller disk. An arc avoiding
+that disk is already in the common germ. Otherwise trim it at two
+points in the common collars just inside the smaller disk, giving
+an embedded interval \(\gamma\) compactly inside the free cut.
+Its remaining tails lie in the common germ. Flow uniqueness and
+the complete single entry and exit make the chosen arcs embedded
+and mutually disjoint. The compact trimmed intervals have
+arbitrarily thin disjoint physical tubes inside the literal
+comparator prism and away from all held sets, including \(C\).
+
+Write \(J=\int_\gamma A'\), with orientation given by \(X\).
+Inside a short vertical part of its common entry collar, use a
+small coordinate cylinder meeting only that branch. There the curve
+has \(I=I_0,\ W=W_0\). Replace that part by
+\(W=W_0+\rho(t)e^{ikt}\), where \(\rho\) is a real interior bump
+of arbitrarily small amplitude and \(k\) is a real constant.
+The new target follows the original arc outside the cylinder
+and is embedded by the \(t\) coordinate inside it. Its change of
+standard primitive action is
+\[
+ \frac12\int\operatorname{Im}
+ \big(\overline{W_0}(\rho e^{ikt})'
+       +\overline{\rho e^{ikt}}(\rho e^{ikt})'\big)\,dt
+                 =\frac{k}{2}\int\rho^2\,dt .
+\]
+The first term is an endpoint difference and the \(I_0\,dt\)
+contribution is unchanged. Choose \(k\) so the new full action is
+\(J\). The ambient velocity that equals \(\rho(t)e^{ikt}\) in the
+\(W\) directions along the interpolating branch, cut off in the
+cylinder and keeping \(I,t\) fixed, realizes this replacement by an
+ambient isotopy. Its endpoint \(H\) agrees with the identity near
+both ends of \(\gamma\). The construction works in arbitrarily small
+support around the original arc, including for a large finite \(k\).
+
+Along \(\gamma\) set \(\Omega_0=H^*d\widehat A\) and \(F=dA'\).
+Choose symplectic frames for \(\Omega_0\) and \(F\), with the same
+first vector \(\dot\gamma\), and the same frames near the ends
+where the tensors agree. A partner for \(\dot\gamma\) is obtained
+by scaling the metric dual of its contraction. The remaining
+symplectic plane is trivial over the interval and its frame group
+is connected, allowing the prescribed end frames. The frame map
+\(L\) from the native frame to the comparator frame fixes
+\(\dot\gamma\) and satisfies \(L^*\Omega_0=F\). In tubular coordinates
+the stabilizer of \(\dot\gamma\) retracts to \(SO(3)\) by killing
+the shear and taking the polar rotation of the normal block.
+The relative loop of \(L\) has parity in \(\mathbb Z/2\).
+If it is odd, compose on the left with a full \(2\pi\) symplectic
+rotation of the comparator's normal symplectic plane, fixing
+\(\dot\gamma\) and its partner, with angular ramp stationary at the
+ends. This rotation preserves \(\Omega_0\) and changes the normal
+parity, since its unit-quaternion lift goes from \(1\) to \(-1\).
+Changing frames by a varying conjugation does not change this
+parity, since the rotation at both ends equals identity.
+
+There is now a smooth homotopy \(L_v\) from identity to the chosen
+map in the stabilizer, fixed on the end segments. For example, an
+even rotation loop lifts to a smooth closed curve on the
+unit-quaternion sphere. It misses a point and contracts in its
+stereographic chart relative to the constant end segments.
+In tubular coordinates \((q,z)\) use the velocity with components
+\((\partial_vL_v)L_v^{-1}(0,z)\) cut off in the normal directions.
+The matrix kills the tangent of the axis. Thus the flow fixes the
+arc pointwise and has derivative \(L_v\) there by the variational
+equation. It fixes the endpoint germs and has support in an arbitrarily
+thin tube. With \(\Phi_1\) the composition of \(H\) and the terminal
+derivative correction, the full tensor
+\(\Omega_1=\Phi_1^*d\widehat A\) equals \(F\) along \(\gamma\).
+
+In the tube, normal contraction of the closed difference
+\(\Omega_1-F\) to the arc gives a primitive \(\beta\) vanishing on the
+arc and on the two common end neighborhoods. The contraction formula
+has no residual two-form on the one-dimensional axis. The path
+\(F+v(\Omega_1-F)\) is positive on a common thinner tube by equality
+of the full tensors on the compact axis. Solve Moser's equation
+with contraction \(-\beta\), and extend the field by a cutoff.
+The flow fixes the axis and both end neighborhoods, so on a smaller
+tube its trajectories stay in the cutoff plateau. Its terminal
+map \(M\) has \(M^*\Omega_1=F\) there. With
+\(\Phi=\Phi_1\circ M\), the primitive \(B=\Phi^*\widehat A\)
+therefore has the native curvature on that tube, is equal to \(A'\)
+in the two end germs, and has action \(J\) on the axis. The closed
+difference \(A'-B=df\) on this contractible tube has a potential
+constant on the two end neighborhoods. The constants differ by the
+action difference, which is zero. Normalize both to zero and add
+\(d(\chi f)\) to \(B\) with \(\chi=1\) on a smaller tube and compact
+support in the free region. This gives literal full primitive
+equality near \(\gamma\) and the common tails. It uses an ambient
+isotopy and matching of the full tensors even when the original
+arc is knotted on the cut.
+
+The adjustments for distinct trimmed arcs have disjoint support.
+Continuous dependence on a compact finite flight and transversality
+at the two hits give an open patch of nearby labels for each
+selected trajectory, whose flights are contained in the full
+primitive agreement. In particular the comparison has the same
+marked local exit and flight action on these patches. Supports
+avoid the whole held region and both box face collars and side.
+
+To restore the scalar, reserve a small cut product with closure
+in the literal free region and away from the finitely many arcs.
+Such a product exists because their compact union has empty
+interior in the cut. Fix its radial thickness before choosing the
+tubes. All diffeomorphisms above can be supported in arbitrarily
+small neighborhoods \(U\) of the trimmed arcs disjoint from the
+reserved product. Their composition carries \(U\) onto itself,
+so the symmetric difference of the image of \(B_s\) and \(B_s\)
+lies in \(U\). By change of variables and Stokes, the magnitude
+of the cut flux error is at most \(\int_U(d\widehat A)^2\), which
+can be made arbitrarily small. The exact gauges do not enter this
+estimate.
+
+In the untouched product add \(\epsilon\,\xi(I)k(t,W)\,dt\), with
+\(\xi\) a compact radial bump equal to one near the cut, and \(k\)
+a nonnegative interior bump of positive integral. Its curvature
+square is \(2(1+\epsilon\xi'k)dI\wedge dt\wedge\omega\) there and
+remains positive for all sufficiently small \(|\epsilon|\).
+The signed cut integral changes by
+\(2\epsilon\int k\,dt\wedge\omega\) by integration by parts, and the
+term quadratic in \(\epsilon\) vanishes. The fixed product admits
+both signs of this correction. Choose \(U\) small enough to fit its
+available range, then set \(\epsilon\) to cancel the error. The
+disjoint correction preserves all the matched neighborhoods and
+the original held germs.
+\end{proof}
+
+The local comparisons give no covering of the unmeasured portion
+of \(D_0\). Gluing this ball to \(A'\) requires equality across the
+full cut or an additional comparison that supplies it.
