@@ -419,6 +419,63 @@ This ordinary graph control has exact Hopf flux. Complete traversal
 and the requisite action extrema on the native member are separate
 inputs to Proposition~\ref{prop:action-height}.
 
+\paragraph{Optimizing the time available away from the held set.}
+After traversal, let \(R\) strictly enclose the support radius of the
+absolute exit in the \(W\)-plane. Choose \(R<s\sin\theta_C\).
+The additive Hamiltonian can be supported in this disk: the dilation
+path keeps support there and its initialization can be made at
+arbitrarily small scale. The curved comparison faces may use a larger
+radius to surround the whole native mismatch. These are distinct
+uses of the transverse coordinates.
+
+For a physical radius \(r\le s\), the inner angular radius excluded
+from \(C\) is
+\[
+ \theta(r)=\pi-L_+\big[c_0-(2(s-r)/s)^{2m}\big]_+^{1/(2m)} .
+\]
+When the section of \(C\) is empty, the value \(\pi\) imposes no
+restriction in this chart. On the literal E38 prism of inward width
+\(\Delta\), define, for \(0\le d\le\Delta\),
+\[
+ \begin{split}
+ M_R(d)&=\max_{\sqrt{s^2-2d}\le r\le s}
+       \frac{\cos\theta(r)}{\sqrt{1-R^2/r^2}},\\
+ T_R(d)&=\min\{T,\arccos(\min(1,M_R(d)))\},\qquad
+ {\mathcal B}_\Delta(R)=2\max_{0\le d\le\Delta}d\,T_R(d).
+ \end{split}
+\]
+The denominator is positive throughout the prism, and \(M_R(d)>0\)
+by evaluation at \(s\). At each radius the minimum angular cosine
+on \(|t|\le T_0,\ |W|\le R\) occurs at a corner
+\((|t|,|W|)=(T_0,R)\). Hence the strict inward clearance is exactly
+\(\cos T_0>M_R(d)\). A short outward strip persists by compactness.
+A strict inequality \(-\min S<\mathcal B_\Delta(R)\) permits a
+choice \(0<d<\Delta,\ 0<T_0<T_R(d)\) with
+\(-\min S<2T_0d\). Choose the curved faces strictly beyond the
+Hamiltonian support and enclosing the native mismatch at the cut.
+Over the outer annulus the Hamiltonian is zero even where a curved
+face falls inside the full time interval. The angular isotopy and
+the final matching use a separately narrowed two-sided band as in
+Corollary~\ref{cor:held-action-height}. This proves the stated test
+also for a folded exit. With a verified positive mixed derivative,
+one may instead use \(-\min f\) from the mixed generator. The maximum
+optimizes constant-radius support cylinders inside the certified
+literal prism. The parameters of that prism and the absolute action
+extremum on \(A'\) were specified without numerical enclosures.
+
+There is a fold-independent bound that uses a derivative enclosure
+from a verified horizon. Along a radial segment in the label disk,
+\(\eta\) annihilates the radial tangent. The endpoint map preserves
+\(B_R\) and is the identity near its rim, where \(S=0\). Integrating
+\(dS=\psi^*\eta-\eta\) along this segment gives
+\[
+ |S(w)|\le \tfrac12 R(R-|w|)\sup_{B_R}\|D\psi\| .
+\]
+In particular, if \(h\) is a strict horizon and \(K\) bounds \(\|DX\|\)
+for the straight extension, \(R^2e^{Kh}/2<\mathcal B_\Delta(R)\)
+suffices. Here the derivative is that of the absolute exit, obtained
+by evaluating the transverse projection at time \(h\).
+
 \subsection{Filled comparison on finitely many native crossing arcs}\label{sec:crossing-arcs}
 
 \begin{proposition}\label{prop:crossing-arcs}
@@ -587,3 +644,64 @@ the original held germs.
 The local comparisons give no covering of the unmeasured portion
 of \(D_0\). Gluing this ball to \(A'\) requires equality across the
 full cut or an additional comparison that supplies it.
+
+\paragraph{A comparison from both faces through the first curvature changes.}
+There is also a direct construction on two full transverse disks
+that uses only the smooth native cut primitive near each face.
+Put \(\delta a=j_s^*A'-(I_0\,dt+\eta)\), \(B=d_Q\delta a\).
+If \(B=0\) on \(Q\), the tangential curvatures agree everywhere on
+the cut and Lemma~\ref{lem:ball-match} gives the full collar, with
+the gauge zero on the connected held complement. Otherwise let
+\(m_-,m_+\) be the least and greatest \(t\) in \(\operatorname{supp} B\).
+They are distinct and strictly between the faces. For some \(h>0\)
+a single positive ball matches \(A'\) on four-dimensional
+neighborhoods of both
+\[
+ [-T,m_-+h/2]\times\overline B_L,\qquad
+ [m_+-h/2,T]\times\overline B_L .
+\]
+It keeps \(C\), the central germ, and the exact signed flux. Each
+strip contains an actual point of nonstandard tangential curvature.
+
+To see this, integrate from the respective face \(t_\pm=\pm T\),
+putting \(g_\pm=\int_{t_\pm}^t\delta a_t(v,w)\,dv\) and
+\(k_\pm=\delta a-d_Q g_\pm=\int_{t_\pm}^t\iota_{\partial_t} B(v,w)\,dv\).
+The transverse one-form \(k_\pm\) vanishes identically up to the
+first change seen from its face. It and all its derivatives vanish
+at that extreme time. Extend the respective plateau a distance
+\(h\) past the extreme, then turn off with a smooth cutoff
+\(\tau_\pm(t)\) over the next \(h\). The transition has
+\(|k_\pm|=O(h^2)\), \(|Dk_\pm|=O(h)\), and \(|\tau_\pm'|=O(1/h)\)
+in the fixed coordinates. With a radial bump \(\rho(I)=1\) near
+the cut, add \(\sum_\pm [\rho\tau_\pm k_\pm+d(\rho\tau_\pm g_\pm)]\)
+to \(\widehat A\). The curvature change is \(O(h)\).
+The gauge is supported away from \(C\): before the first change,
+\(d_Qg_\pm=\delta a\) and \(g_\pm\) vanishes outside the mismatch
+disk by a path in the fixed \(t\)-slice to the standard side.
+During the transition the angle at fixed \(W\) travels at unit speed.
+A fixed larger disk strictly inside \(D_{\theta_C}\) therefore
+contains the added support for small \(h\), also on a thin radial band.
+
+On the two plateaus the cut primitive is now exactly the native
+one. The radial homotopy and inverse Moser pullback of
+Lemma~\ref{lem:ball-match}, cut off inside the slightly longer
+plateaus, match the full curvatures on smaller two-sided bands.
+The field vanishes on the cut, so radial and longitudinal drifts
+there are \(O(|I-I_0|)\) in unit isotopy time. Compactness supplies
+a common band over the two displayed strips. Integrating the
+remaining closed primitive difference radially from the cut gives
+a gauge with zero initial value and the required literal equality.
+For \(k=\sum_\pm\tau_\pm k_\pm\) the flux error is
+\(\int k\wedge dk\): the linear term vanishes since \(k\) is
+transverse. This error tends to zero with \(h\). A disjoint
+middle patch about \(((m_-+m_+)/2,0)\) remains standard.
+A compact addition \(\varepsilon p(I)q(t,W)\,dt\) there, with
+\(p=1\) near the cut and \(q\ge0\) of positive integral,
+changes the flux by \(2\varepsilon\int q\,dt\wedge\omega\);
+its square is positive for small \(|\varepsilon|\) since
+\(1+\varepsilon p'q>0\). This restores the flux exactly.
+The longitudinal speed \(b_{xy}\) stays positive on both strips
+by their short extensions from standard curvature, so all labels
+have the same partial section maps, elapsed times and primitive
+actions in the respective bands. Joining these maps requires
+the still unknown middle transit.

@@ -1,0 +1,115 @@
+\subsection{A quantitative repair inside the remaining disk}
+\label{sec:disk-repair}
+
+Fix the center \(n_*\) in the free cone and take \(U=B_\epsilon(n_*)\)
+so small that the closure of the concentric disk of radius \(3\epsilon\)
+is still in that cone. Use positively oriented angular normal coordinates
+\(u\in\mathbb R^3\) at \(n_*\), and the physical radius \(r\). All norms
+and scalar three-form coefficients below use the Euclidean \(u\)-frame
+at fixed \(r\). In particular the width \(e\) is in \(r\); the width
+\(d\) in Corollary~\ref{cor:held-action-height} is in \(I\).
+
+\begin{proposition}[Repair on a uniform radial band]\label{prop:disk-repair}
+Let \(B=B_U\) be a comparison ball as in Theorem~\ref{thm:one-free-disk}.
+On \(s-e\le r\le s,\ |u|\le3\epsilon\) write
+\[
+ F_i=dA_i=dr\wedge p_i+b_i,\qquad A_0=B,\quad A_1=A' .
+\]
+Write \(p_v=(1-v)p_0+vp_1,\ b_v=(1-v)b_0+vb_1\) for \(0\le v\le1\).
+Put \(M=\sup|b_1-b_0|,\ L=\max_i\sup|b_i|\), and denote the
+coefficient of a three-form in the positive angular frame by brackets.
+If
+\begin{equation}\label{eq:disk-repair}
+       \inf_{r,u,v}[p_v\wedge b_v] > 8(\epsilon/e) M L ,
+\end{equation}
+the ball can be joined to \(A'\) with literal equality through the cut.
+Every change is disjoint from a neighborhood of \(C\cup J\).
+One sufficient test using just the endpoints is
+\[
+ \min_i\inf[p_i\wedge b_i]>
+ \tfrac14\,\sup|p_1-p_0|\,M +8(\epsilon/e)M L .
+\]
+\end{proposition}
+
+\begin{proof}
+The primitive difference \(D=A'-B\) vanishes on the band outside
+the disk. Its angular part \(\alpha_r\) may have large exact terms.
+On \(|u|\le3\epsilon\) define
+\[
+ f_0(r,u)=\int_0^1 \alpha_r(tu)(u)\,dt,\qquad
+ k_r=\alpha_r-d_u f_0 .
+\]
+The radial homotopy formula in the angular variables gives
+\(k_r(u)=\int_0^1 t(b_1-b_0)_{(r,tu)}(u,\cdot)\,dt\).
+Because \(b_1-b_0\) is zero outside \(U\), the integrand there vanishes
+for \(t>\epsilon/|u|\). Consequently
+\[
+ |k_r(u)|\le \tfrac12 M\min\{|u|,\epsilon^2/|u|\}
+\]
+with value zero at \(u=0\). The radial integral defining \(f_0\)
+is constant along each ray beyond \(|u|=\epsilon\), since
+\(\alpha_r=0\) there. Subtract \(f_0(r,2\epsilon e_1)\) and multiply
+the difference by an angular cutoff \(\zeta\) equal to one for
+\(|u|\le3\epsilon/2\), zero for \(|u|\ge5\epsilon/2\), with
+\(|d\zeta|\le2/\epsilon\). Extend the resulting \(f\) by zero.
+On the sphere \(|u|=2\epsilon\) one has
+\(|d_u f_0|=|k_r|\le\epsilon M/4\). Its geodesic diameter there is
+\(2\pi\epsilon\); ray constancy therefore bounds the absolute
+subtracted value on the whole cutoff annulus by
+\(\pi\epsilon^2 M/2\). It follows that
+\[
+        |(D-df)_{\rm tan}|
+        \le(1/2+\pi)\epsilon M<4\epsilon M
+\]
+when \(M>0\), with zero error when \(M=0\).
+The subtracted constant can depend on \(r\). Only the tangential part
+enters the term wedged with \(dr\).
+
+Let \(\chi(r)\) increase from zero near \(s-e\) to one near \(s\),
+with \(|\chi'|\le2/e\). Use
+\[
+       B+\chi(D-df)+d(\chi f)
+\]
+on the band. It equals \(B\) at the inner end and \(A'\) at the
+outer end, including full radial components. Its curvature is
+\(dr\wedge(p_\chi+\chi'(D-df)_{\rm tan})+b_\chi\).
+Its half-square has positive coefficient by
+\eqref{eq:disk-repair}, since the absolute error is at most
+\(8(\epsilon/e)ML\). Outside the angular cutoff the input primitives
+agree and the gauge vanishes. The endpoint test follows by expanding
+\[
+ p_v\wedge b_v=(1-v)p_0\wedge b_0+vp_1\wedge b_1
+          -v(1-v)(p_1-p_0)\wedge(b_1-b_0).
+\]
+The original exterior consequently pastes on its open collar.
+\end{proof}
+
+As an application, choose a sequence of disks shrinking to a fixed
+free point, using the common \(e\) of Theorem~\ref{thm:one-free-disk}.
+Suppose the comparison mixed and tangential coefficients stay bounded,
+their positive half-square densities have a common positive lower
+bound in this chart, and the tangential curvatures have a common
+angular modulus of continuity, uniform in \(r\). Equality with the
+smooth native curvature outside each disk gives \(M\to0\) by comparison
+with a point on its rim at angular coordinate distance at most
+\(2\epsilon\). The endpoint test then fills at a finite stage.
+Alternatively, a common positive lower bound on the whole convex
+mixed product suffices with bounded \(M,L\), even without that
+modulus. No limit primitive or subsequence is required in either
+test. The relative extension and the volume isotopies give no such
+bounds in the remaining disk.
+
+
+There is a direct check on the missing estimate. At an interior point
+of \(U\) on the cut, choose oriented linear angular coordinates with
+\(b_0=c\,du^1\wedge du^2\), \(c\ne0\), at that point.
+Flow a smooth compactly supported angular field which near the point
+is \(u^3\partial_{u^1}\) in centered coordinates, with a radial cutoff
+equal to one near the cut. Its time \(N\) map fixes the point, preserves
+\(r\), and has derivative \(I+N e_1\otimes du^3\) there.
+Pulling the comparator back adds \(Nc\,du^3\wedge du^2\) to the
+tangential curvature at that point. Positivity is preserved, the map
+fixes the held germs, and the flux is unchanged since the ball maps
+onto itself. Thus even for a fixed disk the allowed comparisons have
+no common curvature bound. The calculation leaves open the existence
+of a controlled choice.

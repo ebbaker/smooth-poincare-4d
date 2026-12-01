@@ -1,0 +1,155 @@
+\subsection{Matching a fixed trace off a prescribed disk}
+\label{sec:one-free-disk}
+
+The native primitive can be kept fixed while the comparison ball is
+chosen. This reverses the choice made in
+Proposition~\ref{prop:matched-small-gate}. The aperture in the
+following theorem is a three-dimensional angular disk. Its position
+can be chosen after inspecting the native flow.
+
+\begin{theorem}[A filled comparator off one disk]\label{thm:one-free-disk}
+Keep \(A'\), its mark, \(s=1/128\), the entire rounded held ball \(C\),
+and the filled primitive \(\widehat A\) of
+Section~\ref{sec:rematch}. Write \(J=\overline B_{s/4}\) for the
+held central ball of the comparator and \(V=\pi^2s^4\).
+There is \(e>0\) such that for every open round angular disk
+\(U\) with \(\overline U\subset D_{\theta_C}\), there is a smooth
+one-form \(B_U\) on the Cartesian ball and a neighborhood of its
+closure, with \((dB_U)^2>0\), satisfying
+\[
+ \begin{aligned}
+ B_U&=A' &&\text{near } C\ \text{and near }
+       [s-e,s+e]\times(S^3\setminus U),\\
+ B_U&=\widehat A &&\text{near }J,\qquad
+ \int_{S_s} B_U\wedge dB_U=V .
+ \end{aligned}
+\]
+Here the comparator may be defined on all of auxiliary
+\(\mathbb R^4\), so the prescription includes the portion of \(C\)
+beyond the cut. The same \(e\) works as \(U\) shrinks.
+\end{theorem}
+
+\begin{proof}
+Let \(H_0=C\cup J\). Its volume inside \(B_s\), measured by
+\((d\widehat A)^2\), is strictly less than \(V\). Indeed
+\(\int_{B_s}(d\widehat A)^2=V\), while the open annulus
+\(s/4<r<s/2\) misses \(H_0\). Choose \(0<e<s/8\) so the
+\( (dA')^2\)-volume of the \emph{entire} inner shell
+\([s-e,s]\times S^3\) is less than this positive slack.
+Such an \(e\) exists by smoothness on the compact annulus at \(s\).
+Put
+\[
+ H_1=C\cup\big([s-e,s+e]\times(S^3\setminus U)\big),
+ \qquad H=H_1\cup J .
+\]
+The native germ on \(H_1\) agrees with \(\widehat A\) near \(C\).
+Its prescribed volume together with that of \(J\), counting overlaps
+once in \(B_s\), is a number \(v_H<V\).
+
+Here is a relative formal extension with these \emph{full} primitive
+germs. If \(n_*\) is the center of \(U\), the compact set \(H_1\)
+lies in \((s/3,5s/3)\times(S^3\setminus\{n_*\})\) in the native
+punctured chart. This follows from the angular clearance of \(C\)
+at every radius. The product is contractible. In the fixed Cartesian
+trivialization its smooth field of positive two-forms \(dA'\) can be
+homotoped to \(\sigma\) there: evaluate the coefficients along a
+contraction to a point and then join its value to \(\sigma\) by a
+path of positive forms, using the connectedness of \(GL^+(4)\).
+Using a smooth spatial cutoff as homotopy parameter extends these
+coefficients by \(\sigma\), with the initial values near \(H_1\).
+The contraction is of coefficients in the fixed trivialization.
+On \(J\) keep the original standard primitive. In the annulus
+\(s/4<r<s/2\) choose a closed ball \(P\) separated from the support
+of the cutoff and from \(J\). Prescribe a positive multiple of the
+standard primitive there, large enough that its square-volume on
+\(P\) exceeds \(V\). This uses a disjoint local positive scaling;
+the cutoff for \(H_1\) may be kept arbitrarily close to \(H_1\).
+
+Choose a smooth one-form taking the prescribed values on
+neighborhoods of \(H\cup P\) by ordinary cutoffs. Retain the
+symmetric part of its derivative and use half the prescribed
+positive tensor as the skew part. This is a formal jet, genuine
+near \(H\cup P\), for the open invariant relation of nondegenerate
+exterior derivative. Its component in the Cartesian orientation
+has positive square. The auxiliary ambient manifold is open.
+In \(r<s\) the free radial intervals below the shell and \(C\)
+lead inward to \(s/4<r<s/2\), because on each angular ray the shell and \(C\) each occupy
+an interval centered at \(s\) whenever present.
+In \(r>s\) the free intervals lead outward. The ray through \(n_*\)
+joins the two sides through \(U\). Paths detour around \(P\) on
+a collar of its connected boundary. These paths and the exit to
+infinity persist for small enlargements of the held pieces: enlarge
+the radial interval, decrease the angular disk slightly, enlarge
+the rounded sublevel of \(C\) slightly, and retain a free cone
+about \(n_*\). The center and \(P\) also have disjoint small
+enlargements. The relative theorem gives a genuine positive
+primitive \(B_0\) with these germs on \(\mathbb R^4\)
+\cite[Sections~4.5, 6.2C, Theorem~7.2.4]{EliashbergMishachev2002HPrinciple}.
+Its ball volume exceeds \(V\).
+
+Release \(P\) and put \(\mu=(dB_0)^2\). For
+\(0<2\delta<V-v_H\), choose an outer collar of \(S_s\)
+of \(\mu\)-volume less than \(\delta\). Pack the free interior
+of \(B_s\setminus H\) up to \(\mu\)-loss less than \(\delta\)
+by finitely many disjoint closed coordinate balls. Shrink them
+and carry them through a smaller disk in \(U\) into the outer
+collar by smooth ambient isotopies. The packing and
+sphere-boundary detours of Section~\ref{sec:flux} apply to this
+connected inside and the free collar passage. All supports are
+compact and disjoint from \(H\), and their exterior portions lie
+in that collar. For their composition \(h\), \(h^{-1}B_s\)
+excludes the packed balls and imports at most the collar volume.
+Consequently the volume of the fixed ball for \((h^{-1})^*B_0\)
+is less than \(v_H+2\delta<V\). Continuity along the isotopy
+and Stokes on the ball give the asserted value at an intermediate
+time. Every step takes place on the comparator. The native exterior,
+the marked end and both framed attachment and cap germs are fixed.
+\end{proof}
+
+\begin{corollary}[Marked flights and confined trajectories]
+\label{cor:almost-all-comparison}
+For every \(\delta>0\) one comparison ball in
+Theorem~\ref{thm:one-free-disk} reproduces the native flights outside
+a disk of incoming labels of area less than \(\delta\), and outside
+its native exit image on the outgoing face. On those flights it
+reproduces the physical time, the marked map and the primitive
+action. It also carries every entire native trajectory confined to
+the box, if such trajectories exist.
+\end{corollary}
+
+\begin{proof}
+Choose a regular through label in the interior of the transverse
+projection of the lower face of \(D_{\theta_C}\). Such labels have
+full area there. Just beyond this lower face the germ is still
+standard, and the backward trajectory is straight all the way to
+the marked entry. A sufficiently small open patch there, strictly
+inside the free cone, has that property at every point. In fact the
+backward segments have it on a neighborhood by compactness and
+the common standard lower collar. Choose a closed disk of regular
+entry labels \(D_{\rm in}\) in the open through domain, of area
+less than \(\delta\), about the chosen label. Place \(\overline U\)
+in the patch with its physical \(W\)-projection compactly inside
+\(D_{\rm in}^{\circ}\). Every point of \(\overline U\) has a backward hit in \(D_{\rm in}\)
+and a forward hit in \(\psi(D_{\rm in})\). The latter disk has the
+same area.
+
+Every native flight with entry outside \(D_{\rm in}\), every backward
+flight with exit outside \(\psi(D_{\rm in})\), and every entire
+confined orbit avoids \(\overline U\). The fields and full primitives
+agree near the complementary cut region, including both faces and
+the side. Flow uniqueness gives the identical trajectories with
+the same parametrization in both directions, including infinite
+one-sided flights. On finite flights this gives the absolute endpoint
+and the line integral; their derivatives agree wherever the same
+statement holds on an open neighborhood of the labels. Smooth
+dependence also gives the radial exit derivative locally along
+each such finite flight, using the two-sided band. New confined
+orbits in the untested part of the comparator are possible.
+\end{proof}
+
+The prescribed disk can be placed in an originally standard entrance
+germ. In that case the old, possibly complicated native trace deeper
+in the gate is copied on the ball. The remaining comparison is with
+the \emph{new} ball inside \(U\). Its behavior there is not supplied
+by the original standard germ of \(\widehat A\).
+
