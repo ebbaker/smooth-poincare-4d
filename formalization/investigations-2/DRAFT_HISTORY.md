@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Countable telescope and CW type of the original puncture.** Owner 09 constructed the countable CW structure on the cellular quotient and transferred it to CW homotopy type in the manifold universe. The inverse recovers every original compact-side bottom. The next topology supplier is point-map Whitehead. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COUNTABLE_TELESCOPE_CELLS_20261201.md) · [Handoff](continuation-notes/02_AFTER_COUNTABLE_TELESCOPE_20261201.md)
+
 **1 December 2026 · Common classical skeleta.** Owner 09 identified all skeleta of one finite triangulation on the marked stage and proved cellularity of its homotopic approximant. The countable telescope CW structure remains open. Owner 13 began B01 on the original-labelled comparison. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COMMON_SKELETA_20261201.md) · [Handoff](continuation-notes/02_AFTER_COMMON_SKELETA_20261201.md)
 
 **1 December 2026 · Homotopic telescope attachments.** Owner 09 compared both marked telescopes on all stage bottoms and recovered the original compact-side inclusion from the approximating telescope. The next CW input is a common skeletal filtration for a representative on this carrier. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_HOMOTOPIC_TELESCOPES_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_TELESCOPE_COMPARISON_20261201.md)

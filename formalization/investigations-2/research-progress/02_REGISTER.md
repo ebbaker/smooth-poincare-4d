@@ -1,6 +1,6 @@
 # Quaternionic annular fillings · Project register
 
-**1 December 2026 · Activated.** Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact model and effort unavailable. This register owns QAF-F parent decisions and assembly. The unnumbered [master-2 register](REGISTER.md) continues to own its existing program. [Source versions](../research-overview/02_OVERVIEW.md) · [Task specifications](../research-plan/02_PLAN.md) · [Continuation](../continuation-notes/02_AFTER_COMMON_SKELETA_20261201.md)
+**1 December 2026 · Activated.** Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact model and effort unavailable. This register owns QAF-F parent decisions and assembly. The unnumbered [master-2 register](REGISTER.md) continues to own its existing program. [Source versions](../research-overview/02_OVERVIEW.md) · [Task specifications](../research-plan/02_PLAN.md) · [Continuation](../continuation-notes/02_AFTER_COUNTABLE_TELESCOPE_20261201.md)
 
 ## Current state
 
@@ -15,6 +15,8 @@
 | QAF-F-B03 | Witness open on the named member and across types | Fix the original marking, disk, scale and cut first. Owner 10 E04/E05 accept the exact whole Hopf profile or the inclusive two-slot pinch on the selected exterior. The later native and comparator routes have reached controlled portions of this named cut. A full native exit with its cap budget or a repair covering the remaining interior on the same ball would advance the named application. [Fixed-cut inputs](../brainstorm/notes/02_FIXED_CUT_SELECTION_20261201.md) · [Current release tests](../research-plan/02_PLAN.md#scientific-release-tests-for-parent-b03). |
 
 ## Child registers and scientific evidence
+
+**1 December 2026 · CW type of the marked puncture.** The actual telescope of the cellular representative has a countable CW structure, including for a noninjective attaching map. The marked inverse on every labelled compact-side bottom is the original inclusion. A separate universe lift gives CW homotopy type at the original M. Owner 09 next needs the point-map Whitehead implication, then a global continuous linear tangent trivialization or its direct supplier. The round case supplies an unflattened frame. [Owner return](../09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COUNTABLE_TELESCOPE_CELLS_20261201.md) · [Handoff](../continuation-notes/02_AFTER_COUNTABLE_TELESCOPE_20261201.md)
 
 **1 December 2026 · Common skeleta on the finite stage.** Owner 09 has a cellular piecewise-affine representative at every positive tolerance on the original carrier, with the classical and geometric skeleta equal in every dimension. The marked inverse on each labelled bottom still equals the original compact-side inclusion. The CW structure on the countable quotient is the next topology input. Owner 13 opened B01 on the E38/E57 comparison and its physical slots. [Owner 09 return](../09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COMMON_SKELETA_20261201.md) · [Owner 13 decision](../13_fixed_trace_comparison_and_cut_transport/brainstorm/notes/B01_ORIGINAL_LABELS_20261201.md) · [Dated handoff](../continuation-notes/02_AFTER_COMMON_SKELETA_20261201.md)
 

@@ -293,15 +293,50 @@ filtration on the whole stage. Apply the marked telescope comparison to
 the resulting homotopy.
 \end{proof}
 
+\begin{proposition}[Cells of a cellular mapping telescope]
+\label{qaf:cellular-telescope-cw}
+\lean{SmoothPoincare.QAF.MappingTelescope.isOpenEmbedding_interiorStage,SmoothPoincare.QAF.MappingTelescope.prismCellMap_image_sphere_subset,SmoothPoincare.QAF.MappingTelescope.isClosed_of_isClosed_inter_prisms,SmoothPoincare.QAF.MappingTelescope.cwComplex,SmoothPoincare.QAF.MappingTelescope.countable_cells}
+\leanok
+Let $P$ be a compact Hausdorff finite CW complex and $g:P\to P$ a
+continuous map preserving every skeleton. The quotient $\operatorname{Tel}(g)$
+has a countable CW structure. Each $k$-cell of $P$ gives a level $k$-cell
+and an open $(k+1)$-prism at every natural-number stage.
+\end{proposition}
+\begin{proof}
+\leanok
+Represent a top point $[l,x,1]$ by $[l+1,g(x),0]$. Representatives with
+time less than one are unique. Each level embeds by compactness and
+Hausdorffness, and each open strip embeds because its open subsets are
+saturated in the disjoint union of cylinders. Use the stage characteristic
+map for a level cell and its product with the interval for the prism.
+The upper rim lands in the next $k$-skeleton by cellularity, even when
+$g$ identifies points. The side lies over the boundary of the stage cell.
+The two adjacent stages therefore supply a finite attaching family.
+Each cylinder is covered by finitely many products of closed cells with
+the interval. Pulling the closed-cell tests back to these rectangles proves
+closedness on each cylinder and hence on the quotient.
+\end{proof}
+
 \begin{proposition}[CW type of the original open puncture]
 \label{qaf:actual-puncture-cw}
-\uses{qaf:common-skeleta}
+\uses{qaf:common-skeleta,qaf:cellular-telescope-cw}
+\lean{SmoothPoincare.QAF.MarkedEnd.poleOpen_countableCellularTelescope,SmoothPoincare.QAF.hasCWHomotopyType_of_small_model,SmoothPoincare.QAF.MarkedEnd.poleOpen_hasCWHomotopyType}
+\leanok
 For every marked smooth homotopy four-sphere, the original puncture $X$
-has a Hausdorff CW model homotopy equivalent to it. In the telescope route
-it suffices to construct a CW model for the telescope of one representative
-homotopic to $d$ on this carrier.
-Milnor's separable metric ANR criterion gives another route.
+has CW homotopy type in the universe of the manifold. Its small Hausdorff
+model is the countable telescope of the chosen cellular representative $g$.
+For every level $l$ and $z\in K$ the specified inverse sends $[l,i(z),0]$
+to the original inclusion of $z$ into $X$.
 \end{proposition}
+\begin{proof}
+\leanok
+Fix the strict split and the equivalence to $\operatorname{Tel}(d)$ before
+choosing the tolerance. Use the finite CW structure for that tolerance on
+the original carrier and apply the telescope construction to its cellular
+map. The checked equivalence between the two actual quotients preserves all
+bottom labels in both directions. Compose the resulting marked equivalence
+with the homeomorphism to the universe lift of the small CW model.
+\end{proof}
 
 \begin{lemma}[Contractibility from a CW model of the marked puncture]
 \label{qaf:compact-cw-contraction}
