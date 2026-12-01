@@ -1,0 +1,625 @@
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput : Type
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.casesOn : {motive :
+    SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput → Sort u_1} →
+  (t : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput) →
+    ((embedConstant : ℝ) →
+        (embedNonneg : 0 ≤ embedConstant) →
+          (innerEmbedding :
+              ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                ContDiff ℝ (↑⊤) w →
+                  HasCompactSupport w →
+                    tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                      ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                        √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                          embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w) →
+            motive { embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding }) →
+      motive t
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.casesOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.ctorIdx : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput → ℕ
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.ctorIdx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.embedConstant : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput →
+  ℝ
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.embedConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.embedNonneg : ∀
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput), 0 ≤ self.embedConstant
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.embedNonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.innerEmbedding : ∀
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+  ContDiff ℝ (↑⊤) w →
+    HasCompactSupport w →
+      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+          √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+            self.embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.innerEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk : (embedConstant : ℝ) →
+  0 ≤ embedConstant →
+    (∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+        ContDiff ℝ (↑⊤) w →
+          HasCompactSupport w →
+            tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+              ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                  embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w) →
+      SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.inj : ∀ {embedConstant : ℝ} {embedNonneg : 0 ≤ embedConstant}
+  {innerEmbedding :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w}
+  {embedConstant_1 : ℝ} {embedNonneg_1 : 0 ≤ embedConstant_1}
+  {innerEmbedding_1 :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant_1 * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w},
+  { embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding } =
+      { embedConstant := embedConstant_1, embedNonneg := embedNonneg_1, innerEmbedding := innerEmbedding_1 } →
+    embedConstant = embedConstant_1
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.injEq : ∀ (embedConstant : ℝ) (embedNonneg : 0 ≤ embedConstant)
+  (innerEmbedding :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w)
+  (embedConstant_1 : ℝ) (embedNonneg_1 : 0 ≤ embedConstant_1)
+  (innerEmbedding_1 :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant_1 * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w),
+  ({ embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding } =
+      { embedConstant := embedConstant_1, embedNonneg := embedNonneg_1, innerEmbedding := innerEmbedding_1 }) =
+    (embedConstant = embedConstant_1)
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.injEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.noConfusion : {P : Sort u_1} →
+  {embedConstant : ℝ} →
+    {embedNonneg : 0 ≤ embedConstant} →
+      {innerEmbedding :
+          ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+            ContDiff ℝ (↑⊤) w →
+              HasCompactSupport w →
+                tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                  ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                    √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                      embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w} →
+        {embedConstant' : ℝ} →
+          {embedNonneg' : 0 ≤ embedConstant'} →
+            {innerEmbedding' :
+                ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                  ContDiff ℝ (↑⊤) w →
+                    HasCompactSupport w →
+                      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                          √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                            embedConstant' * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w} →
+              { embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding } =
+                  { embedConstant := embedConstant', embedNonneg := embedNonneg', innerEmbedding := innerEmbedding' } →
+                (embedConstant = embedConstant' → P) → P
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.noConfusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.sizeOf_spec : ∀ (embedConstant : ℝ)
+  (embedNonneg : 0 ≤ embedConstant)
+  (innerEmbedding :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w),
+  sizeOf { embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding } =
+    1 + sizeOf embedConstant + sizeOf embedNonneg
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.noConfusion : {P : Sort u_1} →
+  {t t' : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput} →
+    t = t' → SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.noConfusionType P t t'
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.noConfusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.noConfusionType : Sort u_1 →
+  SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput → SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput → Sort u_1
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.noConfusionType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.rec : {motive :
+    SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput → Sort u_1} →
+  ((embedConstant : ℝ) →
+      (embedNonneg : 0 ≤ embedConstant) →
+        (innerEmbedding :
+            ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+              ContDiff ℝ (↑⊤) w →
+                HasCompactSupport w →
+                  tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                    ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                      √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                        embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w) →
+          motive { embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding }) →
+    (t : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput) → motive t
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.recOn : {motive :
+    SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput → Sort u_1} →
+  (t : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput) →
+    ((embedConstant : ℝ) →
+        (embedNonneg : 0 ≤ embedConstant) →
+          (innerEmbedding :
+              ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                ContDiff ℝ (↑⊤) w →
+                  HasCompactSupport w →
+                    tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                      ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                        √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                          embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w) →
+            motive { embedConstant := embedConstant, embedNonneg := embedNonneg, innerEmbedding := innerEmbedding }) →
+      motive t
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.toCutoffEmbeddingInputs : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              [inst_4 : I.Boundaryless] →
+                [T2Space M] →
+                  {p : M} →
+                    (g : DifferentialGeometry.SmoothRiemannianMetric I M) →
+                      (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) →
+                        [hT : T2Space (TangentBundle I M)] →
+                          (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p) →
+                            ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+                                ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+                              (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+                                SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput →
+                                  SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs g C
+'SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.toCutoffEmbeddingInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_embedding_and_global_inputs : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  [PreconnectedSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] [NoncompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  (N₀ : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+            SmoothPoincare.MasterTwo.markedPrimalNullValues d e δ ⊆
+                SmoothPoincare.MasterTwo.markedPrimalNullValues d e (-(3 / 2)) ∧
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+          ∀ (F₀ : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+            ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+                ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+              (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = inner ℝ v w) →
+                0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F₀ →
+                  ∀ (annular : SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput),
+                    CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 1) →
+                      CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 2) →
+                        ∃ E, ↑E = SmoothPoincare.MasterTwo.markedGaugeRealization d e δ
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_embedding_and_global_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_markedAnnularCutoffEstimate : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [T2Space M] {p : M} (g : DifferentialGeometry.SmoothRiemannianMetric I M)
+  (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) [hT : T2Space (TangentBundle I M)]
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∃ K,
+        0 ≤ K ∧
+          ∀ᶠ (R : ℝ) in Filter.atTop,
+            ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+              (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                          (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                        SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                          (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                    SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+                  K *
+                    if h : 0 < ↑n then
+                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                        (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩)
+                          u)
+                    else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u
+'SmoothPoincare.MasterTwo.exists_markedAnnularCutoffEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.annularSobolevNorm_zero_cutoff_le : ∀ {v u : SmoothPoincare.MasterTwo.AnnularColumn} {B : ℝ},
+  0 ≤ B →
+    ContDiff ℝ 0 v →
+      HasCompactSupport v →
+        tsupport v ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+          (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+            (∀ (i : Fin 4) (x : SmoothPoincare.MasterTwo.PoleModel),
+                |v x i| ≤ B * √(SmoothPoincare.MasterTwo.annularJetEnergy 0 u x)) →
+              SmoothPoincare.MasterTwo.annularSobolevNorm 0 Set.univ v ≤
+                2 * B * SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u
+'SmoothPoincare.MasterTwo.annularSobolevNorm_zero_cutoff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.fixedAnnularCut_smooth_compact : ∀ (j : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+  (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+    ContDiff ℝ (↑⊤) (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs j) u) ∧
+      HasCompactSupport (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs j) u)
+'SmoothPoincare.MasterTwo.fixedAnnularCut_smooth_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularCut_eventually_zero : ∀ (χ : SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  (u : SmoothPoincare.MasterTwo.AnnularColumn) {y : SmoothPoincare.MasterTwo.PoleModel},
+  y ∉ tsupport χ → SmoothPoincare.MasterTwo.annularCut χ u =ᶠ[nhds y] 0
+'SmoothPoincare.MasterTwo.annularCut_eventually_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.annularCutoffCommutator : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                DifferentialGeometry.SmoothRiemannianMetric I M →
+                  SmoothPoincare.MasterTwo.SmoothPoleChart I M p →
+                    ℝ →
+                      (SmoothPoincare.MasterTwo.PoleModel → ℝ) →
+                        SmoothPoincare.MasterTwo.AnnularColumn → SmoothPoincare.MasterTwo.AnnularColumn
+'SmoothPoincare.MasterTwo.annularCutoffCommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.annularCutoffCommutator_eq_fromRows : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  (g : DifferentialGeometry.SmoothRiemannianMetric I M) (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) (R : ℝ)
+  (χ : SmoothPoincare.MasterTwo.PoleModel → ℝ) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+  Differentiable ℝ χ →
+    (∀ y ∈ tsupport χ, DifferentiableAt ℝ u y) →
+      SmoothPoincare.MasterTwo.annularCutoffCommutator g C R χ u =
+        SmoothPoincare.MasterTwo.annularCutoffFromRows (SmoothPoincare.MasterTwo.rescaledAnnularRow g C R) χ u
+'SmoothPoincare.MasterTwo.annularCutoffCommutator_eq_fromRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffFromRows : (SmoothPoincare.MasterTwo.MarkedCoefficientSlot →
+    SmoothPoincare.MasterTwo.PoleModel → ℝ) →
+  (SmoothPoincare.MasterTwo.PoleModel → ℝ) →
+    SmoothPoincare.MasterTwo.AnnularColumn → SmoothPoincare.MasterTwo.AnnularColumn
+'SmoothPoincare.MasterTwo.annularCutoffFromRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffFromRows.eq_1 : ∀
+  (a : SmoothPoincare.MasterTwo.MarkedCoefficientSlot → SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  (χ : SmoothPoincare.MasterTwo.PoleModel → ℝ) (u : SmoothPoincare.MasterTwo.AnnularColumn)
+  (y : SmoothPoincare.MasterTwo.PoleModel),
+  SmoothPoincare.MasterTwo.annularCutoffFromRows a χ u y =
+    Fin.cons
+      (-∑ i,
+          ∑ j,
+            a (SmoothPoincare.MasterTwo.MarkedCoefficientSlot.inverseMetric i j) y *
+              SmoothPoincare.MasterTwo.annularCutoffJet χ u y (i, j))
+      fun i =>
+      ∑ j,
+        a (SmoothPoincare.MasterTwo.MarkedCoefficientSlot.chiral i j) y *
+          (SmoothPoincare.MasterTwo.annularCutoffJet χ u y (SmoothPoincare.MasterTwo.annularJetPairs j) -
+            SmoothPoincare.MasterTwo.annularCutoffJet χ u y (SmoothPoincare.MasterTwo.annularJetPairs j).swap)
+'SmoothPoincare.MasterTwo.annularCutoffFromRows.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffFromRows_eventually_zero : ∀
+  (a : SmoothPoincare.MasterTwo.MarkedCoefficientSlot → SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  (χ : SmoothPoincare.MasterTwo.PoleModel → ℝ) (u : SmoothPoincare.MasterTwo.AnnularColumn)
+  {y : SmoothPoincare.MasterTwo.PoleModel},
+  y ∉ tsupport χ → SmoothPoincare.MasterTwo.annularCutoffFromRows a χ u =ᶠ[nhds y] 0
+'SmoothPoincare.MasterTwo.annularCutoffFromRows_eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffJet : (SmoothPoincare.MasterTwo.PoleModel → ℝ) →
+  SmoothPoincare.MasterTwo.AnnularColumn → SmoothPoincare.MasterTwo.PoleModel → Fin 4 × Fin 4 → ℝ
+'SmoothPoincare.MasterTwo.annularCutoffJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffJet.eq_1 : ∀ (χ : SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  (u : SmoothPoincare.MasterTwo.AnnularColumn) (y : SmoothPoincare.MasterTwo.PoleModel) (ij : Fin 4 × Fin 4),
+  SmoothPoincare.MasterTwo.annularCutoffJet χ u y ij =
+    SmoothPoincare.MasterTwo.annularWordDerivative [ij.1] χ y * u y ij.2
+'SmoothPoincare.MasterTwo.annularCutoffJet.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.AnnularCutoffRowBound : Fin 3 →
+  SmoothPoincare.MasterTwo.AnnularColumn → SmoothPoincare.MasterTwo.AnnularColumn → ℝ → Prop
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.casesOn : {n : Fin 3} →
+  {v w : SmoothPoincare.MasterTwo.AnnularColumn} →
+    {B : ℝ} →
+      {motive : SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B → Sort u_1} →
+        (t : SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B) →
+          ((smooth : ContDiff ℝ (↑↑n) w) →
+              (compact : HasCompactSupport w) →
+                (support : tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus) →
+                  (partial_bound :
+                      ∀ k ≤ ↑n,
+                        ∀ (ds : Fin k → Fin 4) (i : Fin 4) (y : SmoothPoincare.MasterTwo.PoleModel),
+                          |SmoothPoincare.MasterTwo.annularPartial ds (fun x => w x i) y| ≤
+                            B * √(SmoothPoincare.MasterTwo.annularJetEnergy (↑n) v y)) →
+                    motive ⋯) →
+            motive t
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.compact : ∀ {n : Fin 3} {v w : SmoothPoincare.MasterTwo.AnnularColumn}
+  {B : ℝ}, SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B → HasCompactSupport w
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.mk : ∀ {n : Fin 3} {v w : SmoothPoincare.MasterTwo.AnnularColumn}
+  {B : ℝ},
+  ContDiff ℝ (↑↑n) w →
+    HasCompactSupport w →
+      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+        (∀ k ≤ ↑n,
+            ∀ (ds : Fin k → Fin 4) (i : Fin 4) (y : SmoothPoincare.MasterTwo.PoleModel),
+              |SmoothPoincare.MasterTwo.annularPartial ds (fun x => w x i) y| ≤
+                B * √(SmoothPoincare.MasterTwo.annularJetEnergy (↑n) v y)) →
+          SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.partial_bound : ∀ {n : Fin 3}
+  {v w : SmoothPoincare.MasterTwo.AnnularColumn} {B : ℝ},
+  SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B →
+    ∀ k ≤ ↑n,
+      ∀ (ds : Fin k → Fin 4) (i : Fin 4) (y : SmoothPoincare.MasterTwo.PoleModel),
+        |SmoothPoincare.MasterTwo.annularPartial ds (fun x => w x i) y| ≤
+          B * √(SmoothPoincare.MasterTwo.annularJetEnergy (↑n) v y)
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.partial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.rec : {n : Fin 3} →
+  {v w : SmoothPoincare.MasterTwo.AnnularColumn} →
+    {B : ℝ} →
+      {motive : SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B → Sort u_1} →
+        ((smooth : ContDiff ℝ (↑↑n) w) →
+            (compact : HasCompactSupport w) →
+              (support : tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus) →
+                (partial_bound :
+                    ∀ k ≤ ↑n,
+                      ∀ (ds : Fin k → Fin 4) (i : Fin 4) (y : SmoothPoincare.MasterTwo.PoleModel),
+                        |SmoothPoincare.MasterTwo.annularPartial ds (fun x => w x i) y| ≤
+                          B * √(SmoothPoincare.MasterTwo.annularJetEnergy (↑n) v y)) →
+                  motive ⋯) →
+          (t : SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B) → motive t
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.recOn : {n : Fin 3} →
+  {v w : SmoothPoincare.MasterTwo.AnnularColumn} →
+    {B : ℝ} →
+      {motive : SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B → Sort u_1} →
+        (t : SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B) →
+          ((smooth : ContDiff ℝ (↑↑n) w) →
+              (compact : HasCompactSupport w) →
+                (support : tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus) →
+                  (partial_bound :
+                      ∀ k ≤ ↑n,
+                        ∀ (ds : Fin k → Fin 4) (i : Fin 4) (y : SmoothPoincare.MasterTwo.PoleModel),
+                          |SmoothPoincare.MasterTwo.annularPartial ds (fun x => w x i) y| ≤
+                            B * √(SmoothPoincare.MasterTwo.annularJetEnergy (↑n) v y)) →
+                    motive ⋯) →
+            motive t
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.smooth : ∀ {n : Fin 3} {v w : SmoothPoincare.MasterTwo.AnnularColumn}
+  {B : ℝ}, SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B → ContDiff ℝ (↑↑n) w
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.AnnularCutoffRowBound.support : ∀ {n : Fin 3} {v w : SmoothPoincare.MasterTwo.AnnularColumn}
+  {B : ℝ},
+  SmoothPoincare.MasterTwo.AnnularCutoffRowBound n v w B → tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus
+'SmoothPoincare.MasterTwo.AnnularCutoffRowBound.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffSource : (Fin 3 → SmoothPoincare.MasterTwo.PoleModel → ℝ) →
+  Fin 3 → SmoothPoincare.MasterTwo.AnnularColumn → SmoothPoincare.MasterTwo.AnnularColumn
+'SmoothPoincare.MasterTwo.annularCutoffSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularCutoffSource.eq_1 : ∀ (cut : Fin 3 → SmoothPoincare.MasterTwo.PoleModel → ℝ) (n : Fin 3)
+  (u : SmoothPoincare.MasterTwo.AnnularColumn),
+  SmoothPoincare.MasterTwo.annularCutoffSource cut n u =
+    if h : 0 < ↑n then SmoothPoincare.MasterTwo.annularCut (cut ⟨↑n - 1, ⋯⟩) u else u
+'SmoothPoincare.MasterTwo.annularCutoffSource.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_annularCutoffRows_bound : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  (g : DifferentialGeometry.SmoothRiemannianMetric I M) (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p)
+  (cut : Fin 3 → SmoothPoincare.MasterTwo.PoleModel → ℝ),
+  (∀ (j : Fin 3), ContDiff ℝ (↑⊤) (cut j)) →
+    (∀ (j : Fin 3), HasCompactSupport (cut j)) →
+      (∀ (j : Fin 3), tsupport (cut j) ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus) →
+        tsupport (cut 1) ⊆ interior {y | cut 0 y = 1} ∧ tsupport (cut 2) ⊆ interior {y | cut 1 y = 1} →
+          ∀ (ε : ℝ),
+            ∃ B,
+              0 ≤ B ∧
+                ∀ (R : ℝ),
+                  SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R ε →
+                    (∀ (a : SmoothPoincare.MasterTwo.MarkedCoefficientSlot),
+                        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                          ContDiffAt ℝ 2 (SmoothPoincare.MasterTwo.rescaledAnnularRow g C R a) y) →
+                      ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                        (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+                          SmoothPoincare.MasterTwo.AnnularCutoffRowBound n
+                              (SmoothPoincare.MasterTwo.annularCutoffSource cut n u)
+                              (SmoothPoincare.MasterTwo.annularCutoffCommutator g C R (cut n) u) B ∧
+                            SmoothPoincare.MasterTwo.AnnularCutoffRowBound n
+                              (SmoothPoincare.MasterTwo.annularCutoffSource cut n u)
+                              (SmoothPoincare.MasterTwo.annularCut (cut n) u) B
+'SmoothPoincare.MasterTwo.exists_annularCutoffRows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularJetEnergy : ℕ →
+  SmoothPoincare.MasterTwo.AnnularColumn → SmoothPoincare.MasterTwo.PoleModel → ℝ
+'SmoothPoincare.MasterTwo.annularJetEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularJetEnergy.eq_1 : ∀ (n : ℕ) (w : SmoothPoincare.MasterTwo.AnnularColumn)
+  (x : SmoothPoincare.MasterTwo.PoleModel),
+  SmoothPoincare.MasterTwo.annularJetEnergy n w x = ‖SmoothPoincare.MasterTwo.jet✝ n w x‖ ^ 2
+'SmoothPoincare.MasterTwo.annularJetEnergy.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularJetEnergy_zero : ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn)
+  (x : SmoothPoincare.MasterTwo.PoleModel),
+  SmoothPoincare.MasterTwo.annularJetEnergy 0 w x = SmoothPoincare.MasterTwo.cartesianEnergy (w x)
+'SmoothPoincare.MasterTwo.annularJetEnergy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.annularPartial : {k : ℕ} →
+  (Fin k → Fin 4) → (SmoothPoincare.MasterTwo.PoleModel → ℝ) → SmoothPoincare.MasterTwo.PoleModel → ℝ
+'SmoothPoincare.MasterTwo.annularPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.annularPartial.eq_1 : ∀ {k : ℕ} (ds : Fin k → Fin 4)
+  (f : SmoothPoincare.MasterTwo.PoleModel → ℝ),
+  SmoothPoincare.MasterTwo.annularPartial ds f =
+    SmoothPoincare.MasterTwo.coefficientDerivatives f (List.ofFn fun j => EuclideanSpace.single (ds j) 1)
+'SmoothPoincare.MasterTwo.annularPartial.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.annularPartial_sq_le_jetEnergy : ∀ {k n : ℕ},
+  k ≤ n →
+    ∀ (ds : Fin k → Fin 4) (w : SmoothPoincare.MasterTwo.AnnularColumn) (i : Fin 4)
+      (x : SmoothPoincare.MasterTwo.PoleModel),
+      SmoothPoincare.MasterTwo.annularPartial ds (fun y => w y i) x ^ 2 ≤
+        SmoothPoincare.MasterTwo.annularJetEnergy n w x
+'SmoothPoincare.MasterTwo.annularPartial_sq_le_jetEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularSobolevNorm_add_le : ∀ (n : ℕ) {u v : SmoothPoincare.MasterTwo.AnnularColumn},
+  ContDiff ℝ (↑n) u →
+    HasCompactSupport u →
+      ContDiff ℝ (↑n) v →
+        HasCompactSupport v →
+          SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ (u + v) ≤
+            SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ u +
+              SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ v
+'SmoothPoincare.MasterTwo.annularSobolevNorm_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularSobolevNorm_le_add_defect : ∀ (n : ℕ)
+  (flat curved : SmoothPoincare.MasterTwo.AnnularColumn),
+  ContDiff ℝ (↑n) curved →
+    HasCompactSupport curved →
+      ContDiff ℝ (↑n) (curved - flat) →
+        HasCompactSupport (curved - flat) →
+          SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ flat ≤
+            SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ curved +
+              SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ (curved - flat)
+'SmoothPoincare.MasterTwo.annularSobolevNorm_le_add_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound : ∀ (n : Fin 3)
+  {w v : SmoothPoincare.MasterTwo.AnnularColumn} {B : ℝ},
+  0 ≤ B →
+    ContDiff ℝ (↑(↑n + 1)) w →
+      HasCompactSupport w →
+        ContDiff ℝ (↑↑n) v →
+          HasCompactSupport v →
+            (∀ k ≤ ↑n,
+                ∀ (ds : Fin k → Fin 4) (i : Fin 4) (x : SmoothPoincare.MasterTwo.PoleModel),
+                  SmoothPoincare.MasterTwo.annularPartial ds (fun y => v y i) x ^ 2 ≤
+                    B ^ 2 * SmoothPoincare.MasterTwo.annularJetEnergy (↑n + 1) w x) →
+              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ v ≤
+                10 * B * SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w
+'SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound_order : ∀ (n : Fin 3) (m : ℕ)
+  {w v : SmoothPoincare.MasterTwo.AnnularColumn} {B : ℝ},
+  0 ≤ B →
+    ContDiff ℝ (↑m) w →
+      HasCompactSupport w →
+        ContDiff ℝ (↑↑n) v →
+          HasCompactSupport v →
+            (∀ k ≤ ↑n,
+                ∀ (ds : Fin k → Fin 4) (i : Fin 4) (x : SmoothPoincare.MasterTwo.PoleModel),
+                  SmoothPoincare.MasterTwo.annularPartial ds (fun y => v y i) x ^ 2 ≤
+                    B ^ 2 * SmoothPoincare.MasterTwo.annularJetEnergy m w x) →
+              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ v ≤
+                10 * B * SmoothPoincare.MasterTwo.annularSobolevNorm m Set.univ w
+'SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] (f : E → ℝ), SmoothPoincare.MasterTwo.coefficientDerivatives f [] = f
+'SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] (f : E → ℝ) (v : E) (vs : List E),
+  SmoothPoincare.MasterTwo.coefficientDerivatives f (v :: vs) = fun u =>
+    (fderiv ℝ (SmoothPoincare.MasterTwo.coefficientDerivatives f vs) u) v
+'SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] (f : E → ℝ) (x : List E),
+  SmoothPoincare.MasterTwo.coefficientDerivatives f x =
+    match (motive := List E → E → ℝ) x with
+    | [] => f
+    | v :: vs => fun u => (fderiv ℝ (SmoothPoincare.MasterTwo.coefficientDerivatives f vs) u) v
+'SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PilotPlane : Type
+'SmoothPoincare.MasterTwo.PilotPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.PilotProductChart : Type
+'SmoothPoincare.MasterTwo.PilotProductChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.pilotProductLaplacian : (SmoothPoincare.MasterTwo.PilotProductChart → ℝ) →
+  SmoothPoincare.MasterTwo.PilotProductChart → ℝ
+'SmoothPoincare.MasterTwo.pilotProductLaplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotProductLaplacian_sub : ∀ {p : SmoothPoincare.MasterTwo.PilotProductChart}
+  {f g : SmoothPoincare.MasterTwo.PilotProductChart → ℝ},
+  ContDiffAt ℝ 2 f p →
+    ContDiffAt ℝ 2 g p →
+      SmoothPoincare.MasterTwo.pilotProductLaplacian (f - g) p =
+        SmoothPoincare.MasterTwo.pilotProductLaplacian f p - SmoothPoincare.MasterTwo.pilotProductLaplacian g p
+'SmoothPoincare.MasterTwo.pilotProductLaplacian_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotProduct_net_lowerBound : ∀ {U : Set SmoothPoincare.MasterTwo.PilotProductChart},
+  IsOpen U →
+    IsCompact (closure U) →
+      ∀ {f : SmoothPoincare.MasterTwo.PilotProductChart → ℝ},
+        ContinuousOn f (closure U) →
+          (∀ z ∈ U, ContDiffAt ℝ 2 f z) →
+            (∀ z ∈ U, SmoothPoincare.MasterTwo.pilotProductLaplacian f z = 0) →
+              ∀ (net : Finset ↑(frontier U)) (sample : ↑(frontier U) → ℝ) {m e L η : ℝ},
+                0 ≤ L →
+                  (∀ x ∈ frontier U, ∃ y ∈ net, dist x ↑y ≤ η) →
+                    (∀ y ∈ net, m ≤ sample y) →
+                      (∀ y ∈ net, sample y - e ≤ f ↑y) →
+                        (∀ x ∈ frontier U, ∀ y ∈ net, f ↑y - f x ≤ L * dist x ↑y) → ∀ z ∈ closure U, m - e - L * η ≤ f z
+'SmoothPoincare.MasterTwo.pilotProduct_net_lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotProduct_patch_lowerBound : ∀ {U : Set SmoothPoincare.MasterTwo.PilotProductChart},
+  IsOpen U →
+    IsCompact (closure U) →
+      ∀ {f : SmoothPoincare.MasterTwo.PilotProductChart → ℝ},
+        ContinuousOn f (closure U) →
+          (∀ z ∈ U, ContDiffAt ℝ 2 f z) →
+            ∀ {a B m : ℝ},
+              0 ≤ B →
+                (∀ z ∈ frontier U, ‖z.1‖ ^ 2 ≤ a ^ 2) →
+                  (∀ z ∈ U, SmoothPoincare.MasterTwo.pilotProductLaplacian f z ≤ B) →
+                    (∀ z ∈ frontier U, m ≤ f z) → ∀ z ∈ closure U, m - B / 4 * (a ^ 2 - ‖z.1‖ ^ 2) ≤ f z
+'SmoothPoincare.MasterTwo.pilotProduct_patch_lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotProduct_trial_lowerBound : ∀ {U : Set SmoothPoincare.MasterTwo.PilotProductChart},
+  IsOpen U →
+    IsCompact (closure U) →
+      ∀ {f q : SmoothPoincare.MasterTwo.PilotProductChart → ℝ},
+        ContinuousOn f (closure U) →
+          ContinuousOn q (closure U) →
+            (∀ z ∈ U, ContDiffAt ℝ 2 f z) →
+              (∀ z ∈ U, ContDiffAt ℝ 2 q z) →
+                ∀ {a B e : ℝ},
+                  0 ≤ B →
+                    (∀ z ∈ frontier U, ‖z.1‖ ^ 2 ≤ a ^ 2) →
+                      (∀ z ∈ U, SmoothPoincare.MasterTwo.pilotProductLaplacian f z = 0) →
+                        (∀ z ∈ U, -B ≤ SmoothPoincare.MasterTwo.pilotProductLaplacian q z) →
+                          (∀ z ∈ frontier U, q z - e ≤ f z) →
+                            ∀ z ∈ closure U, q z - e - B / 4 * (a ^ 2 - ‖z.1‖ ^ 2) ≤ f z
+'SmoothPoincare.MasterTwo.pilotProduct_trial_lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedProductProjection_exists_zero_of_zeroPeriod : ∀ {S : Type u_1}
+  [inst : TopologicalSpace S] [inst_1 : MeasurableSpace S] {μ : MeasureTheory.Measure S} [μ.IsOpenPosMeasure]
+  {f : S → ℝ} [ConnectedSpace S],
+  Continuous f → MeasureTheory.Integrable f μ → ∫ (n : S), f n / √2 ∂μ = 0 → ∃ n, f n = 0
+'SmoothPoincare.MasterTwo.signedProductProjection_exists_zero_of_zeroPeriod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.signedProductProjection_signs_of_zeroPeriod : ∀ {S : Type u_1} [inst : TopologicalSpace S]
+  [inst_1 : MeasurableSpace S] {μ : MeasureTheory.Measure S} [μ.IsOpenPosMeasure] {f : S → ℝ},
+  Continuous f →
+    MeasureTheory.Integrable f μ → ∫ (n : S), f n / √2 ∂μ = 0 → (∃ n, f n ≠ 0) → (∃ n, f n < 0) ∧ ∃ n, 0 < f n
+'SmoothPoincare.MasterTwo.signedProductProjection_signs_of_zeroPeriod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -8,6 +8,8 @@
 | FOT-E37.S · Recognition of every entered type | Open. The HMP relative shrink transports the complete attachment and meridian through both collar directions and the handle adjunction. The upper $D^*$ comparison and the actual cancellation restrictions on the marked diagram remain. |
 | Fixed-type attainment X | For the specified Euclidean core the measured cap and the entire capped sphere both have Euler integral $16\pi^2$. Nonflat X still requires a source embedding of the connected core and all end buffers, shell estimates, topology and the marked positive exterior return. |
 
+**30 November · Two-edition replay.** The long-cuff finite switch, marked HMP attachment and measured Euclidean cap were reapplied under the common pins. Each route retains the open obligation in its row above. [Independent replay](../../investigations-2/reviews/FIXED_CUTOFF_PILOT_REPLAY_20261130.md) · [First-blueprint marks](../../investigations-2/numerics/FIXED_CUTOFF_FIRST_BLUEPRINT_CHECKS_20261130.json)
+
 [Assessment](../reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Public types and axiom checks](handoffs/ED07_E54_VERIFICATION_20261127.md) · [Continuation](../continuation-notes/AFTER_E54_RELATIVE_TRACE_AND_PHYSICAL_CAP_20261127.md)
 
 The coefficient-product milestone replayed the 69 E54 public declarations and 287 kernel constants, the exact 64-cell switch calculation, six marked HMP clients and eight physical cap clients. The three open applications above retain their separate geometric inputs. [Independent replay](../../investigations-2/reviews/COEFFICIENT_CORE_REPLAY_20261130.md) · [Rendered marks](../../investigations-2/numerics/COEFFICIENT_FIRST_BLUEPRINT_CHECKS_20261130.json)

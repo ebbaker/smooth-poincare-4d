@@ -28,6 +28,12 @@ private def jet (n : ℕ) (w : AnnularColumn) (x : PoleModel) : EuclideanSpace �
 /-- Sum of the squares of all ordered components of orders zero through `n`. -/
 def annularJetEnergy (n : ℕ) (w : AnnularColumn) (x : PoleModel) : ℝ := ‖jet n w x‖ ^ 2
 
+theorem annularJetEnergy_zero (w : AnnularColumn) (x : PoleModel) :
+    annularJetEnergy 0 w x = cartesianEnergy (w x) := by
+  simp [annularJetEnergy, EuclideanSpace.real_norm_sq_eq, Fintype.sum_sigma,
+    Fintype.sum_prod_type, annularPartial, coefficientDerivatives, cartesianEnergy,
+    List.ofFn_zero, jet]
+
 theorem annularPartial_sq_le_jetEnergy {k n : ℕ} (hk : k ≤ n) (ds : Fin k → Fin 4)
     (w : AnnularColumn) (i : Fin 4) (x : PoleModel) :
     annularPartial ds (fun y => w y i) x ^ 2 ≤ annularJetEnergy n w x := by
@@ -174,29 +180,38 @@ theorem annularSobolevNorm_le_add_defect (n : ℕ) (flat curved : AnnularColumn)
 
 /-- At orders zero, one and two there are at most 84 scalar output entries.
 The factor ten uniformly bounds their square-root count. -/
-theorem annularSobolevNorm_le_of_partial_bound (n : Fin 3) {w v : AnnularColumn} {B : ℝ}
-    (hB : 0 ≤ B) (hw : ContDiff ℝ (n.val+1 : ℕ) w) (hc : HasCompactSupport w)
+theorem annularSobolevNorm_le_of_partial_bound_order (n : Fin 3) (m : ℕ) {w v : AnnularColumn} {B : ℝ}
+    (hB : 0 ≤ B) (hw : ContDiff ℝ m w) (hc : HasCompactSupport w)
     (hv : ContDiff ℝ n v) (hvc : HasCompactSupport v)
     (h : ∀ (k : ℕ), k ≤ n.val → ∀ (ds : Fin k → Fin 4) (i : Fin 4) (x : PoleModel),
-      annularPartial ds (fun y => v y i) x ^ 2 ≤ B^2 * annularJetEnergy (n.val+1) w x) :
-    annularSobolevNorm n.val univ v ≤ (10 * B) * annularSobolevNorm (n.val+1) univ w := by
+      annularPartial ds (fun y => v y i) x ^ 2 ≤ B^2 * annularJetEnergy m w x) :
+    annularSobolevNorm n.val univ v ≤ (10 * B) * annularSobolevNorm m univ w := by
   have hcard : Fintype.card (JetIndex n.val) ≤ 100 := by
     fin_cases n <;> decide
   have he (x : PoleModel) : annularJetEnergy n.val v x ≤
-      (10 * B)^2 * annularJetEnergy (n.val+1) w x := by
+      (10 * B)^2 * annularJetEnergy m w x := by
     calc
       _ = ∑ t : JetIndex n.val, jet n.val v x t ^ 2 := EuclideanSpace.real_norm_sq_eq _
-      _ ≤ ∑ _t : JetIndex n.val, B^2 * annularJetEnergy (n.val+1) w x :=
+      _ ≤ ∑ _t : JetIndex n.val, B^2 * annularJetEnergy m w x :=
         Finset.sum_le_sum fun t _ => h t.1.val (by have := t.1.isLt; omega) t.2.1 t.2.2 x
-      _ = (Fintype.card (JetIndex n.val) : ℝ) * (B^2 * annularJetEnergy (n.val+1) w x) := by simp
-      _ ≤ 100 * (B^2 * annularJetEnergy (n.val+1) w x) := by
+      _ = (Fintype.card (JetIndex n.val) : ℝ) * (B^2 * annularJetEnergy m w x) := by simp
+      _ ≤ 100 * (B^2 * annularJetEnergy m w x) := by
         apply mul_le_mul_of_nonneg_right (by exact_mod_cast hcard)
         exact mul_nonneg (sq_nonneg _) (sq_nonneg _)
       _ = _ := by ring
   rw [jet_integral _ hv hvc, jet_integral _ hw hc]
   have hi := integral_mono (jet_energy_integrable _ hv hvc)
-    ((jet_energy_integrable (n.val+1) hw hc).const_mul ((10 * B)^2)) he
+    ((jet_energy_integrable m hw hc).const_mul ((10 * B)^2)) he
   rw [integral_const_mul] at hi
   simpa [Real.sqrt_mul (sq_nonneg (10 * B)), Real.sqrt_sq (mul_nonneg (by norm_num : (0:ℝ) ≤ 10) hB)] using Real.sqrt_le_sqrt hi
+
+/-- Specialization to a first-order operator with one additional input derivative. -/
+theorem annularSobolevNorm_le_of_partial_bound (n : Fin 3) {w v : AnnularColumn} {B : ℝ}
+    (hB : 0 ≤ B) (hw : ContDiff ℝ (n.val+1 : ℕ) w) (hc : HasCompactSupport w)
+    (hv : ContDiff ℝ n v) (hvc : HasCompactSupport v)
+    (h : ∀ (k : ℕ), k ≤ n.val → ∀ (ds : Fin k → Fin 4) (i : Fin 4) (x : PoleModel),
+      annularPartial ds (fun y => v y i) x ^ 2 ≤ B^2 * annularJetEnergy (n.val+1) w x) :
+    annularSobolevNorm n.val univ v ≤ (10 * B) * annularSobolevNorm (n.val+1) univ w :=
+  annularSobolevNorm_le_of_partial_bound_order n (n.val+1) hB hw hc hv hvc h
 
 end SmoothPoincare.MasterTwo

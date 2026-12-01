@@ -1,0 +1,22 @@
+# Signed passages at the two corners of the final bigon
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex on `9e102441525e`. Selected lead and effort retained for SSR-B03. Exact serving telemetry unavailable. The input is the oriented smooth regular three-sphere of the row-1 disk and signed #75 gluing after the prescribed mixed III at 11,47,18. Use printed oriented components and the crossing sign of the signed PD. The scope is mixed type II and III operations fixing the labeled pure projection up to its final II deletion. The operation may be supported anywhere in the projection. [Signed first replay](../../numerics/codex/row1_move17_signed/first.json) · [Incoming chart and conventions](../../numerics/codex/row1_move16_corner_check/nested13.json)
+
+**At least six further mixed III moves at the pure corners are necessary after the frozen triangle.** Four involve the trefoil and two involve the upper saddle circle. At least three of the required passages put the spectator between the two pure strands. This counts passages at either end of the bigon, with both ends allowed.
+
+Let the long side be the open edge of \(I_1\) from raw 13.3 and the short side the open edge of \(I_0\) from raw 11.2. Going around the rim traverses the long side against its printed arrow and the short side with its printed arrow. At **both** corners \(I_1\) lies above \(I_0\). For one spectator, write \((L_a,L_b,S_a,S_b)\) for the four signed crossing sums along the two open edges, with subscripts indicating the spectator above or below the indicated pure strand. The signed chart after the mandatory triangle gives the rows below. The visit list follows the corresponding rim traversal.
+
+| Side | Visits in order | Trefoil (above, below) | Upper circle (above, below) |
+| --- | --- | --- | --- |
+| Long | 86,85,77,75,74,71,44,22,2,12,48,34 | (−1,−1) | (−1,−1) |
+| Short | 5,17,56,55 | (+1,+1) | (0,0) |
+
+A mixed II on an open edge adds or removes opposite signs with the same overpass. A mixed III with one pure strand only reorders visits on its open edge. A mixed III at a pure vertex can change an open side's sum only at its endpoint. At 11 or 13 such a move transports one spectator visit across the endpoint of each side. To determine their relative signs, sum the oriented planar intersections of the spectator with the oriented rim in a small corner neighborhood. This local total is unchanged because the boundary germs are fixed. The pure sides have opposite orientation multipliers along the rim. If \(h_T=+1\) when the spectator is above side \(T\) and \(-1\) below it, the local change satisfies \(-h_L\Delta L+h_S\Delta S=0\). Consequently the changes of their signed crossing sums agree when the spectator has the same height relative to both sides, and are opposite when it runs between them. This also applies when one side gains a visit and the other loses one. It only uses algebraic intersections of projected oriented arcs.
+
+Sum signed units over the whole preparation. Write \(x\) for the change of the long above column at passages above both pure strands, \(y\) for the change of the short below column at passages below both, and \(z\) for the change of the long below column at between-height passages. The three signed units are counted separately for each spectator. They account for every change according to
+\[
+ (\Delta L_a,\Delta L_b,\Delta S_a,\Delta S_b)=(x,y+z,x-z,y).
+\]
+All four columns must vanish before the literal pure II. The trefoil therefore requires \((x,y,z)=(1,-1,2)\), and the upper circle requires \((1,0,1)\). Each corner III contributes one signed unit to one of these six counters. Their absolute values sum to six. Any excess in the number of corner events over six is even. Each individual event changes the number of long-side visits by one. In a preparation allowing no mixed II deletion on the long side, the twelve outstanding visits require at least twelve corner events.
+
+On the incoming (14,6) chart the trefoil columns are \((-1,0,0,1)\). The forced first triangle changes them by \((0,-1,+1,0)\): it is a between-height passage whose signed contribution is opposite to the trefoil's required net change. The initial signed lower bound was five. After the prescribed triangle it is six. Attainment requires a geometric word. The raw reader independently checked the two side orientations, both heights, the local sign equation and the parity argument. [Fixed proof check](../../../research-progress/handoffs/REQUEST_SSR_E03_MOVE17_COUNTS_20261130.md)

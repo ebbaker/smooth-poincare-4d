@@ -1,5 +1,7 @@
 # Formal edition history
 
+**30 November 2026 · Fixed cutoffs and curved pilot propagation.** The original marked inverse now takes only the pointwise embedding locally. The first-cap product equation and zero fibre periods identify the missing trace and mixed-component data for the given pilot. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_FIXED_CUTOFF_20261130.md) · [Verification](numerics/FIXED_CUTOFF_PILOT_VERIFICATION_20261130.md)
+
 **30 November 2026 · Coefficient product and core trials.** The original annular supplier now enters the marked inverse with absorption cost one half. An exact round complete-core trial passes. On the original nonflat pilot the second-cap bracket fails and the first cap prevents a cover by conformally Euclidean domains. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_COEFFICIENT_PRODUCT_20261130.md) · [Verification](numerics/COEFFICIENT_CORE_VERIFICATION_20261130.md)
 
 **30 November 2026 · Flat graph and native signed chart.** The original inverse uses the constant-one graph estimate for the rescaled signed rows. The E03 theorem derives harmonicity and physical energies in the actual chart for the same marked pole form. Its principal part controls a marked end, leaving a compact core for the strict sign tests. [Application replay](reviews/NATIVE_APPLICATION_REPLAY_20261130.md) · [Two-edition continuation](continuation-notes/WHOLE_FORMALIZATION_AFTER_NATIVE_CHART_20261130.md)

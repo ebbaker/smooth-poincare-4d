@@ -222,6 +222,70 @@ argument on that region requires estimates valid in its curved geometry.
 The pilot's signed moment, flux and Weyl calculations and the geometric
 identification on the round sphere are recorded in the trial note.
 
+\begin{lemma}[Signed lower bounds on a disk times a sphere patch]
+\label{m2:est-product-patch}
+\lean{SmoothPoincare.MasterTwo.pilotProduct_patch_lowerBound,SmoothPoincare.MasterTwo.pilotProduct_trial_lowerBound,SmoothPoincare.MasterTwo.pilotProduct_net_lowerBound}
+\leanok
+Use the scalar operator
+\[
+ \mathcal L=\Delta_\zeta+\frac{(1+|t|^2)^2}{4}\Delta_t
+\]
+on the product of two Euclidean planes, with the div-grad Laplacians.
+Let $\Omega$ be open with compact closure and have its frontier in
+$|\zeta|\le b$. Let $f,q$ be continuous on the closure and $C^2$ inside.
+If $\mathcal L f=0$, $\mathcal L q\ge-B$ for $B\ge0$, and $f\ge q-e$
+on the frontier, then on the closure
+\[
+ f(\zeta,t)\ge q(\zeta,t)-e-\frac B4(b^2-|\zeta|^2).
+\]
+For a harmonic $f$ and a finite frontier net of radius $\eta$ in the
+maximum of the two Euclidean plane distances, assume samples at least
+$m_0$ with one-sided error at most $e$. If a net value of $f$ exceeds any
+frontier value by at most $L$ times their distance, where $L\ge0$, then
+$f\ge m_0-e-L\eta$ on the closure.
+\end{lemma}
+\begin{proof}
+\leanok
+The disk square has $\mathcal L|\zeta|^2=4$. Subtract a multiple of it
+from $f-q$ to make its Laplacian strictly negative. At an interior
+minimum the two plane Laplacians are nonnegative and the stereographic
+coefficient is positive. Compactness puts a minimum on the frontier.
+Let the strict perturbation tend to zero to get the stated barrier.
+For the net estimate first transfer the sample bound to each frontier
+point at cost $L\eta$, then use the harmonic case of the minimum principle.
+\end{proof}
+
+\begin{lemma}[The exact fibre period forces a scalar zero]
+\label{m2:est-product-period}
+\lean{SmoothPoincare.MasterTwo.signedProductProjection_signs_of_zeroPeriod,SmoothPoincare.MasterTwo.signedProductProjection_exists_zero_of_zeroPeriod}
+\leanok
+Let $f$ be continuous and integrable on a fibre with area measure $\mu$
+positive on every nonempty open set. If $\int (f/\sqrt2)\,d\mu=0$ and
+some value is nonzero, then $f$ takes both signs. If the fibre is
+connected and nonempty, $f$ has a zero.
+\end{lemma}
+\begin{proof}
+\leanok
+A continuous nonnegative integrable function with a positive value has
+positive integral. Apply this also to $-f$ and then use the intermediate
+value theorem on the connected fibre.
+\end{proof}
+
+On the original first cap for $\tau<1/4$, the physical metric is the flat
+disk times the unit sphere. The parallel self-dual unit form is
+$J=(dx\wedge dy+\sigma)/\sqrt2$ in disk-first orientation, with $\sigma$
+the physical sphere area. The written product calculation identifies
+$f=\langle Lu_1,J\rangle_h$ with a solution of the scalar equation above.
+The exact A1 primitive and Stokes give the fibre period
+$\int (f/\sqrt2)\,\sigma=0$. Thus even varying the sign of this one
+projection between patches leaves scalar zeros for which the mixed
+components must be checked. On a proper product patch the tangential
+trace on each frontier face gives $f/\sqrt2$ by restricting to the
+factor two-plane tangent to that face. A positive margin requires
+enclosing the actual trace of this same marked member on both faces.
+The available trial vanishes on this region, and a measured margin on
+the curved pilot remains open.
+
 \begin{definition}[The marked profile and its Fourier data]\label{m2:est-graph}
 Fix profile A on the standard sphere with its original oriented
 stereographic end at infinity. Put

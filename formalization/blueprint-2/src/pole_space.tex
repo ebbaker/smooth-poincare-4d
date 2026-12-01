@@ -1594,9 +1594,62 @@ $800\varepsilon=1/2$. Enlarge the radius floor to dominate the coefficient and
 commutator thresholds and apply the marked inverse on the same physical completions.
 \end{proof}
 
+\begin{lemma}[Fixed nested-cutoff commutator and lower norm]
+\label{m2:pole-fixed-cutoff}
+\uses{m2:pole-coefficient-product,m2:pole-reduced-annular-inverse}
+\lean{SmoothPoincare.MasterTwo.annularCutoffCommutator_eq_fromRows,SmoothPoincare.MasterTwo.exists_annularCutoffRows_bound,SmoothPoincare.MasterTwo.annularSobolevNorm_zero_cutoff_le,SmoothPoincare.MasterTwo.exists_markedAnnularCutoffEstimate}
+\leanok
+On the original marked normal end choose the three fixed nested cutoffs
+$\chi_n$, $n=0,1,2$. There exist a nonnegative constant and a radius
+floor that work for every stage at all radii above the floor. For each column $u$
+smooth near every point of the closed rescaled annulus, the sum of the
+ordered $H^n$ norm of $[D_R,\chi_n]u$ and the ordered $H^n$ norm of
+$\chi_n u$ is at most that constant times the stage source norm.
+At stage zero this is the uncut $L^2$ norm of $u$ on the open annulus.
+At stages one and two it is the ordered $H^n$ norm of $\chi_{n-1}u$
+on the whole Cartesian space.
+\end{lemma}
+\begin{proof}
+\leanok
+The scalar and chiral rows differentiate the cutoff by the product rule,
+and multiplication cancels the rescaled drift. Bound their ordered
+derivatives through order two using the fixed cutoff jets and original
+coefficient table at tolerance $1/1600$, which holds beyond a single
+radius floor. On the support of the current cutoff, the preceding
+cutoff equals one on a neighborhood. Outside the current support the
+output germ vanishes. Integrate the squared component bounds in the
+original ordered norm. For stage zero use that both output terms are
+supported in the open annulus, so the source integral is the uncut
+order-zero integral there.
+\end{proof}
+
+\begin{lemma}[Marked inverse with the pointwise embedding supplied]
+\label{m2:pole-embedding-inverse}
+\uses{m2:pole-fixed-cutoff,m2:pole-cutoff-embedding-inverse}
+\lean{SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput,SmoothPoincare.MasterTwo.MarkedAnnularEmbeddingInput.toCutoffEmbeddingInputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_embedding_and_global_inputs}
+\leanok
+For $-3<\delta<0$, the remaining Euclidean datum is a
+\texttt{MarkedAnnularEmbeddingInput}. Its \texttt{innerEmbedding} field
+is the $H^3$ pointwise estimate on the inner annulus for smooth columns
+with compact support in the fixed open annulus, with a nonnegative
+constant. Under the marked normal germ and
+orientation, the two smooth de Rham vanishings, Fredholmness at the
+specified weight and both closed-interval null-space inclusions of the
+preceding marked inverse, the original completed real operator has a
+bounded inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the fixed-cutoff existence theorem to supply a radius floor and
+constant for all three stages. Combine its estimate with the supplied
+embedding and apply the inverse that already supplies the coefficient
+product, compact regularity and flat graph estimate. The source and
+target are the original physical completions.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-cutoff-embedding-inverse}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-embedding-inverse}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -1612,8 +1665,9 @@ limiting operator is the positive Cartesian space.
 Supply the matched applications of Lockhart--McOwen at the single
 weight and on the closed interval. At the midpoint, interior regularity
 upgrades the weak primal value and the adjoint scalar. Primal Stokes
-gives a closed one-form. Supply its punctured primitive and the annular
-control for a common end limit, then apply harmonic uniqueness.
+gives a closed one-form. Supply its punctured primitive and the $H^3$
+pointwise embedding for the fixed annulus. The checked annular control
+gives a common end limit, and harmonic uniqueness applies.
 The scalar energy argument leaves a negative two-form whose weak wedge
 equation extends across the compact pole. Apply the proved compact
 regularity and supply an exact primitive from $H^2(M;\mathbb R)=0$. The

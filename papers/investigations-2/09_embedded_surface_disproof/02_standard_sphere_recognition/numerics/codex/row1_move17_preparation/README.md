@@ -1,0 +1,31 @@
+# Literal marked move 17 on signed #75
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex on `9e102441525e`. Fixed execution packet SSR-E03by requested gpt-6.2-sol/ultra. Exact serving telemetry was unavailable. The chart lies on the oriented regular three-sphere of the smooth K13n3162 row-1 disk in signed #75 and starts at the selected 87-crossing nested corner-13 B endpoint. [Frozen preparation](../../../../research-progress/handoffs/REQUEST_SSR_E03_MOVE17_PREP_20261130.md) · [Frozen first triangle](../../../../research-progress/handoffs/REQUEST_SSR_E03_MOVE17_MARKED_20261130.md) · [Incoming chart and material](../row1_move16_nested13/word.json)
+
+The combined word uses 21 mixed III operations, 12 mixed II births, and the prescribed pure II deletion. All 34 supports are interior in their current disks. The mandatory marked triangle is step 1. Steps 30–33 bring the rim through $(1,3)$, $(3,3)$, $(2,2)$, and $(1,1)$. Step 34 deletes the literal opposite-sign pair `11.2 13.3`. The 109-crossing joint endpoint agrees on all 40 surviving pure darts and both ordered arrows with stage 1 index 16. The preceding levels agree on all 48 pure darts and both arrows with index 15. [Frozen raw operation list](operations.json) · [Full signed, marked and inverse raw replay](word.json)
+
+| Foot | Complete joint material at exit | Saved receiving edge | Stored lower-band slot and receiving edge |
+| --- | --- | --- | --- |
+| 1 | Center $1/2$ in $[5/12,7/12]$ on `27.1→19.0` | `0.1→12.0` | `1.1` on `1.1→6.0` |
+| 2 | Center $4/9$ in $[7/18,1/2]$ on `36.2→70.3`, with $L_-$ at the upper endpoint | `16.2→2.3` | `2.2` on `2.2→0.3` |
+
+Both pure intervals are $[5/12,7/12]$. The final deletion is clear of both intervals and all names. Across the word, the 21 signed sites, both complete intervals, both coincidences, cyclic orders, signed disk counts and ordered unsurgered foot-to-foot punctures round-trip. The signed endpoint correspondence applies the saved arrow multipliers $( +1,-1)$ to $I_0,I_1$, respectively, over all 40 darts. The original two bands, three cap slots, cap order $U_1,U_2,U_0$, framed $m(+3)$ and zero-framed $\gamma_u,\gamma_\ell$, disk, and closing 4-handle remain the frozen movie lineage. Placement of both long sides of the lower framed strip and $\gamma_\ell$ on the carried disk, a relative handle cancellation, and recognition of the closed sphere remain open. [Original signed movie](../row1_movie/stage_1.json) · [Lower closure](../row1_movie/stage_2.json)
+
+## Bounded comparison
+
+- The birth-free pass uses breadth-first order, exact raw labels and slots, signed arrows, rational mark positions and closed bounds for deduplication. It ranks recorded prefixes by total rim, then longest side and ordered rim lengths. It exhausts all 28 marked states of this admitted class within 0.020 seconds. It tries 51 mixed III operations and five mixed II deletions. The best rim is $(10,4)$. No cap is reached.
+- The constructive pass counts all 33 operations after the mandatory triangle, including births and the literal pure deletion. At most 12 births, 48 total further operations, 60,000 trial children and 180 seconds were allowed. It tries 47,404 children in 26.63 seconds, including 30,868 tested birth placements, 12,556 immediate newborn-corner III trials, 3,944 existing III trials, 35 mixed II deletion trials and the first literal pure deletion. It expands 2,149 states, with 3,383 queue entries untested on success and no cap reached. The queue ranks by $4V+R+3B$, then $V$, total rim and maximum side, ordered side lengths, births, depth and insertion order, where $V$ counts original rim visits, $R$ is total rim length, and $B$ counts births. It fixes preexisting crossing labels and slots, quotients newborn labels and their even slot rotations, and retains rational marks and closed intervals. The dominance comparison uses birth count and total depth. [Counts and limits](search.json)
+
+The current disk and faces sharing an entire rim edge define the scope at each step. The search admits embedded triangular supports with acyclic heights and a spectator crossing. It identifies the first, central and last directed strands using the fixed outer germs, with parameter $t$ unchanged. It admits an opposite-sign II deletion with no pure crossing and four distinct exterior darts. The three subedges on each strand occupy successive thirds after deletion. The constructive pass admits II births between one pure and one spectator strand, at pairs of empty subedges with at least one edge incident to a pure corner. The two insertions on each port are at $1/2,3/4$ in its stated direction. The two complete feet occupy subedges containing their named centers, so clearing all named sites from a birth support also clears both intervals. A birth produces a queued successor only through an immediate III involving a newborn crossing and a pure corner and decreasing the post-birth rim sum. Existing admissible moves do not need that decrease. Every move in the successful word uses both a pure and a spectator strand before the last pure II. The replay independently checks the exact inverse signed chart and the affine maps on every directed subedge in both slot conventions. [Search implementation](search.py) · [Replay implementation](replay.py)
+
+One provisional implementation run counted 48 non-birth operations separately from births and used a different priority and exact raw-label deduplication. It reached the 60,000-child cap with a replayable $(2,2)$ prefix, which itself uses 31 further operations and 12 births. In that chart $m$ is above $I_1$ at 77, sign $-$, and below $I_0$ at 100, sign $+$. Both interior triangular faces have cyclic heights. This record documents the implementation correction and the distinct chart reached under the provisional ordering. [Provisional run and word](diagnostic_search.json) · [Its replayed terminal chart](diagnostic_endpoint.json)
+
+## Reproduction
+
+Python 3.10.0 on Darwin arm64. The selected word replays byte for byte. Search elapsed times depend on the run.
+
+```sh
+python3 -B replay.py operations.json | cmp - word.json
+python3 -B search.py /tmp/ssr-e03by-search.json
+python3 -B replay.py diagnostic_search.json --prefix
+```

@@ -1,6 +1,6 @@
 # Continue the master-2 formalization
 
-**Current handoff, 30 November 2026.** The [coefficient product and core trials](WHOLE_FORMALIZATION_AFTER_COEFFICIENT_PRODUCT_20261130.md) give the next annular supplier, the nonflat and round E03 results, the six owner records and the three E54 routes.
+**Current handoff, 30 November 2026.** The [fixed-cutoff estimates and pilot propagation](WHOLE_FORMALIZATION_AFTER_FIXED_CUTOFF_20261130.md) record both editions, the six owners, independent replays and the next bounded inputs.
 
 ## Original setup handoff
 

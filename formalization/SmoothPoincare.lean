@@ -430,4 +430,9 @@ import SmoothPoincare.MasterTwo.SignedPoleEnd
 import SmoothPoincare.MasterTwo.AnnularCoefficientInverse
 import SmoothPoincare.MasterTwo.SignedCoreTrial
 
+-- The three fixed cutoff estimates and signed propagation on the product cap.
+import SmoothPoincare.MasterTwo.AnnularCutoffInverse
+import SmoothPoincare.MasterTwo.SignedProductPatch
+import SmoothPoincare.MasterTwo.SignedProductPilot
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

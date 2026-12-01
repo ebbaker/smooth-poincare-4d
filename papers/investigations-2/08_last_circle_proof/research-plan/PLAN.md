@@ -112,3 +112,7 @@ The two full-interval tests change the actual first-gap itinerary. The exact ann
 ## B45 return and B46 · 30 November
 
 The new tail crosses the old edge in both directions, and the complete map on the annulus ending at the physical scalar interface still has negative mean. A finite-period twist and exactness test locates a closed point on the attachment side, where the published profile no longer supplies the return. B46 tests an exchange through this interface on the positive-edge specimen. Its two-sided input must specify a complete invariant domain or track the true crossing terms and a separate signed witness. The section-disk obstruction also remains. [B45 derivation](../notes/SCALAR_INTERFACE_20261130.md) · [Dated routing](../continuation-notes/SCALAR_INTERFACE_20261130.md)
+
+## B46 return and B47 · 30 November
+
+Matching the true forward and backward lower-edge traces closes an annulus across the physical scalar interface. A narrow invariant layer carries the crossing lobes and has positive pair action. The complementary annulus already carries negative mean. B47 tests whether one marked change can couple the two regions strongly enough to give a single negative recurrent witness which crosses the interface, with clearance, real lift, recurrence and physical-time action on the same trajectory or ergodic component. [B46 geometry and action](../notes/INTERFACE_EXCHANGE_20261130.md) · [Routing and stopping criterion](../continuation-notes/INTERFACE_EXCHANGE_20261130.md)

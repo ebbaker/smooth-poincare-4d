@@ -1,6 +1,6 @@
 # Lean blueprint for the second master manuscript
 
-The original marked inverse now uses the coefficient product with constant 800 on the fixed rescaled annulus. The signed trial on the Euclidean round core has margin $1-\sqrt3/4$. The nonflat pilot has both a failed second-cap budget and a first-cap Weyl obstruction to a complete conformally Euclidean cover. The geometric trial note specifies the marked member in each case. [Verification and public types](../investigations-2/numerics/COEFFICIENT_CORE_VERIFICATION_20261130.md)
+The original marked inverse now uses the commutator and lower norm of each of its three fixed cutoffs. The remaining annular input is the $H^3$ pointwise embedding. On the nonflat first cap, two checked lemmas give the signed consequences of a zero fibre period and comparison on a proper product patch with measured boundary data. [Verification and public types](../investigations-2/numerics/FIXED_CUTOFF_PILOT_VERIFICATION_20261130.md)
 
 The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the six [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
 
