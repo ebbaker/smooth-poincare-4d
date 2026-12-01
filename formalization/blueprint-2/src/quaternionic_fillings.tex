@@ -192,6 +192,68 @@ pole; its open interior is precisely the removed ball. Apply the
 chart-disk complement homotopy and integral homology theorems to this disk.
 \end{proof}
 
+\begin{lemma}[Neighborhood retractions for the original puncture]
+\label{qaf:puncture-anr}
+\lean{SmoothPoincare.QAF.poleOpen_exists_euclidean_neighborhood_retract,SmoothPoincare.QAF.poleOpen_isSeparableMetricANR}
+\leanok
+For a compact Hausdorff boundaryless smooth four-manifold $M$ and $p\in M$,
+$X=M\setminus\{p\}$ is a closed retract of an open Euclidean set. It is
+separable metrizable and every closed embedding of $X$ in a separable
+metric space has a continuous retraction from a neighborhood of its image.
+\end{lemma}
+\begin{proof}
+\leanok
+Take a compact smooth embedding $e$ with a retraction $s$ on a neighborhood
+$U$, and restrict to $V=U\cap s^{-1}(X)$. For a closed copy of $X$, extend
+the Euclidean coordinates of $e$ by Tietze and compose with $s$ on the
+inverse image of $V$.
+\end{proof}
+
+\begin{lemma}[A strict compact-side retract of a finite CW complex]
+\label{qaf:cubical-compact-retract}
+\uses{qaf:marked-compact-side,qaf:puncture-anr}
+\lean{SmoothPoincare.QAF.cwComplex_cubicalCarrier,SmoothPoincare.QAF.finite_cwComplex_cubicalCarrier,SmoothPoincare.QAF.MarkedEnd.compactSide_cubical_strict_retract}
+\leanok
+For the original compact side $K$, there is a positive-mesh finite union
+of lattice cubes $P$ with a classical finite CW structure and maps
+$i:K\to P$, $b:P\to X$, $R:X\to K$. The composite $bi$ is the original
+inclusion and $Rbi=\mathrm{id}_K$. In particular $d=iRb$ is idempotent.
+\end{lemma}
+\begin{proof}
+\leanok
+Enclose the embedded compact side by aligned cubes in the open retraction
+domain. Their faces give characteristic maps with disjoint interiors and
+lower-dimensional frontiers. Restrict the retraction to $P$, and radially
+retract the punctured chart disk onto its linking sphere, fixing all of $K$.
+\end{proof}
+
+\begin{proposition}[A Hausdorff telescope for the marked puncture]
+\label{qaf:puncture-telescope}
+\uses{qaf:cubical-compact-retract}
+\lean{SmoothPoincare.QAF.MappingTelescope.splitHomotopyEquiv,SmoothPoincare.QAF.MappingTelescope.t2Space,SmoothPoincare.QAF.MarkedEnd.poleOpen_splitTelescope}
+\leanok
+The telescope of this $d$ is Hausdorff and homotopy equivalent to $X$.
+For every $\varepsilon>0$ this same $d$ has a piecewise-affine representative
+within $\varepsilon$ at each point, homotopic to $d$ through maps of $P$.
+\end{proposition}
+\begin{proof}
+\leanok
+Use $Rb$ on each stage and $i$ on the next stage in the reverse direction.
+The two composites slide forward across one seam. The identity telescope
+of $K$ is $K\times[0,\infty)$. Height and continuous real functions on the
+compact Hausdorff stage separate telescope points. Triangulate the finite
+carrier compatibly with its cubes and apply simplicial approximation there.
+\end{proof}
+
+\begin{proposition}[CW type of the original open puncture]
+\label{qaf:actual-puncture-cw}
+\uses{qaf:puncture-telescope}
+For every marked smooth homotopy four-sphere, the original puncture $X$
+has a Hausdorff CW model homotopy equivalent to it. In the telescope route
+one must give a CW model for the telescope of the attaching map $d$.
+Milnor's separable metric ANR criterion gives another route.
+\end{proposition}
+
 \begin{lemma}[Contractibility from a CW model of the marked puncture]
 \label{qaf:compact-cw-contraction}
 \uses{qaf:marked-compact-side}
@@ -248,6 +310,24 @@ column by the marked volume evaluated on this basis, so its new
 evaluation is a positive square. Smooth the columns on $X$ and push
 them into $TM$ by the differential of the open inclusion. Restrict
 the resulting frame to the indicated open exterior.
+\end{proof}
+
+\begin{lemma}[The unflattened compact frame on the round sphere]
+\label{qaf:round-puncture-frame}
+\uses{qaf:compact-open-frame}
+\lean{SmoothPoincare.QAF.standardSphere_poleOpen_hasCWHomotopyType,SmoothPoincare.QAF.standardSphere_poleOpen_tangentTrivialization,SmoothPoincare.QAF.MarkedEnd.existsCompactFrame_on_standardSphere}
+\leanok
+For every point on the standard four-sphere the open puncture has a one-point
+CW model and a global continuous linear tangent trivialization. For every
+marking there and $0\le b<r\le r_{\rm outer}$ this gives a smooth positive
+frame on the open exterior of the closed $b$-ball containing all of $K$.
+\end{lemma}
+\begin{proof}
+\leanok
+Stereographic projection at the pole identifies the puncture with
+$\mathbb R^4$. The preferred tangent chart at the antipode has the
+whole puncture as its base. Apply the checked orientation, smoothing
+and compact restriction to this trivialization.
 \end{proof}
 
 \begin{proposition}[End-relative tangent frame]
