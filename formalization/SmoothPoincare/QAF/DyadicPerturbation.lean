@@ -34,7 +34,8 @@ theorem dyadicAngularRadial_bound {s r : ℝ} (hs : 0 < s) (hsr : s ≤ r) (hrs 
   rw [div_le_iff₀ (hs.trans_le hsr)]
   nlinarith [mul_nonneg (sub_nonneg.mpr hsr) hfactor]
 
-private theorem orientedSquare_eq_coordinates (F : PoleTwoForm) :
+/-- The Cartesian Pfaffian formula in the original ordered chart. -/
+theorem orientedSquare_eq_coordinates (F : PoleTwoForm) :
     orientedSquare F = flatCoordinateTopWedge (flatCoordinateFormEquiv F)
       (flatCoordinateFormEquiv F) := by
   let c := flatCoordinateFormEquiv F

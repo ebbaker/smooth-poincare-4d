@@ -475,6 +475,8 @@ import SmoothPoincare.QAF.DyadicShellFilling
 import SmoothPoincare.QAF.DyadicShellReduction
 import SmoothPoincare.QAF.FillingApplication
 import SmoothPoincare.QAF.GaugeTransport
+import SmoothPoincare.QAF.HopfBallFilling
+import SmoothPoincare.QAF.TangentialPinchFilling
 import SmoothPoincare.QAF.NativeCurvature
 import SmoothPoincare.QAF.RelativeFrame
 import SmoothPoincare.QAF.SignedHelicity

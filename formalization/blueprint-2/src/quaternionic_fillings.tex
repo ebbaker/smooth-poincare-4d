@@ -405,9 +405,30 @@ the actual primitives agree. The retained open set contains the entire
 rim and the held end.
 \end{proof}
 
+\begin{lemma}[The preliminary Hopf ray cap]
+\label{qaf:hopf-ray-cap}
+\uses{qaf:real-curvature}
+\lean{SmoothPoincare.QAF.exists_hopfRayScale_with_outer_plateau,SmoothPoincare.QAF.isOpenEmbedding_hopfRayMap,SmoothPoincare.QAF.orientedSquare_hopfRayCap,SmoothPoincare.QAF.exists_preliminaryHopfRayCap}
+\leanok
+For $s>0$ and smooth $h>0$ on the unit sphere, a smooth ray embedding
+$K(x)=a(x)x$ is $k_0x$ near the center for some $k_0>0$ and has
+$a(rn)=\sqrt{h(n)}/s$ for $r\ge s/2$. Its pulled-back Euler
+primitive has curvature square at least $2k_0^4$ throughout the chart.
+\end{lemma}
+\begin{proof}
+\leanok
+Choose $k_0$ below the minimum of $\sqrt h/s$ and interpolate by a smooth
+nondecreasing radial cutoff. Then $a\ge k_0$ and $Da(x)[x]\ge0$.
+Alternation gives $K^*\lambda=a^2\lambda$ and
+$\det DK=a^3(a+Da(x)[x])$. The target radius increases strictly on
+each ray. At the cut the pulled-back primitive is $h\alpha$.
+\end{proof}
+
 \begin{proposition}[An exact Hopf trace]
 \label{qaf:hopf-ball}
-\uses{qaf:collar}
+\uses{qaf:hopf-ray-cap,qaf:collar}
+\lean{SmoothPoincare.QAF.exists_positive_hopfProfile_iff,SmoothPoincare.QAF.OrdinaryCut.exists_positiveFilling_of_exactHopfTrace,SmoothPoincare.QAF.OrdinaryCut.exists_positiveFilling_of_hopfReebTest}
+\leanok
 Put $\sigma=dx^{12}+dx^{34}$ in the positive chart at $q$,
 $\alpha=j_1^*(\iota_E\sigma/2)$ and $j_s(n)=sn$. If
 $j_s^*dA_e=d(h\alpha)$ for a smooth positive function $h$ on the unit
@@ -415,16 +436,56 @@ sphere, a smooth positive ball fills this cut with the given exterior
 primitive. The Hopf quotient fixes $h$ and the Reeb equations check
 the two remaining components.
 \end{proposition}
+\begin{proof}
+\leanok
+In the outward Hopf frame $\alpha\wedge d\alpha=\nu/2$.
+The quotient gives the horizontal component of $b$. Evaluating
+$d(h\alpha)$ on the Reeb vector and each horizontal basis vector
+gives $-dh$ on that vector. These three components determine $b$.
+Apply collar matching to the ray cap. It preserves the center
+primitive $k_0^2\lambda$ on a neighborhood of the ordinary point.
+\end{proof}
+
+\begin{lemma}[Density of the pinched preliminary cap]
+\label{qaf:pinch-cap}
+\uses{qaf:averaged-primitive}
+\lean{SmoothPoincare.QAF.hopfContactBounds,SmoothPoincare.QAF.pinchRadialCap_density,SmoothPoincare.QAF.pinchRadialCap_density_gt,SmoothPoincare.QAF.exists_preliminaryPinchCap}
+\leanok
+For $c,s>0$ let $b$ be closed with $\|b/(cs^2)-d\alpha\|_\infty\le1/10$.
+There is a smooth Cartesian primitive with center germ $c\lambda$, full
+cut curvature $b$ and oriented curvature square strictly above $c^2/14$.
+\end{lemma}
+\begin{proof}
+\leanok
+Write $D=b/(cs^2)-d\alpha$. The unit-sphere estimate gives $d\eta=D$
+and $\|\eta\|_\infty\le\pi/10$. For $0\le t\le1$ put
+$\alpha_t=\alpha+t\eta$ and $b_t=d\alpha+tD$. In the outward frame
+$(\alpha_t\wedge b_t)/\nu>73/700$ and
+$|(\eta\wedge b_t)/\nu|<121/350$.
+For $t=\tau(\log(r/s))$ the mixed component of the curvature of
+$cr^2\alpha_t$ is $cr(2\alpha_t+\dot\tau\eta)$ and its angular
+component is $cr^2b_t$. Since $0\le\dot\tau\le1/2$, the density
+is strictly larger than $2c^2(146/700-121/700)=c^2/14$.
+The plateaus give the center germ and the complete prescribed cut trace.
+\end{proof}
 
 \begin{theorem}[A single tangential measurement]
 \label{qaf:one-cut}
-\uses{qaf:averaged-primitive,qaf:collar}
+\uses{qaf:pinch-cap,qaf:collar}
+\lean{SmoothPoincare.QAF.OrdinaryCut.exists_positiveFilling_of_tangentialPinch,SmoothPoincare.QAF.OrdinaryCut.hasEulerGermFilling_of_wholeTracePinch}
+\leanok
 Let $b=j_s^*dA_e$. If for some $c>0$,
 $\|b/(cs^2)-d\alpha\|_{\infty}\le1/10$ on the whole unit angular
 sphere, there is a positive exact replacement with literal exterior
 primitive on a collar. The preliminary cap has Cartesian square
 density above $c^2/14$ before the collar diffeomorphism.
 \end{theorem}
+\begin{proof}
+\leanok
+The qualifying trace comes from the chosen exterior and is closed.
+Apply matching in the original positive chart to the preliminary cap.
+The retained open set contains the rim and the held end.
+\end{proof}
 
 \begin{corollary}[A prescribed angular complement]
 \label{qaf:aperture}
@@ -552,20 +613,20 @@ original derivatives, so positivity and the open pole germ pass to the union.
 
 \begin{lemma}[The full trace of the chosen exterior]
 \label{qaf:whole-trace-input}
-\uses{qaf:marked-restriction,qaf:matched-pasting}
-\lean{SmoothPoincare.QAF.OrdinaryCut.tracePrimitive_curvature,SmoothPoincare.QAF.OrdinaryCut.wholeTracePinch_of_disk_bound,SmoothPoincare.QAF.fillFromDiskBound_of_localReplacement}
+\uses{qaf:marked-restriction,qaf:one-cut}
+\lean{SmoothPoincare.QAF.OrdinaryCut.tracePrimitive_curvature,SmoothPoincare.QAF.OrdinaryCut.wholeTracePinch_of_disk_bound,SmoothPoincare.QAF.OrdinaryCut.hasEulerGermFilling_of_diskBound}
 \leanok
 Fix the angular disk, positive scale and eligible cut. On a specified
 exterior $E$, exact model trace off the disk and the normalized
 two-slot $1/10$ estimate on the disk give the whole-sphere estimate
-for $j_s^*dE$. Given a positive local replacement supplier for that
-whole trace, the filling equals $E$ up to and outside the cut.
+for $j_s^*dE$. The resulting filling equals $E$ on an open set
+containing the rim, throughout the exterior and on the held end.
 \end{lemma}
 \begin{proof}
 \leanok
 Pull the same primitive back along the entire parametrized sphere.
 At each point use its disk estimate or its exact complement value.
-Apply the supplied local theorem and paste on the retained open set.
+Apply the one-cut theorem to that member and use its retained open equality.
 \end{proof}
 
 \begin{theorem}[Reduction to one measured shell]

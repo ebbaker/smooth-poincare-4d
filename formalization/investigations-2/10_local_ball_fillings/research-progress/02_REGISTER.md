@@ -1,6 +1,6 @@
 # QAF-F10 · Sole formalization register
 
-1 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Setup execution settings were unavailable. **Activated on 1 December 2026.** The [plan](../research-plan/02_PLAN.md) gives each proposed public type, Lean file and verification boundary. The baseline is the [versioned ball-filling section](../research-overview/02_OVERVIEW.md). The written replays supply mathematical evidence. The round primitive estimate, full dyadic shell replacement and two-sided collar matching lemma are proved. The exact Hopf and single-sphere pinching tests still need their preliminary positive caps.
+1 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Setup execution settings were unavailable. **Activated on 1 December 2026.** The [plan](../research-plan/02_PLAN.md) gives each proposed public type, Lean file and verification boundary. The baseline is the [versioned ball-filling section](../research-overview/02_OVERVIEW.md). The written replays supply mathematical evidence. All five E tasks are proved in the pinned package, including the two preliminary caps and both marked one-sphere applications.
 
 | Task | State | First dependency or obligation |
 | --- | --- | --- |
@@ -8,8 +8,8 @@
 | QAF-F10-E01 | Proved | Every smooth closed real two-form on the round sphere of any positive radius has a smooth primitive of physical uniform comass at most πs times its own. [Theorem and audit](../../reviews/02_QAF_ROUND_PRIMITIVE_20261201.md) |
 | QAF-F10-E02 | Proved | On a qualifying shell the measured curvature error has a smooth Cartesian primitive of norm at most $πsε$. The gauge and cutoff produce a positive cap with the Euler germ and literal exterior agreement through and beyond $2s$. [Public proof and replay](../../reviews/02_QAF_CARTESIAN_ANNULUS_20261201.md) |
 | QAF-F10-E03 | Proved | A positive cap and the specified exterior with equal full tangential curvature on the sphere give a marked filling with literal open exterior agreement and the original center germ. [Endpoint and replay](../../reviews/02_QAF_TWO_SIDED_COLLAR_20261201.md) |
-| QAF-F10-E04 | Ready | For the exact Hopf trace on this exterior, construct the smooth ray cap through the center and past the cut, verify its positive square and full tangential trace, then apply E03. [Next packet](../../continuation-notes/02_AFTER_TWO_SIDED_COLLAR_20261201.md) |
-| QAF-F10-E05 | Ready | From the complete $1/10$ estimate and E01, prove the contact and radial-error bounds for the ramped cap and its full trace at the cut. E03 supplies matching. |
+| QAF-F10-E04 | Proved | A positive exact Hopf trace supplies the smooth embedded ray cap with preliminary density ≥2k₀⁴. Matching preserves its k₀² Euler germ and the same exterior. [Public endpoint](../../../SmoothPoincare/QAF/HopfBallFilling.lean) |
+| QAF-F10-E05 | Proved | The inclusive whole-sphere 1/10 bound supplies the ramped cap with density >c²/14 and the cλ center germ. The marked endpoint and disk corollary consume E03 on this same exterior. [Public endpoint](../../../SmoothPoincare/QAF/TangentialPinchFilling.lean) |
 
 **Opening milestone.** Three local filling criteria and two shared lemmas have one owner. The parent assembles the shell equivalence and separately records the existence obligation for a qualifying exterior. Append later verified types, assumptions, build and axiom evidence, and independent readbacks here or in linked returns. [Parent register](../../research-progress/02_REGISTER.md)
 
@@ -34,3 +34,10 @@ The [Cartesian radial construction](../../../SmoothPoincare/QAF/CartesianRadialP
 The [public endpoint](../../../SmoothPoincare/QAF/CollarMoserFilling.lean) accepts an arbitrary smooth cap on its own neighborhood of the closed s-ball and the same marked exterior used in the trace. Compactness gives one positive closed band for the entire straight interpolation. The signed radial integral vanishes on the cut as a full covector. The supported field has a smooth inverse flow and explicit backward control. The inverse pullback has the exterior curvature on an open terminal band. A single smooth real gauge gives literal primitive equality near the rim and preserves the cap germ. The marked witness returns both open restrictions. [Proof and verification](../../reviews/02_QAF_TWO_SIDED_COLLAR_20261201.md) · [Independent endpoint readback](handoffs/RETURN_MATCHING_READBACK_20261201.md)
 
 The first open implications in E04 and E05 are their preliminary cap constructions, recorded in the table. Selection of an exterior after prescribing disk and scale remains with parent B03. [Dated handoff](../../continuation-notes/02_AFTER_TWO_SIDED_COLLAR_20261201.md)
+
+
+## 1 December 2026 · Both one-sphere criteria in the original chart
+
+E04 proves the full exact-Hopf criterion. The outward frame and Reeb equations determine the whole angular two-form. The ray cap extends through and beyond the cut with the stated center and volume bound. E05 uses the unit-sphere primitive estimate, sharp contact product bound, supported logarithmic transition and both Cartesian curvature components. Both marked endpoints assume only the closed measured s-ball lies in the free chart. The existing doubled-ball measurement has its own corollary. [Verification and public types](../../reviews/02_QAF_ONE_SPHERE_FILLS_20261201.md) · [Independent readback](handoffs/RETURN_ONE_SPHERE_FILLS_READBACK_20261201.md)
+
+Owner 10 has no remaining implication in the five R01–R09 E packets. The first missing geometric supplier is recorded with parent B03. [Parent register](../../research-progress/02_REGISTER.md) · [Dated handoff](../../continuation-notes/02_AFTER_ONE_SPHERE_FILLS_20261201.md)

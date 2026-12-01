@@ -12,7 +12,7 @@
 | QAF-F-E03 | Proved at the fixed ordinary chart | A qualifying shell on the given exterior yields a marked filling on X with literal agreement through and beyond the rim. Together with the forward direction this proves the shell equivalence. [Verified scope](../reviews/02_QAF_CARTESIAN_ANNULUS_20261201.md). Bare exterior existence belongs to 09 and selection of a qualifying member to B03. |
 | QAF-F-B02 | Constant-end entry reconciled with existing owner | The given filling supplies a standard end. [M2F-01-B03/E06](../01_pole_space_and_recognition/research-progress/REGISTER.md) owns the product cap, periods, relative splitting and marked pasting. |
 | QAF-F-E04 | Waiting on M2F-01-B03/E06 | The local smooth extension theorem has been replayed with puncture equivalence, both smoothness premises and agreement on the original germ. A global puncture equivalence with the prescribed tail remains open. |
-| QAF-F-B03 | Reserved for a same-exterior geometric witness | For a fixed disk, scale and eligible cut, select an actual exterior carrying a fillable whole trace. In the pinching route the first missing implication is the full pointwise disk estimate on that same member, or verified transport producing it. |
+| QAF-F-B03 | Reserved for a same-exterior geometric witness | After fixing the disk, scale and eligible cut, select an actual exterior carrying a fillable whole trace. For the pinching route the first missing implication is a two-slot estimate on the entire free disk of the very member with exact complement, or verified transport producing it. [Same-member filling theorem](../../SmoothPoincare/QAF/TangentialPinchFilling.lean). |
 
 ## Child registers and scientific evidence
 
@@ -42,3 +42,8 @@ The [shell reduction](../../SmoothPoincare/QAF/DyadicShellReduction.lean) now pr
 ## 1 December 2026 · One-sphere matching on the named exterior
 
 Owner 10's [collar theorem](../../SmoothPoincare/QAF/CollarMoserFilling.lean) now supplies a marked replacement from a smooth positive preliminary cap with equal whole tangential curvature. The parent B03 witness still requires the order “disk and scale, then exterior,” with the qualifying whole trace on that very member. Owner 10 records the preliminary exact-Hopf and pinched cap obligations. Master-2 owner 01 retains the marked recognition inputs. [Owner register](../10_local_ball_fillings/research-progress/02_REGISTER.md) · [Dated handoff](../continuation-notes/02_AFTER_TWO_SIDED_COLLAR_20261201.md)
+
+
+## 1 December 2026 · Same-exterior selection after completion of the local criteria
+
+Both one-sphere filling criteria now take the actual trace of E on the measured sphere and return a marked primitive on the original puncture. For the disk formulation, choose the disk, eligible radius and positive scale before E, and supply both the complement equality and every disk estimate on E. B03 still requires a geometric construction or measurement with those properties. F09's twice-punctured realization, F11's scalar flux and the common marked recognition input in Master-2 owner 01 retain their own hypotheses. [Owner 10 verification](../reviews/02_QAF_ONE_SPHERE_FILLS_20261201.md) · [Continuation](../continuation-notes/02_AFTER_ONE_SPHERE_FILLS_20261201.md)
