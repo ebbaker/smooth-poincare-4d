@@ -9,3 +9,9 @@
 5. Relate the finite-time average of the Coulomb primitive to the existing boundary-action route. For a positive primitive on \(H\), construct the contact-plane metric with actual prescribed volume and the two-sided Liouville collar with \(h'=e^t\). Prove the converse only for a regular outward-increasing level, with an allowed auxiliary \(J'\). Keep this collar independent of any claimed outer-shell passage.
 
 Each of these requests concerns a local theorem, specified model or conditional boundary implication. None requests a Lean theorem asserting existence of a favorable ball on all smooth homotopy spheres.
+
+### 1 December supplement · Affine physical sign and quadratic selection
+
+For the existing boundary-action owner. Base `4e6f07a49976`, with [R24 and R25](../02_DIRAC_LIOUVILLE_PRIMITIVES.md#r24--b22-and-the-first-positive-degree). On the R01 marked input, retain the original dyadic rule, \(P,c,\rho,\lambda,\delta\), physical volume, unshifted Euler primitive and full \(b,b'\). Formalize the complex-block rate identity, both closed regions of the E46 proof and their uniform positive bound for the stated affine coefficient. Deduce the lower bound for every probability annihilating the four drifts and use the raw real point to prove minimal degree one. The negative orbit lives on the other sphere and has its own period. [E46 proof](../../notes/DLP_B22_AFFINE_ACTION_20261201.md) · [E47 replay](../../reviews/DLP_B22_AFFINE_REPLAY_20261201.md)
+
+For the independent quadratic selector, derive the moment equations on the Euclidean marked unit ball with trace-free symmetric Hessian and unnormalized measures. Use the fixed spherical moments and cutoff estimate to prove strict negativity at the marked real point. The affine positivity theorem and this selector result have different gauge quantifiers. [E48](../../notes/DLP_B23_SELECTED_GAUGE_20261201.md) · [E49](../../reviews/DLP_B23_SELECTED_REPLAY_20261201.md)

@@ -1,6 +1,6 @@
 # Current continuation
 
-For plan 02, start with the [Dirac–Liouville research handoff and pasteable activation prompt](02_DIRAC_LIOUVILLE_START_20261201.md). It opens DLP-B01 on the matched Gerig pair.
+For SP4-DLP plan 02, resume from [the affine certificate and B17 geometry handoff](02_DIRAC_LIOUVILLE_AFTER_AFFINE_20261201.md) and [the numbered register](../research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r25--the-gauge-selected-by-the-quadratic-energy). The [R23 handoff](02_DIRAC_LIOUVILLE_AFTER_WIDDOWS_20261201.md) records the original B22 inputs and the [opening handoff](02_DIRAC_LIOUVILLE_START_20261201.md) records the B01 comparison.
 
 Start the requested discussion with the [brainstorm after B46, manuscript reading guide and pasteable prompt](BRAINSTORM_AFTER_B46_20261130.md). The [technical B46 handoff](INTERFACE_EXCHANGE_20261130.md) gives the precise next return test and the external owners.
 

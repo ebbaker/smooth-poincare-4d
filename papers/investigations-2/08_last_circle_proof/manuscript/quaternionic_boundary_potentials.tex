@@ -188,3 +188,212 @@ polynomial must hold on the entire boundary, including the attaching
 and rounding regions when present. On a new smooth type the remaining
 geometric task is to supply a parametrized ball enclosing all zeros
 of the same pole form for which such a bound holds.
+
+\subsection{The first positive degree on the translated sphere}
+
+For the specified completion of Section~\ref{sec:two-losses}, put
+\(k=\sqrt2\lambda\), \(\lambda=2^{80}\), \(c=\kappa\sqrt\epsilon\),
+\(\rho=\sqrt{2+h_+}\) and \(\delta=1/(100k)\).
+The marking is \(y=(Z,W-d)/\rho\). Keep the original unshifted
+Euler primitive \(\alpha\) of \eqref{eq:widdows-gerig}.
+
+\begin{proposition}\label{prop:gerig-first-degree}
+On the entire positive member \(H_+\) the real affine addition
+\[
+ p=P_0\left(\frac{d^2}{3\lambda}\operatorname{Im} Z
+                   -\frac d3\operatorname{Im} W\right)
+\quad\text{satisfies}\quad
+ (\alpha+dp)(K)\ge \frac{P_0c}{8\rho}\,\delta d^2 .
+\]
+Degree one is the first degree with positive minimum in this marking.
+The full quaternion-valued two-form \(d\mathcal A\) has the same
+value before and after this addition.
+\end{proposition}
+
+\begin{proof}
+Write \(r=|Z|\), \(v=|W|\), \(Q=r^2+v^2\),
+\(f=r^2-v^2-1\), \(A=(f-1)/4\),
+\(M=\lambda W-\bar Z\bar W\), and
+\(N=\lambda W/3-\bar Z\bar W/4\).
+Set \(q=d^2/(3\lambda)\).
+For the polynomial part of the form, represent \(\rho K/c\) and
+the Euclidean dual of \((\alpha+dp)/P_0\) by \(iF,iG\).
+Contraction with the translated normal in the first case and the
+unshifted Euler vector in the second gives
+\[
+ \begin{split}
+ F&=(fZ+\bar M(\bar W-d),\ f(W-d)-\bar M\bar Z),\\
+ G&=(AZ+\bar N\bar W+q,\ AW-\bar N\bar Z-d/3).
+ \end{split}
+\]
+Their real inner product is the normalized rate. Write
+\(\eta=h_+/d^2-1=4/(k^2-12)+\delta\).
+The original displacement allowance gives \(d^2\le\delta/16\).
+
+In the tube \(\lambda v\le100d\) set \(U=1+\lambda ZW/d\).
+Here \(|r^2-2|,|f-1|\le202d^2/\lambda\). The transverse components
+are
+\[
+ F_W=-d\bar U+(r^2+f)W-(f-1)d,\qquad
+ G_W=-d\bar U/3+(r^2/4+A)W .
+\]
+The term \(-d/3\) in the gauge makes their leading product
+\(d^2|U|^2/3\). In the longitudinal product replace \(F_Z\) by \(Z\).
+The resulting expression is
+\[
+ \frac{r^2\eta d^2}{4}
+ +\left(\frac{r^2}{2}-\frac13\right)d\operatorname{Re}W
+ +q\operatorname{Re}Z
+ +\frac d3\operatorname{Re}(UW)-\frac{3r^2v^2}{4}.
+\]
+The two middle linear terms combine to
+\[
+ \frac{d^2}{\lambda}\left[
+ \left(\frac{r^2}{2}-\frac13\right)\operatorname{Re}(U/Z)
+       +\frac{(2-r^2)\operatorname{Re}Z}{6r^2}\right].
+\]
+This cancellation determines the second coefficient of the gauge.
+For explicit bounds, \(|F_Z-Z|\le 102d^2\) and
+\(|G_Z|\le4000d^2/\lambda\). The transverse remainders after
+\(-d\bar U,-d\bar U/3\) have norms at most
+\(401d/\lambda,100d/\lambda\), respectively.
+Using \(d^2<1/\lambda\) gives
+\[
+ \frac{\langle G,F\rangle_{\mathbb R}}{d^2}
+ \ge \frac{r^2\eta}{4}+\frac{|U|^2}{3}
+        -\frac{280|U|}{\lambda}-\frac{10^6}{\lambda^2}.
+\]
+Completing the square gives a lower bound of \(\delta/3\), since
+\(r^2>1.9\) in this tube.
+
+On the complement put \(t=\lambda v\ge100d\).
+For the unshifted radial vector and the uncorrected primitive the
+normalized product is \(Q(fA+\operatorname{Re}(N\bar M))\).
+Here \(1.9<Q<2.1\), \(\operatorname{Re}(N\bar M)\ge t^2/4\),
+and expansion using \(Q-2=\eta d^2+2d\operatorname{Re}W\)
+gives \(fA\ge-dv-v^2\).
+Moving the normal contributes an error at most
+\(d\sqrt Q(|A|+|N|)(|f|+|M|)
+ \le 2.2dt+0.6dt^2\), using \(|A|+|N|<0.35t\).
+The affine correction costs at most \(dt+3d^2\), since
+\(|F_Z|\le 6+2t\) and \(|F_W|\le4d+1.6t\).
+These estimates give \(\langle G,F\rangle_{\mathbb R}>t^2/3\).
+
+Finally the exact field on both charts is
+\((K/c)^\flat=\iota_n(*_0\omega_G)|_{TH_+}\), where
+\(n=(Z,W-d)/\rho\) and
+\(\omega_G\) includes both \(b\sigma_1\) and
+\(b'\,dQ\wedge\alpha_{\rm std}\). The primitive also includes
+\(b\alpha_{\rm std}\). On the active cap
+\(0<(Q-2)/2<2d\). The defining cutoff gives
+\[
+ |b|+|b'|\le 1024\lambda e^{-1/(2d)}
+ \le 1024\lambda\,20!(2d)^{20}\le d^4/\lambda^3 .
+\]
+The last inequality uses \(d^2<1/\lambda\) and \(\lambda=2^{80}\).
+The unperturbed vectors have norm below \(10\lambda\);
+the changes have norm at most \(5(|b|+|b'|)\) each.
+The resulting rate error is below \(101d^4/\lambda^2\), leaving
+the asserted uniform margin. These ambient bounds include the
+overlap of the sphere charts.
+
+A constant real addition leaves the primitive unchanged, and its
+negative raw segment in Section~\ref{sec:two-losses} forces a
+negative point. For the affine addition each \(I_jdp\) is constant
+in the chart, so every \(d(I_jdp)\) vanishes. This proves the
+last assertion by the projection formula.
+\end{proof}
+
+In particular every probability on \(H_+\) balancing the four
+coordinate drifts has mean physical action at least the displayed
+margin. On \(H_-\) the continued closed orbit integrates \(dp\)
+to zero over its own period and retains its negative mean.
+
+\subsection{A gauge chosen by a quadratic energy}
+
+The affine addition in Proposition~\ref{prop:gerig-first-degree} is
+invisible to the curvature of the quaternionic potential. One can fix
+this freedom by also measuring the boundary primitive. A natural
+comparison on the same unit ball is the unique minimizer of
+\[
+ \sum_{j=1}^3\int_{B^4}|d(I_j(e+dg))|^2
+       +\int_{S^3}|(e+dg)_T|^2,
+ \qquad e=\alpha/P_0
+\]
+where the pullback to the affine marking is understood. Both integrals
+use the Euclidean measures of the unit marking. Take \(g\) to be a
+harmonic polynomial of degree at most two and zero boundary mean.
+The physical correction is \(P_0dg\). The boundary term is strictly
+positive on differentials of nonconstant harmonic polynomials.
+
+\begin{proposition}\label{prop:gerig-selected-energy}
+For the matched \(H_+\) of Proposition~\ref{prop:gerig-first-degree},
+this minimizer has negative physical rate at the real point
+\(W=-d/(4\lambda)\), \(Z>0\).
+\end{proposition}
+
+\begin{proof}
+Write \(g=\ell\cdot y+y^{\mathsf T}Hy/2\), with \(H\) symmetric
+and trace-free. Identify covectors and vectors in the unit marking,
+write \(\Pi=I-yy^{\mathsf T}\), and let brackets denote spherical
+average. Variation against affine and quadratic modes gives
+\[
+ \ell=-\tfrac43\langle\Pi e\rangle,\qquad
+ \tfrac23\operatorname{tr}(HT)
+   =-3\langle e\cdot Ty\rangle
+      +\langle(e\cdot y)(y^{\mathsf T}Ty)\rangle
+\]
+for every trace-free symmetric \(T\).
+Indeed, the three interior pairings for a test Hessian \(T\) sum
+to \(2\int_{B^4} De:T=2\int_{S^3}e\cdot Ty\).
+This follows by expanding \(I_jT+TI_j\) in an orthonormal
+eigenbasis of \(T\) (the sum is invariant under oriented rotations).
+The quadratic mass from the interior is \(2|B^4|/|S^3|=1/2\)
+and the tangential mass is \(1/4-2/24=1/6\).
+
+Write \(Z=x+is\), \(W=u+iv\). For the polynomial Euler primitive
+the resulting potential, expressed in scaled ambient coordinates up
+to a constant, is
+\[
+ g_{\rm raw}=-\frac{\lambda d}{6}\big[(u+d)s+xv\big]
+                      +\left(\frac d2+\frac{d^2u}{4}\right)v .
+\]
+For instance, inserting \(e^\sharp=i\rho
+(AZ+\bar N\bar W,AW-\bar N\bar Z)\) in the moment equations gives
+\(\ell_2=-\rho\lambda d^2/3\),
+\(\ell_4=\rho(d/2+d^3/4)\), and the only independent nonzero
+entries of \(H\) are \(H_{14}=H_{23}=-\rho^2\lambda d/6\),
+\(H_{34}=\rho^2d^2/4\). These polynomial integrals use the even
+sphere moments, the sum of pair contractions divided by
+\(4\cdot6\cdots(4+2m-2)\) in order \(2m\).
+
+At the stated point \(Q<2\), \(1<x<3/2\),
+\(7/8<f<1\), and \(S=(\lambda-x)u<0\). The two nonzero
+components of \(\rho K/c\) are
+\(F_s=fx+S(u-d)>0\), \(F_v=f(u-d)-Sx<-d/2\).
+The original Euler primitive has negative rate there. Indeed,
+its \(s,v\) coefficients divided by \(P_0\) are
+\(Ax+Nu<0\) and \(Au-Nx>d/16\), since
+\(A<-7d^2/(64\lambda)\) and \(-d/12<N<-d/16\).
+The large part of the selected correction adds
+\[
+ -\frac{\lambda d}{6}\big[(u+d)F_s+xF_v\big]
+ =-\frac{\lambda d}{6}
+       \big[2fxu+S(u^2-d^2-x^2)\big]
+ <-\frac{\lambda d^2}{54}
+\]
+in units \(P_0c/\rho\). The last bracket exceeds
+\(d/8-3d/(4\lambda)>d/9\). The remaining term
+\((d/2+d^2u/4)F_v\) is also negative.
+
+Although the test point is on the raw plateau, the minimizer uses
+the true matching on the whole unit ball. Its normal equations reduce
+the change to sphere moments. Put \(b_* = \sup_{H_+} b\). The change
+in \(e\) has norm below \(2b_*\) on the unit sphere, hence
+\(|\Delta\ell|\le8b_*/3\) and \(|\Delta H|_{\rm F}\le12b_*\)
+by testing against matrices of unit Frobenius norm. The change of
+the normalized rate at this point is below \(60b_*\), since
+\(|\rho K/c|<4\) and \(\rho>1\).
+The full matching estimate in Proposition~\ref{prop:gerig-first-degree}
+gives \(60b_*<\lambda d^2/108\). This proves the strict sign.
+\end{proof}
