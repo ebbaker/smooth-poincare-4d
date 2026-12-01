@@ -1,0 +1,100 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1.03in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{29,65,98}
+\usepackage[colorlinks,allcolors=linkblue,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Quaternionic annular fillings and the last puncture of a homotopy four-sphere},pdfauthor={Drafted for Edward B. Baker III}}
+\setcounter{tocdepth}{1}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Quaternionic annular fillings and the last puncture\\of a homotopy four-sphere}
+\author{Drafted for Edward B. Baker III\thanks{Working manuscript prepared with OpenAI Codex assistance. The marked calculations and their independent analytical replays are identified in the source guide accompanying this draft.}}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix the radial primitive of a symplectic form in the inverted coordinates of a marked point \(p\) of a smooth homotopy four-sphere \(M\). We construct a positive exact curvature with this prescribed end on \(M\setminus\{p,q\}\) for any additional ordinary point \(q\) outside the held end. The problem of filling \(q\) admits quantitative tests on a dyadic shell or on a single linking three-sphere. In the latter test the entire tangential curvature, measured in the unit angular metric, may differ from a positive multiple of the Hopf curvature by a relative error of \(1/10\). A relative construction prescribes the Hopf primitive off any chosen angular disk. On every smooth type, at a sufficiently small radius, an exterior can realize the exact signed Hopf flux on that disk. For one marked native cut we determine the entire range of the whole-sphere flux. On the original minus Miller--Schupp puncture we also follow the radial primitive across its second framed attachment. A boundary homotopy class obstructs keeping the complete transported trace. A change of chart on a specified overlap instead fills the entire second cap while preserving an open route to the marked end. Control of the full tangential curvature on the free disk remains open.
+\end{abstract}
+
+\section{The marked filling problem}\label{sec:problem}
+
+A symplectic form on a punctured homotopy four-sphere has a recognition consequence if its behavior at infinity remembers the original smooth puncture. In the pole-form program \cite{Baker2026SelfDualPoleMaster,Baker2026ChiralTransferPoleForms}, this leads to a question about a real one-form. Fix a closed, smooth, oriented homotopy four-sphere \(M\), a point \(p\), and a positive smooth chart \(y\) centered there. Write \(X=M\setminus\{p\}\). On the exterior in the inverted coordinate \(x=y/|y|^2\), fix
+\begin{equation}\label{eq:end}
+ \beta_1=\frac{dx^1\wedge dx^2-dx^3\wedge dx^4}{\sqrt2},
+ \qquad \lambda_\infty=\tfrac12\iota_{E_x}\beta_1 ,
+ \qquad E_x=\sum_{j=1}^4 x^j\partial_{x^j}.
+\end{equation}
+The derivative of inversion has one negative radial eigenvalue relative to the positive tangential ones. Thus \(\beta_1^2=-d^4x\) is positive in the orientation of \(M\). We call a smooth real one-form \(A\) a \emph{marked filling} if \(A=\lambda_\infty\) on the prescribed end tail and \(F=dA\) satisfies \(F\wedge F>0\) throughout \(X\). All prescribed tails have room for an open collar on their compact side. In this paper curvature means the curvature of an abelian connection in a fixed trivialization. A gauge \(A\mapsto A+df\) preserves \(F\).
+
+For any oriented Riemannian metric one has
+\[
+ F\wedge F=(|F^+|^2-|F^-|^2)\,dV .
+\]
+Positivity is intrinsic to the orientation. Self-duality in specified coordinates is an additional differential constraint on \(A\). The parent investigation obtains prepared near-symplectic forms and studies the last twisted zero circle of such a form \cite{Baker2026LastTwistedZeroCircle}. Here the replacement may change on the compact side. The marked end is the common datum for the two constructions. This distinction permits the two-puncture construction below and matters whenever one proposes to retain part of an old positive core.
+
+\paragraph{Why a marked filling recognizes \(M\).}
+We recall the relative argument of the pole-form investigation \cite{Baker2026ChiralTransferPoleForms}, using Gromov's splitting theorem \cite[\S2.4, p.~337]{Gromov1985PseudoHolomorphic}. Put \(Q=\operatorname{diag}(1,1,1,-1)\) and \(L=2^{-1/4}Q\). The pullback of the standard symplectic form by \(L\) is exactly \(\beta_1\). Cut \(X\) on a large sphere round in the \(Lx\) coordinate. Its compact side \(K\) has \(H_2(K;\mathbb Z)=0\) by excision. Embed a model ball of this radius in a larger product of two equal-area disks, viewed as the complement of
+\[
+ (S^2\times\{*\})\ \cup\ (\{*\}\times S^2)
+\]
+in the product of two area spheres. Replace the model ball by \(K\). The forms agree on an open annulus, so the closed resulting manifold is symplectic with the original product structure near the two spheres. They meet once with sign \(+1\), have trivial normal bundles, and have the same area. Mayer--Vietoris at the gluing \(S^3\) shows that their two classes generate integral \(H_2\). Hence every sphere period is an integer multiple of the common area. Gromov's relative conclusion extends the given local product splitting across the closed manifold. Removing the two factor spheres gives a symplectomorphism to the model polydisk. Its region of agreement contains the complement of a smaller concentric closed polydisk, since the complement of the fixed neighborhood is compact and disjoint from both spheres. Pasting the original end map and its inverse on this common open overlap yields a diffeomorphism \(X\to\mathbb R^4\) with the stated identification at infinity. In the target inversion coordinate one has \(Lx/|Lx|^2=2^{1/4}Qy\). This linear formula extends the map smoothly over the original \(p\), giving \(M\cong S^4\). The literal end agreement is what supplies this last extension.
+
+\begin{theorem}[Reduction to one measured shell]\label{thm:reduction}
+For every \(M,p\) as above and every \(q\) outside a slightly enlarged closed end tail, a smooth positive exact curvature with the marked primitive exists on \(M\setminus\{p,q\}\). Fix any positive smooth coordinates at \(q\). The following assertions are equivalent.
+\begin{enumerate}
+\item There exists a marked filling on \(X\).
+\item Some marked twice-punctured primitive \(A\) has a shell \(s\le |y'|\le2s\) in these \(q\)-coordinates and a positive constant two-form \(F_0\) for which
+\[
+ (1+2\pi)\,\sup_{s\le |y'|\le 2s}\|dA-F_0\|_{\rm op}<s_{\min}(F_0).
+\]
+\end{enumerate}
+Here \(s_{\min}\) is the least singular value of the skew map defined with the coordinate metric. The shell and ball lie off the held end.
+\end{theorem}
+\begin{proof}
+The existence assertion is Theorem~\ref{thm:twopoints}. A marked filling is smooth and positive at \(q\), so take \(F_0=dA(q)\) and shrink the shell. Conversely Proposition~\ref{prop:shell} replaces the inside of a qualifying shell by a positive exact ball with literal primitive agreement on its outer collar. These implications also preserve additional prescriptions disjoint from the replaced ball if they are present on both sides of the equivalence.
+\end{proof}
+
+Theorem~\ref{thm:cut} replaces the four-dimensional measurement by a sufficient estimate on the three tangential components of \(F\) on one sphere. Section~\ref{sec:aperture} localizes that estimate to an angular disk whose size may be chosen in advance. Neither step selects a twice-punctured solution satisfying the estimate there. Sections~\ref{sec:quaternion}--\ref{sec:surgery} examine a complementary way to seek such a solution, by transporting a prescribed field across the original handle atlas. They identify precisely which boundary data can survive the second surgery.
+
+\input{relative_exterior}
+\input{ball_filling}
+\input{aperture}
+\input{signed_flux}
+\input{quaternionic_transport}
+\input{native_transport}
+\input{marked_surgery}
+
+\section{Outstanding challenges}\label{sec:challenges}
+
+\paragraph{Control of the free disk.}
+The first missing implication is the passage from an exterior with an open exit at \(q\) to an exterior with a fillable trace on a full sphere around \(q\). On the original example, the cut in Section~\ref{sec:aperture} fixes both the observed sphere and the disk on which the relative theorem leaves freedom. For the same scale \(c\) held on the complement, it suffices to establish \(\|j_s^*dA/(cs^2)-d\alpha\|_{\mathrm{op}}\le 1/10\) at every point of that disk, using its unit angular metric. Corollary~\ref{cor:flux-hopf} gives an exterior with the correct signed Hopf flux even on the disk itself. The estimate still requires pointwise control there. A different possibility is to find a disk-supported isotopy of that particular trace to a profile satisfying Theorem~\ref{thm:cut}. In a flow box for the kernel of the tangential two-form, such an identification must respect the transported transverse area, the entry and exit maps, and the fixed side boundary. Choosing a smaller disk provides another relative solution. Passing to a single limiting solution would require estimates across the varying disks and strict positivity in the limit.
+
+\paragraph{Coverage of the named puncture.}
+Proposition~\ref{prop:changed-native-cap} supplies the second cap on an open region connected to the marked pole. A recognition theorem for this named type still requires a single smooth curvature covering the first cap, the side and rounded faces, and the remaining exterior, with full agreement on each overlap. The north formula is smooth near the selected \(q\), but its full second cut extends across the restored cradle. Proposition~\ref{prop:cradle-cap} precludes adjoining it there to the changed cap. Its value at \(q\) would become evidence for a ball filling only after constructing an exterior carrying that value and the actual attachments simultaneously.
+
+\paragraph{Integral continuation and a retained core.}
+In a new chart the inhomogeneous representation in Section~\ref{sec:quaternion} permits a prescribed interior source. To obtain a geometric filling one must exhibit that source and boundary data independently, recover the complete incoming trace on the overlap, and control the first derivatives that enter the real curvature throughout the new region. Alternatively, retaining part of a prepared near-symplectic form requires a known positive old core, enclosure of its complete zero set in the replacement region, and a matching collar in the actual marking. If \(\omega=d\alpha\) is held on the core and \(A_1\) is the proposed replacement, the joined curvature in a gauge \(f\) is
+\[
+ (1-\chi)\omega+\chi\,dA_1+d\chi\wedge(A_1+df-\alpha).
+\]
+It is the full square of this expression that must be positive. The opposite signs in the native cutoff calculation show why positive values at the two ends of a band are insufficient.
+
+\paragraph{Universal recognition or a closed counterexample.}
+A construction selecting one fillable exterior on \emph{every} smooth type would remove \(q\) in Theorem~\ref{thm:reduction} and give smooth recognition at \(p\). For a disproof, an obstruction must survive every admissible choice on one specified smooth type, or one must produce an independent signed smooth witness distinguishing that type from the standard sphere, as in the embedded-surface investigation \cite{Baker2026SignedSurfaceWitnesses}. The obstruction here fixes a particular boundary homotopy class and the negative-flux obstruction fixes a particular exterior. Other exteriors on the very same punctured type realize the signed Hopf flux. Each locates a genuine loss of information in a construction. The smooth type of the original closed manifold is still to be decided by the proposed filling or by an independent witness.
+
+\begingroup
+\small
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\endgroup
+\end{document}

@@ -1,0 +1,12 @@
+# To second formalization and CERT · Annular transport, signed surgery and last point
+
+1 December 2026, for Edward B. Baker III, selected Codex lead, exact settings unavailable. ec84b4dcc674. Formal-statement requests only. No Lean theorem or new edition is claimed. [Native statements](../../notes/NATIVE_SECOND_CAP_20261201.md) · [Relative and ball statements](../../notes/ONE_REMAINING_POINT_20261201.md) · [Source receipts](../../references/README.md)
+
+1. On the fixed original chart and frozen box record the normalized flat projection, analytic determinant, literal open agreement, and certified nonempty region past the open pole chart. E03 is the non-author replay.
+2. On the complete signed surgery cut, a nowhere-zero tangential curvature class realized by a positive form on the marked cradle cannot be realized by a positive form on the marked cap with the same signed outside. Use the two explicit models, convex normal lifts, and the obstruction on the comparison sphere. Keep the original complete cap with its changed trace as the independent E10/E11 conclusion.
+3. State end-relative tangent framing separately from closedness. For the first-jet existence implication use the precise relative theorem for an open invariant relation, a closed held set with genuine jets nearby and an exit in **each** free component. E13 and E16 document the separate replays. Add the primary Hirzebruch–Hopf and Eliashberg–Mishachev entries to the relevant imports ledger at the scope in the receipts.
+4. For the ball statements fix the chart, density, normalization and radius. Keep the supremum on the dyadic shell, exact Hopf profile, and 1/10 *tangential* norm on one unit angular sphere separate. The latter two need the two-sided matching diffeomorphism and primitive gauge. A field satisfying each hypothesis, or the measured aperture data ensuring it, is an input to the corresponding implication. Keep the universal last-point existence obligation explicit.
+
+All calculations are research results with written replays. These requests concern the owning program's existing edition and pins.
+
+5. Relative localization permits one more closed set consisting of a compact spherical shell over a three-ball, together with its smoothed enlargement. Prove the complement retains an exit through the omitted angular disk. Test the supported distortion control for arbitrary positive comparison scale and preserve the order of the disk and exterior quantifiers. [E20](RETURN_E20_APERTURE_20261201.md) · [Non-author reconstruction](RETURN_E21_APERTURE_REPLAY_20261201.md)

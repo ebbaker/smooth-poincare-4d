@@ -1,0 +1,9 @@
+# To master-2, LCP, DLP and ESD · The ordinary point left by relative extension
+
+1 December 2026, for Edward B. Baker III, selected Codex lead, exact settings unavailable. ec84b4dcc674. [Reduction and curvature tests](../../notes/ONE_REMAINING_POINT_20261201.md) · [Register and reopening conditions](../REGISTER.md)
+
+**Universal construction.** With the original marked end held fixed, every smooth oriented homotopy four-sphere admits a positive exact curvature on the complement of the pole and one further specified ordinary point outside the end. The relative differential relation has an exit at the additional point. One can hold the two genuine Cartesian cap germs on the named type, and a thick part of a coordinate sphere about the extra point leaving one angular disk free. This is an existence theorem for a replacement primitive. The free exterior field has no certified angular trace on the opening.
+
+**Remaining implication.** The full-curvature approximation on a dyadic shell, a positive exact Hopf profile on one cut, or a one-cut tangential bound of 1/10 gives a ball filling on the actual coordinate ball. A sufficiently low controlled error is still required on an output of the same exterior problem. The relative extension theorem cannot prescribe a whole second sphere while enclosing a free component. DLP's possible alternative is to certify a fillable trace of this replacement from its actual characteristic dynamics on the held coordinate sphere. A positive old core, complete zero set and valid joining data are needed to retain the old pole form in a different trial.
+
+**Disproof scope.** The fixed cradle-class cap obstruction concerns one trace. The reference full sphere in its proof is an auxiliary comparison. Neither this result nor the angular-disk control distinguishes a closed smooth type. There is no new signed genus witness for ESD; its positive-positive native result and signed #75 dossier remain independent.

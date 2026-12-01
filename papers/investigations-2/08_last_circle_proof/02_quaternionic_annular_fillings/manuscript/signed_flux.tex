@@ -1,0 +1,69 @@
+\subsection{Which signed fluxes can the free disk carry?}\label{sec:flux}
+
+There is a scalar measurement of the actual disk trace that is invariant under orientation-preserving angular changes of coordinates. For a closed two-form \(b\) on the signed linking \(S^3\), define its helicity
+\[
+ \mathcal H(b)=\int_{S^3}\gamma\wedge b,\qquad d\gamma=b .
+\]
+A primitive exists since \(H^2(S^3)=0\). The value is independent of \(\gamma\), since \(H^1(S^3)=0\), and invariant under orientation-preserving reparametrization. For \(b=j_s^*dA\) we may take \(\gamma=j_s^*A\). A smooth positive exact ball with that tangential curvature would give \(\mathcal H(b)=\int_{B_s}(dA_{\rm ball})^2>0\). This necessary condition applies even when the proposed cap uses a different primitive on the sphere.
+
+Let \(K\) be the compact region between the marked end sphere \(H_{R_*}\) and the ordinary cut \(S_s\), with both boundary spheres oriented outwards from their respective Cartesian balls in the physical orientations. Then \(\partial K=H_{R_*}-S_s\). Equation~\eqref{eq:end} gives \(\int_{H_{R_*}}\lambda_\infty\wedge\beta_1=\Phi_{R_*}=\pi^2R_*^4/2\), by integrating the positive constant square in the Euclidean model ball. Consequently
+\begin{equation}\label{eq:flux-budget}
+ \mathcal H(j_s^*dA)=\Phi_{R_*}-\int_K(dA)^2.
+\end{equation}
+The model ball used to compute \(\Phi_{R_*}\) is only an evaluation of the outer boundary integral. The volume on the right of \eqref{eq:flux-budget} is taken on the original manifold.
+
+\paragraph{Negative flux on the prescribed native disk.}
+Keep the end, both cap germs and the thick sector \(P\) of Corollary~\ref{cor:aperture}. At the opposite planar point \(((0,-3),e_3)\), use the positive chart \(z=(X,Y+3,N_1,N_2)\). The closed ball of radius \(a=1/128\) and its enlargement to radius \(2a\) are clear of the planar rounding and both latitude bands, by the same planar distance and north colatitude estimates used at \(q\). They miss the held pieces. In this ball prescribe the primitive \(k\lambda_\sigma\), where \(k=R_*^2/a^2\), \(R_*=2R\), and \(d\lambda_\sigma=dz^1\wedge dz^2+dz^3\wedge dz^4\). The ball is contractible with connected boundary. The coframe homotopy, cutoff of the primitive and detour around its boundary in the proof of Corollary~\ref{cor:aperture} apply with this additional held piece. The open exit at \(q\) remains. Hence such a positive exact exterior exists on the actual twice-punctured manifold. Every relative solution with these prescriptions spends
+\[
+  \int_{B_a}(k\sigma)^2=\pi^2 k^2a^4=2\Phi_{R_*}
+\]
+on that ball alone. The rest of \(K\) contains positive open volume. Equation~\eqref{eq:flux-budget} gives \(\mathcal H(j_s^*dA)<-\Phi_{R_*}\), with the same strict upper bound at every smaller concentric sphere. No positive ball can have this boundary curvature. Increasing \(k\) makes the upper bound as negative as desired.
+
+The failure can also be measured in the fixed angular metric. Write \(\mu=cs^2\), \(D_1=b/\mu-d\alpha\), \(\delta=\|D_1\|_\infty\), and \(v=\operatorname{vol}(D)\) in the unit \(S^3\). The error vanishes off \(D\). By Lemma~\ref{lem:ball-average}, \(d\eta=D_1\) with \(\|\eta\|_\infty\le\pi\delta\). Integration by parts gives \(\int\eta\wedge d\alpha=\int\alpha\wedge D_1\). Since \(\alpha\wedge d\alpha=\nu/2\), we obtain
+\[
+ \frac{\mathcal H(b)}{\mu^2}
+ =\pi^2+2\int_D\alpha\wedge D_1+\int_D\eta\wedge D_1
+ \ \ge\ \pi^2-v(\delta+\pi\delta^2).
+\]
+In particular a deficit \(\mathcal H(b)<-L\) forces
+\(v(\delta+\pi\delta^2)>\pi^2+L/\mu^2\).
+The same signed obstruction survives every orientation-preserving angular change, including one whose support covers the disk.
+
+\paragraph{Recovering exterior volume through the open disk.}
+For the converse construction, retain the closed tail, the two closed caps and \(P\), and release the additional ball prescription. Write \(Z\) for the union of the retained pieces and let
+\(V_Z=\int_{K\cap Z}(dA)^2\), a number fixed by their specified germs.
+For the native arrangement the movable part of the exterior is connected to an open subdisk of \(D\) across \(S_s\). The cap boundaries are connected. In the \(q\)-ball an exterior point above the sector may first move outward beyond its outer radius, move angularly into \(D\), and return through its unheld center. This gives paths avoiding \(P\); excursions through the caps and end can be detoured through their exterior collars. These paths also exist with a small open margin from the held sets and from \(B_{s-\epsilon}\) for every sufficiently small \(\epsilon>0\).
+
+For a fixed relative solution \(A\), let \(F=dA\). We claim that for every \(\varepsilon>0\) there is a smooth isotopy \(h_t\), the identity near \(Z\) and near \(q\), for which
+\begin{equation}\label{eq:flux-relocate}
+ \int_K (h_1^{-1})^*(F^2)< V_Z+\varepsilon .
+\end{equation}
+To see this, choose \(\epsilon>0\) so that the \(F^2\)-volume of \(s-\epsilon<r<s\) is less than \(\varepsilon/2\). Smoothness on a compact neighborhood of the cut suffices. In the open exterior away from \(Z\), take finitely many disjoint closed coordinate balls whose total \(F^2\)-volume differs from \(\int_{K\setminus Z}F^2\) by less than \(\varepsilon/2\). For an elementary construction, exhaust the open set up to small volume by finitely many relatively compact charts. In the first chart take finitely many disjoint dyadic cubes compactly inside the free set, covering its volume there to any prescribed tolerance. Round and slightly shrink their boundaries to smooth balls, losing arbitrarily little volume. Repeat in each succeeding chart outside all previously selected closed balls. Cube boundaries and the finitely many earlier smooth boundaries have measure zero. Choosing the individual tolerances with sum below the required error proves the assertion. The boundary faces have four-dimensional measure zero.
+
+Move each selected ball into a distinct small target in the inner collar through the free disk. Shrink each ball radially in its own slightly larger chart, then carry it along an arc by a smooth vector field equal to the prescribed transport near its center and cut off in a thin neighborhood. The arcs may avoid the other balls and previously placed targets: a path meeting one of finitely many disjoint balls can detour along its connected boundary and be pushed off it. Choosing the balls small after the paths have been selected makes their transport stay inside the allowed neighborhoods. Composing these smooth ambient isotopies gives \(h_t\) with support away from \(Z\), \(B_{s-\epsilon}\), and the outer end. Since \(h_1\) moves the selected original balls into \(B_s\), \(h_1^{-1}(K)\) misses all of them. Its additional part is contained in the thin inner collar, whose original volume was bounded before moving the balls. This proves \eqref{eq:flux-relocate}. The transported primitive is \((h_1^{-1})^*A\), with literal agreement on neighborhoods of every retained piece.
+
+\begin{proposition}[Range of the signed flux in the native marking]\label{prop:flux-range}
+Use the original native pole, both framed attachments and the angular sector of Corollary~\ref{cor:aperture} at the specified \(q,s,D\), with \(c=1\). On the two closed native caps prescribe the Cartesian primitives \(J_-^*\lambda_\infty\) of Sections~\ref{sec:relative} and~\ref{sec:surgery}. Require equality on neighborhoods of these closed sets, allowing those neighborhoods to depend on the solution. Put
+\[
+ U=\Phi_R-34\pi^2-\tfrac12\big[(5s/4)^4-s^4\big]\operatorname{vol}(S^3\setminus D).
+\]
+Then the set of values \(\mathcal H(j_s^*dA)\) for smooth positive exact exteriors with these data is \((-\infty,U)\). In particular negative, zero and positive flux all occur on this same marked cut.
+\end{proposition}
+\begin{proof}
+The prescribed slab between \(R\) and \(R_*\) contributes \(\Phi_{R_*}-\Phi_R\). Each disk--sphere cap contributes \(17\pi^2\) by the Jacobian \((2+a')^2\) in disk coordinates \((a',b')\) and unit sphere area \(4\pi\). The exterior part of \(P\) contributes the last term subtracted in \(U\), by integrating \(2r^3dr\wedge\nu\) between \(s\) and \(5s/4\). The held sets are disjoint. Thus \(\Phi_{R_*}-V_Z=U>0\), since \(R\ge32\) and \(s=1/128\). Positive free volume in \(K\) makes \(U\) a strict upper bound. Given any \(h<U\), first force the flux below \(h\) with the additional ball. Forget that prescription and apply \eqref{eq:flux-relocate} to this very solution with \(\varepsilon<U-h\). Its transported flux exceeds \(h\). Along the isotopy the flux varies continuously on the fixed smooth sphere, so an intermediate primitive realizes \(h\). Every member keeps the required end, cap germs and thick sector. A prescribed collar of fixed width would enter \(V_Z\) with its own volume.
+\end{proof}
+\begin{corollary}[Exact signed Hopf flux on the free disk]\label{cor:flux-hopf}
+With the data of Proposition~\ref{prop:flux-range}, some exterior has the literal primitive \(s^2\alpha\) tangentially off \(D\) at \(r=s\) and satisfies
+\[
+ \int_D j_s^*(A\wedge dA)=s^4\int_D\alpha\wedge d\alpha .
+\]
+It can have strictly negative flux on every sufficiently small concentric sphere at the same time.
+\end{corollary}
+\begin{proof}
+The desired whole-sphere value \(\pi^2s^4\) lies strictly below \(U\). Choose the intermediate member realizing it along the isotopy above, starting with the negative-flux exterior. The isotopy has compact support away from \(q\), so the smaller cuts there retain the strict deficit. On the complement of \(D\) the primitive and curvature are exactly the standard ones. Subtract their integral to obtain the identity.
+\end{proof}
+The construction also gives a universal scalar conclusion. On an arbitrary oriented smooth homotopy four-sphere hold only the marked end and the thick angular complement at \(q\). Choose \(s\) small in the prescribed \(q\)-chart. The exterior part of the sector costs \(O(s^4)\), so both that cost and the target \(\pi^2s^4\) fit strictly below \(\Phi_R\). The complement of the two coordinate balls is connected by the connected-boundary detour argument, and the sector leaves the same angular passage. A third, disjoint ordinary coordinate ball in the free exterior can be assigned arbitrarily large square volume before its prescription is released. The preceding interpolation therefore realizes exactly the Hopf flux on the disk for every smooth type, with the fixed pole germ and an additional ordinary point still deleted.
+
+The corollary measures a scalar on an actual exterior while retaining the original markings. It still leaves open whether one can fill at \(S_s\) by replacing its inside. That question depends on the tangential form throughout the disk.
+
+For a local check, even uniform approximation of the primitive together with the exact disk flux leaves its first derivatives uncontrolled. On the standard Hopf sphere choose a patch compactly inside \(D\) with complex coordinates \(z_1=\sqrt{1-x}\,e^{it}\), \(z_2=\sqrt{x}\,e^{i(t+y)}\), \(0<x<1\). Then \(\alpha=(dt+x\,dy)/2\). Choose \(\chi\) compactly supported in this patch and equal to one near a point with \(t=t_0\). Replace \(x\) by \(x+N^{-1/2}\sin(N(t-t_0))\chi\), fixing \(t,y\). For large \(N\) the derivative in \(x\) is positive, giving a disk-supported diffeomorphism \(g_N\). Change of variables preserves the disk flux. The primitive error \(g_N^*\alpha-\alpha\) is uniformly \(O(N^{-1/2})\), while at the chosen point \(g_N^*d\alpha-d\alpha=\sqrt N\,dt\wedge dy/2\). A radial cutoff on the displacement extends this example across the ordinary ball. The unresolved estimate concerns the actual tangential derivatives of a native exterior.

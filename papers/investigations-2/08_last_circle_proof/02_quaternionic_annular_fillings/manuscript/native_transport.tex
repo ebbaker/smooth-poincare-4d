@@ -1,0 +1,257 @@
+\section{Transport from the marked end through the native second seam}
+\label{sec:native}
+
+\subsection{The marked face and the attaching maps}
+
+We use the smooth oriented minus Miller--Schupp sphere with its original
+ordered coordinate framings and closing \cite[\S\S 1--5]{Baker2026MarkedPoleAtlas}. Write
+\(q=(X,Y)\) for the planar coordinate. The planar domain is the closed
+disk of radius \(4\) with the two open disks of radius \(1/4\) centered
+at \((\pm1,0)\) removed. The relevant face of its product with \(D^3\)
+has coordinates \((q,N)\), \(N\in S^2\). It is oriented outward first
+in ambient order \((X,Y,z_1,z_2,z_3)\), giving \(dX\wedge dY\wedge dA_N\)
+as positive volume, where \(dA_N\) is outward sphere area. The face is
+unchanged by rounding away from the planar boundary collars of width
+\(3/128\).
+
+Put \(m(t)=(\cos 2\pi t,\sin 2\pi t)\) for \(t\in\mathbb R/\mathbb Z\),
+and \(P(\phi,2\pi t)=(\sin\phi\,m(t),\cos\phi)\). The based planar loops
+are
+\[
+ L_x(v)=(-1+\cos 2\pi v,\sin 2\pi v),\qquad
+ L_y(v)=(1-\cos 2\pi v,-\sin 2\pi v).
+\]
+The first and second ordered slot rows are
+\[
+ (x^{-1},y,y,x,y^{-1},y^{-1},y^{-1}),\qquad
+ (x^{-1},y,x,x,y^{-1},x^{-1},x^{-1}).
+\]
+In slot \(k=0,\dots,6\), with letter \(a^\varsigma\), set
+\(c_i(t)=L_a(\varsigma H(7t-k))\) for \(k/7\le t\le(k+1)/7\).
+Here \(H(v)=j(v)/(j(v)+j(1-v))\), with \(j(v)=e^{-1/v}\) for \(v>0\)
+and \(j(v)=0\) otherwise. The endpoints of \(H\) are flat and
+\(H(1-v)=1-H(v)\). Thus the \(c_i\) are smooth on the circle and
+\(c_i=c_i'=0\) at each slot join.
+
+Set \(\epsilon=1/16\), \(\phi_1=\pi/3\), and \(\phi_2=2\pi/3\).
+The framed maps, defined through \(|w|\le5/4\), are
+\[
+ \Phi_i(t,w)=\big(c_i(t)+\epsilon(w_1,w_2),
+                  P(\phi_i+\epsilon w_3,2\pi t)\big).
+\]
+The ordered transverse \(w\)-directions give the coordinate framing.
+Each map has an inverse on its image: longitude recovers \(t\bmod 1\),
+then the planar and colatitude differences recover \(w\). The two
+latitude bands are disjoint. The unit tubes are replaced by the
+caps \(C_i=D^2\times S^2\) via \((m(t),n)\mapsto\Phi_i(t,n)\).
+In the signed collar \(|s|<3/16\), put \(u=1+s\). The exterior
+coordinates are \(\Phi_i(t,un)\) for \(s\ge0\) and the cap coordinates
+are \((u m(t),n)\) for \(s\le0\). The common positive volume is
+\(ds\wedge dt\wedge dA_n\). The belt of \(C_i\) is
+\(\{0\}\times S^2\) in the Cartesian disk coordinates.
+
+\subsection{The north overlap}
+
+The marked pole is \(p=(0,e_3)\). For \(0<\rho=|y|<1/4\) the
+normal product coordinate \(y=(q,y_3,y_4)\) gives
+\[
+ N=\cos v\,e_3+\frac{\sin v}{v}(y_3,y_4,0),
+ \qquad v=(y_3^2+y_4^2)^{1/2}.
+\]
+This coordinate is positive. Use \(I(y)=y/\rho^2\), \(x=I(y)\),
+and \(r=|x|\), with the prescribed primitive on \(r>R\), \(R\ge32\).
+In raw \(x\) variables take
+\[
+ \beta=\frac{dx^{12}-dx^{34}}{\sqrt2},\qquad
+ \lambda_\infty=\tfrac12\iota_{E_x}\beta ,
+\]
+where \(dx^{ij}=dx^i\wedge dx^j\) and \(E_x\) is the Euler field.
+Then \(d\lambda_\infty=\beta\) and \(\beta^2=-d^4x\).
+Inversion reverses orientation, so this square is physically positive
+and \(\beta\) is physically self-dual for the flat end metric.
+
+In the north face use \(b=(X,Y,\xi,\eta)\) with
+\(N=(\xi,\eta,\sqrt{1-h^2})\) and \(h=(\xi^2+\eta^2)^{1/2}\).
+The ordered coframe is positive because \(dA_N=
+d\xi\wedge d\eta/\sqrt{1-h^2}\). In these coordinates set
+\[
+ v=\arcsin h,\qquad
+y=\big(q,(v/h)\xi,(v/h)\eta\big),\qquad G=I(y).
+\]
+On \(0<\rho<1/4\) these are the actual overlap maps, with the radial
+primitive extended to the whole open marked chart by the same
+constant-coefficient model. The pullback \(A_e=G^*\lambda_\infty\)
+is given explicitly by
+\[
+ A_e=\frac{X\,dY-Y\,dX-(v/h)^2(\xi\,d\eta-\eta\,d\xi)}
+               {2\sqrt2\,\rho^4}.
+\]
+In each antisymmetrized pair the derivatives of the common radial
+scale cancel. In particular the expression agrees in the prescribed
+gauge on the entire physical overlap, and \(F_e=dA_e=G^*\beta\).
+
+Use the Euclidean Hodge star of ordered \(db\) in the receiving chart.
+Along \(b=(0,0,h,0)\), \(h>0\), the derivative of \(G\) is
+\[
+ v^{-2}\operatorname{diag}\bigl(1,1,-(1-h^2)^{-1/2},v/h\bigr).
+\]
+The sole negative entry is the radial reflection of inversion.
+The anti-self-dual projection is consequently
+\[
+ P^-_b F_e
+ =\frac{1-v/(h\sqrt{1-h^2})}{2v^4}\,
+   \frac{db^{12}-db^{34}}{\sqrt2}.
+\]
+The coefficient is negative since \(v>h\). In particular, at
+\(b_0=(0,0,1/8,0)\) it is
+\((1-64v/\sqrt{63})/(2v^4)\), with \(v=\arcsin(1/8)\) and
+\(1/8<\rho=v<1/4\). The same defect occurs on the actual prescribed
+end, for example at \(h=1/(2R)\) where \(v<1/R\).
+The two independent homogeneous flat Fueter prescriptions would
+require \(P^-_b F_e=0\). This defect is invariant under changes of
+primitive by an exact one-form.
+
+For the real tensor the sphere block of \(D_by\) has tangential
+eigenvalue \(v/h\) and radial eigenvalue \(1/\sqrt{1-h^2}\).
+Since \(\det DI=-\rho^{-8}\),
+\[
+ F_e^2=\rho^{-8}\frac{v}{h\sqrt{1-h^2}}\,
+           dX\wedge dY\wedge d\xi\wedge d\eta .
+\]
+Consider the open neighborhood
+\[
+ \mathcal U=\{|X|,|Y|,|\eta|<1/32,\quad 0<\xi<5/16\}.
+\]
+It contains the closed box with \(|X|,|Y|,|\eta|\le1/64\) and
+\(7/64\le\xi\le9/32\). On \(\mathcal U\),
+\(h^2<101/1024<1/9\), hence \(v<3h/2<1/2\).
+The enlarged tube colatitudes are at least \(\pi/3-5/64>59/64\).
+Also \(|q|<1/16\), giving clearance \(>11/16\) from the holes
+and \(>63/16\) from the outer circle. Thus all of \(\mathcal U\)
+lies on the actual retained unrounded face. There
+\(\rho^2<2/32^2+1/4=129/512<1/3\), so the displayed square
+coefficient is strictly greater than \(81\).
+The entire closed box has \(\rho\ge 7/64>1/R\), while its
+connected neighborhood meets the literal end at \(h=1/(2R)\) on the
+axis. In the box interior, the axis value \(h=15/128\) has
+\(v\le15/\sqrt{16159}<1/8\). The open subbox with \(\xi>17/64\)
+has \(\rho\ge \xi>1/4\). It supplies new physical points beyond the
+open marked chart with analytic, strictly positive curvature.
+
+\subsection{Transport to the second seam}
+
+On the retained sphere face the north logarithm
+\(L(q,N)=(q,\phi m(t))\) is defined for \(\phi<\pi\).
+Its sphere block is \((\phi/\sin\phi)(N_1,N_2)\) away from the north
+direction and has the analytic north expression above. Thus
+\(G=I\circ L\) gives a single pullback on the face away from \(p\)
+and the south direction. In colatitude and longitude \(\theta=2\pi t\),
+\begin{equation}
+ \label{eq:native-primitive}
+ A_e=\frac{X\,dY-Y\,dX-\phi^2\,d\theta}{2\sqrt2\,\rho^4},
+ \qquad
+ F_e^2=\rho^{-8}\frac{\phi}{\sin\phi}\,dX\wedge dY\wedge dA_N,
+ \qquad \rho^2=|q|^2+\phi^2 .
+\end{equation}
+For the square use \(d(\phi\cos\theta)\wedge d(\phi\sin\theta)
+=\phi\,d\phi\wedge d\theta\). The quotient has value one at the
+north direction.
+
+A route in the actual retained face starts at \(b_0\) and moves
+along \(q=(0,Y)\) to \(Y=3\) with the north latitude fixed. The
+planar segment stays at least \(3/4\) from both hole circles and
+at least \(1\) from the outer circle. Its colatitude misses the
+enlarged tubes. At \(q=(0,3)\) follow longitude zero across the
+equator to \(\phi_*=\phi_2+\epsilon(1+7/64)<\pi\). The enlarged
+tubes have \(|Y|\le1+5/64\). This arc lies in the open patch \(N_1>0\),
+which meets the north patch and carries the same geometric \(L\).
+Return along the planar segment to \(q=0\) at \(\phi=\phi_*\).
+This colatitude is above the second unit tube and misses the first.
+The strict clearances give an open neighborhood of the route in
+the retained face. Its endpoint is \((s,t,n)=(7/64,0,e_3)\)
+in the second signed collar.
+
+Throughout that connected collar set \(w=un\) and put
+\[
+ q=c_2(t)+\epsilon(w_1,w_2),\qquad
+ \phi=\phi_2+\epsilon w_3,\qquad y=(q,\phi m(t)).
+\]
+For \(s>0\) this substitution is exactly the exterior transition
+in \eqref{eq:native-primitive}. It defines the same smooth primitive
+through the seam and across all slot joins. Changing the lift of
+\(t\) fixes \(c_2,m,dt\), and all sphere patches use the same \(n\).
+Longitude is a coordinate even at repeated planar points.
+In the four-fold wedge of \(dy\), the \(c_2'(t)\,dt\) terms
+vanish against \(d\theta=2\pi\,dt\). Since \(dw_1\wedge dw_2\wedge
+dw_3=u^2ds\wedge dA_n\), the square is
+\begin{equation}
+ \label{eq:seam-density}
+ F_e^2=2\pi\epsilon^3\phi\,u^2\rho^{-8}\,
+                          ds\wedge dt\wedge dA_n .
+\end{equation}
+The sign agrees with the disk-first cap orientation.
+On \(-1/32\le s\le1/8\), we have
+\(|q|\le 2+9/128<17/8\), \(3/2<\phi<9/4\) and \(u^2>3/4\).
+Thus \(\rho^2<613/64<10\) and the signed density is greater than
+\(27/(4\cdot4096\cdot10^4)>10^{-7}\). This bound holds for every
+\(t,n\) on the stated collar.
+
+At the second cut \(T=\{s=0\}\) the cap-outward orientation is
+\(dt\wedge dA_n\). The restored cradle \(B=S^1\times D^3\) at \(T\)
+uses the same marked \((t,w)\) coordinates, with \(w=(1+s)n\) on the shared collar.
+The expression for \(G\) extends smoothly across \(w=0\), where
+longitude remains a circle coordinate and \(\rho\ge\phi>0\).
+Its square in the positive smooth volume
+\(-dt\wedge dw_1\wedge dw_2\wedge dw_3\) has coefficient
+\(2\pi\epsilon^3\phi\rho^{-8}>0\), including on the central circle.
+
+\subsection{The center of the native cap}
+
+On the native disk put \(\zeta=(a,b)=u m(t)\), \(0<u\le1\).
+The signed formula continues through all these points. Since
+\(da\wedge db=2\pi u\,du\wedge dt\), its square has coefficient
+\(\epsilon^3\phi u\rho^{-8}>0\) in the smooth Cartesian volume
+\(da\wedge db\wedge dA_n\). This coefficient tends uniformly to zero
+as \(u\to0\), being bounded above by
+\(\epsilon^3u/(\phi_2-\epsilon)^7\).
+
+\begin{proposition}
+The transported curvature has no continuous extension at any point of
+the native second belt \(\{0\}\times S^2\).
+\end{proposition}
+
+\begin{proof}
+Fix \(n\) and write \(p_\parallel=(n_1,n_2)\). For planar vectors use
+\([a,b]=a_1b_2-a_2b_1\). On the polar parameter space the two
+primitive coefficients
+\[
+ A_e(\partial_t)=\frac{[q,c_2']-2\pi\phi^2}{2\sqrt2\,\rho^4},
+ \qquad
+ A_e(\partial_u)=\frac{\epsilon[c_2,p_\parallel]}{2\sqrt2\,\rho^4}
+\]
+are smooth down to \(u=0\). Therefore \(K(t,n)=\lim_{u\to0}
+F_e(\partial_u,\partial_t)\) exists and is their derivative
+difference \(\partial_u A_e(\partial_t)-\partial_t A_e(\partial_u)\)
+at \(u=0\). At the join \(t=0\) this gives
+\(K(0,n)=\sqrt2\pi\epsilon n_3/\phi_2^3\), since there \(c_2=c_2'=0\).
+This detects all \(n_3\ne0\).
+
+For \(n_3=0\), choose one of the loop points \(z=(-2,0)\) or
+\((-1,1)\) with \(z\cdot p_\parallel\ne0\).
+Slots \(2\) and \(0\) of the second row traverse \(L_x\) in opposite
+directions. At their visits to the same \(z\), the velocities are
+opposite by \(H(1-v)=1-H(v)\) and \(H'(1-v)=H'(v)\).
+In the derivative difference all terms involving \(c_2'\) cancel
+on averaging the two visits. The remaining derivative, from
+\(-2\pi\phi^2/(2\sqrt2\,\rho^4)\) in the \(t\)-coefficient, is
+\[
+ \frac{2\sqrt2\,\pi\epsilon\,\phi_2^2(z\cdot p_\parallel)}
+      {( |z|^2+\phi_2^2)^3}\ne0 .
+\]
+At least one visit has \(K(t,n)\ne0\). In either case choose such a
+longitude and hold it fixed. Along this ray,
+the Cartesian unit disk vectors \(\partial_u\) and
+\((2\pi u)^{-1}\partial_t\) evaluate \(F_e\) with magnitude growing
+as a nonzero multiple of \(u^{-1}\). Thus every neighborhood of the
+specified center point contains points of arbitrarily large curvature norm.
+\end{proof}

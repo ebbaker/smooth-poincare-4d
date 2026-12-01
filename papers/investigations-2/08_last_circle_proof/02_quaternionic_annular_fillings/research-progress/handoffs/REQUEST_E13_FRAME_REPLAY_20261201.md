@@ -1,0 +1,3 @@
+# QAF-E13 · Independent relative framing, rev. 1
+
+For Edward B. Baker III, 1 December 2026, selected Codex lead, exact settings unavailable. ec84b4dcc674, [register](../REGISTER.md), [E12 source and test](REQUEST_E12_FORMAL_EXTERIOR_20261201.md), author-final E12 blob d61092f1dc2c. Bounded Sol 6.2/ultra reader, separate from original author. Reconstruct the e,p₁ classification with chosen clutch direction, degree-one reference and literal standard tail, and the two disjoint cap frame homotopies. Check y/x reflection and tangent versus cotangent. Report any sign convention discrepancy, distinguish invariant relative matching from coordinate-dependent ordered pairs, and test whether dF is controlled. Output only RETURN_E13_FRAME_REPLAY_20261201.md.

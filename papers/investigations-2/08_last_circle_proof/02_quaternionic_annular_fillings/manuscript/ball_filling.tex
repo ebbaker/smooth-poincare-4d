@@ -1,0 +1,274 @@
+\section{Filling the remaining coordinate ball}\label{sec:ball}
+
+Let \(x=(x^1,\ldots,x^4)\) be positive smooth coordinates about the
+additional puncture \(q\), with \(q\) at \(x=0\), \(r=|x|\), and
+\(B_s=\{r<s\}\). Write \(S_s^3=\partial B_s\) and \(j_r(n)=rn\) for
+the identification with the unit sphere \(S^3\). All radii are positive
+and the closed balls in use lie in the chart. We use its Euclidean
+metric. For two-forms, the operator norm of the
+associated skew map is the comass. On a three-dimensional sphere
+this also equals the norm on \(\Lambda^2\) induced by the metric.
+The exterior primitive \(A_e\) is smooth on the punctured chart,
+with \(F_e=dA_e\) of positive square \(F_e^2=F_e\wedge F_e\).
+Each construction below
+replaces its restriction inside a ball and keeps the primitive
+itself on an open collar of the boundary and on the retained
+exterior.
+
+\begin{lemma}[Averaged primitive]\label{lem:ball-average}
+For a smooth closed two-form \(\omega\) on the round sphere \(S_s^3\)
+there is a smooth one-form \(a_s\) with \(da_s=\omega\) and
+\(\|a_s\|_\infty\le \pi s\|\omega\|_\infty\).
+\end{lemma}
+
+\begin{proof}
+The Haar probability average of \(g^*\omega\), \(g\in SO(4)\),
+vanishes because its value at each point is invariant under the
+isotropy \(SO(3)\), which fixes no nonzero tangential two-form.
+For almost every \(g\) take its principal skew logarithm \(L_g\).
+The omitted locus, \(\det(g+I)=0\), is the zero set of a nonzero
+real-analytic function on the connected analytic group and has
+Haar measure zero. Set \(g_t=\exp(tL_g)\), \(X_g(x)=L_gx\).
+Then \(\|L_g\|_{\rm op}\le\pi\), so \(|X_g|\le\pi s\), and
+Cartan's formula gives
+\[
+ g^*\omega-\omega=d\int_0^1g_t^*(\iota_{X_g}\omega)\,dt .
+\]
+Take \(a_s\) to be the negative Haar average of the homotopy
+integrals. Derivatives in the sphere variable can be taken under
+the integral since these integrands have bounds in each derivative
+order uniform in \(g,t\), by compactness and the bound on \(L_g\).
+The vanishing average gives \(da_s=\omega\), and the isometries
+\(g_t\) give the stated norm estimate.
+\end{proof}
+
+\begin{proposition}[One dyadic shell]\label{prop:shell}
+Suppose \(\overline B_{2s}\) lies in the chart. Let \(F_0\) be a
+constant two-form of positive square, with least singular value
+\(m=s_{\min}(F_0)\). If on \(s\le r\le2s\)
+\[
+ \|F_e-F_0\|_{\rm op}\le\varepsilon,\qquad
+ (1+2\pi)\varepsilon<m,
+\]
+there is a smooth replacement of \(A_e\) with positive curvature
+square on the full ball. It equals \(\lambda_0=\tfrac12\iota_E F_0\)
+near \(\overline B_s\), where \(E\) is the Cartesian Euler field,
+and equals \(A_e\) near \(S_{2s}^3\) and outside.
+\end{proposition}
+
+\begin{proof}
+Put \(\Omega=F_e-F_0\). In polar coordinates write
+\(\Omega=dr\wedge p(r)+b(r)\) in unit-sphere angular forms. Then
+\(\partial_r b=d_{S^3}p\) and \(|p(r)|\le r\varepsilon\) in the
+unit-sphere metric. Apply Lemma~\ref{lem:ball-average} on \(S_s^3\)
+to the restriction of \(\Omega\) and put
+\[
+ a(r)=j_s^*a_s+\int_s^r p(t)\,dt,\qquad a(\partial_r)=0 .
+\]
+It follows that \(da=\Omega\). The physical norm of an angular
+covector at radius \(r\) is its unit-sphere norm divided by \(r\).
+Thus on the shell
+\[
+ |a|\le\varepsilon\left(\frac{\pi s^2}{r}+\frac{r^2-s^2}{2r}\right)
+ \le\pi s\varepsilon,
+\]
+where the difference between the last two bounds is
+\(\varepsilon(r-s)(\pi s-(r+s)/2)/r\ge0\).
+Since the shell retracts onto \(S^3\), the closed one-form
+\(A_e-\lambda_0-a\) equals \(df\) for a smooth single-valued \(f\).
+Choose a smooth nondecreasing \(\chi\) equal to zero near \(s\) and
+one near \(2s\), with \(|\chi'|\le 2/s\), by integrating a normalized
+bump equal to its maximum on the central half of the shell. Put
+\[
+ A=\lambda_0+\chi a+d(\chi f),\qquad
+ dA=F_0+\chi\Omega+d\chi\wedge a .
+\]
+The two plateaus give literal agreement with the respective
+primitive, and \(\lambda_0\) is smooth at the Cartesian center.
+Since \(\|d\chi\wedge a\|_{\rm op}\le |d\chi|\,|a|\),
+\(\|dA-F_0\|_{\rm op}\le(1+2\pi)\varepsilon\). The segment from
+\(F_0\) to \(dA\) has least singular value at least
+\(m-(1+2\pi)\varepsilon>0\), so the square keeps the sign of \(F_0^2\).
+In skew normal form its coefficient in positive Cartesian volume
+is twice the product of the two plane singular values, hence at
+least \(2[m-(1+2\pi)\varepsilon]^2\) on the shell.
+\end{proof}
+
+\begin{lemma}[Matching on a collar]\label{lem:ball-match}
+Suppose a smooth primitive \(A_c\) of positive curvature square
+is defined on a neighborhood of \(\overline B_s\), and
+\(j_s^*dA_c=j_s^*F_e\). There is a positive exact filling of \(B_s\)
+equal to \(A_e\) on an open neighborhood of \(S_s^3\), with
+the same germ as \(A_c\) at the center.
+\end{lemma}
+
+\begin{proof}
+Use \(u=r-s\) on the common two-sided collar and put \(F_c=dA_c\).
+For \(i=c,e\), write \(F_i=du\wedge p_i(u)+b_i(u)\), where
+\(b_i(0)=b\) is the common tangential two-form. Positivity of the
+square at \(u=0\) requires \(p_i(0)\wedge b\) to be positive in the
+outward sphere orientation. This is a convex half-space condition
+on \(p_i(0)\) with \(b\) fixed. Thus \(F_t=(1-t)F_c+tF_e\) is
+positive at \(u=0\) for all \(0\le t\le1\), hence on one closed band
+\(|u|\le2d\) by compactness. Choose this band away from the center.
+Closedness gives
+\(\partial_u(b_e-b_c)=d_{S^3}(p_e-p_c)\).
+Since \(b_e(0)=b_c(0)\), it follows that
+\[
+ \Theta(u)=\int_0^u(p_e(v)-p_c(v))\,dv,\qquad
+ d\Theta=F_e-F_c .
+\]
+Here \(\Theta\) has zero normal component and vanishes on the cut
+as a full covector.
+
+In the Moser path argument \cite{Moser1965Volume}, take
+\(\iota_{Y_t}F_t=-\Theta\). The fields vanish on the cut and
+\(|du(Y_t)|\le C|u|\) by uniform invertibility on the band.
+Cut the field off smoothly to zero before \(|u|=2d\), leaving
+it unchanged for \(|u|\le d\). The resulting field is smooth
+and compactly supported in the chart, so its flow \(\psi_t\)
+from the identity exists through time one and has a smooth
+inverse. The flow fixes the sphere pointwise and preserves its
+two sides. A trajectory ending within
+\(|u|<a=d e^{-C}/2\) at \(t=1\) stays in \(|u|<d\) by the backward
+estimate \(|u(t)|\le |u(1)|e^{C(1-t)}\). Along these trajectories
+\[
+ \frac{d}{dt}\psi_t^*F_t
+ =\psi_t^*(d\Theta+d\iota_{Y_t}F_t)=0 .
+\]
+Consequently \(A_*=(\psi_1^{-1})^*A_c\) satisfies
+\(dA_*=F_e\) on the open band \(|u|<a\), including the normal
+components. Its square is positive throughout the ball by
+orientation-preserving pullback. It agrees with \(A_c\) near
+the center by support of the flow.
+
+The closed difference \(A_e-A_*\) on that band equals \(df\)
+since \(H^1(S^3;\mathbb R)=0\). For a cutoff \(\zeta\) supported
+in \(|u|<a\) and equal to one near the cut, \(A_*+d(\zeta f)\)
+has the same curvature and agrees with \(A_e\) on an open collar.
+Extend \(\zeta f\) by zero and glue using that collar. This keeps
+the prescribed exterior primitive in the given coordinates.
+\end{proof}
+
+For the one-sphere tests let
+\(\sigma=dx^1\wedge dx^2+dx^3\wedge dx^4\),
+\(\lambda=\tfrac12\iota_E\sigma\), \(\alpha=j_1^*\lambda\),
+\(b_0=d\alpha\), and \(b=j_s^*F_e\). Write \(\nu\) for the outward
+unit-sphere volume, so \(d^4x=r^3dr\wedge\nu\).
+In the sphere frame \((e_2,e_3,e_4)\) at \(n=e_1\),
+\(\alpha=\tfrac12dx^2\) and \(b_0=dx^3\wedge dx^4\).
+By unitary invariance, \(|\alpha|=\tfrac12\), \(|b_0|=1\), and
+\(\alpha\wedge b_0=\tfrac12\nu\) everywhere. The Reeb vector is
+\(R(n)=2Jn\), with \(\sigma(v,w)=\langle Jv,w\rangle\).
+
+\begin{proposition}[Exact Hopf profile]\label{prop:ball-hopf}
+If \(b=d(h\alpha)\) for a smooth positive \(h\) on \(S^3\),
+then the ball admits a positive exact filling with the given
+exterior primitive. The test is to compute
+\(h=(\alpha\wedge b)/(\alpha\wedge b_0)\), check \(h>0\),
+and verify \(b(R,Y)=-Y(h)\) for \(Y\in\ker\alpha\).
+\end{proposition}
+
+\begin{proof}
+The quotient fixes the component on \(\ker\alpha\), where
+\(b_0\) is an area form. The displayed Reeb equations fix the
+other two components since \(b_0(R,\cdot)=0\) and \(\alpha(R)=1\).
+For \(0<k_0<\min\sqrt h/s\), choose a smooth nondecreasing
+radial \(\chi\) equal to zero near the center and one near
+and beyond the cut, and set
+\[
+ k(r,n)=r[k_0+\chi(r)(\sqrt{h(n)}/s-k_0)],
+ \qquad K(rn)=k(r,n)n .
+\]
+The ray derivative satisfies
+\(k_r=k_0+(\chi+r\chi')(\sqrt h/s-k_0)\ge k_0\), and \(k/r\ge k_0\).
+The map is one-to-one by strict monotonicity along each ray.
+The radial derivative gives a smooth polar inverse away from
+the center, and \(K(x)=k_0x\) gives a smooth Cartesian inverse
+near the center. This embeds the ball onto the star-shaped region
+bounded by \(\sqrt{h(n)}\,n\) and extends slightly past \(S_s^3\).
+Because \(\lambda\) vanishes on radial vectors, \(A_c=K^*\lambda=
+k^2\alpha\), even for angularly varying \(k\). The angular part of
+\(dk\) drops out of \(k^3dk\wedge\nu\), so
+\((dA_c)^2=2(k/r)^3 k_r\,d^4x\ge2k_0^4\,d^4x\).
+At the Cartesian center \(dA_c=k_0^2\sigma\).
+At \(r=s\) its tangential curvature is \(d(h\alpha)\).
+Apply Lemma~\ref{lem:ball-match}.
+\end{proof}
+
+\begin{theorem}[One tangentially pinched sphere]\label{thm:cut}
+If for some \(c>0\) the unit-sphere norm satisfies
+\[
+ \delta=\left\|b/(cs^2)-b_0\right\|_\infty\le\tfrac1{10},
+\]
+then \(B_s\) admits a smooth positive exact filling with literal
+equality to \(A_e\) on an open collar and throughout the exterior.
+\end{theorem}
+
+\begin{proof}
+For \(D=b/(cs^2)-b_0\), Lemma~\ref{lem:ball-average} at unit
+radius gives \(d\eta=D\) and \(\|\eta\|_\infty\le\pi\delta\).
+Put \(\alpha_t=\alpha+t\eta\), \(b_t=b_0+tD\) for \(0\le t\le1\).
+Using the norm bounds on the sphere, we obtain
+\[
+ \begin{aligned}
+ \frac{\alpha_t\wedge b_t}{\nu}
+ &\ge \tfrac12-(\pi+\tfrac12)\delta-\pi\delta^2
+ \ge\tfrac9{20}-\tfrac{11\pi}{100}>\tfrac{73}{700},\\
+ \left|\frac{\eta\wedge b_t}{\nu}\right|
+ &\le\pi\delta(1+\delta)<\tfrac{121}{350}.
+ \end{aligned}
+\]
+The strict rational bounds use \(\pi<22/7\).
+Set \(\ell=\log(r/s)\) and choose a smooth ramp \(\tau(\ell)\)
+from zero on \(\ell\le-5\) to one on \(\ell\ge-1\), with
+\(0\le\dot\tau\le1/2\). Such a ramp is the integral of a
+normalized nonnegative bump supported in \((-5,-1)\) and equal
+to its maximum on \([-4,-2]\).
+For \(A_c=cr^2\alpha_{\tau(\ell)}\), the full curvature is
+\[
+ dA_c=cr\,dr\wedge(2\alpha_\tau+\dot\tau\eta)+cr^2 b_\tau .
+\]
+It follows that
+\[
+ \frac{(dA_c)^2}{d^4x}
+ =2c^2\frac{(2\alpha_\tau+\dot\tau\eta)\wedge b_\tau}{\nu}
+ > 2c^2\left(\tfrac{146}{700}-\tfrac{121}{700}\right)=c^2/14 .
+\]
+The inner plateau is the Cartesian primitive \(c\lambda\),
+with curvature \(c\sigma\) at the center. The outer plateau
+extends across \(S_s^3\), where \(j_s^*dA_c=cs^2 b_1=b\).
+Lemma~\ref{lem:ball-match} gives the full exterior equality.
+The displayed bound is for the preliminary cap. Pullback by
+\(\psi_1^{-1}\) composes that density with \(\psi_1^{-1}\) and
+multiplies it by the positive Cartesian Jacobian
+\(\det D\psi_1^{-1}\).
+\end{proof}
+
+\paragraph{Controls.}
+For \(Q(x)=r^2x\), the primitive \(Q^*\lambda=r^6\alpha\) has
+curvature square \(6r^8d^4x\) off the center, since \(DQ\) has
+eigenvalue \(3r^2\) radially and \(r^2\) tangentially. The curvature
+vanishes at the center. This control gives \(b=s^6b_0\) on
+every cut. The preliminary Hopf cap has primitive
+\(s^4r^2\alpha\) near \(s\). The collar flow preserves
+\((1-t)s^4r(t)^2+t\,r(t)^6\) along radial trajectories, so its
+inverse is \(r\mapsto r^3/s^2\). This map gives literal agreement
+near the cut and has radial derivative three there. On the ray \(re_1\)
+the curvature is \(r^4(3dx^1\wedge dx^2+dx^3\wedge dx^4)\).
+The dyadic endpoints have distance \(45s^4\), hence any
+constant \(F_0\) in Proposition~\ref{prop:shell} would require
+\(\varepsilon\ge45s^4/2\) and \(m\le3s^4+\varepsilon\). These
+bounds contradict \((1+2\pi)\varepsilon<m\).
+
+For a perturbation of the unit Hopf trace, take
+\(f(n)=n_1^2+n_2^2\) and \(D=\alpha\wedge df/20\).
+The form \(df\) is horizontal, so \(b_0\wedge df=0\) and \(D\)
+is closed. The bound \(\|df\|_\infty\le2\) gives
+\(\|D\|_\infty\le1/20\). For \(d\eta=D\) as
+above, \(A_e=cr^2(\alpha+\eta)\) is positive in curvature square
+and has \(b=cs^2(b_0+D)\) on the cut. Its Hopf quotient is the
+constant \(h=cs^2\), but \(b(R,\cdot)=cs^2df/20\) is nonzero
+where \(df\ne0\). This profile passes Theorem~\ref{thm:cut}.
+Whether a given open-manifold construction yields a sphere
+passing any of these tests is a separate existence problem.

@@ -1,0 +1,7 @@
+# To LCP, NSV and POLE · The two insides of the second marked cut
+
+1 December 2026, for Edward B. Baker III, selected Codex lead, exact serving settings unavailable. ec84b4dcc674. Original minus specimen, north pole, both framing marks, ordered attaching maps and closing. [Integrated calculation](../../notes/NATIVE_SECOND_CAP_20261201.md) · [QAF register](../REGISTER.md)
+
+The replacement end field is the constant residue with its radial primitive. Under the north logarithm and inversion it reaches the entirety of the second cut, passes the actual period and flux tests, and extends positively across its restored cradle. The full signed boundary class is thereby excluded for positive extension over the native cap. Equality, or homotopy through nowhere-zero tangential two-forms, suffices for this obstruction. Give the complementary model its own signed collar when applying it. The original field \(Lu_1\) would require its own boundary-class identification.
+
+A changed exterior trace matches the incoming germ on the full previously selected sector and fills the entire native second cap, including the center, on a connected open domain reaching the marked end. The remaining named exterior is not covered by this explicit formula. NSV's original named recognition, restored trace and old-field measurements retain their original inputs. [Fixed trace replay](RETURN_E07_CAP_REPLAY_20261201.md) · [Changed trace replay](RETURN_E11_WINDOW_REPLAY_20261201.md)

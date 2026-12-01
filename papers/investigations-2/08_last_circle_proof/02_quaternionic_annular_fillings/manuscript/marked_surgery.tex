@@ -1,0 +1,208 @@
+\section{Marked circle surgery and a sectorwise cap filling}
+\label{sec:surgery}
+
+\subsection{The common boundary class}
+
+Let \(T=S^1\times S^2\) with longitude \(t\) of period one and outward sphere area
+\(dA_n\). The two alternatives on the inside of \(T\) are \(B=S^1\times D^3_w\) and
+\(C=D^2_\zeta\times S^2\), with signed coordinates \(w=(1+s)n\) and \(\zeta=(1+s)m(t)\),
+respectively, where \(m(t)=(\cos 2\pi t,\sin 2\pi t)\). Both occupy \(s\le0\) and meet the
+common exterior at \(s=0\). This is the product marking of the native surgery
+\cite{Baker2026MarkedPoleAtlas}. A full boundary tensor is a two-form on \(\mathbb R\partial_s\oplus TT\),
+with positivity measured against \(ds\wedge dt\wedge dA_n\).
+
+\begin{proposition}\label{prop:cradle-cap}
+In this marking the full boundary tensors of positive two-forms on \(B\) and \(C\) belong
+to disjoint homotopy classes through positive full boundary tensors. The same conclusion
+holds for the tangential restrictions, with homotopies through nowhere-zero two-forms on
+\(T\). Positivity here means strictly positive square, with no condition on the exterior
+derivative.
+\end{proposition}
+
+\begin{proof}
+Double \(D^3\) with the identity on \(S^2\) and write the auxiliary \(S^1\times S^3\) as
+\(B\cup E_0\), where \(E_0=S^1\times D^3_v\). On \(B,E_0,C\) the respective orientations
+are \(-dt\wedge d^3w\), \(dt\wedge d^3v\), and \(da\wedge db\wedge dA_n\) for
+\(\zeta=(a,b)\). With \(v=(1-s)n\) on \(E_0\), the three positive collar densities
+relative to \(ds\wedge dt\wedge dA_n\) are \((1+s)^2,(1-s)^2,2\pi(1+s)\). The inside
+outward normal is \(+\partial_s\) and the exterior outward normal is \(-\partial_s\). Thus
+at either join the signed vector \(\partial_s\) agrees on the two sides and the induced
+boundary orientations are opposite.
+
+Use an oriented global frame of the product Lie group \(S^1\times S^3\). In its
+coefficient space the positive two-form cone is given by \(|F^+|>|F^-|\). Shrinking
+\(F^-\) to zero and normalizing \(F^+\) retracts it onto \(S^2\). The coefficient map of
+any positive form on \(B\) is nullhomotopic because \(B\) retracts to \(S^1\). Its
+boundary map in the same frame is therefore nullhomotopic. If a positive form on \(C\) had
+a homotopic full boundary tensor, use that nullhomotopy on a collar of \(E_0\) to join the
+transported tensor to constant frame coefficients. Extending by the constant yields a
+continuous positive two-form on \(E_0\cup C\).
+
+The signed product gluing \(E_0\cup C\) is the rounded boundary of \(D^2\times D^3\),
+hence the ordinary \(S^4\). Explicitly, with \(k_0=\pi/4\), send \((t,v)\) to
+\((\cos(k_0|v|)m(t),\sin(k_0|v|)v/|v|)\) and \((\zeta,n)\) to
+\((\sin(k_0|\zeta|)\zeta/|\zeta|,\cos(k_0|\zeta|)n)\). The radial quotients extend
+smoothly at zero with nonzero limit. Both formulas give
+\((\sin(k_0(1+s))m(t),\cos(k_0(1+s))n)\) near the signed seam. This closed sphere is
+auxiliary to the marked manifold.
+
+A positive two-form induces an orientation-compatible almost complex structure: in any
+Riemannian metric, normalize its skew endomorphism \(A\) to \(A(-A^2)^{-1/2}\). Continuity
+suffices for its characteristic classes. On \(S^4\) one would have \(c_1=0\), \(\langle
+c_2,[S^4]\rangle=\chi(S^4)=2\), and \(p_1=0\) by stable triviality. This contradicts
+\(p_1=c_1^2-2c_2\), as also follows from the characteristic-square criterion of
+Hirzebruch--Hopf \cite[\S4.6]{HirzebruchHopf1958Felder}.
+
+For the tangential assertion, write the full tensor as \(ds\wedge a+b_T\). Positivity is
+\(a\wedge b_T>0\) in the orientation \(dt\wedge dA_n\). For fixed \(b_T\) the allowable
+\(a\)'s form a convex open half-space. A homotopy of nowhere-zero \(b_T\)'s lifts using
+\(a=*_{T}b_T\) for an oriented metric on \(T\), together with the straight paths for \(a\)
+at its two endpoints. In particular, equality of tangential curvatures suffices.
+\end{proof}
+
+\subsection{The original trace at the second cut}
+
+The smooth cradle extension in \eqref{eq:seam-density} places the transported trace
+\(F_e\) in a class excluded for \(C_2\) by Proposition~\ref{prop:cradle-cap}. The seam
+sphere at fixed \(t\) has zero period by exactness and represents the belt class on the
+cap side. With the cap-outward orientation, Stokes on \(B\) gives
+\[
+ \int_T A_e\wedge F_e
+ =2\pi\epsilon^3\int_B \phi\,\rho^{-8}(-dt\wedge d^3w)
+ >\frac{8\pi^2}{3\cdot4096\cdot10^4}>0 ,
+\]
+where \(\epsilon=1/16,\ \phi>1,\ \rho^2<10\) throughout the restored unit cradle. The
+period and flux therefore leave the boundary homotopy obstruction undetected.
+
+The Cartesian map \(J_-((a,b),n)=((2+a)n,-b)\) embeds the whole cap and a slightly larger
+collar. Its inverse reads \(a=|x_{1:3}|-2\), \(b=-x^4\), and \(n=x_{1:3}/|x_{1:3}|\). Its
+raw Jacobian is \(-(2+a)^2\) in the positive disk--sphere volume, so
+\(A_J=J_-^*\lambda_\infty\) has positive curvature. In the direct cutoff trial
+\(A_\chi=(1-\chi)A_J+\chi A_e\), take \(\chi(s)=h(32s+1)\) with the flat step
+\(h(v)=e^{-1/v}/(e^{-1/v}+e^{-1/(1-v)})\) on \(0<v<1\), extended by \(0,1\). At
+\(s=-1/64,\ t=0,\ n=e_3\), the slot is stationary with \(c_2=c_2'=0\), and \(\chi=1/2,\
+\chi'=64\). Put \(u=63/64\), \(k=2+u\), \(\phi=\phi_2+\epsilon u\), and \(\theta=2\pi t\).
+The differentials there are
+\[
+ dL=(\epsilon u\,dn_1,\epsilon u\,dn_2,\epsilon\,ds,\phi\,d\theta),
+ \quad dJ_-=(k\,dn_1,k\,dn_2,ds,-u\,d\theta).
+\]
+The inversion reflects the third axis and scales by \(\phi^{-2}\). Both curvatures have
+only disk and sphere blocks at this point, and
+\(2\sqrt2(A_e-A_J)=-(\phi^{-2}+ku)d\theta\). Including the term \(d\chi\wedge(A_e-A_J)\)
+gives
+\[
+ \begin{split}
+ \sqrt2\,dA_\chi={}&
+ \bigl(\tfrac12(u+\epsilon\phi^{-3})-32(\phi^{-2}+ku)\bigr)
+                   ds\wedge d\theta\\
+ &+\tfrac12\bigl(k^2+(\epsilon u)^2\phi^{-4}\bigr)dn_1\wedge dn_2 .
+ \end{split}
+\]
+The first coefficient is less than \(-31\) and the second is positive, so the square is
+negative. This is the failure of the specified interpolation. The boundary-class
+obstruction addresses all positive fillings of the unchanged trace.
+
+\subsection{A changed cap with an exact sector match}
+
+\begin{proposition}\label{prop:changed-native-cap}
+There is a connected open subset of the original puncture containing its marked end, the
+opening box, and the entire second cap, which carries a smooth primitive of positive
+curvature. It agrees with \(A_e\) on a neighborhood of the closed signed sector
+\[
+ -1/32\le s\le1/8,\qquad 3/56\le t\le5/56,\qquad
+ n_3>0,\quad n_1^2+n_2^2\le1/64 .
+\]
+The matching with the retained exterior takes place in a specified open window.
+\end{proposition}
+
+\begin{proof}
+Put \(v=(n_1,n_2)\) in the positive hemisphere and \(\mathbf p=(s,t,v_1,v_2)\). Use the
+parameter ball \(P=\{f<1\}\), where
+\[
+ f=\left(\frac{64s-3}{7}\right)^8+
+       \bigl(28(t-1/14)\bigr)^8+(4|v|)^8 .
+\]
+This is smoothly bounded and star-shaped about \(\mathbf p_0=(3/64,1/14,0,0)\) by
+homogeneity, and its closure lies inside the signed chart and the first longitude slot.
+Define \(W\) there by \(-17/512<s<73/512,\ |t-1/14|<1/49,\ |v|<1/7\). It contains the
+whole closed sector and satisfies \(f\le(7/8)^8+2(4/7)^8<1/2\) on its closure. It also
+contains \(7/64\le s\le9/64\) at \(t=1/14,\ n=e_3\).
+
+On \(P\) the two maps \(J_-\) and \(G\) are smooth embeddings of the same negative raw
+sign. For \(G=I\circ L\), apply \(I\) again and read \(\phi,t\) from \(\phi m(t)\), then
+recover \(w=\epsilon^{-1}(q-c_2(t),\phi-\phi_2)\), \(u=|w|\) and \(n=w/u\). The raw sign
+follows from \(\beta^2=-d^4x\) and \eqref{eq:seam-density}.
+
+To realize the matching by an ambient isotopy, for either embedding \(e\) on \(P\) set
+\[
+ e_r(\mathbf p)=e(\mathbf p_0)+
+ \frac{e(\mathbf p_0+r(\mathbf p-\mathbf p_0))-e(\mathbf p_0)}{r},
+ \qquad 0<r\le1 ,
+\]
+are embeddings and extend smoothly to the affine map with derivative \(De(\mathbf p_0)\)
+at \(r=0\), by writing the difference quotient as an integral. Join the affine maps
+through affine maps of negative determinant, since that component of
+\(\operatorname{GL}(4,\mathbb R)\) is connected. Contracting \(J_-\), making the affine
+join, and expanding \(G\) gives a smooth path \(e_\tau\) after stationary time
+reparametrization at the joins. Cut off its ambient velocity by
+\[
+ V_\tau(e_\tau(\mathbf p))=\eta(f(\mathbf p))\partial_\tau e_\tau(\mathbf p),
+\]
+where \(\eta=1\) for \(f\le1/2\) and \(\eta=0\) for \(f\ge3/4\). Extension by zero is
+smooth with compact support in a common target ball. The flow \(h_\tau\) satisfies
+\(\partial_\tau Dh_\tau=(DV_\tau\circ h_\tau)Dh_\tau\) and hence
+\[
+ \det Dh_\tau(x)=\exp\!\left(\int_0^\tau
+                 \operatorname{div}V_\ell(h_\ell(x))\,d\ell\right).
+\]
+For \(H=h_1\), uniqueness of flow gives \(H\circ J_-=G\) on \(\{f<1/2\}\).
+
+Define \(A_c=(H\circ J_-)^*\lambda_\infty\) in the whole Cartesian cap and its collar
+\(u<74/64\). For \(u\le73/64\) and
+\(M_V=\int_0^1\|\operatorname{div}V_\tau\|_\infty\,d\tau\), its curvature has square
+\[
+ (dA_c)^2=(2+a)^2\det DH(J_-)\,da\wedge db\wedge dA_n
+ \ \ge e^{-M_V}(55/64)^2\,da\wedge db\wedge dA_n .
+\]
+This includes the entire belt \(\{0\}\times S^2\), where the curvature period is zero by
+exactness. The cap-outward flux is \(\int_T A_c\wedge dA_c=\int_{C_2}(dA_c)^2\ge 17\pi^2
+e^{-M_V}\), since \(\int_{D^2}(2+a)^2\,da\,db=17\pi/4\). On \(W\) the equality of the maps
+gives literal equality of the primitives and all derivatives, including on the negative
+side of the signed band.
+
+For the exterior overlap, start in the opening box at \(q=0,\ N=(1/8,0,\sqrt{63}/8)\).
+Move \(q\) first to \((0,3)\) at fixed \(N\). There change the angles to \(t_*=1/14,\
+\phi_*=\phi_2+1/8\), and at those angles move \(q\) to \(c_2(t_*)=(-2,0)\), the actual
+midpoint of the first slot. Finally decrease the colatitude at fixed \(q,t\) to
+\(\phi_2+\epsilon(1+7/64)\). The first segment is north of both tube bands. The second has
+planar distance at least one from their center curves, and the third lies above both
+bands. Throughout the path, \(|q|\le3\) and the distance to every boundary circle exceeds
+\(1/2\). On the oblique segment this follows from the containing line \(3X-2Y+6=0\), at
+distance at least \(3/\sqrt{13}\) from either hole center. This clears the rounding zones.
+On the last segment the first tube stays clear, and the second transverse radius in
+direction \(n=e_3\) decreases from two to \(1+7/64>1\). Its portion at \(u\le73/64\) lies
+in \(W\) with open margin.
+
+Take the cap with open signed collar \(s<9/64\). For the retained exterior use the union
+of the north set \(U_N=\{0<\rho<1/4\}\cup\mathcal U\), a thin open neighborhood of this
+path, and the exterior part of \(W\). Here the first set in \(U_N\) is the whole punctured
+pole chart and contains the entire tail \(r>R\), and \(\mathcal U\) is the opening
+neighborhood. They have a nonempty overlap and lie away from the enlarged cap. The compact
+path misses the closed enlarged cap away from \(W\), so its neighborhood can be taken
+inside the unrounded exterior face and disjoint from that closed cap away from \(W\). The
+actual overlap is then precisely the exterior portion of \(W\) with \(0<s<9/64\). The
+entire exterior piece carries \(A_e\), equal to \(A_c\) on the overlap and to
+\(\lambda_\infty\) on the marked end. This gives the asserted single smooth primitive on a
+connected open set.
+\end{proof}
+
+The remaining exterior and the first cap are outside this construction. The changed collar
+on the second cap must leave the cradle-extendible class on the full cut, even though its
+marked sector agrees with the incoming field.
+
+\paragraph{Keeping this same sector in the signed flux construction.}
+The choice of target isotopy in Proposition~\ref{prop:changed-native-cap} can be made with a quantitative upper bound on the cap volume. On the closed parameter ball one has \(|J_-|\le 2+u\le2+74/64<13/4\) and \(|G|=1/\rho<1\). First shrink each endpoint embedding in its image by a homothety of ratio \(\delta>0\) about its marked center. The straight homotheties stay in \(B_{13/4}\). At this scale the contraction to the affine derivative used above moves every point a distance at most
+\(\delta\,\operatorname{diam}(P)\sup_{\overline P}|De|\) from the center of the embedding. Join the two centers by a line segment, and join the derivative matrices in the negative determinant component after multiplying the path by \(\delta\). The unscaled matrix path is bounded on its compact time interval. Choose \(\delta\) so all these deviations are smaller than \(1/4\), and reverse the contractions at the second endpoint. The resulting compactly cut off ambient velocity is supported in \(B_{7/2}\); hence \(H\) preserves \(B_4\). On the second cap up to \(u=75/64\) the injective chart \(H\circ J_-\) has image in \(B_4\), so its positive square volume is at most \(128\pi^2\).
+
+Thus in \eqref{eq:flux-budget} we may again protect the changed second cap and its original matched window. For example protect the first Cartesian cap through \(u=9/8\), the end down to \(R-1\), and a rounded thick sector contained in \(s/2\le r\le3s/2\). The first cap costs less than \(22\pi^2\) by its Cartesian Jacobian, and the exterior part of the enlarged sector costs less than \(\pi^2\). The sum of these two bounds and the changed cap cost is smaller than \(\Phi_{R-1}\). The same free passage and relocation therefore realize the signed Hopf flux with the sector-matched second cap held. This assertion prescribes the cap and window. Extending the particular connecting route of Proposition~\ref{prop:changed-native-cap} through the entire remaining exterior would require further matching.

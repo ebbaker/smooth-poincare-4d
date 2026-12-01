@@ -1,0 +1,55 @@
+\section{Quaternionic continuation of a real connection}\label{sec:quaternion}
+
+The preceding existence argument leaves the primitive free along part of a sphere. A different approach starts with a known formula at infinity and asks how far its curvature extends in the actual atlas. The quaternionic representation makes it possible to tell whether a prescribed change of charts carries a given solution to a second flat solution. We use the annular construction of the parent investigation \cite{Baker2026QuaternionicAnnulus} and the hypercomplex viewpoint of Widdows \cite[\S6.2]{Widdows2000QuaternionAlgebraicGeometry}.
+
+\paragraph{The flat equation and the integral.}
+Use a positive Cartesian coordinate \(z=z^0+z^1\mathbf i+z^2\mathbf j+z^3\mathbf k\), and write \((e_1,e_2,e_3)=(\mathbf i,\mathbf j,\mathbf k)\).
+Encode \(A=\sum_{\mu=0}^3 A_\mu dz^\mu\) by the quaternion \(a=A_0-\sum_{\ell=1}^3 A_\ell e_\ell\).
+The right Fueter operator acts by
+\[
+ D_R a=\partial_0a+\sum_{\ell=1}^3(\partial_\ell a)e_\ell .
+\]
+If \(F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu\), quaternion multiplication gives
+\[
+ \operatorname{Re}D_Ra=\sum_{\mu=0}^3\partial_\mu A_\mu,\qquad
+ (D_Ra)_i=-F_{0i}+F_{jk}\quad ((i,j,k)\ \text{cyclic}).
+\]
+Thus the scalar equation imposes the Euclidean co-closed gauge, and the three imaginary equations are \(P^-_{\rm flat}F=0\).
+For \(\sigma=dz^0\wedge dz^1+dz^2\wedge dz^3\) the radial primitive
+\(\lambda=\langle\mathbf i z,dz\rangle/2\) has \(a=-\bar z\mathbf i/2\), so \(D_Ra=0\) and \((d\lambda)^2=2d^4z\). A reflection and a constant normalization identify this model with \eqref{eq:end}.
+
+For a bounded smooth Euclidean domain \(U\), define \(K(w)=\bar w/(2\pi^2|w|^4)\). Frenkel and Libine's Stokes pairing and right Cauchy--Fueter formula \cite[\S2.2, Prop.~7 and Thm.~9]{FrenkelLibine2008QuaternionicAnalysis} yield, for \(z\in U\) and a \(C^1\) field \(a\) near \(\overline U\),
+\begin{equation}\label{eq:cf}
+ a(z)=\int_{\partial U}a(\zeta)n(\zeta)K(\zeta-z)\,dS
+      -\int_U (D_Ra)(\zeta)K(\zeta-z)\,d^4\zeta .
+\end{equation}
+Here \(n\) is the outward unit normal, expressed as a quaternion, and the order of factors matters. Apply Stokes away from a small ball about \(z\). The kernel is left-regular away from zero, and on the small outward sphere \(nK=1/(2\pi^2r^3)\), which gives the displayed sign and normalization in the limit. On a round ball the boundary integral of the affine model therefore reproduces \(-\bar z\mathbf i/2\) throughout. Pullback gives a real primitive wherever the parameter chart is available. Using \eqref{eq:cf} to construct a new solution on an unknown interior requires compatible boundary data for a specified source \(D_Ra\). Substituting the derivative of a presumed extension would merely represent that extension.
+
+\paragraph{When two Euclidean stars agree on a curvature.}
+For coordinates \(z_i,z_j\) on overlapping positive patches let \(T=z_j\circ z_i^{-1}\). Equality of the real curvatures reads \(F_i=T^*F_j\). On a contractible overlap this implies \(T^*A_j-A_i=df\). Requiring independent homogeneous flat equations in both charts imposes
+\[
+ F_i \in \Lambda_i^+\cap T^*\Lambda_j^+ .
+\]
+The distinction can be quantified without choosing a primitive.
+
+\begin{lemma}\label{lem:twostars}
+At a point let \(s_1\ge s_2\ge s_3\ge s_4>0\) be the singular values of \(DT\) for the two Euclidean metrics. There exists a nonzero two-form self-dual in both descriptions precisely when \(s_1s_4=s_2s_3\).
+\end{lemma}
+\begin{proof}
+Choose oriented singular-vector bases and pair complementary coordinate two-planes in the usual orthonormal bases for \(\Lambda^+\) and \(\Lambda^-\). Up to basis signs, the diagonal entries of \(P_i^- T^*|_{\Lambda^+_j}\) are
+\[
+ \tfrac12(s_1s_2-s_3s_4),\qquad
+ \tfrac12(s_1s_3-s_2s_4),\qquad
+ \tfrac12(s_1s_4-s_2s_3).
+\]
+Each is half the difference between the scales of the two paired planes. With the stated ordering, vanishing of the first or second entry also forces the last to vanish. A nontrivial kernel gives the assertion.
+\end{proof}
+For a prescribed \(F_j\) one must evaluate \(P_i^- T^*F_j\) itself. Transporting a geometric operator also transports its coefficients, while declaring the Euclidean star anew in the receiving coordinates tests the additional condition in the lemma. When a family of chartwise curvatures agrees on every overlap, it gives a global closed two-form. On \(X\), \(H^2(X;\mathbb R)=0\) by the compact-side calculation in Section~\ref{sec:relative}. A global primitive then exists. If the glued curvature equals \(\beta_1\) on the marked end, the primitive difference from \(\lambda_\infty\) is exact since \(H^1(S^3;\mathbb R)=0\), and a cutoff of the gauge function fixes the primitive on the held tail.
+
+\paragraph{Freedom in an annulus.}
+Let \(\lambda_j=\langle e_j z,dz\rangle/2\), \(\sigma_j=d\lambda_j\), and set \(A_u=\sum_j u_j(r)\lambda_j\) for a smooth path in \(\mathbb R^3\). At \(z=r\) on the real axis one directly obtains \(\sigma_i\wedge\sigma_j=2\delta_{ij}d^4z\) and \(dr\wedge\lambda_j\wedge\sigma_i=(r/2)\delta_{ij}d^4z\). Right multiplication by unit quaternions preserves the triple and is transitive on each sphere, so the identities hold everywhere. Differentiating gives
+\[
+ (dA_u)^2=(2|u|^2+r\,u\cdot u')\,d^4z
+ =\frac{|u|}{r}\frac{d}{dr}(r^2|u|)\,d^4z \quad (u\ne0).
+\]
+The direction of \(u\) can therefore rotate between opposite Hopf forms at constant length. This exact annular interpolation is available inside a specified chart. The following calculation tests the transition supplied by the original handle attachment and the behavior at the center where its polar parametrization ends.

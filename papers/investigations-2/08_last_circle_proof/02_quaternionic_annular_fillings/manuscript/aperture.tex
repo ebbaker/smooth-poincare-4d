@@ -1,0 +1,175 @@
+% Derived from E20 (965d22b7fcd6) and its non-author E21 replay (2e30eb2bcbae).
+\section{Prescribing and measuring the trace on a linking sphere}\label{sec:aperture}
+
+Use the positively oriented Cartesian chart \(x\) at the additional
+puncture \(q\), write \(x=rn\) with \(n\in S^3\), and put \(j_r(n)=rn\).
+Set \(\sigma=dx^1\wedge dx^2+dx^3\wedge dx^4\) and
+\(\lambda=\tfrac12\iota_E\sigma\), with \(E\) the Euler field centered at
+\(q\). Let \(\alpha=j_1^*\lambda\) in the unit model and \(b_0=d\alpha\),
+so \(j_s^*d(c\lambda)=cs^2b_0\).
+
+\begin{corollary}[One prescribed angular complement]\label{cor:aperture}
+Use the hypotheses of Theorem~\ref{thm:twopoints}. Choose this chart
+and \(s>0\) so that \(\overline B_{2s}\) is in the chart and disjoint
+from slightly enlarged neighborhoods of the held tail and of any
+held caps. For every open round angular disk
+\(D=\{n\in S^3:d(n,n_0)<\theta\}\), \(0<\theta<\pi\), and every \(c>0\),
+there is a smooth real one-form \(A_{D,c}\) on \(V=M\setminus\{p,q\}\) with
+\((dA_{D,c})^2>0\), holding all the prescribed primitives and satisfying
+\[
+ A_{D,c}=c\lambda\quad\text{on an open neighborhood of}\quad
+ P=\{3s/4\le r\le5s/4,\ n\in S^3\setminus D\}.
+\]
+In particular \(j_s^*dA_{D,c}=cs^2b_0\) on \(S^3\setminus D\) in the fixed
+angular marking. The form is chosen after the disk and scale.
+\end{corollary}
+
+\begin{proof}
+The angular complement is the closed geodesic ball of radius
+\(L=\pi-\theta\) at \(-n_0\). Normal coordinates
+\(z=\exp_{-n_0}^{-1}(n)\) identify it with a closed three-ball, since
+\(L<\pi\). The thick sector is the product of that ball and the
+radial interval. With \(w=r-s\) and \(L'=\pi-\theta/2\), take an integer
+\(m\ge1\) with \(2^{-2m}+(L/L')^{2m}<1\), and set
+\[
+ \Psi(w,z)=(2w/s)^{2m}+(|z|^2/L'^2)^m .
+\]
+This bounds \(\Psi|_P\) strictly below one. Choose nested smooth
+sublevels \(P_0=\{\Psi\le d_0\}\) and \(P^+=\{\Psi\le1\}\) with
+\(\sup_P\Psi<d_0<1\). Their boundaries are smooth connected radial
+graphs over \(S^3\), since the radial derivative of \(\Psi\) is
+\(2m\Psi\), and the two sets contract to \((w,z)=0\).
+They lie in \(s/2\le r\le3s/2\) and avoid the smaller disk
+\(D'=\{d(n,n_0)<\theta/2\}\).
+
+For the relative argument, hold \(P_0\) along with the prescribed
+tail and caps. Their complement is path connected. From any
+point of that complement take a path in \(V\) to \((7s/4,n_0)\),
+make it transverse to the held boundaries, and detour each
+excursion along the connected boundary of the piece followed
+by a small push into its free-side collar. These collars can
+be chosen disjoint. The ray from \((7s/4,n_0)\) radially inward
+crosses the same disk \(D'\) at the cut and tends to \(q\),
+leaving every compact subset of \(V\). The argument works also
+for \(P^+\) and the intermediate sublevels and for small disjoint
+enlargements of the other held pieces. Thus the free region
+retains its exit after enlarging the held sets.
+
+Start with the relative positive tensor and coframe of
+Section~\ref{sec:relative}, using a constant linear change of
+the model coframe to express that tensor with standard symplectic
+coefficients in a coframe \(e\). On \(P^+\) write \(\sqrt c\,dx=T e\)
+for a smooth map \(T\) to \(GL^+(4,\mathbb R)\). Contract the domain
+radially, then join the resulting constant ratio to the identity in
+\(GL^+(4,\mathbb R)\). A smooth cutoff in \(\Psi\) evaluates this
+homotopy at the prescribed ratio near \(P_0\) and at the identity
+near \(\partial P^+\). The resulting positive tensor therefore
+equals \(c\sigma\) near \(P_0\) and keeps the other prescribed
+curvatures. Add \(c\lambda\), with a cutoff supported in the
+interior of \(P^+\) and equal to one near \(P_0\), to the underlying
+one-form used in the proof of Theorem~\ref{thm:twopoints}. Using
+the modified tensor as the alternating derivative symbol gives
+a complete genuine first jet near every held piece. The open
+nondegeneracy relation and the verified exit allow the same
+relative homotopy, fixed on neighborhoods of all the held pieces.
+Its resulting genuine jet keeps the full one-form, including
+both radial and angular components, on those neighborhoods
+\cite[Sections~4.5, 6.2C and Theorem~7.2.4]{EliashbergMishachev2002HPrinciple}.
+\end{proof}
+
+The conclusion has order \(\forall D\,\forall c>0\,\exists A_{D,c}\)
+for each fixed compatible choice of the manifold, held data,
+chart and radius. For that choice of \(D,c\), one form realizes
+the prescriptions simultaneously. If a single form realized the
+same scale on the complements of two disjoint angular disks,
+it would already agree on a neighborhood of the entire sphere.
+Holding the corresponding union of thick sectors closes the
+exit from the region between the far tail and the shell.
+The corollary gives no estimate on the uncontrolled disk or
+convergence as it shrinks.
+
+\paragraph{The native cut.}
+Choose \(q=((0,3),e_3)\) in the retained product face of the original
+minus Miller--Schupp sphere. Take \(x=(X,Y-3,N_1,N_2)\), \(s=1/128\).
+On \(|x|\le 2s=1/64\) the
+outward area of the sphere factor is \(dN_1\wedge dN_2/N_3\), so
+this chart is positive. The planar clearances to the outer circle
+and either hole circle are at least \(63/64\) and
+\(\sqrt{10}-1/64-1/4\), respectively, both above the rounding
+width \(3/128\). The colatitude is at most
+\(\arcsin(1/64)<1/32\), below the smallest enlarged attaching
+latitude \(\pi/3-5/64\), and \(Y\ge3-1/64\) puts the ball outside
+the marked pole chart. Thus the ball and a neighborhood of it
+are in the original smooth face, away from the held tail and
+caps \cite[Sections~1--4]{Baker2026MarkedPoleAtlas}. For \(n_0=(1,0,0,0)\) and
+\(\theta=1/16\), \(L/L'=1-1/(32\pi-1)<127/128\), so
+\(2^{-6}+(127/128)^6<1\) verifies the strict sublevel clearance
+with \(m=3\). This specifies a physical cut to which
+Corollary~\ref{cor:aperture} applies, for example with \(c=1\).
+The curvature on the remaining disk of the resulting form
+is undetermined.
+
+\paragraph{Angular distortion in the ordinary type.}
+Take ordinary positively oriented \(\mathbb R^4\) with
+\(A_0=c_0\lambda\), \(c_0>0\), in a positive Cartesian normalization of the standard marked end. One may take \(c_0=1\).
+At \(n_0=e_1\), the unit-sphere form \(b_0\) is
+\(dx^3\wedge dx^4\) on the tangent space and has kernel
+\(\mathbb R e_2\). Its norm is one everywhere by unitary
+symmetry, which also allows any disk center. In angular coordinates
+\(v=(v_1,v_2,v_3)\) along the tangent basis \((e_2,e_3,e_4)\) at
+\(n_0\), choose a smooth \(\chi\) equal to one near zero and
+supported in a compact subdisk of \(D'\). For \(k>1\), let
+\(\psi_t\) be the flow of the angular field
+\[
+ (\log k)\chi(v)(v_2\partial_{v_2}+v_3\partial_{v_3})
+\]
+extended by zero. It fixes \(n_0\), and its derivative there is
+\(\operatorname{diag}(1,k^t,k^t)\). Choose a smooth time cutoff
+\(\tau(r)\in[0,1]\) supported in \(3s/4<r<5s/4\) and equal to
+one near \(s\). The map
+\(\Upsilon(r,n)=(r,\psi_{\tau(r)}(n))\) is an orientation-preserving
+diffeomorphism, with inverse using time \(-\tau(r)\), and is the
+identity near \(q\), the far end, and \(P^+\). Thus \(A_\Upsilon=\Upsilon^*A_0\)
+keeps the prescribed primitive near \(P\) and is smooth with
+positive curvature through \(q\).
+
+The actual trace is \(b=c_0s^2\psi_1^*b_0\). It equals \(k^2c_0s^2b_0\)
+at the fixed point and \(c_0s^2b_0\) outside the support. For every
+comparison scale \(c>0\), the same norm as in Theorem~\ref{thm:cut}
+therefore satisfies
+\[
+ \left\|\frac{b}{cs^2}-b_0\right\|_\infty
+ \ \ge\ \max\{|u-1|,|k^2u-1|\}
+ \ \ge\ \frac{k^2-1}{k^2+1},
+ \qquad u=c_0/c.
+\]
+Indeed a bound of \(\varepsilon\) on both entries gives
+\(1-\varepsilon\le u\le(1+\varepsilon)/k^2\), and at
+\(u=2/(k^2+1)\) the two entries attain the optimal balanced value.
+Thus \(k=2\) gives a whole-sphere lower bound of \(3/5\) for every
+scale, however small the aperture. This optimization concerns
+the two measured points and gives a lower bound on the full
+supremum. The form \(A_\Upsilon\) itself fills this control.
+
+\paragraph{A given angular reparametrization.}
+Suppose a given smooth angular isotopy \(g_t\) from the identity
+is supported in a compact subset of the disk, and the incoming
+trace \(b=j_s^*dA_e\) satisfies
+\[
+ \left\|\frac{g_1^*b}{cs^2}-b_0\right\|_\infty\le\tfrac1{10}
+\]
+for some \(c>0\). Extend the isotopy by
+\(\Gamma(r,n)=(r,g_{\tau(r)}(n))\) with the same radial cutoff,
+using the identity outside its support. This orientation-preserving
+diffeomorphism fixes the center and the physical cut as a set.
+Since \(\Gamma\circ j_s=j_s\circ g_1\), the trace of
+\(\Gamma^*A_e\) is \(g_1^*b\). Theorem~\ref{thm:cut} supplies
+a filling \(\widetilde A\) which agrees literally with
+\(\Gamma^*A_e\) on an open collar and throughout the retained
+exterior. Returning to the original marking by
+\((\Gamma^{-1})^*\widetilde A\) preserves positivity and gives
+the original \(A_e\) on that entire region, since \(\Gamma\)
+preserves radius. In the control one can take \(g_t=\psi_t^{-1}\)
+to recover the exact standard trace. For the original smooth type,
+one still needs a measured bound, an isotopy realizing it, or
+another fillable trace for one actual exterior solution.
