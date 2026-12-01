@@ -1,6 +1,6 @@
 # Quaternionic annular fillings in Lean
 
-Prepared for Edward B. Baker III with OpenAI Codex assistance on 1 December 2026 (America/New_York). Exact serving model and effort unavailable. QAF-F is the second project in this formalization series. [Proof plan](../research-plan/02_PLAN.md) · [Sole project register](../research-progress/02_REGISTER.md) · [Blueprint](../../blueprint-2/src/quaternionic_fillings.tex) · [Current handoff](../continuation-notes/02_AFTER_RELATIVE_CLUTCH_SMOOTHING_20261201.md)
+Prepared for Edward B. Baker III with OpenAI Codex assistance on 1 December 2026 (America/New_York). Exact serving model and effort unavailable. QAF-F is the second project in this formalization series. [Proof plan](../research-plan/02_PLAN.md) · [Sole project register](../research-progress/02_REGISTER.md) · [Blueprint](../../blueprint-2/src/quaternionic_fillings.tex) · [Current handoff](../continuation-notes/02_AFTER_COMPACT_FRAME_REVIEW_20261201.md)
 
 ## The marked problem
 

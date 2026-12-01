@@ -482,6 +482,7 @@ import SmoothPoincare.QAF.RelativeFrame
 import SmoothPoincare.QAF.ClutchDegrees
 import SmoothPoincare.QAF.MarkedClutchExtension
 import SmoothPoincare.QAF.MarkedClutchSmoothing
+import SmoothPoincare.QAF.CompactTangentTrivialization
 import SmoothPoincare.QAF.SignedHelicity
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

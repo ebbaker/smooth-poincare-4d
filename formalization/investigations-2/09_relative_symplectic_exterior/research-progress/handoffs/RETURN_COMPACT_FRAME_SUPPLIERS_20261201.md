@@ -1,0 +1,31 @@
+# F09-E02 return · Smooth tangent frames near the actual compact complement
+
+1 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. Intake `5c5ede041aa5b1607f265ca4448c2001643d1b61`, framing section `181c26474d7c5067f30dff7da8b2f9e226ef5cf7`. The B lead was selected as GPT-6.2 Astra/ultra. The three bounded component assignments were configured as GPT-6.2 Sol/ultra. Actual serving settings are unavailable. [Frozen request](REQUEST_COMPACT_FRAME_SUPPLIERS_20261201.md) · [Derivation and source comparison](../../../brainstorm/notes/02_COMPACT_FRAME_SUPPLIERS_20261201.md) · [Owner register](../02_REGISTER.md)
+
+## Public results
+
+| Module | Checked result and scope |
+| --- | --- |
+| [CompactFrameTopology](../../../../SmoothPoincare/QAF/CompactFrameTopology.lean) | The actual inclusion carries \(K\) to \(X\). A supplied model equivalent to \(X\) is simply connected and integrally acyclic. For a supplied CW model, the degree-zero proof uses the augmentation of the actual map to a point. In positive degrees its source and target are zero. `MarkedEnd.compactSide_and_poleOpen_contractible` returns both contractions from this model and `HomologicalWhiteheadAtPoint`. |
+| [SmoothPositiveFrame](../../../../SmoothPoincare/QAF/SmoothPositiveFrame.lean) | Differential-form evaluation is continuous on continuous tangent columns. `exists_smooth_positive_tangent_column` replaces one slot in the fiberwise half-space of positive evaluations. `exists_smooth_positive_tangent_frame` iterates this on a Hausdorff σ-compact smooth four-manifold. |
+| [CompactFrameRestriction](../../../../SmoothPoincare/QAF/CompactFrameRestriction.lean) | `MarkedEnd.existsCompactFrame_of_intrinsic` pushes positive smooth columns for the actual pulled-back volume to ambient tangent columns and preserves them upon restriction to the smaller open exterior. `outerFrameDomain_mem_iff_on_neighborhood` identifies the literal overlap of the gluing pieces. |
+| [CompactTangentTrivialization](../../../../SmoothPoincare/QAF/CompactTangentTrivialization.lean) | `MarkedEnd.poleOpen_frame_supplier_base` verifies metrizability, separability, paracompactness and σ-compactness of the puncture. A continuous linear trivialization gives four positive continuous columns for the original volume by a signed first-column rescaling. `MarkedEnd.existsCompactFrame_of_tangentTrivialization` constructs a smooth positive frame on the open exterior of the closed \(b\)-ball containing all of \(K\), for \(0\le b<r\le T.\mathrm{outer}\). |
+
+The root imports `MarkedEnd.existsCompactFrame_of_cw_and_bundle_suppliers`. At the original marked homotopy-sphere hypotheses its external inputs are precisely a CW model of this puncture, the point-case homological Whitehead implication, and `ContractibleSpace (poleOpen p) → MarkedEnd.PunctureTangentTrivialization I p`. This last proposition asks for a global continuous fiberwise linear trivialization of the intrinsic tangent bundle. The source-level route is Milnor, Corollary 1, Hatcher, Corollary 4.33, and Hatcher, Theorem 1.6 and Corollary 1.8. The derived smooth frame is unflattened. The source index also gives the Euler, Chern and signature passages needed later. [Primary sources](../../references/README.md) · [B review](../../../brainstorm/notes/02_COMPACT_FRAME_SUPPLIERS_20261201.md)
+
+The earlier marked theorem takes angular equality on the full overlap, the ordered smooth spin lift and signed evaluations for that same matrix. An independent reader applied it to the frame selected from the continuous trivialization under exactly those further conditions, recovering every exterior column and the literal reflected basis under the chart and inversion derivatives on the inner open set. Constructing a flattened compact frame, identifying its ordered lift, proving the degree-one oriented bundle comparison and computing the two signed evaluations on that lift remain separate geometric tasks. [Previous smoothing return](RETURN_RELATIVE_CLUTCH_SMOOTHING_20261201.md) · [Saved application](../../../reviews/02_QAF_COMPACT_FRAME_SUPPLIERS_REPLAY_20261201.lean)
+
+## Verification
+
+The checkout uses Lean `v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. All three component builds and the combined package build passed (12,845 jobs for the package). From `formalization/` the following replays exited successfully before changing any blueprint marks.
+
+```sh
+lake env lean investigations-2/reviews/02_QAF_RELATIVE_CLUTCH_SMOOTHING_REPLAY_20261201.lean
+lake env lean investigations-2/reviews/02_QAF_COMPACT_FRAME_SUPPLIERS_REPLAY_20261201.lean
+```
+
+The new replay prints 18 new public signatures and six inherited signatures with their axioms. Every one of the 24 reported only `propext`, `Classical.choice` and `Quot.sound`. Three printed proof bodies expose the actual contraction, smoothing and assembly. The predecessor replay returned 20 standard-axiom reports. The restriction example includes the boundary in \(K\), and the marked example uses one witness throughout and retains the reflected fourth sign. [Public replay](../../../reviews/02_QAF_COMPACT_FRAME_SUPPLIERS_REPLAY_20261201.lean) · [Package pins](../../../../lake-manifest.json)
+
+After replay, the second blueprint gained checked statement and proof marks for `qaf:compact-cw-contraction`, `qaf:smooth-positive-columns` and `qaf:compact-open-frame`. The full relative frame, two-puncture theorem, selection and recognition are open. Both the 63-page PDF and HTML rebuilt. The rendered checker matched 257 labels, 328 graph edges, and 693 distinct resolving Lean links. Repository hygiene reports the six previously recorded line-number links in the unrelated embedded-surface archive. [Blueprint](../../../../blueprint-2/src/quaternionic_fillings.tex) · [Rendered checker](../../../numerics/PRIMITIVE_INTERFACE_BLUEPRINT_CHECK_20261201.py) · [Dated handoff](../../../continuation-notes/02_AFTER_COMPACT_FRAME_REVIEW_20261201.md)
+
+During this review the shared checkout advanced to `0c921172`. That concurrent commit includes the three bounded component modules, their request and the earlier chat refresh. The lead integration, references and dated handoff were prepared in the working tree. This session issued no Git commit.

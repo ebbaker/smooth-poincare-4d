@@ -192,17 +192,76 @@ pole; its open interior is precisely the removed ball. Apply the
 chart-disk complement homotopy and integral homology theorems to this disk.
 \end{proof}
 
+\begin{lemma}[Contractibility from a CW model of the marked puncture]
+\label{qaf:compact-cw-contraction}
+\uses{qaf:marked-compact-side}
+\lean{SmoothPoincare.QAF.MarkedEnd.poleOpen_frame_supplier_base,SmoothPoincare.QAF.MarkedEnd.compactSide_and_poleOpen_contractible}
+\leanok
+The actual puncture $X$ is separable metrizable, paracompact and
+$\sigma$-compact. Supply a Hausdorff CW model of $X$ and the point
+case of homological Whitehead: a simply connected CW complex whose map
+to a point induces integral homology isomorphisms in every degree is
+contractible. Then both $K$ and $X$ are contractible.
+\end{lemma}
+\begin{proof}
+\leanok
+Finite-dimensional charts and compactness of $M$ give the base properties.
+Transfer simple connectivity and acyclicity across $K\hookrightarrow X$
+and the model equivalence. In degree zero use augmentation naturality for
+the map to the point. In positive degrees both homology groups vanish.
+Apply the supplied implication and transport the contraction back.
+\end{proof}
+
+\begin{lemma}[Smoothing ordered positive tangent columns]
+\label{qaf:smooth-positive-columns}
+\lean{SmoothPoincare.QAF.continuous_differentialForm_apply,SmoothPoincare.QAF.exists_smooth_positive_tangent_frame}
+\leanok
+On a Hausdorff $\sigma$-compact smooth real four-manifold, let four
+continuous tangent columns have positive evaluation under a smooth
+four-form at every point. There exist four smooth columns with
+positive evaluation everywhere.
+\end{lemma}
+\begin{proof}
+\leanok
+Keeping three columns fixed makes the allowed values of the fourth
+an open convex half-space. A smooth local section through its current
+value stays in that half-space near the point. A smooth partition of
+unity gives a global replacement. Repeat for each ordered slot.
+\end{proof}
+
+\begin{proposition}[A smooth positive frame near the actual compact side]
+\label{qaf:compact-open-frame}
+\uses{qaf:smooth-positive-columns,qaf:compact-cw-contraction}
+\lean{SmoothPoincare.QAF.exists_continuousPositiveColumns_of_trivialization,SmoothPoincare.QAF.MarkedEnd.existsCompactFrame_of_intrinsic,SmoothPoincare.QAF.MarkedEnd.existsCompactFrame_of_tangentTrivialization,SmoothPoincare.QAF.MarkedEnd.existsCompactFrame_of_cw_and_bundle_suppliers}
+\leanok
+For $0\le b<r\le r_{\rm outer}$, a global continuous linear
+trivialization of $TX$ gives a smooth positive frame on the open
+exterior of the closed marked $b$-ball. This open set contains
+$K=M\setminus\operatorname{int}D_r$. For $r_{\rm held}<r$, the
+preceding CW and Whitehead inputs suffice together with a supplier
+of a continuous linear trivialization of $TX$ from contractibility of $X$.
+\end{proposition}
+\begin{proof}
+\leanok
+Use the inverse images of the Cartesian basis. Multiply the first
+column by the marked volume evaluated on this basis, so its new
+evaluation is a positive square. Smooth the columns on $X$ and push
+them into $TM$ by the differential of the open inclusion. Restrict
+the resulting frame to the indicated open exterior.
+\end{proof}
+
 \begin{proposition}[End-relative tangent frame]
 \label{qaf:relative-frame}
-\uses{qaf:real-curvature,m2:pole-inversion,qaf:marked-compact-side,qaf:clutch-degrees,qaf:clutch-collar,qaf:frame-from-spin-degrees}
+\uses{qaf:real-curvature,m2:pole-inversion,qaf:marked-compact-side,qaf:clutch-degrees,qaf:clutch-collar,qaf:frame-from-spin-degrees,qaf:compact-open-frame}
 The oriented frame $(\partial_{x^1},\partial_{x^2},
 \partial_{x^3},-\partial_{x^4})$ extends smoothly over $X$ with literal
 agreement on the held tail, allowing collar room. In the ordered
 spin action $v\mapsto avb^{-1}$ the two clutch degrees are $(1,-1)$.
 The corresponding pointwise positive tensor provides the alternating
-symbol of a formal jet. The compact tangent trivialization and its collar flattening, the ordered lift
-of its transition and the characteristic-number comparison for this lift
-remain inputs to the conditional frame theorem below.
+symbol of a formal jet. The preceding conditional construction gives an unflattened compact frame.
+The full statement still requires its flattening on the gluing overlap,
+a smooth ordered lift, the degree-one bundle comparison and the signed
+characteristic evaluations for that same lift.
 \end{proposition}
 
 \begin{lemma}[The reflected clutch in a single fiber]

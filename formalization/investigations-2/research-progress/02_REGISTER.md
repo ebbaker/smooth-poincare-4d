@@ -1,6 +1,6 @@
 # Quaternionic annular fillings · Project register
 
-**1 December 2026 · Activated.** Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact model and effort unavailable. This register owns QAF-F parent decisions and assembly. The unnumbered [master-2 register](REGISTER.md) continues to own its existing program. [Source versions](../research-overview/02_OVERVIEW.md) · [Task specifications](../research-plan/02_PLAN.md) · [Continuation](../continuation-notes/02_AFTER_RELATIVE_CLUTCH_SMOOTHING_20261201.md)
+**1 December 2026 · Activated.** Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact model and effort unavailable. This register owns QAF-F parent decisions and assembly. The unnumbered [master-2 register](REGISTER.md) continues to own its existing program. [Source versions](../research-overview/02_OVERVIEW.md) · [Task specifications](../research-plan/02_PLAN.md) · [Continuation](../continuation-notes/02_AFTER_COMPACT_FRAME_REVIEW_20261201.md)
 
 ## Current state
 
@@ -15,6 +15,8 @@
 | QAF-F-B03 | Witness open on the named member and across types | Fix the original marking, disk, scale and cut first. Owner 10 E04/E05 accept the exact whole Hopf profile or the inclusive two-slot pinch on the selected exterior. The later native and comparator routes have reached controlled portions of this named cut. A full native exit with its cap budget or a repair covering the remaining interior on the same ball would advance the named application. [Fixed-cut inputs](../brainstorm/notes/02_FIXED_CUT_SELECTION_20261201.md) · [Current release tests](../research-plan/02_PLAN.md#scientific-release-tests-for-parent-b03). |
 
 ## Child registers and scientific evidence
+
+**1 December 2026 · Compact-frame suppliers on the actual puncture.** Owner 09 checked that the CW and homological Whitehead inputs give contractibility of both the marked compact side and the puncture. A global continuous linear tangent trivialization on the puncture now gives a smooth positive frame on an open neighborhood of that compact side. Milnor and Hatcher supply the classical topology and bundle theorems. Their Lean witnesses, flattening on the whole marked overlap, the ordered lift, degree-one bundle comparison and signed evaluations remain open. [B review and references](../brainstorm/notes/02_COMPACT_FRAME_SUPPLIERS_20261201.md) · [Checked return](../09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COMPACT_FRAME_SUPPLIERS_20261201.md)
 
 **1 December 2026 · Relative smoothing after R37.** Owner 09 can now construct the smooth positive clutch homotopy on the original marked collar from its ordered compact spin factors and degree equations. The next geometric input is the compact tangent trivialization. Parent B03 still needs a whole-trace witness on the chosen exterior. Owners 12 and 13 retain their B01 entry points and Master-2 owner 01 retains recognition. [Owner 09 return](../09_relative_symplectic_exterior/research-progress/handoffs/RETURN_RELATIVE_CLUTCH_SMOOTHING_20261201.md) · [Current handoff](../continuation-notes/02_AFTER_RELATIVE_CLUTCH_SMOOTHING_20261201.md)
 

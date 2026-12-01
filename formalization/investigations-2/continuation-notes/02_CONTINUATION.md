@@ -1,6 +1,6 @@
 # Activate the quaternionic annular fillings formalization
 
-This is the historical R01–R09 setup prompt. The [current manuscript alignment and continuation](02_AFTER_MANUSCRIPT_ALIGNMENT_20261201.md) joins the two later investigations to the existing program. The [current clutch handoff](02_AFTER_RELATIVE_CLUTCH_SMOOTHING_20261201.md) follows relative smoothing to the compact tangent-frame supplier.
+This is the historical R01–R09 setup prompt. The [current manuscript alignment and continuation](02_AFTER_MANUSCRIPT_ALIGNMENT_20261201.md) joins the two later investigations to the existing program. The [current compact-frame handoff](02_AFTER_COMPACT_FRAME_REVIEW_20261201.md) identifies the CW and bundle suppliers and the checked smoothing and restriction on the puncture.
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance on 1 December 2026 (America/New_York). Exact setup model and effort unavailable. The next session starts from the [numbered project register](../research-progress/02_REGISTER.md), [proof plan](../research-plan/02_PLAN.md) and [source inventory](../research-overview/02_OVERVIEW.md). This setup issued no proof packets.
 

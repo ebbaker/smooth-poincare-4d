@@ -1,6 +1,6 @@
 # First packet for the relative exterior
 
-Historical setup prompt. The [dated clutch handoff](../../continuation-notes/02_AFTER_RELATIVE_CLUTCH_SMOOTHING_20261201.md) has the current continuation.
+Historical setup prompt. The [dated compact-frame handoff](../../continuation-notes/02_AFTER_COMPACT_FRAME_REVIEW_20261201.md) has the current continuation.
 
 **1 December 2026, America/New_York.** Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Setup complete; execution awaits activation. [Input and scope](../research-overview/02_OVERVIEW.md) · [Sole register](../research-progress/02_REGISTER.md)
 
