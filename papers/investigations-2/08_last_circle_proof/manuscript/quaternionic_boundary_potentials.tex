@@ -1,0 +1,190 @@
+\section{Quaternionic potentials on an enclosing ball}\label{app:widdows}
+
+Let \(V\) be a given smoothly parametrized four-ball on the marked
+puncture, with \(H=\partial V\) oriented outward. Once the ball is chosen, the freedom
+in \eqref{eq:least-action} lies in the boundary primitive. Quaternionic
+potentials describe this freedom for every fixed marking. An explicit potential also
+recovers the original primitive across the matching annulus of the
+translated Gerig ball.
+
+\subsection{The real primitive of a quaternionic differential}
+
+Pull back the data to the closed unit ball using an orientation-preserving
+marking. Give this parameter ball the Euclidean metric and its constant
+hypercomplex triple. In the oriented coordinates \(x^0,\ldots,x^3\)
+the associated forms are
+\[
+ \sigma_1=dx^{01}+dx^{23},\qquad
+ \sigma_2=dx^{02}+dx^{31},\qquad
+ \sigma_3=dx^{03}+dx^{12},\qquad dx^{ij}=dx^i\wedge dx^j.
+\]
+Write \(\sigma_j(X,Y)=\langle I_jX,Y\rangle\), with the action on covectors
+\(I_j\eta=-\eta\circ I_j\). Thus \(I_jdx^0=dx^j\).
+Let \(\mathbf e_1,\mathbf e_2,\mathbf e_3\) be the corresponding ordered
+quaternion units. Widdows
+\cite[Lemma~6.2.3 and (6.6)--(6.7), p.~87]{Widdows2000QuaternionAlgebraicGeometry}
+splits the differential of a quaternion-valued function into its two
+cotangent projections. The lower projection of
+\(\Psi=h_0+\sum_j h_j\mathbf e_j\) gives the quaternion-valued one-form
+\[
+ \mathcal A(\Psi)=4\bar\delta\Psi
+       =d\Psi-\sum_{j=1}^3(I_jd\Psi)\mathbf e_j,\qquad
+ a(\Psi)=\operatorname{Re}\mathcal A(\Psi)
+       =dh_0+\sum_{j=1}^3 I_jdh_j .
+\]
+Here \(\Psi\) solves an inhomogeneous equation when a nonzero primitive
+is prescribed. In the lower summand the real part determines the full one-form,
+\(\mathcal A=a-\sum_j (I_ja)\mathbf e_j\), by the same projection
+formula. Its componentwise exterior derivative
+\(\boldsymbol\omega=d\mathcal A\) is closed. A real addition \(u\) to
+\(\Psi\) changes \(a\) by \(du\). The real part of \(\boldsymbol\omega\)
+therefore stays fixed, while its \(j\)-th imaginary component changes
+by \(-d(I_jdu)\). In the quaternionic double complex,
+\(d\mathcal A=4\delta\bar\delta\Psi\) lies in \(F_{2,0}\). This summand
+allows exterior anti-self-dual components in the Euclidean chart
+\cite[Theorem~7.1.5 and Example~7.1.8, pp.~103, 105]{Widdows2000QuaternionAlgebraicGeometry}.
+
+\begin{proposition}\label{prop:widdows-primitive}
+For every smooth real one-form \(\alpha\) on the closed marked ball
+there is a smooth quaternion-valued \(\Psi\) with
+\(a(\Psi)=\alpha\). Consequently, for any smooth real closed two-form
+\(\omega\) on \(V\), every primitive of \(\omega|_H\) occurs as
+\(a(\Psi)|_H\) for a potential satisfying
+\(\operatorname{Re}d\mathcal A(\Psi)=\omega\) throughout \(V\).
+\end{proposition}
+
+\begin{proof}
+Identify a covector with the quaternion of its components,
+\(b=\alpha_0+\sum_j\alpha_j\mathbf e_j\). Then \(I_j\) on covectors
+is left multiplication by \(\mathbf e_j\). Applying this identification
+to \(a(\Psi)\) gives
+\[
+ D_R\Psi=\partial_0\Psi+\sum_j(\partial_j\Psi)\mathbf e_j .
+\]
+Indeed the contribution of \(h_j\) is left multiplication by
+\(\mathbf e_j\) of the covector \(dh_j\).
+Let \(\overline D_R\) have the opposite signs on the three spatial
+derivatives. Quaternionic anticommutation and commuting partial
+derivatives give \(D_R\overline D_R=\Delta_0=\sum_{k=0}^3\partial_k^2\).
+Solve \(\Delta_0 U=b\) componentwise with zero Dirichlet values on the
+unit sphere. The smooth Dirichlet solution up to the boundary gives
+\(\Psi=\overline D_R U\) as required.
+
+For the second assertion, start with the radial primitive
+\(\alpha_x(Y)=\int_0^1 t\,\omega_{tx}(x,Y)\,dt\) in the marking.
+The homotopy formula gives \(d\alpha=\omega\) across the ball, including
+at its interior zeros. On \(H\cong S^3\) any prescribed boundary
+primitive differs from \(\alpha|_H\) by \(du\), since
+\(H^1(S^3;\mathbb R)=0\). Extend \(u\) smoothly into the ball and add it
+to the real component of \(\Psi\).
+\end{proof}
+
+The Euclidean triple belongs to the parametrization. The outward
+characteristic \(K\) is still determined by the original
+\(\iota_Kv=\omega|_H\). The proposition imposes no conformality on the
+marking and no hypercomplex structure on the puncture. In particular,
+it applies on a ball enclosing zeros. For an extension across a
+two-sided collar one can carry out the construction on a slightly
+larger ball in the extended marking.
+
+\subsection{Three imaginary potentials for the matched Gerig form}
+\label{sec:widdows-gerig}
+
+In the scaled chart of Section~\ref{sec:two-losses} write
+\(Q=|Z|^2+|W|^2\), \(E=\sum_k x^k\partial_k\), and
+\(\alpha_{\rm std}=\iota_E\sigma_1/2\). Before the first matching,
+the normalized polynomial form is a sum
+\(\sum_{m=0}^2\Omega_m\), where
+\(\Omega_m=\sum_j f_{jm}\sigma_j\) has coefficients homogeneous of
+degree \(m\). Each piece is self-dual and closed, since the differential
+of each homogeneous degree vanishes separately. With the actual
+cutoff \(b(Q)\) and scale \(P_0=\kappa\epsilon^2\), the physical form
+on both translated collars is
+\[
+ \omega=P_0\left[\sum_m\Omega_m+d\big(b(Q)\alpha_{\rm std}\big)\right].
+\]
+The following choice reconstructs its original Euler primitive using
+only this one real form:
+\begin{equation}\label{eq:widdows-gerig}
+ h_0=0,\qquad
+ h_j=P_0\sum_{m=0}^2\frac{Q f_{jm}}{2(m+2)}
+             +\frac{P_0\delta_{j1}}4\int_0^Q b(t)\,dt .
+\end{equation}
+Indeed \(*_0(\eta\wedge\sigma_j)=I_j\eta\) gives
+\(\sum_j I_jdf_{jm}=*_0d\Omega_m=0\), and \(I_jdQ=2\iota_E\sigma_j\).
+Substituting into the real projection and then differentiating gives
+\[
+ a(\Psi)=P_0\sum_m\frac{\iota_E\Omega_m}{m+2}
+                  +P_0 b(Q)\alpha_{\rm std},\qquad
+ \operatorname{Re}d\mathcal A(\Psi)=\omega ,
+\]
+because \(\mathcal L_E\Omega_m=(m+2)\Omega_m\). In particular the
+derivative includes \(P_0b'(Q)dQ\wedge\alpha_{\rm std}\) on the
+portion of the actual sphere inside the matching shell.
+
+On the positive translated member the integral of the original
+primitive is negative along two consecutive orbit segments
+(Section~\ref{sec:two-losses}). Formula
+\eqref{eq:widdows-gerig} recovers these values as well. Adding the real
+time-average gauge from Proposition~\ref{prop:contact-ball} makes its
+physical rate positive on this whole member at a sufficiently long
+common time, by \eqref{eq:least-action}. On the neighboring member
+the negative-period orbit keeps its circulation under every such
+addition. These two controls separate exact reconstruction of the
+form from the sign of the selected primitive.
+
+\subsection{A finite number of angular coefficients for strict positivity}
+\label{sec:widdows-action}
+
+For the smooth marking of Section~\ref{sec:least-boundary-action},
+let \(\mathcal H_{\le N}\) be the traces of real harmonic polynomials
+of degree at most \(N\) on the unit sphere. Transfer these functions
+to \(H\) and retain the physical \(K,v\) and \(g=\alpha(K)\).
+\begin{proposition}\label{prop:widdows-action}
+The numbers
+\[
+ m_N=\max_{u\in\mathcal H_{\le N}}\min_H(g+Ku)
+\]
+increase monotonically to \(\mathfrak a(H,v)\). Thus a finite
+degree and a polynomial with strictly positive minimum exist exactly
+when \(\mathfrak a(H,v)>0\).
+\end{proposition}
+
+\begin{proof}
+The volume \(v\) is invariant, since
+\(\mathcal L_Kv=d(\iota_Kv)=0\). Every nonzero
+\(w\in K\mathcal H_{\le N}\) has zero integral and hence negative
+minimum. If this image is nonzero, compactness of its unit sphere in
+the supremum norm yields \(\min w\le-c_N\|w\|_\infty\) with
+\(c_N>0\). The maximum of \(\min(g+w)\) is attained on a compact
+ball of the image. For zero image the assertion is immediate.
+Nestedness gives monotonicity. The spherical harmonic truncations of
+a smooth gauge converge in \(C^1\), hence their derivatives along
+\(K\) converge uniformly. Equation~\eqref{eq:least-action} now
+identifies the limit.
+\end{proof}
+
+For a dual test take a basis \(Y_1,\ldots,Y_s\) of the nonconstant
+modes, and set \(z=(KY_1,\ldots,KY_s)\). In the compact convex hull
+of \(\{(z(x),g(x)):x\in H\}\), the lowest ordinate above \(z=0\)
+equals \(m_N\). Indeed the normalized volume gives a point above
+zero. Any probability with \(\int z=0\) bounds every trial minimum
+above by its mean of \(g\). Conversely a point \((0,t)\) below the
+slice can be strictly separated from the convex hull enlarged by the
+upward vertical ray. The vertical coefficient of the separating
+functional is positive, since the hull contains a point above zero.
+Dividing by that coefficient gives a trial with minimum greater
+than \(t\). Carath\'eodory's theorem represents the dual minimum by
+a probability supported on at most \(s+2\) points.
+
+In degree one this test uses the four coordinate functions of the
+marked sphere. At fixed degree the optimum can depend on the initial
+primitive and marking. Its limit is intrinsic to the given boundary
+and clock. A probability with nonpositive action and four vanishing
+coordinate-derivative moments excludes all affine gauges in this
+marking. An invariant probability with nonpositive action excludes
+every degree. A strict lower bound for one
+polynomial must hold on the entire boundary, including the attaching
+and rounding regions when present. On a new smooth type the remaining
+geometric task is to supply a parametrized ball enclosing all zeros
+of the same pole form for which such a bound holds.

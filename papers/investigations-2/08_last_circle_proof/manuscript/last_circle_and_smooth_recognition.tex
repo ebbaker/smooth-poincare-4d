@@ -14,7 +14,7 @@
 \newcommand{\linesdraft}{\href{../03_lines_and_broken_fibrations/marked_caps_and_the_last_zero_circle.pdf}{marked-cap manuscript}}
 \title{The last twisted zero circle and smooth recognition\\of a homotopy four-sphere}
 \author{Drafted for Edward B. Baker III}
-\date{Revised 30 November 2026}
+\date{Revised 1 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -41,7 +41,9 @@ circles have positive mean and positive area crosses an interior
 height in each direction. At the limit of the scalar pulse, exactness
 also forces a periodic orbit on the attachment side. These results
 distinguish the data needed to control a whole boundary from the data
-of selected closed orbits. Existence of a suitable enclosing ball on
+of selected closed orbits. On a given marked ball, quaternionic potentials
+represent every real primitive, and harmonic polynomial gauges of finite
+degree detect strictly positive least action. Existence of a suitable enclosing ball on
 every smooth type remains open.
 \end{abstract}
 
@@ -865,6 +867,12 @@ the field becomes \(K/b\) and an invariant measure becomes
 \(b\mu/\int b\,d\mu\). This correspondence is bijective and its new
 mean is \(\int g\,d\mu/\int b\,d\mu\). Thus the outward sign is
 intrinsic, while all rates and time steps below use the fixed \(v\).
+
+Appendix~\ref{app:widdows} realizes the real gauge in
+\eqref{eq:least-action} as one component of a quaternionic potential.
+In a fixed sphere marking it suffices to optimize over harmonic
+polynomials of increasing degree: a strictly positive least action is
+detected at finite degree (Proposition~\ref{prop:widdows-action}).
 
 \subsection{From a trial curve to a bound on every trajectory}
 \label{sec:trial-curve}
@@ -2303,6 +2311,14 @@ arguments received separate mathematical replays on the same geometric
 input. Actual serving variant and effort for the manuscript integration
 are unavailable.
 
+The 1 December revision develops Appendix~\ref{app:widdows} from the
+projected differential studied by Widdows, whose thesis informed the
+author's approach. The marked-ball inverse, the matched Gerig
+calculation and the finite-degree action test are derived here using
+the SP4-DLP working notes at \texttt{d59b9740a3b5} with the subsequent
+working-tree calculations. Separate readers reconstructed the signs,
+the collar matching and the finite-degree test.
+
 \appendix
 \section{A signed disk test on the standard sphere}
 
@@ -3682,6 +3698,8 @@ E57. Thus a uniformly separating section in this class must leave
 the indicated region, also for the larger opening by inclusion.
 A general nonsymmetric graph with a general smooth primitive remains
 undecided.
+
+\input{quaternionic_boundary_potentials}
 
 \bibliographystyle{unsrturl}
 \bibliography{references}
