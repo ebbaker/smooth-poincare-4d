@@ -1,0 +1,240 @@
+@smoothSingularSimplexParam_exists_extension : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M] {k : ℕ}
+  (σ : (smoothSingularSubcomplex I M).toSSet _⦋k⦌),
+  ∃ U f,
+    IsOpen U ∧
+      reducedBarycentricSimplex k ⊆ U ∧
+        ContMDiffOn 𝓘(ℝ, Fin k → ℝ) I ∞ f U ∧ EqOn f (smoothSingularSimplexParam σ) (reducedBarycentricSimplex k)
+@smoothSingularSimplexParam_face : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M] {k : ℕ} (i : Fin (k + 2))
+  (σ : (smoothSingularSubcomplex I M).toSSet _⦋k + 1⦌) {x : Fin k → ℝ},
+  x ∈ reducedBarycentricSimplex k →
+    smoothSingularSimplexParam ((ConcreteCategory.hom (SimplicialObject.δ (smoothSingularSubcomplex I M).toSSet i)) σ)
+        x =
+      smoothSingularSimplexParam σ (reducedSimplexFace i x)
+reducedSimplexFace_triangle_zero : ∀ (x : Fin 1 → ℝ), reducedSimplexFace 0 x = ![1 - x 0, x 0]
+reducedSimplexFace_triangle_one : ∀ (x : Fin 1 → ℝ), reducedSimplexFace 1 x = ![0, x 0]
+reducedSimplexFace_triangle_two : ∀ (x : Fin 1 → ℝ), reducedSimplexFace 2 x = ![x 0, 0]
+reducedSimplexFace_tetrahedron_zero : ∀ (x : Fin 2 → ℝ), reducedSimplexFace 0 x = ![1 - (x 0 + x 1), x 0, x 1]
+reducedSimplexFace_tetrahedron_one : ∀ (x : Fin 2 → ℝ), reducedSimplexFace 1 x = ![0, x 0, x 1]
+reducedSimplexFace_tetrahedron_two : ∀ (x : Fin 2 → ℝ), reducedSimplexFace 2 x = ![x 0, 0, x 1]
+reducedSimplexFace_tetrahedron_three : ∀ (x : Fin 2 → ℝ), reducedSimplexFace 3 x = ![x 0, x 1, 0]
+@smoothSingularSimplexIntegral_stokes_one : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M] [inst_6 : BoundarylessManifold I M]
+  (a : DifferentialForm I M 1) (σ : (smoothSingularSubcomplex I M).toSSet _⦋2⦌),
+  smoothSingularSimplexIntegral a.exteriorDerivative σ =
+    ∑ i,
+      (-1) ^ ↑i *
+        smoothSingularSimplexIntegral a
+          ((ConcreteCategory.hom (SimplicialObject.δ (smoothSingularSubcomplex I M).toSSet i)) σ)
+@smoothSingularSimplexIntegral_stokes_two : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M] [inst_6 : BoundarylessManifold I M]
+  (a : DifferentialForm I M 2) (σ : (smoothSingularSubcomplex I M).toSSet _⦋3⦌),
+  smoothSingularSimplexIntegral a.exteriorDerivative σ =
+    ∑ i,
+      (-1) ^ ↑i *
+        smoothSingularSimplexIntegral a
+          ((ConcreteCategory.hom (SimplicialObject.δ (smoothSingularSubcomplex I M).toSSet i)) σ)
+@integrateSmoothRealSingularChains_stokes_one : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M]
+  [inst_6 : BoundarylessManifold I M] (a : DifferentialForm I M 1),
+  integrateSmoothRealSingularChains a.exteriorDerivative =
+    (smoothRealSingularChains I M).d 2 1 ≫ integrateSmoothRealSingularChains a
+@integrateSmoothRealSingularChains_stokes_two : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M]
+  [inst_6 : BoundarylessManifold I M] (a : DifferentialForm I M 2),
+  integrateSmoothRealSingularChains a.exteriorDerivative =
+    (smoothRealSingularChains I M).d 3 2 ≫ integrateSmoothRealSingularChains a
+@compactDegreeTwoPeriodData_of_smoothComparison : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M]
+  [inst_6 : BoundarylessManifold I M],
+  Mono (HomologicalComplex.homologyMap (smoothRealSingularInclusion I M) 2) →
+    (∀ (b : DifferentialForm I M 2),
+        b.exteriorDerivative = 0 →
+          HomologicalComplex.iCycles (smoothRealSingularChains I M) 2 ≫ integrateSmoothRealSingularChains b = 0 →
+            ∃ a, a.exteriorDerivative = b) →
+      CompactDegreeTwoPeriodData I M
+@MarkedFiniteAtlasNorms.inverse_of_smooth_period_detection_on_normal_end : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ PoleModel H} [inst_3 : IsManifold I ∞ M] [inst_4 : I.Boundaryless] [inst_5 : T2Space M]
+  {p : M} [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M] [inst_8 : SigmaCompactSpace ↥(poleOpen p)]
+  [NoncompactSpace ↥(poleOpen p)] {g : SmoothRiemannianMetric I M} {C : SmoothPoleChart I M p}
+  {ν : DifferentialForm I M (Module.finrank ℝ PoleCovector)} {s : PoleFibreScale}
+  {d : RiemannianHodgeContract I g ν p s} {e : MarkedEndRadius I C} {A : MarkedCartesianAtlas C e g}
+  (N₀ : MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ uIcc (3 / 2) (-δ), -σ ∉ flatAngularExceptionalWeights) →
+            markedPrimalNullValues d e δ ⊆ markedPrimalNullValues d e (-(3 / 2)) ∧
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+          ∀ (F₀ : PoleModel ≃L[ℝ] TangentSpace I p),
+            ↑C.chart.toPartialEquiv =ᶠ[𝓝 p] ↑(framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+              (∀ (v w : PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = ⟪v, w⟫_ℝ) →
+                0 < poleTopFrameValue ν F₀ →
+                  ∀ (sphereType : M ≃ₕ ↑(sphere 0 1)),
+                    Mono (HomologicalComplex.homologyMap (smoothRealSingularInclusion I M) 2) →
+                      (∀ (b : DifferentialForm I M 2),
+                          b.exteriorDerivative = 0 →
+                            HomologicalComplex.iCycles (smoothRealSingularChains I M) 2 ≫
+                                  integrateSmoothRealSingularChains b =
+                                0 →
+                              ∃ a, a.exteriorDerivative = b) →
+                        ∃ T, ↑T = markedGaugeRealization d e δ
+@firstCapCompactChiralPairings_eq : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M] {I : ModelWithCorners ℝ PoleModel H}
+  [inst_3 : IsManifold I ∞ M] [inst_4 : I.Boundaryless] [inst_5 : T2Space M] {p : M} {g : SmoothRiemannianMetric I M}
+  {ν : DifferentialForm I M (Module.finrank ℝ PoleCovector)} {s : PoleFibreScale} {chart : SmoothPoleChart I M p}
+  (d : RiemannianHodgeContract I g ν p s) (e : MarkedEndRadius I chart) [inst_6 : SigmaCompactSpace ↥(poleOpen p)]
+  (C c : DifferentialForm I (↥(poleOpen p)) 1),
+  (HasCompactSupport fun x =>
+      have this := C x;
+      this) →
+    (HasCompactSupport fun x =>
+        have this := C.exteriorDerivative x;
+        this) →
+      ∫ (x : ↥(poleOpen p)),
+          ((SmoothPoincare.MasterTwo.localizedPhysicalScale✝ d e x).formMetric
+              ((poleResidualPositivePart d e C.exteriorDerivative) x))
+            ((poleResidualPositivePart d e c.exteriorDerivative) x) ∂poleGaugeVolume I e g =
+        ∫ (x : ↥(poleOpen p)),
+          ((SmoothPoincare.MasterTwo.localizedPhysicalScale✝ d e x).formMetric
+              ((poleResidualNegativePart d e C.exteriorDerivative) x))
+            ((poleResidualNegativePart d e c.exteriorDerivative) x) ∂poleGaugeVolume I e g
+@firstCapProjectedObservation_absBound : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℝ H]
+  (v R K : H), ‖v‖ = 1 → |⟪K, R⟫_ℝ - ⟪v, R⟫_ℝ * ⟪v, K⟫_ℝ| ≤ √(‖R‖ ^ 2 - ⟪v, R⟫_ℝ ^ 2) * √(‖K‖ ^ 2 - ⟪v, K⟫_ℝ ^ 2)
+@firstCapOrthogonalObservation_uniformBound : ∀ {H : Type u_1} [inst : NormedAddCommGroup H]
+  [inst_1 : InnerProductSpace ℝ H] {v R K : H},
+  ‖v‖ = 1 →
+    ⟪v, R⟫_ℝ = 0 →
+      ∀ {N q : ℝ}, 0 < N → N < 5000 → 1 / 2 < q → ⟪v, K⟫_ℝ = q / N → |⟪K, R⟫_ℝ| ≤ ‖R‖ * √(‖K‖ ^ 2 - 1 / 100000000)
+@firstCapCompactTrial_projectedCancellation : ∀ {t q N E Etrial p centre : ℝ},
+  0 < N →
+    p = -t * N ^ 2 →
+      centre = t * q →
+        Etrial ^ 2 = E ^ 2 + t ^ 2 * N ^ 2 → centre + p * q / N ^ 2 = 0 ∧ Etrial ^ 2 - p ^ 2 / N ^ 2 = E ^ 2
+@firstCapB08_localized_retainedBound : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℝ H]
+  (v R : H) (K : PilotProductChart → H) (F : PilotProductChart → ℝ),
+  ‖v‖ = 1 →
+    ⟪v, R⟫_ℝ = 0 →
+      ∀ {N : ℝ},
+        0 < N →
+          N < 5000 →
+            (∀ z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace, ‖K z‖ ≤ 40) →
+              (∀ z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace, F z = ⟪K z, R⟫_ℝ) →
+                (∀ z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace,
+                    ⟪v, K z⟫_ℝ = pilotProperPatchTrial z / N) →
+                  ∀ {z : PilotProductChart},
+                    z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace → |F z| ≤ (40 - 1 / 10000000000) * ‖R‖
+@firstCapLocalizedObservation_faceNetLowerBound : ∀ {f low centre : PilotProductChart → ℝ},
+  ContinuousOn f (closure pilotProperPatch) →
+    (∀ z ∈ pilotProperPatch, ContDiffAt ℝ 2 f z) →
+      (∀ z ∈ pilotProperPatch, pilotProductLaplacian f z = 0) →
+        ∀ {E charge : ℝ},
+          E ≤ 1500000000 →
+            (∀ z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace, |f z - low z| ≤ pilotAngularTailBudget E) →
+              (∀ z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace, |low z - centre z| ≤ charge) →
+                ∀ {diskNet : Finset ↑pilotProperPatchDiskFace} {angularNet : Finset ↑pilotProperPatchAngularFace}
+                  {sampleDisk : ↑pilotProperPatchDiskFace → ℝ} {sampleAngular : ↑pilotProperPatchAngularFace → ℝ}
+                  {mDisk mAngular eDisk eAngular LDisk LAngular ηDisk ηAngular : ℝ},
+                  0 ≤ LDisk →
+                    0 ≤ LAngular →
+                      (∀ x ∈ pilotProperPatchDiskFace, ∃ y ∈ diskNet, dist x ↑y ≤ ηDisk) →
+                        (∀ x ∈ pilotProperPatchAngularFace, ∃ y ∈ angularNet, dist x ↑y ≤ ηAngular) →
+                          (∀ y ∈ diskNet, mDisk ≤ sampleDisk y) →
+                            (∀ y ∈ angularNet, mAngular ≤ sampleAngular y) →
+                              (∀ y ∈ diskNet, sampleDisk y - eDisk ≤ centre ↑y) →
+                                (∀ y ∈ angularNet, sampleAngular y - eAngular ≤ centre ↑y) →
+                                  (∀ x ∈ pilotProperPatchDiskFace,
+                                      ∀ y ∈ diskNet, centre ↑y - centre x ≤ LDisk * dist x ↑y) →
+                                    (∀ x ∈ pilotProperPatchAngularFace,
+                                        ∀ y ∈ angularNet, centre ↑y - centre x ≤ LAngular * dist x ↑y) →
+                                      ∀ z ∈ closure pilotProperPatch,
+                                        min (mDisk - eDisk - LDisk * ηDisk)
+                                                (mAngular - eAngular - LAngular * ηAngular) -
+                                              charge -
+                                            1 / 256 <
+                                          f z
+'SmoothPoincare.MasterTwo.smoothSingularSimplexParam_exists_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.smoothSingularSimplexParam_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_smoothComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_smooth_period_detection_on_normal_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.firstCapCompactChiralPairings_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.firstCapProjectedObservation_absBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.firstCapOrthogonalObservation_uniformBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.firstCapCompactTrial_projectedCancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.firstCapB08_localized_retainedBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.firstCapLocalizedObservation_faceNetLowerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.first_edition_triangle_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.first_edition_tetrahedron_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.first_edition_signed_simplex_boundaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.first_edition_closed_form_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.first_edition_original_inverse_at_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.b08_original_correction_orthogonal_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.b08_localized_retained_on_two_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.b08_cap_trial_centres_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.SimplexLocalizedReplay.asymmetric_face_nets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

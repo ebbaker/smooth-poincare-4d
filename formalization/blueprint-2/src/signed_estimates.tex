@@ -463,9 +463,138 @@ The original metric gives $\|P^-dB\|_2<5000$ and
 $E^2<2\times10^{18}+1$. Disjoint supports give the squared-norm sum in the lemma. These metric
 and trial estimates use the physical product calculation.
 
+\begin{lemma}[A measured direction of the first-cap observation error]
+\label{m2:est-projected-observation}
+\uses{m2:est-trial-moments,m2:est-measured-faces}
+\lean{SmoothPoincare.MasterTwo.firstCapCompactChiralPairings_eq,SmoothPoincare.MasterTwo.firstCapProjectedObservation_absBound,SmoothPoincare.MasterTwo.firstCapOrthogonalObservation_uniformBound,SmoothPoincare.MasterTwo.firstCapCompactTrial_projectedCancellation,SmoothPoincare.MasterTwo.firstCapLocalizedTrial_half_lt,SmoothPoincare.MasterTwo.firstCapB08_localized_retainedBound,SmoothPoincare.MasterTwo.firstCapLocalizedObservation_faceNetLowerBound}
+\leanok
+For the same correction write $r=P^-d(A+B)$, $R=P^+d(b_0-B)$ and
+$E_B=\|r\|_2=\|R\|_2$. A compact test potential $C$ gives
+$v_\pm=P^\pm dC$ with $N=\|v_+\|_2>0$. For the retained kernel $k_z$ let
+$p=-\langle v_-,r\rangle$, $q_z=\langle k_z,v_+\rangle$, and
+$T_B(z)=\langle k_z,P^+d(A+B)\rangle$ on its support.
+Given these physical identifications,
+\[
+ \left|F_{319}(z)-T_B(z)-p q_z/N^2\right|
+ \le \sqrt{E_B^2-p^2/N^2}\ \sqrt{\|k_z\|_2^2-q_z^2/N^2}.
+\]
+On both closed faces use the corrected centre for the net interpolation
+and a common upper bound on the right-hand side. Subtract the original
+discarded-mode allowance $1/256$ once from the smaller face margin.
+\end{lemma}
+\begin{proof}
+\leanok
+Compact Stokes applied to $C\wedge d(b_0-B)$ gives
+$\langle v_+,R\rangle=-\langle v_-,r\rangle$. Subtract from $R$ and
+$k_z$ their orthogonal projections onto $v_+$ and apply Cauchy--Schwarz.
+The disk and angular traces use the same observable at their corner.
+On each closed face subtract the quadrature error and the centre's
+modulus times the covering radius. The harmonic minimum principle
+propagates the smaller bound.
+\end{proof}
+For the original $B=0$ and the compact degree-one test on the first cap,
+disjoint support gives $p=0$. The product calculation gives $q_z>1/2$
+on both closed faces and the physical energy bound gives $0<N<5000$.
+The subtraction $q_z^2/N^2$ from the exact squared kernel norm therefore
+exceeds $10^{-8}$. For $B=tC$ the measured correction to the centre
+is $-tq_z$, cancelling the trial observation $tq_z$ for every real $t$.
+These enclosures are centred at zero.
+
+\begin{lemma}[Signed coordinate on the exterior chordal patch]
+\label{m2:est-chordal-derivative}
+\lean{SmoothPoincare.MasterTwo.exteriorChordalPolarOperator_eq_reduced,SmoothPoincare.MasterTwo.exteriorChordalReducedOperator_neg,SmoothPoincare.MasterTwo.exteriorChordalPolarOperator_neg_on_patch}
+\leanok
+On $3/32<\rho<1/8$, $1/12<\phi<1/8$, put $s=\rho^2$, $z=1-\cos\phi$,
+$L=s+2z$ and $A_\theta=s/(2\sqrt2 L^2)$. Then
+\[
+ -(\partial_\rho^2-\rho^{-1}\partial_\rho+\partial_\phi^2
+     +\cot\phi\,\partial_\phi)A_\theta
+ =-2\sqrt2\,sz(s-z)/L^4<0 .
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+The radial operator becomes $4s\partial_s^2$, and the angular operator
+becomes $(2z-z^2)\partial_z^2+2(1-z)\partial_z$. Differentiate the
+given coefficient and use $0<z<1/128<9/1024<s$.
+\end{proof}
+
+\begin{lemma}[A signed centre and a strict remaining error]
+\label{m2:est-coupled-direction}
+\uses{m2:est-projected-observation,m2:est-chordal-derivative}
+\lean{SmoothPoincare.MasterTwo.exteriorCoupledObservation_disjointDirections,SmoothPoincare.MasterTwo.exteriorCoupledObservation_centre_ne_zero,SmoothPoincare.MasterTwo.exteriorCoupledObservation_gap_of_unused_energy,SmoothPoincare.MasterTwo.exteriorCoupledObservation_noStrictFaceMargin}
+\leanok
+Let the cap and exterior parts of a measured direction have norms
+$a,b$, $N^2=a^2+b^2>0$. Only the exterior part pairs with the residual
+and only the cap part pairs with the observation kernel. Write $p,q$ for
+these pairings, $E,K$ for the full norms, $m=pq/N^2$ and $R$ for the
+projected radius. If $p^2\le(E^2-\varepsilon)b^2$ and $q^2\le K^2a^2$,
+with $\varepsilon>0$, then
+\[
+ R^2-m^2\ \ge\ K^2\varepsilon b^2/N^2 .
+\]
+In particular, a nonzero centre can coexist with strict enclosure of zero.
+\end{lemma}
+\begin{proof}
+\leanok
+Expand the two projected squared norms. After subtracting $m^2$ the
+numerator is $K^2(E^2b^2-p^2)+E^2(K^2a^2-q^2)$ over $N^2$.
+In the physical application take the cap direction minus $D$ with
+$D=-\chi\,d\theta$ on the preceding exterior patch. Compact Stokes and
+the product metric identify a positive exterior pairing, while the
+degree-one cap observation stays positive on both closed faces.
+The written metric calculation reserves more than $10^{-6}$ of the
+original residual energy off the bump. The resulting interval crosses
+zero even before the interpolation and strict $1/256$ tail allowances.
+\end{proof}
+
+\begin{lemma}[Transfer of a first-cap observation to the exterior residual]
+\label{m2:est-interface-transfer}
+\uses{m2:est-measured-faces,m2:est-projected-observation,m2:est-coupled-direction}
+\lean{SmoothPoincare.MasterTwo.firstCapChiralTransfer,SmoothPoincare.MasterTwo.firstCapChiralTransfer_residual,SmoothPoincare.MasterTwo.firstCapChiralTransfer_observation,SmoothPoincare.MasterTwo.firstCapChiralTransfer_outerNorm,SmoothPoincare.MasterTwo.firstCapChiralTransfer_separatedRadius,SmoothPoincare.MasterTwo.firstCapChiralTransfer_endCharge,SmoothPoincare.MasterTwo.firstCapChiralTransfer_faceNetLowerBound}
+\leanok
+Suppose the compact test maps $C\mapsto P^\pm dC$ have dense ranges
+and equal norms and the two cutoff limits of the same correction are
+$R$ and $-r$. There is a surjective isometry $T$ with $T R=-r$. With
+$w_z=T k_z$ one has $F_{319}(z)=-\langle w_z,r\rangle$. Replacing
+$w_z$ by $P^-dC$ costs at most $\|r\|\,\|k_z-P^+dC\|$. Signed samples
+with errors and moduli on the two closed faces yield the common lower
+bound $\min_i(m_i-e_i-L_i\eta_i)-1/256$ on the patch under the
+original harmonic and tail hypotheses.
+\end{lemma}
+\begin{proof}
+\leanok
+Extend the isometry from the range of compact tests and pass to
+the cutoff limits. Apply Cauchy--Schwarz to the dual mismatch,
+interpolate each face and apply the strict angular tail once at the
+corner. In the physical application the written Green identity on the
+outward first seam identifies this pairing with
+$\int_{\Sigma}j^*b_0\wedge j^*w_z$. The density, trace and seam
+identifications use the marked metric and the original weighted field.
+\end{proof}
+
+\begin{lemma}[Angular coefficient at the original marked pole]
+\label{m2:est-pole-contraction}
+\lean{SmoothPoincare.MasterTwo.firstCapPole_innerNormal_sign,SmoothPoincare.MasterTwo.firstCapPole_innerTrace,SmoothPoincare.MasterTwo.firstCapPoleContraction_on_marked_frame,SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient_on_marked_frame}
+\leanok
+In the positive orthonormal compact frame, for anti-self-dual $u,w$ and a unit
+radial $n$, $\langle\iota_nu,\iota_nw\rangle=\langle u,w\rangle/2$.
+The angular integral of half this contraction is
+$(\pi^2/2)\langle u,w\rangle$.
+\end{lemma}
+\begin{proof}
+\leanok
+Evaluate the contraction using the six ordered coordinate components and
+anti-self-duality. The area of the Euclidean unit three-sphere is
+$2\pi^2$. Reversing the outward radial normal at an excised inner boundary
+reverses the trace sign. In the written exterior exhaustion calculation
+for Lemma~\ref{m2:est-interface-transfer} this gives
+$F_{319}(z)=(\pi^2/2)\langle u_1,w_z(p)\rangle_g$.
+\end{proof}
+
 \begin{openproblem}[Signed floor for the given first-cap correction]
 \label{m2:est-first-cap-sign}
-\uses{m2:est-measured-faces,m2:est-retained-energy}
+\uses{m2:est-measured-faces,m2:est-retained-energy,m2:est-projected-observation,m2:est-coupled-direction,m2:est-interface-transfer,m2:est-pole-contraction}
 For the original minus Miller--Schupp member $Lu_1=db_0$ on the first cap,
 does one sign give a strictly positive lower bound on both closed faces of
 this proper patch? The disk-face observable uses the oriented sphere plane

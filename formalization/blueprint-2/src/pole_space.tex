@@ -1773,13 +1773,59 @@ Apply the box divergence theorem. The coordinate formula itself
 requires only $C^1$ regularity.
 \end{proof}
 
+\begin{lemma}[Stokes on a smooth singular triangle]
+\label{m2:pole-triangle-stokes}
+\lean{SmoothPoincare.MasterTwo.smoothSingularSimplexParam_exists_extension,SmoothPoincare.MasterTwo.smoothSingularSimplexParam_face,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_edge,SmoothPoincare.MasterTwo.smoothSingularTriangleIntegral_exteriorDerivative,SmoothPoincare.MasterTwo.integral_green_reducedBarycentricSimplex_two,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_one,SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_one}
+\leanok
+Let $\sigma$ be a smoothly extendible singular two-simplex of a boundaryless
+manifold and let $\alpha$ be a smooth real one-form. For the reduced
+barycentric integral, $\int_\sigma d\alpha
+=\int_{\delta_0\sigma}\alpha-\int_{\delta_1\sigma}\alpha+\int_{\delta_2\sigma}\alpha$.
+The identity extends to every smooth real two-chain.
+\end{lemma}
+\begin{proof}
+\leanok
+Extend $\sigma$ on a neighborhood of the closed triangle and write its
+pullback as $P\,dx+Q\,dy$. Uniqueness of the derivative within the simplex
+identifies its density with $\partial_x Q-\partial_y P$, including at the
+boundary. Integrating each derivative along its coordinate interval gives
+the sloping-edge integrand $Q-P$ at $(1-t,t)$, the negative vertical-edge
+integrand $-Q$ at $(0,t)$, and the positive horizontal-edge integrand $P$
+at $(t,0)$. Removing each barycentric vertex gives precisely these paths.
+Linearity gives the chain statement.
+\end{proof}
+
+\begin{lemma}[Stokes on a smooth singular tetrahedron]
+\label{m2:pole-tetrahedron-stokes}
+\lean{SmoothPoincare.MasterTwo.integral_reducedSimplex_slice,SmoothPoincare.MasterTwo.integral_partial_reducedSimplex,SmoothPoincare.MasterTwo.integral_divergence_reducedBarycentricSimplex_three,SmoothPoincare.MasterTwo.smoothSingularTetrahedronIntegral_exteriorDerivative,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_zero,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_two,SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_two}
+\leanok
+For every smoothly extendible singular three-simplex $\sigma$ and smooth
+real two-form $\beta$ on a boundaryless manifold,
+\[
+  \int_\sigma d\beta=\sum_{i=0}^3(-1)^i\int_{\delta_i\sigma}\beta .
+\]
+This gives Stokes on the smooth real three-chains of the same carrier.
+\end{lemma}
+\begin{proof}
+\leanok
+In the three ordered reduced coordinates let $B_{ij}$ be the pullback
+coefficients. The density is $\partial_0 B_{12}-\partial_1 B_{02}
++\partial_2 B_{01}$. Slice the actual simplex along each axis and apply
+the fundamental theorem of calculus. Two interval reflections write all
+three upper endpoints in the common chart $(1-s-t,s,t)$. Its ordered
+tangents $(-1,1,0)$ and $(-1,0,1)$ give $B_{12}-B_{02}+B_{01}$.
+The three coordinate faces contribute $-B_{12},+B_{02},-B_{01}$.
+These are the four faces of the original singular simplex. Extend the
+identity by its real chain coefficients.
+\end{proof}
+
 \begin{lemma}[Degree-two periods and a primitive on the compact carrier]
 \label{m2:pole-compact-periods}
-\lean{SmoothPoincare.MasterTwo.smoothSingularSubcomplex,SmoothPoincare.MasterTwo.smoothRealSingularInclusion,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn,SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex,SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two}
+\uses{m2:pole-triangle-stokes,m2:pole-tetrahedron-stokes}
+\lean{SmoothPoincare.MasterTwo.smoothSingularSubcomplex,SmoothPoincare.MasterTwo.smoothRealSingularInclusion,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn,SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex,SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two,SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_smoothComparison}
 \leanok
 Integrate on smoothly extendible simplices in ordered barycentric
-coordinates and extend by the real chain coefficients. Assume Stokes
-for one- and two-forms on these simplices, injectivity on $H_2$ of
+coordinates and extend by the real chain coefficients. Assume injectivity on $H_2$ of
 their inclusion into continuous chains, and detection of smooth
 exactness by the integrals over all smooth two-cycles. A closed
 two-form has a smooth primitive exactly when its functional on smooth
@@ -1798,13 +1844,186 @@ real additive group. Apply detection to obtain a smooth one-form primitive
 and exactness in the original smooth complex.
 \end{proof}
 
+\begin{lemma}[Replacing the actual boundary of a finite real three-chain]
+\label{m2:pole-relative-boundary}
+\lean{SmoothPoincare.MasterTwo.mono_smoothRealSingularHomologyMap_two_iff,SmoothPoincare.MasterTwo.exists_finite_simplex_presentation,SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.boundary_sum,SmoothPoincare.MasterTwo.smoothBoundaryFillingTwo_of_finite_replacement,SmoothPoincare.MasterTwo.simplex_comp_relativeBoundaryDefect_of_nonsmooth,SmoothPoincare.MasterTwo.smooth_boundary_replacement_iff_defect_fills}
+\leanok
+Write $j$ for the smooth inclusion. Its degree-two homology map is monic
+exactly when every equation $\partial c=jz$, with $c$ a continuous real
+three-chain, admits a smooth three-chain with boundary $z$.
+For a finite presentation of $c$, smooth replacements of its tetrahedra
+suffice if equal parametrized faces receive equal replacements and every
+face occurring in the prescribed boundary retains its parametrization.
+\end{lemma}
+\begin{proof}
+\leanok
+The degree-one inclusion is injective, so $\partial^2c=0$ gives
+$\partial z=0$. Use exactness of the cycle inclusion and the quotient by
+boundaries for the equivalence. Each chain is a finite family of real
+coefficients. Apply one map on triangle generators to the boundary
+equation. The four alternating face occurrences of each tetrahedron
+become the four faces of its replacement. This keeps all cancellations
+with their original real coefficients. Alternatively, project to the
+smooth generators degreewise. For a discarded tetrahedron the defect
+is precisely the alternating sum of its smoothly extendible faces.
+\end{proof}
+
+\begin{lemma}[Local smooth fillings on the original complex]
+\label{m2:pole-local-prism}
+\uses{m2:pole-relative-boundary}
+\lean{SmoothPoincare.MasterTwo.SmoothLocalContraction.simplicialHomotopy,SmoothPoincare.MasterTwo.SmoothLocalContraction.ofConvexCoordinates,SmoothPoincare.MasterTwo.exists_smoothSupported_boundary_two_of_continuous_boundary,SmoothPoincare.MasterTwo.smooth_boundary_replacement_of_supported_defect}
+\leanok
+Let the prescribed smooth two-chain be supported in a set admitting
+a smooth contraction on a neighborhood of its entire track. If it is the
+boundary of an ambient continuous real three-chain, it is the boundary
+of a smooth three-chain supported in the same set. Convex coordinates
+with a smooth inverse on a neighborhood of the track give such a contraction.
+More generally, only the smooth defect of the degreewise projection needs to be supported there.
+\end{lemma}
+\begin{proof}
+\leanok
+Affine barycentric time gives a simplicial homotopy on the subcomplex of
+supported, smoothly extendible simplices. In positive degree the constant
+map factors through a point with zero homology. Degree-one injectivity
+and the ambient boundary equation supply the supported cycle condition.
+\end{proof}
+
+\begin{lemma}[The continuous cylinder and smooth data on its top boundary]
+\label{m2:pole-relative-cylinder}
+\lean{SmoothPoincare.MasterTwo.exists_simplexCylinder_retraction,SmoothPoincare.MasterTwo.exists_simplexCylinder_extension_of_faces,SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_reducedSimplexFaces,SmoothPoincare.MasterTwo.exists_smooth_extension_of_closedSimplexFaces}
+\leanok
+Continuous data agreeing on the bottom and lateral faces of a closed
+simplex cylinder extend to the full cylinder. Vector-valued boundary
+data locally smooth on each individual simplex face have a single
+smooth ambient extension of their values on the entire boundary.
+\end{lemma}
+\begin{proof}
+\leanok
+Project the cylinder from the point at time two above its barycentre
+onto the union of its sides and bottom. Paste the data on these finitely
+many closed faces. For the smooth extension, choose a positive weight
+as the omitted coordinate near each boundary point. Correct the extension
+on the next coordinate face by its discrepancy on that face. Agreement
+on intersections preserves all previous restrictions. A smooth partition
+of unity glues the vector-valued extensions along the closed boundary.
+\end{proof}
+
+\begin{lemma}[Smoothing a continuous tetrahedron relative to all four faces]
+\label{m2:pole-relative-simplex}
+\uses{m2:pole-relative-cylinder,m2:pole-relative-boundary}
+\lean{SmoothPoincare.MasterTwo.smoothRelativeApproximation_of_boundary_trace,SmoothPoincare.MasterTwo.exists_smooth_extension_of_smoothSingularFaces,SmoothPoincare.MasterTwo.exists_relative_smooth_singular_simplex,SmoothPoincare.MasterTwo.finiteSmoothTetrahedra_of_smooth_faces}
+\leanok
+Suppose $e:M\to F$ is smooth, $U\subset F$ is open and contains $e(M)$,
+and $r:U\to M$ is smooth with $r e=\mathrm{id}$. A continuous
+singular tetrahedron all of whose faces extend smoothly admits a
+smoothly extendible replacement. Its four face maps agree with the
+original parametrizations, and a homotopy fixes the entire boundary
+pointwise. The same holds in every positive simplex dimension.
+\end{lemma}
+\begin{proof}
+\leanok
+Compose the continuous simplex with $e$ and the continuous retraction
+onto its closed reduced domain. Delete an omitted barycentric weight to
+obtain the smooth data on that face. Extend their values simultaneously,
+then interpolate with the old lift by a cutoff that is one near the
+boundary. Compactness gives a positive tolerance inside the tube.
+Smooth approximation at that tolerance fixes the boundary and stays in
+the tube along the straight-line homotopy. Compose with $r$. The affine
+tail of the full weights turns the resulting neighborhood extension into
+a generator of the original smooth subcomplex. The finite boundary-sum
+lemma applies to all such tetrahedra with their original coefficients.
+\end{proof}
+
+\begin{theorem}[Relative smoothing for the original degree-two inclusion]
+\label{m2:pole-relative-smoothing}
+\uses{m2:pole-relative-boundary,m2:pole-relative-cylinder,m2:pole-relative-simplex}
+\lean{SmoothPoincare.MasterTwo.exists_compact_smooth_simplex_retraction,SmoothPoincare.MasterTwo.exists_singularSimplexHomotopy_of_face_homotopies,SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_succ,SmoothPoincare.MasterTwo.smoothBoundaryFillingTwo_of_compact,SmoothPoincare.MasterTwo.mono_smoothRealSingularHomologyMap_two_of_compact}
+\leanok
+Let $M$ be a nonempty compact Hausdorff, boundaryless, smooth
+finite-dimensional real manifold. Every smooth real two-chain whose
+inclusion is the boundary of a continuous real three-chain is the exact
+boundary of a smooth real three-chain on $M$. In particular
+$H_2(S_*M)\to H_2(C_*M)$ is injective.
+\end{theorem}
+\begin{proof}
+\leanok
+A compact smooth Euclidean embedding admits a smooth neighborhood
+retraction. Start the tracks at the original singular points. On each
+successive simplex, glue its face tracks to its original bottom. The
+two descriptions of a point on an intersection come from the same
+double face, with the same parametrization. At time one smooth the
+interior relative to the completed faces and concatenate the two
+homotopies. The boundary of the result follows the same predecessor
+track at time $\min(2t,1)$ on every face. Already smooth generators
+use constant tracks. Iterate to degree three, keep the original real
+coefficients and apply the finite boundary-sum identity.
+\end{proof}
+
+\begin{lemma}[The edge cochain and its endpoint potentials]
+\label{m2:pole-period-endpoints}
+\uses{m2:pole-triangle-stokes,m2:pole-relative-boundary}
+\lean{SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive_linear_coefficients,SmoothPoincare.MasterTwo.chartPeriod_endpointPotential,SmoothPoincare.MasterTwo.chartPeriod_edge_increment}
+\leanok
+If the degree-two integral annihilates smooth two-cycles, there is an
+edge cochain $q$ with $q\partial=I_2b$. On a smoothly contracting
+patch where $da_i=b$, the discrepancy on each smooth edge $e:x\to y$
+has the form $q(e)-I_1a_i(e)=f_i(y)-f_i(x)$.
+\end{lemma}
+\begin{proof}
+\leanok
+Factor through the boundary and extend to all edges by real additive
+injectivity. Simplex Stokes identifies a cocycle on the supported complex.
+The contraction prism gives exactness at degree one. Extend again to
+vertices and evaluate at coefficient one.
+\end{proof}
+
+\begin{lemma}[Detection on individual triangles]
+\label{m2:pole-small-triangles}
+\uses{m2:pole-triangle-stokes}
+\lean{SmoothPoincare.MasterTwo.differentialForm_two_eq_of_triangle_integrals,SmoothPoincare.MasterTwo.exteriorDerivative_eq_of_integrated_coboundary}
+\leanok
+Equality of the integrals of two smooth two-forms on every smoothly
+extendible triangle gives equality of the two forms.
+\end{lemma}
+\begin{proof}
+\leanok
+At a nonzero evaluation take shrinking affine chart triangles in the
+two prescribed directions. Continuity preserves the sign of the rescaled
+integrand on a sufficiently small closed triangle of positive area.
+\end{proof}
+
+\begin{theorem}[Smooth primitive detection for the compact period pairing]
+\label{m2:pole-compact-smooth-comparison}
+\uses{m2:pole-period-endpoints,m2:pole-triangle-stokes}
+\lean{SmoothPoincare.MasterTwo.exists_localTwoFormPrimitive,SmoothPoincare.MasterTwo.exists_smooth_period_overlap_gauges,SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_ambient_overlap_potentials,SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_zero_periods,SmoothPoincare.MasterTwo.smooth_exact_iff_zero_periods}
+\leanok
+On a compact Hausdorff boundaryless smooth finite-dimensional real
+manifold, a closed smooth two-form $b$ admits a global smooth one-form
+primitive exactly when its defined integral vanishes on every smooth
+real two-cycle.
+\end{theorem}
+\begin{proof}
+\leanok
+The radial primitive on a chart centered at zero is
+$a_x(v)=\int_0^1 t\,b_{tx}(x,v)\,dt$. Cut off its germ and cover by smaller
+contracting patches. Subtraction of the endpoint identities on an overlap
+shows that $F_{ij}=f_i-f_j$ has increments given by the line integrals
+of $a_j-a_i$. A local smooth scalar potential for this closed one-form
+has the same increments to the contraction center. Thus $F_{ij}$ is
+smooth and $dF_{ij}=a_j-a_i$. With a subordinate partition of unity set
+$g_i=\sum_k\rho_k F_{ik}$. Since $g_i-g_j=F_{ij}$ on overlaps,
+$a_i+dg_i$ glue and have derivative $b$. The reverse implication is
+triangle Stokes.
+\end{proof}
+
 \begin{lemma}[Original marked inverse from compact periods]
 \label{m2:pole-period-inverse}
-\uses{m2:pole-homotopy-sphere-inverse,m2:pole-compact-singular-two,m2:pole-compact-periods}
-\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_periods_on_normal_end}
+\uses{m2:pole-homotopy-sphere-inverse,m2:pole-compact-singular-two,m2:pole-compact-periods,m2:pole-relative-boundary,m2:pole-relative-smoothing,m2:pole-compact-smooth-comparison}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_periods_on_normal_end,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_smooth_period_detection_on_normal_end,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_relative_boundary_on_normal_end,SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_detection,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_period_detection_on_normal_end,SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData,SmoothPoincare.MasterTwo.isZero_compact_deRham_two_of_sphereType,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_fredholm_persistence_on_normal_end}
 \leanok
-Under the smooth period hypotheses of Lemma~\ref{m2:pole-compact-periods}
-and the marked normal-end geometry, Fredholmness at the chosen weight
+The original compact smooth homotopy four-sphere has vanishing
+degree-two de Rham cohomology. Under the marked
+normal-end geometry, Fredholmness at the chosen weight
 and persistence of both represented null spaces on the closed comparison
 segment give an inverse of the original completed real operator for
 $-3<\delta<0$.
@@ -1812,19 +2031,10 @@ $-3<\delta<0$.
 \begin{proof}
 \leanok
 Use the topological homotopy equivalence to supply compact real singular
-$H_2=0$. Insert the resulting compact smooth vanishing into
+$H_2=0$ and the proved homology injection to transfer vanishing to smooth
+periods. Use primitive detection and insert the resulting compact smooth vanishing into
 Lemma~\ref{m2:pole-homotopy-sphere-inverse}.
 \end{proof}
-
-\begin{openproblem}[The compact smooth period comparison]
-\label{m2:pole-compact-smooth-comparison}
-\uses{m2:pole-cubical-stokes,m2:pole-compact-periods}
-Establish the two simplex Stokes identities for the defined integral,
-relative smoothing for the inclusion on degree-two homology, and
-detection of a global smooth primitive by periods. The box formula
-fixes the upper and lower orientation signs. The simplicial boundary
-in degrees two and three has three and four faces respectively.
-\end{openproblem}
 
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}

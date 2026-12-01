@@ -2,6 +2,8 @@
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. SP4-ESD setup, manuscript baseline `6949662ad1be`. Exact serving variant and effort unavailable. The [opening choice](../brainstorm/notes/01_OPENING_20261129.md) gives the initial priorities. This branch adopts earlier project arguments with their recorded evidence levels. Its own tasks are in the [sole register](../research-progress/REGISTER.md).
 
+**1 December, signed #75.** The long return needs at least three trefoil piercings. The single turn about puncture 6 gives an embedded annulus with the prescribed face collar when the dotted spectators are omitted. Keeping the capped old $U_0$ arc together with the rim, trefoil and upper saddle gives 25 Fox five-colorings for the trial link and 5 for the meridian control. The marked one-piercing route needs a different connector. [Derivation and continuation](../continuation-notes/CLOSING_DRILLED_SINGLE_Y_20261201.md)
+
 ## The signed cases on 30 November
 
 The current example fixes the oriented row-1 ribbon disk $D$ for $K=\mathrm{K13n3162}$ and the surgery identification $\phi:S^3_0(J)\to S^3_0(K)$ for friend #75. For the closed homotopy sphere $\Sigma=E_D\cup_\phi(-X_0(J))$, the trace construction gives a disk for $J$ in the coordinate puncture. A proof of nonsliceness of this signed $J$ in the ordinary ball would distinguish $\Sigma$; a diffeomorphism $\Sigma\cong S^4$ would instead give an ordinary disk. Both implications refer to this disk and gluing. The [case dossier](../examples/K13n3162/friend_75/README.md) specifies the orientations, framing and evidence levels, including the ordinary-precision identification of the drilled exterior.

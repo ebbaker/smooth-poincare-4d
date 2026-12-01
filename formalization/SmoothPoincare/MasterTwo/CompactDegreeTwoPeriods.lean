@@ -27,7 +27,8 @@ variable {E : Type v} {H : Type w} {M : Type u} [NormedAddCommGroup E] [NormedSp
   [TopologicalSpace H] [TopologicalSpace M] [ChartedSpace H M]
   {I : ModelWithCorners ℝ E H} [IsManifold I ∞ M]
 
-private def simplexAmbientMap {n m : ℕ} (g : Fin (n + 1) → Fin (m + 1))
+/-- The map on full barycentric coordinates that sums the weights over each fiber of `g`. -/
+def simplexAmbientMap {n m : ℕ} (g : Fin (n + 1) → Fin (m + 1))
     (x : Fin (n + 1) → ℝ) (j : Fin (m + 1)) : ℝ :=
   ∑ i ∈ Finset.univ.filter (fun i => g i = j), x i
 
@@ -39,7 +40,7 @@ private theorem simplexAmbientMap_smooth {n m : ℕ} (g : Fin (n + 1) → Fin (m
   unfold simplexAmbientMap
   fun_prop
 
-private theorem simplexAmbientMap_weights {n m : ℕ} (g : Fin (n + 1) → Fin (m + 1))
+theorem simplexAmbientMap_weights {n m : ℕ} (g : Fin (n + 1) → Fin (m + 1))
     (x : StdSimplex ℝ (Fin (n + 1))) :
     simplexAmbientMap g x.weights = (StdSimplex.map g x).weights := by
   funext j
@@ -126,10 +127,23 @@ theorem uniqueDiffOn_reducedBarycentricSimplex (k : ℕ) :
     have hpos : (0 : ℝ) < (k : ℝ) + 1 := by positivity
     simp [c, nsmul_eq_mul, ← div_eq_mul_inv, div_lt_one hpos]
 
-private def barycentricWeights {k : ℕ} (x : Fin k → ℝ) : Fin (k + 1) → ℝ :=
+/-- Recover the zeroth weight from the reduced weights so that the full weights sum to one. -/
+def barycentricWeights {k : ℕ} (x : Fin k → ℝ) : Fin (k + 1) → ℝ :=
   Fin.cons (1 - ∑ i, x i) x
 
-private def simplexPoint {k : ℕ} {x : Fin k → ℝ} (hx : x ∈ reducedBarycentricSimplex k) :
+theorem contMDiff_barycentricWeights (k : ℕ) :
+    ContMDiff 𝓘(ℝ, Fin k → ℝ) 𝓘(ℝ, Fin (k + 1) → ℝ) ∞ (barycentricWeights (k := k)) := by
+  apply contMDiff_iff_contDiff.mpr
+  rw [contDiff_pi]
+  intro i
+  refine Fin.cases ?_ (fun j => ?_) i
+  · change ContDiff ℝ ∞ fun x : Fin k → ℝ => 1 - ∑ j, x j
+    fun_prop
+  · change ContDiff ℝ ∞ fun x : Fin k → ℝ => x j
+    fun_prop
+
+/-- Regard a reduced barycentric point in the closed simplex as a point of the standard simplex. -/
+def simplexPoint {k : ℕ} {x : Fin k → ℝ} (hx : x ∈ reducedBarycentricSimplex k) :
     StdSimplex ℝ (Fin (k + 1)) where
   weights := Finsupp.equivFunOnFinite.symm (barycentricWeights x)
   nonneg := by
@@ -153,16 +167,7 @@ theorem smoothSingularSimplexParam_smoothOn {k : ℕ}
     (σ : (smoothSingularSubcomplex I M : SSet.{u}) _⦋k⦌) :
     ContMDiffOn 𝓘(ℝ, Fin k → ℝ) I ∞ (smoothSingularSimplexParam σ) (reducedBarycentricSimplex k) := by
   obtain ⟨U, f, _, hmem, hf, heq⟩ := σ.2
-  have hweights : ContMDiff 𝓘(ℝ, Fin k → ℝ) 𝓘(ℝ, Fin (k + 1) → ℝ) ∞
-      (barycentricWeights (k := k)) := by
-    apply contMDiff_iff_contDiff.mpr
-    rw [contDiff_pi]
-    intro i
-    refine Fin.cases ?_ (fun j => ?_) i
-    · change ContDiff ℝ ∞ fun x : Fin k → ℝ => 1 - ∑ i, x i
-      fun_prop
-    · change ContDiff ℝ ∞ fun x : Fin k → ℝ => x j
-      fun_prop
+  have hweights := contMDiff_barycentricWeights k
   have hparam : ContMDiffOn 𝓘(ℝ, Fin k → ℝ) I ∞ (f ∘ barycentricWeights) (reducedBarycentricSimplex k) :=
     hf.comp hweights.contMDiffOn (fun x hx => by
       simpa [simplexPoint] using hmem (simplexPoint hx))
@@ -230,7 +235,7 @@ private theorem continuousOn_smoothSingularSimplexIntegrand {k : ℕ} (a : Diffe
     (e.continuousLinearMapAt_apply_of_mem ℝ hy _).symm]
   exact (e.symmL_continuousLinearMapAt (R := ℝ) hy _).symm
 
-private theorem isCompact_reducedBarycentricSimplex (k : ℕ) :
+theorem isCompact_reducedBarycentricSimplex (k : ℕ) :
     IsCompact (reducedBarycentricSimplex k) := by
   apply (isCompact_Icc (a := (0 : Fin k → ℝ)) (b := 1)).of_isClosed_subset
   · have hc : IsClosed (⋂ i : Fin k, Set.ofPred (fun x : Fin k → ℝ => 0 ≤ x i)) :=

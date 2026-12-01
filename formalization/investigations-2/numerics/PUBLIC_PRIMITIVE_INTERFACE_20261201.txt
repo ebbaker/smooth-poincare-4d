@@ -1,0 +1,797 @@
+@SmoothPoincare.MasterTwo.boundary_comp_smoothRealCochainOfUnitValues : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] {n : ℕ}
+  (a : DifferentialGeometry.DifferentialForm I M (n + 1))
+  (c :
+    (SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X n ⟶
+      SmoothPoincare.MasterTwo.compactPeriodRealCoefficients),
+  CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d (n + 1) n) c =
+      SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a →
+    CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d (n + 1) n)
+        (SmoothPoincare.MasterTwo.smoothRealCochainOfUnitValues c) =
+      SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a
+'SmoothPoincare.MasterTwo.boundary_comp_smoothRealCochainOfUnitValues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.exists_cochainPrimitive_of_comp_iCycles_eq_zero : ∀ (K : ChainComplex (ModuleCat ℤ) ℕ)
+  {A : ModuleCat ℤ} [CategoryTheory.Injective A] (n : ℕ) (p : K.X (n + 1) ⟶ A),
+  CategoryTheory.CategoryStruct.comp (HomologicalComplex.iCycles K (n + 1)) p = 0 →
+    ∃ c, CategoryTheory.CategoryStruct.comp (K.d (n + 1) n) c = p
+'SmoothPoincare.MasterTwo.exists_cochainPrimitive_of_comp_iCycles_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.exists_realCochainPrimitive_of_comp_iCycles_eq_zero : ∀ (K : ChainComplex (ModuleCat ℤ) ℕ)
+  (n : ℕ) (p : K.X (n + 1) ⟶ SmoothPoincare.MasterTwo.compactPeriodRealCoefficients),
+  CategoryTheory.CategoryStruct.comp (HomologicalComplex.iCycles K (n + 1)) p = 0 →
+    ∃ c, CategoryTheory.CategoryStruct.comp (K.d (n + 1) n) c = p
+'SmoothPoincare.MasterTwo.exists_realCochainPrimitive_of_comp_iCycles_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  (b : DifferentialGeometry.DifferentialForm I M 2),
+  CategoryTheory.CategoryStruct.comp
+        (HomologicalComplex.iCycles (SmoothPoincare.MasterTwo.smoothRealSingularChains I M) 2)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b) =
+      0 →
+    ∃ c,
+      CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d 2 1) c =
+        SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b
+'SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive_linear_coefficients : ∀ {E : Type u_2} {H : Type u_3}
+  {M : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  (b : DifferentialGeometry.DifferentialForm I M 2),
+  CategoryTheory.CategoryStruct.comp
+        (HomologicalComplex.iCycles (SmoothPoincare.MasterTwo.smoothRealSingularChains I M) 2)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b) =
+      0 →
+    ∃ c,
+      CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d 2 1) c =
+          SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b ∧
+        ∀ (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := 1 }))
+          (r : ULift.{u_1, 0} ℝ),
+          (CategoryTheory.ConcreteCategory.hom c)
+              ((CategoryTheory.ConcreteCategory.hom
+                  ((SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.ιChainComplex σ))
+                r) =
+            (CategoryTheory.ConcreteCategory.hom c)
+                ((CategoryTheory.ConcreteCategory.hom
+                    ((SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.ιChainComplex σ))
+                  1) *
+              r
+'SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive_linear_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.simplex_comp_smoothRealCochainOfUnitValues : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] {n : ℕ}
+  (c :
+    (SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X n ⟶
+      SmoothPoincare.MasterTwo.compactPeriodRealCoefficients)
+  (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := n })),
+  CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.ιChainComplex σ)
+      (SmoothPoincare.MasterTwo.smoothRealCochainOfUnitValues c) =
+    ModuleCat.ofHom
+      (LinearMap.mulLeft ℤ
+        ((CategoryTheory.ConcreteCategory.hom c)
+          ((CategoryTheory.ConcreteCategory.hom
+              ((SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.ιChainComplex σ))
+            1)))
+'SmoothPoincare.MasterTwo.simplex_comp_smoothRealCochainOfUnitValues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.smoothPeriodCochainPrimitive_of_exteriorDerivative : ∀ {E : Type u_2} {H : Type u_3}
+  {M : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] {a : DifferentialGeometry.DifferentialForm I M 1}
+  {b : DifferentialGeometry.DifferentialForm I M 2},
+  a.exteriorDerivative = b →
+    CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d 2 1)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a) =
+      SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b
+'SmoothPoincare.MasterTwo.smoothPeriodCochainPrimitive_of_exteriorDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.smoothRealCochainOfUnitValues : {E : Type u_2} →
+  {H : Type u_3} →
+    {M : Type u_1} →
+      [inst : NormedAddCommGroup E] →
+        [inst_1 : NormedSpace ℝ E] →
+          [inst_2 : TopologicalSpace H] →
+            [inst_3 : TopologicalSpace M] →
+              [inst_4 : ChartedSpace H M] →
+                {I : ModelWithCorners ℝ E H} →
+                  [inst_5 : IsManifold I (↑⊤) M] →
+                    {n : ℕ} →
+                      ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X n ⟶
+                          SmoothPoincare.MasterTwo.compactPeriodRealCoefficients) →
+                        ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X n ⟶
+                          SmoothPoincare.MasterTwo.compactPeriodRealCoefficients)
+'SmoothPoincare.MasterTwo.smoothRealCochainOfUnitValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.differentialForm_two_eq_of_integrateSmoothRealSingularChains_eq : ∀ {E : Type u_2}
+  {H : Type u_3} {M : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [BoundarylessManifold I M] (a b : DifferentialGeometry.DifferentialForm I M 2),
+  SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a =
+      SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b →
+    a = b
+'SmoothPoincare.MasterTwo.differentialForm_two_eq_of_integrateSmoothRealSingularChains_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.differentialForm_two_eq_of_triangle_integrals : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] [BoundarylessManifold I M]
+  (a b : DifferentialGeometry.DifferentialForm I M 2),
+  (∀ (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := 2 })),
+      SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral a σ =
+        SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral b σ) →
+    a = b
+'SmoothPoincare.MasterTwo.differentialForm_two_eq_of_triangle_integrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.differentialForm_two_eq_zero_of_triangle_integrals : ∀ {E : Type u_2} {H : Type u_3}
+  {M : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [BoundarylessManifold I M] (a : DifferentialGeometry.DifferentialForm I M 2),
+  (∀ (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := 2 })),
+      SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral a σ = 0) →
+    a = 0
+'SmoothPoincare.MasterTwo.differentialForm_two_eq_zero_of_triangle_integrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exteriorDerivative_eq_of_integrated_coboundary : ∀ {E : Type u_2} {H : Type u_3}
+  {M : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] (a : DifferentialGeometry.DifferentialForm I M 1)
+  (b : DifferentialGeometry.DifferentialForm I M 2),
+  CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d 2 1)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a) =
+      SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b →
+    a.exteriorDerivative = b
+'SmoothPoincare.MasterTwo.exteriorDerivative_eq_of_integrated_coboundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_chartTwoFormPrimitive : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] (b : DifferentialGeometry.DifferentialForm I M 2),
+  b.exteriorDerivative = 0 →
+    ∀ (p : M),
+      ∃ r,
+        0 < r ∧
+          Metric.ball (↑(extChartAt I p) p) r ⊆ (extChartAt I p).target ∧
+            ∃ a,
+              ContDiffOn ℝ (↑⊤) a (Metric.ball (↑(extChartAt I p) p) r) ∧
+                Set.EqOn (extDeriv a) (SmoothPoincare.MasterTwo.chartDifferentialForm b p)
+                  (Metric.ball (↑(extChartAt I p) p) r)
+'SmoothPoincare.MasterTwo.exists_chartTwoFormPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_localTwoFormPrimitive : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] [FiniteDimensional ℝ E] [T2Space M] [CompactSpace M]
+  (b : DifferentialGeometry.DifferentialForm I M 2),
+  b.exteriorDerivative = 0 → ∀ (p : M), ∃ W, IsOpen W ∧ p ∈ W ∧ ∃ a, ∀ y ∈ W, a.exteriorDerivative y = b y
+'SmoothPoincare.MasterTwo.exists_localTwoFormPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_twoFormPrimitive_on_ball : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] {c : E} {r : ℝ},
+  0 < r →
+    ∀ (β : E → E [⋀^Fin 2]→L[ℝ] ℝ),
+      ContDiffOn ℝ (↑⊤) β (Metric.ball c r) →
+        (∀ x ∈ Metric.ball c r, extDeriv β x = 0) →
+          ∃ a, ContDiffOn ℝ (↑⊤) a (Metric.ball c r) ∧ Set.EqOn (extDeriv a) β (Metric.ball c r)
+'SmoothPoincare.MasterTwo.exists_twoFormPrimitive_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.radialTwoFormPrimitive : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] → [inst_1 : NormedSpace ℝ E] → (E → E [⋀^Fin 2]→L[ℝ] ℝ) → E → E [⋀^Fin 1]→L[ℝ] ℝ
+'SmoothPoincare.MasterTwo.radialTwoFormPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.radialTwoFormPrimitive_spec : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] {U : Set E},
+  IsOpen U →
+    StarConvex ℝ 0 U →
+      ∀ (β : E → E [⋀^Fin 2]→L[ℝ] ℝ),
+        ContDiffOn ℝ (↑⊤) β U →
+          (∀ x ∈ U, extDeriv β x = 0) →
+            ContDiffOn ℝ (↑⊤) (SmoothPoincare.MasterTwo.radialTwoFormPrimitive β) U ∧
+              Set.EqOn (extDeriv (SmoothPoincare.MasterTwo.radialTwoFormPrimitive β)) β U
+'SmoothPoincare.MasterTwo.radialTwoFormPrimitive_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.chartDifferentialForm : {E : Type u_1} →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      [inst : NormedAddCommGroup E] →
+        [inst_1 : NormedSpace ℝ E] →
+          [inst_2 : TopologicalSpace H] →
+            [inst_3 : TopologicalSpace M] →
+              [inst_4 : ChartedSpace H M] →
+                {I : ModelWithCorners ℝ E H} →
+                  [inst_5 : IsManifold I (↑⊤) M] →
+                    {k : ℕ} → DifferentialGeometry.DifferentialForm I M k → M → E → E [⋀^Fin k]→L[ℝ] ℝ
+'SmoothPoincare.MasterTwo.chartDifferentialForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_ambientOneFormPrimitive_germ_of_chart : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] [FiniteDimensional ℝ E]
+  [T2Space M] [CompactSpace M] [inst_9 : BoundarylessManifold I M] (b : DifferentialGeometry.DifferentialForm I M 2)
+  (p : M) {r : ℝ},
+  0 < r →
+    Metric.ball (↑(extChartAt I p) p) r ⊆ (extChartAt I p).target →
+      ∀ (a₀ : E → E [⋀^Fin 1]→L[ℝ] ℝ),
+        ContDiffOn ℝ (↑⊤) a₀ (Metric.ball (↑(extChartAt I p) p) r) →
+          Set.EqOn (extDeriv a₀) (SmoothPoincare.MasterTwo.chartDifferentialForm b p)
+              (Metric.ball (↑(extChartAt I p) p) r) →
+            ∃ W, IsOpen W ∧ p ∈ W ∧ ∃ a, ∀ y ∈ W, a.exteriorDerivative y = b y
+'SmoothPoincare.MasterTwo.exists_ambientOneFormPrimitive_germ_of_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_ambientOneForm_germ_of_chart : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] [FiniteDimensional ℝ E]
+  [T2Space M] [CompactSpace M] (p : M) {r : ℝ},
+  0 < r →
+    ∀ (a₀ : E → E [⋀^Fin 1]→L[ℝ] ℝ),
+      ContDiffOn ℝ (↑⊤) a₀ (Metric.ball (↑(extChartAt I p) p) r) →
+        ∃ W a,
+          IsOpen W ∧
+            p ∈ W ∧
+              W ⊆ (extChartAt I p).source ∩ ↑(extChartAt I p) ⁻¹' Metric.ball (↑(extChartAt I p) p) r ∧
+                ∀ y ∈ W,
+                  SmoothPoincare.MasterTwo.chartDifferentialForm a p (↑(extChartAt I p) y) = a₀ (↑(extChartAt I p) y)
+'SmoothPoincare.MasterTwo.exists_ambientOneForm_germ_of_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_finite_contracting_chart_primitive_cover : ∀ {E : Type u_1} {H : Type u_2}
+  {M : Type u_3} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] [CompactSpace M] (b : DifferentialGeometry.DifferentialForm I M 2),
+  (∀ (x : M), ∃ V, IsOpen V ∧ x ∈ V ∧ ∃ a, ∀ y ∈ V, a.exteriorDerivative y = b y) →
+    ∃ n U a,
+      (∀ (i : Fin n), IsOpen (U i)) ∧
+        (∀ (y : M), ∃ i, y ∈ U i) ∧
+          (∀ (i : Fin n), Nonempty (SmoothPoincare.MasterTwo.SmoothLocalContraction I (U i))) ∧
+            ∀ (i : Fin n), ∀ y ∈ U i, (a i).exteriorDerivative y = b y
+'SmoothPoincare.MasterTwo.exists_finite_contracting_chart_primitive_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_open_smoothLocalContraction_subset : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [IsManifold I (↑⊤) M] [BoundarylessManifold I M] (x : M)
+  {V : Set M},
+  IsOpen V → x ∈ V → ∃ U, IsOpen U ∧ x ∈ U ∧ U ⊆ V ∧ Nonempty (SmoothPoincare.MasterTwo.SmoothLocalContraction I U)
+'SmoothPoincare.MasterTwo.exists_open_smoothLocalContraction_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.chartPeriod_edge_increment : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] {A : Set M} (hA : SmoothPoincare.MasterTwo.SmoothLocalContraction I A)
+  (a : DifferentialGeometry.DifferentialForm I M 1) (b : DifferentialGeometry.DifferentialForm I M 2),
+  (∀ x ∈ A, a.exteriorDerivative x = b x) →
+    ∀
+      (q :
+        (SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X 1 ⟶
+          SmoothPoincare.MasterTwo.compactPeriodRealCoefficients),
+      CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d 2 1) q =
+          SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b →
+        ∃ f,
+          ∀ (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := 1 })),
+            Set.range ⇑(((↧M).toSSetObjEquiv (Opposite.op { len := 1 })) ↑σ) ⊆ A →
+              f (SmoothPoincare.MasterTwo.edgeFacePoint σ 0) - f (SmoothPoincare.MasterTwo.edgeFacePoint σ 1) =
+                SmoothPoincare.MasterTwo.edgeCochainValue q σ -
+                  SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral a σ
+'SmoothPoincare.MasterTwo.chartPeriod_edge_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.chartPeriod_endpointPotential : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M] {A : Set M} (hA : SmoothPoincare.MasterTwo.SmoothLocalContraction I A)
+  (a : DifferentialGeometry.DifferentialForm I M 1) (b : DifferentialGeometry.DifferentialForm I M 2),
+  (∀ x ∈ A, a.exteriorDerivative x = b x) →
+    ∀
+      (q :
+        (SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X 1 ⟶
+          SmoothPoincare.MasterTwo.compactPeriodRealCoefficients),
+      CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).d 2 1) q =
+          SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b →
+        ∃ f,
+          CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothSupportedRealSingularChains I M A).d 1 0)
+              f =
+            CategoryTheory.CategoryStruct.comp
+              ((SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion I M A).f 1)
+              (q - SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a)
+'SmoothPoincare.MasterTwo.chartPeriod_endpointPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.edgeCochainValue : {E : Type u_2} →
+  {H : Type u_3} →
+    {M : Type u_1} →
+      [inst : NormedAddCommGroup E] →
+        [inst_1 : NormedSpace ℝ E] →
+          [inst_2 : TopologicalSpace H] →
+            [inst_3 : TopologicalSpace M] →
+              [inst_4 : ChartedSpace H M] →
+                {I : ModelWithCorners ℝ E H} →
+                  [inst_5 : IsManifold I (↑⊤) M] →
+                    ((SmoothPoincare.MasterTwo.smoothRealSingularChains I M).X 1 ⟶
+                        SmoothPoincare.MasterTwo.compactPeriodRealCoefficients) →
+                      SmoothPoincare.MasterTwo.Ambient✝.toSSet.obj (Opposite.op { len := 1 }) → ℝ
+'SmoothPoincare.MasterTwo.edgeCochainValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.edgeFacePoint : {E : Type u_2} →
+  {H : Type u_3} →
+    {M : Type u_1} →
+      [inst : NormedAddCommGroup E] →
+        [inst_1 : NormedSpace ℝ E] →
+          [inst_2 : TopologicalSpace H] →
+            [inst_3 : TopologicalSpace M] →
+              [inst_4 : ChartedSpace H M] →
+                {I : ModelWithCorners ℝ E H} →
+                  [inst_5 : IsManifold I (↑⊤) M] →
+                    (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := 1 }) →
+                      Fin 2 → M
+'SmoothPoincare.MasterTwo.edgeFacePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.supported_edge_cocycle_is_vertex_coboundary : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] {A : Set M}
+  (hA : SmoothPoincare.MasterTwo.SmoothLocalContraction I A)
+  (q :
+    (SmoothPoincare.MasterTwo.smoothSupportedRealSingularChains I M A).X 1 ⟶
+      SmoothPoincare.MasterTwo.compactPeriodRealCoefficients),
+  CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothSupportedRealSingularChains I M A).d 2 1) q = 0 →
+    ∃ f,
+      CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothSupportedRealSingularChains I M A).d 1 0) f =
+        q
+'SmoothPoincare.MasterTwo.supported_edge_cocycle_is_vertex_coboundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.supported_integral_eq_of_eqOn : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] {k : ℕ} {A : Set M}
+  (a b : DifferentialGeometry.DifferentialForm I M k),
+  (∀ x ∈ A, a x = b x) →
+    CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion I M A).f k)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains a) =
+      CategoryTheory.CategoryStruct.comp ((SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion I M A).f k)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b)
+'SmoothPoincare.MasterTwo.supported_integral_eq_of_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_period_edge_of_smooth_path : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] (γ : ℝ → M) {V : Set ℝ},
+  IsOpen V →
+    Set.Icc 0 1 ⊆ V →
+      ContMDiffOn (modelWithCornersSelf ℝ ℝ) I (↑⊤) γ V →
+        ∃ σ,
+          SmoothPoincare.MasterTwo.edgeFacePoint σ 0 = γ 1 ∧
+            SmoothPoincare.MasterTwo.edgeFacePoint σ 1 = γ 0 ∧
+              Set.range ⇑(((↧M).toSSetObjEquiv (Opposite.op { len := 1 })) ↑σ) ⊆ γ '' Set.Icc 0 1 ∧
+                ∀ (a : DifferentialGeometry.DifferentialForm I M 1),
+                  SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral a σ =
+                    ∫ (t : ℝ) in Set.Icc 0 1, (a (γ t)) fun x => (mfderiv% γ t) 1
+'SmoothPoincare.MasterTwo.exists_period_edge_of_smooth_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.integral_path_of_local_potential : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] {V : Set ℝ},
+  IsOpen V →
+    Set.Icc 0 1 ⊆ V →
+      ∀ (γ : ℝ → M),
+        ContMDiffOn (modelWithCornersSelf ℝ ℝ) I (↑⊤) γ V →
+          ∀ {W : Set M},
+            IsOpen W →
+              Set.MapsTo γ (Set.Icc 0 1) W →
+                ∀ (g : M → ℝ),
+                  ContMDiffOn I (modelWithCornersSelf ℝ ℝ) (↑⊤) g W →
+                    ∀ (a : DifferentialGeometry.DifferentialForm I M 1),
+                      (∀ y ∈ W, ∀ (v : TangentSpace I y), (d% g y) v = (a y) fun x => v) →
+                        (∫ (t : ℝ) in Set.Icc 0 1, (a (γ t)) fun x => (mfderiv% γ t) 1) = g (γ 1) - g (γ 0)
+'SmoothPoincare.MasterTwo.integral_path_of_local_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.smooth_of_period_edge_increment : ∀ {E : Type u_2} {H : Type u_3} {M : Type u_1}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] [FiniteDimensional ℝ E]
+  [inst_7 : BoundarylessManifold I M] {W : Set M},
+  IsOpen W →
+    ∀ (a : DifferentialGeometry.DifferentialForm I M 1),
+      (∀ y ∈ W, a.exteriorDerivative y = 0) →
+        ∀ (F : M → ℝ),
+          (∀ (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := 1 })),
+              Set.range ⇑(((↧M).toSSetObjEquiv (Opposite.op { len := 1 })) ↑σ) ⊆ W →
+                F (SmoothPoincare.MasterTwo.edgeFacePoint σ 0) - F (SmoothPoincare.MasterTwo.edgeFacePoint σ 1) =
+                  SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral a σ) →
+            ContMDiffOn I (modelWithCornersSelf ℝ ℝ) (↑⊤) F W ∧
+              ∀ x ∈ W, ∀ (v : TangentSpace I x), (d% F x) v = (a x) fun x => v
+'SmoothPoincare.MasterTwo.smooth_of_period_edge_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smooth_period_overlap_gauges : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  {ι : Type u_4} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [FiniteDimensional ℝ E] [inst_7 : BoundarylessManifold I M] (b : DifferentialGeometry.DifferentialForm I M 2),
+  CategoryTheory.CategoryStruct.comp
+        (HomologicalComplex.iCycles (SmoothPoincare.MasterTwo.smoothRealSingularChains I M) 2)
+        (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b) =
+      0 →
+    ∀ (U : ι → Set M),
+      (∀ (i : ι), IsOpen (U i)) →
+        (∀ (i : ι), Nonempty (SmoothPoincare.MasterTwo.SmoothLocalContraction I (U i))) →
+          ∀ (a : ι → DifferentialGeometry.DifferentialForm I M 1),
+            (∀ (i : ι), ∀ x ∈ U i, (a i).exteriorDerivative x = b x) →
+              ∃ f,
+                (∀ (i j : ι), ContMDiffOn I (modelWithCornersSelf ℝ ℝ) (↑⊤) (fun x => f i x - f j x) (U i ∩ U j)) ∧
+                  ∀ (i j : ι),
+                    ∀ x ∈ U i,
+                      x ∈ U j →
+                        ∀ (v : TangentSpace I x),
+                          ((d% fun y => f i y - f j y) x) v = (((a j) x) fun x => v) - ((a i) x) fun x => v
+'SmoothPoincare.MasterTwo.exists_smooth_period_overlap_gauges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_sub : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] {k : ℕ}
+  (a b : DifferentialGeometry.DifferentialForm I M k)
+  (σ : (SmoothPoincare.MasterTwo.smoothSingularSubcomplex I M).toSSet.obj (Opposite.op { len := k })),
+  SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral (a - b) σ =
+    SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral a σ -
+      SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral b σ
+'SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smoothForm_of_open_cover : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  {ι : Type u_4} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  (U : ι → TopologicalSpace.Opens M),
+  (∀ (x : M), ∃ i, x ∈ U i) →
+    ∀ {k : ℕ} (a : (i : ι) → DifferentialGeometry.DifferentialForm I (↥(U i)) k),
+      (∀ (i j : ι) (x : ↥(U i ⊓ U j)), (a i) ⟨↑x, ⋯⟩ = (a j) ⟨↑x, ⋯⟩) →
+        ∃ A, ∀ (i : ι) (x : ↥(U i)), (SmoothPoincare.MasterTwo.restrictSmoothForm (U i) A) x = (a i) x
+'SmoothPoincare.MasterTwo.exists_smoothForm_of_open_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_ambient_overlap_potentials : ∀ {E : Type u_1} {H : Type u_2}
+  {M : Type u_3} {ι : Type u_4} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [FiniteDimensional ℝ E] [inst_7 : BoundarylessManifold I M] [T2Space M] [SigmaCompactSpace M]
+  (U : ι → TopologicalSpace.Opens M),
+  (∀ (x : M), ∃ i, x ∈ U i) →
+    ∀ (b : DifferentialGeometry.DifferentialForm I M 2) (a : ι → DifferentialGeometry.DifferentialForm I M 1),
+      (∀ (i : ι), ∀ x ∈ U i, (a i).exteriorDerivative x = b x) →
+        ∀ (f : ι → M → ℝ),
+          (∀ (i j : ι), ContMDiffOn I (modelWithCornersSelf ℝ ℝ) (↑⊤) (fun x => f i x - f j x) (↑(U i) ∩ ↑(U j))) →
+            (∀ (i j : ι),
+                ∀ x ∈ U i,
+                  x ∈ U j →
+                    ∀ (v : TangentSpace I x),
+                      ((d% fun y => f i y - f j y) x) v = (((a j) x) fun x => v) - ((a i) x) fun x => v) →
+              ∃ A, A.exteriorDerivative = b
+'SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_ambient_overlap_potentials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_overlap_cocycle : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  {ι : Type u_4} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [FiniteDimensional ℝ E] [inst_7 : BoundarylessManifold I M] [T2Space M] [SigmaCompactSpace M]
+  (U : ι → TopologicalSpace.Opens M),
+  (∀ (x : M), ∃ i, x ∈ U i) →
+    ∀ (b : DifferentialGeometry.DifferentialForm I M 2)
+      (a : (i : ι) → DifferentialGeometry.DifferentialForm I (↥(U i)) 1),
+      (∀ (i : ι), (a i).exteriorDerivative = SmoothPoincare.MasterTwo.restrictSmoothForm (U i) b) →
+        ∀ (f : (i j : ι) → ContMDiffMap I (modelWithCornersSelf ℝ ℝ) ↥(U i ⊓ U j) ℝ ↑⊤),
+          (∀ (i j : ι) (x : ↥(U i ⊓ U j)),
+              (DifferentialGeometry.DifferentialForm.ofFunctionMap (f i j)).exteriorDerivative x =
+                (SmoothPoincare.MasterTwo.restrictSmoothFormOfLE ⋯ (a j)) x -
+                  (SmoothPoincare.MasterTwo.restrictSmoothFormOfLE ⋯ (a i)) x) →
+            (∀ (i j k : ι) (x : M) (hi : x ∈ U i) (hj : x ∈ U j) (hk : x ∈ U k),
+                (f i j) ⟨x, ⋯⟩ + (f j k) ⟨x, ⋯⟩ = (f i k) ⟨x, ⋯⟩) →
+              ∃ A, A.exteriorDerivative = b
+'SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_overlap_cocycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.restrictSmoothForm : {E : Type u_1} →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      [inst : NormedAddCommGroup E] →
+        [inst_1 : NormedSpace ℝ E] →
+          [inst_2 : TopologicalSpace H] →
+            [inst_3 : TopologicalSpace M] →
+              [inst_4 : ChartedSpace H M] →
+                {I : ModelWithCorners ℝ E H} →
+                  [inst_5 : IsManifold I (↑⊤) M] →
+                    (U : TopologicalSpace.Opens M) →
+                      {k : ℕ} →
+                        DifferentialGeometry.DifferentialForm I M k → DifferentialGeometry.DifferentialForm I (↥U) k
+'SmoothPoincare.MasterTwo.restrictSmoothForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.restrictSmoothFormOfLE : {E : Type u_1} →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      [inst : NormedAddCommGroup E] →
+        [inst_1 : NormedSpace ℝ E] →
+          [inst_2 : TopologicalSpace H] →
+            [inst_3 : TopologicalSpace M] →
+              [inst_4 : ChartedSpace H M] →
+                {I : ModelWithCorners ℝ E H} →
+                  [inst_5 : IsManifold I (↑⊤) M] →
+                    {U V : TopologicalSpace.Opens M} →
+                      V ≤ U →
+                        {k : ℕ} →
+                          DifferentialGeometry.DifferentialForm I (↥U) k →
+                            DifferentialGeometry.DifferentialForm I (↥V) k
+'SmoothPoincare.MasterTwo.restrictSmoothFormOfLE' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.restrictSmoothFormOfLE_apply : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  {U V : TopologicalSpace.Opens M} (h : V ≤ U) {k : ℕ} (a : DifferentialGeometry.DifferentialForm I (↥U) k) (x : ↥V),
+  (SmoothPoincare.MasterTwo.restrictSmoothFormOfLE h a) x = a (TopologicalSpace.Opens.inclusion h x)
+'SmoothPoincare.MasterTwo.restrictSmoothFormOfLE_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.restrictSmoothForm_apply : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] (U : TopologicalSpace.Opens M)
+  {k : ℕ} (a : DifferentialGeometry.DifferentialForm I M k) (x : ↥U),
+  (SmoothPoincare.MasterTwo.restrictSmoothForm U a) x = a ↑x
+'SmoothPoincare.MasterTwo.restrictSmoothForm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_fredholm_persistence_on_normal_end : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  [NoncompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  (N₀ : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+            SmoothPoincare.MasterTwo.markedPrimalNullValues d e δ ⊆
+              SmoothPoincare.MasterTwo.markedPrimalNullValues d e (-(3 / 2))) →
+          ((∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+            ∀ (F₀ : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+              ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+                  ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+                (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = inner ℝ v w) →
+                  0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F₀ →
+                    ∀ (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+                      ∃ T, ↑T = SmoothPoincare.MasterTwo.markedGaugeRealization d e δ
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_fredholm_persistence_on_normal_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData : ∀ {E : Type u_1} {H : Type u_2} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E] [inst_3 : TopologicalSpace H] (I : ModelWithCorners ℝ E H)
+  (M : Type u_3) [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace H M] [inst_6 : IsManifold I (↑⊤) M]
+  [inst_7 : I.Boundaryless] [T2Space M] [CompactSpace M] [Nonempty M],
+  SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData I M
+'SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_zero_periods : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E] [inst_3 : TopologicalSpace H]
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_6 : IsManifold I (↑⊤) M]
+  [inst_7 : BoundarylessManifold I M] [T2Space M] [CompactSpace M] (b : DifferentialGeometry.DifferentialForm I M 2),
+  b.exteriorDerivative = 0 →
+    CategoryTheory.CategoryStruct.comp
+          (HomologicalComplex.iCycles (SmoothPoincare.MasterTwo.smoothRealSingularChains I M) 2)
+          (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b) =
+        0 →
+      ∃ a, a.exteriorDerivative = b
+'SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_zero_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.isZero_compact_deRham_two_of_sphereType : ∀ {E : Type u_1} {H : Type u_2}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E] [inst_3 : TopologicalSpace H]
+  (I : ModelWithCorners ℝ E H) (M : Type u_3) [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace H M]
+  [inst_6 : IsManifold I (↑⊤) M] [inst_7 : I.Boundaryless] [T2Space M] [CompactSpace M] [Nonempty M]
+  (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+  CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 2)
+'SmoothPoincare.MasterTwo.isZero_compact_deRham_two_of_sphereType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.smooth_exact_iff_zero_periods : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E] [inst_3 : TopologicalSpace H]
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_6 : IsManifold I (↑⊤) M]
+  [inst_7 : BoundarylessManifold I M] [T2Space M] [CompactSpace M] (b : DifferentialGeometry.DifferentialForm I M 2),
+  b.exteriorDerivative = 0 →
+    ((∃ a, a.exteriorDerivative = b) ↔
+      CategoryTheory.CategoryStruct.comp
+          (HomologicalComplex.iCycles (SmoothPoincare.MasterTwo.smoothRealSingularChains I M) 2)
+          (SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains b) =
+        0)
+'SmoothPoincare.MasterTwo.smooth_exact_iff_zero_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer : {C : Type u_1} →
+  {HPlus : Type u_2} →
+    {HMinus : Type u_3} →
+      [inst : AddCommGroup C] →
+        [inst_1 : Module ℝ C] →
+          [inst_2 : NormedAddCommGroup HPlus] →
+            [inst_3 : NormedSpace ℝ HPlus] →
+              [CompleteSpace HPlus] →
+                [inst_5 : NormedAddCommGroup HMinus] →
+                  [inst_6 : NormedSpace ℝ HMinus] →
+                    [CompleteSpace HMinus] →
+                      (plus : C →ₗ[ℝ] HPlus) →
+                        (minus : C →ₗ[ℝ] HMinus) →
+                          DenseRange ⇑plus → DenseRange ⇑minus → (∀ (c : C), ‖minus c‖ = ‖plus c‖) → HPlus ≃ₗᵢ[ℝ] HMinus
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_apply : ∀ {C : Type u_1} {HPlus : Type u_2} {HMinus : Type u_3}
+  [inst : AddCommGroup C] [inst_1 : Module ℝ C] [inst_2 : NormedAddCommGroup HPlus] [inst_3 : NormedSpace ℝ HPlus]
+  [inst_4 : CompleteSpace HPlus] [inst_5 : NormedAddCommGroup HMinus] [inst_6 : NormedSpace ℝ HMinus]
+  [inst_7 : CompleteSpace HMinus] (plus : C →ₗ[ℝ] HPlus) (minus : C →ₗ[ℝ] HMinus) (hPlus : DenseRange ⇑plus)
+  (hMinus : DenseRange ⇑minus) (hNorm : ∀ (c : C), ‖minus c‖ = ‖plus c‖) (c : C),
+  (SmoothPoincare.MasterTwo.firstCapChiralTransfer plus minus hPlus hMinus hNorm) (plus c) = minus c
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_endCharge : ∀ {K T : ℝ},
+  0 ≤ K → K < 40 → 64 ≤ T → 7 * Real.pi * K / (100 * √2 * T ^ 2) < 1 / 640
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_endCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_errorNorm : ∀ {HPlus : Type u_1} {HMinus : Type u_2}
+  [inst : NormedAddCommGroup HPlus] [inst_1 : InnerProductSpace ℝ HPlus] [inst_2 : NormedAddCommGroup HMinus]
+  [inst_3 : InnerProductSpace ℝ HMinus] (transfer : HPlus ≃ₗᵢ[ℝ] HMinus) (kernel positiveTrial : HPlus),
+  ‖transfer kernel - transfer positiveTrial‖ = ‖kernel - positiveTrial‖
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_errorNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_faceNetLowerBound : ∀
+  {f low : SmoothPoincare.MasterTwo.PilotProductChart → ℝ},
+  ContinuousOn f (closure SmoothPoincare.MasterTwo.pilotProperPatch) →
+    (∀ z ∈ SmoothPoincare.MasterTwo.pilotProperPatch, ContDiffAt ℝ 2 f z) →
+      (∀ z ∈ SmoothPoincare.MasterTwo.pilotProperPatch, SmoothPoincare.MasterTwo.pilotProductLaplacian f z = 0) →
+        ∀ {E : ℝ},
+          E ≤ 1500000000 →
+            (∀
+                z ∈
+                  SmoothPoincare.MasterTwo.pilotProperPatchDiskFace ∪
+                    SmoothPoincare.MasterTwo.pilotProperPatchAngularFace,
+                |f z - low z| ≤ SmoothPoincare.MasterTwo.pilotAngularTailBudget E) →
+              ∀ {diskNet : Finset ↑SmoothPoincare.MasterTwo.pilotProperPatchDiskFace}
+                {angularNet : Finset ↑SmoothPoincare.MasterTwo.pilotProperPatchAngularFace}
+                {sampleDisk : ↑SmoothPoincare.MasterTwo.pilotProperPatchDiskFace → ℝ}
+                {sampleAngular : ↑SmoothPoincare.MasterTwo.pilotProperPatchAngularFace → ℝ}
+                {mDisk mAngular eDisk eAngular LDisk LAngular ηDisk ηAngular : ℝ},
+                0 ≤ LDisk →
+                  0 ≤ LAngular →
+                    (∀ x ∈ SmoothPoincare.MasterTwo.pilotProperPatchDiskFace, ∃ y ∈ diskNet, dist x ↑y ≤ ηDisk) →
+                      (∀ x ∈ SmoothPoincare.MasterTwo.pilotProperPatchAngularFace,
+                          ∃ y ∈ angularNet, dist x ↑y ≤ ηAngular) →
+                        (∀ y ∈ diskNet, mDisk ≤ sampleDisk y) →
+                          (∀ y ∈ angularNet, mAngular ≤ sampleAngular y) →
+                            (∀ y ∈ diskNet, sampleDisk y - eDisk ≤ low ↑y) →
+                              (∀ y ∈ angularNet, sampleAngular y - eAngular ≤ low ↑y) →
+                                (∀ x ∈ SmoothPoincare.MasterTwo.pilotProperPatchDiskFace,
+                                    ∀ y ∈ diskNet, low ↑y - low x ≤ LDisk * dist x ↑y) →
+                                  (∀ x ∈ SmoothPoincare.MasterTwo.pilotProperPatchAngularFace,
+                                      ∀ y ∈ angularNet, low ↑y - low x ≤ LAngular * dist x ↑y) →
+                                    ∀ z ∈ closure SmoothPoincare.MasterTwo.pilotProperPatch,
+                                      min (mDisk - eDisk - LDisk * ηDisk) (mAngular - eAngular - LAngular * ηAngular) -
+                                          1 / 256 <
+                                        f z
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_faceNetLowerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_observation : ∀ {HPlus : Type u_1} {HMinus : Type u_2}
+  [inst : NormedAddCommGroup HPlus] [inst_1 : InnerProductSpace ℝ HPlus] [inst_2 : NormedAddCommGroup HMinus]
+  [inst_3 : InnerProductSpace ℝ HMinus] (transfer : HPlus ≃ₗᵢ[ℝ] HMinus) {R : HPlus} {r : HMinus},
+  transfer R = -r →
+    ∀ (kernel positiveTrial : HPlus),
+      inner ℝ kernel R = -inner ℝ (transfer kernel) r ∧
+        |inner ℝ kernel R - -inner ℝ (transfer positiveTrial) r| ≤ ‖r‖ * ‖kernel - positiveTrial‖
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_outerNorm : ∀ {HMinus : Type u_1} [inst : NormedAddCommGroup HMinus]
+  [inst_1 : InnerProductSpace ℝ HMinus] {restricted direction : HMinus},
+  1 / 2 < inner ℝ restricted direction → ‖direction‖ < 5000 → 1 / 10000 < ‖restricted‖
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_outerNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_residual : ∀ {C : Type u_1} {HPlus : Type u_2} {HMinus : Type u_3}
+  [inst : AddCommGroup C] [inst_1 : Module ℝ C] [inst_2 : NormedAddCommGroup HPlus] [inst_3 : NormedSpace ℝ HPlus]
+  [inst_4 : CompleteSpace HPlus] [inst_5 : NormedAddCommGroup HMinus] [inst_6 : NormedSpace ℝ HMinus]
+  [inst_7 : CompleteSpace HMinus] (plus : C →ₗ[ℝ] HPlus) (minus : C →ₗ[ℝ] HMinus) (hPlus : DenseRange ⇑plus)
+  (hMinus : DenseRange ⇑minus) (hNorm : ∀ (c : C), ‖minus c‖ = ‖plus c‖) {ι : Type u_4} {filter : Filter ι}
+  [filter.NeBot] (cutoff : ι → C) {R : HPlus} {r : HMinus},
+  Filter.Tendsto (⇑plus ∘ cutoff) filter (nhds R) →
+    Filter.Tendsto (⇑minus ∘ cutoff) filter (nhds (-r)) →
+      (SmoothPoincare.MasterTwo.firstCapChiralTransfer plus minus hPlus hMinus hNorm) R = -r
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapChiralTransfer_separatedRadius : ∀ {HMinus : Type u_1}
+  [inst : NormedAddCommGroup HMinus] [inst_1 : InnerProductSpace ℝ HMinus] (w r cap exterior : HMinus),
+  inner ℝ cap exterior = 0 →
+    inner ℝ w exterior = 0 →
+      inner ℝ cap r = 0 →
+        w - inner ℝ w cap • cap ≠ 0 →
+          r - inner ℝ exterior r • exterior ≠ 0 →
+            have radius := ‖w - inner ℝ w cap • cap‖ * ‖r - inner ℝ exterior r • exterior‖;
+            |(-inner ℝ w r)| ≤ radius ∧ 0 < radius
+'SmoothPoincare.MasterTwo.firstCapChiralTransfer_separatedRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient : ∀ (u w : Fin 6 → ℝ),
+  SmoothPoincare.MasterTwo.flatCoordinateStar u = -u →
+    SmoothPoincare.MasterTwo.flatCoordinateStar w = -w →
+      ∫ (n : ↑(Metric.sphere 0 1)),
+          ((SmoothPoincare.MasterTwo.firstCapPoleContraction u fun i => (↑n).ofLp i) ⬝ᵥ
+              SmoothPoincare.MasterTwo.firstCapPoleContraction w fun i => (↑n).ofLp i) /
+            2 ∂SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure =
+        Real.pi ^ 2 / 2 * u ⬝ᵥ w
+'SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient_on_marked_frame : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel),
+  (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+    0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+      ∀ (u w : SmoothPoincare.MasterTwo.PoleTwoForm),
+        (d.scale p).formStar u = -u →
+          (d.scale p).formStar w = -w →
+            ∫ (n : ↑(Metric.sphere 0 1)),
+                (∑ j,
+                    u ![F ↑n, F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j)] *
+                      w ![F ↑n, F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j)]) /
+                  2 ∂SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure =
+              Real.pi ^ 2 / 2 * ((d.scale p).formMetric u) w
+'SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient_on_marked_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure : MeasureTheory.Measure ↑(Metric.sphere 0 1)
+'SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure_univ : SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure.real
+    Set.univ =
+  2 * Real.pi ^ 2
+'SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleContraction : (Fin 6 → ℝ) → (Fin 4 → ℝ) → Fin 4 → ℝ
+'SmoothPoincare.MasterTwo.firstCapPoleContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleContraction_apply : ∀ (u : SmoothPoincare.MasterTwo.PoleTwoForm)
+  (n : SmoothPoincare.MasterTwo.PoleModel) (j : Fin 4),
+  SmoothPoincare.MasterTwo.firstCapPoleContraction (SmoothPoincare.MasterTwo.flatCoordinateFormEquiv u)
+      (fun i => n.ofLp i) j =
+    u ![n, SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j]
+'SmoothPoincare.MasterTwo.firstCapPoleContraction_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleContraction_dotProduct : ∀ (u w : Fin 6 → ℝ) (n : Fin 4 → ℝ),
+  SmoothPoincare.MasterTwo.flatCoordinateStar u = -u →
+    SmoothPoincare.MasterTwo.flatCoordinateStar w = -w →
+      SmoothPoincare.MasterTwo.firstCapPoleContraction u n ⬝ᵥ SmoothPoincare.MasterTwo.firstCapPoleContraction w n =
+        n ⬝ᵥ n * u ⬝ᵥ w / 2
+'SmoothPoincare.MasterTwo.firstCapPoleContraction_dotProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapPoleContraction_on_marked_frame : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel),
+  (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+    0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+      ∀ (u w : SmoothPoincare.MasterTwo.PoleTwoForm),
+        (d.scale p).formStar u = -u →
+          (d.scale p).formStar w = -w →
+            ∀ (n : SmoothPoincare.MasterTwo.PoleModel),
+              ∑ j,
+                  u ![F n, F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j)] *
+                    w ![F n, F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j)] =
+                ‖n‖ ^ 2 * ((d.scale p).formMetric u) w / 2
+'SmoothPoincare.MasterTwo.firstCapPoleContraction_on_marked_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates : (SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ]
+    SmoothPoincare.MasterTwo.PoleModel) →
+  SmoothPoincare.MasterTwo.PoleTwoForm → Fin 6 → ℝ
+'SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapPoleFrame_metric : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel),
+  (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+    ∀ (u w : SmoothPoincare.MasterTwo.PoleTwoForm),
+      ((d.scale p).formMetric u) w =
+        SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates F u ⬝ᵥ
+          SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates F w
+'SmoothPoincare.MasterTwo.firstCapPoleFrame_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.firstCapPoleFrame_negative : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel),
+  (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+    0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+      ∀ (u : SmoothPoincare.MasterTwo.PoleTwoForm),
+        (d.scale p).formStar u = -u →
+          SmoothPoincare.MasterTwo.flatCoordinateStar (SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates F u) =
+            -SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates F u
+'SmoothPoincare.MasterTwo.firstCapPoleFrame_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPole_innerNormal_sign : ∀ (vol : SmoothPoincare.MasterTwo.PoleModel [⋀^Fin 4]→L[ℝ] ℝ)
+  (n : SmoothPoincare.MasterTwo.PoleModel) (tangents : Fin 3 → SmoothPoincare.MasterTwo.PoleModel),
+  vol (Matrix.vecCons (-n) tangents) = -vol (Matrix.vecCons n tangents)
+'SmoothPoincare.MasterTwo.firstCapPole_innerNormal_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.firstCapPole_innerTrace : ∀ (u w : Fin 6 → ℝ),
+  SmoothPoincare.MasterTwo.flatCoordinateStar w = -w →
+    -(u 0 * w 5 - u 1 * w 4 + u 2 * w 3) = u 0 * w 0 + u 1 * w 1 + u 2 * w 2
+'SmoothPoincare.MasterTwo.firstCapPole_innerTrace' depends on axioms: [propext, Classical.choice, Quot.sound]

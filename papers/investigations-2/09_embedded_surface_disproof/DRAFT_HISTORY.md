@@ -1,5 +1,9 @@
 # SP4-ESD draft history
 
+**1 December 2026 · Embedded reduced annulus and capped-dot obstruction on signed #75.** With the face collar and physical meridian at 17 fixed, the single turn about 6 bounds an embedded once-pierced bigon after omitting the dotted spectators. Restoring the capped old dot and upper together separates trial and control by 25 versus 5 Fox 5-colorings. For a one-piercing bigon retaining the old upper count, the old dot incurs an opposite-sign pair. [Assessed return](research-progress/handoffs/RETURN_SSR_E03_DRILLED_Y_20261201.md)
+
+**1 December 2026 · A fixed bigon on signed #75.** Two independently checked permutation representations force three trefoil piercings on the prescribed boundary. A shorter return gives a one-piercing disk map with both saddle curves clear. At that stage embedded support was open. [Assessed return](research-progress/handoffs/RETURN_SSR_E03_PIERCED_20261201.md)
+
 **30 November 2026 · Signed #75 dot clearance.** The carried disk keeps both inherited dot pairs. Clearing $U_1$ forces at least four trefoil hits, and the three measured graph disks each have at least three upper passages. [Recognition return](research-progress/handoffs/RETURN_SSR_E03_DOT_BIGON_20261130.md)
 
 **30 November 2026 · Signed #75 after both saddles.** On the 128-crossing postband diagram the same carried disk sees exactly two punctures on each surviving dot, two on the trefoil, one on the upper saddle and zero on the lower saddle. The meridian control leaves a clean passage undecided. [Recognition return](research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)

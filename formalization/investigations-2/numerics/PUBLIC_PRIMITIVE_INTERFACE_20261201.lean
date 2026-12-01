@@ -1,0 +1,163 @@
+import SmoothPoincare
+
+/-! Types and axiom dependencies exported by the twelve milestone modules.
+Prepared for Edward B. Baker III with OpenAI Codex, 1 December 2026 (America/New_York).
+Baseline 6945e9e9 and the relative-boundary working tree. Actual serving settings unavailable. -/
+
+/- SmoothPoincare.MasterTwo.SmoothPeriodCochainPrimitive (8 public declarations) -/
+#check @SmoothPoincare.MasterTwo.boundary_comp_smoothRealCochainOfUnitValues
+#print axioms SmoothPoincare.MasterTwo.boundary_comp_smoothRealCochainOfUnitValues
+#check @SmoothPoincare.MasterTwo.exists_cochainPrimitive_of_comp_iCycles_eq_zero
+#print axioms SmoothPoincare.MasterTwo.exists_cochainPrimitive_of_comp_iCycles_eq_zero
+#check @SmoothPoincare.MasterTwo.exists_realCochainPrimitive_of_comp_iCycles_eq_zero
+#print axioms SmoothPoincare.MasterTwo.exists_realCochainPrimitive_of_comp_iCycles_eq_zero
+#check @SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive
+#print axioms SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive
+#check @SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive_linear_coefficients
+#print axioms SmoothPoincare.MasterTwo.exists_smoothPeriodCochainPrimitive_linear_coefficients
+#check @SmoothPoincare.MasterTwo.simplex_comp_smoothRealCochainOfUnitValues
+#print axioms SmoothPoincare.MasterTwo.simplex_comp_smoothRealCochainOfUnitValues
+#check @SmoothPoincare.MasterTwo.smoothPeriodCochainPrimitive_of_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.smoothPeriodCochainPrimitive_of_exteriorDerivative
+#check @SmoothPoincare.MasterTwo.smoothRealCochainOfUnitValues
+#print axioms SmoothPoincare.MasterTwo.smoothRealCochainOfUnitValues
+
+/- SmoothPoincare.MasterTwo.SmallTriangleDetection (4 public declarations) -/
+#check @SmoothPoincare.MasterTwo.differentialForm_two_eq_of_integrateSmoothRealSingularChains_eq
+#print axioms SmoothPoincare.MasterTwo.differentialForm_two_eq_of_integrateSmoothRealSingularChains_eq
+#check @SmoothPoincare.MasterTwo.differentialForm_two_eq_of_triangle_integrals
+#print axioms SmoothPoincare.MasterTwo.differentialForm_two_eq_of_triangle_integrals
+#check @SmoothPoincare.MasterTwo.differentialForm_two_eq_zero_of_triangle_integrals
+#print axioms SmoothPoincare.MasterTwo.differentialForm_two_eq_zero_of_triangle_integrals
+#check @SmoothPoincare.MasterTwo.exteriorDerivative_eq_of_integrated_coboundary
+#print axioms SmoothPoincare.MasterTwo.exteriorDerivative_eq_of_integrated_coboundary
+
+/- SmoothPoincare.MasterTwo.LocalTwoFormPrimitive (5 public declarations) -/
+#check @SmoothPoincare.MasterTwo.exists_chartTwoFormPrimitive
+#print axioms SmoothPoincare.MasterTwo.exists_chartTwoFormPrimitive
+#check @SmoothPoincare.MasterTwo.exists_localTwoFormPrimitive
+#print axioms SmoothPoincare.MasterTwo.exists_localTwoFormPrimitive
+#check @SmoothPoincare.MasterTwo.exists_twoFormPrimitive_on_ball
+#print axioms SmoothPoincare.MasterTwo.exists_twoFormPrimitive_on_ball
+#check @SmoothPoincare.MasterTwo.radialTwoFormPrimitive
+#print axioms SmoothPoincare.MasterTwo.radialTwoFormPrimitive
+#check @SmoothPoincare.MasterTwo.radialTwoFormPrimitive_spec
+#print axioms SmoothPoincare.MasterTwo.radialTwoFormPrimitive_spec
+
+/- SmoothPoincare.MasterTwo.PrimitiveGermExtension (3 public declarations) -/
+#check @SmoothPoincare.MasterTwo.chartDifferentialForm
+#print axioms SmoothPoincare.MasterTwo.chartDifferentialForm
+#check @SmoothPoincare.MasterTwo.exists_ambientOneFormPrimitive_germ_of_chart
+#print axioms SmoothPoincare.MasterTwo.exists_ambientOneFormPrimitive_germ_of_chart
+#check @SmoothPoincare.MasterTwo.exists_ambientOneForm_germ_of_chart
+#print axioms SmoothPoincare.MasterTwo.exists_ambientOneForm_germ_of_chart
+
+/- SmoothPoincare.MasterTwo.ContractingChartCover (2 public declarations) -/
+#check @SmoothPoincare.MasterTwo.exists_finite_contracting_chart_primitive_cover
+#print axioms SmoothPoincare.MasterTwo.exists_finite_contracting_chart_primitive_cover
+#check @SmoothPoincare.MasterTwo.exists_open_smoothLocalContraction_subset
+#print axioms SmoothPoincare.MasterTwo.exists_open_smoothLocalContraction_subset
+
+/- SmoothPoincare.MasterTwo.ChartPeriodPotential (6 public declarations) -/
+#check @SmoothPoincare.MasterTwo.chartPeriod_edge_increment
+#print axioms SmoothPoincare.MasterTwo.chartPeriod_edge_increment
+#check @SmoothPoincare.MasterTwo.chartPeriod_endpointPotential
+#print axioms SmoothPoincare.MasterTwo.chartPeriod_endpointPotential
+#check @SmoothPoincare.MasterTwo.edgeCochainValue
+#print axioms SmoothPoincare.MasterTwo.edgeCochainValue
+#check @SmoothPoincare.MasterTwo.edgeFacePoint
+#print axioms SmoothPoincare.MasterTwo.edgeFacePoint
+#check @SmoothPoincare.MasterTwo.supported_edge_cocycle_is_vertex_coboundary
+#print axioms SmoothPoincare.MasterTwo.supported_edge_cocycle_is_vertex_coboundary
+#check @SmoothPoincare.MasterTwo.supported_integral_eq_of_eqOn
+#print axioms SmoothPoincare.MasterTwo.supported_integral_eq_of_eqOn
+
+/- SmoothPoincare.MasterTwo.SmoothEdgePotential (3 public declarations) -/
+#check @SmoothPoincare.MasterTwo.exists_period_edge_of_smooth_path
+#print axioms SmoothPoincare.MasterTwo.exists_period_edge_of_smooth_path
+#check @SmoothPoincare.MasterTwo.integral_path_of_local_potential
+#print axioms SmoothPoincare.MasterTwo.integral_path_of_local_potential
+#check @SmoothPoincare.MasterTwo.smooth_of_period_edge_increment
+#print axioms SmoothPoincare.MasterTwo.smooth_of_period_edge_increment
+
+/- SmoothPoincare.MasterTwo.PeriodOverlapRegularity (2 public declarations) -/
+#check @SmoothPoincare.MasterTwo.exists_smooth_period_overlap_gauges
+#print axioms SmoothPoincare.MasterTwo.exists_smooth_period_overlap_gauges
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_sub
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_sub
+
+/- SmoothPoincare.MasterTwo.SmoothPrimitiveDescent (7 public declarations) -/
+#check @SmoothPoincare.MasterTwo.exists_smoothForm_of_open_cover
+#print axioms SmoothPoincare.MasterTwo.exists_smoothForm_of_open_cover
+#check @SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_ambient_overlap_potentials
+#print axioms SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_ambient_overlap_potentials
+#check @SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_overlap_cocycle
+#print axioms SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_overlap_cocycle
+#check @SmoothPoincare.MasterTwo.restrictSmoothForm
+#print axioms SmoothPoincare.MasterTwo.restrictSmoothForm
+#check @SmoothPoincare.MasterTwo.restrictSmoothFormOfLE
+#print axioms SmoothPoincare.MasterTwo.restrictSmoothFormOfLE
+#check @SmoothPoincare.MasterTwo.restrictSmoothFormOfLE_apply
+#print axioms SmoothPoincare.MasterTwo.restrictSmoothFormOfLE_apply
+#check @SmoothPoincare.MasterTwo.restrictSmoothForm_apply
+#print axioms SmoothPoincare.MasterTwo.restrictSmoothForm_apply
+
+/- SmoothPoincare.MasterTwo.CompactPeriodPrimitive (5 public declarations) -/
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_fredholm_persistence_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_fredholm_persistence_on_normal_end
+#check @SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData
+#print axioms SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData
+#check @SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_zero_periods
+#print axioms SmoothPoincare.MasterTwo.exists_smoothPrimitive_of_zero_periods
+#check @SmoothPoincare.MasterTwo.isZero_compact_deRham_two_of_sphereType
+#print axioms SmoothPoincare.MasterTwo.isZero_compact_deRham_two_of_sphereType
+#check @SmoothPoincare.MasterTwo.smooth_exact_iff_zero_periods
+#print axioms SmoothPoincare.MasterTwo.smooth_exact_iff_zero_periods
+
+/- SmoothPoincare.MasterTwo.FirstCapInterfaceObservation (9 public declarations) -/
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_apply
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_apply
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_endCharge
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_endCharge
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_errorNorm
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_errorNorm
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_faceNetLowerBound
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_faceNetLowerBound
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_observation
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_observation
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_outerNorm
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_outerNorm
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_residual
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_residual
+#check @SmoothPoincare.MasterTwo.firstCapChiralTransfer_separatedRadius
+#print axioms SmoothPoincare.MasterTwo.firstCapChiralTransfer_separatedRadius
+
+/- SmoothPoincare.MasterTwo.FirstCapPoleSymbol (13 public declarations) -/
+#check @SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient
+#check @SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient_on_marked_frame
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleAngularCoefficient_on_marked_frame
+#check @SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure
+#check @SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure_univ
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleAngularMeasure_univ
+#check @SmoothPoincare.MasterTwo.firstCapPoleContraction
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleContraction
+#check @SmoothPoincare.MasterTwo.firstCapPoleContraction_apply
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleContraction_apply
+#check @SmoothPoincare.MasterTwo.firstCapPoleContraction_dotProduct
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleContraction_dotProduct
+#check @SmoothPoincare.MasterTwo.firstCapPoleContraction_on_marked_frame
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleContraction_on_marked_frame
+#check @SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleFrameCoordinates
+#check @SmoothPoincare.MasterTwo.firstCapPoleFrame_metric
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleFrame_metric
+#check @SmoothPoincare.MasterTwo.firstCapPoleFrame_negative
+#print axioms SmoothPoincare.MasterTwo.firstCapPoleFrame_negative
+#check @SmoothPoincare.MasterTwo.firstCapPole_innerNormal_sign
+#print axioms SmoothPoincare.MasterTwo.firstCapPole_innerNormal_sign
+#check @SmoothPoincare.MasterTwo.firstCapPole_innerTrace
+#print axioms SmoothPoincare.MasterTwo.firstCapPole_innerTrace

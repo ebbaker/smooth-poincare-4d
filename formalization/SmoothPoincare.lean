@@ -444,5 +444,16 @@ import SmoothPoincare.MasterTwo.RetainedAngularEnclosure
 import SmoothPoincare.MasterTwo.CompactDegreeTwoInverse
 import SmoothPoincare.MasterTwo.CompactPeriodStokes
 import SmoothPoincare.MasterTwo.FirstCapResidualMeasurement
+import SmoothPoincare.MasterTwo.SimplexPeriodInverse
+import SmoothPoincare.MasterTwo.FirstCapLocalizedObservation
+
+-- Relative fillings on the compact carrier and the coupled first-cap observation.
+import SmoothPoincare.MasterTwo.CompactRelativePeriodInverse
+import SmoothPoincare.MasterTwo.CompactPeriodPrimitive
+import SmoothPoincare.MasterTwo.SmallTriangleDetection
+import SmoothPoincare.MasterTwo.ExteriorChordalPatch
+import SmoothPoincare.MasterTwo.ExteriorCoupledObservation
+import SmoothPoincare.MasterTwo.FirstCapPoleSymbol
+import SmoothPoincare.MasterTwo.FirstCapInterfaceObservation
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

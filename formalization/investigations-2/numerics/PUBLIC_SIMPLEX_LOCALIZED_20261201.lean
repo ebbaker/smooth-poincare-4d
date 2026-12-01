@@ -1,0 +1,278 @@
+import SmoothPoincare
+
+/-! Public types and axiom dependencies for the compact period and first-cap milestone.
+Prepared for Edward B. Baker III with OpenAI Codex assistance, 1 December 2026.
+Input 6945e9e. Generated inventory includes all public declarations in the twelve audited modules. -/
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.casesOn
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.casesOn
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.cycles_integrate_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.cycles_integrate_exteriorDerivative
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.detect
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.detect
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyπ_comp_homologyPeriod
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyπ_comp_homologyPeriod
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.injective_homology_two
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.injective_homology_two
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.mk
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.mk
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.rec
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.rec
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.recOn
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.recOn
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_one
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_one
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_two
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_two
+
+#check @SmoothPoincare.MasterTwo.barycentricWeights
+#print axioms SmoothPoincare.MasterTwo.barycentricWeights
+
+#check @SmoothPoincare.MasterTwo.compactPeriodRealCoefficients
+#print axioms SmoothPoincare.MasterTwo.compactPeriodRealCoefficients
+
+#check @SmoothPoincare.MasterTwo.contMDiff_barycentricWeights
+#print axioms SmoothPoincare.MasterTwo.contMDiff_barycentricWeights
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_zero
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_zero
+
+#check @SmoothPoincare.MasterTwo.isCompact_reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.isCompact_reducedBarycentricSimplex
+
+#check @SmoothPoincare.MasterTwo.reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.reducedBarycentricSimplex
+
+#check @SmoothPoincare.MasterTwo.simplexAmbientMap
+#print axioms SmoothPoincare.MasterTwo.simplexAmbientMap
+
+#check @SmoothPoincare.MasterTwo.simplexAmbientMap_weights
+#print axioms SmoothPoincare.MasterTwo.simplexAmbientMap_weights
+
+#check @SmoothPoincare.MasterTwo.simplexPoint
+#print axioms SmoothPoincare.MasterTwo.simplexPoint
+
+#check @SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains
+
+#check @SmoothPoincare.MasterTwo.smoothRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularChains
+
+#check @SmoothPoincare.MasterTwo.smoothRealSingularInclusion
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularInclusion
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam_smoothOn
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam_smoothOn
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSubcomplex
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSubcomplex
+
+#check @SmoothPoincare.MasterTwo.uniqueDiffOn_reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.uniqueDiffOn_reducedBarycentricSimplex
+
+#check @SmoothPoincare.MasterTwo.contMDiff_reducedSimplexFace
+#print axioms SmoothPoincare.MasterTwo.contMDiff_reducedSimplexFace
+
+#check @SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace
+#print axioms SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace
+
+#check @SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_one
+#print axioms SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_one
+
+#check @SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_three
+#print axioms SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_three
+
+#check @SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_two
+#print axioms SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_two
+
+#check @SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_zero
+#print axioms SmoothPoincare.MasterTwo.fderiv_reducedSimplexFace_tetrahedron_zero
+
+#check @SmoothPoincare.MasterTwo.mapsTo_reducedSimplexFace
+#print axioms SmoothPoincare.MasterTwo.mapsTo_reducedSimplexFace
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFaceLinearPart
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFaceLinearPart
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_eq_linearPart_add
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_eq_linearPart_add
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_segment_one
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_segment_one
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_segment_zero
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_segment_zero
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_one
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_one
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_three
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_three
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_two
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_two
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_zero
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_tetrahedron_zero
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_one
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_one
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_two
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_two
+
+#check @SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_zero
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexFace_triangle_zero
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam_exists_extension
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam_exists_extension
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam_face
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam_face
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_one
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_one
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_one
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_one
+
+#check @SmoothPoincare.MasterTwo.firstCapB08_localized_retainedBound
+#print axioms SmoothPoincare.MasterTwo.firstCapB08_localized_retainedBound
+
+#check @SmoothPoincare.MasterTwo.firstCapCompactChiralPairings_eq
+#print axioms SmoothPoincare.MasterTwo.firstCapCompactChiralPairings_eq
+
+#check @SmoothPoincare.MasterTwo.firstCapCompactTrial_projectedCancellation
+#print axioms SmoothPoincare.MasterTwo.firstCapCompactTrial_projectedCancellation
+
+#check @SmoothPoincare.MasterTwo.firstCapLocalizedObservation_faceNetLowerBound
+#print axioms SmoothPoincare.MasterTwo.firstCapLocalizedObservation_faceNetLowerBound
+
+#check @SmoothPoincare.MasterTwo.firstCapLocalizedTrial_half_lt
+#print axioms SmoothPoincare.MasterTwo.firstCapLocalizedTrial_half_lt
+
+#check @SmoothPoincare.MasterTwo.firstCapOrthogonalObservation_uniformBound
+#print axioms SmoothPoincare.MasterTwo.firstCapOrthogonalObservation_uniformBound
+
+#check @SmoothPoincare.MasterTwo.firstCapProjectedObservation_absBound
+#print axioms SmoothPoincare.MasterTwo.firstCapProjectedObservation_absBound
+
+#check @SmoothPoincare.MasterTwo.integral_partial_reducedSimplex
+#print axioms SmoothPoincare.MasterTwo.integral_partial_reducedSimplex
+
+#check @SmoothPoincare.MasterTwo.integral_reducedSimplex_slice
+#print axioms SmoothPoincare.MasterTwo.integral_reducedSimplex_slice
+
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_smooth_period_detection_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_smooth_period_detection_on_normal_end
+
+#check @SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_smoothComparison
+#print axioms SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_smoothComparison
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_one
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_one
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_three
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_three
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_two
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_two
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_zero
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_tetrahedron_face_zero
+
+#check @SmoothPoincare.MasterTwo.integral_divergence_reducedBarycentricSimplex_three
+#print axioms SmoothPoincare.MasterTwo.integral_divergence_reducedBarycentricSimplex_three
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_two
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_two
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_two
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_stokes_two
+
+#check @SmoothPoincare.MasterTwo.integral_reducedBarycentricSimplex_one
+#print axioms SmoothPoincare.MasterTwo.integral_reducedBarycentricSimplex_one
+
+#check @SmoothPoincare.MasterTwo.mem_reducedBarycentricSimplex_one_iff
+#print axioms SmoothPoincare.MasterTwo.mem_reducedBarycentricSimplex_one_iff
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_edge
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_edge
+
+#check @SmoothPoincare.MasterTwo.integral_green_reducedBarycentricSimplex_two
+#print axioms SmoothPoincare.MasterTwo.integral_green_reducedBarycentricSimplex_two
+
+#check @SmoothPoincare.MasterTwo.measurableSet_reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.measurableSet_reducedBarycentricSimplex
+
+#check @SmoothPoincare.MasterTwo.simplexPullbackComponent
+#print axioms SmoothPoincare.MasterTwo.simplexPullbackComponent
+
+#check @SmoothPoincare.MasterTwo.simplexPullbackComponent_contDiffOn
+#print axioms SmoothPoincare.MasterTwo.simplexPullbackComponent_contDiffOn
+
+#check @SmoothPoincare.MasterTwo.simplexPullbackEval
+#print axioms SmoothPoincare.MasterTwo.simplexPullbackEval
+
+#check @SmoothPoincare.MasterTwo.simplexPullbackEval_contDiffOn
+#print axioms SmoothPoincare.MasterTwo.simplexPullbackEval_contDiffOn
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral_exteriorDerivative
+
+#check @SmoothPoincare.MasterTwo.smoothSingularTetrahedronIntegral_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.smoothSingularTetrahedronIntegral_exteriorDerivative
+
+#check @SmoothPoincare.MasterTwo.smoothSingularTriangleIntegral_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.smoothSingularTriangleIntegral_exteriorDerivative
+
+#check @SmoothPoincare.MasterTwo.tetrahedronPullbackComponent
+#print axioms SmoothPoincare.MasterTwo.tetrahedronPullbackComponent
+
+#check @SmoothPoincare.MasterTwo.tetrahedronPullbackComponent_contDiffOn
+#print axioms SmoothPoincare.MasterTwo.tetrahedronPullbackComponent_contDiffOn

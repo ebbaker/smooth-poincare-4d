@@ -1,5 +1,11 @@
 # Overall formalization milestones
 
+- **1 December 2026 · Compact degree-two exactness and E54.** The public applications include the first-edition carrier and all three E54 routes. [Handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md)
+
+- **1 December 2026 · E54 and the actual smooth-boundary application.** Replayed the three E54 routes and the marked inverse on the first-edition carrier, with the compact geometric comparison checked at its stated scope. [Two-edition review](../investigations-2/reviews/RELATIVE_BOUNDARY_REPLAY_20261201.md)
+
+- **1 December 2026 · E54 and the reduced smooth comparison.** Verified the original marked inverse at $-1$ on the first-edition carrier after proving simplex Stokes in both required degrees. Replayed the three E54 applications. [Verification](../investigations-2/numerics/SIMPLEX_LOCALIZED_VERIFICATION_20261201.md)
+
 - **30 November 2026 · Compact periods on the first-edition carrier.** Reapplied the three E54 routes with the two-edition compact-period client. [Independent review](../investigations-2/reviews/COMPACT_TWO_FIRST_CAP_REPLAY_20261130.md)
 
 - **30 November 2026 · E54 and the marked puncture.** The common public replay checks the switch, marked attachment, Euclidean cap and punctured degree one for the first edition’s homotopy-sphere carrier. [Independent applications](../investigations-2/reviews/PUNCTURE_RETAINED_ANGULAR_REPLAY_20261130.md)

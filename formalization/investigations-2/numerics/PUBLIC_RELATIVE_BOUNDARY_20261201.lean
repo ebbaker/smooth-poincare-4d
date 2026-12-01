@@ -1,0 +1,414 @@
+import SmoothPoincare
+
+/-! Public types and axiom dependencies for the relative boundary and exterior first-cap milestone.
+Prepared for Edward B. Baker III with OpenAI Codex assistance, 1 December 2026, at 6945e9e.
+The compiled inventory covers every public declaration in the 24 affected modules. -/
+
+#check @SmoothPoincare.MasterTwo.ClosedSimplexCylinder
+#print axioms SmoothPoincare.MasterTwo.ClosedSimplexCylinder
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.boundaryFace
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.boundaryFace
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.boundary_sum
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.boundary_sum
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.casesOn
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.casesOn
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.commonFace
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.commonFace
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.ctorIdx
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.inj
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.inj
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.injEq
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.noConfusion
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.noConfusion
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.noConfusionType
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.rec
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.rec
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.recOn
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.recOn
+#check @SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.tetra
+#print axioms SmoothPoincare.MasterTwo.FiniteSmoothTetrahedra.tetra
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_period_detection_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_period_detection_on_normal_end
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_relative_boundary_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_relative_boundary_on_normal_end
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.endpoint_face
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.endpoint_face
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.eq_face_track
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.eq_face_track
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.finiteSmoothTetrahedra
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.finiteSmoothTetrahedra
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.stationary_face
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.RespectsFaces.stationary_face
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.casesOn
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.casesOn
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.ctorIdx
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.endpoint
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.endpoint
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.endpoint_of_smooth
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.endpoint_of_smooth
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.finish
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.finish
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.inj
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.inj
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.injEq
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.noConfusion
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.noConfusion
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.noConfusionType
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.rec
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.rec
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.recOn
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.recOn
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.start
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.start
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.stationary
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.stationary
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.track
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.track
+#check @SmoothPoincare.MasterTwo.RelativeSimplexTracks.zero
+#print axioms SmoothPoincare.MasterTwo.RelativeSimplexTracks.zero
+#check @SmoothPoincare.MasterTwo.SmoothBoundaryFillingTwo
+#print axioms SmoothPoincare.MasterTwo.SmoothBoundaryFillingTwo
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.at_one
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.at_one
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.at_zero
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.at_zero
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.casesOn
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.casesOn
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.center
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.center
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.centerSimplex
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.centerSimplex
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.center_mem
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.center_mem
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.ctorIdx
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.domain
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.domain
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.isZero_homology
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.isZero_homology
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.mk
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.mk
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.inj
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.inj
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.injEq
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.noConfusion
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.noConfusion
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.noConfusionType
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.ofConvex
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.ofConvex
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.ofConvexCoordinates
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.ofConvexCoordinates
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.open_domain
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.open_domain
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.product_subset_domain
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.product_subset_domain
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.rec
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.rec
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.recOn
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.recOn
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.run
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.run
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.simplicialHomotopy
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.simplicialHomotopy
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.smooth
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.smooth
+#check @SmoothPoincare.MasterTwo.SmoothLocalContraction.stays
+#print axioms SmoothPoincare.MasterTwo.SmoothLocalContraction.stays
+#check @SmoothPoincare.MasterTwo.barycentricWeights_reducedSimplexVertexSwap
+#print axioms SmoothPoincare.MasterTwo.barycentricWeights_reducedSimplexVertexSwap
+#check @SmoothPoincare.MasterTwo.closedSimplexFaces
+#print axioms SmoothPoincare.MasterTwo.closedSimplexFaces
+#check @SmoothPoincare.MasterTwo.closedSimplexFaces_has_local_extension
+#print axioms SmoothPoincare.MasterTwo.closedSimplexFaces_has_local_extension
+#check @SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_detection
+#print axioms SmoothPoincare.MasterTwo.compactDegreeTwoPeriodData_of_detection
+#check @SmoothPoincare.MasterTwo.contDiff_reducedSimplexVertexSwap
+#print axioms SmoothPoincare.MasterTwo.contDiff_reducedSimplexVertexSwap
+#check @SmoothPoincare.MasterTwo.continuousParent_face_compare
+#print axioms SmoothPoincare.MasterTwo.continuousParent_face_compare
+#check @SmoothPoincare.MasterTwo.continuousRealSingularChain_decompose
+#print axioms SmoothPoincare.MasterTwo.continuousRealSingularChain_decompose
+#check @SmoothPoincare.MasterTwo.continuousRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.continuousRealSingularChains
+#check @SmoothPoincare.MasterTwo.continuousReducedSimplexExtension
+#print axioms SmoothPoincare.MasterTwo.continuousReducedSimplexExtension
+#check @SmoothPoincare.MasterTwo.continuousReducedSimplexExtension_apply_coe
+#print axioms SmoothPoincare.MasterTwo.continuousReducedSimplexExtension_apply_coe
+#check @SmoothPoincare.MasterTwo.continuousSingularZero_smooth
+#print axioms SmoothPoincare.MasterTwo.continuousSingularZero_smooth
+#check @SmoothPoincare.MasterTwo.continuousSingular_face_eval_eq
+#print axioms SmoothPoincare.MasterTwo.continuousSingular_face_eval_eq
+#check @SmoothPoincare.MasterTwo.continuous_reducedBarycentricRetraction
+#print axioms SmoothPoincare.MasterTwo.continuous_reducedBarycentricRetraction
+#check @SmoothPoincare.MasterTwo.continuous_simplexTrackFirstHalf
+#print axioms SmoothPoincare.MasterTwo.continuous_simplexTrackFirstHalf
+#check @SmoothPoincare.MasterTwo.exists_compact_smooth_simplex_retraction
+#print axioms SmoothPoincare.MasterTwo.exists_compact_smooth_simplex_retraction
+#check @SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_cornerFaces
+#print axioms SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_cornerFaces
+#check @SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_reducedSimplexCornerFaces
+#print axioms SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_reducedSimplexCornerFaces
+#check @SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_reducedSimplexFaces
+#print axioms SmoothPoincare.MasterTwo.exists_contDiffOn_eqOn_reducedSimplexFaces
+#check @SmoothPoincare.MasterTwo.exists_continuous_eqOn_nhds_of_dist_eqOn
+#print axioms SmoothPoincare.MasterTwo.exists_continuous_eqOn_nhds_of_dist_eqOn
+#check @SmoothPoincare.MasterTwo.exists_continuous_simplexCylinder_extension
+#print axioms SmoothPoincare.MasterTwo.exists_continuous_simplexCylinder_extension
+#check @SmoothPoincare.MasterTwo.exists_continuous_smoothNear_boundary_in_tube
+#print axioms SmoothPoincare.MasterTwo.exists_continuous_smoothNear_boundary_in_tube
+#check @SmoothPoincare.MasterTwo.exists_finite_simplex_presentation
+#print axioms SmoothPoincare.MasterTwo.exists_finite_simplex_presentation
+#check @SmoothPoincare.MasterTwo.exists_pos_barycentricWeight
+#print axioms SmoothPoincare.MasterTwo.exists_pos_barycentricWeight
+#check @SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_next
+#print axioms SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_next
+#check @SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_one
+#print axioms SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_one
+#check @SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_succ
+#print axioms SmoothPoincare.MasterTwo.exists_relativeSimplexTracks_succ
+#check @SmoothPoincare.MasterTwo.exists_relative_smooth_singular_simplex
+#print axioms SmoothPoincare.MasterTwo.exists_relative_smooth_singular_simplex
+#check @SmoothPoincare.MasterTwo.exists_relative_smooth_singular_simplex_full
+#print axioms SmoothPoincare.MasterTwo.exists_relative_smooth_singular_simplex_full
+#check @SmoothPoincare.MasterTwo.exists_simplexCylinder_extension_of_faces
+#print axioms SmoothPoincare.MasterTwo.exists_simplexCylinder_extension_of_faces
+#check @SmoothPoincare.MasterTwo.exists_simplexCylinder_retraction
+#print axioms SmoothPoincare.MasterTwo.exists_simplexCylinder_retraction
+#check @SmoothPoincare.MasterTwo.exists_singularSimplexHomotopy_of_double_face_homotopies
+#print axioms SmoothPoincare.MasterTwo.exists_singularSimplexHomotopy_of_double_face_homotopies
+#check @SmoothPoincare.MasterTwo.exists_singularSimplexHomotopy_of_face_homotopies
+#print axioms SmoothPoincare.MasterTwo.exists_singularSimplexHomotopy_of_face_homotopies
+#check @SmoothPoincare.MasterTwo.exists_smoothReducedSimplexBoundaryExtension_of_local
+#print axioms SmoothPoincare.MasterTwo.exists_smoothReducedSimplexBoundaryExtension_of_local
+#check @SmoothPoincare.MasterTwo.exists_smoothSimplex_constantTrack
+#print axioms SmoothPoincare.MasterTwo.exists_smoothSimplex_constantTrack
+#check @SmoothPoincare.MasterTwo.exists_smoothSingularSimplexParam_ofExtension
+#print axioms SmoothPoincare.MasterTwo.exists_smoothSingularSimplexParam_ofExtension
+#check @SmoothPoincare.MasterTwo.exists_smoothSupported_boundary_two
+#print axioms SmoothPoincare.MasterTwo.exists_smoothSupported_boundary_two
+#check @SmoothPoincare.MasterTwo.exists_smoothSupported_boundary_two_of_continuous_boundary
+#print axioms SmoothPoincare.MasterTwo.exists_smoothSupported_boundary_two_of_continuous_boundary
+#check @SmoothPoincare.MasterTwo.exists_smoothVectorExtension_of_local
+#print axioms SmoothPoincare.MasterTwo.exists_smoothVectorExtension_of_local
+#check @SmoothPoincare.MasterTwo.exists_smooth_extension_of_closedSimplexFaces
+#print axioms SmoothPoincare.MasterTwo.exists_smooth_extension_of_closedSimplexFaces
+#check @SmoothPoincare.MasterTwo.exists_smooth_extension_of_smoothSingularFaces
+#print axioms SmoothPoincare.MasterTwo.exists_smooth_extension_of_smoothSingularFaces
+#check @SmoothPoincare.MasterTwo.exists_standardSimplex_common_face_preimage
+#print axioms SmoothPoincare.MasterTwo.exists_standardSimplex_common_face_preimage
+#check @SmoothPoincare.MasterTwo.exists_standardSimplex_face_preimage
+#print axioms SmoothPoincare.MasterTwo.exists_standardSimplex_face_preimage
+#check @SmoothPoincare.MasterTwo.exteriorChordalCoefficient
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalCoefficient
+#check @SmoothPoincare.MasterTwo.exteriorChordalPolarCoefficient
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalPolarCoefficient
+#check @SmoothPoincare.MasterTwo.exteriorChordalPolarOperator
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalPolarOperator
+#check @SmoothPoincare.MasterTwo.exteriorChordalPolarOperator_eq_reduced
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalPolarOperator_eq_reduced
+#check @SmoothPoincare.MasterTwo.exteriorChordalPolarOperator_neg_on_patch
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalPolarOperator_neg_on_patch
+#check @SmoothPoincare.MasterTwo.exteriorChordalReducedOperator
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalReducedOperator
+#check @SmoothPoincare.MasterTwo.exteriorChordalReducedOperator_neg
+#print axioms SmoothPoincare.MasterTwo.exteriorChordalReducedOperator_neg
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservationRadius
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservationRadius
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_absCentre_le_radius
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_absCentre_le_radius
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_centre_ne_zero
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_centre_ne_zero
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_disjointDirections
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_disjointDirections
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_gap_of_unused_energy
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_gap_of_unused_energy
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_noStrictFaceMargin
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_noStrictFaceMargin
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_radiusSq_sub_centreSq
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_radiusSq_sub_centreSq
+#check @SmoothPoincare.MasterTwo.exteriorCoupledObservation_radius_eq_absCentre_iff
+#print axioms SmoothPoincare.MasterTwo.exteriorCoupledObservation_radius_eq_absCentre_iff
+#check @SmoothPoincare.MasterTwo.finiteSmoothTetrahedra_of_smooth_faces
+#print axioms SmoothPoincare.MasterTwo.finiteSmoothTetrahedra_of_smooth_faces
+#check @SmoothPoincare.MasterTwo.isClosed_closedSimplexFaces
+#print axioms SmoothPoincare.MasterTwo.isClosed_closedSimplexFaces
+#check @SmoothPoincare.MasterTwo.mapsTo_reducedSimplexVertexSwap
+#print axioms SmoothPoincare.MasterTwo.mapsTo_reducedSimplexVertexSwap
+#check @SmoothPoincare.MasterTwo.mapsTo_zeroCornerCoordinate_reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.mapsTo_zeroCornerCoordinate_reducedBarycentricSimplex
+#check @SmoothPoincare.MasterTwo.mono_smoothRealSingularHomologyMap_two_iff
+#print axioms SmoothPoincare.MasterTwo.mono_smoothRealSingularHomologyMap_two_iff
+#check @SmoothPoincare.MasterTwo.mono_smoothRealSingularHomologyMap_two_of_compact
+#print axioms SmoothPoincare.MasterTwo.mono_smoothRealSingularHomologyMap_two_of_compact
+#check @SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder
+#print axioms SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder
+#check @SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder_boundary_of_smooth_boundary
+#print axioms SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder_boundary_of_smooth_boundary
+#check @SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder_comp_boundary_comp_projection
+#print axioms SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder_comp_boundary_comp_projection
+#check @SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder_comp_projection
+#print axioms SmoothPoincare.MasterTwo.nonsmoothRealSingularRemainder_comp_projection
+#check @SmoothPoincare.MasterTwo.reducedBarycentricRetraction
+#print axioms SmoothPoincare.MasterTwo.reducedBarycentricRetraction
+#check @SmoothPoincare.MasterTwo.reducedBarycentricRetraction_apply_coe
+#print axioms SmoothPoincare.MasterTwo.reducedBarycentricRetraction_apply_coe
+#check @SmoothPoincare.MasterTwo.reducedBarycentricRetraction_coe_of_mem
+#print axioms SmoothPoincare.MasterTwo.reducedBarycentricRetraction_coe_of_mem
+#check @SmoothPoincare.MasterTwo.reducedContinuousSingularMap
+#print axioms SmoothPoincare.MasterTwo.reducedContinuousSingularMap
+#check @SmoothPoincare.MasterTwo.reducedContinuousSingularMap_homotopicRel_full
+#print axioms SmoothPoincare.MasterTwo.reducedContinuousSingularMap_homotopicRel_full
+#check @SmoothPoincare.MasterTwo.reducedSimplexVertexSwap
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexVertexSwap
+#check @SmoothPoincare.MasterTwo.reducedSimplexVertexSwap_involutive
+#print axioms SmoothPoincare.MasterTwo.reducedSimplexVertexSwap_involutive
+#check @SmoothPoincare.MasterTwo.reducedSimplex_smoothRelativeApproximation
+#print axioms SmoothPoincare.MasterTwo.reducedSimplex_smoothRelativeApproximation
+#check @SmoothPoincare.MasterTwo.relativeBoundaryDefect
+#print axioms SmoothPoincare.MasterTwo.relativeBoundaryDefect
+#check @SmoothPoincare.MasterTwo.relativeBoundaryDefect_isCycle_of_smooth_boundary
+#print axioms SmoothPoincare.MasterTwo.relativeBoundaryDefect_isCycle_of_smooth_boundary
+#check @SmoothPoincare.MasterTwo.relativeBoundaryDefect_of_smooth_boundary
+#print axioms SmoothPoincare.MasterTwo.relativeBoundaryDefect_of_smooth_boundary
+#check @SmoothPoincare.MasterTwo.simplexCylinderBoundary
+#print axioms SmoothPoincare.MasterTwo.simplexCylinderBoundary
+#check @SmoothPoincare.MasterTwo.simplexPoint.congr_simp
+#print axioms SmoothPoincare.MasterTwo.simplexPoint.congr_simp
+#check @SmoothPoincare.MasterTwo.simplexTrackFirstHalf
+#print axioms SmoothPoincare.MasterTwo.simplexTrackFirstHalf
+#check @SmoothPoincare.MasterTwo.simplexTrackFirstHalf_of_ge
+#print axioms SmoothPoincare.MasterTwo.simplexTrackFirstHalf_of_ge
+#check @SmoothPoincare.MasterTwo.simplexTrackFirstHalf_of_le
+#print axioms SmoothPoincare.MasterTwo.simplexTrackFirstHalf_of_le
+#check @SmoothPoincare.MasterTwo.simplexTrackFirstHalf_one
+#print axioms SmoothPoincare.MasterTwo.simplexTrackFirstHalf_one
+#check @SmoothPoincare.MasterTwo.simplexTrackFirstHalf_zero
+#print axioms SmoothPoincare.MasterTwo.simplexTrackFirstHalf_zero
+#check @SmoothPoincare.MasterTwo.simplex_comp_relativeBoundaryDefect_of_nonsmooth
+#print axioms SmoothPoincare.MasterTwo.simplex_comp_relativeBoundaryDefect_of_nonsmooth
+#check @SmoothPoincare.MasterTwo.simplex_comp_smoothRealSingularProjection
+#print axioms SmoothPoincare.MasterTwo.simplex_comp_smoothRealSingularProjection
+#check @SmoothPoincare.MasterTwo.simplicial_double_face_swap
+#print axioms SmoothPoincare.MasterTwo.simplicial_double_face_swap
+#check @SmoothPoincare.MasterTwo.singularSimplexContinuousExtension
+#print axioms SmoothPoincare.MasterTwo.singularSimplexContinuousExtension
+#check @SmoothPoincare.MasterTwo.singularSimplexContinuousExtension_apply_coe
+#print axioms SmoothPoincare.MasterTwo.singularSimplexContinuousExtension_apply_coe
+#check @SmoothPoincare.MasterTwo.smoothBoundaryFillingTwo_of_compact
+#print axioms SmoothPoincare.MasterTwo.smoothBoundaryFillingTwo_of_compact
+#check @SmoothPoincare.MasterTwo.smoothBoundaryFillingTwo_of_finite_replacement
+#print axioms SmoothPoincare.MasterTwo.smoothBoundaryFillingTwo_of_finite_replacement
+#check @SmoothPoincare.MasterTwo.smoothRealSingularInclusion_comp_projection
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularInclusion_comp_projection
+#check @SmoothPoincare.MasterTwo.smoothRealSingularInclusion_comp_relativeBoundaryDefect
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularInclusion_comp_relativeBoundaryDefect
+#check @SmoothPoincare.MasterTwo.smoothRealSingularProjection
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularProjection
+#check @SmoothPoincare.MasterTwo.smoothRelativeApproximation_of_boundary_trace
+#print axioms SmoothPoincare.MasterTwo.smoothRelativeApproximation_of_boundary_trace
+#check @SmoothPoincare.MasterTwo.smoothRelativeApproximation_of_openRetract
+#print axioms SmoothPoincare.MasterTwo.smoothRelativeApproximation_of_openRetract
+#check @SmoothPoincare.MasterTwo.smoothSingularFaceData_has_local_extension
+#print axioms SmoothPoincare.MasterTwo.smoothSingularFaceData_has_local_extension
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexOfExtension
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexOfExtension
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexOfExtension_eval
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexOfExtension_eval
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexOfExtension_face_eq
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexOfExtension_face_eq
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam_ofExtension
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam_ofExtension
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam_ofExtension_face
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam_ofExtension_face
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplex_ext_of_param_eqOn
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplex_ext_of_param_eqOn
+#check @SmoothPoincare.MasterTwo.smoothSingularSubcomplex.congr_simp
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSubcomplex.congr_simp
+#check @SmoothPoincare.MasterTwo.smoothSupportedRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.smoothSupportedRealSingularChains
+#check @SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion
+#print axioms SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion
+#check @SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion_comp
+#print axioms SmoothPoincare.MasterTwo.smoothSupportedRealSingularInclusion_comp
+#check @SmoothPoincare.MasterTwo.smoothSupportedSingularSubcomplex
+#print axioms SmoothPoincare.MasterTwo.smoothSupportedSingularSubcomplex
+#check @SmoothPoincare.MasterTwo.smooth_boundary_replacement_iff_defect_fills
+#print axioms SmoothPoincare.MasterTwo.smooth_boundary_replacement_iff_defect_fills
+#check @SmoothPoincare.MasterTwo.smooth_boundary_replacement_of_defect_zero
+#print axioms SmoothPoincare.MasterTwo.smooth_boundary_replacement_of_defect_zero
+#check @SmoothPoincare.MasterTwo.smooth_boundary_replacement_of_supported_defect
+#print axioms SmoothPoincare.MasterTwo.smooth_boundary_replacement_of_supported_defect
+#check @SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph
+#print axioms SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph
+#check @SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph_apply_val
+#print axioms SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph_apply_val
+#check @SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph_map_symm
+#print axioms SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph_map_symm
+#check @SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph_symm_weights
+#print axioms SmoothPoincare.MasterTwo.standardSimplexClosedFaceHomeomorph_symm_weights
+#check @SmoothPoincare.MasterTwo.standardSimplexClosedFaces
+#print axioms SmoothPoincare.MasterTwo.standardSimplexClosedFaces
+#check @SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph
+#print axioms SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph
+#check @SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph_apply_val
+#print axioms SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph_apply_val
+#check @SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph_face
+#print axioms SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph_face
+#check @SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph_symm_apply
+#print axioms SmoothPoincare.MasterTwo.standardSimplexReducedHomeomorph_symm_apply
+#check @SmoothPoincare.MasterTwo.standardSimplexTrackFace
+#print axioms SmoothPoincare.MasterTwo.standardSimplexTrackFace
+#check @SmoothPoincare.MasterTwo.standardSimplexTrackFace_apply
+#print axioms SmoothPoincare.MasterTwo.standardSimplexTrackFace_apply
+#check @SmoothPoincare.MasterTwo.standardSimplexTrackFace_mem_closedFaces
+#print axioms SmoothPoincare.MasterTwo.standardSimplexTrackFace_mem_closedFaces
+#check @SmoothPoincare.MasterTwo.standardSimplexTrack_join_face
+#print axioms SmoothPoincare.MasterTwo.standardSimplexTrack_join_face
+#check @SmoothPoincare.MasterTwo.standardSimplex_face_compare
+#print axioms SmoothPoincare.MasterTwo.standardSimplex_face_compare
+#check @SmoothPoincare.MasterTwo.standardSimplex_face_compare_of_map_eq
+#print axioms SmoothPoincare.MasterTwo.standardSimplex_face_compare_of_map_eq
+#check @SmoothPoincare.MasterTwo.standardSimplex_face_intersection_maps
+#print axioms SmoothPoincare.MasterTwo.standardSimplex_face_intersection_maps
+#check @SmoothPoincare.MasterTwo.standardSimplex_face_map_injective
+#print axioms SmoothPoincare.MasterTwo.standardSimplex_face_map_injective
+#check @SmoothPoincare.MasterTwo.standardSimplex_face_weights
+#print axioms SmoothPoincare.MasterTwo.standardSimplex_face_weights
+#check @SmoothPoincare.MasterTwo.standardSimplex_segment_faces_eq
+#print axioms SmoothPoincare.MasterTwo.standardSimplex_segment_faces_eq
+#check @SmoothPoincare.MasterTwo.zeroCornerCoordinate
+#print axioms SmoothPoincare.MasterTwo.zeroCornerCoordinate
+#check @SmoothPoincare.MasterTwo.zeroCornerCoordinate.congr_simp
+#print axioms SmoothPoincare.MasterTwo.zeroCornerCoordinate.congr_simp

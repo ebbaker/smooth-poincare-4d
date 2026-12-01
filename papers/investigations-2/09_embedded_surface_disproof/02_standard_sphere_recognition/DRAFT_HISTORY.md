@@ -1,5 +1,9 @@
 # Recognition manuscript history
 
+**1 December 2026 · Embedded reduced annulus and capped-dot obstruction on signed #75.** With the face collar and physical meridian at 17 fixed, the single turn about 6 bounds an embedded once-pierced bigon after omitting the dotted spectators. Restoring the capped old dot and upper together separates trial and control by 25 versus 5 Fox 5-colorings. For a one-piercing bigon retaining the old upper count, the old dot incurs an opposite-sign pair. [Assessed return](../research-progress/handoffs/RETURN_SSR_E03_DRILLED_Y_20261201.md)
+
+**1 December 2026 · A fixed bigon on signed #75.** Two independently checked permutation representations force three trefoil piercings on the prescribed boundary. A shorter return gives a one-piercing disk map with both saddle curves clear. At that stage embedded support was open. [Assessed return](../research-progress/handoffs/RETURN_SSR_E03_PIERCED_20261201.md)
+
 - **30 November 2026 · Clearing the first cap costs trefoil passages.** Opposite-face linking is $+1$ on the old arc. Its independent cyclic-cover replay gives a four-hit lower bound for any $U_2$-disk disjoint from $U_1$. Three graph controls force upper counts 3, 5 and 3. [Geometric return](../research-progress/handoffs/RETURN_SSR_E03_DOT_BIGON_20261130.md)
 
 - **30 November 2026 · Lower-strip clearance.** Two rail words and the pre-twist belt agree on 512 signed darts. Four initial vertical segments give clearance of both entire feet and the high strip for the original disk. [Construction and independent replays](../research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)

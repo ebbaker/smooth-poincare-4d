@@ -1,6 +1,6 @@
 # Continue the master-2 formalization
 
-**Current handoff, 30 November 2026.** The [compact periods and signed first-cap trial](WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md) give the new proof boundary and the ready dependencies of both editions.
+**Current handoff, 1 December 2026.** [Smooth primitive detection and the first-cap seam pairing](WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md) gives the checked claims, physical derivations, remaining suppliers and next research prompt.
 
 ## Original setup handoff
 

@@ -1,0 +1,36 @@
+# Both Lean editions after simplex Stokes and the projected first-cap observation
+
+1 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance at 6945e9e9c890f5326ae83daf277f01591caeb7c4. Selected lead GPT-6.2 Astra/ultra. Six bounded helpers were configured GPT-6.2 Sol/ultra. Exact serving configuration unavailable. Lean v4.35.0-rc3, mathlib c55e6e786f49471c72fbddbec5415808896aec1e and DifferentialGeometry 788efe97894474c032de6dfb1289d515f613d15a. [First parent](../../investigations/research-progress/REGISTER.md) · [Second parent](../research-progress/REGISTER.md) · [Checks](../numerics/SIMPLEX_LOCALIZED_VERIFICATION_20261201.md) · [Non-author review](../reviews/SIMPLEX_LOCALIZED_REPLAY_20261201.md)
+
+## What changed
+
+For every smoothly extendible singular triangle and tetrahedron in a real boundaryless manifold, the existing period integral now satisfies the alternating-face Stokes identity. The proof uses only an extension to a neighborhood of the closed simplex. On the triangle the sloping tangent is \((-1,1)\). On the tetrahedron its ordered pair is \((-1,1,0),(-1,0,1)\). All coordinate faces use the singular face maps on the same simplex. The real smooth-chain identities follow. The compact period supplier now takes only injectivity on degree-two smooth-to-continuous homology and detection of a smooth primitive by vanishing periods. The reduced inverse on the original completions still takes Fredholmness at the chosen weight and persistence of both represented null spaces along the closed comparison to \(-3/2\). [Owner 01 derivation](../01_pole_space_and_recognition/notes/SIMPLEX_STOKES_20261201.md) · [Original inverse](../../SmoothPoincare/MasterTwo/SimplexPeriodInverse.lean)
+
+For the fixed minus Miller–Schupp \(Lu_1\), let \(r=P^-d(A+B)\), \(v_\pm=P^\pm dC\), \(N=\|v_+\|_2>0\), \(p=-\langle v_-,r\rangle\) and \(q_z=\langle k_z,v_+\rangle\). Mixed compact Stokes measures the component of the actual correction along \(v_+\). The projected centre and error radius for the retained scalar are
+\[
+ T_B(z)+p q_z/N^2,\qquad
+ \sqrt{\|r\|_2^2-p^2/N^2}\,\sqrt{\|k_z\|_2^2-q_z^2/N^2}.
+\]
+For the tested cap direction \(C\), \(q_z^2/N^2>10^{-8}\) on both closed faces. Every \(B=tC\) gives exactly zero projected centre. The physical fixed-kernel realization and the trial norm bound come from the owner's product and energy calculations. The closure keeps the shared corner, the two finite-net interpolation allowances, zero mean and the original strict \(1/256\) tail for degrees above 319. Mixed components at scalar zeros, clearance elsewhere on the original compact core and the overlap with the marked end remain open. [Owner 03 calculation](../03_signed_estimates_and_profile/notes/LOCALIZED_OBSERVATION_20261201.md)
+
+## Other owners and open obligations
+
+| Owner | Scope to preserve |
+| --- | --- |
+| [02 and the enclosed side](../02_zero_circles_and_enclosing_spheres/research-progress/REGISTER.md) | Test the given nonzero member on its original enclosing boundary. Ball recognition needs a parametrization of the actual compact inside. Relative filling needs collar agreement and equality on the whole original exterior. |
+| [04 and the marked current](../04_marked_currents_and_incidence/research-progress/REGISTER.md) | A complete-shell measurement or both exterior channels must concern the same selected remainder with its multiplicities. Disk extension is independent. |
+| [05 and signed surfaces](../05_signed_surfaces_and_fillings/research-progress/REGISTER.md) | On the signed #75 corner-13 B descendant, a spanning disk for \(U_2\) clearing \(U_1\) has at least four trefoil passages. The [prescribed long-return bigon](../../../papers/investigations-2/09_embedded_surface_disproof/research-progress/handoffs/RETURN_SSR_E03_PIERCED_20261201.md) requires at least three trefoil piercings, giving eight hits for a single proposed push. The incoming disk keeps its original counts. Smooth clearance, survivors and closing require geometric comparisons. |
+| [06 and the fixed boundary](../06_boundary_action_and_deformation/research-progress/REGISTER.md) | A strictly positive mean must hold for every invariant probability in physical time on the same boundary. B46's positive crossing means coexist with its complementary negative mean. The [oblate Dirac–Liouville control](../../../papers/investigations-2/08_last_circle_proof/research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r08--assessment-and-next-task-1-december-2026) has a positive least mean and a unique minimizing orbit on its given frontier. |
+| [E54 entry](../../investigations/11_intrinsic_entry_from_marked_exteriors/research-progress/REGISTER.md) | The two complete signed costs for the width-\(1/15\) switch exceed \(8\pi^2\). Its Rayleigh sign and universal positive subcritical entry remain separate questions. |
+| [E54 recognition](../../investigations/09_morse_heights_and_handle_recognition/research-progress/REGISTER.md) | On the entered type retain the meridian, protected strip, upper \(D^*\) filling, both relative HMP cancellations and marked closing. |
+| [E54 attainment](../../investigations/13_bour_marked_limits_and_attainment/research-progress/REGISTER.md) | The Euclidean cap and capped sphere each have Euler integral \(16\pi^2\). A nonflat return requires the connected core and all embedded buffers, shell estimates, capped topology and a positive marked exterior on the original type. |
+
+Universal pole-form existence still asks, on each smooth homotopy four-sphere, for a conformal class, marked pole and one nonzero coefficient giving a form nonvanishing everywhere on its puncture. [Blueprint](../../blueprint-2/src/content.tex)
+
+## Next finite tests
+
+Owner 01 can now attack relative smoothing directly. Start with one finite continuous three-chain filling a smooth two-cycle. Subdivide compatibly, keep the prescribed smooth boundary, and identify cancellation of every internal face before passing to the homology monomorphism. A separate comparison must show that vanishing smooth periods give an actual smooth primitive for the pinned smooth de Rham complex.
+
+For owner 03 the first informative quantity for \(B=0\) is \(p=-\langle P^-dC,P^-dA\rangle\) for a compact test with nonzero observation on the first cap and controlled pairing in the exterior. Use the projected formula above to charge both factors. Adding a multiple of the cap-only test to the trial cannot by itself shift the projected centre. A signed endpoint needs a common sign through both closed faces after interpolation and the original tail.
+
+> Resume both editions from this handoff, both registers and the six owners. Preserve the selected lead and all pins. Advance relative smoothing on the original degree-two smooth-chain inclusion, beginning with the actual boundary of a continuous real three-chain. Keep smooth primitive detection and the two weighted analytic inputs distinct. With separate ownership, test one compact direction that couples the exterior residual to an observable on the same first-cap correction. Preserve the two closed faces, their corner, interpolation, the discarded modes and all three E54 routes. Independently replay the public applications, axioms and blueprint marks.

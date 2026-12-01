@@ -1,5 +1,11 @@
 # Formal edition history
 
+**1 December 2026 · Smooth primitives and the first-cap seam.** Vanishing of the defined periods is equivalent to smooth exactness for closed two-forms. The first-cap retained kernel has a dual exterior pairing and a signed pole component on the original member. [Both editions](continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md)
+
+**1 December 2026 · Relative smooth fillings and a signed exterior measurement.** Coherent replacements establish injectivity of the original smooth degree-two homology inclusion. On the same first-cap correction an explicit compact direction gives a positive projected centre, with a strictly larger radius. [Both results and proof boundaries](continuation-notes/WHOLE_FORMALIZATION_AFTER_RELATIVE_BOUNDARY_20261201.md)
+
+**1 December 2026 · Simplex Stokes and the projected first-cap observation.** The original inverse now consumes degree-two smoothing and detection plus the two weighted analytic inputs. A compact test gives an explicit saving on the measured norm of the kernel on both faces and their corner. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_SIMPLEX_STOKES_20261201.md) · [Verification](numerics/SIMPLEX_LOCALIZED_VERIFICATION_20261201.md)
+
 **30 November 2026 · Compact periods and signed volume measurements.** The homotopy-sphere topology, smooth periods and cubical Stokes connect to the original weighted inverse. A first-cap-supported trial gives positive signed centres and provably cannot certify their signs by the full residual bound. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md) · [Verification](numerics/COMPACT_TWO_FIRST_CAP_VERIFICATION_20261130.md)
 
 **30 November 2026 · Punctured degree one and the actual first-cap trace.** Smooth degree-one vanishing on the marked puncture enters the original real inverse. The signed retained-mode comparison propagates full-rim coefficient errors to both faces and the corner. The given member still needs signed data. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_PUNCTURED_DEGREE_ONE_20261130.md) · [Verification](numerics/PUNCTURED_RIM_VERIFICATION_20261130.md)

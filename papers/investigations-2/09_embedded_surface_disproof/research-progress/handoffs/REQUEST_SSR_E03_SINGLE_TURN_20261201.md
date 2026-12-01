@@ -1,0 +1,5 @@
+# One turn about puncture 6
+
+1 December 2026. For Edward B. Baker III with OpenAI Codex. SSR-B03 on `6945e9e9c890`, selected lead retained. [Joint rim test](REQUEST_SSR_E03_PIERCED_GROUP_20261201.md)
+
+SSR-B03 selects a second, distinct boundary on the old arc, using the reverse collar followed by Y alone. The based word WY becomes a conjugate of the positive meridian at trefoil crossing 48 in the joint rim and trefoil exterior. This time the meridian lies on the positive-face material arc. Test the resulting simple return with an explicit surface or a further spectator. Do not replace the original pushed return's calculation. SSR-E03cy (bounded gpt-6.2-sol/ultra) tests one interior or one specific additional component using the move-4 diagram. In particular one can keep the upper saddle in the joint presentation, or compare with the opposite dotted arc and its actual placement. Own only child numerics/codex/row1_pierced_single/. State whether the geometric punctures or precisely scoped word test lift through the postband support. Record the first unproved incidence; no Kirby slide, cancellation or spectator transport is implicit.
