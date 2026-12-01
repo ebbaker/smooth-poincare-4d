@@ -1,0 +1,168 @@
+\subsection{A positive path on the radial band}
+\label{sec:band-path}
+
+The affine path in Proposition~\ref{prop:disk-repair} can lose all
+its tangential curvature at an intermediate parameter. We construct
+a path of genuine positive primitives with the same endpoints on
+the band, then determine what it costs to follow the path in the
+available radial width.
+
+\begin{proposition}[A relative path between the two genuine germs]
+\label{prop:genuine-band}
+For the fixed \(A'\) of Section~\ref{sec:rematch} and each \(B_U\)
+of Theorem~\ref{thm:one-free-disk}, there is a smooth family \(A_v\)
+of one-forms on a neighborhood of
+\([s-e/2,s+e/2]\times S^3\), stationary at \(A_0=B_U\) and
+\(A_1=A'\) near its parameter endpoints. Each \(dA_v\) has positive
+square. Throughout the family the common primitive is fixed near the
+band off \(U\). The width here is uniform in the disk. The family
+and its parameter derivatives depend on the comparison.
+\end{proposition}
+
+\begin{proof}
+In the positive Cartesian trivialization at \(q\), let \(\mathcal P\)
+be the space of positive two-forms on \(\mathbb R^4\). For the
+Euclidean metric positivity means \(|F^+|>|F^-|\). Contracting
+\(F^-\) to zero and normalizing \(F^+\) retracts \(\mathcal P\) to
+\(S^2\). The map \(dB_U:S_s\to\mathcal P\) extends across the
+ordinary filled ball. For the native map we use the actual marked
+end. The oriented frame on \(M\setminus\{p\}\) smooth through \(q\)
+can represent the prescribed curvature on the far \(p\)-end by
+constant coefficients (Section~\ref{sec:relative} and its marked
+clutch construction). The coefficient map of \(dA'\) in this frame
+is constant on a far linking sphere at \(p\), including after the
+relocation. This sphere includes by homotopy equivalence into
+\(M\setminus\{p,q\}\), by simple connectivity and the relative
+homology calculation for the two punctures. Thus the coefficient
+map in this frame is nullhomotopic. Its terminal constant form in
+the global frame extends across \(q\). Changing to the Cartesian
+frame on the \(q\)-sphere therefore preserves nullhomotopy.
+
+Take a closed band strictly inside the original band and strictly
+larger than the one in the statement. It retracts to \(S_s\).
+The two nullhomotopic coefficient maps there agree near the shell
+off \(U\). Compactness for this comparator gives a slightly smaller
+concentric \(U'\Subset U\) such that agreement persists on a
+neighborhood of \(K=[r_-,r_+]\times(S^3\setminus U')\).
+The product \(K\) is contractible. Any homotopy between the two
+maps restricts to a loop in \(\operatorname{Map}(K,\mathcal P)\)
+based at their common restriction. Evaluation is a homotopy
+equivalence to \(\mathcal P\), so the loop contracts with endpoints
+held. The collared inclusion of \(K\), together with the two
+parameter ends in the product, has the homotopy extension property.
+We obtain a homotopy fixed on \(K\). Relative smoothing using the
+angular buffer gives a smooth positive homotopy fixed near the
+original complement and stationary at both endpoints.
+
+Discard the two radial ends of the larger band. Interpolate the
+underlying one-forms and their symmetric first derivatives, using
+half the homotopy of two-forms as the skew part of the jet. The
+resulting formal path is genuine at both parameter ends and near the
+held angular complement. Apply the relative parametric open invariant
+relation theorem to nondegenerate exterior derivative on the natural
+one-form bundle \cite[Sections~4.5, 6.2C, Theorem~7.2.4]{EliashbergMishachev2002HPrinciple}.
+The free component of this open band has a radial exit, also after a
+small angular enlargement of the held set. The radial ends are free
+for intermediate parameters. The deformation stays in the positive
+component. On a slightly smaller compact band we can smooth in \(v\)
+by averaging the resulting family of one-forms after making it
+stationary near both parameter ends. Uniform approximation in
+spatial \(C^1\) preserves positivity, and averaging the common
+primitive preserves it exactly. There is room to do this on a
+neighborhood of the closed band in the statement.
+\end{proof}
+
+\paragraph{The signed radial cost.}
+For the affine path or the genuine path write
+\[
+ A_v=m_v\,dr+a_v,\qquad dA_v=dr\wedge p_v+b_v,\qquad
+ \iota_{Y_v}\nu=b_v,\qquad h_v=p_v(Y_v),\quad g_v=\dot a_v(Y_v)
+\]
+in oriented angular coordinates with coordinate volume \(\nu\).
+A dot denotes parameter differentiation. Take the inward strip
+\([a,s]\), with \(a=s-e\) for the affine path and \(a=s-e/2\) for
+Proposition~\ref{prop:genuine-band}. A smooth nondecreasing ramp
+\(\chi\) with constant endpoint intervals and an angular gauge
+\(f(r,v,u)\) compactly supported in \(U\) give the primitive
+\[
+             A_{\chi(r)}+\chi'(r) f(r,\chi(r),u)\,dr .
+\]
+Its half-square divided by \(dr\wedge\nu\) equals
+\begin{equation}\label{eq:signed-band}
+        h_{\chi}+\chi'(g_{\chi}-Y_{\chi}f).
+\end{equation}
+The full endpoint primitives survive on the two plateaus. When
+\(h_v>0\), put \(k(r,v)=\max_{u\in\overline U}
+\bigl([Y_v f-g_v]_+/h_v\bigr)\). Hold the radial argument of \(k\)
+fixed beyond the strip. A ramp exists for this gauge exactly when
+\[
+           z'(v)=k(z(v),v),\qquad z(0)=a,\qquad z(1)<s .
+\]
+Indeed \(k\) is Lipschitz on the compact domain. For a successful
+ramp \(D(r)=r-z(\chi(r))\) starts at zero and
+\(D'\ge1-\chi' k(r,\chi)-\operatorname{Lip}(k)\chi'|D|\).
+The first two terms have a strictly positive minimum, giving \(D(s)>0\).
+Conversely start slightly above \(a\) and increase \(k\) slightly
+to a smooth strictly positive majorant. The new solution still
+ends below \(s\). Extend its inverse by constants and smooth it in
+\(r\). The strict gap in \(\chi'k<1\) survives: the original speed
+is bounded, and averaging it on short intervals changes the
+continuous coefficient uniformly by arbitrarily little.
+
+If the gauge is free, let \(\mathcal M_{r,v}\) denote the probability
+measures on \(\overline U\) annihilating \(Y_v\varphi\) for every
+\(\varphi\in C_c^\infty(U)\). At speed \(w>0\) a gauge making
+\eqref{eq:signed-band} strictly positive exists precisely if
+\[
+             \min_{\mu\in\mathcal M_{r,v}}\int(h_v+w g_v)\,d\mu>0 .
+\]
+Integration proves necessity. Conversely, separating the affine space
+\(h_v+w g_v-wY_v C_c^\infty(U)\) from the open positive cone in
+\(C(\overline U)\), if disjoint, gives a positive linear functional
+annihilating every gauge derivative and nonpositive on \(h_v+w g_v\).
+Its normalized representing measure contradicts the inequality.
+At zero speed test \(h_v>0\) pointwise. Strictness allows finitely
+many local choices of gauges along a smooth successful graph of
+speeds and a partition of unity in \(r\). Only angular derivatives
+of the gauges enter the test.
+
+In particular on the genuine path a necessary and sufficient test
+for a repair by this ansatz is a smooth \(R:[0,1]\to(a,s)\) with
+\begin{equation}\label{eq:band-graph}
+ R'(v)>
+ \max_{\mu\in\mathcal M_{R(v),v}}
+          \frac{[-\int g_v\,d\mu]_+}{\int h_v\,d\mu},
+ \qquad (r=R(v)).
+\end{equation}
+For necessity restrict a successful ramp to endpoints inside its
+plateaus and perturb it slightly toward a strictly increasing affine
+ramp. Its strict margin survives and it has a smooth inverse. For
+sufficiency choose and patch gauges along the inverse graph, extend
+the inverse by constants, and mollify in \(r\) as above. Endpoint
+positivity supplies the gap on the plateaus. For the affine path with
+indefinite \(h_v\), use \(R'>0\) and the undivided condition
+\(\min_\mu\int(R'h_v+g_v)\,d\mu>0\). Angular volume belongs to
+\(\mathcal M\) by closedness of \(b_v\); so do closed-orbit measures
+and finite flight measures with endpoints on the rim. On the affine
+path the equality of the two cut fluxes gives
+\(\int g_{1/2}\,\nu=0\) at \(r=s\), by integration by parts. This
+controls one measure at one parameter and radius.
+
+\paragraph{An actual failure of affine repair.}
+For one chosen \(B_U\) and an interior \(u_*\), the nonzero vectors
+\(Y_0(r,u_*),Y_1(r,u_*)\) vary smoothly on the true closed radial
+strip. Choose \(L_r\in SL(3,\mathbb R)\) sending \(-Y_1\) to
+\(Y_0\): align oriented frames along the two vectors and scale their
+first axes by the ratio of their lengths, compensating on the other
+axes. A smooth path of matrices from the identity to \(L_r\) exists
+as a family since the radial interval is contractible and the group
+is connected. Realize it at \(u_*\) by cutting off its linear
+velocity field inside \(U\), with a radial cutoff one on the strip.
+The resulting diffeomorphism of the ball preserves \(r\), fixes
+\(u_*\) at each radius and preserves every held germ. Pulling back
+\(B_U\) keeps its flux on \(S_s\) and gives angular curvature
+\(-b_1\) at \(u_*\) for every \(r\) of the strip. At whichever radius
+an affine ramp reaches \(1/2\), its angular curvature there vanishes
+and every gauge gives zero square. This admissible comparison has
+the same fixed native field and disk. Proposition~\ref{prop:genuine-band}
+still supplies a positive path; its radial cost remains to be bounded.

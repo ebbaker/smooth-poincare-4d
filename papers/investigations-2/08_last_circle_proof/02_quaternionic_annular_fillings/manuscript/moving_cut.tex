@@ -1,0 +1,198 @@
+\subsection{Fixing the flux and transporting the whole cut}
+\label{sec:moving-cut}
+
+For the regular straight placement, the path of
+Proposition~\ref{prop:genuine-band} can satisfy one further exact
+constraint. Write \(H_v(r)=\int_{S_r}A_v\wedge dA_v\), and keep
+the outward orientation, so the common endpoint value at \(s\) is
+\(V=\pi^2s^4\).
+
+\begin{theorem}[Constant marked flux along the positive path]
+\label{thm:constant-flux-path}
+In the regular straight inlet, the path from \(B_U\) to the
+fixed native \(A'\) can be chosen with \(H_v(s)=V\) for every \(v\).
+All the prescribed primitive germs and the parameter endpoints
+are retained. A positive radial width works for all sufficiently
+small disks shrinking about the same regular inlet point.
+\end{theorem}
+
+\begin{proof}
+In constructing the path, reserve a rim inside \(U\) in which the
+initial and terminal primitives already agree. This is possible by
+the compact buffer in Proposition~\ref{prop:genuine-band}. For the
+chosen inlet take a smaller common radial interval in its native
+literal neighborhood. Its width depends only on the placement and
+the original \(e\). In the reserved rim the entire parameter
+family then equals \(\lambda\). Use auxiliary unitary coordinates
+about a point in this rim: in \((I,t,W)\) it lies on \(W=0\), so
+the full radial line there has constant angular direction.
+Compactness gives a small closed product in \((t,W)\) whose full
+column stays inside the rim over this interval. Its transverse size
+may depend on the disk. The coordinate change leaves the physical
+marking fixed and preserves \(\lambda=I\,dt+\eta\).
+
+Choose \(\beta(t,W)\ge0\) smooth, nonzero and compactly supported
+inside the column, and \(J_\beta=\int\beta\,dt\,dx\,dy\). On the band
+add \(c(v)\beta\,dt\), extended by zero across its angular sides.
+The two radial ends are free. Inside the column the curvature is
+\[
+ dI\wedge dt+\omega+c(v)d_W\beta\wedge dt,\qquad \omega=dx\wedge dy .
+\]
+Its square is exactly the old square at every point, for every
+amplitude. The cut primitive changes by \(\delta=c(v)\beta\,dt\),
+with \(\delta\wedge d\delta=0\). Integration by parts on the closed
+sphere gives a flux change \(2\int\delta\wedge dA_v=2c(v)J_\beta\).
+Take \(c(v)=(V-H_v(s))/(2J_\beta)\). It is smooth and vanishes on
+both stationary parameter intervals. Thus the normalized family
+has the asserted flux on the actual sphere for every parameter.
+The correction extends through the open radial faces of the band.
+Using it as a correction on the filled ball would require a separate
+radial cutoff and its positivity estimate.
+\end{proof}
+
+\paragraph{How much a marked sphere can move.}
+There is also an exact scalar test for a given path before this
+normalization. Work on \([r_-,r_+]\) with \(r_-<s<r_+\). Put
+\[
+ m_-(v)=\int_{[r_-,s]\times U}(dA_v)^2,\qquad
+ m_+(v)=\int_{[s,r_+]\times U}(dA_v)^2 .
+\]
+An isotopy of the cut supported in this angular cone, in the interior
+of the band, with flux \(V\) at parameter \(v\), must have
+\begin{equation}\label{eq:volume-bracket}
+             -m_-(v)<V-H_v(s)<m_+(v).
+\end{equation}
+Indeed its embedded oriented sphere separates the radial ends, with
+the original inside and outside fixed off \(U\). Stokes compares
+the positive volume of its inside with that of the original cut.
+The possible losses and gains occur inside the two displayed regions,
+with strict clearance at the band faces. This argument allows a folded
+projection of the sphere. Conversely, if the strict bounds hold
+throughout the compact parameter interval, choose one smooth
+\(0\le\theta\le1\) compactly supported in \(U\) and approaching one
+on a sufficiently large compact subset. The graphs
+\(r=s+\lambda\theta(n)\), for \(\lambda\) close to \(r_--s\) and
+\(r_+-s\), realize fluxes bracketing \(V\) uniformly in \(v\).
+This follows by dominated convergence and the uniform bound on the
+smooth positive density. The derivative of the graph flux in
+\(\lambda\) is the integral of \(\theta\) times the positive
+density on the graph. Hence there is a unique smooth \(\lambda(v)\)
+between those two values giving exactly \(V\), with \(\lambda=0\)
+at the parameter ends. Theorem~\ref{thm:constant-flux-path}
+achieves this calibration on the constant graph \(r=s\) by choosing
+the path itself.
+
+\paragraph{The remaining transport equation.}
+For a genuine path \(F_v=dA_v\), choose a smooth relative gauge
+\(f_v\) zero near the held set and solve
+\(\iota_{Z_v}F_v=-\dot A_v+df_v\). The notation of
+Section~\ref{sec:band-path} gives the exact physical radial velocity
+\[
+                dr(Z_v)=\frac{-g_v+Y_v f_v}{h_v}.
+\]
+If every orbit starting on the \emph{terminal} cut at \(v=1\)
+integrates back to \(v=0\) inside the open band, its swept set is
+compact by smooth dependence and compactness of the cut. Two
+sufficient tests, with suprema on the band, are
+\[
+ \int_0^1\sup[dr(Z_v)]_+\,dv<s-r_-,\qquad
+ \int_0^1\sup[-dr(Z_v)]_+\,dv<r_+-s .
+\]
+The signs reflect backward travel. A cutoff equal to one on a
+neighborhood of the swept set extends this vector field to the
+comparison ball and its outer neighborhood, fixed near the center
+and the held germs. Its time-one map \(P\) satisfies
+\((P^{-1})^*dB_U=dA'\) near the physical cut. Indeed along the
+uncut flow the pullback derivative of \(A_v\) is the differential
+of the pulled-back \(f_v+A_v(Z_v)\). After a relative exact gauge
+the full primitives agree on a thinner collar; the gauge is zero
+on the connected common complement by normalization. The positive
+ball can then be joined in the original marking.
+
+For a prescribed graph \(j_v(n)=(R(v,n),n)\), put
+\(a_v^j=j_v^*A_v\) and \(\iota_{X_v}\nu=d a_v^j\), for a fixed
+positive angular volume. To follow these graphs exactly, the remaining
+equation is
+\begin{equation}\label{eq:graph-transport}
+                     X_v q_v=\dot a_v^j(X_v).
+\end{equation}
+In fact set \(n_v=\partial_v j_v\) and
+\(q_v=f_v\circ j_v+A_v|_{j_v}(n_v)\).
+Differentiating the pulled-back primitive gives
+\(\dot a_v^j=j_v^*(\dot A_v+\iota_{n_v}F_v)+d(A_v|_{j_v}(n_v))\).
+Equation~\eqref{eq:graph-transport} says precisely that
+\(F_v(Z_v-n_v,(j_v)_*X_v)=0\). The symplectic orthogonal of
+the characteristic line is the tangent space to the hypersurface.
+A smooth relative solution \(q_v\) therefore gives a field following
+the graphs, by extending \(q_v-A_v(n_v)\) from each graph with a
+radial cutoff. This supplies compact transport and the full collar
+argument above. When both endpoint graphs are \(S_s\) it also
+requires the two endpoint cut dynamics to be conjugate in the
+original relative marking. For a conjugacy supported in this inlet
+and fixed on its faces, its initial absolute exit must already be the
+identity because the terminal inlet is straight. The backward-sweep
+criterion permits the initial surface to be displaced.
+
+For the constant-flux path the derivative of its calibrated graph
+flux gives \(\int\dot a_v^j(X_v)\,\nu=0\) for every \(v\). One
+needs more to solve \eqref{eq:graph-transport}. In a larger literal
+inlet box containing the whole changing trace, assume every point
+there traverses for every parameter, with straight faces and fixed
+side collars. Integrate the right side in physical characteristic
+time from zero at each entry. This gives a smooth solution, zero
+on the side, and zero near the exit exactly when the individual
+chord integrals \(J_v(w)\) all vanish. Smooth flight coordinates
+give smooth dependence also in \(v\). Extend the solution by zero
+outside this box; trapped orbits in the unchanged native complement
+cause no additional condition. More generally this argument applies
+on a compactly contained family of through flights carrying all
+the source, with fixed open margins for zero extension.
+For the absolute exit \(\psi_v\), the variation of ordered action
+and \(dS_v=\psi_v^*\eta-\eta\) give
+\[
+            dJ_v=\psi_v^*(\iota_{\dot\psi_v\circ\psi_v^{-1}}\omega).
+\]
+The boundary normalization makes \(J_v=0\) equivalent to stationary
+marked exit at that parameter. Flux calibration supplies only
+\(\int J_v\,\omega=0\) in the traversing box. A nonconstant compact
+mean-zero Hamiltonian pulse in a literal disk yields nonzero
+individual chord variations with zero mean, already at its initial
+straight trace.
+
+\paragraph{Signed clearance for nonzero chord integrals.}
+There is a quantitative version that allows the initial surface to
+move. Suppose a larger free inlet box contains the support of the
+path variation with strict margins, and that every \(Y_v\)-flight
+in the box traverses at every \((r,v)\) of the chosen compact band.
+Faces and side collars are literal. Along a flight from a marked
+label \(w\) write, in its \(Y_v\)-time \(\ell\),
+\[
+          J=\int g_v\,d\ell,\qquad M=\int h_v\,d\ell>0 .
+\]
+For every relative gauge the \(h_v\)-weighted mean of
+\((g_v-Y_v f_v)/h_v\) on this chord is \(J/M\). The positive
+and negative extrema of these means give simultaneous sharp bounds
+in the following sense. Let \(\tau\) be the flight duration. Choose
+a smooth \(0\le\zeta\le1\) in \(\ell/\tau\), zero near the ends
+and one away from arbitrarily thin endpoint intervals. Put
+\(M_\zeta=\int h_v\zeta\,d\ell\), and along the flight define
+\[
+          f_v(\ell)=\int_0^\ell(g_v-Jh_v\zeta/M_\zeta)\,d\ell'.
+\]
+This function vanishes on both face collars and on the straight
+side collar. The flight coordinates are smooth jointly in all
+parameters by the transverse hits and compactness; zero extension
+therefore gives a smooth gauge supported in the larger free inlet.
+It realizes \((g_v-Y_v f_v)/h_v=J\zeta/M_\zeta\).
+The ratio \(M/M_\zeta\) tends to one uniformly, since \(h_v\)
+has a positive minimum and finite maximum on the compact product.
+Thus a sufficient pair of strict bounds for the backward sweep is
+\begin{equation}\label{eq:chord-clearance}
+ \int_0^1\max_{r,w}[-J/M]_+\,dv<s-r_-,\qquad
+ \int_0^1\max_{r,w}[J/M]_+\,dv<r_+-s .
+\end{equation}
+Both signs use the same gauge. The first inequality limits inward
+motion backwards, the second outward motion. Only the chosen free
+inlet is used to redistribute these integrals; native trapping beyond
+it is allowed. Passage and the signed bounds across this entire
+parameter family remain to be established for one comparison.

@@ -34,3 +34,5 @@ After R10–R13 use [the matched opening and exit-map handoff](RESUME_MATCHED_OP
 After R14–R18 resume B22 from [radial scattering and the native crossing actions](RESUME_RADIAL_SCATTERING_20261201.md).
 
 After R19–R22 use the [one-disk comparison and repair handoff](RESUME_ONE_FREE_DISK_20261201.md).
+
+After R23–R27 use [the constant-flux path and individual marked crossings](RESUME_CONSTANT_FLUX_PATH_20261201.md).

@@ -1,0 +1,48 @@
+# QAF-E64 · A positive exact path on the free radial band
+
+1 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Bounded non-author E64 under B23. The [R24 request](REQUEST_R24_E64_E66_20261201.md), blob **d6cda4a375e5**, designates GPT-6.2 Sol/ultra. Exact serving variant and effort are unavailable. Checkout **e44375e3bdc3**. Fixed inputs are [E12](RETURN_E12_FORMAL_EXTERIOR_20261201.md), blob **62fb4ae58742**, [E14](RETURN_E14_SECOND_POINT_20261201.md), blob **09a4dbcf60fa**, [E38](RETURN_E38_MATCHED_COMPLEMENT_20261201.md), blob **472a0bb38806**, and [E57](RETURN_E57_ONE_DISK_REPLAY_20261201.md), blob **12152287c43a**.
+
+The actual E38 curvature has zero absolute homotopy class on the marked sphere in the original positive \(q\)-Cartesian frame. Consequently it joins the E57 comparator by a smooth path of real primitives with positive exact curvature on a common open radial band. The full primitive is literal off the residual disk, and the two parameter ends are literal. This path removes the straight-line midpoint obstruction. A radial substitution still has a signed mixed term whose available-width test requires information about the chosen path.
+
+## Absolute class of the actual E38 field
+
+Let \(X=M\setminus\{p\}\) and \(V=X\setminus\{q\}\) on the original oriented smooth minus Miller–Schupp specimen. E12 gives a smooth oriented frame \(f\) over all of \(X\), literal in the positive end marking far out at \(p\). The prescribed far-end \(\beta\) thus has constant coefficients in \(f\) there. E14 identifies the far-end linking sphere \(S^3_p\hookrightarrow V\) as a homotopy equivalence. The homology calculation uses the diagonal map \([M]\mapsto(1,1)\) in the two local orientation groups and the simple connectivity of both \(V\) and \(S^3_p\). E38 fixes the tail, including under its compactly supported relocation. Hence the coefficient map of the **actual** \(dA'\) in \(f\) is constant on \(S^3_p\). Precomposition with a homotopy inverse of the inclusion proves this coefficient map is nullhomotopic on \(V\). This uses the field itself and works independently of the particular E14/E38 formal coframe and positive completion used. [E12 tail frame](RETURN_E12_FORMAL_EXTERIOR_20261201.md#exact-framing-on-the-marked-open-tail) · [E14 topology](RETURN_E14_SECOND_POINT_20261201.md#topology-and-a-relative-positive-coframe) · [E38 preservation](RETURN_E38_MATCHED_COMPLEMENT_20261201.md#full-native-match-and-exact-signed-flux)
+
+Restrict that homotopy to the \(q\)-shell and change to the original positive \(q\)-Cartesian frame. The terminal tensor in this frame is the tensor of one constant coefficient vector in \(f\). It extends smoothly across \(q\) because \(f\) is a frame on \(X\), so its Cartesian coefficients on the shell are themselves nullhomotopic. Thus the positive symbol of \(dA'\) has zero absolute class there. The positive Cartesian coefficients of \(dB\) also extend, on the auxiliary comparison ball including its center. Contracting their domain gives their zero class. These are assertions about maps into the fiber
+\[
+ P=\{\Omega\in\Lambda^2(\mathbb R^4)^*:\Omega^2>0\}.
+\]
+In any oriented Euclidean frame \(\Omega^2=(|\Omega^+|^2-|\Omega^-|^2)\,dV\), so contracting the minus component and normalizing the plus component retracts \(P\) onto \(S^2\). In particular \(P\) is path connected and simply connected. This use of a Euclidean frame fixes the coefficient convention and does not require self-duality of either curvature.
+
+## Relative formal homotopy and parametric passage
+
+Take \(0<e_1<e_2<e\) and set \(N_2=(s-e_2,s+e_2)\times S^3\) in the true \(r\)-marking. By the E57 agreement on a neighborhood of the closed shell complement and compactness, the primitives agree on an open neighborhood of the closed product
+\[
+ L^+=[s-e_2,s+e_2]\times(S^3\setminus U')
+\]
+for a slightly smaller concentric disk \(U'\Subset U\). This product is contractible. Choose any absolute homotopy of \(dB\) to \(dA'\) in \(P\) on the closed shell, using the two zero absolute classes. On \(L^+\) it is a loop of maps at the common symbol. The space of maps from \(L^+\) into \(P\) is homotopy equivalent to \(P\) by evaluation and contraction of \(L^+\). Therefore the restriction loop can be contracted to the constant loop while keeping its endpoint map. The inclusion of \(L^+\times[0,1]\) together with the two full parameter faces in the shell product is a cofibration by the product collars. Homotopy extension changes the original homotopy into one fixed on \(L^+\) and on each parameter face. Flatten in the parameter at both ends. Relative smooth approximation into the open \(P\) gives a smooth \(\Omega_v\) retaining these end germs and the common symbol on a neighborhood of \((s-e_2,s+e_2)\times(S^3\setminus U)\). The fixed set used for smoothing has an angular margin inside \(L^+\).
+
+Interpolate the full primitives in the underlying sections \(a_v\) with a smooth parameter cutoff constant near the two parameter endpoints. With a torsion-free connection \(\nabla\), use the formal derivative \(\operatorname{Sym}(\nabla a_v)+\Omega_v/2\). Its alternating derivative is \(\Omega_v\). The formal jet equals the actual full jet of the common primitive near the closed held set
+\[
+ L=(s-e_2,s+e_2)\times(S^3\setminus U)\subset N_2.
+\]
+It is holonomic on the two parameter end germs, where it equals the jets of \(B\) and \(A'\), respectively. Apply the relative parametric open invariant theorem to first jets of real one-forms with a nondegenerate exterior-derivative symbol. This is a natural bundle and open invariant relation with both signs permitted, so the connected lift starting at positive symbols stays positive. The free complement \((s-e_2,s+e_2)\times U\) is connected and has rays in either radial direction to an omitted face. Such rays leave every compact subset of \(N_2\), including after slightly enlarging \(L\) by reducing \(U\). The open radial faces furnish those exits for intermediate parameters. The theorem is applied relative to the angular held set in the base and the two end points in parameter space. It fixes their genuine data. [Eliashberg–Mishachev, first edition, §4.5 and §6.2C, pp. 42 and 59, and Theorem 7.2.4, p. 64](https://nzdr.ru/data/media/biblio/kolxoz/M/MD/MDdg/Eliashberg%20Y.%2C%20Mishachev%20N.%20Introduction%20to%20the%20h-Principle%20%28AMS%2C%20Graduate%20Studies%20in%20Math.%2C%20vol.%2048%2C%202002%29%28216s%29_MDdg_.pdf#page=78)
+
+The output is a path of genuine smooth primitives in the compact-open smooth topology, with literal endpoints and common primitive near the held set. To obtain a jointly smooth family, first reparametrize to be constant near \(v=0,1\). Restrict to the compact smaller closed band \([s-e_1,s+e_1]\times S^3\) and convolve the coefficients in the parameter, using constant extension at the two ends. This gives a jointly smooth family with uniform \(C^1\) approximation in the base. The old curvatures have a uniform positive square margin there by compactness, and a sufficiently small convolution preserves it. The common primitive near the angular held set and the two parameter plateaus are literal after convolution. Denote this smooth family by \(A_v\). In the angular direction every modification is supported inside \(U\), whose cone misses the whole of \(C\). The central germ at \(J\) is below the band. The construction so far concerns an open band with free radial ends at intermediate \(v\). Holding both radial end collars in the base together with the angular complement would isolate a relatively compact free region, removing the checked exit.
+
+## Radial substitution
+
+Write \(A_v=q_v\,dr+a_v\) and \(F_v=d_x A_v=dr\wedge p_v+b_v\), where \(x=(r,u)\) and the differential in \(x\) holds \(v\) fixed. Let \(\nu=du^1\wedge du^2\wedge du^3\) and \(\iota_{Y_v}\nu=b_v\) in positive angular normal coordinates. For a smooth nondecreasing \(\chi(r)\) supported as a transition in the new inward band, the literal substituted primitive has curvature
+\[
+ d_x\bigl(A_{\chi(r)}(r,u)\bigr)
+   =F_{\chi(r)}+\chi'(r)\,dr\wedge
+                  (\partial_v a_v)|_{v=\chi(r)}.
+\]
+The endpoint plateaus give \(B\) on the lower germ and \(A'\) on a neighborhood of the original cut. The half-square is
+\[
+ h(r,u,\chi(r))+\chi'(r)g(r,u,\chi(r)),\qquad
+ h=p_v(Y_v)>0,\quad g=(\partial_v a_v)(Y_v).
+\]
+A relative radial gauge \(+\chi' f\,dr\) replaces \(g\) by \(g-Y_v f\) and preserves the two plateaus. With \(h>0\) on the whole compact inward band, the differential comparison and the exact relative measure criterion of [E62](RETURN_E62_RADIAL_RAMP_20261201.md) apply to these coefficients. In particular the fixed-gauge comparative speed cost at radius \(r\) and parameter \(v\) is \(\max_u[-g+Y_v f]_+/h\), and an available inverse graph must dominate it strictly. The qualitative path provides bounded coefficients on any compact smaller band and a positive fixed-\(v\) margin. It does not supply an inverse graph within the stipulated radial width or a bound making the integrated cost fit it. Constant rescaling of the parameter changes the derivative term by the chain rule and spends the same total inverse-graph cost.
+
+The output is a genuine relative path on the actual overlap in the original marking, with fixed rounded held set, center clearance and literal faces in the stated senses. The physical cut remains \(S_s\). An endpoint of this path that can be installed by a radial substitution, by a controlled motion of the physical cut, or by another independently checked gluing mechanism remains to be shown. The compact native carrier and the E40/E41 release conditions remain with the [sole register](../REGISTER.md).
