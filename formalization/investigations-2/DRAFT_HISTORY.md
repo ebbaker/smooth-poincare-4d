@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Positive replacement of the measured dyadic shell.** The bounded Cartesian radial one-form has the full curvature error as its derivative. Its gauge and cutoff give a positive cap equal to the Euler primitive near the closed inner ball. Marked pasting keeps the given exterior through the outer rim. This closes QAF-F10-E02 and the parent shell equivalence QAF-F-E03. [Review](reviews/02_QAF_CARTESIAN_ANNULUS_20261201.md) · [Continuation and activation prompt](continuation-notes/02_AFTER_CARTESIAN_ANNULUS_20261201.md)
+
 **1 December 2026 · Round primitive on the measured shell.** QAF-F10-E01 has a proof for every positive radius with the physical uniform comass. The same exterior now supplies the inner primitive and radial integral bound throughout its qualifying shell. [Review](reviews/02_QAF_ROUND_PRIMITIVE_20261201.md) · [Next geometric implication](continuation-notes/02_AFTER_ROUND_PRIMITIVE_20261201.md)
 
 **1 December 2026 · QAF-F activation.** Proved marked restriction and the forward shell for the same filling and ordinary chart. Open-cover assembly keeps the original exterior once a positive local cap is supplied. Nine scoped blueprint results cover the normalized end, gauges, restriction, native axis, reflected fiber, integrand, forward shell, pasting and whole-trace input. [Review](reviews/02_QAF_MARKED_SHELL_20261201.md) · [Continuation](continuation-notes/02_AFTER_MARKED_SHELL_20261201.md)

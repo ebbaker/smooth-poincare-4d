@@ -297,15 +297,50 @@ has length $s/2$. The open annulus is simply connected, so the closed
 primitive difference has a smooth potential.
 \end{proof}
 
+\begin{lemma}[A bounded Cartesian primitive on the marked annulus]
+\label{qaf:cartesian-radial-primitive}
+\uses{qaf:dyadic-inner-primitive,qaf:radial-cutoff-estimates}
+\lean{SmoothPoincare.QAF.OrdinaryCut.cartesianRadialPrimitive_apply,SmoothPoincare.QAF.OrdinaryCut.extDeriv_cartesianRadialPrimitive,SmoothPoincare.QAF.OrdinaryCut.exists_boundedDyadicRadialForm}
+\leanok
+On $s<|x|<2s$ the integrated radial primitive for the given exterior
+is a smooth Cartesian one-form $a$. Its full derivative is $dE-F_0$ and
+$\|a(x)\|_{\mathrm{op}}\le\pi s\varepsilon$ with the same shell tolerance.
+\end{lemma}
+\begin{proof}
+\leanok
+Pull the closed error back by $(x,t)\mapsto t x/|x|$ and apply the
+cylinder primitive with the given initial angular form at $t=s$.
+Pulling back along $x\mapsto(x,|x|)$ recovers the identity in the chart,
+hence the full derivative. On a vector $v$ the resulting one-form gives
+the initial value plus the integrated mixed trace evaluated on
+$d(x/|x|)v$. This derivative has ambient length at most $|v|/|x|$.
+The ray estimate gives the claimed operator norm.
+\end{proof}
+
 \begin{proposition}[A dyadic shell in a positive chart at the ordinary point]
 \label{qaf:shell}
-\uses{qaf:averaged-primitive,qaf:real-curvature,qaf:radial-cutoff-estimates}
-Let $A_e$ be a smooth positive exact exterior primitive. On
-$s\le r\le2s$ assume $\|dA_e-F_0\|_{\rm op}\le\varepsilon$ with
+\uses{qaf:cartesian-radial-primitive,qaf:radial-cutoff-estimates,qaf:matched-pasting}
+\lean{SmoothPoincare.QAF.OrdinaryCut.exists_dyadicCutoffPrimitive,SmoothPoincare.QAF.OrdinaryCut.exists_qualifyingDyadicCap,SmoothPoincare.QAF.OrdinaryCut.exists_positiveFilling_of_dyadicShell}
+\leanok
+Fix a marked exterior $E$ and a positive ordinary chart whose closed
+$2s$-ball lies in the chart and is disjoint from the enlarged held end.
+On $s\le r\le2s$ suppose $\|dE-F_0\|_{\rm op}\le\varepsilon$ with
 constant $F_0^2>0$ and $(1+2\pi)\varepsilon<s_{\min}(F_0)$. There is a
-smooth positive replacement equal to $\iota_EF_0/2$ near the closed
-inner ball and to $A_e$ near the outer sphere and beyond.
+smooth positive replacement equal to the Euler primitive $\lambda_0$
+for $r<9s/8$ and to $E$ near the outer sphere and beyond.
 \end{proposition}
+\begin{proof}
+\leanok
+Write $E=\lambda_0+a+df$ on the open annulus. The corrected primitive
+$\lambda_0+\chi a+d(\chi f)$ has curvature
+$F_0+\chi(dE-F_0)+d\chi\wedge a$. The error has norm at most
+$(1+2\pi)\varepsilon$, so the oriented square stays positive. The cutoff
+is constant on both open plateaus, giving literal equality with
+$\lambda_0$ and $E$. Paste the Euler primitive over the center and retain
+the original exterior off the chart image of the closed $31s/16$-ball.
+The overlap lies inside $15s/8<r<2s$ and the retained open set contains
+the whole rim at $2s$.
+\end{proof}
 
 \begin{lemma}[Matching tangential curvatures on a sphere]
 \label{qaf:collar}
@@ -482,15 +517,22 @@ Apply the supplied local theorem and paste on the retained open set.
 
 \begin{theorem}[Reduction to one measured shell]
 \label{qaf:reduction}
-\uses{qaf:real-curvature,qaf:shell,qaf:forward-shell,qaf:matched-pasting}
+\uses{qaf:shell,qaf:forward-shell}
+\lean{SmoothPoincare.QAF.markedFilling_iff_qualifyingShell}
+\leanok
 Fix $M,p$, an eligible $q$, and any positive smooth coordinates at $q$.
 A marked filling on $X$ exists if and only if some marked twice-punctured
-primitive has a dyadic shell in this chart satisfying the strict estimate
-above for some positive constant $F_0$. For the forward implication
-restrict the smooth filling and use continuity at $q$ with $F_0=dA(q)$.
-In the reverse implication replace the inside of that measured shell.
-Disjoint prescriptions common to the two problems are retained.
+primitive has a qualifying dyadic shell in this chart for some constant
+$F_0$ of positive square. The reverse construction retains all primitive
+values on and outside the outer rim, including those on the held end.
 \end{theorem}
+\begin{proof}
+\leanok
+For the forward implication restrict the given filling and use continuity
+at $q$ with $F_0=dA(q)$. For the reverse implication use the positive
+replacement on the very exterior whose shell satisfies the estimate and
+paste along its open outer plateau.
+\end{proof}
 
 \begin{proposition}[Recognition from a marked filling]
 \label{qaf:recognition}

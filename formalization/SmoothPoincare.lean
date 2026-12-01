@@ -471,6 +471,7 @@ import SmoothPoincare.MasterTwo.FirstCapComplementReduction
 import SmoothPoincare.QAF.DyadicCutoff
 import SmoothPoincare.QAF.DyadicGauge
 import SmoothPoincare.QAF.DyadicShellFilling
+import SmoothPoincare.QAF.DyadicShellReduction
 import SmoothPoincare.QAF.FillingApplication
 import SmoothPoincare.QAF.GaugeTransport
 import SmoothPoincare.QAF.NativeCurvature
