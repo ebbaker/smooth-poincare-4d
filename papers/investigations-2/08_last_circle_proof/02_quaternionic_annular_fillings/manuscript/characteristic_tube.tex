@@ -1,0 +1,120 @@
+\subsection{A periodic characteristic at the exact Hopf flux}\label{sec:tube}
+
+We keep the native point \(q\), radius \(s=1/128\), angular disk \(D\)
+of radius \(1/16\) about \(e_1\), thick complement \(P\), the original
+framed attachments and the two Cartesian cap germs of
+Proposition~\ref{prop:flux-range}. On the angular sphere write
+\[
+ n=(\sqrt{1-|w|^2}\,e^{it},e^{it}w),\qquad
+ w=(a+v)e^{i\phi},\qquad u=r/s-1,\qquad a=1/128 .
+\]
+Write \(T_j\) for \(u^2+t^2+v^2\le j^2\) with the full circle of
+\(\phi\)'s. We use the branch of \(t\) near zero. All these coordinates
+are smooth on the tube \(T_{a/3}\), which stays in the original chart and
+lies over the angular disk of radius \(1/32\): its angular distance to
+\(e_1\) is at most \(|t|+\arcsin(a+v)\le3a\).
+
+\begin{proposition}\label{prop:negative-action}
+There is a positive exact exterior on the original twice-punctured type
+with the specified end, caps and sector, exact signed Hopf flux at the
+cut, and a periodic characteristic wholly inside \(D\) of action
+\(-2\pi s^2\). For its trace \(b\), every orientation-preserving
+disk-supported diffeomorphism \(g\) and every \(c>0\) satisfy
+\[
+ \sup_D\left|g^*b/(cs^2)-d\alpha\right|>\cos(1/16).
+\]
+No orientation-preserving reparametrization of the sphere gives this
+trace a positive contact primitive.
+\end{proposition}
+
+\begin{proof}
+In these coordinates the positive volume density is
+\(s r^3(a+v)\,du\wedge dt\wedge dv\wedge d\phi\). Set
+\[
+ A_T=s^2[(u-1)d\phi-v\,dt],\qquad
+ F_T=s^2(du\wedge d\phi+dt\wedge dv).
+\]
+Its square is \(2s^4\,du\wedge dt\wedge dv\wedge d\phi\). Prescribe the
+full primitive near \(T_j\), \(j=a/4\), leaving room in \(T_{a/3}\).
+In the positive coframe of Section~\ref{sec:relative}, the cone of
+positive two-forms retracts onto \(S^2\) by shrinking the anti-self-dual
+component and normalizing the self-dual component. The tube retracts
+to its core circle, whose coefficient loop is nullhomotopic in this
+cone. A cutoff of a smooth nullhomotopy therefore matches the positive
+formal symbol on the tube; the cutoff of the primitive gives a genuine
+jet there as in Theorem~\ref{thm:twopoints}. The tube is disjoint from the
+rounded enlargement of \(P\), the caps and the auxiliary large-volume ball
+of Section~\ref{sec:flux}. Its boundary \(S^1\times S^2\) is connected.
+The new free complement is connected by the boundary-detour argument,
+and the ray \(n=e_1\) still leads to \(q\). These conditions persist on
+a small enlargement. The relative theorem in
+\cite[Thm.~7.2.4]{EliashbergMishachev2002HPrinciple} gives a genuine
+exterior agreeing literally with every prescribed primitive.
+
+To select an exterior at the desired flux, start with this large-volume
+ball held, then release that ball alone. The exterior half of \(T_j\)
+costs \(8\pi^2s^4j^3/3\), by integrating \(F_T^2\) over the half
+three-ball and the \(\phi\)-circle. The sector enlargement is contained
+in \(s/2\le r\le 3s/2\) and costs less than \(\pi^2\) outside the cut.
+Including both caps and the end slab, the protected volume there is
+less than \(\Phi_{2R}-\Phi_R+36\pi^2\).
+Exterior paths can detour around the tube through its connected open
+hemisphere boundary at \(u>0\) times \(S^1\). The disk of angular
+radius \(a/4\) at \(e_1\) gives a separate passage through the cut into
+an arbitrarily thin inner collar. Thus the finite relocations in
+\eqref{eq:flux-relocate} carry the flux from below zero to above
+\(\pi^2s^4\), keeping neighborhoods of the tube and all original
+prescriptions fixed. Fix a starting solution and the finite isotopy
+\(h_\tau\), then take the first parameter at which the flux is
+\(\pi^2s^4\). This defines the exterior \(A_*\) used below. Its formula
+in the unheld region depends on those choices. At every point there
+the trace is the pullback by \(h_\tau^{-1}\circ j_s\): for angular
+vectors \(\xi,\zeta\) it is
+\[
+ F_{h_\tau^{-1}(j_s n)}
+ \big(Dh_\tau^{-1}Dj_s\,\xi,\ Dh_\tau^{-1}Dj_s\,\zeta\big).
+\]
+Both inverse derivatives include any radial component and all cutoff
+derivatives along the inverse trajectory. Near the measured tube the
+inverse is the identity. Subtracting the standard complement gives
+the exact disk flux of Corollary~\ref{cor:flux-hopf}.
+
+On the cut \(b=s^2dt\wedge dv\) on the tube, so its three coefficients
+in the pairs \((t,v),(t,\phi),(v,\phi)\) are \(s^2,0,0\).
+The transverse area form on every section \(\phi=\mathrm{const}\) is
+\(s^2dt\wedge dv\). In the outward unit angular volume
+\(\nu=(a+v)dt\wedge dv\wedge d\phi\), the vector \(X\) defined by
+\(\iota_X\nu=b/s^2\) is \(\partial_\phi/(a+v)\).
+The section map advances \(\phi\) and fixes \((t,v)\) on the whole
+meridional disk, including a collar of its side. At its two ends
+after one turn the full germs agree by periodicity. These orbits
+never reach the edge of \(D\). The oriented core action is
+\(\int_{\rm core}A_*=-2\pi s^2\).
+
+The vector of \(d\alpha\) for \(\nu\) is \(Jn\). On the core \(X\)
+has length one and \(\langle X,Jn\rangle=a\), giving fixed-scale
+error \(\sqrt{2-2a}=\sqrt{127}/8\). For the general inequality let
+\(\iota_Y\nu=g^*b/(cs^2)\). A closed characteristic remains inside
+\(D\). At an extremum of its second real coordinate \(n_2\),
+\(dn_2(Y)=0\) but \(dn_2(Jn)=n_1>\cos(1/16)\). Since
+\(|dn_2|\le1\) and vector--two-form duality is isometric, this
+bounds the whole-disk error from below. Finally \(H^1(S^3)=0\)
+makes the orbit action independent of the primitive, and a positive
+contact primitive evaluates positively on the oriented characteristic.
+The sign is preserved by orientation-preserving pullback. This
+excludes the exact radial profiles of Proposition~\ref{prop:ball-hopf}
+as well as the contact primitive furnished by Theorem~\ref{thm:cut}.
+\end{proof}
+
+The dyadic comparison also fails on any tested shell containing this
+whole \(S_s\). If \(\|F_*-F_0\|\le\varepsilon\) there, the held
+complement gives \(\|F_0-\sigma\|\le\varepsilon\), while the core
+gives \(2\varepsilon\ge\sqrt{2-2a}\) in the physical Cartesian metric.
+Since \(s_{\min}(F_0)\le1+\varepsilon\), Proposition~\ref{prop:shell}
+would require \(\varepsilon<1/(2\pi)\). The initial negative flux on
+all sufficiently small cuts also survives the compactly supported
+relocation. Stokes between concentric cuts makes their helicities
+strictly increasing, so there is exactly one zero-flux radius between
+those cuts and \(s\). This locates a genuine obstruction at the
+smaller radii. Whether the whole trace at \(s\) has a positive ball
+depends on additional data.

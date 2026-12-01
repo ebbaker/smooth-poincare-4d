@@ -23,7 +23,8 @@ local notation "Alt" k => PoleModel [⋀^Fin k]→L[ℝ] ℝ
 variable {H X : Type*} [TopologicalSpace H] [TopologicalSpace X] [ChartedSpace H X]
   {I : ModelWithCorners ℝ PoleModel H} [IsManifold I ∞ X] [I.Boundaryless]
 
-private def signedChartPullback (C : PartialDiffeomorph I 𝓘₄ X PoleModel ∞)
+/-- The actual inverse-chart pullback, expressed as a Euclidean alternating form. -/
+def signedChartPullback (C : PartialDiffeomorph I 𝓘₄ X PoleModel ∞)
     (β : DifferentialForm I X 2) (z : PoleModel) : PoleTwoForm :=
   (β (C.symm z)).compContinuousLinearMap (mfderiv 𝓘₄ I C.symm z)
 
@@ -110,6 +111,14 @@ private theorem signedChartPullback_germ (C : PartialDiffeomorph I 𝓘₄ X Pol
   rw [hrepEq.extDeriv_eq, extDeriv_pullback (hrep.differentiableAt (by simp)) hTm (by simp), hext]
   ext v
   rfl
+
+/-- Smoothness in the alternating-map norm on the chart target, before taking
+Cartesian components. This also applies to a chart centered at an ordinary cut. -/
+theorem contDiffAt_inverseChartTwoForm
+    (C : PartialDiffeomorph I 𝓘₄ X PoleModel ∞) (β : DifferentialForm I X 2)
+    {z : PoleModel} (hz : z ∈ C.target) :
+    ContDiffAt ℝ ∞ (signedChartPullback C β) z :=
+  (signedChartPullback_germ C β hz).1
 
 /-- The actual inverse-chart pullback has smooth Cartesian evaluations
 throughout the chart target. -/

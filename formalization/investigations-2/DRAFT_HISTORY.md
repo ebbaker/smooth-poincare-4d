@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · QAF-F activation.** Proved marked restriction and the forward shell for the same filling and ordinary chart. Open-cover assembly keeps the original exterior once a positive local cap is supplied. Nine scoped blueprint results cover the normalized end, gauges, restriction, native axis, reflected fiber, integrand, forward shell, pasting and whole-trace input. [Review](reviews/02_QAF_MARKED_SHELL_20261201.md) · [Continuation](continuation-notes/02_AFTER_MARKED_SHELL_20261201.md)
+
 **1 December 2026 · Quaternionic annular fillings setup.** Opened the numbered QAF project with five proof investigations and a [blueprint chapter](../blueprint-2/src/quaternionic_fillings.tex). The [source inventory](research-overview/02_OVERVIEW.md) fixes the working manuscript through R09. The [new register](research-progress/02_REGISTER.md) records the opening tasks, deferred imports and whole-trace selection problem.
 
 **1 December 2026 · Signed cylinder, compact core and first-cap corner.** Checked the two Schur masses, both regularized test laws, exact radial mass, local first jet and compact model and partition lemmas. The written completions and curved gain serve the original atlas. The new exterior direction reduces the corner radius. [Both editions](continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md)

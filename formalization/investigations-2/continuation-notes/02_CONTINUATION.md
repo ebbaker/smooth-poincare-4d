@@ -1,5 +1,7 @@
 # Activate the quaternionic annular fillings formalization
 
+This is the historical setup prompt. Continue active work from the [marked-shell handoff](02_AFTER_MARKED_SHELL_20261201.md).
+
 Prepared for Edward B. Baker III with OpenAI Codex assistance on 1 December 2026 (America/New_York). Exact setup model and effort unavailable. The next session starts from the [numbered project register](../research-progress/02_REGISTER.md), [proof plan](../research-plan/02_PLAN.md) and [source inventory](../research-overview/02_OVERVIEW.md). This setup issued no proof packets.
 
 | Order | Owner and task | First deliverable |

@@ -18,6 +18,55 @@ Adding $df$ preserves it. Recovering a gauge from equal curvatures requires
 exactness of the closed primitive difference on that overlap.
 \end{definition}
 
+\begin{lemma}[The normalized inverted-end model]
+\label{qaf:raw-end}
+\uses{m2:pole-inversion}
+\lean{SmoothPoincare.QAF.rawLambda_apply,SmoothPoincare.QAF.rawLambda_exteriorDerivative,SmoothPoincare.QAF.rawBeta_wedge_self_inversion_pos,SmoothPoincare.QAF.MarkedEnd.endPrimitive_curvature}
+\leanok
+In the increasing raw basis $d\lambda_\infty=\beta$ and the density of
+$\beta^2$ is $-1$. Pullback through the inversion differential has
+positive square at every nonzero compact-coordinate point. On the
+enlarged punctured chart the curvature of the prescribed primitive
+is the pullback of this same $\beta$.
+\end{lemma}
+\begin{proof}
+\leanok
+Differentiate $v\mapsto\beta(x,v)/2$ in $x$. Evaluate the wedge in the
+ordered basis. Inversion has negative determinant away from zero.
+Naturality of the exterior derivative gives the chart assertion.
+\end{proof}
+
+\begin{lemma}[Real gauges on an overlap]
+\label{qaf:overlap-gauge}
+\lean{SmoothPoincare.QAF.curvature_pullback_gauge,SmoothPoincare.QAF.cutoffCurvature}
+\leanok
+On a simply connected smooth overlap in a boundaryless model,
+$dA_i=T^*dA_j$ if and only if $T^*A_j=A_i+df$ for a smooth real $f$.
+The curvature of $A_0+\chi(A_1+df-A_0)$ is
+$dA_0+d\chi\wedge(A_1+df-A_0)+\chi(dA_1-dA_0)$.
+\end{lemma}
+\begin{proof}
+\leanok
+The closed difference has a single-valued smooth potential.
+Use $d^2=0$ and the graded product rule.
+\end{proof}
+
+\begin{lemma}[Restriction at the specified ordinary point]
+\label{qaf:marked-restriction}
+\uses{qaf:raw-end}
+\lean{SmoothPoincare.QAF.restrictMarkedFilling,SmoothPoincare.QAF.restrictMarkedFilling_curvature,SmoothPoincare.QAF.restrict_agreement_on}
+\leanok
+Fix any positive ordinary chart at $q$ outside the closed enlarged end.
+The inclusion $i:V\hookrightarrow X$ takes a given marked primitive $A$
+to $i^*A$, with positive curvature square, curvature $i^*dA$ and the same
+open neighborhood of literal agreement at the pole.
+\end{lemma}
+\begin{proof}
+\leanok
+The open inclusion has identity differential in the inherited tangent
+spaces. Pull back the primitive and the equality on its given neighborhood.
+\end{proof}
+
 In a positive flat chart the three radial Hopf primitives $\lambda_j$
 also give
 \[
@@ -71,6 +120,25 @@ $-1/32\le s\le1/8$. It extends over the restored cradle. In the original
 disk--sphere cap its norm is unbounded near every point of the second belt.
 \end{proposition}
 
+\begin{lemma}[Receiving projection on the native north axis]
+\label{qaf:north-axis}
+\uses{qaf:raw-end}
+\lean{SmoothPoincare.QAF.nativeNorthPulledBackBeta_projection,SmoothPoincare.QAF.nativeNorthEndAxisWitness,SmoothPoincare.QAF.nativeNorthOneEighthAxisWitness}
+\leanok
+For the explicit north map $G$ at $(0,0,h,0)$, $0<h<1$, the receiving
+negative projection of $G^*\beta$ is $a\beta$ in the ordered north
+coframe. With $v=\arcsin h$ its coefficient
+$a=(1-v/(h\sqrt{1-h^2}))/(2v^4)$ is negative. The point $h=1/(2R)$
+has $1/v>R$ for $R\ge32$; $h=1/8$ has $1/8<v<1/4$.
+\end{lemma}
+\begin{proof}
+\leanok
+Differentiate the north logarithm followed by inversion. Evaluate both
+paired planes of the normalized real form on this diagonal derivative
+and take the Euclidean negative projection. The inverse-sine bounds give
+the two strict radius tests.
+\end{proof}
+
 \begin{proposition}[Failure of the specified native cutoff]
 \label{qaf:native-cutoff}
 \uses{qaf:native-seam}
@@ -115,6 +183,23 @@ spin action $v\mapsto avb^{-1}$ the two clutch degrees are $(1,-1)$.
 The corresponding pointwise positive tensor provides the alternating
 symbol of a formal jet.
 \end{proposition}
+
+\begin{lemma}[The reflected clutch in a single fiber]
+\label{qaf:reflected-fiber}
+\uses{m2:pole-inversion}
+\lean{SmoothPoincare.QAF.reflectedClutch_spinLift,SmoothPoincare.QAF.reflectedTangent_eq_fderiv_poleInversion,SmoothPoincare.QAF.reflectedCoframe_eq_fderiv_poleInversion}
+\leanok
+In the ordered quaternionic basis $1,i,j,k$ let $Q$ flip the last slot
+and $S_u$ reflect the unit radial vector $u$. Then
+$S_uQ(v)=(uk)v(-\bar u k)^{-1}$. At $y=\rho u$, $\rho>0$,
+the tangent and inverse coframe factors are $\rho^2S_uQ$ and
+$\rho^{-2}QS_u$.
+\end{lemma}
+\begin{proof}
+\leanok
+Use $S_u(v)=-u\bar v u$, evaluate $S_k$ on the ordered basis, and apply
+the derivative of inversion in the two directions.
+\end{proof}
 
 \begin{theorem}[A marked primitive on two punctures]
 \label{qaf:two-punctures}
@@ -202,9 +287,21 @@ Conversely, if a given disk-supported angular isotopy brings the actual
 trace within the one-cut bound, its radial extension and inverse return
 the filled primitive to the original exterior marking.
 
+\begin{lemma}[The helicity integrand]
+\label{qaf:helicity-integrand}
+\lean{SmoothPoincare.QAF.exteriorDerivative_helicity}
+\leanok
+For a smooth real one-form on a boundaryless smooth manifold,
+$d(A\wedge dA)=dA\wedge dA$.
+\end{lemma}
+\begin{proof}
+\leanok
+Apply the graded product rule and $d^2 A=0$.
+\end{proof}
+
 \begin{proposition}[The signed volume budget]
 \label{qaf:flux-budget}
-\uses{qaf:real-curvature,qaf:averaged-primitive}
+\uses{qaf:real-curvature,qaf:averaged-primitive,qaf:helicity-integrand}
 Write $\mathcal H(b)=\int_{S^3}\gamma\wedge b$ with $d\gamma=b$ in the
 outward orientation of the ordinary ball. For the compact region $K$
 with $\partial K=H_{R_*}-S_s$,
@@ -257,9 +354,66 @@ across the ordinary ball by a radial cutoff. They test what a scalar
 flux and a uniform primitive estimate can certify.
 \end{proposition}
 
+\begin{proposition}[The forward shell on the restricted primitive]
+\label{qaf:forward-shell}
+\uses{qaf:marked-restriction}
+\lean{SmoothPoincare.QAF.minSkewSingularValue_pos,SmoothPoincare.QAF.existsQualifyingShell_of_markedFilling}
+\leanok
+For every marked filling $A$ and every eligible $q$ with its given
+positive chart, its restriction qualifies on some closed dyadic shell
+for $F_0=dA(q)$ in that chart. The closed $2s$-ball lies in the chart
+and misses the closure of the enlarged end.
+\end{proposition}
+\begin{proof}
+\leanok
+A positive square precludes a zero contraction by a unit vector.
+Compactness attains the positive minimum of the contraction norms.
+Continuity of the inverse-chart curvature gives a uniform error
+strictly below $s_{\min}(F_0)/(1+2\pi)$ on a sufficiently small ball.
+Restriction identifies every shell evaluation with that of $dA$.
+\end{proof}
+
+\begin{lemma}[Assembly from a supplied local replacement]
+\label{qaf:matched-pasting}
+\uses{qaf:marked-restriction,qaf:forward-shell}
+\lean{SmoothPoincare.QAF.existsMarkedFilling_of_collarReplacement,SmoothPoincare.QAF.LocalBallReplacement.paste,SmoothPoincare.QAF.markedFilling_iff_qualifyingShell_of_localReplacement}
+\leanok
+Suppose a positive cap and the retained part of the specified exterior
+cover $X$ by open sets, agree as primitives on their overlap, and the
+retained region contains the enlarged end. Their union is a marked
+filling agreeing with both pieces. If the retained region includes
+every point outside the open cut ball, all those primitive values persist.
+If every qualifying dyadic shell on its specified exterior admits such a
+replacement through radius $2s$, a marked filling exists if and only if
+a qualifying shell exists.
+\end{lemma}
+\begin{proof}
+\leanok
+Descend the two smooth local forms. Their derivatives restrict to the
+original derivatives, so positivity and the open pole germ pass to the union.
+\end{proof}
+
+\begin{lemma}[The full trace of the chosen exterior]
+\label{qaf:whole-trace-input}
+\uses{qaf:marked-restriction,qaf:matched-pasting}
+\lean{SmoothPoincare.QAF.OrdinaryCut.tracePrimitive_curvature,SmoothPoincare.QAF.OrdinaryCut.wholeTracePinch_of_disk_bound,SmoothPoincare.QAF.fillFromDiskBound_of_localReplacement}
+\leanok
+Fix the angular disk, positive scale and eligible cut. On a specified
+exterior $E$, exact model trace off the disk and the normalized
+two-slot $1/10$ estimate on the disk give the whole-sphere estimate
+for $j_s^*dE$. Given a positive local replacement supplier for that
+whole trace, the filling equals $E$ up to and outside the cut.
+\end{lemma}
+\begin{proof}
+\leanok
+Pull the same primitive back along the entire parametrized sphere.
+At each point use its disk estimate or its exact complement value.
+Apply the supplied local theorem and paste on the retained open set.
+\end{proof}
+
 \begin{theorem}[Reduction to one measured shell]
 \label{qaf:reduction}
-\uses{qaf:real-curvature,qaf:shell}
+\uses{qaf:real-curvature,qaf:shell,qaf:forward-shell,qaf:matched-pasting}
 Fix $M,p$, an eligible $q$, and any positive smooth coordinates at $q$.
 A marked filling on $X$ exists if and only if some marked twice-punctured
 primitive has a dyadic shell in this chart satisfying the strict estimate
@@ -284,7 +438,7 @@ global splitting and marked pasting are outstanding formal prerequisites.
 
 \begin{openproblem}[A fillable trace on each smooth type]
 \label{qaf:selection}
-\uses{qaf:two-punctures,qaf:one-cut,qaf:hopf-flux,qaf:oscillation,qaf:reduction,qaf:recognition}
+\uses{qaf:two-punctures,qaf:one-cut,qaf:whole-trace-input,qaf:hopf-flux,qaf:oscillation,qaf:reduction,qaf:recognition}
 Can one select, on every smooth type, an exterior with one fillable
 whole trace, with the prescribed pole primitive on that same exterior?
 A verified whole-disk pinching estimate on a solution already fixed on

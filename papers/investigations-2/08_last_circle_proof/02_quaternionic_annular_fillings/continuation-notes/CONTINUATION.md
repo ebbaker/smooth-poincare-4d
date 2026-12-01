@@ -28,3 +28,5 @@ Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact setup servi
 The activation prompt above is historical. Resume activated work from [the measured angular disk](RESUME_APERTURE_20261201.md) and the [sole register](../research-progress/REGISTER.md#coverage-owners-and-next-release).
 
 After the first manuscript and R08–R09, use the [exact signed Hopf flux handoff](RESUME_HOPF_FLUX_20261201.md).
+
+After R10–R13 use [the matched opening and exit-map handoff](RESUME_MATCHED_OPENING_20261201.md).

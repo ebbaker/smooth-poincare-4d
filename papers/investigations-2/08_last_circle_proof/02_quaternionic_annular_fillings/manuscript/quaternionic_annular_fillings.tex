@@ -23,7 +23,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Fix the radial primitive of a symplectic form in the inverted coordinates of a marked point \(p\) of a smooth homotopy four-sphere \(M\). We construct a positive exact curvature with this prescribed end on \(M\setminus\{p,q\}\) for any additional ordinary point \(q\) outside the held end. The problem of filling \(q\) admits quantitative tests on a dyadic shell or on a single linking three-sphere. In the latter test the entire tangential curvature, measured in the unit angular metric, may differ from a positive multiple of the Hopf curvature by a relative error of \(1/10\). A relative construction prescribes the Hopf primitive off any chosen angular disk. On every smooth type, at a sufficiently small radius, an exterior can realize the exact signed Hopf flux on that disk. For one marked native cut we determine the entire range of the whole-sphere flux. On the original minus Miller--Schupp puncture we also follow the radial primitive across its second framed attachment. A boundary homotopy class obstructs keeping the complete transported trace. A change of chart on a specified overlap instead fills the entire second cap while preserving an open route to the marked end. Control of the full tangential curvature on the free disk remains open.
+Fix the radial primitive of a symplectic form in the inverted coordinates of a marked point \(p\) of a smooth homotopy four-sphere \(M\). We construct a positive exact curvature with this prescribed end on \(M\setminus\{p,q\}\) for any additional ordinary point \(q\) outside the held end. The problem of filling \(q\) admits quantitative tests on a dyadic shell or on a single linking three-sphere. In the latter test the entire tangential curvature, measured in the unit angular metric, may differ from a positive multiple of the Hopf curvature by a relative error of \(1/10\). A relative construction prescribes the Hopf primitive off any chosen angular disk. On every smooth type, at a sufficiently small radius, an exterior can realize the exact signed Hopf flux on that disk. For one marked native cut we determine the entire flux range and construct an exterior at the exact Hopf value with a periodic characteristic of negative action. A smooth ball realizes the same periodic tube. A changed exterior agrees with this filled comparison outside an arbitrarily small disjoint opening. There a measured transverse flow with a nonsingular mixed projection of its exit map suffices for filling. On the original minus Miller--Schupp puncture we also follow the radial primitive across its second framed attachment. A boundary homotopy class obstructs keeping the complete transported trace. A change of chart on a specified overlap instead fills the entire second cap while preserving an open route to the marked end. Constructing a native exterior that passes the remaining local test is open.
 \end{abstract}
 
 \section{The marked filling problem}\label{sec:problem}
@@ -64,23 +64,41 @@ Here \(s_{\min}\) is the least singular value of the skew map defined with the c
 The existence assertion is Theorem~\ref{thm:twopoints}. A marked filling is smooth and positive at \(q\), so take \(F_0=dA(q)\) and shrink the shell. Conversely Proposition~\ref{prop:shell} replaces the inside of a qualifying shell by a positive exact ball with literal primitive agreement on its outer collar. These implications also preserve additional prescriptions disjoint from the replaced ball if they are present on both sides of the equivalence.
 \end{proof}
 
-Theorem~\ref{thm:cut} replaces the four-dimensional measurement by a sufficient estimate on the three tangential components of \(F\) on one sphere. Section~\ref{sec:aperture} localizes that estimate to an angular disk whose size may be chosen in advance. Neither step selects a twice-punctured solution satisfying the estimate there. Sections~\ref{sec:quaternion}--\ref{sec:surgery} examine a complementary way to seek such a solution, by transporting a prescribed field across the original handle atlas. They identify precisely which boundary data can survive the second surgery.
+Theorem~\ref{thm:cut} replaces the four-dimensional measurement by a sufficient estimate on the three tangential components of \(F\) on one sphere. Section~\ref{sec:aperture} localizes that estimate to an angular disk whose size may be chosen in advance. Neither step selects a twice-punctured solution satisfying the estimate there. Sections~\ref{sec:tube}--\ref{sec:rematch} use the action of a closed characteristic, a transverse exit map and a comparison with a filled ball to refine this choice. Sections~\ref{sec:quaternion}--\ref{sec:surgery} examine a complementary way to seek such a solution, by transporting a prescribed field across the original handle atlas. They identify precisely which boundary data can survive the second surgery.
 
 \input{relative_exterior}
 \input{ball_filling}
 \input{aperture}
 \input{signed_flux}
+\input{characteristic_tube}
+\input{characteristic_exit}
+\input{filled_tube_comparison}
 \input{quaternionic_transport}
 \input{native_transport}
 \input{marked_surgery}
 
 \section{Outstanding challenges}\label{sec:challenges}
 
-\paragraph{Control of the free disk.}
-The first missing implication is the passage from an exterior with an open exit at \(q\) to an exterior with a fillable trace on a full sphere around \(q\). On the original example, the cut in Section~\ref{sec:aperture} fixes both the observed sphere and the disk on which the relative theorem leaves freedom. For the same scale \(c\) held on the complement, it suffices to establish \(\|j_s^*dA/(cs^2)-d\alpha\|_{\mathrm{op}}\le 1/10\) at every point of that disk, using its unit angular metric. Corollary~\ref{cor:flux-hopf} gives an exterior with the correct signed Hopf flux even on the disk itself. The estimate still requires pointwise control there. A different possibility is to find a disk-supported isotopy of that particular trace to a profile satisfying Theorem~\ref{thm:cut}. In a flow box for the kernel of the tangential two-form, such an identification must respect the transported transverse area, the entry and exit maps, and the fixed side boundary. Choosing a smaller disk provides another relative solution. Passing to a single limiting solution would require estimates across the varying disks and strict positivity in the limit.
+\paragraph{Selecting a native exterior on the remaining opening.}
+On the specified cut we can keep the periodic tube of
+Proposition~\ref{prop:negative-action} and prescribe the primitive of
+a known positive ball on the thick complement of a disjoint opening
+(Section~\ref{sec:rematch}). The two traces can have precisely the same
+signed integral on the opening. The next test concerns a single changed
+exterior there. On a transverse box inside the known standard germ one
+needs the area density on every slice, the full map from entry to exit
+and its mixed projection in the marked Cartesian coordinates. A positive
+density and the no-fold condition of Proposition~\ref{prop:exit}
+suffice, with the height budget made available by the size of the
+opening. A different exit may admit its own height-bounded Hamiltonian
+representative or a different filled comparison. The explicit trapped
+members show why a choice among relative exteriors is necessary.
+Shrinking an opening selects a new member at each size. To obtain a
+limit one would need compactness and strict positivity for those very
+members.
 
 \paragraph{Coverage of the named puncture.}
-Proposition~\ref{prop:changed-native-cap} supplies the second cap on an open region connected to the marked pole. A recognition theorem for this named type still requires a single smooth curvature covering the first cap, the side and rounded faces, and the remaining exterior, with full agreement on each overlap. The north formula is smooth near the selected \(q\), but its full second cut extends across the restored cradle. Proposition~\ref{prop:cradle-cap} precludes adjoining it there to the changed cap. Its value at \(q\) would become evidence for a ball filling only after constructing an exterior carrying that value and the actual attachments simultaneously.
+Proposition~\ref{prop:changed-native-cap} supplies the second cap on an open region connected to the marked pole. A recognition theorem for this named type still requires a single smooth curvature covering the first cap, the side and rounded faces, and the remaining exterior, with full agreement on each overlap. The twice-punctured route already carries both prescribed cap germs and their connecting exterior. For that route a positive replacement at the specified cut with the full seam match would complete the compact carrier. The north formula is smooth near the selected \(q\), but its full second cut extends across the restored cradle. Proposition~\ref{prop:cradle-cap} precludes adjoining it there to the changed cap. Its value at \(q\) would become evidence for a ball filling only after constructing an exterior carrying that value and the actual attachments simultaneously.
 
 \paragraph{Integral continuation and a retained core.}
 In a new chart the inhomogeneous representation in Section~\ref{sec:quaternion} permits a prescribed interior source. To obtain a geometric filling one must exhibit that source and boundary data independently, recover the complete incoming trace on the overlap, and control the first derivatives that enter the real curvature throughout the new region. Alternatively, retaining part of a prepared near-symplectic form requires a known positive old core, enclosure of its complete zero set in the replacement region, and a matching collar in the actual marking. If \(\omega=d\alpha\) is held on the core and \(A_1\) is the proposed replacement, the joined curvature in a gauge \(f\) is

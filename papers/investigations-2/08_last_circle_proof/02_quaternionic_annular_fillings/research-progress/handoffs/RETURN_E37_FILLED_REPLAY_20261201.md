@@ -1,0 +1,55 @@
+# QAF-E37 · Independent replay of the filled comparison tube
+
+1 December 2026, prepared for Edward B. Baker III with OpenAI Codex assistance. Bounded E37 non-author replay, designated gpt-6.2-sol/ultra. Exact serving variant and effort are unavailable. Frozen base **4e1ddafcd42a**. [E37 request](REQUEST_E37_FILLED_REPLAY_20261201.md) **417d784fa753**, [E36 request](REQUEST_E36_FILLED_TUBE_20261201.md) **da69f6f20c98**, [E36 return](RETURN_E36_FILLED_TUBE_20261201.md) **b41c6f0387a7**, [E29 native exterior](RETURN_E29_PERIODIC_TUBE_20261201.md) **917b7221ab56**, [E22 orbit tests](RETURN_E22_NATIVE_ORBIT_20261201.md) **f10fc2904134**. I reconstructed the framed embedding and the volume comparison from the request and checked them against the final E36 return. The comparison is on the ordinary Cartesian four-ball in the original cut marking.
+
+E36 gives a smooth positive exact ball with the native negative-action tube, the original thick sector and exact Hopf flux. This certifies fillability for the ordinary comparator. The full trace of the frozen native exterior on the remainder of the angular disk remains a separate condition.
+
+## Translated primitive and framed embedding
+
+Use the physically positive Cartesian order of \(z_1,z_2\). Let \(W=s\sqrt{2(1-u)}e^{-i\phi}\) in the target map \(E_1=(8s+W,s(t+iv))\). For \(\lambda=\operatorname{Im}(\overline z_1 dz_1+\overline z_2 dz_2)/2\), the first plane contributes \(s^2(u-1)d\phi+4s\,d(\operatorname{Im}W)\), and the second contributes \(s^2(t\,dv-v\,dt)/2\). Thus
+\[
+ E_1^*\lambda=A_T+dG,qquad
+ G=4s\operatorname{Im}W+s^2tv/2,qquad
+ A_T=s^2[(u-1)d\phi-v\,dt].
+\]
+The gauge is single-valued on the full circle. The square of \(E_1^*d\lambda\) is \(2s^4du\wedge dt\wedge dv\wedge d\phi\), giving Jacobian \(+s^4\) in this order. The source \(E_0\) has volume coefficient \(sr^3(a+v)>0\) in the same order by the ordinary two-plane polar Jacobian. Both maps are embeddings on a neighborhood of \(T_{b_+}\), using the branch of the first source phase and the second source modulus, or the polar radius and phase about \(8s\) and the target Cartesian second plane. In both cases \(\rho=a+v\) stays positive and \(u<1\).
+
+Use \(b=a/4\), \(b_+=a/3\), and let \(c=\sqrt{1-a^2}\). The source lies within \(3as\) of \((sc,0)\). Its first-plane deviation divided by \(s\) is at most \(|u|+|t|+|v|\le a\), using \(|d\sqrt{1-(a+v)^2}/dv|<1\), and its second-plane radius is below \(2as\). After any centered shrink and the subsequent positive real translation, the radius of the entire image is at least \(s(c-3a)>s/4\). Its angular deviation has tangent at most \(3a/(c-3a)<1/32\) since \(99a<c\). This keeps the entire supported tube in the original aperture while it leaves the radial range of \(P\). At \((8s,0)\), the orientation-preserving map \((z_1,z_2)\mapsto(\overline z_2,\overline z_1)\) on centered coordinates rotates by a path in \(SO(4)\). The determinant is positive from the two conjugations and the even plane exchange. Start with shrink factor \(\delta=1/4\), and shrink the target about \((8s,0)\) by \(\delta a/\sqrt2\). The two round cores then agree pointwise as the circle of radius \(s\delta a\) with phase \(-\phi\).
+
+Take the common normal coordinates to be the first-plane radial offset and the real and imaginary coordinates of the second plane, all divided by \(s\delta\). Use first-plane phase \(-\phi-\chi\), where \(\chi=t\) on the rotated source and \(\chi=0\) on the shrunken target. With \((u,t,v)\) as column order, their normal derivatives at the core are
+\[
+ M_A=\begin{pmatrix}
+ a&0&1\\
+ c&0&-a/c\\
+ 0&-c&0
+ \end{pmatrix},
+ \qquad
+ M_B=\operatorname{diag}(-a/2,a/\sqrt2,a/\sqrt2).
+\]
+The determinants are \(-1\) and \(-a^3/4\), both independent of \(\phi\) in this common framing. This compares the transverse orientation as well as the phase of the core. It gives a path of linear normal maps within \(GL^-(3,\mathbb R)\).
+
+To verify an embedding path on all of \(T_{b_+}\), let \(q_i(p)\) be the above centered normal maps, \(p=(u,t,v)\), and let \(\chi_i(p)\) be the phase lifts. First shrink the transverse variables to \(\eta p\) for \(\eta>0\) small. Taylor contraction replaces the maps by \(q_i(\ell\eta p)/\ell\), \(\chi_i(\ell\eta p)\), for \(0<\ell\le1\), with limits \(\eta M_i p\), \(0\) at \(\ell=0\). Integrating the derivative of \(q_i\) on the parameter segment gives the smooth extension through zero. The derivative in \(p\) differs from \(\eta M_i\) by less than \(\eta\sigma_{\min}(M_i)/2\) uniformly on the enlarged parameter ball, for sufficiently small \(\eta\). The same derivative estimate integrated along each segment gives a global lower bound \(\eta\sigma_{\min}(M_i)|p-p'|/2\) on the separation of normal images. Each angular fiber is a phase translation with reversal, so the full maps stay embedded. A fixed compact path of invertible linear normal maps interpolates the two contracted maps. Choose \(\eta\) also so that all contracted and interpolating maps have normal offset of norm less than \(a/2\), keeping the first-plane polar radius positive. Reverse the target contraction and transverse shrinking, then expand the target. The whole far track stays inside the ball of radius \(2s\) about \((8s,0)\), so it misses both \(P\) and \(\overline B_{s/4}\). This realizes the full framed tube on open margins, not just the core.
+
+Make the time joins stationary. On the moving open chart the time velocity of the embeddings multiplied by a cutoff in the original tube parameters is smooth, extends by zero, and has common compact support inside \(B_{10s}\). Choose the cutoff one on a neighborhood of \(T_b\) and zero near the rim of \(T_{b_+}\). The compact track of its support has positive separation from \(P\) and \(\overline B_{s/4}\). Flow uniqueness gives \(\Psi\circ E_0=E_1\) on a whole neighborhood of \(T_b\), including its differential there. The cutoff of \(G\circ E_0^{-1}\) supported in the original enlarged tube gives a global smooth function \(g\). The resulting \(A_0=\Psi^*\lambda-dg\) has curvature \(F_0=\Psi^*\sigma\), with positive square, equals \(A_T\) through \(E_0\) near the protected tube, and equals \(\lambda\) near the sector and central ball. Equality of the primitives on those open sets gives the full first jets.
+
+## Protected transport and the prescribed flux
+
+Write \(H=\pi^2s^4\) and \(Z=P\cup E_0(T_b)\cup\overline B_{s/4}\). The pieces are disjoint. On \(B_s\) the sector costs at most \(H[1-(3/4)^4]\), by the radial integral of \(\sigma^2\), and the center costs \(H(1/4)^4\). The tube square integrates on the half three-ball \(u\le0\) times the angular circle to \(2s^4(2\pi)(2\pi b^3/3)\). Thus the protected measure is at most \(H[11/16+(8/3)b^3]<3H/4\).
+
+Inside \(B_s\), radial paths reach an unheld annulus between \(s/4\) and \(3s/4\) around the center. A transverse excursion into the tube is replaced by a path on its boundary in \(r<s\), a circle times an open hemisphere, pushed into a free collar. Outside \(B_s\) the corresponding detour uses the other hemisphere, with radial paths out past \(5s/4\). These detours stay off the sector and the center. The angular gate \(d(n,e_1)<a/4\) has \(\rho<a/4\), separated from \(\rho\ge3a/4\) on the tube and from the closed sector. Its two-sided cylinder is open and links the respective movable regions across the cut.
+
+For the decreasing move choose outer collar thickness \(\epsilon<s/8\) so its original measure \(F_0^2\) is less than \(H/16\). The finite packing leaves less than \(H/16\) of the free interior measure. Rounded disjoint chart sources can be shrunk and moved one at a time into disjoint smaller targets just outside the gate, with detours along the connected ball boundaries and with all prior targets fixed. The flow has common compact support off \(Z\) in \(B_{2s}\). For \(A_-=((h^-_1)^{-1})^*A_0\) the original measure of \((h^-_1)^{-1}B_s\) excludes the packed sources and includes at most the original outer-collar measure from outside \(B_s\). Hence \(\int_{B_s}(dA_-)^2<3H/4+2H/16=7H/8\). [Finite packing and relocation](RETURN_E26_VOLUME_RELOCATION_20261201.md)
+
+For the increasing move take the Cartesian ball of radius \(2s\) centered at \((32s,0)\). It lies outside \(B_{10s}\), where \(dA_-=\sigma\), and has square-volume \(16H\). The shrink can use the concentric chart of radius \(3s\). The center path along the positive first real axis into a small inner-gate target stays off \(Z\). Its compact velocity support can be chosen inside \(B_{48s}\), since both the shrink chart and the center path lie inside \(B_{35s}\) with room below \(48s\). After transport the entire source lies in the fixed \(B_s\), so the inverse preimage of \(B_s\) contains that original source and the final ball integral is at least \(16H\). Both transports fix neighborhoods of the closed sector, tube and center. The exact inverse pullback at the cut evaluates the old curvature at the inverse image on both inverse-differentiated arguments. Thus even if the volume relocation has large physical normal or tangential derivatives at the gate, all derivatives are the identity for the relocation near the held tube and sector.
+
+The ball integral depends continuously on the upward time. Strict endpoints give its first equality time with \(H\). Stokes on the ordinary ball at that time gives exact Hopf flux with the outward Cartesian orientation. The primitive is still literally the prescribed Hopf primitive off \(D\), so subtraction gives the same signed disk flux as the native construction. The two-sided tube germ and thick sector remain fixed simultaneously. The resulting curvature is \(\Theta^*\sigma\), where \(\Theta=\Psi\circ(h^-_1)^{-1}\circ(h^+_{\tau_*})^{-1}\). Since each map fixes the complement of \(B_{48s}\), so does \(\Theta\), and it maps \(B_{2s}\) inside \(B_{48s}\). In particular the further comparison can use
+\[
+ \int_{B_{2s}}(dA_{\rm cmp})^2\le\pi^2(48s)^4<\pi^2(64s)^4
+\]
+with no bound on individual inverse derivatives needed for this volume estimate.
+
+## Scope on the native exterior
+
+Every protected core measurement survives on the ordinary filled ball, including the identity transverse return, negative positively oriented action \(-2\pi s^2\), and disk-supported angular error bound. In particular the negative action still rules out a primitive that is positive on the oriented characteristics. The explicit positive exact ball exhibits why this adverse action, even combined with the held sector, the whole tube and exact Hopf flux, cannot be an obstruction to general ball filling.
+
+Agreement on these measured sets and the signed flux leaves the rest of the frozen native disk trace undetermined. To fill that exterior by comparison still requires equality of its complete tangential curvature with a fillable trace, possibly by an angular change extending over the ball, or an independently matching collar. The signed data in this packet supply no such equality. [Native orbit replay](RETURN_E33_PERIODIC_REPLAY_20261201.md) · [Ball collar matching](../../manuscript/ball_filling.tex)

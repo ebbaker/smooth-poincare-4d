@@ -468,4 +468,10 @@ import SmoothPoincare.MasterTwo.FrozenCylinderFirstJet
 import SmoothPoincare.MasterTwo.CompactMarkedCore
 import SmoothPoincare.MasterTwo.FirstCapComplementReduction
 
+import SmoothPoincare.QAF.FillingApplication
+import SmoothPoincare.QAF.GaugeTransport
+import SmoothPoincare.QAF.NativeCurvature
+import SmoothPoincare.QAF.RelativeFrame
+import SmoothPoincare.QAF.SignedHelicity
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

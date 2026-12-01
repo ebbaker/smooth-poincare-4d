@@ -1,0 +1,184 @@
+\subsection{Matching a filled ball away from a smaller opening}\label{sec:rematch}
+
+The negative action in Proposition~\ref{prop:negative-action} might
+appear to be the difficulty at the last point. We first realize its
+entire four-dimensional germ on a smooth filled ball. We then keep
+this germ on the native exterior and move the unresolved comparison
+to a disjoint opening.
+
+\begin{lemma}\label{lem:filled-tube}
+On the ordinary Cartesian model there is a smooth primitive
+\(\widehat A\) of positive curvature square agreeing with \(A_T\)
+near \(T_{a/4}\) and with \(\lambda\) near \(P\) and \(B_{s/4}\).
+It has helicity \(\pi^2s^4\) on \(S_s\). Its curvature is
+\(\Theta^*\sigma\) for a diffeomorphism supported in \(B_{48s}\).
+\end{lemma}
+
+\begin{proof}
+Write \(m(v)=\sqrt{1-(a+v)^2}\), \(c_0=m(0)\). In an auxiliary
+Cartesian copy the original and proposed tube embeddings are
+\[
+ E_0=(s(1+u)m(v)e^{it},\,s(1+u)(a+v)e^{i(t+\phi)}),\quad
+ E_1=(8s+s\sqrt{2(1-u)}e^{-i\phi},\,s(t+iv)).
+\]
+Their parameters can be recovered from the two moduli and phases
+for \(E_0\), and from \(z_1-8s,z_2\) for \(E_1\). Directly,
+\[
+ E_1^*\lambda=A_T+d\left(4s\,\operatorname{Im}
+  (s\sqrt{2(1-u)}e^{-i\phi})+\tfrac12 s^2tv\right).
+\]
+This includes the exact term from translating the target. Both
+Jacobians are positive in the order \((u,t,v,\phi)\).
+
+Here it is important to match the framed tube itself. Shrink \(E_0\)
+about \((sc_0,0)\) by \(\delta=1/4\), and carry its center along the
+positive real axis to \(8s\). The original enlargement \(T_{a/3}\)
+fits in the ball of radius \(3as\) about \((sc_0,0)\), so these images
+pass through the angular aperture and avoid \(P\) and \(B_{s/4}\).
+Rotate the small centered image by the oriented isometry
+\((z_1,z_2)\mapsto(\bar z_2,\bar z_1)\). Its core is now the parametrized
+circle \((8s+s\delta a e^{-i\phi},0)\). The same parametrized circle
+is the core of \(E_1\) shrunk about \(8s\) by \(\delta a/\sqrt2\).
+Use the common coordinates
+\[
+ \big(8s+s\delta(a+q_1)e^{-i(\phi+\chi)},\,s\delta(q_2+iq_3)\big).
+\]
+The normal coordinates \(q=q(u,t,v)\) are independent of \(\phi\)
+at both ends and their derivatives at the core are respectively
+\[
+ \begin{pmatrix}a&0&1\\ c_0&0&-a/c_0\\0&-c_0&0\end{pmatrix},
+ \qquad
+ \operatorname{diag}(-a/2,a/\sqrt2,a/\sqrt2).
+\]
+They have negative determinants, and the phase lifts are \(t\) and
+zero. To linearize each endpoint shrink the normal variables
+\(p=(u,t,v)\) by a factor \(e>0\). Use \(q(\ell e p)/\ell\) and
+\(\chi(\ell e p)\) down to \(\ell=0\), where the normal map is
+\(eDq(0)p\). The derivative divided by \(e\) is uniformly as close
+to \(Dq(0)\) as desired for small \(e\). Integrating the derivative
+error along segments in the parameter ball proves injectivity through
+the whole contraction. Join the two linear maps in \(GL^-(3,\mathbb R)\).
+Choose \(e\) so that the normal radius stays smaller than \(a/2\)
+along the chosen matrix path in this component and both
+contractions. Reverse the contractions at the second endpoint and
+expand to \(E_1\). All of these last stages take place within \(2s\)
+of \(8s\). A smooth cutoff of the velocity in the moving parameter
+tube, one near \(T_{a/4}\) and zero near the boundary of \(T_{a/3}\),
+extends the isotopy to an ambient diffeomorphism supported in \(B_{10s}\).
+It fixes open neighborhoods of the sector and the center ball.
+Pull back \(\lambda\) and subtract the differential of a cutoff of the
+displayed gauge to obtain literal primitive agreement.
+
+It remains to adjust the cut volume while preserving those germs.
+Put \(H_0=\pi^2s^4\), \(j=a/4\). The part of the original ball
+protected by the sector, center and tube costs at most
+\[
+ H_0[1-(3/4)^4+(1/4)^4+(8/3)j^3]<3H_0/4 .
+\]
+Inside, free points can move radially to \(s/4<r<3s/4\), detouring
+around the tube by its connected inward hemisphere boundary times
+\(S^1\). The opposite hemisphere gives the exterior detour. The gate
+of angular radius \(a/4\) at \(e_1\) stays free. Use the packing
+argument of Section~\ref{sec:flux} on the free inside, with loss
+less than \(H_0/16\), and move its balls just outside across that gate.
+A thin outer collar contributes less than \(H_0/16\) in its original
+measure. For the inverse pullback, the new ball volume is less than
+\(7H_0/8\). These operations are supported in \(B_{2s}\). The ordinary
+ball of radius \(2s\) centered at \(32s\) still has its standard
+volume \(16H_0\). Shrink and move it through the gate inside \(B_s\)
+by an isotopy supported in \(B_{48s}\). Its original volume is counted
+in the inverse image of \(B_s\) at the last parameter. At the first
+intermediate parameter giving \(H_0\), Stokes gives the required flux.
+All transports fixed neighborhoods of the held pieces. Their
+composition gives the asserted bound on the support of \(\Theta\).
+\end{proof}
+
+\begin{proposition}\label{prop:matched-small-gate}
+Keep the native data of Proposition~\ref{prop:negative-action}. Inside
+\(D\) one can choose a disjoint arbitrarily small round opening \(D_0\)
+away from the tube and a positive exact native exterior \(A'\) satisfying
+\[
+ A'=\widehat A\quad\text{near }
+ [3s/4,5s/4]\times(S^3\setminus D_0),\qquad
+ \int_{D_0}j_s^*(A'\wedge dA')
+  =\int_{D_0}j_s^*(\widehat A\wedge d\widehat A).
+\]
+Both primitives have the negative-action tube in the original marking.
+The comparator has a standard open coordinate neighborhood about the
+new opening. If the actual characteristics of \(j_s^*dA'\) traverse
+a box there with positive transverse density and the mixed derivative
+of the full exit map in Proposition~\ref{prop:exit} is positive, a
+sufficiently small choice of the opening in that box yields a filling
+of the original cut.
+\end{proposition}
+
+\begin{proof}
+The literal agreement \(\widehat A=\lambda\) near the compact
+sector \(P\) gives an open strip just inside the angular boundary
+of \(D\), away from the tube, with a two-sided standard collar at
+\(S_s\). Choose a center in this strip before choosing \(D_0\).
+The tube projects strictly outside a slightly enlarged \(D_0\);
+its full radial range is within \([3s/4,5s/4]\).
+In the aperture construction of Section~\ref{sec:aperture}, use
+the rotated angular coordinates centered at this opening and the
+primitive \(\widehat A\) on the new thick complement. Its rounded
+enlargement in \(B_{2s}\) is contractible. The positive coefficient
+map on it therefore extends by the same relative homotopy as in
+Corollary~\ref{cor:aperture}. Its free passage to \(q\) remains open.
+Both native caps and the original pole stay fixed. Because \(\Theta\)
+is the identity outside \(B_{48s}\), the entire new sector costs at
+most \(\pi^2(48s)^4\). This upper bound, \(34\pi^2\) for the two caps
+and the target \(\pi^2s^4\) fit strictly below \(\Phi_R\) at \(R\ge32\).
+Start with the large distant ball as in Section~\ref{sec:flux}. Release
+and relocate its volume, and any other selected volume, only through
+the unheld angular passage, using the inverse pullback. The first
+crossing gives a new native member \(A'\) with the same whole-sphere
+helicity as \(\widehat A\). Since the primitives agree off \(D_0\)
+on a four-dimensional neighborhood, subtraction proves the equality
+on \(D_0\). The construction does not measure the inverse differentials
+on that opening. In particular \(A'\) need not be the earlier \(A_*\).
+
+For the filling assertion, take a closed box \([-T,T]\times\overline B_L\)
+and a thin closed band in \(I\), all strictly inside the standard
+germ after a unitary change of coordinates about the chosen center.
+The exit of a through-going member is the identity on disk labels
+outside \(l=s\sin(\operatorname{radius}D_0)\), since their vertical
+trajectories never enter \(D_0\). Make \(D_0\) small enough in advance
+that \(l<L\) and \(2l^2\|\tau'\|_\infty\) is smaller than both the
+height margin in Proposition~\ref{prop:exit} and half the half-width
+of the standard band in \(I\). An arbitrarily thin positive cutoff
+margin then keeps the entire graph isotopy inside this germ. Apply
+the local construction there to \(\widehat A\), which already fills
+the Cartesian ball in the original chart. The conjugacy is fixed
+near all faces and supported in a three-ball strictly inside \(D\).
+Undo it and apply the collar lemma. Near the old sector and tube the
+cap and exterior already agree as primitives, so the collar vector
+field vanishes there. The primitive difference also vanishes on the
+connected angular complement of the new box, where its potential can
+be set to zero. This keeps both germs, the original exterior and the
+marked end, including its two cap attachments.
+\end{proof}
+
+The signed equality on \(D_0\) does not imply traversal, even with this
+filled comparison on its complement. For example, in the new standard
+germ one can prescribe another copy of the periodic tube, with its
+dimensionless angular radius reduced to a sufficiently small fraction
+of \(\operatorname{radius}D_0\). The positive-cone extension,
+hemisphere detour and unaffected central gate in
+Proposition~\ref{prop:negative-action} apply there. Its additional
+protected exterior volume tends to zero cubically in the tube radius.
+The same flux interpolation leaves a trapped family on the new cut.
+This produces a different relative member. Finding one that passes
+the local comparison remains the existence question.
+
+With only the marked pole held, the off-opening comparison also applies
+on every smooth homotopy four-sphere. Choose any additional ordinary
+point outside the held end and take \(s\) small enough that the local
+chart contains \(\overline B_{2s}\) and
+\(\pi^2(48s)^4+\pi^2s^4<\Phi_R\). The auxiliary model, including its
+volume bound, scales with \(s\); only its restriction to the actual
+coordinate ball is prescribed. There remains a disjoint ordinary
+free ball on which to force the initial volume deficit. The same
+relative construction and inverse relocation give one exterior for
+each chosen opening. No passage estimate uniform in the opening is
+provided, and a fillable trace on each original type remains open.

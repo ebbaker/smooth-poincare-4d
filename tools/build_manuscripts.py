@@ -108,6 +108,9 @@ MANUSCRIPTS = {
     '08_last_circle_proof': (
         'investigations-2', 'last_circle_and_smooth_recognition.tex'
     ),
+    '08_last_circle_proof/02_quaternionic_annular_fillings': (
+        'investigations-2', 'quaternionic_annular_fillings.tex'
+    ),
     '09_embedded_surface_disproof': (
         'investigations-2', 'embedded_surfaces_and_exotic_spheres.tex'
     ),
