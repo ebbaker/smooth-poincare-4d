@@ -1,0 +1,83 @@
+\paragraph{How much of the launch rectangle can escape through the two radial faces?}
+There is a test on the same ball that permits turns in $y$ and uses
+only integrated outward flux on the two radial faces for its escape
+term. Fix $x$. Take a narrower physical slab
+$j_-\le I\le j_+$ strictly between the original radial faces,
+with the true time interval and $a\le y\le b$. Let $H>0$ be
+elapsed side time. In the lower $(I,T)$ launch rectangle the area
+of labels which touch a radial face before a strict upper hit, or
+have no such hit by $H$, is bounded, counting escapes only up to
+the first hit or time $H$, by
+\begin{equation}\label{eq:side-leak}
+ E_x(H)=\int\!\left([q(j_+,t,x,y)]_+
+                +[-q(j_-,t,x,y)]_+\right)dt\,dy
+       +\frac{1}{H}\int_{j_-}^{j_+}\!\int h\,dt\,dy\,dI .
+\end{equation}
+Here a success is a first upper hit by $H$ with the entire path
+strictly between $j_-$ and $j_+$. Boundary launch lines have zero
+area. In particular the two integrals use the original first box
+of $B_U$, independently of the later inverse slot.
+
+Indeed $Z$ preserves the positive density $h\,dI\,dt\,dy$ at
+fixed $x$: its density-weighted components are $(q,-p_y,p_t)$
+and $dF=0$ gives zero divergence. The incoming transverse density
+is $dI\,dT$. The tubes of launches still strictly inside up to $H$
+are disjoint in entrance and elapsed-time coordinates and spend
+volume $H$ times their area. A first lower reentry is excluded by
+the literal $y=a$ germ. A flight first leaving radially deposits
+its entrance area on the outward flux of that face. More explicitly,
+the map from a reached face point back to the entry extends smoothly
+locally by lower transversality. Its area Jacobian on the face is
+$|q|$, by conservation of the contracted volume form. The area
+formula bounds the measure of first contacts, including grazing
+contacts whose Jacobian vanishes. At a first contact the radial
+component is outward or zero. This gives~\eqref{eq:side-leak}.
+The flux of $q$ over either entire $(t,y)$ face is zero by Stokes
+and the literal primitive on its four edges. Thus the first term
+is half the sum of the two face $L^1$ norms of $q$. Signed
+cancellation alone gives no bound on these norms. Known disjoint
+completed tubes can be removed from the volume term before
+estimating the labels still inside.
+
+The integrated speed deficit in the native entry estimate also has
+a side version \emph{at fixed $x$}. Put
+\[
+  D_y(x)=\int_{j_-}^{j_+}\!\int (h-p_t)_+\,dt\,dy\,dI .
+\]
+On a launch still inside at $H>b-a$, the integral of
+$(1-Z^y)_+$ in its physical clock is at least
+$H-(y(H)-a)\ge H-(b-a)$. Integrate over those launch labels in
+the invariant density. Their swept volume then bounds their area
+times $H-(b-a)$ by $D_y(x)$. The last term
+of~\eqref{eq:side-leak} may consequently be replaced by its minimum
+with $D_y(x)/(H-(b-a))$. Both radial escape terms are still needed.
+This estimate uses the whole $(I,T)$ entrance at the same $x$;
+passing to one graph requires transverse control.
+
+For instance let $d_g>0$ be the smaller distance from the two
+guard faces $j_\pm$ to their original radial faces. Choose
+$0<\gamma$ strictly inside the real straight upper rim. Use the
+Euclidean norm in the displayed physical coordinates and a true
+spatial Lipschitz bound $K$
+for the fixed-$x$ physical field, including that short extension.
+For a prescribed interior launch $(I_0+D,T)$ suppose its open
+radius-$r$ disk lies in the guard launch rectangle and
+\begin{equation}\label{eq:side-area-to-hit}
+ E_x(H)<\pi r^2,\qquad
+       r e^{K(H+\gamma)}<\min\{d_g,\gamma\}.
+\end{equation}
+Some label in that disk hits by $H$ with both guard clearances.
+Follow it a further time $\gamma$ in the literal upper rim. Up
+to a first original radial contact or upper hit the target stays
+within $r e^{K(H+\gamma)}$ of this true flight. The former contact
+is impossible, and a target still below $b$ at the final time
+contradicts the overshoot. Thus the prescribed launch itself hits
+by $H+\gamma$ with strict radial clearance. Its time is positive
+since $b>a$ and the physical field is bounded. The true time faces
+are invariant. Use the literal solution near them, retaining both
+corners. A uniform version on the compact unresolved labels proves
+return even for a predetermined smooth displaced graph $D$.
+The physical $U,V$ and both rim and inverse estimates still have
+to be evaluated on that graph. The available core data give neither
+a sufficiently small outward flux on a pair of guard faces nor a
+certified physical derivative bound for~\eqref{eq:side-area-to-hit}.

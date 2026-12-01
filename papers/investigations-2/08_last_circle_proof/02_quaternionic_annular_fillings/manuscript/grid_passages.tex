@@ -1,0 +1,239 @@
+\subsection{Passages joining the trimmed cells in one gauge}
+\label{sec:grid-passages}
+
+\begin{proposition}\label{prop:grid-passages}
+In the buffered free grid of Proposition~\ref{prop:middle-cells}, choose
+one crossing point in the relative interior of each shared face.
+There is one relative gauge that carries all the trimmed cells and
+an open passage from one trimmed cell to the next through each
+chosen point into the comparison collar. More generally one may use
+any fixed finite family of disjoint embedded connecting arcs in the
+native cut which meet the protected cell neighborhoods only in their
+two connected endpoint segments, have distinct ends, and have a
+free subinterval in each connecting guard. Their tracks must clear
+any other prescribed fixed tracks. The transported neighborhoods have
+positive thickness on both sides of the cut. The adjacency graph
+may have cycles.
+\end{proposition}
+
+\begin{proof}
+Take slightly larger trimmed cells first. In each cell the endpoints
+of the incident arcs can be separated. The short connections from
+these endpoints to distinct face points can be taken disjoint in
+the three native label coordinates, by a small perturbation away
+from the specified crossings. Work in the cleared reference product
+of Proposition~\ref{prop:middle-cells}. Let $f^0$ be its physical
+cell gauge. In reference coordinates cut off the relative velocity
+of that construction, keeping it on an open neighborhood of the
+compact cell tracks and making it zero near the boundary of the
+reference product. Its auxiliary flow is a diffeomorphism of the
+product at each $u$. Compose it with $\Psi_u$ to obtain a trial
+$J_u$ agreeing with the actual cell motion there. It stays inside
+the physical band even for the intervening labels. Its whole image
+at the final join is comparison-reachable. The cutoff can be
+supported in the free interior. Near the parameter ends the
+reference velocity is zero and $J_u$ follows the genuine endpoint
+flows. Reserve a short further interval of true native flow before
+sorting starts.
+
+In this new material product set $\lambda_u=J_u^*A_{1-u}$,
+$G_u=d\lambda_u$, $V=\partial_uJ_u\circ J_u^{-1}$, and
+\[
+ \alpha=J_u^*(\dot A_{1-u}-\iota_VF_{1-u}-d f^0),\qquad
+ b=J_u^*(A_{1-u}(V)-f^0).
+\]
+Then $\partial_u\lambda_u=-\alpha+db$. On neighborhoods of the
+trimmed cells $\alpha=0$. On both true end intervals it vanishes
+throughout the product and $G_u$ is stationary. For an oriented
+connecting arc $e$ with fixed endpoints in those neighborhoods, a
+moving material arc $l_u$ equal to $e$ near its ends needs extra
+gauge differential $\alpha-\iota_{\partial_ul_u}G_u$ there.
+Differentiating the integral of $\lambda_u$ on $l_u$ gives
+\begin{equation}\label{eq:edge-action-target}
+ \int_{l_u}(\alpha-\iota_{\partial_ul_u}G_u)
+   =\int_e\alpha-\frac{d}{du}
+      \left(\int_{l_u}\lambda_u-\int_e\lambda_u\right).
+\end{equation}
+The two copies of the endpoint difference of $b$ cancel. Thus the
+extra potential can be zero on \emph{both} cell germs if the
+action difference is $B_e(u)=\int_{u_0}^u\int_e\alpha_w\,dw$,
+where $u_0$ is the initial join. This is a signed integral for
+each edge separately, including edges that close cycles.
+
+It remains to realize the whole function $B_e$ without leaving the
+buffer. Choose a short interior subarc of each guard, with disjoint
+tubes in the material product. On a smaller tube choose coordinates
+$(z,p,X,Y)$, depending smoothly on $u$, in which the oriented arc
+is $(z,0,0,0)$ and $G_u=dz\wedge dp+dX\wedge dY$. To obtain them,
+complete the tangent of the arc to a symplectic frame over the
+parameter rectangle. A tubular chart with this frame matches the
+two full tensors along the arc. Normal contraction gives a
+primitive of their difference vanishing there. Interpolate the two
+forms on a uniformly smaller tube and integrate the relative Moser
+equation, which fixes the arc. Apply this argument on an extended
+subarc to retain an endpoint margin. The construction is smooth
+in $u$ and can be kept stationary on intervals of stationary $G_u$.
+This is the local argument of
+\cite[Theorem~7.4]{CannasDaSilva2006Lectures}.
+
+Let $\rho(z)$ be a nonzero smooth bump supported in this subarc.
+Keeping $z$ and $p=0$, replace $(X,Y)$ by
+\[
+   \big(a(u)\rho(z)\cos(Nz),\ d(u)\rho(z)\sin(Nz)\big).
+\]
+The coordinate $z$ keeps the arc embedded. Its action changes by
+$N a(u)d(u)\int\rho^2 dz/2$, by the primitive
+$(X\,dY-Y\,dX)/2$ of the transverse form. The original and new
+arcs have the same endpoints in this contractible chart, so the
+choice of local primitive introduces no endpoint error. Raise $a$
+smoothly from zero to a small fixed $a_0>0$ during the extra native
+interval, where $B_e=0$, taking $d=0$. Subsequently set
+$d=2B_e/(N a_0\int\rho^2 dz)$. Since $B_e$ is bounded on the
+compact parameter interval, a finite $N$ keeps the entire arc in
+its tube for both signs of $B_e$. At the comparison end $B_e$ and
+the chart are stationary. The terminal arc can thus differ from
+the original arc, while its entire image lies in the actual
+receiving collar.
+
+The right side of~\eqref{eq:edge-action-target} now vanishes on
+every edge. Integrate the required covector along each arc from
+its first cell, and extend its normal components by the linear
+normal-coordinate formula of Proposition~\ref{prop:middle-arcs}.
+Both the potential and its full prescribed differential are zero on
+each endpoint germ. The tube extensions can be cut off away from
+the cells and other arcs, with the specified jet retained; near a
+cell the extension is identically zero. Add their sum, pushed
+forward by $J_u$, to $f^0$. It vanishes as an extra correction on
+the true endpoint germs. The resulting flow agrees on the cells
+and tracks each moving arc exactly. Compact clearance, smooth
+dependence and the open receiving collar give a two-sided
+neighborhood of the entire finite union in this single flow.
+Cartan's formula gives the relative primitive there. The reference
+product and its images cleared both radial faces before any arcs
+were added. Compact support retains the fixed side and corner
+neighborhoods and any protected stationary tracks disjoint from
+this construction.
+\end{proof}
+
+The material-label separator of Section~\ref{sec:middle-transport}
+has strict sign on a smaller closed neighborhood of this union.
+The primitive construction imposes the two anchor values
+individually, so a cycle through several cells introduces no
+additional period. Once a sheet lies inside the actual transported
+neighborhood its pullback curvature is stationary in the flow
+labels, including mixed tangent pairs. Extending to a whole face
+would require controlling the intervening sheets. Increasing $N$
+to realize the edge actions bounds the position of the arcs while
+allowing large spatial derivatives. The guaranteed widths of their
+neighborhoods can consequently decrease with the chosen family.
+
+\paragraph{The two walls across the portions between passages.}
+Return to the original reference $G,\alpha$ of
+Section~\ref{sec:material-cells}. Use its cell gauge $g_0$ and
+relative velocity $Y^{g_0}$. A radial cutoff $\kappa$ can equal one
+on all of its gauge support and certified cell tracks and vanish
+near the two reference radial boundaries. The field
+$\kappa Y^{g_0}$ is complete on the compact product, with zero
+velocity on its literal sides. Denote its flow by $\widehat\Phi$.
+Set $k=I\circ\widehat\Phi_{a,u}-I_0$ using its inverse flow,
+and take $P_\pm=\pm k-w_\pm(u)$ for small strictly increasing
+positive widths. Both walls enclose the incoming cut and the
+whole intervening slab finishes in the actual receiving collar,
+since $\widehat\Phi$ maps the reference product to itself. With
+$\iota_{Y_\pm}G=-dP_\pm$ the strict inward defect of the true
+gauge $g_0+\phi$ is
+\begin{equation}\label{eq:localized-grid-walls}
+  p_\pm+Y_\pm\phi,\qquad
+  p_\pm=w'_\pm-(1-\kappa)\alpha(Y_\pm).
+\end{equation}
+Indeed $(\partial_u+\kappa Y^{g_0})k=0$ and
+$(1-\kappa)dg_0=0$. This verifies both signs on the plateau, in
+the sorting interval where $\alpha=0$, and on the literal germs.
+The active pieces in $\{\kappa<1\}$ require the genuine E64
+middle coefficients. For each directed segment of length $L$ in
+the $Y_\pm$ clock, a proposed margin $m>0$ needs
+\[
+  \phi_{\rm out}-\phi_{\rm in}\ \ge\ mL-\int_0^L p_\pm\,d\ell .
+\]
+Each interface point has a single potential. Summing tests the
+closed chains and each chord with prescribed endpoint values.
+Confined characteristic measures remain in the wall criterion.
+For spatial patching on either common wall, use $\theta_i=\chi_i^2$
+in~\eqref{eq:middle-partition}, $a_i=f_i-c_i(u)$, and
+$\bar a=\sum\chi_i^2 a_i$. The signed error is
+$2\sum\chi_i(a_i-\bar a)Y_P\chi_i$. Cauchy--Schwarz and the bound
+of one quarter of the squared range for a weighted variance give
+\[
+ |E|\le\operatorname{osc}_{i:\chi_i\ne0}a_i
+                 \Big(\sum_i|Y_P\chi_i|^2\Big)^{1/2}.
+\]
+These coupled interface and squared-cutoff tests are the entry
+estimates in the accompanying investigations-1 comparison note.
+The launch cover alone supplies no defect margin on these walls.
+
+There is a direct check throughout the sorting stage. In a cell
+with time center $t_i$ use the product gauge
+$-s_i'(u)(t-t_i)\chi^t(t)\chi^W(W)$ on its radial plateau.
+Time is fixed and $\chi^W$ is conserved by its own Hamiltonian
+flow, so every launch there has displacement
+$s_i(u)((t-t_i)\chi^t)'\chi^W$. For a fixed retained time fraction
+$0<\theta<1$, the scaled derivative is bounded independently of
+mesh size. Choosing the levels small enough, then the mesh, fits
+both signed displacements on the plateau, including all guards.
+At fixed nonzero final level $s_i$, the derivative integrates to
+zero on the full time cell and equals one on length $\theta h$.
+It vanishes near the two faces. Hence on a trimmed transverse
+label the opposite excursion somewhere in the time guard exceeds
+$|s_i|\theta/(1-\theta)$. This quantifies the cost of keeping
+that level while narrowing the guard. It concerns the native
+sorting stage only.
+
+\paragraph{The mixed condition on a strip foliated by disks.}
+Let $j_u$ embed a trial strip $[l,r]\times D^2$ inside the
+cleared physical band. Decompose $j_u^*F_{1-u}=\sigma_{u,\lambda}
++d\lambda\wedge\eta_{u,\lambda}$. Suppose $\sigma$ is an area
+form on each disk. Solve $\iota_{W_{u,\lambda}}\sigma=-\eta$.
+Then $\partial_\lambda+W$ spans the kernel. Require its
+$\lambda$-flow to carry the entire initial disk through to $r$
+as a family of diffeomorphisms onto the disks, with the specified
+side collars. Write $K_{u,\lambda}$ for these maps starting at $l$.
+Closedness and contraction with the kernel give
+\[
+ ((\lambda,z)\mapsto(\lambda,K_{u,\lambda}z))^*j_u^*F_{1-u}
+                     =\operatorname{pr}_D^*\sigma_{u,l}.
+\]
+If $A_u$ identifies the initial area forms,
+$A_u^*\sigma_{u,l}=\sigma_{a,l}$, the disk relabeling at
+$\lambda$ is therefore $K_{u,\lambda}A_u K_{a,\lambda}^{-1}$.
+It preserves the full pulled-back form, including its mixed
+coefficients. With both ends prescribed this relabeling has to
+equal the required one throughout the far end collar. Necessity
+for a leaf-preserving identification follows by mapping the
+kernel lines and using the specified initial map. All prescribed
+side and corner germs must also agree. On the resulting material
+strip the required tangential gauge covector is closed. Since
+the disk product is contractible it has a potential. Its integral
+between any two held components still has to equal the prescribed
+potential difference, and the full ambient jet must agree there
+before extending the remaining normal derivative. A freely
+selected comparison footprint may use the resulting far map.
+
+For example the trial $(I,t,x,y)=(I_0+e(u)x,\lambda,x,y)$ in a
+literal product has pullback $dx\wedge dy+e(u)dx\wedge d\lambda$.
+The kernel map translates $y$ by $-e(u)(\lambda-l)$, canceling
+the mixed coefficient on a smaller free disk track with both
+radial and side clearance. If $e(a)=0$ and both end labels are
+held fixed, a nonzero $e(u)(r-l)$ fails the far-end test.
+To keep the full side and both face germs literal, use displacement
+$e(u)\vartheta(\lambda)h(x,y)$ with $\vartheta$ an interior bump
+and $h=x$ on a buffered interior disk, zero near the side. For
+small $e$ the interior translation is $-e(u)\int_l^r\vartheta$
+in $y$, still nonzero when that product is nonzero. Separately,
+on a smaller strip with only its two disconnected face collars
+anchored, take the displacement $e(u)\vartheta(\lambda)$ independent
+of disk position. The full curvature and end map now stay fixed,
+but the primitive integral between the faces changes by
+$e(u)\int_l^r\vartheta$. This tests the independent relative
+constant at the second anchor. These are trial sheets in a literal
+germ of the original path. The actual middle strip still
+requires its disk pairings, complete kernel flows and far-face map.
