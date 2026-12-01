@@ -5,6 +5,7 @@
 \usepackage[hidelinks]{hyperref}
 \newtheorem{proposition}{Proposition}[section]
 \newtheorem{criterion}[proposition]{Criterion}
+\newtheorem{corollary}[proposition]{Corollary}
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\Q}{\mathbb Q}
 \newcommand{\B}{B^4}
@@ -962,6 +963,200 @@ even coordinate undecided by the sufficient test of
 projections gives the even tuple \((0,0,0,0)\) on both
 \cite{ESDbranches}. Ordinary sliceness and closed recognition of this
 marked candidate remain open.
+
+\subsection{The cost of clearing the first dot and lower saddle}
+
+Let \(R=U_2\) at the signed postband level of the same presentation.
+For an oriented spanning disk \(P\) of \(R\) in the regular three-sphere
+which misses \(U_1,\gamma_\ell\), write
+\[
+ (u,t,h)=(\#(P\cap U_0),\#(P\cap m),\#(P\cap\gamma_u)).
+\]
+The disk is smooth and transverse to the three counted curves. The
+following restriction concerns every such disk, including ones whose
+interiors leave the earlier face and rail neighborhoods.
+
+\begin{proposition}[Marked disk intersections on signed \#75]
+\label{prop:marked-rim-cost}
+One has \(u\ge2\), \(t\ge4\), and \(u+t+h\ge9\).
+If \(h=1\), then \(u\ge4\), however often the disk meets the trefoil.
+If in addition \(t=u=4\), the old-dot hits must be opposite pairs on
+residues \(0\) and \(4\) of the marked five-fold \(U_1\) cover.
+\end{proposition}
+
+\begin{proof}
+Use positive meridians \(a,b\) of the ordered unlink \(U_1,R\).
+Reading underpasses gives the cyclically reduced trefoil word
+\(b^{-1}a^{-1}b\,a\,b\,a\,b^{-1}a^{-1}\). A basis adapted to \(P\)
+differs from the ordered meridian basis by common conjugation:
+after fixing \(a\), the other generator is \(g b g^{-1}\), with
+\(g\) reducible modulo a left power of \(a\) and a right power of \(b\).
+A nonempty remainder begins with a \(b\)-syllable and ends with an
+\(a\)-syllable. The normal form in the free product then prevents
+\(a,g b g^{-1}\) from generating \(b\). Each traversal of \(P\)
+supplies one \(b^{\pm1}\), giving \(t\ge4\). At equality the four
+surviving letters have multiplicities \(1,2,1\) on the marked
+trefoil lifts \(-1,0,1\). The paired middle signs are opposite.
+The phase is fixed by the signed underpasses from the original
+high base on arc 123 \cite{ESDdirectcost}.
+
+Take the cyclic cover of the six-component exterior classified by
+linking with \(U_1\) modulo five. Equivalently start in the cover of
+the \(U_1\) exterior and lift \(P\) with boundary \(R_0\). Trim the
+lift along its rim and at its transverse punctures. Meridional
+filling on every spectator lift that it meets recaps all the punctures.
+Its rim is the preferred longitude \(\lambda_0\) of \(R_0\), which
+must therefore be null-homotopic after these fillings.
+The lower curve has a single lift of degree five and stays drilled.
+
+The four underpasses of \(U_0\) beneath the two unlinked dots read
+\(b a a^{-1}b^{-1}\). The signed \(b\)-counts cancel on every
+\(a\)-level. The corresponding count for the upper curve is \(-1\)
+on sheet zero and zero elsewhere. Thus \(h=1\) requires a negative
+point on \((\gamma_u)_0\). If \(u\le2\), all old-dot hits are on a
+single sheet \(k\), since the signed sum on each sheet vanishes.
+
+Fill \(U_{0,k},(\gamma_u)_0\) and \emph{every} trefoil lift. For each
+\(k\), the marked longitude survives under a homomorphism to
+\(\operatorname{Aff}(\mathbb F_3)\). In order \(k=0,1,2,3,4\) the
+translations of \(\lambda_0\) are \(2,1,2,1,1\). Each homomorphism
+is given on the original 640 lifted generator edges. The signed
+relations \(y^{-\epsilon}xy^\epsilon z^{-1}\) lift using one sheet
+advance on a positive \(U_1\) meridian. All 640 lifted relations and
+each filled edge map to the identity. The preferred longitude has
+thirteen signed over-meridians based just after raw crossing 2
+\cite{ESDdirectcost}. Its nonidentity image excludes the disk for
+all five choices. The same argument shows that \(h=1\) requires
+old-dot hits on at least two distinct residues. Each costs two points.
+At \(t=u=4\) keep the two unhit trefoil lifts drilled. The analogous
+actions survive for nine of the ten possible pairs of old-dot
+residues, leaving only \(\{0,4\}\) \cite{ESDdirectcost}.
+
+It remains to exclude \(u=0\) when \(h>1\). In the base drill just
+\(R,U_0,U_1,\gamma_\ell\). There are fifteen crossings. A dihedral
+action of this smaller group sends the rim word
+\(x_{139}x_{35}^{-1}\) to the product of the reflections
+\(z\mapsto -z+1\) and \(z\mapsto -z\) on \(\mathbb F_3\).
+The outgoing-arc table in \cite{ESDdirectcost} checks the fifteen
+relations. The longitude acts by translation by one, precluding
+a disk in this exterior. The signed linking numbers make \(u,t\)
+even and \(h\) odd. For \(u=2\) one needs \(h\ge3\);
+for \(u\ge4\) one has \(h\ge1\). Together with \(t\ge4\), both
+inequalities give \(u+t+h\ge9\).
+\end{proof}
+
+A properly embedded planar surface with a rim longitude, two old-dot
+meridians, four trefoil meridians and one upper meridian would cap
+to precisely the seven-hit disk excluded by
+Proposition~\ref{prop:marked-rim-cost}. The old drilled disk with two
+\(U_1\) punctures realizes the same relative homology class and Euler
+characteristic. These data do not determine whether the boundary
+slopes can be distributed on the specified tori.
+
+The lower bound is sharp. On the complete 128-crossing chart, remove
+the empty type-II face at \(91,93\) by moving the trefoil above the
+fixed \(U_1\) arc. The trefoil interval with incoming visits
+\(20.3,76.1,94.3,57.3,63.3\) is now above every strand it crosses.
+Replace it by the specified five-edge overpass between the same
+end germs. Both arcs are boundary-parallel in the upper ball with
+the remaining diagram below. In the resulting 126-crossing diagram,
+the rim bounds a graph whose oriented crossing heights satisfy
+every under/over inequality. Linear interpolation along the edges
+has exactly two old-dot, four trefoil and three upper zeros and
+none on either lower curve. The height assignments and the inverse
+move check are given in \cite{ESDcostgeometry}. Extend the heights
+over each face, smooth away from the transverse zeros, and pull
+the disk back by the inverse ambient isotopy. This gives a disk
+with \((u,t,h)=(2,4,3)\). The two old-dot hits initially lie on its
+lower rail. A disk isotopy supported in a small \(U_0\) tube carries
+them to the original sites \(4^+,1^-\), preserving the other seven
+hits and their lifts. The tracks cross the foot junctions; the
+positioned disk clears the rail curves at the endpoint and still
+meets the interior of the fixed band \cite{ESDcostgeometry}.
+
+With \(h=1\), the old-dot lower bound \(u\ge4\) is also attained.
+An upper underpass and a trefoil overpass give a full chart with
+\((u,t,h)=(4,8,1)\). The negative upper passage is the original
+marked point \(7^-\) on sheet zero. The eight trefoil hits include
+three of each sign on the middle sheet. Exact heights exhibit this
+disk and eight disjoint pin intervals force the same trefoil count
+on the stated left graph with both lower curves below
+\cite{ESDcostgeometry}. For arbitrary disks with \(u=4,h=1\)
+the trefoil minimum therefore lies in \(\{4,6,8\}\). In the four-hit
+case lifting the permitted old-dot supports from five to ten sheets
+gives four candidate pairs. Affine actions on the 1280 lifted
+relations exclude \(\{0,4\},\{4,5\},\{5,9\}\), leaving only
+\(\{0,9\}\) modulo ten \cite{ESDdirectcost}.
+
+\begin{corollary}[The first dotted-disk cancellation]
+\label{cor:first-marked-cancellation}
+In the unchanged signed presentation no original dotted circle
+has a spanning disk disjoint from the other two dots meeting an
+original framed attaching curve just once. This holds with arbitrary
+intersections on the other two framed curves.
+\end{corollary}
+
+\begin{proof}
+Retain the three dotted circles and a proposed framed core \(c\).
+If a disk for dot \(d\) has the prescribed single transverse point,
+the punctured disk is an annulus to a normal meridian of \(c\).
+After deleting \(d\), it identifies the original quartet with the
+link obtained by adjoining a meridian of \(c\) to that actual
+three-component deletion. On fundamental groups the meridian
+extension adds one generator \(e\) and the relation \([e,\mu_c]=1\).
+The two exteriors must have equal twisted first-homology dimension
+for every character with the corresponding oriented meridian values.
+
+Only five positions have absolute linking one. In meridian order
+\((U_0,U_1,R,c)\), the character \((2,1,2,1)\) over \(\mathbb F_3\)
+gives dimensions \(3\) and \(2\) for \(c=\gamma_u\) with either
+\(d=R\) or \(d=U_0\). For \(c=m,d=U_0\), the character
+\((2,2,2,4)\) over \(\mathbb F_5\) gives \(1\) and \(0\).
+For \(c=\gamma_\ell\) and \(d=U_0\) or \(U_1\), the character
+\((2,2,1,1)\) over \(\mathbb F_3\) gives \(3\) and \(2\).
+Each pair lists the original quartet followed by its own meridian
+extension. The dimensions are the number of Wirtinger generators
+less one less the rank of the evaluated Fox matrix, since all the
+characters are nontrivial \cite{ESDfirstslides}. The four remaining
+positions have linking zero.
+\end{proof}
+
+A change of attaching curve can be measured before attempting
+cancellation. Slide \(m(+3)\) over an oppositely oriented
+zero-framed parallel of \(\gamma_u\). The upper projection has no
+self-crossings and the two framed cores have zero mutual linking.
+The new curve has framing \(+3\) and dot incidences \((0,0,1)\)
+by the signed slide formula \cite[\S1, Operation 2]{ESDkirbyslide}.
+For a zero-turn joining band inside a single face of this original
+diagram, the compatible port enumeration gives 27 choices in 24
+faces. For each choice the \(R\)-quartet has different twisted
+first homology from its meridian extension at a recorded character
+\cite{ESDfirstslides}. Thus these particular slides do not yield
+the proposed one-passage disk. A complete enumeration over all three
+unordered pairs of framed cores has 32 crossing-free, zero-turn
+cofacial choices in this projection, including those 27. Each has
+one algebraically unit target. The same rank comparison excludes
+31 \cite{ESDfirstslides}.
+
+The exception to the rank test joins \(m\) to the positively oriented
+zero parallel of \(\gamma_\ell\) at ports \(51.1,140.2\), with
+prospective target \(U_1\). Call the slid attaching curve \(s\).
+If \(U_1\) bounded a disk meeting \(s\) once, its oriented loop
+in the complement of \(s\) would be freely homotopic to a positive
+meridian, even with both other dots filled. The remaining knot group
+has the three positive trefoil crossings \(10,16,21\) with meridians
+\(x_j\) on the outgoing under-arcs. The high path after crossing 17
+reads \(x_{10}x_{21}^{-1}x_{10}\) for \(U_1\).
+The substitutions
+\[
+ (x_{10},x_{21},x_{16})=
+ \big((1\,2\,3\,4),(1\,2\,4\,3),(1\,3\,2\,4)\big)
+\]
+satisfy the three Wirtinger relations. The loop maps to \((1\,2)\)
+and a meridian maps to a four-cycle \cite{ESDsurvivor}.
+Thus the last case also fails, independently of the positions of the
+other two dots. The signed recipient question and recognition by
+other handle moves remain open.
 
 \section{What a disk movie must realize}
 
@@ -2790,6 +2985,14 @@ have independent repository replays \cite{ESDfixed,ESDcharacter}.
 The mathematical replays are working proof checks. Lean
 verification remains outstanding.
 
+The sharp marked-disk cost and the first-slide comparisons were
+derived for Edward B. Baker III with OpenAI Codex on 1 December 2026,
+from the signed input at \texttt{726be8d23549}. The investigation
+retains separate authorship and replay of the curve words, finite
+group actions, disk heights and inverse isotopies. The exact serving
+configuration of the lead was unavailable. These results concern
+the specified regular-level diagrams of the row-1 gluing.
+
 \begin{thebibliography}{99}
 \bibitem{FGMW} M.~Freedman, R.~Gompf, S.~Morrison and K.~Walker,
 \textit{Man and machine thinking about the smooth four-dimensional
@@ -3003,6 +3206,30 @@ and \path{notes/E87_FIXED_ACCESS.md}. The filled and path replays
 are \path{reviews/E88_FILLED_CONTROL_REPLAY.md} and
 \path{reviews/E88_FIXED_ACCESS_REPLAY.md}. The degree-four
 certificate is implemented in \path{numerics/codex/e87_filled_control.py}.
+\bibitem{ESDdirectcost} E.~B.~Baker III with OpenAI Codex,
+\emph{Disk intersections detected by the marked rim longitude},
+investigation 09, 1 December 2026, E99, E101, E104, E107--E113 and E122.
+The signed diagram, finite permutation tables and separate geometric
+and numerical replays accompany the derivation.
+
+\bibitem{ESDcostgeometry} E.~B.~Baker III with OpenAI Codex,
+\emph{The full signed rim disk and its one-upper comparison},
+investigation 09, 1 December 2026, E101, E106, E114--E121.
+The data include both inverse chart moves, marked site transport
+and the full-link signed graph heights and replays.
+
+\bibitem{ESDfirstslides} E.~B.~Baker III with OpenAI Codex,
+\emph{Changing the first framed attaching curve on signed \#75},
+investigation 09, 1 December 2026, E123--E134.
+
+\bibitem{ESDsurvivor} E.~B.~Baker III with OpenAI Codex,
+\emph{The filled longitude of the surviving lower slide},
+investigation 09, 1 December 2026, E133--E139.
+
+\bibitem{ESDkirbyslide} R.~Kirby,
+\href{https://math.berkeley.edu/~kirby/papers/Kirby\%20-\%20A\%20calculus\%20for\%20framed\%20links\%20in\%20S\%5E3\%20-\%20MR0467753.pdf}
+{Invent.\ Math.\ 45 (1978), 35--56}, \S1, Operation 2.
+
 \bibitem{ESDdehn} A.~Hatcher,
 \href{https://pi.math.cornell.edu/~hatcher/3M/3M.pdf}{Notes on basic
 3-manifold topology}, Corollaries~3.2--3.3.

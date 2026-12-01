@@ -623,6 +623,35 @@ $c(a-b^2/c)$ to bound the centre. The bound on the centre and the two
 complementary norms imply the strict crossing.
 \end{proof}
 
+\begin{lemma}[Complement reduction by an orthogonal exterior direction]
+\label{m2:est-corner-complement}
+\uses{m2:est-corner-gram}
+\lean{SmoothPoincare.MasterTwo.cornerExteriorResidual_sq,SmoothPoincare.MasterTwo.cornerExteriorObservation,SmoothPoincare.MasterTwo.firstCapExteriorBandArithmetic,SmoothPoincare.MasterTwo.firstCapExteriorRemoved_gt,SmoothPoincare.MasterTwo.firstCapExteriorComplement_lt}
+\leanok
+A third direction orthogonal to the two old source directions and
+to the dual observation keeps the projected centre. If its squared
+norm is $c<12000$ and its source pairing is $I>5/32$, its projection
+removes $I^2/c>1/500000$ from the squared source complement.
+\end{lemma}
+\begin{proof}
+\leanok
+Subtract the one-dimensional orthogonal projection from the old
+residual. The squared norm drops by $I^2/c$ and the dual pairing
+with the new direction is zero. The rational bounds give the
+strict decrease.
+\end{proof}
+
+On the original first-cap test the third potential is supported in
+the exterior cutoff transition, disjoint from the two old potentials
+and the closed first cap. Its physical estimates give the two
+numerical hypotheses of the lemma. The common corner squared radius
+drops by more than $1/31250$. An untouched exterior rectangle still
+forces a radius greater than $1/25$ there while the centre has
+magnitude less than $1/4000$. The two closed faces retain their
+separate interpolation allowances and one strict discarded charge
+below $1/256$.
+
+
 At the common corner with disk coordinate $(-1/8,0)$ and spherical
 coordinate $(p_0+\sqrt3p_1)/2$, where $p_1$ is a marked unit tangent
 at $p_0\in S^2$, the written calculation for the original $u_1,b_0$

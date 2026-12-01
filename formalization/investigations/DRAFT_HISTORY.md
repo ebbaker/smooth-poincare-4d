@@ -1,5 +1,7 @@
 # Overall formalization milestones
 
+- **1 December 2026 · Signed cylinder and E54 replay.** The original-carrier application uses compact primitive detection and relative smoothing, with the local results and distinct gains in the common analytic work. All three E54 routes are replayed. [Both editions](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md)
+
 - **1 December 2026 · E54 and the single-weight inverse.** Replayed the three E54 applications and the original fixed-carrier inverse under its directional analytic hypotheses. [Both editions](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_SINGLE_WEIGHT_20261201.md)
 
 - **1 December 2026 · Compact degree-two exactness and E54.** The public applications include the first-edition carrier and all three E54 routes. [Handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md)

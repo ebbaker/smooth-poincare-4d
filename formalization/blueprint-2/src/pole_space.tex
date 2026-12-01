@@ -2114,9 +2114,73 @@ These scalar bounds enter the written Schur estimate on the frozen
 cylinder.
 \end{proof}
 
+\begin{lemma}[Both Schur masses for the signed cylinder kernel]
+\label{m2:pole-cylinder-diagonal}
+\uses{m2:pole-cylinder-schur-tails}
+\lean{SmoothPoincare.MasterTwo.frozenCylinderSchur_middle,SmoothPoincare.MasterTwo.frozenCylinderSchur_rows_cols}
+\leanok
+For $-3<\delta<0$, the scalar majorant
+$e^{-\delta(t-s)}/(2\pi^2 |e^{t-s}\theta-\omega|^3)$ has uniformly
+finite row and column integrals in $dt\,dS$. The middle strip
+$|t-s|\le\log 2$ alone has a bound independent of $\delta$.
+\end{lemma}
+\begin{proof}
+\leanok
+In the middle strip put $X=e^{t-s}\theta$, use the product density
+$|X|^{-4}dX$ and translate by $-\omega$. The integrand is dominated by
+a fixed multiple of $|X-\omega|^{-3}$ on a bounded annulus.
+The chord length is unchanged by exchanging the two unit vectors.
+The two radial tails use the checked exponential integrals.
+\end{proof}
+
+\begin{lemma}[Regularized signed kernel and both compact-test laws]
+\label{m2:pole-cylinder-regularized}
+\uses{m2:pole-flat-operator}
+\lean{SmoothPoincare.MasterTwo.signedFrozenKernel,SmoothPoincare.MasterTwo.signedFrozenKernel_zero_transpose_mul,SmoothPoincare.MasterTwo.signedFrozenKernel_differential_products,SmoothPoincare.MasterTwo.frozenKernel_radialMass,SmoothPoincare.MasterTwo.frozenKernel_radialTailMass,SmoothPoincare.MasterTwo.signedFrozenKernel_test_left,SmoothPoincare.MasterTwo.signedFrozenKernel_test_right}
+\leanok
+For $S_j=\sigma_0(e_j)$ and
+$K_\epsilon(x)=\sigma_0(x)^{\mathsf T}/(2\pi^2(|x|^2+\epsilon^2)^2)$,
+where $|x|^2+\epsilon^2\ne0$, both $\sum_j S_j\partial_jK_\epsilon$
+and $\sum_j(\partial_jK_\epsilon)S_j$ equal
+$2\epsilon^2 I/(\pi^2(|x|^2+\epsilon^2)^3)$.
+For nonzero $\epsilon$, inserting the actual signed differential
+before or after convolution against a compact smooth real column
+gives convolution with this scalar density. Its normalized radial
+integral is one. Beyond a nonnegative scaled radius variable $R$
+its radial mass is $1-(1-(1+R)^{-1})^2$.
+\end{lemma}
+\begin{proof}
+\leanok
+In each matrix order, the differentiated numerator gives $4I$.
+The radial derivative gives the product of the symbol with its
+transpose in that order, equal to $|x|^2I$.
+Move derivatives between the translated kernel and the compact
+test by integration by parts. On the output the differentiated
+compact argument gives the same transfer. The normalized
+radial density is the derivative of $(1-(1+R)^{-1})^2$.
+\end{proof}
+
+\begin{lemma}[First-order gain on the fixed rescaled annulus]
+\label{m2:pole-cylinder-first-jet}
+\uses{m2:pole-annular-flat-graph}
+\lean{SmoothPoincare.MasterTwo.frozenFlat_leibniz,SmoothPoincare.MasterTwo.frozenCylinderFirstJet,SmoothPoincare.MasterTwo.exists_frozenCylinderFirstJet}
+\leanok
+One compact smooth cutoff $\chi$, equal to one on
+$1\le |x|\le2$ and supported in $1/2<|x|<4$, gives a uniform
+bound on the order-one norm of $\chi u$ by the sum of the two
+outer-annulus order-zero norms of $u$ and $f$, whenever $|x|D_0 u=f$
+there for smooth real four-columns.
+\end{lemma}
+\begin{proof}
+\leanok
+Leibniz in the four signed rows makes the cutoff error order zero.
+Use the compact flat graph identity and bound $|x|^{-1}$ by two
+on the support of the cutoff.
+\end{proof}
+
 \begin{theorem}[Written inverse on the full frozen cylinder]
 \label{m2:pole-frozen-cylinder-inverse}
-\uses{m2:pole-cylinder-schur-tails,m2:pole-flat-operator,m2:pole-cylinder-coefficients,m2:pole-annular-flat-graph}
+\uses{m2:pole-cylinder-diagonal,m2:pole-cylinder-regularized,m2:pole-cylinder-coefficients,m2:pole-cylinder-first-jet}
 For every $-3<\delta<0$, the exact frozen first-order operator $rD_0$
 in the signed complex frame has a bounded two-sided inverse from order
 zero to order one on $\mathbb R\times S^3$, with squared weight
@@ -2129,12 +2193,13 @@ positive Euclidean Laplacian. Convolving with the matrix kernel
 \[
  K(x)=\frac{\sigma_0(x)^{\mathsf T}}{2\pi^2|x|^4}
 \]
-inverts $D_0$ on compact Cartesian tests. Dividing the target by $r$
-gives the convolution formula for $rD_0$. After conjugating by the
-cylinder weight, the two Schur tails have the exponents above and
-the middle singularity has order three in dimension four. The annular
-first-order estimate, summed over dyadic scales, upgrades the
-weighted order-zero bound to order one. Density extends both inverse
+inverts $D_0$ on compact Cartesian tests. The regularized products
+both tend to the unit point mass. In the left inverse identity,
+integration by parts differentiates the kernel on the right matrix
+side. Dividing the target by $r$ gives the convolution for $rD_0$.
+The row and column bounds give the weighted order-zero estimate.
+Sum the first-jet estimate over dyadic scales with the common
+polar weights and bounded overlap to reach order one. Density extends both inverse
 laws. Smooth approximants common to the two target norms give the
 same convolution and hence the same distributional limit.
 \end{proof}
@@ -2163,6 +2228,49 @@ components. The small residual is absorbed by a Neumann series,
 leaving finite-rank errors. The resulting left and right inverses
 modulo finite rank give Fredholmness. The small perturbation of
 $B$ follows by factoring out $B$ and applying the same series.
+\end{proof}
+
+\begin{lemma}[Compact core Fourier model and two marked partitions]
+\label{m2:pole-core-parametrix}
+\uses{m2:pole-atlas-import,m2:pole-ordinary-sobolev}
+\lean{SmoothPoincare.MasterTwo.compactCoreFrozenFourierEquiv,SmoothPoincare.MasterTwo.isCompactOperator_compactCoreTorusInclusion,SmoothPoincare.MasterTwo.isCompactOperator_compactCoreTorusMean,SmoothPoincare.MasterTwo.MarkedLocalParametrix.ofCompactModel,SmoothPoincare.MasterTwo.exists_compactCore_normalized_cutoffs,SmoothPoincare.MasterTwo.compactCore_potential_partition_test,SmoothPoincare.MasterTwo.compactCore_target_partition_test,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexPartitions_of_tests}
+\leanok
+Normalized Fourier coefficient spaces admit the bounded frozen
+multiplier equivalence under the two uniform multiplier bounds.
+The diagonal inclusion and mean map are compact for the four-dimensional
+torus weights. A compact lower-order error and factored compact cutoff
+defects give a local parametrix. Squared cutoffs act as separate
+partitions on the original smooth source and target tests.
+Matching bounded cut and extension maps inherit both identities.
+\end{lemma}
+\begin{proof}
+\leanok
+Use finite frequency truncation of the diagonal inclusion and
+support on the mean frequency for its rank-four correction.
+Compose the compact errors with the bounded modified solve.
+Normalize a finite cutoff family by the square root of its sum of
+squares. On each test the cutoff compositions multiply by those
+squares. Density gives the two complex identities.
+\end{proof}
+
+\begin{theorem}[Written primal and formal-adjoint gains on the curved end]
+\label{m2:pole-curved-persistence}
+\uses{m2:pole-frozen-cylinder-inverse,m2:pole-core-parametrix,m2:pole-single-weight-gluing,m2:pole-tail-row-smallness,m2:pole-one-sided-weight}
+On the original normal-end realization, every closed segment
+with endpoints $\delta$ and $-3/2$ in $(-3,0)$ supports the
+primal gain for $\delta>-3/2$ and the formal-adjoint gain for
+$\delta<-3/2$. The two gains keep the original representatives.
+\end{theorem}
+\begin{proof}
+Zero-extend the small curved discrepancy on the full cylinder.
+Neumann sums in the weights of the closed segment agree on
+common compact targets. A cutoff of an original primal null value
+has precisely a compact order-zero forcing. For the adjoint use
+the product-density pairing, followed by multiplication by
+$r^{-3}$ to read the complementary model weight. The adjoint
+cutoff has compact order-zero forcing as well. Primal surjectivity
+eliminates the difference between its order-zero distributional
+solution and the weighted adjoint inverse.
 \end{proof}
 
 \begin{theorem}[Classical Fredholmness at one marked weight]

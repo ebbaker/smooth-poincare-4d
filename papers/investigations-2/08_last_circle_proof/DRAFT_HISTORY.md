@@ -102,3 +102,7 @@
 1 December 2026. The first physical return exchanges equal-area disks in the old section and the original attachment. The old disk fails to return at every positive iterate, while a larger disk carries a strictly negative physical mean. [Proposition E.8 and R30](research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r30--first-return-to-the-original-attachment)
 
 1 December 2026. An independent receiving pulse makes an actual closed trajectory through the attachment positive. Twice the signed height integral gives the change in the area-integrated action. The explicit pulse leaves the pair mean negative. [Proposition E.9 and R31](research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r31--positive-closed-action-through-the-attachment)
+
+1 December 2026. The receiver exchanges its whole area with two distinct neighbors in the old disk, and both old disk walls fail to return at every finite iterate. All tracked material probabilities have negative action, while the complementary volume has positive mean. [Proposition E.10 and R32](research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r32--first-hits-across-both-old-walls)
+
+1 December 2026. The marked central disk pins an interior radius in a weighted annular action test. An independent full-disk height ceiling also excludes nonradial mixing on the retained folded graph. [Proposition E.11 and R33](research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r33--two-obstructions-on-the-offset-disk)

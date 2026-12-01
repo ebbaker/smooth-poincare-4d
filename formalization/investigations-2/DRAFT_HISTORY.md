@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Signed cylinder, compact core and first-cap corner.** Checked the two Schur masses, both regularized test laws, exact radial mass, local first jet and compact model and partition lemmas. The written completions and curved gain serve the original atlas. The new exterior direction reduces the corner radius. [Both editions](continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md)
+
 **1 December 2026 · Single-weight Fredholm comparison and signed corner.** Matched the original marked operator to the classical theorem, proved the local-parametrix gluing and one-sided primal/adjoint null comparisons, and tested two overlapping compact directions on the original first cap. [Two-edition handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_SINGLE_WEIGHT_20261201.md)
 
 **1 December 2026 · Smooth primitives and the first-cap seam.** Vanishing of the defined periods is equivalent to smooth exactness for closed two-forms. The first-cap retained kernel has a dual exterior pairing and a signed pole component on the original member. [Both editions](continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md)

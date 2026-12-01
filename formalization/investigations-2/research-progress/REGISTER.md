@@ -2,7 +2,13 @@
 
 30 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. This register owns integration for the formal edition. Child proof states live in the six registers in the [series index](../README.md). The [scientific master](../../../papers/master-2/research-progress/REGISTER.md) and [DEC](../../../papers/master-2/research-progress/claude/REGISTER.md) retain their respective research decisions.
 
-## Current milestone · Single-weight Fredholmness and the signed corner sample · 1 December 2026
+## Current milestone · Signed cylinder, compact core and corner reduction · 1 December 2026
+
+Lean checks both Schur masses, both regularized signed convolution laws, the exact radial mass and the fixed-annulus first jet. The written test inverse and dyadic gain couple to the original curved tail by a compatible Neumann inverse. The compact-core construction verifies compact cutoff commutators and both partition identities on the original completed realization. Lean checks the coefficient-space models, compact defects and smooth-test partitions, with bounded marked chart maps and completed cylinder laws still supplied. The written closed-segment gain distinguishes primal above and formal adjoint below the midpoint. Compact primitive detection and relative smoothing act on the original carrier. [Both editions and owners](../continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md) · [Independent replay](../reviews/CYLINDER_CORE_CORNER_REPLAY_20261201.md)
+
+On the same marked first-cap corner a third compact direction decreases the squared source complement by more than $1/500000$ and the squared error radius by more than $1/31250$. The negative centre has magnitude below $1/4000$ and the new radius exceeds $1/25$. Both closed faces retain distinct interpolation costs and one strict discarded allowance below $1/256$. Zero stays inside the corner interval. [Physical derivation](../03_signed_estimates_and_profile/notes/FIRST_CAP_COMPLEMENT_REDUCTION_20261201.md)
+
+## Previous milestone · Single-weight Fredholmness and the signed corner sample · 1 December 2026
 
 At every $-3<\delta<0$, Lockhart–McOwen’s Theorem 6.2 applies in ordinary analysis to the original complex realization of $rD$. Lean proves two-sided parametrix gluing on its actual spaces and the two natural weight inclusions on the original primal values and formal-adjoint tests. Only the decay-improving inclusion remains above or below the midpoint; at the midpoint both are reflexive. Supplying the bounded local parametrices on the marked charts remains the analytic construction in Lean. [Source match](../reviews/SINGLE_WEIGHT_SOURCE_MATCH_20261201.md) · [Null-space directions](../01_pole_space_and_recognition/notes/WEIGHT_DIRECTIONS_20261201.md)
 

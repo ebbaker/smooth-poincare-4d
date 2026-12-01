@@ -459,5 +459,13 @@ import SmoothPoincare.MasterTwo.FirstCapCornerGram
 import SmoothPoincare.MasterTwo.MarkedComplexTail
 import SmoothPoincare.MasterTwo.FrozenCylinderSchur
 import SmoothPoincare.MasterTwo.MarkedWeightInverse
+import SmoothPoincare.MasterTwo.FrozenCylinderDiagonal
+import SmoothPoincare.MasterTwo.FrozenCylinderKernel
+import SmoothPoincare.MasterTwo.FrozenCylinderKernelMass
+import SmoothPoincare.MasterTwo.FrozenCylinderTestConvolution
+import SmoothPoincare.MasterTwo.FrozenCylinderOutputConvolution
+import SmoothPoincare.MasterTwo.FrozenCylinderFirstJet
+import SmoothPoincare.MasterTwo.CompactMarkedCore
+import SmoothPoincare.MasterTwo.FirstCapComplementReduction
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

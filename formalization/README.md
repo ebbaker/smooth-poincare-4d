@@ -1,6 +1,6 @@
 # Lean formalization
 
-[The current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md) gives the compact smooth primitive theorem, the remaining weighted analytic inputs and the signed first-cap seam observation. [Two-edition verification](investigations-2/numerics/PRIMITIVE_INTERFACE_VERIFICATION_20261201.md)
+[The current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md) records the signed cylinder, compact-core localization and genuine first-cap complement reduction with the original E54 obligations. [Independent replay](investigations-2/reviews/CYLINDER_CORE_CORNER_REPLAY_20261201.md)
 
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth

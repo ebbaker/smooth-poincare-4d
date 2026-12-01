@@ -1,5 +1,7 @@
 # Embedded surfaces and a disproof of smooth Poincaré
 
+**Current continuation, 1 December.** [Sharp rim-disk cost and first framed slides](continuation-notes/AFTER_SHARP_RIM_COST_20261201.md)
+
 Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict native genus saving or a closed filtered invariant? The current comparison uses the same row-1 ribbon disk for K13n3162 and the same signed gluing to friend #75 for both obstruction and recognition. The ordinary-ball disk search for $16n68278$ remains a separate route.
 
 29 November 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving configuration unavailable. SP4-ESD setup and initial draft on baseline `6949662ad1be`. The [opening note](brainstorm/notes/01_OPENING_20261129.md) records the choice.
