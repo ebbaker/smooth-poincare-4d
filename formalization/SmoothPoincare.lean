@@ -455,5 +455,9 @@ import SmoothPoincare.MasterTwo.ExteriorChordalPatch
 import SmoothPoincare.MasterTwo.ExteriorCoupledObservation
 import SmoothPoincare.MasterTwo.FirstCapPoleSymbol
 import SmoothPoincare.MasterTwo.FirstCapInterfaceObservation
+import SmoothPoincare.MasterTwo.FirstCapCornerGram
+import SmoothPoincare.MasterTwo.MarkedComplexTail
+import SmoothPoincare.MasterTwo.FrozenCylinderSchur
+import SmoothPoincare.MasterTwo.MarkedWeightInverse
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

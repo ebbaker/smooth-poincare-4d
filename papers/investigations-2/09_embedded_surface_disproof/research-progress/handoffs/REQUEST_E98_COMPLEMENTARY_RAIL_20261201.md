@@ -1,0 +1,3 @@
+# The other physical material arc
+
+1 December 2026, SP4-ESD at 7c644bae2097. For Edward B. Baker III. Bounded E98, selected lead, and non-author Sol 6.2/ultra. Fix the same signed nested corner-13 B and carried \(D\) with the positive complementary \(U_1\) arc and both intact rails. Use E03cm, the physical strip station, and its signed independent station replay to compute the lower-saddle linking for any face closure of this complementary arc. Confirm the oriented sign, the actual intersection, and what this implies for a push inheriting zero lower hits. Keep a multiple-push or replacement disk outside its scope. Lead owns notes/E98_COMPLEMENTARY_RAIL.md; non-author owns reviews/E98_COMPLEMENTARY_RAIL_REPLAY.md.

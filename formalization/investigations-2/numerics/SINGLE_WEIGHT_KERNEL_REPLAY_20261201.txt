@@ -1,0 +1,243 @@
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_fredholm_of_localParametrices : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  {U₀ : Type u_3} {V₀ : Type u_4} {U₁ : Type u_5} {V₁ : Type u_6} [inst_7 : NormedAddCommGroup U₀]
+  [inst_8 : NormedSpace ℂ U₀] [inst_9 : NormedAddCommGroup V₀] [inst_10 : NormedSpace ℂ V₀]
+  [inst_11 : NormedAddCommGroup U₁] [inst_12 : NormedSpace ℂ U₁] [inst_13 : NormedAddCommGroup V₁]
+  [inst_14 : NormedSpace ℂ V₁] (N : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) (δ : ℝ)
+  (core : SmoothPoincare.MasterTwo.MarkedLocalParametrix (N.complexOperator δ) U₀ V₀)
+  (cylinder : SmoothPoincare.MasterTwo.MarkedLocalParametrix (N.complexOperator δ) U₁ V₁),
+  core.sourceExtend ∘SL core.sourceCut + cylinder.sourceExtend ∘SL cylinder.sourceCut = 1 →
+    core.targetExtend ∘SL core.targetCut + cylinder.targetExtend ∘SL cylinder.targetCut = 1 →
+      (N.complexOperator δ).IsFredholm
+@SmoothPoincare.MasterTwo.bijective_comparison_add_of_small : ∀ {U : Type u_1} {V : Type u_2}
+  [inst : NormedAddCommGroup U] [inst_1 : NormedSpace ℂ U] [inst_2 : NormedAddCommGroup V] [inst_3 : NormedSpace ℂ V]
+  [CompleteSpace U] (B : U ≃L[ℂ] V) (P : U →L[ℂ] V), ‖↑B.symm ∘SL P‖ < 1 → Function.Bijective ⇑(↑B + P)
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.radius_bounded_below : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g),
+  ∃ m > 0, ∀ (x : ↥(SmoothPoincare.MasterTwo.poleOpen p)), m ≤ e.radius x
+@SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.changeWeight : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T2Space M]
+  {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  [inst_5 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C}
+  {a b : ℝ}
+  (T :
+    SmoothPoincare.MasterTwo.PoleGaugeSobolevCompletion I e g a →L[ℝ]
+      SmoothPoincare.MasterTwo.PoleGaugeSobolevCompletion I e g b),
+  (∀ (u : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+      T
+          ((SmoothPoincare.MasterTwo.integratedTestInclusion
+              (SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g a)
+              (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+            u) =
+        (SmoothPoincare.MasterTwo.integratedTestInclusion (SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g b)
+            (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+          u) →
+    ∀ {z : SmoothPoincare.MasterTwo.PoleGaugeSobolevCompletion I e g a}
+      {V : (x : ↥(SmoothPoincare.MasterTwo.poleOpen p)) → TangentSpace I x}
+      {J : (x : ↥(SmoothPoincare.MasterTwo.poleOpen p)) → TangentSpace I x →L[ℝ] TangentSpace I x},
+      SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet g e a z V J →
+        SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet g e b (T z) V J
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.primalNullValues_mono : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g) {a b : ℝ},
+  a ≤ b → SmoothPoincare.MasterTwo.markedPrimalNullValues d e a ⊆ SmoothPoincare.MasterTwo.markedPrimalNullValues d e b
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalAdjointNullTests_antitone : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (N : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) {a b : ℝ},
+  a ≤ b → N.formalAdjointNullTests b ⊆ N.formalAdjointNullTests a
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_directional_persistence_on_normal_end : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] [inst_7 : T2Space (TangentBundle I M)]
+  [CompactSpace M] [NoncompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (N : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (N.complexOperator δ).IsFredholm →
+        (-(3 / 2) < δ →
+            (∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+              SmoothPoincare.MasterTwo.markedPrimalNullValues d e δ ⊆
+                SmoothPoincare.MasterTwo.markedPrimalNullValues d e (-(3 / 2))) →
+          (δ < -(3 / 2) →
+              (∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+                N.formalAdjointNullTests δ ⊆ N.formalAdjointNullTests (-(3 / 2))) →
+            ∀ (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+              ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+                  ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+                (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+                  0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+                    ∀ (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+                      ∃ T, ↑T = SmoothPoincare.MasterTwo.markedGaugeRealization d e δ
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.midpoint_inverse_of_localParametrices : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] [inst_7 : T2Space (TangentBundle I M)]
+  [CompactSpace M] [NoncompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] {U₀ : Type u_3} {V₀ : Type u_4}
+  {U₁ : Type u_5} {V₁ : Type u_6} [inst_10 : NormedAddCommGroup U₀] [inst_11 : NormedSpace ℂ U₀]
+  [inst_12 : NormedAddCommGroup V₀] [inst_13 : NormedSpace ℂ V₀] [inst_14 : NormedAddCommGroup U₁]
+  [inst_15 : NormedSpace ℂ U₁] [inst_16 : NormedAddCommGroup V₁] [inst_17 : NormedSpace ℂ V₁]
+  (N : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A)
+  (core : SmoothPoincare.MasterTwo.MarkedLocalParametrix (N.complexOperator (-(3 / 2))) U₀ V₀)
+  (cylinder : SmoothPoincare.MasterTwo.MarkedLocalParametrix (N.complexOperator (-(3 / 2))) U₁ V₁),
+  core.sourceExtend ∘SL core.sourceCut + cylinder.sourceExtend ∘SL cylinder.sourceCut = 1 →
+    core.targetExtend ∘SL core.targetCut + cylinder.targetExtend ∘SL cylinder.targetCut = 1 →
+      ∀ (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+        ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+            ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+          (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+            0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+              ∀ (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+                ∃ T, ↑T = SmoothPoincare.MasterTwo.markedGaugeRealization d e (-(3 / 2))
+SmoothPoincare.MasterTwo.frozenCylinderSchur_upperTail : ∀ (δ a : ℝ),
+  -3 < δ →
+    MeasureTheory.IntegrableOn (fun t => Real.exp (-(3 + δ) * t)) (Set.Ioi a) MeasureTheory.volume ∧
+      ∫ (t : ℝ) in Set.Ioi a, Real.exp (-(3 + δ) * t) = Real.exp (-(3 + δ) * a) / (3 + δ)
+SmoothPoincare.MasterTwo.frozenCylinderSchur_lowerTail : ∀ (δ a : ℝ),
+  δ < 0 →
+    MeasureTheory.IntegrableOn (fun t => Real.exp (-δ * t)) (Set.Iic (-a)) MeasureTheory.volume ∧
+      ∫ (t : ℝ) in Set.Iic (-a), Real.exp (-δ * t) = Real.exp (δ * a) / -δ
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_physicalRows_tail_small : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] [inst_6 : T2Space (TangentBundle I M)] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+        ∀ {ε : ℝ},
+          0 < ε →
+            ∃ L ≥ A.R,
+              ∀ (x : SmoothPoincare.MasterTwo.PoleModel),
+                L < ‖x‖ →
+                  ∀ (a : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+                    A.physicalRowsDifferenceEnergy d a x ≤
+                      ε ^ 2 *
+                        (SmoothPoincare.MasterTwo.cartesianEnergy (A.potentialValue (↑a) x) +
+                          SmoothPoincare.MasterTwo.cartesianEnergy (A.potentialJet (↑a) x))
+@SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_weightedPhysicalRows_tail_small : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] [inst_6 : T2Space (TangentBundle I M)] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+        ∀ {δ ε : ℝ},
+          0 < ε →
+            ∀
+              {O :
+                SmoothPoincare.MasterTwo.OverlapTestPairing
+                  (SmoothPoincare.MasterTwo.poleGaugePotentialPairing I e g δ)},
+              SmoothPoincare.MasterTwo.IsMarkedProductNorm A O (A.sourceEndPairing δ) →
+                ∃ R ≥ A.R,
+                  ∀ L ≥ R,
+                    ∀ (a : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+                      ∫⁻ (θ : ↑(Metric.sphere 0 1)),
+                          ∫⁻ (z : ℝ) in Set.Ioi (Real.log L),
+                            ENNReal.ofReal (Real.exp (-(2 * δ) * z)) *
+                              ENNReal.ofReal
+                                (A.physicalRowsDifferenceEnergy d a (Real.exp z • ↑θ)) ∂MeasureTheory.volume.toSphere ≤
+                        ENNReal.ofReal (ε ^ 2) *
+                          ENNReal.ofReal
+                            (‖(SmoothPoincare.MasterTwo.integratedTestInclusion O.pairing
+                                    (SmoothPoincare.MasterTwo.poleGaugeVolume I e g))
+                                  a‖ ^
+                              2)
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.exists_complexSobolevTest_tail_small : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M] {p : M}
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g} (N : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F →
+        ∀ (δ : ℝ) {ε : ℝ},
+          0 < ε →
+            ∃ R ≥ A.R,
+              ∀ L ≥ R,
+                ∀ (a b : ↥(SmoothPoincare.MasterTwo.poleGaugeTests I)),
+                  have tail := fun u =>
+                    ∫⁻ (θ : ↑(Metric.sphere 0 1)),
+                      ∫⁻ (z : ℝ) in Set.Ioi (Real.log L),
+                        ENNReal.ofReal (Real.exp (-(2 * δ) * z)) *
+                          ENNReal.ofReal
+                            (A.physicalRowsDifferenceEnergy d u (Real.exp z • ↑θ)) ∂MeasureTheory.volume.toSphere;
+                  tail a + tail b ≤
+                    ENNReal.ofReal
+                      (ε ^ 2 *
+                        ‖SmoothPoincare.MasterTwo.complexSobolevTest (N.source δ).pairing
+                              (SmoothPoincare.MasterTwo.poleGaugeVolume I e g) (a, b)‖ ^
+                          2)
+@SmoothPoincare.MasterTwo.cornerGramProjection_signed_center : ∀ {H : Type u_1} [inst : NormedAddCommGroup H]
+  [inst_1 : InnerProductSpace ℝ H] (u v k r : H) (q I : ℝ),
+  SmoothPoincare.MasterTwo.cornerGramDet u v ≠ 0 →
+    inner ℝ k u = q →
+      inner ℝ k v = 0 →
+        inner ℝ r u = 0 →
+          inner ℝ r v = I →
+            -inner ℝ (SmoothPoincare.MasterTwo.cornerGramProjection u v k)
+                  (SmoothPoincare.MasterTwo.cornerGramProjection u v r) =
+              q * I * inner ℝ u v / SmoothPoincare.MasterTwo.cornerGramDet u v
+SmoothPoincare.MasterTwo.firstCapCornerCrossing : ∀ (m kRest rRest : ℝ),
+  |m| < 1 / 4000 →
+    4 < kRest → 1 / 1000 < rRest → 1 / 250 < kRest * rRest ∧ m - kRest * rRest < 0 ∧ 0 < m + kRest * rRest
+SmoothPoincare.MasterTwo.MarkedSingleWeight: 49 checked constants
+SmoothPoincare.MasterTwo.MarkedWeightInclusions: 15 checked constants
+SmoothPoincare.MasterTwo.MarkedWeightInverse: 2 checked constants
+SmoothPoincare.MasterTwo.FrozenCylinderSchur: 2 checked constants
+SmoothPoincare.MasterTwo.MarkedTailSmallness: 14 checked constants
+SmoothPoincare.MasterTwo.MarkedComplexTail: 8 checked constants
+SmoothPoincare.MasterTwo.WeightedWeakCovariantJet: 130 checked constants
+SmoothPoincare.MasterTwo.FirstCapCornerGram: 28 checked constants
+Compiler-only private implementation names without a loaded kernel declaration: 389

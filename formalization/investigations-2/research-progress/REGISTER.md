@@ -2,7 +2,13 @@
 
 30 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. This register owns integration for the formal edition. Child proof states live in the six registers in the [series index](../README.md). The [scientific master](../../../papers/master-2/research-progress/REGISTER.md) and [DEC](../../../papers/master-2/research-progress/claude/REGISTER.md) retain their respective research decisions.
 
-## Current milestone · Compact smooth primitive and the signed first-cap seam pairing · 1 December 2026
+## Current milestone · Single-weight Fredholmness and the signed corner sample · 1 December 2026
+
+At every $-3<\delta<0$, Lockhart–McOwen’s Theorem 6.2 applies in ordinary analysis to the original complex realization of $rD$. Lean proves two-sided parametrix gluing on its actual spaces and the two natural weight inclusions on the original primal values and formal-adjoint tests. Only the decay-improving inclusion remains above or below the midpoint; at the midpoint both are reflexive. Supplying the bounded local parametrices on the marked charts remains the analytic construction in Lean. [Source match](../reviews/SINGLE_WEIGHT_SOURCE_MATCH_20261201.md) · [Null-space directions](../01_pole_space_and_recognition/notes/WEIGHT_DIRECTIONS_20261201.md)
+
+Two overlapping smooth compact potentials on the given first cap yield a strictly negative projected centre at the marked corner. Its magnitude is below $1/4000$, and the exact complementary error radius exceeds $1/25$. The trial leaves both signs possible. Each closed face retains its interpolation allowance and the discarded modes cost strictly less than $1/256$. [Trial and replay](../reviews/FIRST_CAP_SIGNED_SAMPLE_REPLAY_20261201.md) · [Two editions and all owners](../continuation-notes/WHOLE_FORMALIZATION_AFTER_SINGLE_WEIGHT_20261201.md) · [Verification](../numerics/SINGLE_WEIGHT_VERIFICATION_20261201.md)
+
+## Earlier milestone · Compact smooth primitive and the signed first-cap seam pairing · 1 December 2026
 
 The defined compact period pairing now detects smooth primitives of closed two-forms on the original manifold. On a smooth homotopy four-sphere this proves compact degree-two de Rham vanishing. The marked inverse takes single-weight Fredholmness and separate closed-segment primal and formal-adjoint persistence. For the original first cap, the transferred observation pairs the exterior residual with a field whose tangential seam trace is nonzero on every open patch. Its signed pole component and a two-face signed floor remain unmeasured. [Both editions and all owners](../continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md) · [Verification](../numerics/PRIMITIVE_INTERFACE_VERIFICATION_20261201.md) · [Independent applications](../reviews/PRIMITIVE_INTERFACE_REPLAY_20261201.md)
 

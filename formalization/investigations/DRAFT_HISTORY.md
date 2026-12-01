@@ -1,5 +1,7 @@
 # Overall formalization milestones
 
+- **1 December 2026 · E54 and the single-weight inverse.** Replayed the three E54 applications and the original fixed-carrier inverse under its directional analytic hypotheses. [Both editions](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_SINGLE_WEIGHT_20261201.md)
+
 - **1 December 2026 · Compact degree-two exactness and E54.** The public applications include the first-edition carrier and all three E54 routes. [Handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md)
 
 - **1 December 2026 · E54 and the actual smooth-boundary application.** Replayed the three E54 routes and the marked inverse on the first-edition carrier, with the compact geometric comparison checked at its stated scope. [Two-edition review](../investigations-2/reviews/RELATIVE_BOUNDARY_REPLAY_20261201.md)

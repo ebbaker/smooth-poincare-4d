@@ -1,0 +1,89 @@
+import SmoothPoincare
+
+/-! Exact public statements and transitive axioms, 1 December 2026.
+For Edward B. Baker III. Formalization baseline 7c644ba and the single-weight working tree. -/
+
+#check @SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.changeWeight
+#print axioms SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.changeWeight
+#check @SmoothPoincare.MasterTwo.exists_finiteRange_near_complexified_compact
+#print axioms SmoothPoincare.MasterTwo.exists_finiteRange_near_complexified_compact
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.sourceCut
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.sourceCut
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.targetCut
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.targetCut
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.sourceExtend
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.sourceExtend
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.targetExtend
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.targetExtend
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.model
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.model
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.solve
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.solve
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.leftModelError
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.leftModelError
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.rightModelError
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.rightModelError
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.cutCommutator
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.cutCommutator
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.extendCommutator
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.extendCommutator
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.ofEquiv
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.ofEquiv
+#check @SmoothPoincare.MasterTwo.MarkedLocalParametrix.gluedPiece
+#print axioms SmoothPoincare.MasterTwo.MarkedLocalParametrix.gluedPiece
+#check @SmoothPoincare.MasterTwo.bijective_comparison_add_of_small
+#print axioms SmoothPoincare.MasterTwo.bijective_comparison_add_of_small
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_fredholm_of_localParametrices
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_fredholm_of_localParametrices
+#check @SmoothPoincare.MasterTwo.markedFourRows_difference_energy
+#print axioms SmoothPoincare.MasterTwo.markedFourRows_difference_energy
+#check @SmoothPoincare.MasterTwo.markedFourRows_eventually_small
+#print axioms SmoothPoincare.MasterTwo.markedFourRows_eventually_small
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalRowsDifferenceEnergy
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalRowsDifferenceEnergy
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_physicalRows_tail_small
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_physicalRows_tail_small
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_weightedPhysicalRows_tail_small
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_weightedPhysicalRows_tail_small
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.exists_complexSobolevTest_tail_small
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.exists_complexSobolevTest_tail_small
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.radius_bounded_below
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.radius_bounded_below
+#check @SmoothPoincare.MasterTwo.MarkedCartesianAtlas.primalNullValues_mono
+#print axioms SmoothPoincare.MasterTwo.MarkedCartesianAtlas.primalNullValues_mono
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalAdjointNullTests_antitone
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalAdjointNullTests_antitone
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_directional_persistence_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_directional_persistence_on_normal_end
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.midpoint_inverse_of_localParametrices
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.midpoint_inverse_of_localParametrices
+#check @SmoothPoincare.MasterTwo.cornerGramDet
+#print axioms SmoothPoincare.MasterTwo.cornerGramDet
+#check @SmoothPoincare.MasterTwo.cornerGramProjection
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_orthogonal
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_orthogonal
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_inner
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_inner
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_signed_center
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_signed_center
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_sq_norms
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_sq_norms
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_complement_sq
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_complement_sq
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_error_bound
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_error_bound
+#check @SmoothPoincare.MasterTwo.cornerGramProjection_observation
+#print axioms SmoothPoincare.MasterTwo.cornerGramProjection_observation
+#check @SmoothPoincare.MasterTwo.firstCapCornerCenter_abs_lt
+#print axioms SmoothPoincare.MasterTwo.firstCapCornerCenter_abs_lt
+#check @SmoothPoincare.MasterTwo.firstCapCornerKernelRest_gt
+#print axioms SmoothPoincare.MasterTwo.firstCapCornerKernelRest_gt
+#check @SmoothPoincare.MasterTwo.firstCapCornerCrossing
+#print axioms SmoothPoincare.MasterTwo.firstCapCornerCrossing
+#check @SmoothPoincare.MasterTwo.frozenCylinderSchur_upperTail
+#print axioms SmoothPoincare.MasterTwo.frozenCylinderSchur_upperTail
+#check @SmoothPoincare.MasterTwo.frozenCylinderSchur_lowerTail
+#print axioms SmoothPoincare.MasterTwo.frozenCylinderSchur_lowerTail

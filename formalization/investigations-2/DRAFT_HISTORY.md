@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Single-weight Fredholm comparison and signed corner.** Matched the original marked operator to the classical theorem, proved the local-parametrix gluing and one-sided primal/adjoint null comparisons, and tested two overlapping compact directions on the original first cap. [Two-edition handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_SINGLE_WEIGHT_20261201.md)
+
 **1 December 2026 · Smooth primitives and the first-cap seam.** Vanishing of the defined periods is equivalent to smooth exactness for closed two-forms. The first-cap retained kernel has a dual exterior pairing and a signed pole component on the original member. [Both editions](continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md)
 
 **1 December 2026 · Relative smooth fillings and a signed exterior measurement.** Coherent replacements establish injectivity of the original smooth degree-two homology inclusion. On the same first-cap correction an explicit compact direction gives a positive projected centre, with a strictly larger radius. [Both results and proof boundaries](continuation-notes/WHOLE_FORMALIZATION_AFTER_RELATIVE_BOUNDARY_20261201.md)

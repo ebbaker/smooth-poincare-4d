@@ -397,3 +397,447 @@ the normalized rate at this point is below \(60b_*\), since
 The full matching estimate in Proposition~\ref{prop:gerig-first-degree}
 gives \(60b_*<\lambda d^2/108\). This proves the strict sign.
 \end{proof}
+
+\subsection{Disk flux and the action of a returning annular orbit}
+
+On a different marked ball the affine correction in
+Proposition~\ref{prop:gerig-first-degree} must pass a new physical
+test. The following calculation gives an obstruction in terms of two
+oriented surfaces. Let a parametrized ball in the prepared puncture
+contain the complete zero circle. Let \(\Delta\) be an oriented
+embedded disk in the ball whose rim lies on the boundary. Suppose
+the boundary has a second curve \(\gamma\), a once-covered closed
+characteristic with its outward physical orientation. An oriented
+strip \(S\) in the boundary with
+\(\partial S=\partial\Delta+\gamma\) gives
+\begin{equation}\label{eq:dlp-rim-action}
+ \oint_\gamma\alpha=\int_S\Omega-\int_\Delta\Omega
+\end{equation}
+by Stokes for the original \(\Omega=d\alpha\). The physical period
+\(T_\gamma>0\) therefore bounds every harmonic trial in
+Proposition~\ref{prop:widdows-action} from above by
+\((\int_S\Omega-\int_\Delta\Omega)/T_\gamma\) at its minimum.
+The same conclusion holds for any smooth real gauge.
+
+Consider the negative-axis chart of the exact twisted tube with
+\(\Omega=ds\wedge dp+du_1\wedge du_2\), base length \(\ell\), and
+deck action \(u\mapsto-u\). The primitive has local expression
+\((a-p)ds+[u,du]/2\) up to an exact term, where \([v,w]=\det(v,w)\)
+and \(P=\ell a>0\) is the primitive period on the zero circle.
+On the outer face of a thin ball around the extended spanning disk,
+take the graph, with compact side \(p\le F\),
+\[
+ F=p_*-\mu |u|^2/\delta^2+\delta^4 H(Y),\qquad
+ Y=R_{-\omega s}u/(b\delta),\qquad
+ \omega=-2\mu/\delta^2,\quad R_{\omega\ell}=-I .
+\]
+Here \(R_\varphi\) denotes planar rotation, \(b=1/4\),
+\(\mu=p_*/4\), \(0<p_*\le a/128\), and the smooth drive satisfies
+\(H(0)=1\) and vanishes for \(|Y|\ge3/2\). The rim of the central
+disk is \(u=0\), oriented by increasing \(s\).
+For \(Y_*=(7/4,0)\) the curve \(Y=Y_*\) is an undriven one-turn
+orbit, oriented by decreasing \(s\). Sweep the radial strip
+\(u=b\delta R_{\omega s}\,rY_*\), \(0\le r\le1\), with orientation
+\(ds\wedge dr\). Its boundary has the signs in
+\eqref{eq:dlp-rim-action}. In the trace of \(\Omega\) the rotation
+term from \(du_1\wedge du_2\) cancels the radial derivative of the
+quadratic height. Thus the full strip integral, through the taper,
+is \(\ell\delta^4(H(Y_*)-H(0))=-\ell\delta^4\).
+
+\begin{proposition}\label{prop:dlp-rim-flux}
+Suppose a new ball carries the marked disk, strip and an actual
+once-covered outward characteristic on its outer edge. Write \(\Phi'\)
+for the signed disk flux and \(e\) for the change in the oriented
+strip integral. Its closed action is
+\(e-\ell\delta^4-\Phi'\).
+In particular a change preserving the strip integral requires
+\(\Phi'<-\ell\delta^4\) for a positive boundary primitive.
+\end{proposition}
+
+\begin{proof}
+Apply \eqref{eq:dlp-rim-action} on the new ball. Integrating an exact
+gauge around its closed characteristic gives zero.
+\end{proof}
+
+This constraint persists on a second face where the whole section
+leaves and reenters its original footprint. To see how the action
+changes, translate the section by a smooth antiperiodic \(q(s)\),
+lift it by a periodic height \(g(s)\), and shear the base by \(B(p)\).
+In the transported material coordinates the embedding is
+\[
+ v=u+q,\qquad p=F+g-[q',u],\qquad t=s+B(p).
+\]
+Near the tracked solid torus the trace of the physical form equals the
+original trace. The mixed term of \(dv_1\wedge dv_2\) cancels
+\(ds\wedge d_u(-[q',u])\). Pullback of the physical primitive gives
+the original primitive plus
+\[
+ \big(-g+[q,q']/2\big)\,ds+
+ d\big([q,u]/2+C_B(p)\big),\qquad C_B'(p)=(a-p)B'(p).
+\]
+Thus the outward closed action gains
+\(\Gamma=\int_0^\ell(g-[q,q']/2)\,ds\), and the central disk loses
+exactly this flux. In computing a physical mean on this face, if
+\(D'\) denotes the positive induced volume density in material
+coordinates, the elapsed time is \(D'|ds|\) along each characteristic.
+This expression remains regular where the projected \(t\) reverses.
+
+For example take two successive semicircles of
+\(q=\delta(1-\cos\theta,\sin\theta)\), with a pause at
+\(\theta=\pi\). During the pause let \(g\) rise smoothly from zero
+to \(p_*\) and return, with \(\int_0^\ell g\,ds=\ell p_*/8\).
+At its farthest point the disk \(|u|\le\delta/2\) is disjoint from
+its old footprint. To fold a displaced core orbit, use the drive
+\(H=(1-|Y|^2)(1-3|Y|^2+Y_1)\) on \(|Y|\le1\), with a smooth
+cutoff to zero outside. At the middle root \(x\in(0,1/8)\) of
+\(12x^3-3x^2-8x+1=0\), the point \((x,0)\) is critical for \(H\).
+Thus \(Y=(x,0)\) follows a one-turn orbit of constant old height
+(the old field in the rotating coordinates is proportional to
+\(J\nabla H\)). During the rising leg choose \(B'=-2/g'\) at its
+midpoint height. Then \(dt/ds=-1\) there.
+A smooth bump around that level and cutoffs on the ambient translations
+extend the construction over the original rounded ball, supported in
+the zero-free negative-axis tube. For sufficiently thin resonant
+\(\delta\), the annular action is
+\[
+ -P+\ell p_*+\Gamma=-P+9\ell p_*/8+\pi\delta^2<0 .
+\]
+Equivalently the new disk flux is
+\(P-\ell(p_*+\delta^4)-\Gamma>0\) and \(e=0\). The invariant orbit
+probability uses the period of this new embedded orbit. Its negative
+mean obstructs every affine or higher-degree trial on this sphere.
+
+\subsection{Changing the sign of the marked return}
+
+A scalar height can change the signed strip integral in
+Proposition~\ref{prop:dlp-rim-flux} while fixing the central disk.
+The full-turn term used in Section~\ref{lcp-ann-selected} has a
+direct area interpretation on this folded ball. Write
+\(y=R_{-\omega s}u=b\delta Y\), \(R=\delta/2\), and let
+\(C=\ell(9p_*/8-a)+\pi\delta^2<0\) be the undriven annular action.
+Here \(\delta\) is an admissible resonant thickness, so
+\(\pi\delta^2/\ell\le p_*/2\).
+
+\begin{proposition}\label{prop:dlp-positive-strip}
+On the same prepared input there is a positively marked enclosing
+ball whose outward one-turn orbit from \(Y_*=(7/4,0)\) has action
+greater than \(\ell p_*\), with the original positive central disk
+flux. The complete returned section has strictly negative physical
+mean, and the altered annulus itself contains simple one-turn
+orbits of strictly negative action.
+\end{proposition}
+
+\begin{proof}
+Set \(h=\delta/64\), \(d=b\delta Y_*-h(1,0)\),
+\(I=|y-d|^2/2\) and \(I_0=h^2/2\). Choose the least positive even
+\(n\) with \(\pi n h^2>-C+\ell p_*\) and put \(\nu=2\pi n/\ell\).
+Before applying the same translations and fold, add to the height
+\[
+ k(I)=-\nu(I-I_0)\chi((I-I_0)/w),\qquad
+ w=\min\{I_0/4,p_*/(128\nu)\},
+\]
+where the smooth even cutoff is one on \([-1/2,1/2]\), zero
+outside \((-1,1)\), and lies in \([0,1]\).
+The change is supported in \(B(d,2h)\), whose closure lies strictly
+inside the undriven annulus \(3\delta/8<|y|<\delta/2\).
+A compactly supported height flow, equal to \(k\partial_p\)
+on \([7p_*/8,9p_*/8]\), realizes it. On its support the old height
+is between \(15p_*/16\) and \(p_*\), and \(|k|\le p_*/128\).
+The flow therefore realizes the prescribed graph and remains within
+the original fold's cutoffs. It acts on the whole marked ball and
+collar in the zero-free chart, fixing the central disk and leaving
+the complete zero circle in the interior.
+
+In the rotating coordinates the trace is
+\[
+ dy_1\wedge dy_2+ds\wedge d_y\bigl(\delta^4 H(y/(b\delta))+k(I)\bigr).
+\]
+The original quadratic height cancels the transverse rotation.
+Consequently the marked trajectory is
+\(y_\gamma=d+R_{-\nu s}h(1,0)\).
+To carry the strip, translate its marked point at each \(s\) from
+\(b\delta Y_*\) to \(y_\gamma(s)\) by the time-one flow of their
+difference times a spatial cutoff. The cutoff is one near the
+closed disk \(\overline B(d,h)\) containing the entire segment
+and vanishes outside \(B(d,2h)\). The section maps are periodic
+and fix the central rim. Cutting off the same vector field in a
+two-sided graph collar extends this reparametrization over the ball.
+The outer edge so obtained is an actual characteristic with the
+original section launch, once covered in decreasing \(s\).
+
+Across this strip the height term still integrates to
+\(-\ell\delta^4\) by its edge values. Its planar term integrates to
+\(-\int_0^\ell[y_\gamma,y'_\gamma]ds/2=\pi n h^2\).
+Thus \(e=\pi n h^2\), and Proposition~\ref{prop:dlp-rim-flux}
+gives \(A_\gamma=C+\pi n h^2>\ell p_*\). The literal old edge
+has the same height but no longer follows the characteristic.
+The displacement about \(d\) closes separately on each half of
+the turn because \(n\) is even. The two outward leg integrals are
+\(A_\gamma/2\) plus their opposite primitive endpoint terms, with
+elapsed times \(\int D|ds|\) for the new induced density \(D\).
+
+The full translated disk still has area \(\pi R^2\) on each material
+section. Its moving wall and its wall integral are unchanged. The
+change in its integrated action numerator on each section is
+\[
+ \int_{|y|\le R}\bigl(k-y\cdot\nabla k/2\bigr)\,d^2y
+   =2\int k\,d^2y=4\pi\int k(I)\,dI=0
+\]
+by compact support and oddness about \(I_0\). For the original
+folded disk this numerator per unit area and unit material length
+is \(C/\ell+\delta^4 J_\zeta/2\), where
+\(J_\zeta=\int_1^{9/4}\zeta(r)(1-r)(1-3r)\,dr<225/64\).
+Indeed the angularly odd term of \(H\) averages to zero, its radial
+integral over \(0\le |Y|^2\le1\) is zero, and the taper contributes
+\(J_\zeta/4\) to its disk average. Planar divergence doubles this
+average in the action. With \(\delta^4\le p_*/64\) the numerator
+is negative. Dividing by the new positive mean density gives the
+physical mean, since the physical invariant probability is
+proportional to \(D|ds\,d^2y|\) on the material disk.
+
+Even the smaller disk \(B(d,h)\), whose wall contains the positive
+orbit, has negative mean. Its radius is preserved by the return.
+Its numerator per unit area and material length is
+\[
+ \frac C\ell+\frac1{I_0}\int_0^{I_0}(k-Ik')\,dI
+ =\frac C\ell+\frac2{I_0}\int_0^{I_0}k\,dI-k(I_0)<0 .
+\]
+Indeed \(k(I_0)=0\), \(|k|\le p_*/128\), and
+\(C/\ell\le13p_*/8-a\). The angular endpoint from the displaced
+center integrates to zero and the physical-time denominator is positive.
+
+Finally each transition of \(k\) has secant slope \(+\nu\).
+The endpoint slopes there are zero and \(-\nu\). Continuity gives
+at least two interior radii in each transition with \(k'=+\nu\).
+Their outward one-turn action is \(C+\ell(k-I\nu)\), at most
+\(C-\ell\nu I_0/2<0\) since \(w\le I_0/4\).
+\end{proof}
+
+The adverse return admits an estimate independent of the chosen
+height profile. A full band in the following statement consists of
+all angles about the displaced center, through both folded legs.
+
+\begin{proposition}\label{prop:dlp-radial-band}
+In the undriven annulus of the folded graph take a band
+\(0<I_-<I<I_+\) and a smooth \(\ell\)-periodic radial height
+\(k(s,I)\) realized on that band with the same primitive period,
+fold and outward orientation. Put \(U(I)=\int_0^\ell k(s,I)ds\).
+If \(U(I_-)=U(I_+)=0\), the band carries a negative invariant
+probability giving zero mass to its two edges. Some interior orbit
+returns after one turn with action at most
+\(C+2\pi(I_+-I_-)\). This is strictly negative for every such
+band of the tracked disk.
+\end{proposition}
+
+\begin{proof}
+Write \(y=d+\sqrt{2I}(\cos\theta,\sin\theta)\). The increasing
+angular speed is \(k_I\), so the return rotates by \(U'\).
+The transverse primitive is \(I\,d\theta+d([d,y-d]/2)\).
+Including the physical translation and shear, its angularly averaged
+outward one-turn action is \(A(I)=C+U-IU'\). This is the actual
+action at every phase if \(U'\in2\pi\mathbb Z\). The material
+density \(I^{-2}|ds\,dI\,d\theta|\) is invariant before the time
+change. Multiplication by the physical density \(D\) and normalization
+give an invariant probability for the outward field. Its numerator is
+\[
+ 2\pi\int_{I_-}^{I_+}\frac{A(I)}{I^2}\,dI
+ =2\pi\left[C\left(\frac1{I_-}-\frac1{I_+}\right)
+ +\frac{U(I_-)}{I_-}-\frac{U(I_+)}{I_+}\right]<0 ,
+\]
+by integration of \(-(U/I)'\).
+
+For the one-turn bound put \(M=\max U'\). If \(M=0\), both edge
+values force \(U\equiv0\). Otherwise let \(m\) be the largest
+nonnegative multiple of \(2\pi\) strictly below \(M\).
+Rolle's theorem gives an interior zero of \(U'\), and there is
+an interior point where \(U'>m\), including when the maximum is
+on an edge. Thus \(U'(I)=m\) at an interior radius.
+Using \(U(I)\le M(I-I_-)\) there gives
+\[
+ A(I)\le C+(M-m)(I-I_-)-mI_-\le C+2\pi(I_+-I_-).
+\]
+This orbit is simple by its material longitude. Its normalized
+physical time measure has mean \(A(I)/T\) for its true period
+\(T>0\). The band's section area is at most
+\(\pi R^2\le\ell p_*/8\), giving
+\(C+2\pi(I_+-I_-)\le\ell(7p_*/4-a)<0\).
+\end{proof}
+
+\subsection{A return through the original disk attachment}
+
+Continue on the prepared ball of Proposition~\ref{prop:dlp-positive-strip}.
+The old circular section is \(D_R\), with \(R=\delta/2\), in the
+periodic rotating coordinates \(y\). Its graph and fold extend to
+an open neighborhood of \(D_{R_L}\), \(R_L=17\delta/32\). On the
+outer collar the unit-ball marking satisfies
+\(|z|^2+|w|^2=1\) and \(|y|=\delta|w|\). The original attachment
+contains boundary patches over the inner spanning disk. They are
+disjoint from this outer collar. We use one such patch as a receiver.
+
+\begin{proposition}\label{prop:dlp-attachment-exchange}
+There is a smooth change of the boundary, preserving the positive
+central disk, the enclosed zero set and the orbits of the displaced
+twist in Proposition~\ref{prop:dlp-positive-strip}, for which a first
+return exchanges equal disks in \(D_R\) and the original attachment.
+The old disk fails to return as a set at every positive iterate.
+A larger material disk returns and has strictly negative physical mean.
+\end{proposition}
+
+\begin{proof}
+Put \(c=(-R,0)\) and take a small length \(b>0\).
+In this proof \(b\) is the width scale of the new change.
+In the previously undriven region about \(c\) put
+\(I=|y-c|^2/2\). Choose a smooth angle \(\Theta(r)\) equal to
+\(\pi\) on \(r\le b\), strictly decreasing to zero on
+\(b<r<2b\), and zero beyond. Add to the pre-fold graph the height
+\[
+ f(s)V(I),\qquad V(I)=-\int_I^{2b^2}\Theta(\sqrt{2v})\,dv
+ \quad (I\le2b^2),\qquad V(I)=0\quad(I\ge2b^2).
+\]
+Here \(f\) consists of two nonnegative smooth pulses, one on each
+material half away from the seam, each of integral \(1/2\).
+The added height is \(O(b^2)\) and a compact vertical isotopy
+realizes it. For small \(b\) its support lies strictly inside
+\(D_{R_L}\) and misses the earlier driven regions. The outward
+section map \(P_0\) rotates about \(c\) by \(-\Theta\) on this
+support. In particular it interchanges the disks of radius \(b/8\)
+centered at \(c\pm (b/2)e_1\).
+
+To send the outer disk to the actual attachment, extend the seam by an
+embedded transverse ribbon starting in the negative \(y_1\)-direction.
+Choose its tail outside the slightly buffered solid torus. The complement
+of this torus in the marked sphere is connected: in the original
+coordinates it has disk coordinate \(z\) and circle coordinate
+\(\arg w\). It reaches a patch over the inner spanning disk and avoids
+the held curves. Perturb a connecting arc there relative to its transverse
+end germs. Tangency to the characteristic line has codimension two in
+first jets, so the arc can be chosen everywhere transverse
+\cite[Ch.~3, \S2, Thm.~2.8]{Hirsch1976DifferentialTopology}.
+Thicken the arc along a vector pairing positively with its tangent.
+Integrating the section area density in the lateral variable gives
+ribbon coordinates \((x,\eta)\) of area \(dx\wedge d\eta\), starting
+with \((-y_1-R,-y_2)\) and ending at a receiver centered at \((L,0)\).
+
+Flow the ribbon a short distance in the increasing characteristic
+direction. On the resulting boundary chart the trace is
+\(dx\wedge d\eta\). Thicken by a normal \(N\) normalized by
+\(\Omega(\partial_\tau,N)=1\) and symplectically orthogonal to the
+two ribbon directions. The physical form now agrees along \(P=0\)
+with \(d\tau\wedge dP+dx\wedge d\eta\), where \(P\) is the
+normal coordinate. For their closed difference, integration in the
+normal coordinate gives a primitive vanishing at \(P=0\).
+The straight-line family is nondegenerate on a thinner collar.
+Solving its contraction equation with the negative of this primitive
+and flowing fixes \(P=0\) and gives the displayed normal form
+throughout. The construction agrees with the given chart at the
+initial end.
+
+Write \(\xi=(x,\eta)\). Take \(G=-(L-b/2)\eta\) on the entire
+strip swept by translating the outer disk to the receiver. Cut it off
+smoothly in \(x>b/4\) and \(|\eta|<b/3\) inside the ribbon. Take
+\(\kappa(\tau)=1\) near the seam and zero towards both ends. With
+\(\iota_{X_H}\Omega=-dH\), the time-one map of \(H=\kappa G\)
+is, on the relevant collar,
+\[
+ (\tau,P,\xi)\longmapsto
+ (\tau,P+\kappa'G,\phi_G^{\kappa(\tau)}\xi).
+\]
+Indeed \(\tau\) and \(G\) are conserved by this Hamiltonian.
+After fixing the ribbon, take \(b\) small enough that the height
+shift of order \(b\) stays on the plateau of a compact normal cutoff.
+The image boundary is the graph \(P=\kappa'G\). Realize its ball
+marking by vertical displacement, which fixes every physical seam
+point. These two descriptions give the same compact side and
+two-sided boundary away from the protected central disk and zeros.
+
+Put \(\phi=\phi_G^1\) on the seam and extend it by identity. The
+first return on \(\phi(D_{R_L})\) is \(\phi P_0\phi^{-1}\).
+The extended section meets the untransported tracking torus only at
+its original seam, so the conjugacy also proves first arrival.
+The inner disk \(S\) is fixed by \(\phi\), and the translated outer
+disk is the physical receiving disk \(B\). Both directions exchange
+area \(A_b=\pi b^2/64\). At radius \(r\) about \(c\) the old
+\(D_R\) cuts an angular interval of length
+\(m(r)=2\arccos(r/(2R))\le\pi\). Thus the total area leaving
+\(D_R\) on one turn, equal to that entering it, is
+\[
+ \int_0^{2b}r\min\{m(r),\Theta(r)\}\,dr .
+\]
+At iterate \(q\ge1\) replace \(\Theta\) by
+\(\operatorname{dist}(q\Theta,2\pi\mathbb Z)\). The integral
+is positive because the taper takes all intermediate angles.
+
+The larger disk \(\phi(D_{R_L})\) returns with its transported
+wall and area \(\pi R_L^2\). The signed numerator on that disk
+receives the additional term \(2\int V\,d^2y\) per turn, before
+area normalization. The height vanishes at its wall, so this follows
+by planar divergence. The old taper gives normalized contribution
+\(2\delta^4 J_\zeta/(17/8)^2\) per unit material length, and the
+earlier displaced twist has zero section integral. The resulting
+numerator is strictly negative since \(V\le0\) and
+\(C/\ell+2\delta^4 J_\zeta/(17/8)^2<0\).
+The Hamiltonian map preserves the section flux and changes the
+primitive by an exact differential. The material wall and both
+halves are carried by that map. The denominator uses the induced
+positive density on the changed boundary, with elapsed time
+\(D|ds|\) on each material half. Normalizing gives the asserted
+physical invariant probability.
+\end{proof}
+
+\begin{proposition}\label{prop:dlp-receiving-action}
+On the preceding ball an additional height pulse on the receiving
+leg makes the closed two-turn action of a trajectory visiting both
+marked disks positive. The full exchanged pair still carries negative
+mean action. More generally, let \(H(\tau,w)\) be an incoming
+height supported in the interior of the receiving disk and time slab,
+with its graph contained in the stated flowbox. In the physical
+outward clock the area probability of the pair has mean
+\[
+ \frac{A_0+(2/A_b)\int\!\int_B H(\tau,w)\,d^2w\,d\tau}
+      {\overline T_2},\qquad A_0=2(C+V(0))<0 ,
+\]
+where \(\overline T_2\) is the area-average of the two actual
+flight times from a single launch disk.
+\end{proposition}
+
+\begin{proof}
+Before the pulse, centered coordinates on the two disks give
+\(w\mapsto-w\) on each flight. The original graph contributes
+\(C+V-I\Theta=C+V(0)\) on this rigid part, up to the difference
+of endpoint potentials. Each material half contributes half this value
+in the gauge with the fold and center endpoint terms removed.
+Other gauges add the actual endpoint differences on the two halves.
+
+Work on the incoming side \(\tau>0\) where \(\kappa=1\) and
+the graph is still \(P=0\). Add \(P=H(\tau,w)\) in the physical
+receiver. The increasing kernel is
+\(\partial_\tau+J_{\rm pl}\nabla_w H\), where \(J_{\rm pl}\)
+is positive planar quarter-rotation. The physical passage takes
+decreasing \(\tau\). Its added action in symmetric planar gauge,
+using increasing limits of integration along the actual trajectory,
+is \(\int(H-w\cdot\nabla H/2)\,d\tau\), up to an endpoint
+difference. The other flight is unpulsed. Each map between transverse
+slices preserves area. Thus the endpoint difference of the complete
+two-turn map averages to zero, and integration by parts gives
+\(2\int\!\int_B H\). Suspending area for its true positive
+two-flight time gives the displayed mean.
+
+For the individual orbit take \(J=|w|^2/2\),
+\(J_*=(b/8)^2/8\), and \(H=m(\tau)W(J)\) with \(m\ge0\)
+smoothly supported in the incoming slab and of integral one.
+Put \(W=-2\pi j(J-J_*)\chi((J-J_*)/v)\), with the even smooth
+cutoff of Proposition~\ref{prop:dlp-positive-strip}. Choose an integer
+\(j>0\) with \(A_0+2\pi jJ_*>\ell p_*\), then a positive
+width \(v<J_*/4\) small enough for the prescribed collar.
+The physical return after two flights rotates by \(-W'\).
+At \(J_*\) it closes simply after visiting the two distinct disks,
+and its action is \(A_0+W-JW'=A_0+2\pi jJ_*\).
+The integral of \(W\) against \(2\pi\,dJ\) vanishes by oddness,
+so the area mean is \(A_0/\overline T_2<0\). Each cutoff transition
+also has at least two radii with \(W'=+2\pi j\), by the same
+secant argument as in Proposition~\ref{prop:dlp-positive-strip}.
+Their exchanged two-turn actions are at most \(A_0-\pi jJ_*<0\).
+The older positive orbit and its negative neighbors remain on their
+original tracks, with the original one-turn band bound wherever its
+two integrated edge heights vanish.
+\end{proof}

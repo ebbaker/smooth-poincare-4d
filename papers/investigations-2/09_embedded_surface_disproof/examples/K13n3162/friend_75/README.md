@@ -2,6 +2,8 @@
 
 30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance from checkout `4ff25d1426b5`. The selected lead's precise serving variant and effort are unavailable. The frozen execution packets record the helper routing and resources. [Requests](../../../research-progress/handoffs/REQUEST_SIGNED_75_20261130.md) · [Owner handoff](../../../research-progress/handoffs/RETURN_SIGNED_75_20261130.md)
 
+**1 December update.** A four-spectator representation with the trial component filled excludes every clean return on the old arc with the recorded meridian access. The original positive even recipient test is zero. The four-hit, one-upper direct disk and the closed gluing remain open. [Fixed-access comparison](../../../notes/E87_FIXED_ACCESS.md) · [Direct disk](../../../notes/E99_DIRECT_DISK.md)
+
 ## The signed recipient in the ordinary ball
 
 Let $K$ denote the 13-crossing seed in the orientation of its row-1 ribbon certificate and $J$ the recipient indexed by word 75. Their knot Floer widths differ even up to mirror. Ordinary $s(J)=0$ over $\mathbb F_2,\mathbb F_3,\mathbb Q$. The two independent signed 28-crossing projections of $J$ compare with $-I$ on the meridian–longitude basis, preserving ambient orientation. The signed green knot $b$ used as a control is friend #48 of a different seed. [Census PD and Floer comparison](../../../numerics/codex/census/comparison_1_75.json) · [Signed redraw](../../../01_obstruction_search/numerics/codex/obs_e05_75/projection.json) · [F₂](../../../numerics/codex/census/gap_1_75_khoca_2.json) · [F₃](../../../numerics/codex/census/gap_1_75_khoca_3.json) · [ℚ](../../../numerics/codex/census/gap_1_75_khoca_0.json)

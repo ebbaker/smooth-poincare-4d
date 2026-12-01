@@ -908,6 +908,51 @@ theorem RepresentsMarkedCovariantJet.exists_pointwise (δ : ℝ)
     have ht := (readDerivative g e δ x V).continuous.continuousAt.tendsto.comp hx
     simpa only [Function.comp_def, readDerivative_eq, recoveredJet_coordinates] using ht
 
+/-- A bounded change of weight that fixes each original test preserves the
+same physical value and full weak jet, including their almost-everywhere markings. -/
+theorem RepresentsMarkedCovariantJet.changeWeight {a b : ℝ}
+    (T : PoleGaugeSobolevCompletion I e g a →L[ℝ] PoleGaugeSobolevCompletion I e g b)
+    (ht : ∀ u : poleGaugeTests I (p := p), T (ι(a) u) = ι(b) u)
+    {z : PoleGaugeSobolevCompletion I e g a} {V : (x : poleOpen p) → TangentSpace I x}
+    {J : (x : poleOpen p) → TangentSpace I x →L[ℝ] TangentSpace I x}
+    (old : RepresentsMarkedCovariantJet g e a z V J) :
+    RepresentsMarkedCovariantJet g e b (T z) V J := by
+  obtain ⟨u, hu, hupt⟩ := old.1
+  have hut : Tendsto (fun n => ι(b) (u n)) atTop (𝓝 (T z)) := by
+    simpa only [Function.comp_def, ht] using (T.continuous.tendsto z).comp hu
+  obtain ⟨V', J', rep⟩ := exists_representsMarkedCovariantJet g e b (T z)
+  have chooseIndex (n : ℕ) : ∃ k : ℕ, n ≤ k ∧ ‖ι(b) (u k) - T z‖ ≤ (1/2 : ℝ)^n := by
+    have hn := (tendsto_iff_norm_sub_tendsto_zero.mp hut).eventually_lt_const
+      (show (0 : ℝ) < (1/2 : ℝ)^n by positivity)
+    exact ((eventually_ge_atTop n).and hn).exists.imp fun k hk => ⟨hk.1, hk.2.le⟩
+  choose k hnk hk using chooseIndex
+  have klim : Tendsto k atTop atTop := tendsto_atTop_mono hnk tendsto_id
+  have rescale (x : poleOpen p) (v : TangentSpace I x) (j : TangentSpace I x →L[ℝ] TangentSpace I x) :
+      coordinates g e b x v j = e.radius x ^ (a-b) • coordinates g e a x v j := by
+    apply PiLp.ext
+    intro i
+    cases i <;> simp only [coordinates, PiLp.toLp_apply, PiLp.smul_apply,
+      valueWeight, derivativeWeight, smul_smul, ← Real.rpow_add (e.positive x)] <;>
+      congr 2 <;> ring
+  have heq : ∀ᵐ x ∂μ, V x = V' x ∧ J x = J' x := by
+    filter_upwards [hupt, ae_error_tendsto b rep (fun n => u (k n)) hk] with x h₁ h₂
+    apply coordinates_injective g e b x
+    have h₃ := ((h₁.comp klim).const_smul (e.radius x ^ (a-b)))
+    simp only [Function.comp_def] at h₃
+    simp_rw [← rescale] at h₃
+    exact tendsto_nhds_unique h₃ (tendsto_iff_dist_tendsto_zero.mpr h₂)
+  obtain ⟨v, hv, hvpt⟩ := rep.1
+  refine ⟨⟨v, hv, ?_⟩, fun u => ?_⟩
+  · filter_upwards [heq,hvpt] with x hx hlim
+    rwa [hx.1, hx.2]
+  · have he : (fun x => markedJetDistance g e b x (markedSmoothPotentialValue g e u x)
+        (V x) (markedSmoothCovariantJet g e u x) (J x)) =ᵐ[μ]
+        (fun x => markedJetDistance g e b x (markedSmoothPotentialValue g e u x)
+        (V' x) (markedSmoothCovariantJet g e u x) (J' x)) :=
+      heq.mono fun x hx => by dsimp only; rw [hx.1, hx.2]
+    exact ⟨(memLp_congr_ae he).2 (rep.2 u).1,
+      (integral_congr_ae (he.mono fun _ hx => congrArg (·^2) hx)).trans (rep.2 u).2⟩
+
 end
 
 end SmoothPoincare.MasterTwo

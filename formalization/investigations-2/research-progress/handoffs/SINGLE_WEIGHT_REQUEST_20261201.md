@@ -1,0 +1,21 @@
+# Single-weight realization and first-cap sample
+
+1 December 2026, America/New_York. Prepared for Edward B. Baker III with Codex assistance. Input 7c644bae2097f30f5104440219840d1a2682b4d7, both parent registers and [handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_SMOOTH_PRIMITIVE_20261201.md). Selected lead GPT-6.2 Astra/ultra, bounded GPT-6.2 Sol/ultra packets. Independent serving telemetry unavailable. Use the pinned Lean 4.35.0-rc3 package and its existing manifest.
+
+| Owner | Frozen input and task | Acceptance or escalation |
+| --- | --- | --- |
+| 01 B02/E03-F | Compare the original complex finite-atlas closure of the radius-multiplied operator at one nonexceptional weight with the published theorem. Build the compact-core/far-end parametrix implication in Lean. | Return a kernel-checked Fredholm reduction on the original spaces and name each unconstructed operator. A principal coefficient error requires a small tail estimate. |
+| 01 independent source reading | Reconstruct the two weighted spaces, core symbol, invariant limit, perturbation and paper weight. | Decide the written application, separately from the available Lean API and both closed-segment assertions. |
+| Lead, 01 B02/E03 | Construct the continuous one-direction weight changes on the original tests. Compare the actual represented primal fields and dual functionals separately. | Establish precisely the inclusions from monotonicity on the two sides of the midpoint. Preserve the opposite-direction analytic gain. |
+| 03 signed observation | Test one specified point of the original first cap, via the normalized pole component or one certified compact dual trial. | Compute the signed centre and original-metric approximation error. Carry both face nets and the corner. Return the first unresolved sign if necessary. |
+| 03 independent physical reading | Reconstruct the source and pole signs and, on receiving the frozen trial, recompute its centre and error. | Check that all observations concern the same correction and distinguish a sign enclosure from a sign decision. |
+| Independent public applications | Reapply original compact exactness, both editions, E54 entry, recognition and attainment, and the six owners. Apply new results through the public import and inspect transitive axioms. | Record actual outputs and exact statement scopes, including both midpoint comparisons. |
+| Blueprints | Rebuild both editions after the pinned library build, then inspect statement/proof marks and open endpoints. | Check PDF and HTML references against the rendered graph and public declarations. |
+
+The research lead integrates accepted returns and owns the registers. One writer owns each computational output. All numerical observations use the original marked minus Miller–Schupp member at weight −3/2. The given-member sign, its compact enclosure, the fixed-boundary flow, the inside parametrization, the relative filling and the universal quantifier have distinct suppliers.
+
+## Dependent packets
+
+Once the source match fixed the two-sided localization, the signed-sample reviewer was assigned the full-cylinder convolution for the four signed flat rows on the fixed weight, with the two tails and first derivatives to be checked separately. The sample producer took the disjoint whole-tail coefficient calculation on the marked curved rows. Acceptance requires the full zero-order drift and the first jet at the same physical point. Once the corner Gram entries and support were frozen, the source reader took the two-direction Hilbert projection proof and a separate reviewer retained the physical signs and source support. These tasks have distinct inputs and outputs. The endpoint comparison for the lead is a bounded continuous identity on the actual global tests at ordered weights.
+
+For the compact-core implementation, the gluing owner was assigned finite torus Fourier models tied to the compact chart supports. The independent end reviewer checked the nonzero-mode inverse, mean correction, compact value terms and both cutoff partitions. The final marked-tail application compares the two real coefficient errors on one compact complex test to the squared norm in the actual finite-atlas domain.

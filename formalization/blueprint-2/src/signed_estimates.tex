@@ -592,18 +592,60 @@ for Lemma~\ref{m2:est-interface-transfer} this gives
 $F_{319}(z)=(\pi^2/2)\langle u_1,w_z(p)\rangle_g$.
 \end{proof}
 
+\begin{lemma}[Two-direction Gram projection of a signed observation]
+\label{m2:est-corner-gram}
+\lean{SmoothPoincare.MasterTwo.cornerGramDet,SmoothPoincare.MasterTwo.cornerGramProjection,SmoothPoincare.MasterTwo.cornerGramProjection_orthogonal,SmoothPoincare.MasterTwo.cornerGramProjection_inner,SmoothPoincare.MasterTwo.cornerGramProjection_signed_center,SmoothPoincare.MasterTwo.cornerGramProjection_sq_norms,SmoothPoincare.MasterTwo.cornerGramProjection_complement_sq,SmoothPoincare.MasterTwo.cornerGramProjection_error_bound,SmoothPoincare.MasterTwo.cornerGramProjection_observation,SmoothPoincare.MasterTwo.firstCapCornerCenter_abs_lt,SmoothPoincare.MasterTwo.firstCapCornerKernelRest_gt,SmoothPoincare.MasterTwo.firstCapCornerCrossing}
+\leanok
+In a real inner-product space take two directions $u,v$, with Gram matrix
+$\begin{pmatrix}a&b\\b&c\end{pmatrix}$ and determinant
+$\Delta=ac-b^2\ne0$. Suppose the kernel field $w$ has pairings $(q,0)$
+against them and the residual $r$ has pairings $(0,I)$. Orthogonal projection
+$\Pi$ onto their span gives a centre and radius for $-\langle w,r\rangle$,
+\[
+ m=\frac{qIb}{\Delta},\qquad
+ e=\sqrt{\|w\|^2-\frac{q^2c}{\Delta}}
+      \sqrt{\|r\|^2-\frac{I^2a}{\Delta}}.
+\]
+For $c>0$, $a-b^2/c>1$, $0\le q\le1$, and $I\ge0$, the bounds
+$|b|/\sqrt c\le150\cdot10^{-15}$ and $I/\sqrt c\le1.5\cdot10^9$
+imply $|m|<1/4000$. Under the same bounds on $c,a-b^2/c,q$,
+$\|w\|^2>19$ implies $\|w-\Pi w\|>4$.
+If $|m|<1/4000$, $\|w-\Pi w\|>4$ and $\|r-\Pi r\|>1/1000$,
+then $e>1/250$ and $m-e<0<m+e$.
+\end{lemma}
+\begin{proof}
+\leanok
+Invert the Gram matrix. The remainder in each projection is orthogonal
+to both directions. The observed error is the negative inner product
+of the two orthogonal remainders, bounded by their norm product.
+Pythagoras gives the displayed radius. Factor the determinant as
+$c(a-b^2/c)$ to bound the centre. The bound on the centre and the two
+complementary norms imply the strict crossing.
+\end{proof}
+
+At the common corner with disk coordinate $(-1/8,0)$ and spherical
+coordinate $(p_0+\sqrt3p_1)/2$, where $p_1$ is a marked unit tangent
+at $p_0\in S^2$, the written calculation for the original $u_1,b_0$
+correction at weight $-3/2$ uses two overlapping compact dual potentials.
+It gives $-1/4000<m<0$ and $1/25<e<29{,}856{,}500{,}000$.
+The interval $[m-e,m+e]$ for the retained corner observation
+$F_{319}$ contains zero in its interior. The error uses the whole
+residual. For this pair of potentials the face intervals cross zero
+even with continuous centre evaluations.
+
 \begin{openproblem}[Signed floor for the given first-cap correction]
 \label{m2:est-first-cap-sign}
-\uses{m2:est-measured-faces,m2:est-retained-energy,m2:est-projected-observation,m2:est-coupled-direction,m2:est-interface-transfer,m2:est-pole-contraction}
+\uses{m2:est-measured-faces,m2:est-retained-energy,m2:est-projected-observation,m2:est-coupled-direction,m2:est-interface-transfer,m2:est-pole-contraction,m2:est-corner-gram}
 For the original minus Miller--Schupp member $Lu_1=db_0$ on the first cap,
 does one sign give a strictly positive lower bound on both closed faces of
 this proper patch? The disk-face observable uses the oriented sphere plane
 and the angular-face observable uses the oriented disk plane. They agree at
-the common corner. The measured degree-zero coefficient vanishes. A signed retained floor
-requires a global trial or localized error bound that certifies the sign
-on both complete faces. Full-rim reconstructions also require a validated
-modulus between measurements. The zero-free test on the
-rest of the same member has further geometric inputs.
+the common corner. The measured degree-zero coefficient vanishes. A signed
+retained floor requires sufficiently sharp sample errors, separate
+covering and interpolation bounds on both complete faces, and the
+strict $1/256$ discarded angular allowance. The zero-free test
+also needs mixed-component clearance at scalar zeros and control of
+the rest of the same member on the core and end.
 \end{openproblem}
 
 \begin{definition}[The marked profile and its Fourier data]\label{m2:est-graph}

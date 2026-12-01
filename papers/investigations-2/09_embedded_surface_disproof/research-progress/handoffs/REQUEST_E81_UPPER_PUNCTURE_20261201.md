@@ -1,0 +1,12 @@
+# Upper puncture and native-source round
+
+1 December 2026. For Edward B. Baker III with Codex. Parent ESD on 7c644bae2097 with the B31–33 planning amendment in the working tree. The selected lead is retained. Bounded helpers requested at gpt-6.2-sol/ultra. No shared register edits by helpers. [Predictions and scope](../REGISTER.md#b31b33--upper-puncture-and-a-different-native-source-1-december)
+
+| Packet | Input, method, finite limit and deliverable |
+| --- | --- |
+| E81a | Signed row-1 128-crossing nested corner-13 B, transported normalized move-4 chart, SSR dot-push and drilled-Y receipts. From 2 take the 11 spoke and the forward printed rim to 41, then the upper spoke to 7. Keep Y and old access. Derive the conjugacy comparison for the entire new rounded component projected to the trefoil and upper exterior, relative to the actual meridian at 17. Give the based words, actual stem, allowed peripheral changes and failure scope in notes/E81_UPPER_RETURN.md. One stem and one target. Return a gap if physical transport fails. |
+| E81b | Independently reconstruct the old full 25/5 control against the signed joint diagram, all marked ledger obligations and the meridian. Record checkable ranks and component identification in reviews/E81_OLD_CONTROL.md. Old trial only. |
+| E82a | Inventory signed #75 analytic inputs in the case file and the current DLP manuscript/register. Identify the very first missing geometric datum, a falsifiable next certificate and scope of exact flux on proposed sheets in notes/E82_SIGNED_INPUT.md. This is an input audit. E82's physical estimate waits for data. |
+| E83a | One native trial preparatory to E83. Glue the even E91 surface in a local standard coordinate ball with its original signed double boundary and attempt one framed nonseparating compression in the native puncture. Track the mod-three boundary map, H1, orientation and belts under the surgery trace. Test whether the zero boundary map can acquire the required native image through one compression. Record strongest justified necessary condition or actual placement in notes/E83_EVEN_COMPRESSION.md. No imaginary movie. |
+| E84a | Independent reader derives the new whole-loop test and compares the bound and stem to E81a after production. Only reviews/E84_UPPER_REPLAY.md. |
+| E84b | Independent reconstruction of the native compression map after E83a, in reviews/E84_EVEN_REPLAY.md. |

@@ -1142,6 +1142,30 @@ currents to fixed complex target tests. Density detects a zero functional.
 The two midpoint vanishings then give injectivity and surjectivity.
 \end{proof}
 
+\begin{lemma}[One-sided comparisons on the fixed test spaces]
+\label{m2:pole-one-sided-weight}
+\uses{m2:pole-null-distributions}
+\lean{SmoothPoincare.MasterTwo.RepresentsMarkedCovariantJet.changeWeight,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.radius_bounded_below,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.primalNullValues_mono,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.formalAdjointNullTests_antitone}
+\leanok
+For project weights $a\le b$, the represented primal null values at
+$a$ are included in those at $b$. The formal-adjoint null tests at $b$
+are included in those at $a$, with the same restrictions to the original
+complex target tests. Consequently, comparison towards $-3/2$ follows
+for the primal when $\delta\le-3/2$ and for the adjoint when
+$\delta\ge-3/2$.
+\end{lemma}
+\begin{proof}
+\leanok
+The smooth radius is bounded below by a positive constant using the
+compact core and the marked exterior. The ratio of squared weights
+from $a$ to $b$ is $r^{2(a-b)}$. This bounds the identity on original
+tests in both orders of the source jet and on the target. Extend by
+density. The extended source map preserves the physical value and
+jet, and commutes with the original completed operator. Pull a null
+functional back along the complex target inclusion to retain its values
+on all original tests.
+\end{proof}
+
 \begin{lemma}[Primal chart tests and smooth local values]
 \label{m2:pole-primal-chart-interior}
 \uses{m2:pole-smooth-null-value,m2:pole-hermitian-current}
@@ -2036,9 +2060,166 @@ periods. Use primitive detection and insert the resulting compact smooth vanishi
 Lemma~\ref{m2:pole-homotopy-sphere-inverse}.
 \end{proof}
 
+\begin{lemma}[Uniform tail error in the physical rows]
+\label{m2:pole-tail-row-smallness}
+\uses{m2:pole-cylinder-coefficients,m2:pole-annular-coefficients,m2:pole-smooth-frame,m2:pole-ordinary-sobolev}
+\lean{SmoothPoincare.MasterTwo.markedFourRows_difference_energy,SmoothPoincare.MasterTwo.markedFourRows_eventually_small,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.physicalRowsDifferenceEnergy,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_physicalRows_tail_small,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.exists_weightedPhysicalRows_tail_small,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.exists_complexSobolevTest_tail_small}
+\leanok
+Fix the original positive orthonormal normal marking. For every
+$\epsilon>0$ a common far exterior works for all compact test potentials.
+Read the physical scalar and three negative components of $rD$ in
+their original frames. The squared Euclidean error from the frozen
+rows on the same pulled-back test is at most $\epsilon^2$ times the
+sum of the squared Euclidean value and scaled first-jet norms.
+For every real $\delta$, integrate the squared error with weight
+$e^{-2\delta t}$ against product measure over any sufficiently far
+cylinder. It is at most $\epsilon^2$ times the squared norm of the
+real test in the marked product source model. The sum of the
+two component errors on the original compact complex tests has
+the same bound with the actual complex finite-atlas source norm.
+\end{lemma}
+\begin{proof}
+\leanok
+If the cometric, chiral matrix, and scalar drift entries differ by at
+most $\eta$, the scalar row has sixteen first-jet terms and four value
+terms. Each chiral row has six alternating entries, each a difference
+of two first-jet terms. Summing the four squared errors gives
+$(40\eta)^2$ times the original value and jet budget. Take
+$\eta=\epsilon/40$ and enlarge the exterior so all entries satisfy
+the bound at once. The signed frame identities give the physical
+rows on that exterior. The ordinary end energy is part of the
+nonnegative source norm. Absorb the bounded overlap equivalence into
+the tolerance and compare the sum of component energies with the
+complex test norm.
+\end{proof}
+
+\begin{lemma}[Scalar tail integrals on the full logarithmic line]
+\label{m2:pole-cylinder-schur-tails}
+\lean{SmoothPoincare.MasterTwo.frozenCylinderSchur_upperTail,SmoothPoincare.MasterTwo.frozenCylinderSchur_lowerTail}
+\leanok
+For $-3<\delta<0$ and $a\in\mathbb R$,
+\[
+ \int_a^\infty e^{-(3+\delta)t}\,dt
+   =\frac{e^{-(3+\delta)a}}{3+\delta},\qquad
+ \int_{-\infty}^{-a}e^{-\delta t}\,dt
+   =\frac{e^{\delta a}}{-\delta}.
+\]
+Both integrals are absolutely convergent.
+\end{lemma}
+\begin{proof}
+\leanok
+The two exponentials decay at their respective infinite endpoints.
+Integrating each on its half-line gives the stated boundary value.
+These scalar bounds enter the written Schur estimate on the frozen
+cylinder.
+\end{proof}
+
+\begin{theorem}[Written inverse on the full frozen cylinder]
+\label{m2:pole-frozen-cylinder-inverse}
+\uses{m2:pole-cylinder-schur-tails,m2:pole-flat-operator,m2:pole-cylinder-coefficients,m2:pole-annular-flat-graph}
+For every $-3<\delta<0$, the exact frozen first-order operator $rD_0$
+in the signed complex frame has a bounded two-sided inverse from order
+zero to order one on $\mathbb R\times S^3$, with squared weight
+$e^{-2\delta t}$ for $t=\log r$. At two such weights the inverses
+agree as distributions on the intersection of their targets.
+\end{theorem}
+\begin{proof}
+Both products of the flat differential and its transpose are the
+positive Euclidean Laplacian. Convolving with the matrix kernel
+\[
+ K(x)=\frac{\sigma_0(x)^{\mathsf T}}{2\pi^2|x|^4}
+\]
+inverts $D_0$ on compact Cartesian tests. Dividing the target by $r$
+gives the convolution formula for $rD_0$. After conjugating by the
+cylinder weight, the two Schur tails have the exponents above and
+the middle singularity has order three in dimension four. The annular
+first-order estimate, summed over dyadic scales, upgrades the
+weighted order-zero bound to order one. Density extends both inverse
+laws. Smooth approximants common to the two target norms give the
+same convolution and hence the same distributional limit.
+\end{proof}
+
+\begin{lemma}[Fredholm gluing on the original complex atlas]
+\label{m2:pole-single-weight-gluing}
+\uses{m2:pole-atlas-import,m2:pole-ordinary-sobolev}
+\lean{SmoothPoincare.MasterTwo.MarkedLocalParametrix,SmoothPoincare.MasterTwo.MarkedLocalParametrix.ofEquiv,SmoothPoincare.MasterTwo.MarkedLocalParametrix.gluedPiece,SmoothPoincare.MasterTwo.exists_finiteRange_near_complexified_compact,SmoothPoincare.MasterTwo.bijective_comparison_add_of_small,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.complexOperator_fredholm_of_localParametrices}
+\leanok
+Fix one weight $\delta$. Suppose bounded cutoffs and extensions for
+the core and cylinder sum to the identity after composition on both
+of the original complex spaces. Assume local parametrices have
+compact model remainders and that the two localization commutators
+for each piece are compact. Then the given atlas realization of
+$rD$ is Fredholm. A bounded local isomorphism $B$ on a complete
+source also absorbs a bounded perturbation $P$ when
+$\|B^{-1}P\|<1$. An exact local inverse gives zero model remainders.
+\end{lemma}
+\begin{proof}
+\leanok
+Sum the local solution maps with the target cutoffs and source
+extensions. On either side the model remainders and commutators
+give compact errors. Approximate the compact errors in operator norm
+by finite-rank maps using orthogonal projections in both real
+components. The small residual is absorbed by a Neumann series,
+leaving finite-rank errors. The resulting left and right inverses
+modulo finite rank give Fredholmness. The small perturbation of
+$B$ follows by factoring out $B$ and applying the same series.
+\end{proof}
+
+\begin{theorem}[Classical Fredholmness at one marked weight]
+\label{m2:pole-classical-single-weight}
+\uses{m2:pole-cylinder-coefficients,m2:pole-smooth-pencil,m2:pole-ordinary-sobolev,m2:pole-atlas-import,m2:pole-tail-row-smallness}
+For the original marked, positively oriented normal end and finite atlas,
+fix $-3<\delta<0$. The completed complex operator of $A=rD$ on that atlas
+is Fredholm at the single cylindrical weight $\sigma=-\delta$.
+Multiplication by $r$ identifies the physical scalar and negative
+two-form target of $D$ at weight $\delta-1$ with the cylindrical
+target of $A$ at weight $\sigma$.
+\end{theorem}
+\begin{proof}
+With $t=\log r$, source and radius-scaled target use the same density
+$e^{-2\delta t}$ relative to product measure. The complex Sobolev
+completions of orders one and zero agree with the marked atlas
+completions on both components of the original global tests. The
+physical principal symbol is elliptic. In the signed cylindrical
+frames all coefficients of $A$ converge with their translated
+derivatives to the translation-invariant comparison, including the
+scalar drift. The elliptic comparison agrees with $A$ on the core and
+with the frozen rows on the far end. The tail coefficient error can
+be made small in operator norm from order one to order zero.
+The cutoff commutators are compact by local Sobolev embedding.
+The signed flat pencil has no exceptional weight in
+$0<\sigma<3$. Apply
+\href{https://www.numdam.org/item/ASNSP_1985_4_12_3_409_0.pdf\#page=27}{Lockhart--McOwen, Theorem~6.2}
+and transport the bounded realization through the atlas equivalences.
+\end{proof}
+
+\begin{lemma}[Conditional inverse with the two directional hypotheses]
+\label{m2:pole-directional-inverse}
+\uses{m2:pole-one-sided-weight,m2:pole-period-inverse,m2:pole-single-weight-gluing}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_directional_persistence_on_normal_end,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.midpoint_inverse_of_localParametrices}
+\leanok
+On the same compact smooth homotopy four-sphere with the positive
+orthonormal normal marking, fix $-3<\delta<0$ and assume Fredholmness
+of the original complex realization at $\delta$. When $\delta>-3/2$,
+assume the represented primal null values at $\delta$ are included in
+those at $-3/2$ on the closed exception-free segment. When $\delta<-3/2$,
+assume the analogous inclusion for formal-adjoint null tests. The
+resulting equivalence has the original completed real realization as
+its continuous linear map. At $\delta=-3/2$, the local parametrix and
+partition hypotheses alone supply the remaining analytic data.
+\end{lemma}
+\begin{proof}
+\leanok
+Supply the elementary weight inclusions in their respective directions.
+At $\delta=-3/2$ both inclusions are reflexive. Apply the original
+inverse from compact periods with the supplied Fredholmness and the
+completed pair of null-space comparisons. The midpoint application
+gets Fredholmness from the gluing lemma.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-period-inverse,m2:pole-compact-smooth-comparison}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-period-inverse,m2:pole-compact-smooth-comparison,m2:pole-classical-single-weight,m2:pole-directional-inverse}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -2051,8 +2232,11 @@ Inversion reverses orientation, so the physical negative space in the
 limiting operator is the positive Cartesian space.
 \end{lemma}
 \begin{proof}
-Supply the matched applications of Lockhart--McOwen at the single
-weight and on the closed interval. At the midpoint, interior regularity
+The classical single-weight argument supplies Fredholmness.
+The one-sided comparisons preserve the original representatives in their
+respective directions towards the midpoint. The reverse comparisons
+need the closed-segment application of Lockhart--McOwen, Lemma~7.1.
+At the midpoint, interior regularity
 upgrades the weak primal value and the adjoint scalar. Primal Stokes
 gives a closed one-form. Lemma~\ref{m2:pole-punctured-degree-one} supplies its smooth primitive. The checked physical annular estimate
 gives a common end limit, and harmonic uniqueness applies.

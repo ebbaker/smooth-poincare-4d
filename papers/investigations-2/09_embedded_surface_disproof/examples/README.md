@@ -8,7 +8,7 @@ Each folder identifies its object, the result obtained and the remaining test. T
 
 | Case | Recorded result |
 | --- | --- |
-| [Native Miller–Schupp](miller_schupp_native/README.md) | Fixed sphere. Genus-two upper bound. Strict genus saving and unstabilized recognition open. |
+| [Native Miller–Schupp](miller_schupp_native/README.md) | Signed minimum genus two in every marked integral homology ball. Unstabilized recognition remains open. |
 | [16n68278](16n68278/README.md) | A nonslice friend is known. Seed sliceness open. |
 | [17nh_0010647](17nh_0010647/README.md) | The seed and all six recorded friends are nonslice on the checked markings. The full surgery class remains open. [Signed-transfer review](../reviews/codex/GIRAUDIN_17NH0010647_20261130.md) |
 | [18nh_00098198](18nh_00098198/README.md) | A nonslice friend is known. Sliceness of the seed and of trace friend #11 remains open. |
