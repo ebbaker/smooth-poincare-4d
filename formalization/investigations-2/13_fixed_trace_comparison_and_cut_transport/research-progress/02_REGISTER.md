@@ -2,11 +2,11 @@
 
 1 December 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving model and effort unavailable. [Research overview](../research-overview/02_OVERVIEW.md) · [Proof plan](../research-plan/02_PLAN.md) · [Project register](../../research-progress/02_REGISTER.md)
 
-**QAF-F13-R00 · Setup, awaiting activation.** The committed scientific baseline through R32 is `1580627342c6`. The working R33–R37 materials supply additional scoped targets. All Lean declarations below are prospective. [Scientific register](../../../../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/research-progress/REGISTER.md) · [Dated continuation](../continuation-notes/02_CONTINUATION.md)
+**QAF-F13-R00 · Historical setup.** The committed scientific baseline through R32 is `1580627342c6`. The working R33–R37 materials supply additional scoped targets. All Lean declarations below are prospective. [Scientific register](../../../../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/research-progress/REGISTER.md) · [Dated continuation](../continuation-notes/02_CONTINUATION.md)
 
 | Comparator and inverse | Status | First required input |
 | --- | --- | --- |
-| QAF-F13-B01 | Ready for activation | Freeze the same-member comparison, exact germs, signed flux, radial width and later marked slot. |
+| QAF-F13-B01 | Opened at B; comparison data and quantifiers specified | [E38 native carrier, E57 ordinary ball, original labels and open germs](../brainstorm/notes/B01_ORIGINAL_LABELS_20261201.md). Before any E request select the construction and freeze its signed-integration, relative-realization or supported-motion suppliers at their public types. |
 | QAF-F13-E01 | Pending B01 | Ordinary E36 filled tube and actual E38 native held data, with the supported ambient motion and signed integration at their stated types. |
 | QAF-F13-E02 | Pending B01 and its relative suppliers | Uniform band before the choice of disk, open germ neighborhoods, signed volume slack and the actual per-disk ball. |
 | QAF-F13-E03 | Pending B01 | Supported angular gauge and strict mixed coefficient estimate on the actual whole disk. |

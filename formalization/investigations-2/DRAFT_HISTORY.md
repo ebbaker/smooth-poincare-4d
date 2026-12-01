@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Common classical skeleta.** Owner 09 identified all skeleta of one finite triangulation on the marked stage and proved cellularity of its homotopic approximant. The countable telescope CW structure remains open. Owner 13 began B01 on the original-labelled comparison. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COMMON_SKELETA_20261201.md) · [Handoff](continuation-notes/02_AFTER_COMMON_SKELETA_20261201.md)
+
 **1 December 2026 · Homotopic telescope attachments.** Owner 09 compared both marked telescopes on all stage bottoms and recovered the original compact-side inclusion from the approximating telescope. The next CW input is a common skeletal filtration for a representative on this carrier. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_HOMOTOPIC_TELESCOPES_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_TELESCOPE_COMPARISON_20261201.md)
 
 **1 December 2026 · A telescope for the marked puncture.** Owner 09 verified the actual puncture’s ANR property and finite CW domination. The telescope of the strict cubical retraction is Hausdorff and homotopy equivalent to the puncture. A CW model for this telescope remains open. On the round sphere the antipode chart gives the unflattened compact-side frame. [Return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_PUNCTURE_CW_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_PUNCTURE_CW_20261201.md)

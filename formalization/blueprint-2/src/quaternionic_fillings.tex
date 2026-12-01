@@ -267,9 +267,35 @@ to the endpoints in the mapping space and descend the homotopies through
 the telescope quotient. On the labels $i(k)$ use $Rbi(k)=k$.
 \end{proof}
 
+\begin{proposition}[Common skeleta on the finite marked stage]
+\label{qaf:common-skeleta}
+\uses{qaf:homotopic-telescopes}
+\lean{SmoothPoincare.QAF.cwComplex_simplicialCarrier_skeleton,SmoothPoincare.QAF.exists_skeletal_cubical_selfmap_homotopic,SmoothPoincare.QAF.exists_cellularApproximation,SmoothPoincare.QAF.MarkedEnd.poleOpen_cellularTelescope}
+\leanok
+Fix the original strict split on $P$ and $j:X\simeq\operatorname{Tel}(d)$.
+For every $\varepsilon>0$ there are a finite triangulation of $P$ and a
+piecewise-affine $g:P\to P$ homotopic to $d$ within $P$, with
+$d_P(g(x),d(x))<\varepsilon$ for every $x$.
+The classical $k$-skeleton on $P$ equals the union of the faces of
+dimension at most $k$, and $g$ preserves it for every $k$.
+The inverse from $\operatorname{Tel}(g)$ to $X$ sends the bottom
+$[l,i(z),0]$ to the original inclusion of $z$ for every $l$ and $z\in K$.
+\end{proposition}
+\begin{proof}
+\leanok
+Choose the finite target triangulation with mesh below $\varepsilon$, then
+subdivide that same triangulation on the source. Each point on an old face
+lies on a new face inside it. Affine independence bounds the new face's
+vertex count by the old one. A simplicial vertex map can only decrease that
+count. Standard simplex charts identify the closed cells with the face hulls
+and carry their boundaries into proper subfaces. This gives the classical
+filtration on the whole stage. Apply the marked telescope comparison to
+the resulting homotopy.
+\end{proof}
+
 \begin{proposition}[CW type of the original open puncture]
 \label{qaf:actual-puncture-cw}
-\uses{qaf:homotopic-telescopes}
+\uses{qaf:common-skeleta}
 For every marked smooth homotopy four-sphere, the original puncture $X$
 has a Hausdorff CW model homotopy equivalent to it. In the telescope route
 it suffices to construct a CW model for the telescope of one representative

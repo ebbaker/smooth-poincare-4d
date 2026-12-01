@@ -486,6 +486,7 @@ import SmoothPoincare.QAF.CompactTangentTrivialization
 import SmoothPoincare.QAF.PunctureCWType
 import SmoothPoincare.QAF.PunctureTelescope
 import SmoothPoincare.QAF.PunctureTelescopeComparison
+import SmoothPoincare.QAF.PunctureCellularTelescope
 import SmoothPoincare.QAF.StandardPunctureCW
 import SmoothPoincare.QAF.SignedHelicity
 
