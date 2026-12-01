@@ -46,3 +46,7 @@ Hatcher, Proposition A.11, uses the telescope of a cellular representative. Here
 
 [Signed framing calculation](../../../../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/research-progress/handoffs/RETURN_E12_FORMAL_EXTERIOR_20261201.md)
 · [Scientific references for the relative framing and jets](../../../../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/references/README.md#relative-extension-away-from-a-second-ordinary-point)
+
+## Homotopic attaching maps
+
+On 1 December 2026 we rechecked Hatcher, Proposition A.11, fact (1), printed p. 528, on the author's single-page edition (PDF p. 537). Each successive pair of attaching maps is homotopic between the same two spaces. Hatcher varies the attachments of both rims to the separate level spaces. In the repeated-map case our proof uses paths in the compact-open mapping space of a locally compact stage and cancels the two rim paths relative to their endpoints. The later use of a cellular approximation in A.11 is a separate step. [Primary passage](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf#page=537) · [Canonical record and edition](../../../../references/README.md#sources-for-the-quaternionic-annular-fillings-manuscript) · [Consuming B note](../../brainstorm/notes/02_TELESCOPE_COMPARISON_20261201.md)

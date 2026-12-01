@@ -485,6 +485,7 @@ import SmoothPoincare.QAF.MarkedClutchSmoothing
 import SmoothPoincare.QAF.CompactTangentTrivialization
 import SmoothPoincare.QAF.PunctureCWType
 import SmoothPoincare.QAF.PunctureTelescope
+import SmoothPoincare.QAF.PunctureTelescopeComparison
 import SmoothPoincare.QAF.StandardPunctureCW
 import SmoothPoincare.QAF.SignedHelicity
 

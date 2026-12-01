@@ -245,12 +245,35 @@ compact Hausdorff stage separate telescope points. Triangulate the finite
 carrier compatibly with its cubes and apply simplicial approximation there.
 \end{proof}
 
+\begin{proposition}[Changing the attaching map on the marked carrier]
+\label{qaf:homotopic-telescopes}
+\uses{qaf:puncture-telescope}
+\lean{SmoothPoincare.QAF.MappingTelescope.pathsLift_homotopic,SmoothPoincare.QAF.MappingTelescope.homotopyEquivOfPath,SmoothPoincare.QAF.MappingTelescope.exists_equiv_preserving_levels,SmoothPoincare.QAF.MarkedEnd.poleOpen_piecewiseAffineTelescope}
+\leanok
+For each positive tolerance on the fixed carrier $P$, the chosen
+piecewise-affine representative $g$ has a Hausdorff telescope homotopy
+equivalent to the original puncture $X$. Both maps comparing the telescopes
+of $d$ and $g$ preserve every bottom label $(n,x)$. The resulting map
+from the telescope of $g$ to $X$ sends $[n,i(k),0]$ to the original
+inclusion of $k$ for every $n$ and $k\in K$.
+\end{proposition}
+\begin{proof}
+\leanok
+Write $h$ for the homotopy from $d$ to $g$. Follow the target cylinder
+and then traverse $h$ backwards on the next bottom. The resulting top
+label is $d(x)$, as required by the source seam. The round trip appends
+a path and its reverse to the vertical path. Contract this pair relative
+to the endpoints in the mapping space and descend the homotopies through
+the telescope quotient. On the labels $i(k)$ use $Rbi(k)=k$.
+\end{proof}
+
 \begin{proposition}[CW type of the original open puncture]
 \label{qaf:actual-puncture-cw}
-\uses{qaf:puncture-telescope}
+\uses{qaf:homotopic-telescopes}
 For every marked smooth homotopy four-sphere, the original puncture $X$
 has a Hausdorff CW model homotopy equivalent to it. In the telescope route
-one must give a CW model for the telescope of the attaching map $d$.
+it suffices to construct a CW model for the telescope of one representative
+homotopic to $d$ on this carrier.
 Milnor's separable metric ANR criterion gives another route.
 \end{proposition}
 
