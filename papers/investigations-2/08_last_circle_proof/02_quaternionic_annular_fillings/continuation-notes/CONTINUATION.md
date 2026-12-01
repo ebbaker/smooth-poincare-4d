@@ -36,3 +36,5 @@ After R14–R18 resume B22 from [radial scattering and the native crossing actio
 After R19–R22 use the [one-disk comparison and repair handoff](RESUME_ONE_FREE_DISK_20261201.md).
 
 After R23–R27 use [the constant-flux path and individual marked crossings](RESUME_CONSTANT_FLUX_PATH_20261201.md).
+
+After R28–R32 use the [terminal sweep and displaced first-cut handoff](RESUME_DISPLACED_CUTS_20261201.md).

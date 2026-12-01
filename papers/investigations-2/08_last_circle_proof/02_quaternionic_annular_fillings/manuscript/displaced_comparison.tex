@@ -1,0 +1,173 @@
+\subsection{Selecting the first cut on the filled ball}
+\label{sec:select-first-cut}
+
+There is also a test on a single filled \(B_U\) that permits the first
+cut to move before an inverse is constructed. In the physical first box
+write
+\[
+ dB_U=dI\wedge p+b,\qquad
+ p=p_t\,dt+p_x\,dx+p_y\,dy,\qquad b_{ij}=b(\partial_i,\partial_j).
+\]
+Take a smooth displacement \(D(t,x,y)\) zero on collars of all faces
+and sides. The closed region swept by \(I=I_0+\lambda D\),
+\(0\le\lambda\le1\), must have strict clearance in the true free
+first-box band. Let \(D_{\rm rect}=[a,b_0]\times[c,d]\) contain its
+transverse support and the whole projected residual disk with margins.
+Its closure lies inside the later literal transverse disk. Write \(L=d-c\).
+Off this rectangle all affected first-box flights are straight.
+
+\begin{proposition}[An inverse measured on a displaced first cut]
+\label{prop:displaced-slice}
+Evaluate every coefficient on \(I=I_0+D(t,x,y)\). Set
+\[
+ \rho_D=b_{xy}+D_xp_y-D_yp_x,\qquad
+ q_D=b_{ty}+D_tp_y-D_yp_t .
+\]
+If \(\rho_D>0\) throughout the box and
+\(L\int\|q_D(t)\|_\infty\,dt<T_{\rm slot}d_*\), the given ball
+admits a repair at the original marked cut. More sharply, define
+\[
+ Q(t,x,y)=\int_c^y q_D(t,x,z)\,dz,\quad Q_+=Q(t,x,d),\quad
+ \theta=\frac{\int_c^y\rho_D(t,x,z)\,dz}{\int_c^d\rho_D(t,x,z)\,dz}.
+\]
+It suffices that \(\int\max_{D_{\rm rect}}(\theta Q_+-Q)\,dt
+<T_{\rm slot}d_*\). A measured Hamiltonian inverse with the same
+support and strict negative-length budget also suffices under full
+passage. These statements include folded mixed projections.
+\end{proposition}
+
+\begin{proof}
+Pullback to the graph gives \(b+dD\wedge p\), proving both coefficient
+formulas. A vertical vector field equal to \(D\,\partial_I\) on the
+track, cut off on a slightly wider free neighborhood, extends the graph
+isotopy to an ambient diffeomorphism. Pull back \(B_U\) so the graph
+now lies in the original physical marking. Its square stays positive,
+the center and \(C\) remain fixed, and the later slot stays literal.
+The new primitive on the first box has speed \(\rho_D\). Compactness,
+the positive speed and the straight side give complete passage.
+In Proposition~\ref{prop:slice-inverse} the normalized inverse costs
+at most \(\int\max(\theta Q_+-Q)\,dt+\delta\), with arbitrary
+\(\delta>0\). Pointwise the expression is bounded by
+\(\max\{-Q,Q_+-Q\}\), hence by the oscillation in \(y\) of \(Q\) and
+then by \(L\|q_D\|_\infty\). The edge correction of that proposition
+keeps the entire generator in the rectangle. A strict budget supplies
+the smooth inverse and the physical inward cutoff.
+
+The displaced comparison can initially have a different marked flux.
+If \(S_D\) is its first action minus the standard straight action,
+flight coordinates give a change \(\int S_D\,\omega\) from the native
+value, since the rest of the cut agrees. Centering changes this integral
+by zero. The inverse contributes
+\(\int(-S_D\circ\gamma^{-1})\omega=-\int S_D\,\omega\), in the
+same centering and the same absolute labels. This follows also by
+integrating the slot action, whose integral is \(2\int H\,dt\,\omega\).
+The corrected ball therefore has flux exactly \(V\). The combined
+exit and its normalized action are identity and zero. The relative
+flow-coordinate comparison of Proposition~\ref{prop:inverse-slot} and
+the full primitive collar argument apply on the original sphere.
+The two outer flat faces and side have the full literal germ. The
+interfaces have literal four-dimensional collars before the final
+relative comparison and on the recovered collar. The curved faces
+carry \(\eta-I_0\,da_b\) and \(\eta+I_0\,da_b\), with their native
+side and full neighborhoods unchanged. All local changes miss both
+framed attachments and the original marked end.
+\end{proof}
+
+\paragraph{A linear feasibility test for the displacement.}
+In the fixed closed product \(P=[I_-,I_+]\times Z\) of the first
+time interval, rectangle and true free radial interval, with
+\(I_-<I_0<I_+\), put
+\[
+ V_\rho=b_{xy}\partial_I-p_y\partial_x+p_x\partial_y,\qquad
+ V_q=b_{ty}\partial_I-p_y\partial_t+p_t\partial_y,\qquad
+ L_\pm=B\partial_I\pm V_q.
+\]
+Choose \(B>0\) with \(L\,|[t_-,t_1]|\,B<T_{\rm slot}d_*\).
+Look for \(k=I-I_0+f\), with \(f\) smooth on a neighborhood of \(P\),
+zero near the temporal and transverse boundary and free on the two
+radial faces. Impose the linear strict inequalities
+\begin{equation}\label{eq:level-function}
+ V_\rho k>0,\quad L_+k>0,\quad L_-k>0,\qquad
+ k|_{I_-}<0<k|_{I_+}.
+\end{equation}
+The two inequalities for \(L_\pm\) give \(k_I>0\), and the radial face conditions
+give a unique smooth zero graph, flat on every required collar.
+Implicit differentiation gives
+\(\rho_D=V_\rho k/k_I\) and \(q_D=V_q k/k_I\) on it. This selects
+a graph meeting Proposition~\ref{prop:displaced-slice}.
+
+There is an exact dual test for \eqref{eq:level-function} on this
+specified product. Use five nonnegative measures of total mass one,
+the first three on \(P\) and the last two on its lower and upper
+radial faces. Retain precisely those tuples annihilating
+\[
+ (V_\rho f,\ L_+f,\ L_-f,\ -f|_{I_-},\ f|_{I_+})
+\]
+for every permitted \(f\), with componentwise integration and summation.
+For each retained tuple the pairing with
+\[
+ (b_{xy},\,B+b_{ty},\,B-b_{ty},\,I_0-I_-,\,I_+-I_0)
+\]
+must be strictly positive. To see sufficiency, suppose the affine
+image misses the open positive cone in the product of the five spaces
+of continuous functions. Hahn--Banach separation then gives a nonzero
+positive functional annihilating the translation space with nonpositive
+value on the displayed tuple. The Riesz representation on the compact
+domains gives exactly the five test measures after normalization.
+Necessity follows by integration. On a literal product \(k=I-I_0\)
+works. On the half-turn plateau of the rotated comparison
+\(V_\rho=-\partial_I\). At a single such point take masses proportional
+to \(2B,1,1\) in the first three components and zero on the faces.
+They annihilate the derivatives and give zero base pairing. That
+particular slab fails the linear test although a graph can avoid the
+rotated pocket. The test asks for a foliation by levels throughout a
+specified product. Finding a single good zero graph on the outstanding
+comparison would already suffice.
+
+\paragraph{Checks on the choice of comparison.}
+A diffeomorphism of the cut fixing its marked entry and exit preserves
+the absolute exit by conjugating its characteristics. Compressing
+angular coordinates in this way leaves the cost of the same inverse
+in the same later slot unchanged. In a conformally rescaled local
+model, scaling \(W\) by \(k\), time by \(a\), and \(I-I_0\) by
+\(k^2/a\) scales the model curvature by \(k^2\). A positive transition
+to the unchanged ball on the true radial faces is additional data.
+
+The signed column bound can improve even on a genuine comparison.
+In a separated literal label cylinder of Section~\ref{sec:slice-transport},
+precede its folded pulse \(g(t)G_\delta\) by two disjoint opposite
+unit-time pulses of \(\kappa J_N\), where
+\(J_N=\beta((W-w_p)/\delta)\sin(N(y-y_p)/\delta)\).
+Use a compact bump \(\beta\) even in its second coordinate and equal
+to one near zero. Each pulse has zero disk mean. Their time maps
+cancel, and their amplitudes fit the same radial cutoff for all finite
+\(N\) when \(\kappa,\delta\) are small. For this total Hamiltonian
+\(H\), \(\rho=1,\ q=-H_y,\ Q=-H,\ Q_+=0\).
+Thus the signed column cost is at most
+\(\delta^2\|G\|_\infty+2\kappa\|\beta\|_\infty\) for nonnegative
+unit-integral pulse profiles. Meanwhile the derivative bound can
+grow at least as \(2L\kappa N/\delta\).
+The later inverse of the folded exit is still the reverse pulse of
+\(G_\delta\), fitting the same time, inward cutoff and transverse
+cylinder. The separated labels admit literal collar recovery, while
+the comparison on the smaller residual disk is still unmeasured.
+
+On the rotated member one can also choose a single-valued graph above
+the pocket. Write \(j=(|W-w_c|^2-a^2)/2\). Choose its compact normal
+radius \(R\) small enough that \(R<h\) fits the actual outward clearance,
+and choose a separated annular cylinder in both slots. On the first
+cut take \(D=h\,\beta(t)\zeta(j)\), with both cutoffs one on the
+projection of the rotation support and zero on collars of their
+respective boundaries. The graph avoids the support because above its
+projection \(D=h>R\), and elsewhere the rotation is the identity.
+On these labels \(\rho_D=1\) and the graph induces the Hamiltonian
+\(h\beta(t)\zeta(j)\). If \(A=h\int\beta\,dt\), its map is
+\(\phi\mapsto\phi-A\zeta'(j)\) in the original polar angle.
+The inverse is generated in the later slot by \(-A k(t)\zeta(j)\)
+for a nonnegative unit-integral profile \(k\). Choose
+\(0\le\zeta,\beta\le1\), \(A<T_{\rm slot}d_*\), and \(k\) with
+\(A\|k\|_\infty<d_*\). Smaller \(R,h\) meet these strict
+conditions in the buffered rotation construction. This displaced
+annular graph has a generally nonzero first flux change. Its inverse
+cancels that change and restores the full local seam. Its annulus is separated
+from the unresolved disk.

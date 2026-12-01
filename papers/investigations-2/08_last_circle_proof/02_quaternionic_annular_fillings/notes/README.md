@@ -5,3 +5,5 @@ Record analytical steps for a specified end germ and actual transitions, includi
 The [original north chart and second cap](NATIVE_SECOND_CAP_20261201.md) give the explicit named construction and the boundary-class obstruction. The [one remaining point](ONE_REMAINING_POINT_20261201.md) gives the relative existence theorem, the sufficient ball-filling tests, and the angular disk where a measurement is still needed.
 
 The [one-comparison measurements](ONE_COMPARISON_MEASUREMENTS_20261201.md) derive the combined finite-area and mixed-coefficient bound and compare exact chord tracking with transport to a displaced initial surface.
+
+The [two ends of the marked path](DISPLACED_CUTS_AND_COLLARS_20261201.md) records the verified terminal interval, the width needed to continue from the same ball and the signed inverse tests for a displaced cut.

@@ -1,0 +1,53 @@
+# QAF-E78 · A quantified terminal interval and an oscillating-width check
+
+1 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Bounded E78 under B23. The [R31 request](REQUEST_R31_E78_20261201.md), blob **f9ed5d75caff**, designates GPT-6.2 Sol/ultra. Exact serving settings are unavailable. Baseline **acbb589e2087** and working [R28–R30 inlet manuscript](../../manuscript/displaced_inlet.tex), blob **90ac7aca7e8a** at inspection. The shared inputs are [E59](RETURN_E59_INLET_FACTORIZATION_20261201.md) **80cc1450a497**, [E67](RETURN_E67_MOVING_CUT_20261201.md) **2b62d0b6fbf2**, [E70](RETURN_E70_ISOFLUX_PATH_20261201.md) **4b76a0d54311**, [E71](RETURN_E71_CHORD_DRIFT_20261201.md) **939493e97ed5**, and [E72](RETURN_E72_RADIAL_BARRIERS_20261201.md) **1b09400ca5c3**.
+
+## The original E70 terminal interval
+
+Keep the genuine E70 smooth positive exact path \(A_v\), \(0\le v\le1\), from the chosen E57 comparison \(B_U\) to the fixed native E38 primitive \(A'\) on the smooth oriented twice-punctured minus Miller–Schupp specimen. Retain the original positive \(q\)-marking, \(s=1/128\), the whole rounded \(C\), the comparison center \(J\), both native attachments and Cartesian cap germs. Use the physical first-box product
+\[
+ \mathscr K=[I_-,I_+]\times Z,\qquad
+ Z=[t_-,t_+]\times\overline D,\qquad
+ I=r^2/2,\quad I_0=s^2/2,\quad I_-<I_0<I_+ .
+\]
+Here \(W=x+iy\) gives the fixed transverse labels, \(D\) is their open disk, \(\nu=dt\wedge dx\wedge dy=dt\wedge\omega\), and \(dI\wedge\nu\) is positive. The entire variation, including the flux correction, projects inside \(\operatorname{int} Z\) with a uniform open margin on this band. Its angular complement is fixed. The collar of the first box boundary in the band, and the entire first box at the native parameter germ, have the actual literal primitive \(\lambda=I\,dt+\eta\), with \(\eta=(x\,dy-y\,dx)/2\). Take \(\mathscr K\) compactly inside the open free path band. Its clearances are the actual \(I\)-widths \(d_-=I_0-I_-\) and \(d_+=I_+-I_0\), at fixed physical \(t,W\). The first box lies before the original curved lower face. [E59 physical corridor and margins](RETURN_E59_INLET_FACTORIZATION_20261201.md#placement-and-complete-closed-germs) · [E70 actual path](RETURN_E70_ISOFLUX_PATH_20261201.md#a-literal-column-on-the-actual-band)
+
+Let \(v_0\) be the earliest start of the interval on which \(A_v=A'\) as full ambient one-forms on \(\mathscr K\). This start is attained by continuity, and \(v_0<1\) by the stationary terminal germ. Write \(A_v=q_v\,dI+a_v\) and \(d_xA_v=dI\wedge p_v+b_v\), where \(d_x\) holds \(v\) fixed. Define \(Y_v\) by \(\iota_{Y_v}\nu=b_v\), \(h=p_v(Y_v)>0\), \(g=(\partial_v a_v)(Y_v)\), and \(\rho=(b_v)_{xy}=Y_v^t\). These definitions use \(I\) throughout. On \([v_0,1]\times\mathscr K\) the literal primitive gives \(\rho=1,\ h=1,\ g=0\), including at \(v_0\) by smoothness. The backward radial speed for the zero-gauge Moser field is \(g/h\), and the ambient field vanishes on the fixed complement. [E67 speed convention](RETURN_E67_MOVING_CUT_20261201.md#signed-radial-motion)
+
+Set \(P=\sup_{[0,1]\times\mathscr K}|\partial_v\rho|\) and \(D_0=\sup_{[0,1]\times\mathscr K}|\partial_v(g/h)|\), the latter denoted \(D\) in the request. Both are finite by smoothness and the positive compact minimum of \(h\). The integration at each fixed physical point \(I,t,W\) yields
+\[
+ \rho(v)\ge 1-P(v_0-v)_+,\qquad
+ |g(v)/h(v)|\le D_0(v_0-v)_+ .
+\]
+For \(v_0>0\) choose
+\[
+ \varepsilon=\min\left\{v_0,\ \frac1{2P},\
+                  \sqrt{\frac{d_-}{D_0}},\ \sqrt{\frac{d_+}{D_0}}\right\},
+ \qquad v_*=v_0-\varepsilon ,
+\]
+omitting terms with zero denominator. This is positive and clipped at the start of the parameter interval. It extends strictly backwards past \(v_0\). By the defining earliest property some primitive change occurs in \([v_*,v_0)\).
+
+For every \(v\in[v_*,1]\) and every \(I\in[I_-,I_+]\), the first-box characteristic has \(Y_v^t\ge1/2\). Its positive traversal time is at most \(2(t_+-t_-)\). The straight side collar is invariant, and the two literal faces have uniform transverse exit and entry. Thus every point has both hits and every marked label traverses. The entire flight depends smoothly on the label, parameter and radius, by the smooth ODE and transverse hits. If \(J=\int g\,d\ell\), \(M=\int h\,d\ell\) on a chord in its \(Y_v\)-time, then \(J/M\) is an \(h\)-weighted average of \(g/h\). Both signed chord means have the bounds
+\[
+ \int_{v_*}^{1}\max_{I,w}[\pm J/M]_+\,dv
+ \ \le\ \int_{v_*}^{v_0} D_0(v_0-v)\,dv
+ \ =\ \tfrac12D_0\varepsilon^2
+ \ \le\ \tfrac12\min(d_-,d_+).
+\]
+This verifies strict clearance for each sign in its own physical margin. The stronger pointwise estimate gives the sweep directly with zero gauge. A first backward radial escape would require at least its directional clearance, whereas the integrated absolute velocity up to that escape is at most \(D_0\varepsilon^2/2\). The vector field is zero near the box side and faces, so the full sphere and its fixed complement are included in this argument. Starting on \(|I-I_0|<\min(d_-,d_+)/4\) still leaves a uniform positive radial margin. Compact continuation and smooth dependence give the whole terminal cut and an open terminal collar back to \(v_*\). The flowed spheres preserve the flux \(\pi^2s^4\), and the E67 primitive pullback differs by a relative exact gauge on the collar. This compares \(A'\) to \(A_{v_*}\) on the interval, with its initial cut allowed to move. [E71 chord signs and widths](RETURN_E71_CHORD_DRIFT_20261201.md#backward-budgets-and-one-refinement-using-the-radius) · [E67 relative pullback](RETURN_E67_MOVING_CUT_20261201.md#inverse-pullback-and-the-literal-seam)
+
+When \(P=0\), \(\rho=1\) throughout the tested parameter interval, so there is no traversal clip from \(P\). When \(D_0=0\), \(g/h=0\) throughout the band and the zero-gauge radial sweep stays at its starting radius on the whole path, independently of any earlier passage failure. If \(v_0=0\), the tested restriction is identically stationary and the fixed complement gives the whole terminal sweep on \([0,1]\) with zero field. The choice of \(v_0\) uses the full primitive. For example an exact-only variation \(\partial_v A_v=d_xk_v\), with its potential normalized on the connected held complement, gives \(g=Y_vk_v\), which can be nonzero although \(\partial_v d_xA_v=0\). On a traversing chord its integral is zero by the endpoint values of \(k_v\); on an interval of such exact variations the relative gauge \(f_v=k_v\) also makes the ambient field vanish. The zero-gauge bound above remains valid for those variations. These conclusions establish a positive interval on the original path, whose coefficients \(v_0,P,D_0\) have yet to be evaluated. The clip reaches \(v=0\) if the bounds with \(\varepsilon=v_0\) hold; they have not been certified for the nonstationary original comparison path.
+
+## Compact exact sweep with arbitrarily large required wall width
+
+Replay the changed-path control in the [displaced-inlet manuscript](../../manuscript/displaced_inlet.tex). Join a based loop at the true native endpoint with stationary parameter collars. In a strictly buffered literal column inside the first box set
+\[
+ A_v^{\rm loop}=A'+c(v)\zeta(t)\varphi(W)\,dt .
+\]
+Take \(\zeta\ge0\) smoothly supported in the time interior, \(\int\zeta\,dt=1\), and \(\varphi\) smoothly supported in the transverse interior with zero \(\omega\)-mean and flat plateaus \(+1,-1\). The profiles extend by zero in the physical chart, independently of \(I\) on the tested band. Two disjoint identical bumps of opposite sign give the profiles in \(W\). The square stays \(2\,dI\wedge dt\wedge\omega\) on the changed column since only the tangential term \(c\zeta\,d_W\varphi\wedge dt\) is added to the curvature. The physical-cut flux changes by \(2c\int\zeta\,dt\int\varphi\,\omega=0\) and hence stays \(\pi^2s^4\). The held exterior, complete original side and faces, center and rounded held set retain their literal germs. [E70 based loop](RETURN_E70_ISOFLUX_PATH_20261201.md#characteristic-data-and-the-remaining-transport-test)
+
+With \(f=0\), the forward Moser field in the column is \(X_v=-c'(v)\zeta(t)\varphi(W)\,\partial_I\), as evaluation of its contraction with the curvature yields \(-\partial_v A_v^{\rm loop}\). Thus the backward cut from the terminal \(c=0\) has physical graph \(I=I_0-c(v)\zeta(t)\varphi(W)\) with \(t,W\) held fixed. Its pullback of the primitive is exactly \(\lambda\) on the column, since substitution cancels the added \(dt\) term there and \(\eta\) stays fixed. Off the support it is unchanged. Fix a positive amplitude \(A\) with \(A\|\zeta\varphi\|_\infty\) less than both actual column clearances. Then every pulse with \(|c|\le A\) has a compact sweep and common terminal collar, including its full marked boundary. A subinterval stopping at a nonzero \(c\) can have a displaced initial cut.
+
+Every characteristic in the first box traverses during the loop; \(Y_v=\partial_t+c(v)\zeta X_\varphi\), where \(\iota_{X_\varphi}\omega=d_W\varphi\). The value of \(\varphi\) stays constant on each flight. In the \(I\)-normalization \(h=1\), \(M=t_+-t_-=\ell\) and \(J=c'(v)\varphi(w)\). In particular the two plateau labels give means \(\pm c'(v)/\ell\) on every physical radius. For backward time \(u=1-v\), any relative constant-radius wall pair in the tested band must therefore satisfy \(L_I'<-|c'(1-u)|/\ell\) and \(U_I'>|c'(1-u)|/\ell\), where primes on the walls are in \(u\). These are the necessary chord tests because each relative gauge has zero derivative integral between the outer faces. In particular the gap \(U_I-L_I\) must increase over the loop by at least \(2\int |c'(v)|\,dv/\ell\). [E72 signs and relative wall tests](RETURN_E72_RADIAL_BARRIERS_20261201.md#wall-signs-and-relative-feasibility)
+
+Choose \(N\) stationary-joined smooth rise and fall pulses, each rising monotonically from 0 to \(A\) and returning monotonically to 0. Their maximum excursion is still bounded by \(A\|\zeta\varphi\|_\infty\), while the necessary gap gain is at least \(4NA/\ell\). A finite \(N\) with \(4NA/\ell>I_+-I_-\) rules out every such strict wall pair on the whole loop, even though full local passage, the exact compact sweep and both literal face and side germs have been checked. This concerns the inserted loop and the relative wall test. It does not bound the unresolved earlier interpolation of the original E70 path. E40 and E41 retain the [sole register's conditions](../REGISTER.md#r23r27--a-constant-flux-path-and-the-individual-marked-crossings).
