@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Clearing the first cap costs trefoil passages.** Opposite-face linking is $+1$ on the old arc. Its independent cyclic-cover replay gives a four-hit lower bound for any $U_2$-disk disjoint from $U_1$. Three graph controls force upper counts 3, 5 and 3. [Geometric return](../research-progress/handoffs/RETURN_SSR_E03_DOT_BIGON_20261130.md)
+
 - **30 November 2026 · Lower-strip clearance.** Two rail words and the pre-twist belt agree on 512 signed darts. Four initial vertical segments give clearance of both entire feet and the high strip for the original disk. [Construction and independent replays](../research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)
 
 - **30 November 2026 · All seventeen lifts reach the lower band.** Twelve births and twenty-one mixed IIIs expose the literal last pure II. Its signed endpoint identifies both lower-band slots and their distinct interior-side conventions. [Signed word and lower face](../research-progress/handoffs/RETURN_SSR_E03_MOVE17_MARKED_20261130.md)

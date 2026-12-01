@@ -1,6 +1,6 @@
 # Handoff · Euclidean ball kernel
 
-**30 November 2026.** Use the verified high-mode budget to seek signed low-mode data of the actual first-cap correction on both faces. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) · [Owner register](../research-progress/REGISTER.md)
+**30 November 2026.** Seek a global trial with sufficiently negative correlation against the original exterior defect, or enclose the signed observation error directly. Both complete closed faces, their corner and the original tail apply to the same member. [Measurement](../notes/FIRST_CAP_RESIDUAL_MEASUREMENT_20261130.md) · [Handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md)
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance, exact model and effort unavailable, base `1abe9c8`. Setup is complete. The [register](../research-progress/REGISTER.md) is the sole formal task record. [Manuscript](../../../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) · [Signed residual replay](../../../../papers/master-2/reviews/E20_SIGNED_RESIDUAL_REPLAY_20261129.md) · [Plan](../research-plan/PLAN.md)
 

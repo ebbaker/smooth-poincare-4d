@@ -1,5 +1,9 @@
 # Formal edition history
 
+**30 November 2026 · Compact periods and signed volume measurements.** The homotopy-sphere topology, smooth periods and cubical Stokes connect to the original weighted inverse. A first-cap-supported trial gives positive signed centres and provably cannot certify their signs by the full residual bound. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md) · [Verification](numerics/COMPACT_TWO_FIRST_CAP_VERIFICATION_20261130.md)
+
+**30 November 2026 · Punctured degree one and the actual first-cap trace.** Smooth degree-one vanishing on the marked puncture enters the original real inverse. The signed retained-mode comparison propagates full-rim coefficient errors to both faces and the corner. The given member still needs signed data. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_PUNCTURED_DEGREE_ONE_20261130.md) · [Verification](numerics/PUNCTURED_RIM_VERIFICATION_20261130.md)
+
 **30 November 2026 · Ordered embedding and measured first-cap trace.** Completed the final Euclidean input of the marked inverse. On the given pilot a written energy estimate confines the discarded angular trace to within $1/256$ on both faces. The signed low modes remain open. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) · [Verification](numerics/ANNULAR_H3_TRACE_VERIFICATION_20261130.md)
 
 **30 November 2026 · Fixed cutoffs and curved pilot propagation.** The original marked inverse now takes only the pointwise embedding locally. The first-cap product equation and zero fibre periods identify the missing trace and mixed-component data for the given pilot. [Handoff](continuation-notes/WHOLE_FORMALIZATION_AFTER_FIXED_CUTOFF_20261130.md) · [Verification](numerics/FIXED_CUTOFF_PILOT_VERIFICATION_20261130.md)

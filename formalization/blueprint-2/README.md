@@ -1,6 +1,6 @@
 # Lean blueprint for the second master manuscript
 
-The ordered four-dimensional $H^3$ pointwise estimate supplies the final local input of the marked inverse. On the specified first-cap patch, the two-face trial comparison and the bound on discarded angular degrees leave the signed trace in degrees 1 through 319 to measure. [Verification](../investigations-2/numerics/ANNULAR_H3_TRACE_VERIFICATION_20261130.md) · [Two-edition handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md)
+Continuous singular degree two vanishes on the compact homotopy sphere. The smooth period comparison supplies the original marked inverse conditionally, with Fredholmness and closed-segment null-space stability as distinct hypotheses. A signed first-cap trial gives a positive centre on both closed faces, with a residual charge larger than that centre. [Verification](../investigations-2/numerics/COMPACT_TWO_FIRST_CAP_VERIFICATION_20261130.md) · [Two-edition handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md)
 
 The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the six [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
 

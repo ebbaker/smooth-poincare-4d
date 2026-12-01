@@ -341,12 +341,141 @@ uses the $16$th power-series term of $I_0$ in the circular mean of each
 spherical mode on a planar disk of radius $1/8$. Its inputs are the
 product PDE, zero full-fibre mean and original correction energy.
 It supplies the discarded-mode budget on both faces and their corners.
-The signed degrees $1$ through $319$ still require an enclosure there.
-These $320^2-1$ coefficients are functions of the base point. One possible
-measurement encloses them on the full base rim. For each positive degree
-$l$ the difference from a reconstructed coefficient solving the same
-equation satisfies $(\Delta_D-l(l+1))v=0$. The disk maximum principle
-then propagates a two-sided rim error to the angular face.
+
+\begin{lemma}[Energy enclosure for the retained degrees]
+\label{m2:est-retained-energy}
+\uses{m2:est-angular-tail}
+\lean{SmoothPoincare.MasterTwo.pilotRetainedAngularNormWeight,SmoothPoincare.MasterTwo.pilotRetainedAngularDegreeSum_abs_lt}
+\leanok
+For degrees $1\le l\le319$ let $G_l$ be the signed contribution at
+one point and $e_l\ge0$ its energy allowance with
+$\sum e_l\le E^2$, $0\le E\le1.5\times10^9$. Put
+$W_l=16(2l+1)$ for $l\le20$ and
+$W_l=3145728\big(l^{-2}-(l+1)^{-2}\big)$ otherwise.
+If $|G_l|\le\sqrt{W_l e_l}/\pi$ then
+$|\sum_{l=1}^{319}G_l|<6\times10^{10}$.
+\end{lemma}
+\begin{proof}
+\leanok
+Finite Cauchy--Schwarz gives the bound $E\sqrt{\sum W_l}/\pi$.
+Summing the first twenty odd terms and telescoping the remaining
+inverse squares gives $51973504/3675<120^2$. Use $\pi>3$.
+\end{proof}
+For the physical correction the circular-mean calculation gives these
+two degree bounds using the constant and quadratic terms of $I_0$.
+They hold for every base point of the closed disk and every fibre direction.
+
+\begin{lemma}[Signed retained modes from a full base rim]
+\label{m2:est-retained-rim}
+\uses{m2:est-angular-tail,m2:est-proper-faces}
+\lean{SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor,SmoothPoincare.MasterTwo.pilotHelmholtz_rimError,SmoothPoincare.MasterTwo.pilotRimError_of_net,SmoothPoincare.MasterTwo.pilotRetainedAngularSum_rimError,SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound_of_rim_modes}
+\leanok
+Put $b=1/8$, $1\le l\le319$ and $\lambda_l=l(l+1)$. On the closed
+base disk let $g_{lm}$ be the coefficients for one choice of sign of
+the physical trace, and let $q_{lm}$ be reconstructed coefficients.
+Suppose both are continuous, solve $\Delta u=\lambda_l u$ classically
+inside, and differ by at most $e_{lm}\ge0$ everywhere on the base rim.
+A rim net of radius $\eta$ supplies $e_{lm}=\tau+a+L\eta$ when the measurement and fitted sample errors are at most $\tau,a$ and the error function varies by at most $L$ times distance to a sampled rim point. For the corresponding angular sums $F$ and $Q$,
+\[
+ |F(x,n)-Q(x,n)|\le B(x,n)=
+   \sum_{l,m}e_{lm}|Y_{lm}(n)|\frac{4+\lambda_l|x|^2}{4+\lambda_l b^2}.
+\]
+If $Q-B$ has lower bounds $m_d,m_a$ on the closed disk and angular faces
+respectively, and the signed scalar $f$ obeys the preceding tail budget
+there with $E\le1.5\times10^9$, then
+$f>\min(m_d,m_a)-1/256$ on the whole closed patch.
+\end{lemma}
+\begin{proof}
+\leanok
+The displayed quadratic factor equals one on the rim and is a
+supersolution for $\Delta-\lambda_l$, since $\Delta|x|^2=4$.
+The maximum principle on both signs of each difference bounds its
+absolute value. Sum the errors against the actual angular weights.
+At the shared corner both faces use the same finite sum. Subtract the
+discarded-mode budget and propagate the smaller face bound by the
+product minimum principle.
+\end{proof}
+
+\begin{lemma}[Corrected global trial and signed volume observations]
+\label{m2:est-trial-moments}
+\uses{m2:est-marked-residual,m2:est-retained-energy}
+\lean{SmoothPoincare.MasterTwo.firstCapCorrectedTrialResidualNormEq,SmoothPoincare.MasterTwo.firstCapPhysicalProjectionL2_le,SmoothPoincare.MasterTwo.firstCapNormalizedRadialMoment,SmoothPoincare.MasterTwo.firstCapModeKernel_sqIntegral,SmoothPoincare.MasterTwo.firstCapMeasuredMoment_error_le,SmoothPoincare.MasterTwo.firstCapZeroDegreeMoment}
+\leanok
+Write the same marked field as $d(A+B)+d(a-B)$ for a smooth trial
+change $B$ vanishing with its derivative on the end. The physical
+$L^2$ error from $P^+d(A+B)$ equals $E_B=\|P^-d(A+B)\|_2$.
+For a projection onto a unit positive form and a signed normalized
+volume observation with kernel $k$, the difference between the true
+moment and the trial moment is at most $\|k\|_2 E_B$. If the circular
+mean has the form $v_l(r)g_{lm}(\zeta)$, weighting it by $v_l$ and
+dividing by its squared norm gives $g_{lm}(\zeta)$. Multiplying
+the normalized radial test by a unit fibre harmonic gives squared
+kernel norm $1/w_l$, where $w_l$ is the radial squared norm. A
+vanishing oriented fibre period gives zero degree-zero observation.
+\end{lemma}
+\begin{proof}
+\leanok
+The total potential and its marked derivative agree with the original
+ones. Apply physical Stokes to the new decaying correction. Fibre
+Cauchy--Schwarz bounds the scalar error. Pair against the kernel in
+$L^2$, using the product integral for its squared norm and for the
+constant harmonic.
+\end{proof}
+
+\begin{lemma}[Signed face margins with a residual charge]
+\label{m2:est-measured-faces}
+\uses{m2:est-trial-moments,m2:est-retained-rim,m2:est-proper-faces}
+\lean{SmoothPoincare.MasterTwo.firstCapMeasuredFace_netLowerBound,SmoothPoincare.MasterTwo.firstCapRetainedFace_lowerBound,SmoothPoincare.MasterTwo.firstCapLocalizedTrial_signedTestFails,SmoothPoincare.MasterTwo.firstCapTrial_negativeResidualCoupling_of_signedMargin,SmoothPoincare.MasterTwo.firstCapB08_compactTrial_retainedInterval,SmoothPoincare.MasterTwo.firstCapB08_compactTrial_signedChargeFails}
+\leanok
+For a common sign on both closed faces, subtract quadrature error and
+the observation modulus times the net radius from each trial sample
+floor. Let $M_d,M_a$ be the resulting face margins. If the signed
+trial observation differs from the retained scalar by at most
+$C E_B$ there, then on the closed patch the signed physical scalar
+exceeds $\min(M_d,M_a)-C E_B-1/256$. If a trial centre satisfies
+$|T|\le C E_{\rm loc}$ with $E_{\rm loc}\le E_B$, both of its signed
+lower endpoints are nonpositive. In the energy expansion
+$E_B^2=E^2+E_{\rm loc}^2+2J$, a positive signed endpoint with
+$C>0$ and $|T|\le C E_{\rm loc}$ forces $J<-E^2/2$.
+For the displayed degree-one trial on both closed faces, suppose
+$E^2<2\times10^{18}+1$, $0\le E_{\rm loc}<5000$, and
+$E_B^2=E^2+E_{\rm loc}^2$. A retained moment within $40E_B$ of $q$
+is strictly inside $q\pm56{,}600{,}000{,}000$. With $E_B\ge0$ and
+$E_B^2>191$, both signed lower endpoints using $40E_B$ are negative.
+\end{lemma}
+\begin{proof}
+\leanok
+Use a covering net on each closed face. Subtract the residual and
+the original discarded-mode allowance on each, and propagate the
+smaller lower bound through the corner by the minimum principle.
+The endpoint bounds follow by order. A positive endpoint forces
+$E_B<E_{\rm loc}$, so the squared-norm expansion bounds the cross term.
+\end{proof}
+For B08, the normalized aggregate test on the product first cap has
+$C<40$ by harmonic orthogonality and the finite weight sum. The
+finite sum uses degrees $1$ through $319$. The two tangential
+measurements coincide at the common corner. The cutoff of the exact
+local degree-one trial gives a positive centre below $2$ on both
+faces, while the global charge $40E_B$ exceeds $520$. More generally,
+for a smooth trial change supported inside this cap, compact Stokes
+and disjointness from $dA$ give $|T|\le\|k\|_2 E_B$ for its own test.
+The original metric gives $\|P^-dB\|_2<5000$ and
+$E^2<2\times10^{18}+1$. Disjoint supports give the squared-norm sum in the lemma. These metric
+and trial estimates use the physical product calculation.
+
+\begin{openproblem}[Signed floor for the given first-cap correction]
+\label{m2:est-first-cap-sign}
+\uses{m2:est-measured-faces,m2:est-retained-energy}
+For the original minus Miller--Schupp member $Lu_1=db_0$ on the first cap,
+does one sign give a strictly positive lower bound on both closed faces of
+this proper patch? The disk-face observable uses the oriented sphere plane
+and the angular-face observable uses the oriented disk plane. They agree at
+the common corner. The measured degree-zero coefficient vanishes. A signed retained floor
+requires a global trial or localized error bound that certifies the sign
+on both complete faces. Full-rim reconstructions also require a validated
+modulus between measurements. The zero-free test on the
+rest of the same member has further geometric inputs.
+\end{openproblem}
 
 \begin{definition}[The marked profile and its Fourier data]\label{m2:est-graph}
 Fix profile A on the standard sphere with its original oriented

@@ -7,6 +7,7 @@ For **K13n3162 #75**, the whole-link collar and first ribbon saddle carry the ma
 The [working manuscript](manuscript/standard_sphere_recognition.tex) and [source index](references/README.md) describe the methods and evidence. Begin with the [paired case records](../examples/README.md) and [signed input contract](../examples/INPUTS.md). The [obstruction branch](../01_obstruction_search/README.md) tests the opposite conclusion on those objects.
 
 - [Scientific overview](research-overview/OVERVIEW.md) and [plan](research-plan/PLAN.md)
+- [Signed #75 dot-clearance bound and next pierced-bigon test](../continuation-notes/CLOSING_DOT_BIGON_20261130.md)
 - [Sole recognition register](research-progress/REGISTER.md) and [handoffs](research-progress/handoffs/README.md)
 - [Current continuation](../continuation-notes/CLOSING_LOWER_STRIP_DISK_20261130.md) and [draft history](DRAFT_HISTORY.md)
 

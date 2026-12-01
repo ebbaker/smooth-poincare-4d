@@ -1,6 +1,6 @@
 # Lean formalization
 
-The [current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) records the completed ordered annular embedding, the physical estimate and conditional inverse, the first-cap trace budget on the specified pilot, and the three E54 routes.
+The [current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md) records the compact degree-two period comparison for the original marked inverse, the signed first-cap trial and its measured error, and the three replayed E54 applications.
 
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth

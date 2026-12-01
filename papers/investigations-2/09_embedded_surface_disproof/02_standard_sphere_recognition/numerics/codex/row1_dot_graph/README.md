@@ -1,0 +1,5 @@
+# Three graph disks clearing the projected first cap
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex, baseline `31ec30b9b93e`. SSR-E03cp–cr, lead producer. Exact serving telemetry unavailable. Run `python3 -B replay.py | cmp - receipt.json` here with Python 3.10 and NetworkX 3.1. These are separate comparison surfaces in the signed isotopy class of the 128-crossing diagram. The material points on the original disk remain in its original ledger.
+
+The signed rim has 28 faces on the right and 102 on the left. In the order U0, U1, trefoil, upper saddle, lower saddle, the optimizing counts are (2,0,6,3,0) on the right, (2,0,18,5,0) on the left with U1 above, and (0,0,6,3,2) on the left with U1 below. The integer cut priorities are trefoil, upper, U0, lower. A flow of the same cost and a crossing-by-crossing height assignment are supplied in each case. The per-excursion pin rows separately certify the upper floors 3, 5, 3 without fixing a trefoil cost. [Proof and conventions](../../../notes/codex/SSR_B03_DOT_BIGON_20261130.md) · [Independent verification](../row1_dot_graph_check/)

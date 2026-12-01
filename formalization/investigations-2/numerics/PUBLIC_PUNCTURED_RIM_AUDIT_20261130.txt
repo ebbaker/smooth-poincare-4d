@@ -1,0 +1,212 @@
+@SmoothPoincare.MasterTwo.exists_function_primitive_of_simplyConnected : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M] [inst_6 : I.Boundaryless]
+  [SimplyConnectedSpace M] (a : DifferentialGeometry.DifferentialForm I M 1),
+  a.exteriorDerivative = 0 → ∃ F, (DifferentialGeometry.DifferentialForm.ofFunctionMap F).exteriorDerivative = a
+'SmoothPoincare.MasterTwo.exists_function_primitive_of_simplyConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.isZero_deRham_one_iff_function_primitives : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M],
+  CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 1) ↔
+    ∀ (a : DifferentialGeometry.DifferentialForm I M 1),
+      a.exteriorDerivative = 0 → ∃ F, (DifferentialGeometry.DifferentialForm.ofFunctionMap F).exteriorDerivative = a
+'SmoothPoincare.MasterTwo.isZero_deRham_one_iff_function_primitives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.isZero_deRham_one_of_function_primitives : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : BoundarylessManifold I M],
+  (∀ (a : DifferentialGeometry.DifferentialForm I M 1),
+      a.exteriorDerivative = 0 → ∃ F, (DifferentialGeometry.DifferentialForm.ofFunctionMap F).exteriorDerivative = a) →
+    CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 1)
+'SmoothPoincare.MasterTwo.isZero_deRham_one_of_function_primitives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_simplyConnected : ∀ {E : Type u_1} {H : Type u_2}
+  {M : Type u_3} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H]
+  [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I (↑⊤) M]
+  [inst_6 : I.Boundaryless] [inst_7 : T1Space M] (p : M) [SimplyConnectedSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)],
+  CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 1)
+'SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_simplyConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  [NoncompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  (N₀ : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+            SmoothPoincare.MasterTwo.markedPrimalNullValues d e δ ⊆
+                SmoothPoincare.MasterTwo.markedPrimalNullValues d e (-(3 / 2)) ∧
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+          ∀ (F₀ : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+            ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+                ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+              (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = inner ℝ v w) →
+                0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F₀ →
+                  ∀ (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+                    CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 2) →
+                      ∃ E, ↑E = SmoothPoincare.MasterTwo.markedGaugeRealization d e δ
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_homotopySphere : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] (p : M) (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+  CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 1)
+'SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_homotopySphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.poleOpen_simplyConnected_of_homotopySphere : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : T2Space M] [ChartedSpace H M]
+  (I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H) [I.Boundaryless] (p : M)
+  (sphereType : ContinuousMap.HomotopyEquiv M ↑(Metric.sphere 0 1)),
+  SimplyConnectedSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)
+'SmoothPoincare.MasterTwo.poleOpen_simplyConnected_of_homotopySphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.PilotRetainedAngularMode : Type
+'SmoothPoincare.MasterTwo.PilotRetainedAngularMode' does not depend on any axioms
+SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor : ℝ → ℝ → SmoothPoincare.MasterTwo.PilotPlane → ℝ
+'SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_le_one : ∀ {r κ : ℝ},
+  0 < κ →
+    ∀ {x : SmoothPoincare.MasterTwo.PilotPlane},
+      x ∈ Metric.closedBall 0 r → SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor r κ x ≤ 1
+'SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_lt_one : ∀ {r κ : ℝ},
+  0 < κ →
+    ∀ {x : SmoothPoincare.MasterTwo.PilotPlane},
+      x ∈ Metric.ball 0 r → SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor r κ x < 1
+'SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotHelmholtz_rimError : ∀ {g q : SmoothPoincare.MasterTwo.PilotPlane → ℝ} {r κ e : ℝ},
+  0 < κ →
+    0 ≤ e →
+      ContinuousOn g (Metric.closedBall 0 r) →
+        ContinuousOn q (Metric.closedBall 0 r) →
+          (∀ x ∈ Metric.ball 0 r, ContDiffAt ℝ 2 g x) →
+            (∀ x ∈ Metric.ball 0 r, ContDiffAt ℝ 2 q x) →
+              (∀ x ∈ Metric.ball 0 r, Laplacian.laplacian g x = κ * g x) →
+                (∀ x ∈ Metric.ball 0 r, Laplacian.laplacian q x = κ * q x) →
+                  (∀ x ∈ Metric.sphere 0 r, |g x - q x| ≤ e) →
+                    ∀ {x : SmoothPoincare.MasterTwo.PilotPlane},
+                      x ∈ Metric.closedBall 0 r →
+                        |g x - q x| ≤ e * SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor r κ x
+'SmoothPoincare.MasterTwo.pilotHelmholtz_rimError' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound_of_rim_modes : ∀
+  {f : SmoothPoincare.MasterTwo.PilotProductChart → ℝ}
+  {g q Y : SmoothPoincare.MasterTwo.PilotRetainedAngularMode → SmoothPoincare.MasterTwo.PilotPlane → ℝ}
+  {e : SmoothPoincare.MasterTwo.PilotRetainedAngularMode → ℝ},
+  ContinuousOn f (closure SmoothPoincare.MasterTwo.pilotProperPatch) →
+    (∀ z ∈ SmoothPoincare.MasterTwo.pilotProperPatch, ContDiffAt ℝ 2 f z) →
+      (∀ z ∈ SmoothPoincare.MasterTwo.pilotProperPatch, SmoothPoincare.MasterTwo.pilotProductLaplacian f z = 0) →
+        (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode), 0 ≤ e i) →
+          (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+              ContinuousOn (g i) (Metric.closedBall 0 (1 / 8))) →
+            (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                ContinuousOn (q i) (Metric.closedBall 0 (1 / 8))) →
+              (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                  ∀ x ∈ Metric.ball 0 (1 / 8), ContDiffAt ℝ 2 (g i) x) →
+                (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                    ∀ x ∈ Metric.ball 0 (1 / 8), ContDiffAt ℝ 2 (q i) x) →
+                  (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                      ∀ x ∈ Metric.ball 0 (1 / 8),
+                        Laplacian.laplacian (g i) x =
+                          SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue i * g i x) →
+                    (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                        ∀ x ∈ Metric.ball 0 (1 / 8),
+                          Laplacian.laplacian (q i) x =
+                            SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue i * q i x) →
+                      (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                          ∀ x ∈ Metric.sphere 0 (1 / 8), |g i x - q i x| ≤ e i) →
+                        ∀ {E diskMargin angularMargin : ℝ},
+                          E ≤ 1500000000 →
+                            (∀
+                                z ∈
+                                  SmoothPoincare.MasterTwo.pilotProperPatchDiskFace ∪
+                                    SmoothPoincare.MasterTwo.pilotProperPatchAngularFace,
+                                |f z - SmoothPoincare.MasterTwo.pilotRetainedAngularSum g Y z| ≤
+                                  SmoothPoincare.MasterTwo.pilotAngularTailBudget E) →
+                              (∀ z ∈ SmoothPoincare.MasterTwo.pilotProperPatchDiskFace,
+                                  diskMargin ≤
+                                    SmoothPoincare.MasterTwo.pilotRetainedAngularSum q Y z -
+                                      SmoothPoincare.MasterTwo.pilotRetainedAngularError e Y z) →
+                                (∀ z ∈ SmoothPoincare.MasterTwo.pilotProperPatchAngularFace,
+                                    angularMargin ≤
+                                      SmoothPoincare.MasterTwo.pilotRetainedAngularSum q Y z -
+                                        SmoothPoincare.MasterTwo.pilotRetainedAngularError e Y z) →
+                                  ∀ z ∈ closure SmoothPoincare.MasterTwo.pilotProperPatch,
+                                    min diskMargin angularMargin - 1 / 256 < f z
+'SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound_of_rim_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.pilotRetainedAngularDegreeSum_abs_lt : ∀ (mode energy : ℕ → ℝ) {E : ℝ},
+  0 ≤ E →
+    E ≤ 1500000000 →
+      (∀ (j : ℕ), 0 ≤ energy j) →
+        (∀ j ∈ Finset.range 319,
+            |mode j| ≤ √(SmoothPoincare.MasterTwo.pilotRetainedAngularNormWeight j) / Real.pi * √(energy j)) →
+          ∑ j ∈ Finset.range 319, energy j ≤ E ^ 2 → |∑ j ∈ Finset.range 319, mode j| < 60000000000
+'SmoothPoincare.MasterTwo.pilotRetainedAngularDegreeSum_abs_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue : SmoothPoincare.MasterTwo.PilotRetainedAngularMode → ℝ
+'SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.pilotRetainedAngularError : (SmoothPoincare.MasterTwo.PilotRetainedAngularMode → ℝ) →
+  (SmoothPoincare.MasterTwo.PilotRetainedAngularMode → SmoothPoincare.MasterTwo.PilotPlane → ℝ) →
+    SmoothPoincare.MasterTwo.PilotProductChart → ℝ
+'SmoothPoincare.MasterTwo.pilotRetainedAngularError' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.pilotRetainedAngularNormWeight : ℕ → ℝ
+'SmoothPoincare.MasterTwo.pilotRetainedAngularNormWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.pilotRetainedAngularSum : (SmoothPoincare.MasterTwo.PilotRetainedAngularMode →
+    SmoothPoincare.MasterTwo.PilotPlane → ℝ) →
+  (SmoothPoincare.MasterTwo.PilotRetainedAngularMode → SmoothPoincare.MasterTwo.PilotPlane → ℝ) →
+    SmoothPoincare.MasterTwo.PilotProductChart → ℝ
+'SmoothPoincare.MasterTwo.pilotRetainedAngularSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotRetainedAngularSum_rimError : ∀
+  {g q Y : SmoothPoincare.MasterTwo.PilotRetainedAngularMode → SmoothPoincare.MasterTwo.PilotPlane → ℝ}
+  {e : SmoothPoincare.MasterTwo.PilotRetainedAngularMode → ℝ},
+  (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode), 0 ≤ e i) →
+    (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode), ContinuousOn (g i) (Metric.closedBall 0 (1 / 8))) →
+      (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode), ContinuousOn (q i) (Metric.closedBall 0 (1 / 8))) →
+        (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+            ∀ x ∈ Metric.ball 0 (1 / 8), ContDiffAt ℝ 2 (g i) x) →
+          (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+              ∀ x ∈ Metric.ball 0 (1 / 8), ContDiffAt ℝ 2 (q i) x) →
+            (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                ∀ x ∈ Metric.ball 0 (1 / 8),
+                  Laplacian.laplacian (g i) x = SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue i * g i x) →
+              (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                  ∀ x ∈ Metric.ball 0 (1 / 8),
+                    Laplacian.laplacian (q i) x = SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue i * q i x) →
+                (∀ (i : SmoothPoincare.MasterTwo.PilotRetainedAngularMode),
+                    ∀ x ∈ Metric.sphere 0 (1 / 8), |g i x - q i x| ≤ e i) →
+                  ∀ {z : SmoothPoincare.MasterTwo.PilotProductChart},
+                    z.1 ∈ Metric.closedBall 0 (1 / 8) →
+                      |SmoothPoincare.MasterTwo.pilotRetainedAngularSum g Y z -
+                            SmoothPoincare.MasterTwo.pilotRetainedAngularSum q Y z| ≤
+                        SmoothPoincare.MasterTwo.pilotRetainedAngularError e Y z
+'SmoothPoincare.MasterTwo.pilotRetainedAngularSum_rimError' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.pilotRimError_of_net : ∀ {g q sample : SmoothPoincare.MasterTwo.PilotPlane → ℝ}
+  {r τ a L η : ℝ} (net : Finset SmoothPoincare.MasterTwo.PilotPlane),
+  0 ≤ L →
+    (∀ x ∈ Metric.sphere 0 r, ∃ y ∈ net, dist x y ≤ η) →
+      (∀ y ∈ net, |g y - sample y| ≤ τ) →
+        (∀ y ∈ net, |sample y - q y| ≤ a) →
+          (∀ x ∈ Metric.sphere 0 r, ∀ y ∈ net, |g x - q x - (g y - q y)| ≤ L * dist x y) →
+            ∀ {x : SmoothPoincare.MasterTwo.PilotPlane}, x ∈ Metric.sphere 0 r → |g x - q x| ≤ τ + a + L * η
+'SmoothPoincare.MasterTwo.pilotRimError_of_net' depends on axioms: [propext, Classical.choice, Quot.sound]

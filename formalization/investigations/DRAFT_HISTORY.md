@@ -1,5 +1,9 @@
 # Overall formalization milestones
 
+- **30 November 2026 · Compact periods on the first-edition carrier.** Reapplied the three E54 routes with the two-edition compact-period client. [Independent review](../investigations-2/reviews/COMPACT_TWO_FIRST_CAP_REPLAY_20261130.md)
+
+- **30 November 2026 · E54 and the marked puncture.** The common public replay checks the switch, marked attachment, Euclidean cap and punctured degree one for the first edition’s homotopy-sphere carrier. [Independent applications](../investigations-2/reviews/PUNCTURE_RETAINED_ANGULAR_REPLAY_20261130.md)
+
 - **30 November 2026 · E54 two-edition verification.** Replayed the width-$1/15$ entry obstruction, marked HMP attachment and Euclidean capped-core application under the shared pins. The three E54 global targets retain their separate hypotheses. [Application review](../investigations-2/reviews/ANNULAR_H3_TRACE_REPLAY_20261130.md) · [First-blueprint audit](../investigations-2/numerics/ANNULAR_H3_FIRST_BLUEPRINT_CHECKS_20261130.json)
 
 - **27 November 2026 · FOT-E54.** The wider native switch exceeds the entry budget. The returned HMP tube admits a relative trace comparison and the capped Euclidean core has a directly computed Euler integral. [Assessment](reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Verification](research-progress/handoffs/ED07_E54_VERIFICATION_20261127.md)

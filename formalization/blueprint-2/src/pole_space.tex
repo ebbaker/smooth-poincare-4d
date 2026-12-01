@@ -1695,9 +1695,140 @@ for the volume density and $R^{-4}$ rescaling. Apply the preceding
 inverse criterion with the supplied cohomology and global analytic inputs.
 \end{proof}
 
+\begin{lemma}[Smooth degree one on a marked puncture]
+\label{m2:pole-punctured-degree-one}
+\lean{SmoothPoincare.MasterTwo.poleOpen_simplyConnected_of_homotopySphere,SmoothPoincare.MasterTwo.exists_function_primitive_of_simplyConnected,SmoothPoincare.MasterTwo.isZero_deRham_one_of_function_primitives,SmoothPoincare.MasterTwo.isZero_deRham_one_iff_function_primitives,SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_simplyConnected,SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_homotopySphere}
+\leanok
+Let $M$ be a Hausdorff smooth four-manifold with boundaryless model and a
+topological homotopy equivalence $M\simeq S^4$. For every $p\in M$ the
+actual puncture $X=M\setminus\{p\}$ is simply connected. Every smooth
+closed real one-form on $X$ is $dF$ for a smooth real function $F$,
+and $H^1_{\mathrm{dR}}(X;\mathbb R)=0$ in the smooth de Rham complex.
+\end{lemma}
+\begin{proof}
+\leanok
+Choose a closed coordinate disk centered at $p$. The homotopy equivalence
+gives simple connectivity of $M$. In dimension four, general position
+pushes a contracting square off the disk interior while preserving a
+loop in its complement. Radial deformation identifies this complement up
+to homotopy with $X$. On $X$ the covering of germs of local potentials
+admits a global section. The resulting smooth scalar has the prescribed
+differential. Its degree-zero form gives exactness at degree one.
+\end{proof}
+
+\begin{lemma}[Conditional inverse on the original homotopy sphere]
+\label{m2:pole-homotopy-sphere-inverse}
+\uses{m2:pole-punctured-degree-one,m2:pole-normal-end-inverse}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end}
+\leanok
+On this homotopy sphere, take the marked finite-atlas and oriented
+normal-end data of Lemma~\ref{m2:pole-normal-end-inverse} and
+$-3<\delta<0$. Assume one-weight Fredholmness, closed-segment stability
+of the represented primal and adjoint null spaces, and
+$H^2_{\mathrm{dR}}(M;\mathbb R)=0$. There is a real bounded linear
+isomorphism between the original completed spaces whose continuous
+linear map is the given marked realization at weight $\delta$.
+\end{lemma}
+\begin{proof}
+\leanok
+Use simple connectivity and smooth degree-one vanishing on the given
+puncture in the normal-end inverse. All physical norms and both
+null-space comparisons use the original marked operator.
+\end{proof}
+
+\begin{lemma}[Continuous singular degree two on the compact carrier]
+\label{m2:pole-compact-singular-two}
+\lean{SmoothPoincare.MasterTwo.isZero_compact_singularHomology_two,SmoothPoincare.MasterTwo.exists_real_singular_one_cochain_of_homotopySphere}
+\leanok
+For every topological homotopy equivalence $M\simeq S^4$ and abelian
+coefficient group $G$, we have $H_2(M;G)=0$. On the integral singular chains, every
+real cocycle $z$ in degree two has a real one-cochain $a$ with
+$z=a\circ\partial_2$.
+\end{lemma}
+\begin{proof}
+\leanok
+Transport the sphere homology computation along the given equivalence.
+Exactness at $C_2$ lets $z$ descend to the image of $\partial_2$.
+The additive group of the reals is divisible, hence injective, so this
+functional extends to $C_1$.
+\end{proof}
+
+\begin{lemma}[Stokes on a smoothly parametrized box]
+\label{m2:pole-cubical-stokes}
+\lean{SmoothPoincare.MasterTwo.integral_extDeriv_coordinateBox,SmoothPoincare.MasterTwo.integral_exteriorDerivative_smoothCube}
+\leanok
+Let $\sigma:\mathbb R^{k+1}\to M$ be smooth, $M$ boundaryless, and
+$\alpha$ a smooth $k$-form. On any closed coordinate box $[a,b]$,
+the integral of $\sigma^*d\alpha$ equals the sum over directions
+$i=0,\ldots,k$ of $(-1)^i$ times the upper-face integral minus the
+lower-face integral of $\sigma^*\alpha$, with the remaining coordinate
+vectors in their original order.
+\end{lemma}
+\begin{proof}
+\leanok
+Pullback commutes with the smooth exterior derivative. In Euclidean
+coordinates, evaluation of $d(\sigma^*\alpha)$ on the ordered basis
+is the divergence of the signed omitted-coordinate components.
+Apply the box divergence theorem. The coordinate formula itself
+requires only $C^1$ regularity.
+\end{proof}
+
+\begin{lemma}[Degree-two periods and a primitive on the compact carrier]
+\label{m2:pole-compact-periods}
+\lean{SmoothPoincare.MasterTwo.smoothSingularSubcomplex,SmoothPoincare.MasterTwo.smoothRealSingularInclusion,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral,SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn,SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex,SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod,SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two}
+\leanok
+Integrate on smoothly extendible simplices in ordered barycentric
+coordinates and extend by the real chain coefficients. Assume Stokes
+for one- and two-forms on these simplices, injectivity on $H_2$ of
+their inclusion into continuous chains, and detection of smooth
+exactness by the integrals over all smooth two-cycles. A closed
+two-form has a smooth primitive exactly when its functional on smooth
+$H_2$ vanishes. It extends as an additive functional to continuous real $H_2$.
+Thus vanishing of the latter implies $H^2_{\mathrm{dR}}(M)=0$.
+\end{lemma}
+\begin{proof}
+\leanok
+A simplex extends smoothly in a neighborhood of its closed domain.
+Affine simplex maps preserve this condition. The integrand is continuous on the compact reduced simplex, using its
+within-derivative. The alternating face identity on each generator suffices
+for chain Stokes. Integration scales each generator by its coefficient.
+Stokes sends boundaries to zero for closed forms and cycles to zero for
+exact forms. Descend to homology, then extend using injectivity of the
+real additive group. Apply detection to obtain a smooth one-form primitive
+and exactness in the original smooth complex.
+\end{proof}
+
+\begin{lemma}[Original marked inverse from compact periods]
+\label{m2:pole-period-inverse}
+\uses{m2:pole-homotopy-sphere-inverse,m2:pole-compact-singular-two,m2:pole-compact-periods}
+\lean{SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_periods_on_normal_end}
+\leanok
+Under the smooth period hypotheses of Lemma~\ref{m2:pole-compact-periods}
+and the marked normal-end geometry, Fredholmness at the chosen weight
+and persistence of both represented null spaces on the closed comparison
+segment give an inverse of the original completed real operator for
+$-3<\delta<0$.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the topological homotopy equivalence to supply compact real singular
+$H_2=0$. Insert the resulting compact smooth vanishing into
+Lemma~\ref{m2:pole-homotopy-sphere-inverse}.
+\end{proof}
+
+\begin{openproblem}[The compact smooth period comparison]
+\label{m2:pole-compact-smooth-comparison}
+\uses{m2:pole-cubical-stokes,m2:pole-compact-periods}
+Establish the two simplex Stokes identities for the defined integral,
+relative smoothing for the inclusion on degree-two homology, and
+detection of a global smooth primitive by periods. The box formula
+fixes the upper and lower orientation signs. The simplicial boundary
+in degrees two and three has three and four faces respectively.
+\end{openproblem}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-normal-end-inverse}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-period-inverse,m2:pole-compact-smooth-comparison}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -1713,12 +1844,11 @@ limiting operator is the positive Cartesian space.
 Supply the matched applications of Lockhart--McOwen at the single
 weight and on the closed interval. At the midpoint, interior regularity
 upgrades the weak primal value and the adjoint scalar. Primal Stokes
-gives a closed one-form. Supply its punctured primitive from degree-one
-cohomology. The checked physical annular estimate
+gives a closed one-form. Lemma~\ref{m2:pole-punctured-degree-one} supplies its smooth primitive. The checked physical annular estimate
 gives a common end limit, and harmonic uniqueness applies.
 The scalar energy argument leaves a negative two-form whose weak wedge
 equation extends across the compact pole. Apply the proved compact
-regularity and supply an exact primitive from $H^2(M;\mathbb R)=0$. The
+regularity and use the compact period comparison to supply a smooth primitive. The
 global weak test with that primitive gives zero signed energy.
 The resulting midpoint vanishings enter the conditional inverse above.
 \end{proof}

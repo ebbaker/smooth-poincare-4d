@@ -1,0 +1,149 @@
+@poleOpen_simplyConnected_of_homotopySphere : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : T2Space M] [ChartedSpace H M] (I : ModelWithCorners ℝ PoleModel H)
+  [I.Boundaryless] (p : M) (sphereType : M ≃ₕ ↑(sphere 0 1)), SimplyConnectedSpace ↥(poleOpen p)
+@isZero_punctured_deRham_one_of_homotopySphere : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M] (I : ModelWithCorners ℝ PoleModel H)
+  [inst_3 : IsManifold I ∞ M] [inst_4 : I.Boundaryless] [inst_5 : T2Space M] (p : M) (sphereType : M ≃ₕ ↑(sphere 0 1)),
+  IsZero (DifferentialForm.deRhamCohomology 1)
+@isZero_deRham_one_iff_function_primitives : ∀ {E : Type u_1} {H : Type u_2} {M : Type u_3}
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : TopologicalSpace H] [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace H M] {I : ModelWithCorners ℝ E H} [inst_5 : IsManifold I ∞ M]
+  [inst_6 : BoundarylessManifold I M],
+  IsZero (DifferentialForm.deRhamCohomology 1) ↔
+    ∀ (a : DifferentialForm I M 1),
+      a.exteriorDerivative = 0 → ∃ F, (DifferentialForm.ofFunctionMap F).exteriorDerivative = a
+@MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ PoleModel H} [inst_3 : IsManifold I ∞ M] [inst_4 : I.Boundaryless] [inst_5 : T2Space M]
+  {p : M} [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M] [inst_8 : SigmaCompactSpace ↥(poleOpen p)]
+  [NoncompactSpace ↥(poleOpen p)] {g : SmoothRiemannianMetric I M} {C : SmoothPoleChart I M p}
+  {ν : DifferentialForm I M (Module.finrank ℝ PoleCovector)} {s : PoleFibreScale}
+  {d : RiemannianHodgeContract I g ν p s} {e : MarkedEndRadius I C} {A : MarkedCartesianAtlas C e g}
+  (N₀ : MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ uIcc (3 / 2) (-δ), -σ ∉ flatAngularExceptionalWeights) →
+            markedPrimalNullValues d e δ ⊆ markedPrimalNullValues d e (-(3 / 2)) ∧
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+          ∀ (F₀ : PoleModel ≃L[ℝ] TangentSpace I p),
+            ↑C.chart.toPartialEquiv =ᶠ[𝓝 p] ↑(framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+              (∀ (v w : PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = ⟪v, w⟫) →
+                0 < poleTopFrameValue ν F₀ →
+                  ∀ (sphereType : M ≃ₕ ↑(sphere 0 1)),
+                    IsZero (DifferentialForm.deRhamCohomology 2) → ∃ E, ↑E = markedGaugeRealization d e δ
+@pilotHelmholtz_rimError : ∀ {g q : PilotPlane → ℝ} {r κ e : ℝ},
+  0 < κ →
+    0 ≤ e →
+      ContinuousOn g (closedBall 0 r) →
+        ContinuousOn q (closedBall 0 r) →
+          (∀ x ∈ ball 0 r, ContDiffAt ℝ 2 g x) →
+            (∀ x ∈ ball 0 r, ContDiffAt ℝ 2 q x) →
+              (∀ x ∈ ball 0 r, Laplacian.laplacian g x = κ * g x) →
+                (∀ x ∈ ball 0 r, Laplacian.laplacian q x = κ * q x) →
+                  (∀ x ∈ sphere 0 r, |g x - q x| ≤ e) →
+                    ∀ {x : PilotPlane}, x ∈ closedBall 0 r → |g x - q x| ≤ e * pilotHelmholtzRimFactor r κ x
+@pilotRimError_of_net : ∀ {g q sample : PilotPlane → ℝ} {r τ a L η : ℝ} (net : Finset PilotPlane),
+  0 ≤ L →
+    (∀ x ∈ sphere 0 r, ∃ y ∈ net, dist x y ≤ η) →
+      (∀ y ∈ net, |g y - sample y| ≤ τ) →
+        (∀ y ∈ net, |sample y - q y| ≤ a) →
+          (∀ x ∈ sphere 0 r, ∀ y ∈ net, |g x - q x - (g y - q y)| ≤ L * dist x y) →
+            ∀ {x : PilotPlane}, x ∈ sphere 0 r → |g x - q x| ≤ τ + a + L * η
+@pilotRetainedAngularSum_rimError : ∀ {g q Y : PilotRetainedAngularMode → PilotPlane → ℝ}
+  {e : PilotRetainedAngularMode → ℝ},
+  (∀ (i : PilotRetainedAngularMode), 0 ≤ e i) →
+    (∀ (i : PilotRetainedAngularMode), ContinuousOn (g i) (closedBall 0 (1 / 8))) →
+      (∀ (i : PilotRetainedAngularMode), ContinuousOn (q i) (closedBall 0 (1 / 8))) →
+        (∀ (i : PilotRetainedAngularMode), ∀ x ∈ ball 0 (1 / 8), ContDiffAt ℝ 2 (g i) x) →
+          (∀ (i : PilotRetainedAngularMode), ∀ x ∈ ball 0 (1 / 8), ContDiffAt ℝ 2 (q i) x) →
+            (∀ (i : PilotRetainedAngularMode),
+                ∀ x ∈ ball 0 (1 / 8), Laplacian.laplacian (g i) x = pilotRetainedAngularEigenvalue i * g i x) →
+              (∀ (i : PilotRetainedAngularMode),
+                  ∀ x ∈ ball 0 (1 / 8), Laplacian.laplacian (q i) x = pilotRetainedAngularEigenvalue i * q i x) →
+                (∀ (i : PilotRetainedAngularMode), ∀ x ∈ sphere 0 (1 / 8), |g i x - q i x| ≤ e i) →
+                  ∀ {z : PilotProductChart},
+                    z.1 ∈ closedBall 0 (1 / 8) →
+                      |pilotRetainedAngularSum g Y z - pilotRetainedAngularSum q Y z| ≤ pilotRetainedAngularError e Y z
+pilotRetainedAngularDegreeSum_abs_lt : ∀ (mode energy : ℕ → ℝ) {E : ℝ},
+  0 ≤ E →
+    E ≤ 1500000000 →
+      (∀ (j : ℕ), 0 ≤ energy j) →
+        (∀ j ∈ Finset.range 319, |mode j| ≤ √(pilotRetainedAngularNormWeight j) / Real.pi * √(energy j)) →
+          ∑ j ∈ Finset.range 319, energy j ≤ E ^ 2 → |∑ j ∈ Finset.range 319, mode j| < 60000000000
+@pilotProperPatch_lowerBound_of_rim_modes : ∀ {f : PilotProductChart → ℝ}
+  {g q Y : PilotRetainedAngularMode → PilotPlane → ℝ} {e : PilotRetainedAngularMode → ℝ},
+  ContinuousOn f (closure pilotProperPatch) →
+    (∀ z ∈ pilotProperPatch, ContDiffAt ℝ 2 f z) →
+      (∀ z ∈ pilotProperPatch, pilotProductLaplacian f z = 0) →
+        (∀ (i : PilotRetainedAngularMode), 0 ≤ e i) →
+          (∀ (i : PilotRetainedAngularMode), ContinuousOn (g i) (closedBall 0 (1 / 8))) →
+            (∀ (i : PilotRetainedAngularMode), ContinuousOn (q i) (closedBall 0 (1 / 8))) →
+              (∀ (i : PilotRetainedAngularMode), ∀ x ∈ ball 0 (1 / 8), ContDiffAt ℝ 2 (g i) x) →
+                (∀ (i : PilotRetainedAngularMode), ∀ x ∈ ball 0 (1 / 8), ContDiffAt ℝ 2 (q i) x) →
+                  (∀ (i : PilotRetainedAngularMode),
+                      ∀ x ∈ ball 0 (1 / 8), Laplacian.laplacian (g i) x = pilotRetainedAngularEigenvalue i * g i x) →
+                    (∀ (i : PilotRetainedAngularMode),
+                        ∀ x ∈ ball 0 (1 / 8), Laplacian.laplacian (q i) x = pilotRetainedAngularEigenvalue i * q i x) →
+                      (∀ (i : PilotRetainedAngularMode), ∀ x ∈ sphere 0 (1 / 8), |g i x - q i x| ≤ e i) →
+                        ∀ {E diskMargin angularMargin : ℝ},
+                          E ≤ 1500000000 →
+                            (∀ z ∈ pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace,
+                                |f z - pilotRetainedAngularSum g Y z| ≤ pilotAngularTailBudget E) →
+                              (∀ z ∈ pilotProperPatchDiskFace,
+                                  diskMargin ≤ pilotRetainedAngularSum q Y z - pilotRetainedAngularError e Y z) →
+                                (∀ z ∈ pilotProperPatchAngularFace,
+                                    angularMargin ≤ pilotRetainedAngularSum q Y z - pilotRetainedAngularError e Y z) →
+                                  ∀ z ∈ closure pilotProperPatch, min diskMargin angularMargin - 1 / 256 < f z
+@pilotAngularTailBudget_lt : ∀ {E : ℝ}, E ≤ 1500000000 → pilotAngularTailBudget E < 1 / 256
+OrientedHomotopyFourSphere.homotopySphere : ∀ (self : OrientedHomotopyFourSphere),
+  Nonempty (self.Carrier ≃ₕ FirstOrderTwistor.StandardFourSphere)
+'SmoothPoincare.MasterTwo.poleOpen_simplyConnected_of_homotopySphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_homotopySphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.isZero_deRham_one_iff_function_primitives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.pilotHelmholtz_rimError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotRimError_of_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotRetainedAngularSum_rimError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotRetainedAngularDegreeSum_abs_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound_of_rim_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.pilotAngularTailBudget_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.scalar_primitive_on_original_puncture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.original_inverse_at_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.first_edition_puncture_deRham_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.target_and_adjoint_at_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.degree_one_center_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.rim_error_from_measured_net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.degree_one_array_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.corner_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.PunctureRetainedAngularReplay.same_trace_on_closure_and_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

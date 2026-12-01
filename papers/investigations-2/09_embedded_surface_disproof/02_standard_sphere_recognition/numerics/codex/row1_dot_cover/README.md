@@ -1,0 +1,3 @@
+# Lifted linking for the signed dotted pair and the trefoil
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex on `31ec30b9b93e`. SSR-E03co, lead producer. Exact serving telemetry unavailable. Run `python3 -B replay.py | cmp - receipt.json` here. Both slot conventions give 30 underpasses and Laurent linking $t-t^{-1}$ for the recorded start and deck generator. The maximum sheet distance between nonzero coefficients is two. The chamber argument forces at least four trefoil passages for any transverse disk that spans U2 and misses U1 in this unslid link. [Bound and local sign](../../../notes/codex/SSR_B03_DOT_BIGON_20261130.md) · [Independent replay](../row1_dot_cover_check/)

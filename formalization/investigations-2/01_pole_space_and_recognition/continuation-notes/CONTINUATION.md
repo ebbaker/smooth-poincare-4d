@@ -1,6 +1,6 @@
 # First formalization decision
 
-**30 November 2026.** Use the completed local annular estimates to address the remaining global hypotheses of the marked inverse. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) · [Owner register](../research-progress/REGISTER.md)
+**30 November 2026.** Prove the simplicial Stokes identities for the actual barycentric integral and the relative smoothing and period-detection inputs. Single-weight Fredholmness and closed-segment primal and adjoint stability have separate suppliers. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Source checkout `1abe9c8`. This route awaits activation.
 

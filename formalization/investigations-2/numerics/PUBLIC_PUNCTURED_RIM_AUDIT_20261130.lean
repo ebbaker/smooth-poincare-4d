@@ -1,0 +1,65 @@
+import SmoothPoincare
+
+/-! Public declaration types and axiom dependencies for the puncture and retained rim.
+Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+Compiled inventory at input 31ec30b9 with the four integrated modules. -/
+
+#check @SmoothPoincare.MasterTwo.exists_function_primitive_of_simplyConnected
+#print axioms SmoothPoincare.MasterTwo.exists_function_primitive_of_simplyConnected
+
+#check @SmoothPoincare.MasterTwo.isZero_deRham_one_iff_function_primitives
+#print axioms SmoothPoincare.MasterTwo.isZero_deRham_one_iff_function_primitives
+
+#check @SmoothPoincare.MasterTwo.isZero_deRham_one_of_function_primitives
+#print axioms SmoothPoincare.MasterTwo.isZero_deRham_one_of_function_primitives
+
+#check @SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_simplyConnected
+#print axioms SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_simplyConnected
+
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_homotopySphere_on_normal_end
+
+#check @SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_homotopySphere
+#print axioms SmoothPoincare.MasterTwo.isZero_punctured_deRham_one_of_homotopySphere
+
+#check @SmoothPoincare.MasterTwo.poleOpen_simplyConnected_of_homotopySphere
+#print axioms SmoothPoincare.MasterTwo.poleOpen_simplyConnected_of_homotopySphere
+
+#check @SmoothPoincare.MasterTwo.PilotRetainedAngularMode
+#print axioms SmoothPoincare.MasterTwo.PilotRetainedAngularMode
+
+#check @SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor
+#print axioms SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor
+
+#check @SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_le_one
+#print axioms SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_le_one
+
+#check @SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_lt_one
+#print axioms SmoothPoincare.MasterTwo.pilotHelmholtzRimFactor_lt_one
+
+#check @SmoothPoincare.MasterTwo.pilotHelmholtz_rimError
+#print axioms SmoothPoincare.MasterTwo.pilotHelmholtz_rimError
+
+#check @SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound_of_rim_modes
+#print axioms SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound_of_rim_modes
+
+#check @SmoothPoincare.MasterTwo.pilotRetainedAngularDegreeSum_abs_lt
+#print axioms SmoothPoincare.MasterTwo.pilotRetainedAngularDegreeSum_abs_lt
+
+#check @SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue
+#print axioms SmoothPoincare.MasterTwo.pilotRetainedAngularEigenvalue
+
+#check @SmoothPoincare.MasterTwo.pilotRetainedAngularError
+#print axioms SmoothPoincare.MasterTwo.pilotRetainedAngularError
+
+#check @SmoothPoincare.MasterTwo.pilotRetainedAngularNormWeight
+#print axioms SmoothPoincare.MasterTwo.pilotRetainedAngularNormWeight
+
+#check @SmoothPoincare.MasterTwo.pilotRetainedAngularSum
+#print axioms SmoothPoincare.MasterTwo.pilotRetainedAngularSum
+
+#check @SmoothPoincare.MasterTwo.pilotRetainedAngularSum_rimError
+#print axioms SmoothPoincare.MasterTwo.pilotRetainedAngularSum_rimError
+
+#check @SmoothPoincare.MasterTwo.pilotRimError_of_net
+#print axioms SmoothPoincare.MasterTwo.pilotRimError_of_net

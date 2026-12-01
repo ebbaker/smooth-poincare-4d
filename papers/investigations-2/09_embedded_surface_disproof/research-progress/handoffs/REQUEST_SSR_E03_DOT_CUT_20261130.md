@@ -1,0 +1,7 @@
+# The trefoil arc on the opposite copy of the disk
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex on `31ec30b9b93e`. SSR-B03 retains the selected lead. [Pushed disk arc](REQUEST_SSR_E03_DOT_POINT_PUSH_20261130.md)
+
+SSR-B03 tests a geometric requirement lost when a nullhomotopy can cross the carried disk. Cut along a thin product neighborhood of the oriented move-4 disk. The material subarc from 2 to 3 has both ends on the negative face. The trefoil subarc from 6 to 5 has both ends on the positive face. Close each on its own face. In the cut three-ball any clean bigon on the first arc must have zero linking with the second closed curve. Changing the negative-face connector cannot change that linking. Verify face signs and the assertion about closing arcs. Test the integer on this one opposite-face pair. A nonzero value obstructs the bigon on this entire material subarc. Zero leaves other tangles and embeddedness to test.
+
+SSR-E03cn (E). Reconstruct an exact signed crossing sum for the two curves on the disjoint faces, or identify the first undetermined crossing at the half-twist. Use the original lobe heights, the material arc and their specified endpoints. Comparisons must fix over/under at the two sides of the connector through the twisted join. One opposing arc only. Lead owns `row1_dot_cut/`; bounded independent reader owns `row1_dot_cut_check/`. Exact serving telemetry unavailable. A missing side comparison cannot support an obstruction.

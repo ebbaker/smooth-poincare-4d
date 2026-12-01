@@ -16,6 +16,6 @@
 
 ### Current marked geometry
 
-On the [128-crossing postband diagram](../../continuation-notes/CLOSING_LOWER_STRIP_DISK_20261130.md) one carried disk meets $(U_0,U_1,m,\gamma_u,\gamma_\ell)$ in $(2,2,2,1,0)$ points. Test an explicit clearance of either opposite-sign dot pair while recording the other dot and framed curves. The earlier lower-saddle bounds for disks at $U_0,U_1$ still apply to their original pairings. [Assessed strip placement](../../research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)
+On the [128-crossing postband diagram](../../continuation-notes/CLOSING_LOWER_STRIP_DISK_20261130.md) one carried disk meets $(U_0,U_1,m,\gamma_u,\gamma_\ell)$ in $(2,2,2,1,0)$ points. Clearing $U_1$ requires at least four trefoil hits. Test a once-pierced bigon and track the upper and lower saddle incidences in its entire support. [Dot-clearance return](../../research-progress/handoffs/RETURN_SSR_E03_DOT_BIGON_20261130.md) The earlier lower-saddle bounds for disks at $U_0,U_1$ still apply to their original pairings. [Assessed strip placement](../../research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)
 
 For #862 the 27-crossing signed control verifies the joint boundary link. Direct cancellation or a marked exterior comparison still needs the connection to its own one-band disk. The published odd control calibrates a route through this geometry. [Signed boundary comparison](../numerics/codex/attaching_control/README.md)

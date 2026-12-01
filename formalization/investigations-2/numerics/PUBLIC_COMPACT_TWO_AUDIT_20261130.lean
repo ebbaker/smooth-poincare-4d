@@ -1,0 +1,143 @@
+import SmoothPoincare
+
+/-! Explicit public types and axiom dependencies of the compact period and signed first-cap additions.
+Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+Input 31ec30b9 and the prior punctured-degree-one working-tree return. -/
+
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_periods_on_normal_end
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_compact_periods_on_normal_end
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.casesOn
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.casesOn
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.cycles_integrate_exteriorDerivative
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.cycles_integrate_exteriorDerivative
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.detect
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.detect
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exact_iff_homologyPeriod_eq_zero
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.exists_singularHomologyPeriod
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyPeriod
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyπ_comp_homologyPeriod
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.homologyπ_comp_homologyPeriod
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.injective_homology_two
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.injective_homology_two
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.isZero_deRham_two
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.mk
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.mk
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.rec
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.rec
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.recOn
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.recOn
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_one
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_one
+
+#check @SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_two
+#print axioms SmoothPoincare.MasterTwo.CompactDegreeTwoPeriodData.stokes_two
+
+#check @SmoothPoincare.MasterTwo.compactPeriodRealCoefficients
+#print axioms SmoothPoincare.MasterTwo.compactPeriodRealCoefficients
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_stokes_of_simplex
+
+#check @SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_zero
+#print axioms SmoothPoincare.MasterTwo.integrateSmoothRealSingularChains_zero
+
+#check @SmoothPoincare.MasterTwo.reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.reducedBarycentricSimplex
+
+#check @SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.simplex_comp_integrateSmoothRealSingularChains
+
+#check @SmoothPoincare.MasterTwo.smoothRealSingularChains
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularChains
+
+#check @SmoothPoincare.MasterTwo.smoothRealSingularInclusion
+#print axioms SmoothPoincare.MasterTwo.smoothRealSingularInclusion
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegral
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexIntegrand_integrableOn
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSimplexParam_smoothOn
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSimplexParam_smoothOn
+
+#check @SmoothPoincare.MasterTwo.smoothSingularSubcomplex
+#print axioms SmoothPoincare.MasterTwo.smoothSingularSubcomplex
+
+#check @SmoothPoincare.MasterTwo.uniqueDiffOn_reducedBarycentricSimplex
+#print axioms SmoothPoincare.MasterTwo.uniqueDiffOn_reducedBarycentricSimplex
+
+#check @SmoothPoincare.MasterTwo.integral_extDeriv_coordinateBox
+#print axioms SmoothPoincare.MasterTwo.integral_extDeriv_coordinateBox
+
+#check @SmoothPoincare.MasterTwo.integral_exteriorDerivative_smoothCube
+#print axioms SmoothPoincare.MasterTwo.integral_exteriorDerivative_smoothCube
+
+#check @SmoothPoincare.MasterTwo.exists_real_singular_one_cochain_of_homotopySphere
+#print axioms SmoothPoincare.MasterTwo.exists_real_singular_one_cochain_of_homotopySphere
+
+#check @SmoothPoincare.MasterTwo.isZero_compact_singularHomology_two
+#print axioms SmoothPoincare.MasterTwo.isZero_compact_singularHomology_two
+
+#check @SmoothPoincare.MasterTwo.firstCapB08_compactTrial_retainedInterval
+#print axioms SmoothPoincare.MasterTwo.firstCapB08_compactTrial_retainedInterval
+
+#check @SmoothPoincare.MasterTwo.firstCapB08_compactTrial_signedChargeFails
+#print axioms SmoothPoincare.MasterTwo.firstCapB08_compactTrial_signedChargeFails
+
+#check @SmoothPoincare.MasterTwo.firstCapCorrectedTrialResidualNormEq
+#print axioms SmoothPoincare.MasterTwo.firstCapCorrectedTrialResidualNormEq
+
+#check @SmoothPoincare.MasterTwo.firstCapLocalizedTrial_signedTestFails
+#print axioms SmoothPoincare.MasterTwo.firstCapLocalizedTrial_signedTestFails
+
+#check @SmoothPoincare.MasterTwo.firstCapMeasuredFace_netLowerBound
+#print axioms SmoothPoincare.MasterTwo.firstCapMeasuredFace_netLowerBound
+
+#check @SmoothPoincare.MasterTwo.firstCapMeasuredMoment_error_le
+#print axioms SmoothPoincare.MasterTwo.firstCapMeasuredMoment_error_le
+
+#check @SmoothPoincare.MasterTwo.firstCapModeKernel_sqIntegral
+#print axioms SmoothPoincare.MasterTwo.firstCapModeKernel_sqIntegral
+
+#check @SmoothPoincare.MasterTwo.firstCapNormalizedRadialMoment
+#print axioms SmoothPoincare.MasterTwo.firstCapNormalizedRadialMoment
+
+#check @SmoothPoincare.MasterTwo.firstCapPhysicalProjectionL2_le
+#print axioms SmoothPoincare.MasterTwo.firstCapPhysicalProjectionL2_le
+
+#check @SmoothPoincare.MasterTwo.firstCapRetainedFace_lowerBound
+#print axioms SmoothPoincare.MasterTwo.firstCapRetainedFace_lowerBound
+
+#check @SmoothPoincare.MasterTwo.firstCapTrial_negativeResidualCoupling_of_signedMargin
+#print axioms SmoothPoincare.MasterTwo.firstCapTrial_negativeResidualCoupling_of_signedMargin
+
+#check @SmoothPoincare.MasterTwo.firstCapZeroDegreeMoment
+#print axioms SmoothPoincare.MasterTwo.firstCapZeroDegreeMoment

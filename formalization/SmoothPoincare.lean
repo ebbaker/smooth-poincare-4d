@@ -439,5 +439,10 @@ import SmoothPoincare.MasterTwo.SignedProductPilot
 import SmoothPoincare.MasterTwo.AnnularNormalEndInverse
 import SmoothPoincare.MasterTwo.ProperPatchTrace
 import SmoothPoincare.MasterTwo.ProperPatchTailBudget
+import SmoothPoincare.MasterTwo.PuncturedPoleInverse
+import SmoothPoincare.MasterTwo.RetainedAngularEnclosure
+import SmoothPoincare.MasterTwo.CompactDegreeTwoInverse
+import SmoothPoincare.MasterTwo.CompactPeriodStokes
+import SmoothPoincare.MasterTwo.FirstCapResidualMeasurement
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

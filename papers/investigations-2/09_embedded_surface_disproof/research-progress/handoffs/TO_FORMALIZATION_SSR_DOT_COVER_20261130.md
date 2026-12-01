@@ -1,0 +1,7 @@
+# Formal statement requested for the Laurent support bound
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex on `31ec30b9b93e`. SSR-B03 requests a statement check by the formalization owner. Exact serving telemetry unavailable. This handoff records the request locally.
+
+Let \(K\) be an oriented smooth unknot in \(S^3\) and \(L,M\) disjoint oriented circles in its exterior with zero linking with \(K\). In the infinite cyclic cover of that solid torus choose lifts of \(L,M\) and a deck generator. For every smooth spanning disk \(E\) of \(K\) transverse to \(L,M\) let \(2p=|E\cap L|\), \(2q=|E\cap M|\). For any two indices with nonzero linking \(\operatorname{lk}(\widetilde M,t^j\widetilde L)\), their distance is at most \(p+q\). The chambers cut by lifts of the truncated disk have trivial first homology, and every lift of a closed curve traverses equally many positive and negative cuts. The numerical instance has coefficients \((-1,0,1)\) on three consecutive sheets. [Proof and input conventions](../../02_standard_sphere_recognition/notes/codex/SSR_B03_DOT_BIGON_20261130.md) · [Finite replay](../../02_standard_sphere_recognition/numerics/codex/row1_dot_cover_check/)
+
+The smooth statement and its application have a working proof and independent replay in investigation 09. Lean verification is open. The request does not change the owner or activate a formalization job.

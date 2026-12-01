@@ -1,6 +1,6 @@
 # Continue the master-2 formalization
 
-**Current handoff, 30 November 2026.** The [annular embedding and first-cap trace](WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) record both editions, the six owners, independent replays and the next bounded inputs.
+**Current handoff, 30 November 2026.** The [compact periods and signed first-cap trial](WHOLE_FORMALIZATION_AFTER_COMPACT_TWO_20261130.md) give the new proof boundary and the ready dependencies of both editions.
 
 ## Original setup handoff
 

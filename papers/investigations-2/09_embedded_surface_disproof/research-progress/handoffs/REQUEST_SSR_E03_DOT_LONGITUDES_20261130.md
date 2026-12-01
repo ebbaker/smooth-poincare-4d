@@ -1,0 +1,7 @@
+# The two disk-collar returns in the trefoil exterior
+
+30 November 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Baseline `31ec30b9b93e`. SSR-B03 retains the selected lead, with exact serving telemetry unavailable. [Frozen circles](REQUEST_SSR_E03_DOT_COLLARS_20261130.md) · [SSR register](../../02_standard_sphere_recognition/research-progress/REGISTER.md)
+
+One collar has zero linking with both spectators. For SSR-E03ck use the three self-crossings of the same archived right trefoil. Send its Wirtinger meridians to the three distinct reflections of the triangle, check all crossing relations, and trace each frozen circle in that representation by the trefoil arcs it passes under. Independently recompute the crossing words and products; test the unknotting significance only for an embedded bigon bounded by that particular circle with interior clear of the trefoil. With zero ordinary linking, any transverse spanning disk meeting the trefoil must have at least two hits. A change of collar winding or of the demand to miss the trefoil is a B choice.
+
+This is one fixed E comparison on the move-4 diagram and its common transported image. The lead owns the numerical producer jointly with SSR-E03cj. Assign the second reader an independent reconstruction in `row1_dot_longitude_check/`; shared registers and chat capture belong to the lead. A certificate here concerns the proposed bigon, not the whole meridian test of the incoming handoff.

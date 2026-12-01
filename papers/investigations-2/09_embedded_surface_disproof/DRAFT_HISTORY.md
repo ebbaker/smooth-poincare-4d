@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 dot clearance.** The carried disk keeps both inherited dot pairs. Clearing $U_1$ forces at least four trefoil hits, and the three measured graph disks each have at least three upper passages. [Recognition return](research-progress/handoffs/RETURN_SSR_E03_DOT_BIGON_20261130.md)
+
 **30 November 2026 · Signed #75 after both saddles.** On the 128-crossing postband diagram the same carried disk sees exactly two punctures on each surviving dot, two on the trefoil, one on the upper saddle and zero on the lower saddle. The meridian control leaves a clean passage undecided. [Recognition return](research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)
 
 **30 November 2026 · Final signed interstage deletion.** The prescribed marked triangle and bounded preparation give a 34-operation last lift. All 40 surviving pure darts and both arrows agree at 109 joint crossings. The next lower-band face has a unique shortest seven-cut route. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE17_MARKED_20261130.md)
