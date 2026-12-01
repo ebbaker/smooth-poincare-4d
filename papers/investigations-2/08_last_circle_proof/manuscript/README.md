@@ -11,3 +11,5 @@ The [overview](../research-overview/OVERVIEW.md) maps the companion tools. The [
 The 29 November revision incorporates the [exterior collar and contact-boundary results](../continuation-notes/CLOSING_20261129.md) and their limits on the actual standard control.
 
 The 30 November revision derives the least invariant action on a known ball, a sufficient trial-loop estimate, and a necessary width for changing the rim of an exact twisted tube. The translated positive and negative controls are in the appendix. [Trial and signed steps](../notes/TRIAL_LOOPS_AND_SIGNED_ACTION_20261130.md) · [Spanning-disk attachment](../notes/SWEPT_TUBE_BALL_20261130.md) · [Independent replay](../reviews/SWEPT_TUBE_BALL_REPLAY_20261130.md)
+
+The most recent revision develops the [rounded return and its real winding](rounded_return_and_winding.tex) and the [signed action of an invariant annulus](annular_return_action.tex). The [manuscript comparison](../reviews/RECENT_MANUSCRIPT_COVERAGE_20261130.md) identifies the source commits and the scope of the analytical conclusions.

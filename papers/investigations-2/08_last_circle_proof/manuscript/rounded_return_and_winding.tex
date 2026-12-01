@@ -1,0 +1,509 @@
+\subsection{Closed action through a pair of folds}\label{lcp-rw-folds}
+
+Keep the marked ball of Proposition~\ref{lcp:joint:scattering}, its
+spanning disk, the entrance disk \(D_{r_d}\), and the tube primitive
+\eqref{eq:tube-period-primitive}. Write \(q=y-d_0\) at each entrance
+and \(H(x)=h_*+L^3x\) for physical height. The two hyperbolic
+points have disjoint entrance rectangles. Their local return maps and
+raw actions on the real angle lift are
+\begin{equation}\label{lcp-rw-control}
+ R_i=T S_{d_i}T=(X_i,Q_i),\qquad
+ \mathcal A_i=j+j\circ S_{d_i}T-h_*d_i,\qquad (d_1,d_2)=(\sigma,0).
+\end{equation}
+Here \(T,j\) are \eqref{lcp:disk:map} and \eqref{lcp:disk:half-action}
+in the centered coordinates, and \(S_d\) adds \(d\) to the angle.
+Denote the centers by \(z_i=(x_i,q_i)\) and their actions by \(A_i\).
+In particular \(A_1<-534P/512\), \(A_2<-535P/512\).
+
+A second rounded passage, earlier in the first gap, brings the mate to
+the smoothing. The construction of Proposition~\ref{lcp:joint:control}
+applies on this gap slice because the attaching center is interior, the
+positive meridian reaches the seam from the round face, and the
+outward vertical conormal stays positive on the connecting patch.
+Retracing the steering from the mate's own inlet restores its lifted
+drift endpoint and action. Shrinking the two entrance rectangles
+places their transported images on compact subintervals of the
+respective open rounded holds, disjoint from the marked disk's material
+labels. A signed vertical collar there is separated from the remaining
+boundary, the enclosed disk and the protected marks by compactness.
+Every sufficiently small supported graph displacement in that collar,
+with its deck copy, carries the parametrization of the enclosing ball
+by a vertical isotopy.
+
+Let \(\Psi_s\) be the full control transport from the physical entrance to
+base time \(s=e-t\) in a hold, and let \(l\) increase smoothly from
+zero to one there. For a Hamiltonian \(B\) supported inside the
+entrance rectangle, add \(\tau l'(s)B\circ\Psi_s^{-1}\) to the graph.
+The path through the insertion is \(\Psi_s\Phi_B^{\tau l(s)}z\).
+The shifted passage leaves its outgoing ramp at
+\(P_S\Phi_{\mathcal B}^{\sigma}\xi_1'\), and the mate leaves its earlier
+ramp at \(P_S\xi_2'\), where each \(\xi_i'\) is the inlet obtained
+from \(z'=\Phi_B^\tau z\) by its own control prefix. The second
+pulse thus starts at \(S_{d_i}Tz'\). To compute its primitive, set \(\beta=-H(x)dq\). The control
+primitive pulls back to \(\beta+d\mathcal L(s,z)\). The insertion
+adds \(\mathcal L(s_b,z')-\mathcal L(s_a,z)\) at its two ends and
+the material integral below. Combining the prefix and suffix gives
+\begin{equation}\label{lcp-rw-cocycle}
+ R_{i,\tau}(z)=R_i(z'),\qquad
+ \mathcal A_{i,\tau}(z)=\mathcal A_i(z')
+       +\int_0^\tau(\beta(X_B)+B)(\Phi_B^t z)\,dt .
+\end{equation}
+All these graphs use the same ambient primitive. The roof for a physical
+return integrates the metric clock along the actual pulses, ramps and
+holds, including any retrace entered from a changed label.
+
+In a small rectangle about either center \(Q_{i,x}<0\) and
+\(\lvert Q_i-q\rvert<\pi\). Indeed the derivative of the second kicked
+height with respect to the incoming height is
+\(1-2b\cos(2q')G'(p)>1\), where \(p=x-b\sin2q\) and
+\(q'=q+G(p)+d_i\), and \(Q_{i,x}=G'(p)+G'(X_i)X_{i,x}<0\).
+Thus \(Q_i(v(q),q)=q\) defines a smooth curve. Put
+\(x_b(q)=X_i(v(q),q)\) and \(D_i(q)=v(q)-x_b(q)\).
+Differentiation, using \(\det DR_i=1\), yields
+\[
+ D_i(q_i)=0,\qquad
+ D_i'(q)=\frac{\det(I-DR_i(v(q),q))}{Q_{i,x}(v(q),q)} .
+\]
+The traces exceed two at the two saddles, so \(a_i=D_i'(q_i)>0\).
+For a shear produced on a fixed height plateau by \(B=\bar B(q)\),
+write \(k_i=-\bar B'/L^3\). On the equal-angle curve the
+physical launch height in section units is \(v-\tau k_i\) and its
+arrival height is \(x_b\). Varying the raw integral gives
+\(d\mathcal A_i=R_i^*\beta-\beta\), since the interior variation
+pairs the characteristic with \(d\alpha\). Hence the action on this
+curve satisfies
+\begin{equation}\label{lcp-rw-fold-potential}
+ V_\tau(q)=A_i+L^3\int_{q_i}^{q}D_i(w)\,dw+\tau\bar B(q),
+ \qquad V_\tau'=L^3(D_i-\tau k_i).
+\end{equation}
+Its critical points close in height and angle. The real angle change is
+\(-2\pi n\). Positive entrance heights exclude a single deck visit,
+so two visits give the first physical period.
+
+\begin{proposition}[Fold and replacement]\label{lcp-rw-fold-result}
+There are arbitrarily small graph displacements on the two rounded
+holds for which both continued negative orbits fold. Each gains less
+than \(P/512\) before its fold, and on the terminal ball each entrance
+rectangle contains a closed orbit of action below its own initial \(A_i\).
+Moving the angular cutoff of the first insertion raises its attained
+minimum and moves its closing point out of the old transition interval.
+Both charts still carry negative periodic probabilities.
+\end{proposition}
+\begin{proof}
+Write \(s_q=(q-q_i)/\varepsilon\) and
+\(a(s_q)=D_i(q)/(\varepsilon s_q)\), extended at zero. Set
+\[
+ C_i(s)=\frac{L^3\varepsilon^2}{2}\int_1^s(1+t^2)a(t)\,dt,
+ \qquad \bar B(q)=-\chi(s_q)C_i(s_q),
+\]
+where \(0\le\chi\le1\) is supported in \((-2,3)\) and equals one
+on \([-1,2]\). Multiply by a height cutoff equal to one about the
+entire shear segments. With the rectangles fixed one may take
+\(\varepsilon\) small enough that \(0.99a_i\le a\le1.01a_i\)
+on \([0,3]\), that all segments from \(v,x_b\) of length
+\((5/4)\sup|k_i|\) lie in the height plateau, and that the changes
+in \eqref{lcp-rw-fold-potential} on this interval are below \(P/512\).
+Indeed \(\bar B=O(L^3\varepsilon^2)\) and \(k_i=O(\varepsilon)\).
+On the core, height closure reduces exactly to
+\(s_q=\tau(1+s_q^2)/2\). The branch issuing from zero is
+\(s_q=\tau/(1+\sqrt{1-\tau^2})\) and meets the other branch at
+\((s_q,\tau)=(1,1)\). The residual has vanishing first and nonzero
+second \(s_q\)-derivative there and nonzero parameter derivative.
+The gained action at the fold is
+\(L^3\varepsilon^2\int_0^1t a(t)\,dt>0\).
+At \(\tau=5/4\), the derivative of the potential has opposite signs
+at \(s_q=2,3\), so it attains an interior minimum. At 2 its
+increment divided by \(L^3a_i\varepsilon^2\) is at most
+\(1.01\cdot2-0.99\cdot25/12=-17/400\). This proves the
+replacement assertion in both disjoint charts.
+
+For the first chart multiply \(\bar B\) by \(1-\lambda+\lambda\theta(s_q)\),
+\(0\le\lambda\le1\), where \(\theta\) decreases smoothly from one
+at 1 to zero at \(3/2\) and \(0\le-\theta'\le5/2\).
+Such a step is obtained by convolving the uniform probability on
+\([21/20,29/20]\) with a smooth even bump of mass one and radius
+\(1/20\), and integrating its negative from the value one. The new
+shear stays within the same plateau. On \([1,3/2]\) the two terms in
+\(-\bar B'/L^3\) after multiplication have opposite signs, with
+magnitudes bounded by
+\(1.01\varepsilon a_i\max(13/8,(5/2)(31/48))\), below the old
+core shear at 2. On \([2,3]\) the shear becomes \((1-\lambda)k_i\).
+The ratio \((5/4)k_i/D_i\) is \(25/16\) at 2, has derivative
+\(15/32\) there in \(s_q\), and vanishes at 3. Its maximum \(M\)
+is attained in the interior. The last closure in this window
+therefore occurs at \(\lambda=1-1/M>9/25\).
+At \(\lambda=1\) the mismatch at 1 is negative, and at \(3/2\)
+and throughout \([3/2,3]\) it is positive. The minimum now closes
+in \((1,3/2)\). In units of \(L^3a_i\varepsilon^2\), its increment
+over \(A_i\) is at least the minimum on \([1,3/2]\) of
+\(0.99s^2/2-1.01(5/8)(s+s^3/3-4/3)\).
+This decreasing polynomial ends at \(5729/19200\).
+Together with the value at 2 before the change, this gives a gain
+greater than \(L^3a_i\varepsilon^2/3\) between the two attained
+minima. The total gain can be kept below \(P/512\) by the original
+small-width choice. The mate retains its minimum in \((2,3)\).
+The physical section disk misses both supports in material labels
+and retains \eqref{lcp:joint:disk}.
+\end{proof}
+
+\subsection{A late change of angle and its action}\label{lcp-rw-late}
+
+After their distinct exits, both trajectories pass through the same
+round \(L\)-band in the second gap. The complete disk passes through
+this band as well, since the two pulse kicks change its height by at
+most \(2k\), within the \(4k\) guard of Section~\ref{lcp:disk}.
+Take a compact interval \(I\) in the positive guard containing these
+output ranges in its interior, and a slightly larger \(I^+\) in the
+guard. On the middle third of the gap, of length \(D=\ell/4\), the
+graph at every azimuth is \(F_L(h)\), since the deck partners of the
+first-gap insertions have negative height. On this compact product
+\(\partial_f N>0\), and a larger open patch separates it from every
+other sheet and protected mark. This gives a signed vertical half-width
+\(0<c\le R^2\). Consider a smooth azimuth-independent graph addition
+\(g(b_0,h)\) compactly supported in this slab and in \(I^+\),
+of magnitude \(<c\), where \(b_0=e-t\). Its integral
+\(S(h)=\int g(b_0,h)\,db_0\) determines the angular
+increment \(S'(h)\) and the added action \(S(h)-hS'(h)\).
+The second term comes from \(-h\,d\phi\) on the changed path.
+
+Keep the terminal shears of the previous construction, including the
+inward cutoff, and write \(K_i(q)=\tau k_i(q)\).
+If \(u\) is the post-shear input height in section units, set
+\(x=X_i(u,q)\), \(h=H(x)\), \(r_i=u-x-K_i\), and \(e_i=Q_i(u,q)-q\).
+Then the two closing conditions and the complete action are
+\begin{equation}\label{lcp-rw-closure}
+ r_i=0,\qquad e_i+S'(h)=2\pi j,\qquad
+ V=\mathcal A_i(u,q)+\tau\bar B_i(q)+S(h)-hS'(h).
+\end{equation}
+An index \(j\) means a physical angular increment \(2\pi(j-n)\).
+The two visits use their actual rounded passages and the physical
+period on the graph with the chosen \(g\).
+
+For the affine step \(S_d=d(h-h_c)\) on \(I\), \(0<h_c<\min I^+\),
+tapered in \(I^+\), a fixed launch loses \(h_cd\) in raw action.
+On the equal-angle curve \(Q_i(v_d(q),q)=q-d\), however,
+differentiating the endpoint identity gives
+\[
+ \partial_d V=H(X_i(v_d,q))-h_c>0,\qquad
+ \partial_q V=L^3r_i .
+\]
+Choose \(0<\delta<1/128\) small enough that throughout
+\(0\le d\le\delta\) the sheet stays in the cleared plateau, its
+mismatch changes by less than \(\varepsilon a_i/16\), and its
+output in section units changes by less than \(\varepsilon a_i/16\).
+The strict endpoint signs put its two minima in the same windows as
+before. Integrating the differential identity at fixed \(q\) and
+taking minima bounds each gain by \(\delta h_{\max}<P/(1024n)\), where
+\[
+ h_{\max}=\frac{2L^3}{3\sqrt3},\qquad
+ \frac{\pi h_{\max}}{P}\le\frac{\kappa}{n},\qquad
+ \kappa=\frac{729}{1664\sqrt3}.
+\]
+Here \(R=12\ell/(13\pi n), L\le9R/8\), and \(\ell R^2\le P/2\).
+This affine step acts on both closed branches and their intervening
+comparison launches. Even a continuation to a half turn, while the
+original lift and height bounds hold, gains less than \(P/(3n)\).
+
+For an arbitrary profile solve \(Q_i(v_t,q)=q-t\) at a fixed \(q\),
+writing \(h(t)=H(X_i(v_t,q))\). On a segment from 0 to
+\(a=q-Q_i(u,q)\) within the material plateau and late core,
+\(\partial_t\mathcal A_i(v_t,q)=h(t)\). Thus at an angle match
+the difference from the original equal-angle value is exactly
+\begin{equation}\label{lcp-rw-gain}
+ V-V_0(q)=S(h)-2\pi jh+\int_0^a(h(t)-h)\,dt,\qquad h=h(a).
+\end{equation}
+Since \(|a|<\pi\), \(S<2DR^2\le P/4\) by the tube ceiling, and
+\(|S|<Dc\le P/8\) by the signed collar, the gain for every \(j\ge-n\)
+is less than \((1/4+3\kappa)P<533P/512\). The previous shear bounds
+give \(V_0(q)<-533P/512\) on both windows. Every actual closure
+in such a strip at those windings has negative action. A sharper
+bound applies on a differentiable matched continuation of fixed lift
+from \(S_\delta\) to \(S\). With \(S_t=(1-t)S_\delta+tS\),
+the \(h\)-variation in \(S_t-hS_t'\) cancels the endpoint
+variation in \(\mathcal A_i\) by angular closure. Consequently
+\(\partial_t V_t=(S-S_\delta)(h_t)\) at fixed \(q\), giving gain
+at most \(Dc\) whenever the entire continuation exists.
+
+\subsection{Winding on the height-closing curves}\label{lcp-rw-width}
+
+One can obtain closures for steep \(S\) without an upper bound on
+\(S'\). Work in \((q,x)\), where \(x\) is the scaled outgoing
+height. With \(p=u-b\sin2q\), the second inlet angle \(t\) satisfies
+\[
+ t-G(x+b\sin2t)=q+d_i,\qquad
+ p=x+b\sin2t,\qquad u=p+b\sin2q,\qquad e_i=t-q+G(x).
+\]
+Both visit cosines are positive in the small rectangles. If
+\(A=1-2b\cos(2t)G'(p)>1\), implicit differentiation gives
+\begin{equation}\label{lcp-rw-mixed}
+ r_{i,x}=e_{i,q}=A^{-1}-1\in(-1,0),\qquad
+ e_{i,x}=G'(p)/A+G'(x)<-3\ell/L.
+\end{equation}
+The last bound follows by differentiating the round drift in
+\eqref{lcp:disk:map}. In physical height the mixed action
+\(\mathcal W_i=\mathcal A_i(u,q)+\tau\bar B_i(q)+h e_i\) has
+\(d\mathcal W_i=L^3r_i\,dq+e_i\,dh\). Consequently a critical
+point of \(\mathcal W_i+S-2\pi jh\) is precisely a complete closing
+return, with critical value equal to its raw action.
+
+\paragraph{A signed area criterion.}
+In each chart there is a physical rectangle in these mixed coordinates
+on which \(r_i<0\) on the left angle edge and \(r_i>0\) on the
+right. Here are the margins needed to construct it. In the first chart
+use \(1\le s_q\le10/9\), and in the second use \(2\le s_q\le s_*\)
+up to the first zero of the terminal shear. Let \(q_l,q_r\) be the
+ends. The ridge \(x_\delta(q)\) given by \(e_i+\delta=0\) decreases
+with derivative \((A-1)/(G'(p)+A G'(x))\in(-2b,0)\).
+On the unshifted ridge \(x_b\),
+\(D_i'=2b(\cos2q+\cos2t/A)+(A^{-1}-1)x_b'\), so
+\(a_1>\sqrt2 b,\ a_2>2b\).
+In units \(\varepsilon a_i\), the width of \(x_\delta([q_l,q_r])\)
+is therefore at most \(\sqrt2/9\) or \(1\), respectively.
+The endpoint mismatch magnitudes on this ridge exceed these widths.
+Indeed the unshifted left and right margins are at least
+\(0.99/4,\,1.1-(5/4)(775901/1166400)\) in chart one and
+\(0.99(9/8),\,1.98\) in chart two. The shifted ridge costs at most
+\(1/16\) in each margin. For the first right bound, substitute
+\(\theta(10/9)=61/72,\ \theta'(10/9)=-5/2\) into
+\[
+ \frac{k_1}{\varepsilon}
+  =\frac{\theta(s)(1+s^2)a(s)}2+
+         \frac{\theta'(s)}2\int_1^s(1+t^2)a(t)\,dt
+\]
+and bound \(a/a_1\) between \(0.99\) and \(1.01\).
+The same bounds with \(\theta\ge61/72\) give \(k_1>0\)
+throughout this short window. The second shear is nonnegative
+up to its first zero.
+
+Write \(z^-=x_\delta(q_r)\), \(z^+=x_\delta(q_l)\).
+The rectangle can be taken to have height interval
+\([z^- -\lambda_i,z^++\lambda_i]\) for some \(\lambda_i>0\).
+To see the material clearance, at each angle the plateau contains
+the hull of the original \(v(q),x_b(q)\) padded by
+\(\tau\sup|k_i^{\rm old}|\), which exceeds \(3\varepsilon a_i\)
+by the original core value at 2. The shifted ridge lies strictly
+between \(x_b(q)\) and \(v(q)\) on these positive windows after
+choosing the small step above. Take the enlarged output interval in
+that hull and inside the late core. Inverting \(X_i\) changes \(u\)
+by at most the output change since \(X_{i,u}>1\).
+On the rectangle \(u-x>0\), since its value on the shifted ridge is at
+least \((0.99s_q-1/16)\varepsilon a_i\) and its derivative in
+output height has magnitude \(<1\). Thus the launch \(u-K_i\)
+and the segment up to \(u\) stay in the padded plateau, as does
+the comparison to \(v(q)\). By \eqref{lcp-rw-mixed}, taking
+\(\lambda_i\) small relative to the strict endpoint margins gives
+the asserted signs on both vertical sides.
+
+Put \(E=e_i+\delta,\ B_*=S-S_\delta\). Use the lower height band
+\(J_-=[z^--\lambda_i,z^--\lambda_i/2]\) and the upper band
+\(J_+=[z^++\lambda_i/2,z^++\lambda_i]\), in section units.
+The decrease of \(E\) in \(x\) gives the signed area bounds
+\[
+ M_-=L^3\int_{J_-}E(q_r,x)\,dx,\qquad
+ M_+=-L^3\int_{J_+}E(q_l,x)\,dx,\qquad
+ M_\pm\ge9\ell L^2\lambda_i^2/8.
+\]
+If the drop of \(B_*\) across \(H(J_-)\) is less than \(M_-\)
+and its rise across \(H(J_+)\) is less than \(M_+\), integration
+gives a lower height where \(E+B_*'>0\) at \(q_r\), and an upper
+height where \(E+B_*'<0\) at \(q_l\). Since \(E_q<0\), each sign
+holds on the whole horizontal cut. On the intervening rectangle
+the two residuals deform on its boundary to the signed coordinate
+functions without a common zero. The boundary degree has absolute
+value one. Equation~\eqref{lcp-rw-gain} gives a negative first-period
+orbit at the resulting interior zero. Using the unshifted ridge gives
+the same criterion for \(B_*=S\), \(E=e_i\). The required padding
+still exists because, after slightly extending below the unshifted ridge,
+\(u-x\) exceeds that extension by the strict margin above. This
+tests oscillation and signed increments. The available collar width
+alone gives no measured comparison to these margins.
+
+\begin{proposition}[Intermediate windings]\label{lcp-rw-intermediate}
+An outward late graph can make one selected closed minimum in each
+chart positive and still have at least \(2(n+1)\) distinct negative
+periodic orbits, one in each chart for every \(j=-n,\ldots,0\).
+\end{proposition}
+\begin{proof}
+Select a minimum of the small affine step in each full window, with
+output height \(h_i\). To add slope \(-2\pi N\) at each distinct
+\(h_i\), add to \(S_\delta\) a bump
+\[
+ \chi_0((h-h_i)/w_i)\big((2\pi N+1)w_i-2\pi N(h-h_i)\big),
+\]
+with \(\chi_0=1\) near zero, \(0\le\chi_0\le1\), supported in
+\((-1,1)\). Choose \(N>n\) so that \(2\pi Nh_i\) exceeds both
+respective deficits. Disjoint sufficiently small \(w_i\) fit any
+remaining width on the signed collar, using a nonnegative time
+profile of integral one. At the two selected launches the projected
+returns coincide with their former endpoints. Their closed actions
+increase by the bump value plus \(2\pi Nh_i\).
+
+The curve \(r_i=0\) through each selected point reaches another
+output height within the regular plateau. Indeed \(r_{i,x}<0\)
+gives local continuation. If the output stayed equal to \(x_0\),
+the corresponding input \(x_0+K_i(q)\) would stay in the padded
+plateau up to the right endpoint of the full window, \(s_R=3/2\)
+or \(3\). There the shear vanishes, the mismatch on the shifted
+ridge is at least \((0.99s_R-1/16)\varepsilon a_i\), and the
+distance of that ridge from \(x_0\) is at most \(b\varepsilon\)
+or \(2b\varepsilon\), respectively. By \(|r_{i,x}|<1\) the mismatch
+at \(x_0\) would be positive. This proves the assertion even for a
+degenerate minimizing label. On a short continuation with a different
+height the physical guards still hold. Choose its endpoint away from
+both bump centers, then shrink the widths. Along this curve
+\(e_i+S'\) runs from \(-2\pi N\) to a value greater than \(-\pi\).
+Every intermediate level \(2\pi j\), \(-n\le j<0\), closes.
+Shrinking the bump heights also enforces the two signed area comparisons
+on each short rectangle, giving \(j=0\). Equation~\eqref{lcp-rw-gain}
+gives the negative sign throughout this list. The disjoint entrance
+charts and different real windings distinguish all the two-visit
+orbits. Strict base advance and positive inlet heights exclude an
+earlier deck return.
+\end{proof}
+
+The original section disk has its own height-closing arc. If
+\(q=y-d_0\), the two kicks cancel there for
+\(x=G^{-1}(-2q)+b\sin2q\), with \((x,y)\in D_{r_d}\).
+This follows from the opposite inlet angles \(q,-q\) in the two
+visits. The output \(h=H(x)\) increases since
+\(x'=-2/G'(p)+2b\cos2q>0\). For \(y=0\) the inverse lies at
+\(-r_d<x<0\). On this guard \(8b<2/(3\sqrt3)\),
+\(-G'>9\), and \(G(x+b\sin(3r_d))\) decreases through \(3r_d\)
+between \(-r_d\) and 0. Hence interior disk heights form a nonempty
+interval. Their angular residual \(e_D=-2q+G(x)\) is positive and
+at most \(5/8\) by \eqref{lcp:joint:disk}. More precisely this
+height-closing curve cuts out a single compact arc with height
+image \(J_D\). For every \(|y|\le r_d\) the same bracketing at
+\(-r_d,0\) applies, since \(b<1/20\) and
+\(9(1-5b)>5\). The derivative bounds give \(0<x'<1/3\) and
+\(|x|<|q|/3\). Thus \(x^2+y^2\) decreases for \(y\le0\), is
+strictly below \(r_d^2\) on \([0,r_d/2]\), and increases for
+\(y\ge r_d/2\). The disk residual \(e_D+\delta\) along this arc
+lies in \((0,1)\). If a selected center \(h_i\) lies in \(J_D\),
+the added narrow bump makes that residual negative there while it
+remains positive just outside the supports along the arc. This
+forces a \(j=0\) disk orbit, including for a center at an endpoint.
+If neither center belongs to \(J_D\), sufficiently narrow bumps miss
+the arc and no disk orbit closes in any lift. The small-angle guard
+\(|q|,|q+G(p)|<\pi/4\) makes cancellation of the two kicks equivalent
+to \(q+G(p)=-q\), so the arc exhausts height closure on this disk.
+One may prescribe the additional slope \(-e_D-\delta\) on a third
+disjoint narrow bump at one such height, closing this disk launch
+at \(j=0\). Its action is
+\(\mathcal A_{\rm in}+S(h)+he_D<-495P/512+P/8+(5/8)h_{\max}<0\).
+The two selected positive actions persist. The interior spanning disk
+is fixed by clearance throughout.
+
+\paragraph{The joint width requirement.}
+A single \(S'\) acts on both phase charts at shared physical heights.
+For two such inputs reduce the mate's angles by \(\pi\), and denote
+the reduced angles by hats. The secant slope \(A_*>1\) of
+\(t\mapsto t-G(x+b\sin2t)\) between their guarded inlets gives
+\[
+ e_1-e_2=(1-A_*^{-1})(\hat q_2-\hat q_1)+\sigma/A_*.
+\]
+In the full minimizing windows \(\hat q_2-\hat q_1>0\), since the
+first center has \(q_1<0\). Thus the shifted residual exceeds the
+mate's. The disk has \(\hat q_D<0\), so its unshifted residual also
+exceeds the mate's wherever the output heights agree.
+
+More generally take finitely many compact connected height-closing arcs
+on the cleared charts, retaining every preimage of each height.
+To avoid the certified levels \(2\pi j\), \(j\ge-n\), the continuous
+residual \(e+S'\) must occupy one complementary interval \((l_C,u_C)\)
+on each arc \(C\). On the interval hull \(J\) of the physical heights set
+\[
+ L_0(h)=\max_{C,z:\,h(z)=h}(l_C-e(z)),\qquad
+ U_0(h)=\min_{C,z:\,h(z)=h}(u_C-e(z)).
+\]
+Use free infinite bounds on an empty fiber. A gap assignment with
+\(L_0\ge U_0\) at any height is impossible. Otherwise the sharp
+infimum of \(\operatorname{osc}_J S\) for that assignment, with
+\(L_M=\max(L_0,-M)\) and \(U_M=\min(U_0,M)\), is
+\begin{equation}\label{lcp-rw-osc}
+ \lim_{M\to\infty}
+ \max\left\{0,\ \sup_{a<b}\int_a^b L_M(h)\,dh,\
+                  \sup_{a<b}-\int_a^b U_M(h)\,dh\right\}.
+\end{equation}
+Integration gives necessity for any smooth \(S\), taking \(M\)
+above its slope bound. For sufficiency with bounded non-strict
+bounds define \(C_y(x)=\int_y^x L_M\) for \(y\le x\) and
+\(C_y(x)=-\int_x^y U_M\) for \(y>x\).
+Each has increments between the integrated bounds, as does their
+supremum over \(y\). This supremum lies between zero and the
+maximum in \eqref{lcp-rw-osc}, and its almost-everywhere slope is
+admissible. Compactness makes \(L_M\) upper semicontinuous and
+\(U_M\) lower semicontinuous, with a uniform positive gap for large
+\(M\). Approximate inward by Lipschitz envelopes
+\(\sup_y(L_M(y)-k|h-y|)\), \(\inf_y(U_M(y)+k|h-y|)\).
+They converge in \(L^1\), and compactness preserves a strict gap for
+large \(k\). Tighten these continuous bounds by a further small
+margin, extend the constructed slope at the endpoints within that
+margin, and smooth the primitive. This gives strict admissibility
+with arbitrarily small additional oscillation. Center the resulting
+primitive and taper outside \(J\) in the free part of \(I^+\).
+Multiplication by a smooth unit-mass time bump of sup norm as close
+as desired to \(1/D\) realizes the assignment precisely when its
+infimum is \(<2Dc\).
+
+For example, \(S'=\pi\) on the two charts' height ranges puts their
+residuals strictly between 0 and \(2\pi\). A nonnegative slope
+\(\le\pi\) across the disk range gives the same exclusion there.
+Cover the chart ranges by a finite union \(J_0\) of closed intervals
+in \(I\) and smooth the transition away from them before tapering outside
+the core. The rise approaches \(\pi|J_0|\), counting overlaps once.
+Thus \(\pi|J_0|<2Dc\) suffices to avoid every winding on these loci.
+Conversely a connected height-closing arc spanning distances \(d_-,d_+\)
+in scaled height below and above the range of the unshifted ridge
+requires a drop or rise exceeding
+\((3\ell L^2/2)d_-^2\) or \((3\ell L^2/2)d_+^2\) to avoid zero. This follows by integrating \eqref{lcp-rw-mixed} from the ridge at each angle and using
+the constant sign on the arc. The short rectangles above supply such
+arcs. Take the first angular zero on the upper height edge and the
+last preceding zero on the lower edge. Between them \(r_{i,x}<0\)
+selects a continuous root sweeping the intervening heights. These
+conditions depend on the actual height ranges and the signed width
+of this embedding. Their full-width comparison on the two \(L\)
+charts remains open.
+
+\begin{proposition}[A periodic orbit outside the late band]
+\label{lcp-rw-resonance}
+Every admitted modification confined to the late \(L\)-band on this
+preparation preserves a common periodic orbit with action less than
+\(-4P/3\) per pair of visits in the tube primitive. Its first period
+contains one pair for even \(n\) and two for odd \(n\).
+\end{proposition}
+\begin{proof}
+The original positive \(R\)-pulse of Section~\ref{lcp:pulse} is still
+present. In its round entrance coordinate \(v=z/R\), define
+\(m_R(v)=(13n/4)v/(1-3v^2)\) and
+\(\eta_B=\epsilon I_B/(2\pi L^3)<1/256\), where
+\(I_B=3\ell/8\) and \(\epsilon\) is the base pulse amplitude.
+On \(7/50\le v\le3/20\) the strictly increasing \(m_R\) ranges
+from \(2275n/4706\) to \(195n/373\), bracketing \(n/2+\eta_B\).
+At the unique resonant height \(h_R=R^3v_R(1-v_R^2)\), launch at
+\(\phi=\pi/2\). The original half return adds \(k\sin2\phi\)
+to height and \(-\pi(m_R(v')-\eta_B)\) to angle.
+Each net height kick vanishes and each successive angle changes by
+\(-\pi n/2\). The within-pulse motion stays inside its guard.
+A first-gap retrace restores the lifted endpoint and primitive at
+its own inlet. The non-retraced shift and both later shears have
+backward inlets on the disjoint \(L\)-guard, by the injectivity of
+the material transports. Hence the \(R\) orbit reaches the late slab
+at \(h_R\), outside its support at all angles, including on the
+\(\pi\)-translated second pair when \(n\) is odd.
+The pair contributes
+\[
+ -2P+\ell R^2\frac{1+3v_R^4}{1-3v_R^2}+\epsilon I_B+
+ \begin{cases}2k,&n\ \text{even},\\3k,&n\ \text{odd}.\end{cases}
+\]
+Indeed each extra pulse integral is \(k(3+\cos2\phi)/2\), while
+the affine height part of the base pulse cancels against its
+\(-h\,d\phi\) endpoint. The displayed ratio is \(<13/12\). The bounds
+\(\ell R^2\le P/2,\ \epsilon I_B\le P/16,\ 4k\le P/16\)
+give the asserted bound. Positive inlet heights exclude an odd
+deck closure, and the lifted increments per pair are
+\((-2\ell,-\pi n)\). Summing the actual clocks and endpoint gauges
+over the first period gives the same negative time probability for
+all such late modifications. This conclusion also covers
+azimuth-dependent modifications confined to that support.
+\end{proof}

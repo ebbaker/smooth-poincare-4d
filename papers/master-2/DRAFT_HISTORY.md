@@ -104,3 +104,7 @@ For Edward B. Baker III with OpenAI Codex assistance, from the revised investiga
 ## 30 November 2026 · Formal intake of the revised manuscript
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance at `801ea1905e83`. Actual serving settings unavailable. Reconciled the scientific overview, plan and register with the committed boundary, current, filling and prepared-example arguments. Formal 06 owns least boundary action and its deformation on a parametrized collar. Formal 02, 04 and 05 take the corresponding filling, current and signed-surface statements. The subsequent 08 and 09 owner returns record negative replacements after both tracked folds, and two marked lifts of signed friend #75 through move 9 of 17. [Next-session handoff](../../formalization/investigations-2/continuation-notes/CURRENT_MANUSCRIPT_INTAKE_20261130.md)
+
+## 30 November 2026 · Cross-manuscript coverage through `fa997b9`
+
+The [coverage review](reviews/RECENT_MANUSCRIPT_COVERAGE_20261130.md) compares 23 commits and the #75 move-16 return with the master, pole-form, last-circle and surface manuscripts and Blueprint 2. The master derives the directed obstruction to negative stabilization. The surface papers develop the spanning-disk and corner-passage bounds before the marked witnesses. The pole companion identifies the remaining inputs to the weighted inverse in Lean.

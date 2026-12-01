@@ -92,16 +92,16 @@ theorem quarticBallKernel_eq_integral_layers {ℓ : ℝ} (hℓ : 0 < ℓ)
 
 
 /-- The volume means on all strictly smaller concentric balls imply the quartic mean.
-The scalar can be given only as a continuous function on the closed test ball. -/
-theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
+Only integrability on the open outer ball is needed. -/
+theorem quarticBallKernel_mean_of_integrable_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
     (x : BallKernelSpace) {f : BallKernelSpace → ℝ}
-    (hf : ContinuousOn f (closedBall x ℓ))
+    (hf : IntegrableOn f (ball x ℓ))
     (hmean : ∀ r ∈ Ioo (0 : ℝ) ℓ,
       (∫ z in ball x r, f z) = (volume : Measure BallKernelSpace).real (ball x r) * f x) :
     Integrable (fun z => quarticBallKernel ℓ (z - x) * f z) ∧
       (∫ z, quarticBallKernel ℓ (z - x) * f z) = f x := by
   let T := Ioc (0 : ℝ) ℓ
-  let B := closedBall x ℓ
+  let B := ball x ℓ
   let S : Set (ℝ × BallKernelSpace) := {p | p.2 ∈ ball x p.1}
   have hS : MeasurableSet S := by
     exact measurableSet_lt ((measurable_snd.dist measurable_const) :
@@ -114,33 +114,24 @@ theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
     fun_prop
   have houtside (z : BallKernelSpace) (hz : z ∉ B) : quarticBallKernel ℓ (z - x) = 0 := by
     apply quarticBallKernel_eq_zero_of_le hℓ
-    exact le_of_not_ge (by simpa [B, mem_closedBall, dist_eq_norm] using hz)
+    simpa [B, mem_ball, dist_eq_norm, not_lt] using hz
   have hInt : Integrable (fun z => quarticBallKernel ℓ (z - x) * f z) := by
-    have hi : IntegrableOn (fun z => quarticBallKernel ℓ (z - x) * f z) B volume :=
-      (hk.continuousOn.mul hf).integrableOn_compact (isCompact_closedBall x ℓ)
-    apply (hi.integrable_indicator measurableSet_closedBall).congr
+    obtain ⟨K, hK⟩ := (isCompact_closedBall x ℓ).exists_bound_of_continuousOn hk.continuousOn
+    have hi : IntegrableOn (fun z => quarticBallKernel ℓ (z - x) * f z) B := hf.bdd_mul hk.aestronglyMeasurable ((ae_restrict_mem (μ := volume) measurableSet_ball).mono
+      fun z hz => hK z (ball_subset_closedBall hz))
+    apply (hi.integrable_indicator measurableSet_ball).congr
     filter_upwards with z
     by_cases hz : z ∈ B
     · rw [indicator_of_mem hz]
     · rw [indicator_of_notMem hz, houtside z hz, zero_mul]
   refine ⟨hInt, ?_⟩
   have hTsub : T ⊆ Icc 0 ℓ := fun _ hr => ⟨hr.1.le, hr.2⟩
-  have hTB : MeasurableSet (T ×ˢ B) := measurableSet_Ioc.prod measurableSet_closedBall
-  have hBcompact : IsCompact (Icc (0 : ℝ) ℓ ×ˢ B) :=
-    isCompact_Icc.prod (isCompact_closedBall x ℓ)
-  have hTBfinite : (volume.prod (volume : Measure BallKernelSpace)) (T ×ˢ B) ≠ ⊤ :=
-    ne_of_lt ((measure_mono (prod_mono hTsub Subset.rfl)).trans_lt hBcompact.measure_lt_top)
-  have hc : ContinuousOn (fun p : ℝ × BallKernelSpace =>
-      quarticBallKernelLayerWeight ℓ p.1 * f p.2) (Icc 0 ℓ ×ˢ B) :=
-    (hw.comp continuous_fst).continuousOn.mul
-      (hf.comp continuous_snd.continuousOn fun _ hp => hp.2)
+  have hwInt : IntegrableOn (quarticBallKernelLayerWeight ℓ) T :=
+    (hw.continuousOn.integrableOn_compact isCompact_Icc).mono_set hTsub
   have hIntProd : Integrable (S.indicator (fun p : ℝ × BallKernelSpace =>
       quarticBallKernelLayerWeight ℓ p.1 * f p.2))
-      ((volume.restrict T).prod ((volume : Measure BallKernelSpace).restrict B)) := by
-    apply Integrable.indicator _ hS
-    rw [Measure.prod_restrict]
-    exact hc.integrableOn_of_subset_isCompact hBcompact hTB
-      (prod_mono hTsub Subset.rfl) hTBfinite
+      ((volume.restrict T).prod ((volume : Measure BallKernelSpace).restrict B)) :=
+    (hwInt.mul_prod hf).indicator hS
   let G := fun (r : ℝ) (z : BallKernelSpace) =>
     (ball x r).indicator (fun q => quarticBallKernelLayerWeight ℓ r * f q) z
   have hG : Integrable (Function.uncurry G)
@@ -168,7 +159,7 @@ theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
       (∫ z in B, G r z) =
         quarticBallKernelLayerWeight ℓ r *
           ((volume : Measure BallKernelSpace).real (ball x r) * f x) := by
-    have hb : ball x r ⊆ B := ball_subset_closedBall.trans (closedBall_subset_closedBall hr.2.le)
+    have hb : ball x r ⊆ B := ball_subset_ball hr.2.le
     rw [show G r = (ball x r).indicator (fun z => quarticBallKernelLayerWeight ℓ r * f z) from rfl,
       integral_indicator measurableSet_ball, Measure.restrict_restrict measurableSet_ball,
       inter_eq_left.mpr hb, integral_const_mul, hmean r hr]
@@ -178,9 +169,9 @@ theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
     change Integrable (S.indicator (fun p : ℝ × BallKernelSpace =>
       quarticBallKernelLayerWeight ℓ p.1)) _
     apply Integrable.indicator _ hS
-    rw [Measure.prod_restrict]
-    exact (hw.comp continuous_fst).continuousOn.integrableOn_of_subset_isCompact hBcompact hTB
-      (prod_mono hTsub Subset.rfl) hTBfinite
+    have hOne : IntegrableOn (fun _ : BallKernelSpace => (1 : ℝ)) B :=
+      integrableOn_const measure_ball_lt_top.ne
+    simpa only [mul_one] using hwInt.mul_prod hOne
   have hswapOne := integral_integral_swap hIntProdOne
   change (∫ r in T, ∫ z in B, (ball x r).indicator (fun _ => quarticBallKernelLayerWeight ℓ r) z) =
     (∫ z in B, ∫ r in T, (ball x r).indicator (fun _ => quarticBallKernelLayerWeight ℓ r) z)
@@ -188,7 +179,7 @@ theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
   have houterOne (r : ℝ) (hr : r ∈ Ioo 0 ℓ) :
       (∫ z in B, (ball x r).indicator (fun _ => quarticBallKernelLayerWeight ℓ r) z) =
         quarticBallKernelLayerWeight ℓ r * (volume : Measure BallKernelSpace).real (ball x r) := by
-    have hb : ball x r ⊆ B := ball_subset_closedBall.trans (closedBall_subset_closedBall hr.2.le)
+    have hb : ball x r ⊆ B := ball_subset_ball hr.2.le
     rw [integral_indicator measurableSet_ball, Measure.restrict_restrict measurableSet_ball,
       inter_eq_left.mpr hb, setIntegral_const, smul_eq_mul, mul_comm]
   have hae : ∀ᵐ r ∂(volume.restrict T), r ∈ Ioo (0 : ℝ) ℓ := by
@@ -198,7 +189,7 @@ theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
   have hrestrict (g : BallKernelSpace → ℝ) :
       (∫ z in B, quarticBallKernel ℓ (z - x) * g z) =
         ∫ z, quarticBallKernel ℓ (z - x) * g z := by
-    rw [← integral_indicator measurableSet_closedBall]
+    rw [← integral_indicator measurableSet_ball]
     apply integral_congr_ae
     filter_upwards with z
     by_cases hz : z ∈ B
@@ -225,6 +216,17 @@ theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
         (fun _ => quarticBallKernelLayerWeight ℓ r) z) = 1 from
           (integral_congr_ae (.of_forall (fun z => (quarticBallKernel_eq_integral_layers hℓ x z).symm))).trans hmass,
         one_mul]
+
+/-- The volume means on all strictly smaller concentric balls imply the quartic mean.
+The scalar can be given only as a continuous function on the closed test ball. -/
+theorem quarticBallKernel_mean_of_volume_mean {ℓ : ℝ} (hℓ : 0 < ℓ)
+    (x : BallKernelSpace) {f : BallKernelSpace → ℝ}
+    (hf : ContinuousOn f (closedBall x ℓ))
+    (hmean : ∀ r ∈ Ioo (0 : ℝ) ℓ,
+      (∫ z in ball x r, f z) = (volume : Measure BallKernelSpace).real (ball x r) * f x) :
+    Integrable (fun z => quarticBallKernel ℓ (z - x) * f z) ∧
+      (∫ z, quarticBallKernel ℓ (z - x) * f z) = f x :=  quarticBallKernel_mean_of_integrable_volume_mean hℓ x
+    ((hf.integrableOn_compact (isCompact_closedBall x ℓ)).mono_set ball_subset_closedBall) hmean
 
 private def radialCap (x : BallKernelSpace) (r : ℝ) (z : BallKernelSpace) : ℝ :=
   max (r ^ 2 - ‖z - x‖ ^ 2) 0

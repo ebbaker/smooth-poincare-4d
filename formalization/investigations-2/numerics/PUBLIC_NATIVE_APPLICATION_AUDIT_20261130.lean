@@ -1,0 +1,186 @@
+import SmoothPoincare
+
+-- Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+-- Input 0e13b02f. Selected lead GPT-6.2 Astra/ultra. Actual serving settings unavailable.
+-- Compiled public constants of the new and revised modules in this milestone.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.AnnularFlatGraph
+#check @SmoothPoincare.MasterTwo.annularFlatGraph
+#print axioms SmoothPoincare.MasterTwo.annularFlatGraph
+#check @SmoothPoincare.MasterTwo.annularFlatGraph_sq
+#print axioms SmoothPoincare.MasterTwo.annularFlatGraph_sq
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def
+#check @SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator.eq_1
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator.eq_1
+#check @SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator_eq_flatWeightedD0
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator_eq_flatWeightedD0
+
+-- SmoothPoincare.MasterTwo.AnnularFlatGraphInverse
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.absorptionSmall
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.absorptionSmall
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.casesOn
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.casesOn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientProduct
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientProduct
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.commutator
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.commutator
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.ctorIdx
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.innerEmbedding
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.innerEmbedding
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.inj
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.inj
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.injEq
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusionType
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloor
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloor
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloorPos
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloorPos
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.rec
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.rec
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.recOn
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.recOn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.toEuclideanInputs
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.toEuclideanInputs
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerance
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerance
+#check @SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerancePos
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerancePos
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_remaining_annular_and_global_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_remaining_annular_and_global_inputs
+#check @SmoothPoincare.MasterTwo.markedAnnularCutoffs
+#print axioms SmoothPoincare.MasterTwo.markedAnnularCutoffs
+#check @SmoothPoincare.MasterTwo.markedAnnularCutoffs_spec
+#print axioms SmoothPoincare.MasterTwo.markedAnnularCutoffs_spec
+
+-- SmoothPoincare.MasterTwo.SignedChartGeometry
+#check @SmoothPoincare.MasterTwo.SignedChartConformal
+#print axioms SmoothPoincare.MasterTwo.SignedChartConformal
+#check @SmoothPoincare.MasterTwo.SignedChartPositive
+#print axioms SmoothPoincare.MasterTwo.SignedChartPositive
+#check @SmoothPoincare.MasterTwo.signedChartFormCoordinates
+#print axioms SmoothPoincare.MasterTwo.signedChartFormCoordinates
+#check @SmoothPoincare.MasterTwo.signedChart_formEnergy
+#print axioms SmoothPoincare.MasterTwo.signedChart_formEnergy
+#check @SmoothPoincare.MasterTwo.signedChart_formSelfDual
+#print axioms SmoothPoincare.MasterTwo.signedChart_formSelfDual
+#check @SmoothPoincare.MasterTwo.signedChart_shellVolume
+#print axioms SmoothPoincare.MasterTwo.signedChart_shellVolume
+
+-- SmoothPoincare.MasterTwo.SignedClosedChart
+#check @SmoothPoincare.MasterTwo.signedChartFormCoordinates_contDiffOn
+#print axioms SmoothPoincare.MasterTwo.signedChartFormCoordinates_contDiffOn
+#check @SmoothPoincare.MasterTwo.signedChartProjection_harmonic
+#print axioms SmoothPoincare.MasterTwo.signedChartProjection_harmonic
+#check @SmoothPoincare.MasterTwo.signedMarkedProjection_harmonic
+#print axioms SmoothPoincare.MasterTwo.signedMarkedProjection_harmonic
+
+-- SmoothPoincare.MasterTwo.SignedClosedChartCartesian
+#check @SmoothPoincare.MasterTwo.signedCartesianCoefficients
+#print axioms SmoothPoincare.MasterTwo.signedCartesianCoefficients
+#check @SmoothPoincare.MasterTwo.signedCartesianCoefficients_contDiffAt
+#print axioms SmoothPoincare.MasterTwo.signedCartesianCoefficients_contDiffAt
+#check @SmoothPoincare.MasterTwo.signedCartesianProjection_harmonic
+#print axioms SmoothPoincare.MasterTwo.signedCartesianProjection_harmonic
+
+-- SmoothPoincare.MasterTwo.SignedConformalFrame
+#check @SmoothPoincare.MasterTwo.signedConformalGram
+#print axioms SmoothPoincare.MasterTwo.signedConformalGram
+#check @SmoothPoincare.MasterTwo.signedConformalGram.eq_1
+#print axioms SmoothPoincare.MasterTwo.signedConformalGram.eq_1
+#check @SmoothPoincare.MasterTwo.signedConformalGram_det
+#print axioms SmoothPoincare.MasterTwo.signedConformalGram_det
+#check @SmoothPoincare.MasterTwo.signedConformalGram_minors
+#print axioms SmoothPoincare.MasterTwo.signedConformalGram_minors
+#check @SmoothPoincare.MasterTwo.signedConformal_formMetric
+#print axioms SmoothPoincare.MasterTwo.signedConformal_formMetric
+#check @SmoothPoincare.MasterTwo.signedConformal_selfDual_coordinates
+#print axioms SmoothPoincare.MasterTwo.signedConformal_selfDual_coordinates
+
+-- SmoothPoincare.MasterTwo.SignedHarmonicBoundary
+#check @SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier
+#print axioms SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_signed_closure_projection_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_signed_closure_projection_lowerBound
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_open_harmonic_signed_closure_lowerBound
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_open_harmonic_signed_closure_lowerBound
+
+-- SmoothPoincare.MasterTwo.SignedKernelHarmonicMean
+#check @SmoothPoincare.MasterTwo.harmonicBall_volume_mean
+#print axioms SmoothPoincare.MasterTwo.harmonicBall_volume_mean
+#check @SmoothPoincare.MasterTwo.quarticBallKernel.eq_1
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel.eq_1
+#check @SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight
+#check @SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight.eq_1
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight.eq_1
+#check @SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight_nonneg
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight_nonneg
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_eq_integral_layers
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_eq_integral_layers
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_integrable_volume_mean
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_integrable_volume_mean
+#check @SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_volume_mean
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_volume_mean
+
+-- SmoothPoincare.MasterTwo.SignedMarkedNet
+#check @SmoothPoincare.MasterTwo.markedPoleResidualNormEq
+#print axioms SmoothPoincare.MasterTwo.markedPoleResidualNormEq
+#check @SmoothPoincare.MasterTwo.poleSignedNetLowerBound
+#print axioms SmoothPoincare.MasterTwo.poleSignedNetLowerBound
+#check @SmoothPoincare.MasterTwo.signedChart_poleShellEnergy
+#print axioms SmoothPoincare.MasterTwo.signedChart_poleShellEnergy
+
+-- SmoothPoincare.MasterTwo.SignedPoleEnd
+#check @SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_ne_zero
+#print axioms SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_ne_zero
+#check @SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_norm_lower
+#print axioms SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_norm_lower
+#check @SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.eventually_ne_zero
+#print axioms SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.eventually_ne_zero
+#check @SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_end_with_signedCover
+#print axioms SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_end_with_signedCover
+#check @SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_markedPoleEnd
+#print axioms SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_markedPoleEnd
+#check @SmoothPoincare.MasterTwo.SmoothPoleChart.isCompact_markedPoleEnd_compl
+#print axioms SmoothPoincare.MasterTwo.SmoothPoleChart.isCompact_markedPoleEnd_compl
+#check @SmoothPoincare.MasterTwo.SmoothPoleChart.markedPoleEnd
+#print axioms SmoothPoincare.MasterTwo.SmoothPoleChart.markedPoleEnd
+#check @SmoothPoincare.MasterTwo.ne_zero_of_signedChartFormCoordinates_pos
+#print axioms SmoothPoincare.MasterTwo.ne_zero_of_signedChartFormCoordinates_pos
+#check @SmoothPoincare.MasterTwo.norm_rescaled_poleInversion_pullback
+#print axioms SmoothPoincare.MasterTwo.norm_rescaled_poleInversion_pullback

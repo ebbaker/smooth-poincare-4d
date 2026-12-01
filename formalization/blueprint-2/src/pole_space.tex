@@ -1512,16 +1512,101 @@ Choose successively smaller smooth compact cutoffs whose plateaux contain
 the next support, ending with a plateau on the closed inner annulus.
 \end{proof}
 
+\begin{lemma}[Flat graph estimate in the signed annular rows]\label{m2:pole-annular-flat-graph}
+\uses{m2:pole-rescaled-estimate}
+\lean{SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator_eq_flatWeightedD0,SmoothPoincare.MasterTwo.annularFlatGraph_sq,SmoothPoincare.MasterTwo.annularFlatGraph}
+\leanok
+For every smooth compactly supported four-column $w$ on Cartesian four-space and
+each integer $n\ge 0$, the ordered-derivative norms of the frozen marked operator satisfy
+\[
+ \|w\|_{H^{n+1}}^2=\|D_0 w\|_{H^n}^2+\|w\|_{L^2}^2 .
+\]
+This gives graph constant one at orders zero, one and two on the fixed annulus.
+\end{lemma}
+\begin{proof}
+\leanok
+Identify the scalar and three chiral rows in the inverted orientation.
+Compact support permits integration by parts without boundary terms.
+The signed square $D_0^*D_0=-\Delta$ gives the first-derivative energy.
+Commute constant Cartesian derivatives through $D_0$ and sum over the
+ordered derivative words, retaining the order-zero energy once.
+\end{proof}
+
+\begin{lemma}[Marked inverse with three annular estimates remaining]\label{m2:pole-reduced-annular-inverse}
+\uses{m2:pole-annular-flat-graph,m2:pole-annular-inverse}
+\lean{SmoothPoincare.MasterTwo.markedAnnularCutoffs_spec,SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.toEuclideanInputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_remaining_annular_and_global_inputs}
+\leanok
+Fix the three nested cutoffs. Supply the small coefficient-product estimate,
+their commutators and the $H^3$ pointwise embedding with the stated constants.
+Under the marked normal germ, Fredholm, interval-stability and de Rham
+hypotheses of the preceding inverse, the original real $D$ has a bounded
+inverse for $-3<\delta<0$.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the graph constant one in absorption. Insert the fixed cutoff geometry
+and the three supplied estimates in the physical annular theorem and apply
+the compact-regularity inverse on the same marked end.
+\end{proof}
+
+\begin{lemma}[Coefficient product in the original rescaled rows]\label{m2:pole-coefficient-product}
+\uses{m2:pole-rescaled-estimate}
+\lean{SmoothPoincare.MasterTwo.eventually_rescaledAnnularRow_smooth,SmoothPoincare.MasterTwo.eventually_markedAnnularCoefficientClose,SmoothPoincare.MasterTwo.annularOperatorDifference_partial_sq_le,SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound,SmoothPoincare.MasterTwo.eventually_markedAnnularCoefficientProduct,SmoothPoincare.MasterTwo.markedAnnularCoefficientProduct_atTop}
+\leanok
+There is a radius floor on the original positively framed normal end with the following
+property. Let $R$ be above the floor and suppose all ordered derivatives of orders zero
+through two of the rescaled coefficient differences have magnitude below $\varepsilon>0$
+on $1/2\le |y|\le4$. If $w$ is a smooth four-column with compact support in
+$1/2<|y|<4$, then for $n=0,1,2$,
+\[
+ \|D_0 w\|_{H^n}\le\|D_R w\|_{H^n}
+       +800\varepsilon\|w\|_{H^{n+1}}.
+\]
+For every fixed positive tolerance the coefficient hypothesis holds at all sufficiently
+large radii. Both radius assertions are uniform in $w$ and $n$.
+\end{lemma}
+\begin{proof}
+\leanok
+The scalar row uses sixteen inverse-metric entries with a minus sign and four drift
+entries with the fixed-scale factor $|y|^{-1}$. Each chiral row uses six alternating
+first-jet differences. At most four Leibniz terms occur for a word of length two.
+Each differentiated defect component is bounded by $80\varepsilon$ times the
+Euclidean length of the input jet. Outside the support its germ is zero. The output
+has at most $4(1+4+16)=84$ ordered components. Integrate their squares on Euclidean
+four-space, use $\sqrt{84}<10$, and take the triangle inequality in the original
+ordered Sobolev norm. The marked coefficient convergence on the compact annulus
+supplies each fixed tolerance.
+\end{proof}
+
+\begin{lemma}[Marked inverse with the coefficient product supplied]\label{m2:pole-cutoff-embedding-inverse}
+\uses{m2:pole-coefficient-product,m2:pole-reduced-annular-inverse}
+\lean{SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.toRemainingInputs,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_cutoff_embedding_and_global_inputs}
+\leanok
+For $-3<\delta<0$, supply the fixed-cutoff commutator estimate and $H^3$ pointwise
+embedding together with the two de Rham vanishings, Fredholmness and closed-interval
+stability in the preceding marked inverse. Then the original completed operator has
+a bounded inverse.
+\end{lemma}
+\begin{proof}
+\leanok
+Take $\varepsilon=1/1600$, for which the graph constant one gives absorption cost
+$800\varepsilon=1/2$. Enlarge the radius floor to dominate the coefficient and
+commutator thresholds and apply the marked inverse on the same physical completions.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-annular-inverse}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-cutoff-embedding-inverse}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
 $D=(d_h^*,\sqrt{2}P_h^-d)$ is invertible from one-forms in
 $W^{1,2}_\delta$ to scalar and anti-self-dual components in
-$L^2_{\delta-1}$. The end uses the inherited orientation and the
-norm weights $r^{j-\delta}$ against $r^{-4}d^4x$ for derivative order $j$.
+$L^2_{\delta-1}$. At derivative order $j$, the physical squared weight is
+$r^{2(j-\delta)-4}dV_h$. The equivalent Cartesian model integrates the squared
+$r^{j-\delta}$-weighted components against $r^{-4}d^4x$. The complementary adjoint weight is $-3-\delta$.
+Inversion reverses orientation, so the physical negative space in the
+limiting operator is the positive Cartesian space.
 \end{lemma}
 \begin{proof}
 Supply the matched applications of Lockhart--McOwen at the single

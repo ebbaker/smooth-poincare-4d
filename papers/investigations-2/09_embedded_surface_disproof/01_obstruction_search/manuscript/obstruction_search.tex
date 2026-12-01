@@ -1,8 +1,9 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,amsmath,amssymb}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
 \usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}[section]
 \newcommand{\CP}{\mathbb{CP}^{2}}
 \newcommand{\CPb}{\overline{\mathbb{CP}}^{2}}
 \newcommand{\Q}{\mathbb Q}
@@ -14,7 +15,20 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-The signed $28$-crossing friend \#75 of $K13n3162$ has a known slice partner and ordinary Rasmussen invariant zero over three fields. Its reduced even integral Khovanov groups have $2$-torsion in both relevant bidegrees, and its positive even $\Sq^1$ coordinate is zero on two signed projections. On the recognition side, the framed trefoil has geometric intersection minimum two with the third cap's spanning disk in the isolated pair. Ordinary sliceness of the recipient and recognition of the specified closed sphere remain open. For $10_{87}$ \#862 the joint seed-and-lift diagram is now recorded, while the larger recipient diagrams still lack a terminal ordinary invariant. On the checked markings, a nonzero even Steenrod-square coordinate and directed disk transfers exclude \caseid{17nh_0010647} and its six recorded friends as ordinary slice inputs. For the fixed native Miller--Schupp sphere, a new genus-one surface with the prescribed boundary would give a direct obstruction.
+A signed zero-surgery map with a suitable framed lift transports a
+null-homologous disk between definite punctured four-manifolds. We
+derive a path criterion under which one positive even Steenrod-square
+coordinate excludes such a disk at the source of every path, for
+every negative stabilization. Combined with a disk on a specified
+homotopy sphere, this would distinguish each of its negative
+stabilizations from the corresponding standard sum. On the recorded
+markings the criterion excludes the knot \caseid{17nh_0010647} and its
+six known friends in the search window. For the ribbon seed
+\texttt{K13n3162}, friend \#75 already bounds a disk in the prescribed
+homotopy-sphere puncture. The signed recipient has zero positive even
+coordinate, leaving its ordinary sliceness open. A separate genus
+inequality on the native Miller--Schupp puncture detects what a
+genus-one surface with the prescribed boundary would imply.
 \end{abstract}
 
 \section{What the proofs would distinguish}
@@ -45,6 +59,47 @@ For a smooth concordance test in the ordinary ball, the reduced local even--odd 
 
 Two proven shortcuts can save a refined run. With $s=s_{\mathbb F_2}(J)$, if $\widetilde{Kh}^{0,q}(J;\mathbb Z)$ has no $2$-torsion for both $q=s,s-2$, then $s^{\Sq^1}_+(J)=s$ by Sch\"utz's Theorem~5.8 \cite{schutz}. For \#75 those gradings are $0,-2$, and the torsion-free premise fails on the signed recipient and its mirror. If a diagram or cobordism certifies that the \emph{recipient} is squeezed, the even and odd refinements covered by Feller--Lewark--Lobb agree with ordinary $s$ \cite[Lemmas 3.9 and 3.11]{fll}. Squeezedness of this recipient remains open.
 
+\section{Transport along signed zero-surgery maps}
+
+Let \(W_p=\#^p\CPb\), with \(W_0=S^4\). Write \(H_p(A)\) if the
+signed knot \(A\) bounds a smooth proper oriented disk of relative
+class zero in a coordinate puncture of \(W_p\). An edge \(A\to B\)
+specifies an orientation-preserving identification of zero surgeries
+and the framed pullback of the zero-framed meridian of \(B\) to
+the diagram of \(A\). Reversing the identification requires its own
+framed pullback.
+
+\begin{proposition}\label{prop:directed}
+Suppose \(A=A_0\to A_1\to\cdots\to A_r=B\) is such a path and each
+framed pullback is an unknot of framing \(-d_i\), \(d_i\ge0\).
+Then \(H_p(A)\) implies \(H_{p+\sum_i d_i}(B)\) for every \(p\ge0\).
+If the even \(s^{\Sq^1}_+(B)>0\), no \(H_p(A)\) can hold. In that
+case, a disk bounded by \(A\) in a coordinate puncture of an oriented
+smooth homotopy four-sphere \(\Sigma\) would preclude an oriented
+diffeomorphism \(\Sigma\#W_p\cong W_p\) for every \(p\ge0\).
+\end{proposition}
+\begin{proof}
+For one edge start with the ordinary unknot disk. Tube its interior
+to a line in each of \(d_i\) positive projective planes. Each line
+contributes \(+1\) to the relative square in the zero framing, so
+the disk has square \(+d_i\), the negative of the recorded framing.
+Nakamura's framed-disk transfer gives a null-class disk for the next
+knot after adding \(d_i\) negative summands \cite[Lemma~3.5]{nak}.
+The class-zero conclusion is precisely the input for the next edge.
+Induction gives the first assertion.
+
+Puncture a proposed terminal disk at an interior point. The resulting
+oriented annulus from the unknot to \(B\) has Euler characteristic,
+relative square and class norm all zero. Ren's even inequality gives
+\(s^{\Sq^1}_+(B)\le s^{\Sq^1}_+(U)=0\) \cite[Theorem~1]{ren}.
+Finally a punctured homotopy sphere is a homology ball, so the
+hypothetical disk in \(\Sigma\) represents zero. Take connected sums
+away from the disk. An oriented diffeomorphism to \(W_p\) would carry
+the coordinate ball and the disk with their markings. Straightening
+the ball in a chart produces \(H_p(A)\), contrary to the second
+assertion.
+\end{proof}
+
 \section{Evidence on the named inputs}
 
 \paragraph{A ribbon seed with a short friend.}
@@ -67,7 +122,10 @@ For \caseid{17nh_0010647}, write $K$ for the signed blue knot and $b$ for friend
 
 The ordinary invariant on signed $b$ vanishes over $\mathbb F_2,\mathbb F_3,\Q$. The parent checked the two red Hopf sublinks by diagram reductions, recovered orientation-preserving peripheral identifications to the two knot exteriors, and repeated the even computation in 20.47 seconds on the second published diagram with the same KnotJob implementation. Both signed provenance and the annulus Euler characteristic $\chi=0$ enter the proof. The author-reported zeros for the even and odd refinements on \#13 and the published companions of the 16- and 18-crossing seeds concern distinct inputs \cite[\S4(4)]{ng}\cite{marked}.
 
-Dunfield--Gong already obstructed the two published friends \#13 and \#48. Equal traces transfer nonsliceness of $K$ to \#20. The project obtained three further exclusions conditional on its signed computational identifications. Two constructions recover a direct $(U,-3)$ transfer from \#12 to $b$. From \#1019 and \#1127, respectively, reversed $(U,-1)$ and $(U,-2)$ transfers reach $K$, followed by $(U,-1)$ to $b$. A slice disk at any of these sources would again make $b$ H-slice in a negative sum and contradict $s_+(b)=2$. More generally, write $H_p(A)$ for a null-class disk on the signed knot $A$ in a punctured sum of $p$ negative projective planes, with $p=0$ the ordinary ball. If the pulled-back zero-framed meridian on $A\to B$ is $(U,-d)$, $d\geq0$, its disk of square $+d$ in a positive sum gives $H_p(A)\Rightarrow H_{p+d}(B)$ \cite[Lemma~3.5]{nak}. For \#13 and \#20 the signed reverse edges to $K$ have lifts $(U,-1)$ and $(U,0)$. The same argument therefore excludes $H_p$ for every $p\geq0$ on $K$ and all six archived length-five hits. To evaluate a new friend, try a signed path to $b$ before a fresh refined run. For example, \#12 has reverse framing $+2$ to $K$, whereas its direct edge to $b$ gives the needed sign. Other members of the surgery class remain open \cite{dg,marked}.
+Dunfield--Gong already obstructed the two published friends \#13 and \#48. Equal traces transfer nonsliceness of $K$ to \#20. The project obtained three further exclusions conditional on its signed computational identifications. Two constructions recover a direct $(U,-3)$ transfer from \#12 to $b$. From \#1019 and \#1127, respectively, reversed $(U,-1)$ and $(U,-2)$ transfers reach $K$, followed by $(U,-1)$ to $b$. A slice disk at any of these sources would again make $b$ H-slice in a negative sum and contradict $s_+(b)=2$. For \#13 and \#20 the signed reverse edges to \(K\) have lifts
+\((U,-1)\) and \((U,0)\). Together with the paths above,
+Proposition~\ref{prop:directed} excludes \(H_p\) for every \(p\ge0\)
+on \(K\) and all six archived length-five hits. For example, \#12 has reverse framing $+2$ to $K$, whereas its direct edge to $b$ gives the needed sign. Other members of the surgery class remain open \cite{dg,marked}.
 
 For \caseid{18nh_00098198}, \#11 is a trace friend on the marked replay. An ordinary disk for either representative would settle the positive premise of Dunfield--Gong's Theorem~5.14 using their distinct nonslice Table~11 companion \#4. A verified nonzero concordance obstruction on either equal-trace representative rules out that disk premise \cite{dg,marked}. The reordered even-square run on the 87-crossing \#11 diagram exhausted 1,200 seconds with a $4$ GiB heap. The separate run at that bound on the 72-crossing \#20 diagram concerns the 17-crossing seed's trace friend. The reported zero refinements on published \#4 leave \#11 undetermined. For \caseid{16n68278}, the published nonslice companion is \#22. A signed disk for the seed would give the missing input. Both disk searches need a new geometric construction or a cheaper eligible signed diagram. A projective-plane inequality for a new refinement needs its own proof before using the published companion's ordinary nonsliceness to exclude a seed \cite{dg,marked}.
 
@@ -92,7 +150,7 @@ The parent's new census completed four ribbon seeds at length at most five, obta
 Concordance moves offer another search space. Kegel--Spreer's Algorithms~3--6 compose explicit ribbon concordances with friend search and ribbon-certificate search. Their \S6.4 experiment started with Conway and the three named Dunfield--Gong inputs. Among 201 friend exteriors at one stage, diagrams were recovered for 184, with median 268 crossings. The authors identify diagram extraction as their largest cost. At 30,000 band trials per diagram the next step took 10--60 minutes per diagram without a ribbon certificate \cite{ks}. The concordance move preserves ordinary slice status. A friend step changes the surgery description, so record every edge and rebuild the appropriate disk and gluing map before attributing a finding to an existing sphere. Use this expansion when a smaller signed input or a constructive transfer makes it competitive. In this repository two projections alone were enough to recover the even tuple on $b$, while on the first published signed projection the rational and sum runs finished in 11.47 and 30.00 seconds \cite{marked}. These are measurements on distinct workloads and machines. A controlled next comparison would hold the knot, operation, resource limit and backend fixed while varying the projection and scan order.
 
 \paragraph{Software provenance.}
-SnapPy enumerates the hyperbolic data and exposes \texttt{RibbonLinks}. Spherogram supplies diagram moves and ribbon-band searches. KnotJob supplies the refinements and khoca supplies an external field-valued check \cite{tools}. The repository's \texttt{ribbon\_pilot.py}, \texttt{run\_census.py}, \texttt{filter\_gaps.py} and \texttt{check\_candidate.py} compose these steps, recover retries and test the signed lifts. The local C++ \texttt{fasts.cpp} implements an additional ordinary-invariant calculation. An independent oracle and an independently obtained diagram address different sources of error. The versioned local receipts identify which backends actually terminated. The definite-disk ranking, native signed comparison and belt restrictions are mathematical work of the repository, conditional on the cited inputs. The signed \#75 calculations add integral khoca 1.5 and the official chartreuse KnotJob release on input baseline \texttt{4ff25d1426b5}. The initial parent comparison used baseline \texttt{bcacf7aa9e3b}. The signed-transfer and diagram receipts cited here are archived in \texttt{5d8c849}. The exact serving model variant and effort for this draft were unavailable.
+SnapPy enumerates the hyperbolic data and exposes \texttt{RibbonLinks}. Spherogram supplies diagram moves and ribbon-band searches. KnotJob supplies the refinements and khoca supplies an external field-valued check \cite{tools}. The repository's \texttt{ribbon\_pilot.py}, \texttt{run\_census.py}, \texttt{filter\_gaps.py} and \texttt{check\_candidate.py} compose these steps, recover retries and test the signed lifts. The local C++ \texttt{fasts.cpp} implements an additional ordinary-invariant calculation. An independent oracle and an independently obtained diagram address different sources of error. The versioned local receipts identify which backends actually terminated. The definite-disk ranking, native signed comparison and belt restrictions are mathematical work of the repository, conditional on the cited inputs. The signed \#75 calculations add integral khoca 1.5 and the official chartreuse KnotJob release on input baseline \texttt{4ff25d1426b5}. The initial parent comparison used baseline \texttt{bcacf7aa9e3b}. The signed-transfer and diagram receipts cited here are archived in \texttt{5d8c849}. The path criterion and its application were reviewed against checkout \texttt{fa997b9bb68c} on 30 November 2026 for Edward B. Baker III with OpenAI Codex assistance. Actual serving variant and effort were unavailable.
 
 \begin{thebibliography}{99}
 \raggedright

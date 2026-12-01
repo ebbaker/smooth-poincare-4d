@@ -89,7 +89,8 @@ elementary consequence derived below. A \emph{certificate} verifies
 the specified finite inequalities in the supporting example.
 The companion Lean development verifies the fibre identities, the
 smooth Hodge operator and the extension of a given punctured
-diffeomorphism with the prescribed chart germ.
+diffeomorphism with the prescribed chart germ. Its weighted inverse
+result has the scope stated in Section~\ref{sec:pole-existence}.
 All conformal classes and forms in the main argument are smooth and
 real, and all metrics positive definite.
 
@@ -305,9 +306,9 @@ elliptic system on a cylindrical end applies to
 \]
 In the notation of the theorem the exceptional cylindrical weights are
 \(\operatorname{Im}\lambda\) for nonzero pencil modes
-\(e^{i\lambda z}v(\theta)\) of the limit operator. With \(q=i\lambda\),
-these are the Cartesian weights \(\delta=\operatorname{Re}q\) for
-which \(D_0(r^qv)=0\) with \(v\) smooth on \(S^3\).
+\(e^{i\lambda z}v(\theta)\) of the limit operator. The corresponding
+Cartesian weight is \(\delta=\operatorname{Re}q=-\operatorname{Im}\lambda\)
+for \(q=i\lambda\) with \(D_0(r^qv)=0\) and \(v\) smooth on \(S^3\).
 Generalized modes with polynomial factors in \(z\) introduce no new
 weights, since their highest coefficient solves the ordinary pencil
 equation. The index and nullspaces are constant between consecutive
@@ -402,6 +403,36 @@ weighted squares over dyadic annuli of finite overlap and combined
 with compact interior estimates, bound the higher domain norm by the
 higher data norm and the \(L^2_\delta\) norm of the solution. The
 order-one inverse controls this last term.
+
+\paragraph{Scope of the Lean proof.}
+The formal development realizes the original marked \(D\) on the
+physical completions and identifies its radius-scaled complex operator
+on the cylindrical end. It excludes smooth pencil modes of Cartesian
+weight in \((-3,0)\). In the original volume, the represented primal
+null one-form has a smooth representative at every real weight.
+For a weak adjoint null pair at \(-3/2\), the scalar chart equation
+gives first weak derivatives by transposition on nested balls. The
+smooth representative then vanishes by the weighted energy estimate
+on the marked end. The remaining compact weak negative two-form is
+integrable and has a smooth closed negative representative agreeing
+with the given field almost everywhere for \(dV_g\).
+
+For a supplied positive orthonormal normal germ, the checked inverse
+on the original real completions at \(-3<\delta<0\) takes the fixed
+rescaled annular estimates and vanishing of the smooth de Rham objects
+in degrees one on \(X\) and two on \(M\). Its separate analytic
+inputs are Fredholmness for the actual complex \(rD\) at cylindrical
+weight \(-\delta\) and persistence of the primal and adjoint null
+distributions to the midpoint along the closed segment joining
+\(-\delta\) and \(3/2\). The full existence and exhaustion in
+Proposition~\ref{prop:pole} remain mathematical results with
+independent written replays.\footnote{This comparison through
+\texttt{fa997b9} was prepared for Edward B. Baker III on 30 November
+2026 with OpenAI Codex assistance. Exact serving variant and effort
+were unavailable. See \texttt{WeightedAngularPencil},
+\texttt{WeightedPrimalInteriorRegularity},
+\texttt{WeightedScalarInteriorInverse} and \texttt{CompactHodgeRegularity}
+in \texttt{SmoothPoincare.MasterTwo}.}
 
 \paragraph{The endpoint estimates.}
 For \(P_0=D_0\) or \(Q_0\), let

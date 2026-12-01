@@ -18,42 +18,31 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A smooth homotopy four-sphere admits a closed self-dual form on its
-puncture, with prescribed behavior at infinity and at most one transverse
-zero circle after the conformal class is chosen. A zero-free form gives
-smooth recognition. In the remaining case a projective cap carries a
-positive current whose meridional degree is one. We derive the constraints
-on its components and formulate a geometric question about the choice of
-that current. A strict upper bound on its largest boundary density excess
-would give a smooth collar all along the circle. The density gap also
-makes this a finite family of tests at one scale on one current. We
-show that a single exterior area measurement detects the entire collar.
-For a two-point chamber current, a limiting pencil sphere separates the
-component carrying the boundary degree from the component carrying the
-cap degree. The full oriented trace of the former on one tube boundary
-measures its excess exactly.
-If every invariant probability of the characteristic flow on an
-enclosing three-sphere has positive mean action, its exterior
-compactifies to a smooth ball at the pole. For a cylindrical choice of
-almost complex structure, the chamber current stays on the inner side.
-If the inside is also a known smooth ball, the form can be replaced there and the original
-sphere is standard. We bound the least mean action on a tube about a
-trial loop and on its complement, then vary the boundary of a disk-attached ball
-on the fixed marked puncture. Two periodic tori acquire irrational
-rotations, but a nearby closed orbit recovers the original winding with
-negative action. A further pulse changes latitude along trajectories.
-We give finite margins for detecting a negative periodic orbit on a section disk.
-A subsequent deformation sends trajectories through the rounded disk
-attachment and moves the periodic orbit outside that disk. Changing its
-outgoing passage raises the closed action quadratically in the angular
-shift. Both the continued orbit and a second orbit displaced in phase
-still have negative action. Existence of a ball with positive least
-action on each smooth type remains open.
-On the explicit birth model the Hamiltonian
-circle action determines the local holomorphic leaves. Their ends
-illustrate how opposite winding numbers can occur at a twisted zero.
-We distinguish the data giving a positive replacement from those
-giving a deformation through a single controlled death.
+A zero-free self-dual pole form on a punctured homotopy four-sphere
+gives smooth recognition. After the conformal class is chosen, at most
+one transverse twisted zero circle remains. We study two geometric
+criteria for removing it. In the projective cap, a positive current has
+meridional degree one. A strict bound on its largest density excess
+gives a smooth collar along the entire circle. For the degree-one
+component of a two-point chamber current, the full oriented trace on a
+single tube boundary measures that excess exactly.
+
+The second criterion requires a smoothly parametrized enclosing ball
+whose boundary characteristic flow has positive action against every
+invariant probability. We vary such a ball's boundary on a fixed
+marked puncture and derive the return action from its primitive,
+including the endpoints of passages through the rounded disk attachment.
+The closed action depends on real winding. Three selected returns can
+all acquire positive action while another orbit on the original section
+disk remains negative. For an invariant section annulus we express the
+suspended action in terms of the material Hamiltonians and their two
+edge values. The formula detects a negative mean even when both edge
+circles have positive mean and positive area crosses an interior
+height in each direction. At the limit of the scalar pulse, exactness
+also forces a periodic orbit on the attachment side. These results
+distinguish the data needed to control a whole boundary from the data
+of selected closed orbits. Existence of a suitable enclosing ball on
+every smooth type remains open.
 \end{abstract}
 
 \section{What a proof on every smooth type requires}
@@ -142,8 +131,13 @@ a candidate one must also cover invariant measures on trajectories
 that never close. The constructions in Section~\ref{sec:least-boundary-action}
 start from an embedded ball with known inside, vary its boundary, and
 track what happens to the negative closed characteristics. Section~\ref{lcp:joint}
-exhibits a changed ball on which the return has no fixed point in
-the chosen section disk, yet a negative periodic orbit closes outside it.
+exhibits a changed ball on which a negative periodic orbit closes outside
+the original section disk. Section~\ref{lcp-rw-folds} reduces the subsequent
+rounded returns to a height and a real angular mismatch. An integrated
+height profile then determines which windings close. Finally
+Proposition~\ref{lcp-ann-identity} evaluates the action on an invariant
+annulus, allowing every interior section circle to break. The resulting
+strict upper bound on the least mean applies to actual enclosing balls.
 
 \section{A current in the complement of the projective line}
 
@@ -1431,8 +1425,10 @@ right side of \eqref{eq:base-window-graph}, continued to a slightly
 larger open \(h\)-interval, called the guard, about each closed band.
 Choose disjoint guards with closures in larger intervals in
 \(0<q<1/\sqrt3\) on which the collar field is still \((1+|h|/L^3)\partial_f\) for \(|s|\le s_c/2\),
-and \(\chi=1\) on the starting sheet. Such enlargements exist by
-compactness of the closed bands in the prescribed field neighborhoods.
+and \(\chi=1\) on the starting sheet. Choose the larger intervals themselves with closures in those open
+exact-field neighborhoods, uniformly in base and azimuth. Compactness
+of the band trajectories through the prescribed collar times gives
+room for both enlargements.
 Let \(d>0\) be the smaller distance in \(h\) from the two closed bands
 to their respective guard complements.
 
@@ -2050,6 +2046,94 @@ Finding a positive enclosing boundary for every prepared smooth
 type remains open.
 \end{proof}
 
+\input{rounded_return_and_winding}
+
+\subsection{Comparing the finite changes on the original section disk}
+\label{lcp:late-disk-comparison}
+
+The fixed disk tests require uniform errors on specified sets. Use
+\(R_0,\mathcal A_0\) for the pre-joint reference in
+Section~\ref{lcp:disk} and \(R_{\rm in}=(X_D,Q_D),\mathcal A_{\rm in}\)
+for the inward-cutoff return in the same coordinates. The material
+shears miss the disk and its retraces preserve its lifted exit and raw
+integral. Thus \eqref{lcp:joint:disk} holds for \(R_{\rm in}\) and
+\(\mathcal A_{\rm in}\).
+
+\begin{proposition}[Disk displacement and action after a late graph change]
+\label{lcp:late-disk-prop}
+For every admitted scalar late profile \(S\), put \(h_D=h_*+L^3X_D\)
+and define
+\[
+ E=\sup_{D_{r_d}}|S'(h_D)|,\qquad
+ B=\sup_{D_{r_d}}|S(h_D)-h_DS'(h_D)|.
+\]
+The complete disk map and raw action are
+\[
+ R_S=(X_D,Q_D+S'(h_D)),\qquad
+ \mathcal A_S=\mathcal A_{\rm in}+S(h_D)-h_DS'(h_D).
+\]
+In particular
+\begin{align*}
+ 7mr_d/16-E\ \le\ &|R_S(z)-z|\ \le 5/8+E,\\
+ &|R_S(0,r_d)-R_0(0,r_d)|\ge19mr_d/16-E,\\
+ &\sup_{D_{r_d}}|\mathcal A_S-\mathcal A_0|\le3P/64+B,\qquad
+ \sup_{D_{r_d}}\mathcal A_S<-495P/512+B.
+\end{align*}
+For \(E<7mr_d/16\) the disk has winding zero and no two-visit
+fixed point in any lift. A sufficient degree test for a negative
+orbit in the original lift uses the two strict comparisons
+\(\sup_{\partial D_{r_d}}|R_S-R_0|<3mr_d/4\) and
+\(\sup_{D_{r_d}}(\mathcal A_S-\mathcal A_0)<519P/512\).
+\end{proposition}
+\begin{proof}
+The entire disk meets the same cleared late slab. Height remains
+constant there, so the angle increment and action term follow
+by integrating the graph equations as in Section~\ref{lcp-rw-late}.
+The successive bounds follow from \eqref{lcp:joint:disk} and the
+triangle inequality. When \(E<7mr_d/16\), linear interpolation from
+\(R_{\rm in}-\mathrm{Id}\) keeps the displacement nonzero on the
+whole disk. Since \(mr_d\le 1/4\),
+the upper displacement bound also excludes an angular change by
+a nonzero multiple of \(2\pi\). The sufficient degree test instead
+interpolates on the boundary to \(R_0-\mathrm{Id}\), of degree
+\(-1\), and uses the reference action bound on the entire disk at
+the resulting fixed point. Both entrance heights remain positive.
+\end{proof}
+
+The affine test in Section~\ref{lcp-rw-late} may use
+\(\delta<mr_d/32\) in addition to its other strict bounds. Then
+\(E=d\) and \(B=h_cd<P/(1024n)\) for \(0<d\le\delta\).
+The disk displacement is at least \(13mr_d/32\), and its reference
+edge difference exceeds \(37mr_d/32\). The actions of the
+two matched minima still increase while that fixed disk has no
+return in any lift. The collar bounds the height integral \(S\),
+while the separate \(E,B\) tests depend on its slope. Arbitrarily
+narrow corrections with prescribed slopes illustrate this dependence.
+See the \href{../../../papers/investigations-2/08_last_circle_proof/notes/JOINT_ANGULAR_STEP_20261130.md}{affine comparison}
+and \href{../../../papers/investigations-2/08_last_circle_proof/reviews/LATE_GAP_CONTROLS_REPLAY_20261130.md}{disk and action replay}.
+
+For the two narrow corrections of Proposition~\ref{lcp-rw-intermediate},
+let \(e_D=Q_D-y\) on the disk's compact height-closing arc. At either
+edge crossing take the sign of \(e_D+S'(h_D)\). If both are nonzero,
+the winding of the original-lift displacement is half the upper
+sign minus half the lower sign. Indeed \(X_D-x\) is strictly
+increasing in \(x\) through that arc, and its two oriented crossings
+of the boundary carry opposite signs. For sufficiently narrow
+corrections a sign at an endpoint is negative exactly when its
+height is a correction center. If a center meets the closed height
+image of the disk, the resulting \(j=0\) orbit has action below
+\(-458P/512\) once the added integral has norm \(<P/512\). At such a
+point the complete action is \(\mathcal A_{\rm in}+S(h_D)+h_De_D\).
+Here \(e_D\le5/8\), \(\delta<1/128\), and
+\((5/8+1/128)h_{\max}+P/512<37P/512\).
+The same bound applies to the separate disk correction prescribed at
+an interior height. The two-chart count of negative returns holds
+for either disposition of the disk. These are the
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/STEEP_CLOSURE_REPLAY_20261130.md}{disk-arc and winding comparisons}
+on the fixed marked preparation.
+
+\input{annular_return_action}
+
 \section{Direct nonvanishing on the puncture}
 
 A direct construction on the puncture can circumvent the disk problem.
@@ -2098,11 +2182,14 @@ breaks this conservation and leaves a hyperbolic negative return.
 In Section~\ref{lcp:joint} the old section disk loses its fixed point
 while a closed orbit passes through the actual rounded attachment.
 Changing its outgoing angle increases the continued orbit's closed
-action, but its entire gain is smaller than its deficit. The phase
-translate that misses this change retains its own negative action.
-Any deformation aimed at positive least action must eliminate the
-negative action of both orbits or prevent their recurrence. On the
-matched standard example in Section~\ref{sec:two-losses}, two
+action by less than its deficit. Allowing extra whole turns eventually
+makes three selected returns positive on the same boundary
+(Proposition~\ref{lcp-ann-three}). Even a change reaching every old
+phase and exchanging material across an annulus edge leaves a negative
+suspended probability in Proposition~\ref{lcp-ann-exchange-prop}.
+A further deformation would have to control the invariant measures of
+its own complete return, including any new domain formed by exchange.
+On the matched standard example in Section~\ref{sec:two-losses}, two
 consecutive open segments have negative raw action even on a boundary
 whose invariant means are all positive.
 The sufficient condition still calls for a positive lower bound over
@@ -2203,6 +2290,18 @@ The
 and \href{../../../papers/investigations-2/08_last_circle_proof/reviews/OUTGOING_SCATTER_ORBIT_REPLAY_20261130.md}{continued orbit}
 have independent mathematical replays. The estimates concern these
 embedded families on the given prepared input.
+
+The remaining return calculations were integrated on 30 November from
+the research sequence through \texttt{fa997b9bb68c} and the subsequent
+working-tree scalar-interface derivation. They are analytical results
+for the specified marked ball. The
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/FULL_COLLAR_FINAL_REPLAY_20261130.md}{winding},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/TWO_GUARD_FINAL_REPLAY_20261130.md}{two-band},
+\href{../../../papers/investigations-2/08_last_circle_proof/reviews/LOWER_ANNULUS_FINAL_REPLAY_20261130.md}{annular area}
+and \href{../../../papers/investigations-2/08_last_circle_proof/reviews/SCALAR_INTERFACE_FINAL_REPLAY_20261130.md}{interface}
+arguments received separate mathematical replays on the same geometric
+input. Actual serving variant and effort for the manuscript integration
+are unavailable.
 
 \appendix
 \section{A signed disk test on the standard sphere}

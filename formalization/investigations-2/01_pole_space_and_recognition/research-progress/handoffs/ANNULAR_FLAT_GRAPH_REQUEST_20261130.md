@@ -1,0 +1,9 @@
+# M2F-01-B02/flat-graph · Frozen E request · Revision 1
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Source checkout `0e13b02f16fa92df595e5daab4e13a3df39ae233`. Research lead selected GPT-6.2 Astra/ultra. Bounded E helper configured GPT-6.2 Sol/ultra. Actual serving metadata unavailable.
+
+Use Lean `v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. Own new `AnnularFlatGraph*.lean` modules and this request and its matching return. The lead owns shared imports, registers and integration.
+
+Prove `SmoothPoincare.MasterTwo.annularFlatGraph` with the `MarkedAnnularEuclideanInputs.flatGraph` type at graph constant one. The test is a smooth real Cartesian four-column with compact topological support in the existing annulus. The norms are `annularSobolevNorm` on the full Euclidean model, using Cartesian row squares and all ordered derivatives. The operator is exactly `rescaledAnnularFlatOperator`, including the scalar sign and the three normalized signed chiral rows. Derive the bound by compact-support integration by parts against the checked adjoint composition, extending the energy identity to derivatives. Constant one follows from the square-root inequality for nonnegative squared masses.
+
+Target-build the new modules with the pinned Lake environment and inspect the public declaration and its axioms. If the whole estimate remains unchecked, return the strongest kernel-checked sublemmas and the specific obstacle. [Target interface](../../../../SmoothPoincare/MasterTwo/WeightedRescaledInteriorEstimate.lean) · [Flat adjoint composition](../../../../SmoothPoincare/MasterTwo/WeightedFlatLaplacian.lean) · [Annular argument](../../notes/B02_CHART_INTERIOR_AND_ANNULI_20261130.md)

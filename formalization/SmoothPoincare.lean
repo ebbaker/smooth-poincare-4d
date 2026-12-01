@@ -421,4 +421,13 @@ import SmoothPoincare.MasterTwo.CompactHodgeFieldFromRows
 import SmoothPoincare.MasterTwo.CompactHodgeRegularity
 import SmoothPoincare.MasterTwo.SignedHarmonicBoundary
 
+-- The rescaled graph supplier and signed application for the same marked pole member.
+import SmoothPoincare.MasterTwo.AnnularFlatGraphInverse
+import SmoothPoincare.MasterTwo.SignedMarkedNet
+import SmoothPoincare.MasterTwo.SignedPoleEnd
+
+-- Original coefficient-product estimate and the fixed compact-core trials.
+import SmoothPoincare.MasterTwo.AnnularCoefficientInverse
+import SmoothPoincare.MasterTwo.SignedCoreTrial
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

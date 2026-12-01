@@ -108,3 +108,7 @@ B43's cleared support covers the three target heights. Its whole-boundary obstru
 ## B44 return and B45 · 30 November
 
 The two full-interval tests change the actual first-gap itinerary. The exact annular action identity charges both endpoint values and gives a negative whole-boundary upper bound even when the endpoint circles are positive. B45 asks where the full scalar material family meets the rounded attachment or the end of the prescribed pulse field. Check for an outer untouched strip and test whether a region crossing an old edge can still support an invariant return probability. Positive whole-boundary action on the B43 specimen also requires reaching its original negative disk orbit. [B44 derivation](../notes/LOWER_ANNULUS_20261130.md) · [New geometric dependencies](../continuation-notes/LOWER_ANNULUS_20261130.md)
+
+## B45 return and B46 · 30 November
+
+The new tail crosses the old edge in both directions, and the complete map on the annulus ending at the physical scalar interface still has negative mean. A finite-period twist and exactness test locates a closed point on the attachment side, where the published profile no longer supplies the return. B46 tests an exchange through this interface on the positive-edge specimen. Its two-sided input must specify a complete invariant domain or track the true crossing terms and a separate signed witness. The section-disk obstruction also remains. [B45 derivation](../notes/SCALAR_INTERFACE_20261130.md) · [Dated routing](../continuation-notes/SCALAR_INTERFACE_20261130.md)

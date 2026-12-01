@@ -1,0 +1,9 @@
+# M2F-01-B02/flat-graph · Reduced inverse addendum · Frozen E request · Revision 1
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Source checkout `0e13b02f16fa92df595e5daab4e13a3df39ae233` and the checked same-session graph packet. Research lead selected GPT-6.2 Astra/ultra. Bounded E helper configured GPT-6.2 Sol/ultra. Actual serving metadata unavailable. [Graph return](ANNULAR_FLAT_GRAPH_RETURN_20261130.md)
+
+Use Lean `v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. Own the new `AnnularFlatGraphInverse.lean` module and this request and its matching return.
+
+Choose a fixed family `markedAnnularCutoffs` from `exists_markedAnnularEuclideanCutoffs` and expose its verified properties. Define `MarkedAnnularRemainingInputs` with the original coefficient-product, commutator and order-three embedding estimates, with the commutator for the chosen three actual cutoffs. Retain the associated constants and their restrictions with graph constant specialized to one. Assemble the original data using these cutoffs and `annularFlatGraph`.
+
+The client `MarkedFiniteAtlasNorms.inverse_of_remaining_annular_and_global_inputs` must return the original marked gauge inverse using the reduced annular data and the original Fredholm, null-space stability and smooth degree-one and degree-two de Rham hypotheses. Retain the exact radius, geometric measure, orientation, weight strip, completed spaces and map equality of the existing compact-Hodge client. Target-build the new module and inspect public signatures and axioms. [Verified cutoffs](../../../../SmoothPoincare/MasterTwo/CompactHodgeAnnularCutoffs.lean) · [Original inverse client](../../../../SmoothPoincare/MasterTwo/CompactHodgeRegularity.lean)

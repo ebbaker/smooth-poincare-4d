@@ -1,0 +1,188 @@
+import SmoothPoincare
+
+-- Prepared for Edward B. Baker III with OpenAI Codex assistance, 30 November 2026.
+-- Input fa997b9. Selected lead GPT-6.2 Astra/ultra. Actual serving settings unavailable.
+-- Compiled public constants of the new and revised modules in this milestone.
+set_option pp.maxSteps 1000000
+
+-- SmoothPoincare.MasterTwo.AnnularCoefficientInverse
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.casesOn
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.casesOn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.commutator
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.commutator
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.ctorIdx
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.ctorIdx
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.cutoffConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.cutoffConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.cutoffFloor
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.cutoffFloor
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.cutoffNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.cutoffNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.embedConstant
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.embedConstant
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.embedNonneg
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.embedNonneg
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.innerEmbedding
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.innerEmbedding
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.inj
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.inj
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.injEq
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.injEq
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.sizeOf_spec
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.mk.sizeOf_spec
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.noConfusion
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.noConfusion
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.noConfusionType
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.noConfusionType
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.rec
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.rec
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.recOn
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.recOn
+#check @SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.toRemainingInputs
+#print axioms SmoothPoincare.MasterTwo.MarkedAnnularCutoffEmbeddingInputs.toRemainingInputs
+#check @SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_cutoff_embedding_and_global_inputs
+#print axioms SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_cutoff_embedding_and_global_inputs
+#check @SmoothPoincare.MasterTwo.eventually_markedAnnularCoefficientProduct
+#print axioms SmoothPoincare.MasterTwo.eventually_markedAnnularCoefficientProduct
+#check @SmoothPoincare.MasterTwo.markedAnnularCoefficientProduct_atTop
+#print axioms SmoothPoincare.MasterTwo.markedAnnularCoefficientProduct_atTop
+
+-- SmoothPoincare.MasterTwo.AnnularCoefficientLeibniz
+#check @SmoothPoincare.MasterTwo.annularDirection
+#print axioms SmoothPoincare.MasterTwo.annularDirection
+#check @SmoothPoincare.MasterTwo.annularWordDerivative
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative
+#check @SmoothPoincare.MasterTwo.annularWordDerivative.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative.eq_1
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_add
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_add
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_append
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_append
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_const
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_const
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_eventuallyEq
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_eventuallyEq
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_finsetSum
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_finsetSum
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_neg
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_neg
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_product_bound
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_product_bound
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_smooth
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_smooth
+#check @SmoothPoincare.MasterTwo.annularWordDerivative_sub
+#print axioms SmoothPoincare.MasterTwo.annularWordDerivative_sub
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def
+
+-- SmoothPoincare.MasterTwo.AnnularCoefficientProduct
+#check @SmoothPoincare.MasterTwo.annularOperatorDifference_partial_sq_le
+#print axioms SmoothPoincare.MasterTwo.annularOperatorDifference_partial_sq_le
+#check @SmoothPoincare.MasterTwo.annularOperatorFromRows_compact
+#print axioms SmoothPoincare.MasterTwo.annularOperatorFromRows_compact
+#check @SmoothPoincare.MasterTwo.annularOperatorFromRows_smooth
+#print axioms SmoothPoincare.MasterTwo.annularOperatorFromRows_smooth
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator_smooth_compact
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator_smooth_compact
+
+-- SmoothPoincare.MasterTwo.AnnularCoefficientRows
+#check @SmoothPoincare.MasterTwo.annularAlternatingJet
+#print axioms SmoothPoincare.MasterTwo.annularAlternatingJet
+#check @SmoothPoincare.MasterTwo.annularJetPairs
+#print axioms SmoothPoincare.MasterTwo.annularJetPairs
+#check @SmoothPoincare.MasterTwo.annularOperatorFromRows
+#print axioms SmoothPoincare.MasterTwo.annularOperatorFromRows
+#check @SmoothPoincare.MasterTwo.annularOperatorFromRows.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularOperatorFromRows.eq_1
+#check @SmoothPoincare.MasterTwo.annularRowFactor.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularRowFactor.eq_1
+#check @SmoothPoincare.MasterTwo.annularRowFactor.eq_2
+#print axioms SmoothPoincare.MasterTwo.annularRowFactor.eq_2
+#check @SmoothPoincare.MasterTwo.eventually_markedAnnularCoefficientClose
+#print axioms SmoothPoincare.MasterTwo.eventually_markedAnnularCoefficientClose
+#check @SmoothPoincare.MasterTwo.eventually_rescaledAnnularRow_smooth
+#print axioms SmoothPoincare.MasterTwo.eventually_rescaledAnnularRow_smooth
+#check @SmoothPoincare.MasterTwo.frozenAnnularRow
+#print axioms SmoothPoincare.MasterTwo.frozenAnnularRow
+#check @SmoothPoincare.MasterTwo.frozenAnnularRow.eq_1
+#print axioms SmoothPoincare.MasterTwo.frozenAnnularRow.eq_1
+#check @SmoothPoincare.MasterTwo.frozenAnnularRow_eq_const
+#print axioms SmoothPoincare.MasterTwo.frozenAnnularRow_eq_const
+#check @SmoothPoincare.MasterTwo.frozenMarkedCoefficient.eq_1
+#print axioms SmoothPoincare.MasterTwo.frozenMarkedCoefficient.eq_1
+#check @SmoothPoincare.MasterTwo.frozenMarkedCoefficient.eq_2
+#print axioms SmoothPoincare.MasterTwo.frozenMarkedCoefficient.eq_2
+#check @SmoothPoincare.MasterTwo.frozenMarkedCoefficient.eq_3
+#print axioms SmoothPoincare.MasterTwo.frozenMarkedCoefficient.eq_3
+#check @SmoothPoincare.MasterTwo.markedEndCoefficient.eq_1
+#print axioms SmoothPoincare.MasterTwo.markedEndCoefficient.eq_1
+#check @SmoothPoincare.MasterTwo.markedEndCoefficient.eq_2
+#print axioms SmoothPoincare.MasterTwo.markedEndCoefficient.eq_2
+#check @SmoothPoincare.MasterTwo.markedEndCoefficient.eq_3
+#print axioms SmoothPoincare.MasterTwo.markedEndCoefficient.eq_3
+#check @SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator.eq_1
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator.eq_1
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator.eq_1
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator.eq_1
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator_eq_fromRows
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator_eq_fromRows
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator_sub_flat
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator_sub_flat
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator_sub_flat_chiral
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator_sub_flat_chiral
+#check @SmoothPoincare.MasterTwo.rescaledAnnularOperator_sub_flat_scalar
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularOperator_sub_flat_scalar
+#check @SmoothPoincare.MasterTwo.rescaledAnnularRow
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularRow
+#check @SmoothPoincare.MasterTwo.rescaledAnnularRow.eq_1
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularRow.eq_1
+#check @SmoothPoincare.MasterTwo.rescaledAnnularRowDifference
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularRowDifference
+#check @SmoothPoincare.MasterTwo.rescaledAnnularRowDifference.eq_1
+#print axioms SmoothPoincare.MasterTwo.rescaledAnnularRowDifference.eq_1
+
+-- SmoothPoincare.MasterTwo.AnnularProductNorm
+#check @SmoothPoincare.MasterTwo.annularJetEnergy
+#print axioms SmoothPoincare.MasterTwo.annularJetEnergy
+#check @SmoothPoincare.MasterTwo.annularJetEnergy.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularJetEnergy.eq_1
+#check @SmoothPoincare.MasterTwo.annularPartial
+#print axioms SmoothPoincare.MasterTwo.annularPartial
+#check @SmoothPoincare.MasterTwo.annularPartial.eq_1
+#print axioms SmoothPoincare.MasterTwo.annularPartial.eq_1
+#check @SmoothPoincare.MasterTwo.annularPartial_sq_le_jetEnergy
+#print axioms SmoothPoincare.MasterTwo.annularPartial_sq_le_jetEnergy
+#check @SmoothPoincare.MasterTwo.annularSobolevNorm_add_le
+#print axioms SmoothPoincare.MasterTwo.annularSobolevNorm_add_le
+#check @SmoothPoincare.MasterTwo.annularSobolevNorm_le_add_defect
+#print axioms SmoothPoincare.MasterTwo.annularSobolevNorm_le_add_defect
+#check @SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound
+#print axioms SmoothPoincare.MasterTwo.annularSobolevNorm_le_of_partial_bound
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2
+#check @SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def
+#print axioms SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def
+
+-- SmoothPoincare.MasterTwo.SignedCoreTrial
+#check @SmoothPoincare.MasterTwo.nativeSecondCapTrialBracket_lt_negTwentyThousand
+#print axioms SmoothPoincare.MasterTwo.nativeSecondCapTrialBracket_lt_negTwentyThousand
+#check @SmoothPoincare.MasterTwo.quarticBallKernelShellMoment.eq_1
+#print axioms SmoothPoincare.MasterTwo.quarticBallKernelShellMoment.eq_1
+#check @SmoothPoincare.MasterTwo.roundCoreTrialBracket
+#print axioms SmoothPoincare.MasterTwo.roundCoreTrialBracket
+#check @SmoothPoincare.MasterTwo.roundCoreTrialBracket_gt_half
+#print axioms SmoothPoincare.MasterTwo.roundCoreTrialBracket_gt_half
+#check @SmoothPoincare.MasterTwo.roundCoreTrialChart
+#print axioms SmoothPoincare.MasterTwo.roundCoreTrialChart

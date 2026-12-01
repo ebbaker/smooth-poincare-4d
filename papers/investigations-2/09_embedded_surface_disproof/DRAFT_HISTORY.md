@@ -1,5 +1,9 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Manuscript synthesis.** The [parent paper](manuscript/embedded_surfaces_and_exotic_spheres.tex) derives simultaneous upper-disk minima and the lower keychain obstruction in a dedicated section. The [recognition paper](02_standard_sphere_recognition/manuscript/standard_sphere_recognition.tex) develops the marked transport inequalities and places the verified words in an appendix. [Coverage review](../../master-2/reviews/RECENT_MANUSCRIPT_COVERAGE_20261130.md)
+
+**30 November 2026 · Saved move 16 on signed #75.** Four births and eight corner passages expose the literal pure III at either end of the long side. Both marked words replay through index 15 at 87 crossings. The chosen continuation has a (14,6) final bigon. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE16_CORNERS_20261130.md)
+
 **30 November 2026 · Preparing move 16 on signed #75.** The first mixed III and its inverse carry four named material rows. Twelve operations clear two sides and carry the second closed interval to its new edge at 79 crossings. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE16_INTERIOR_20261130.md)
 
 **30 November 2026 · Signed #75 through move 15.** A single marked III carries the two rim punctures and their ports, with both closed lower feet intact. Independent replay recovers the full 73-crossing B chart. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE15_20261130.md)

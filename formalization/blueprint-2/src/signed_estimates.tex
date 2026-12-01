@@ -3,8 +3,10 @@
 \begin{lemma}[Residual identity on the original marked normal end]\label{m2:est-marked-residual}
 \lean{SmoothPoincare.MasterTwo.midpoint_primal_cutoff_stokes_signed,SmoothPoincare.MasterTwo.signedResidual_annulus_volume_le,SmoothPoincare.MasterTwo.signedResidual_cutoff_error_bound,SmoothPoincare.MasterTwo.poleResidualNormEq}
 \leanok
-Take the physical metric of the marked normal-end atlas and its oriented Hodge
-star. For a supplied smooth self-dual form $w=d(A+a)$, assume that
+Take the physical metric and oriented Hodge star on the puncture of a compact
+smooth four-manifold. Use the marked atlas whose pole chart agrees near the pole
+with a normal chart in an orthonormal frame. For a supplied smooth self-dual
+form $w=d(A+a)$, assume that
 $|a|=O(r^{-3/2})$ and $|da|=O(r^{-5/2})$ in that metric. Then both
 $w-P^+dA$ and $P^-dA$ have finite squared energy on the original puncture
 and their physical $L^2$ norms agree.
@@ -20,9 +22,12 @@ second projection.
 \end{proof}
 
 \begin{proposition}[Global residual identity]\label{m2:est-error}
-\uses{m2:pole-space,m2:est-marked-residual}
-Fix the pole form $\omega_u$ with one unit incoming coefficient $u$ on the
-puncture $X$ and an asymptotically Euclidean representative $h$. Put
+\uses{m2:pole-growth,m2:est-marked-residual}
+\lean{SmoothPoincare.MasterTwo.markedPoleResidualNormEq}
+\leanok
+Fix the physical metric $h$ of the marked normal end on the puncture $X$.
+Take a supplied pole-space member $\omega_u$ with the prescribed principal
+part of one incoming coefficient $u$. Put
 $P^\pm=(1\pm *_h)/2$. Suppose that $\omega_u=d(A+a)$ for smooth
 one-forms with $a=O(r^{-3/2})$ and $da=O(r^{-5/2})$ on the marked end.
 Then $Q=P^+dA$ satisfies
@@ -31,9 +36,10 @@ Then $Q=P^+dA$ satisfies
 \]
 \end{proposition}
 \begin{proof}
-Stokes on the truncated puncture expresses the integral of $da\wedge da$
-as the flux of $a\wedge da$. The end spheres have area $O(r^3)$, so
-the flux is $O(r^{-1})$. The integral of the difference of the two
+\leanok
+Apply cutoff Stokes on the physical puncture. The derivative of the cutoff
+costs $O(r^{-1})$ on a shell of volume $O(r^4)$, so the integral error
+against $a\wedge da$ is $O(r^{-1})$. The integral of the difference of the two
 squared chiral norms of $da$ vanishes. Its chiral parts are
 $\omega_u-Q$ and $-P^-dA$. The two fields $\omega_u$ and $Q$ can
 individually have a nonzero constant term at infinity.
@@ -110,12 +116,36 @@ lies below the frontier bound. Compactness and the connectedness of
 Euclidean space exclude such a minimum.
 \end{proof}
 
+\begin{lemma}[Volume, two-form energy and harmonic projection in the actual chart]\label{m2:est-native-chart}
+\uses{m2:pole-growth,m2:est-harmonic-shell}
+\lean{SmoothPoincare.MasterTwo.signedChart_shellVolume,SmoothPoincare.MasterTwo.signedChart_formEnergy,SmoothPoincare.MasterTwo.signedChart_formSelfDual,SmoothPoincare.MasterTwo.signedMarkedProjection_harmonic,SmoothPoincare.MasterTwo.signedChart_poleShellEnergy}
+\leanok
+Let $c$ be a smooth chart of the marked puncture, with $f=c^{-1}$,
+$f^*h=e^{2\psi}g_{\rm E}$ and positive physical unit volume on the ordered
+chart frame. On each measurable shell $S$ in the chart, the pushforward of
+$dV_h$ restricted to $f(S)$ is $e^{4\psi}d^4z$ restricted to $S$.
+The squared length of any two-form in the six increasing chart components
+scales by $e^{-4\psi}$. Every constant projection of the pullback of a
+supplied closed self-dual member is harmonic on the chart target.
+\end{lemma}
+\begin{proof}
+\leanok
+Compute the Gram determinant in the Cartesian orthonormal basis, including the
+model Haar factor, and apply the area formula. The two-by-two inverse minors
+give the two-form metric. Positivity of the signed volume identifies the
+physical star with the positive coordinate star. Pull back the exterior
+derivative on chart germs. The four signed closedness equations and equality
+of mixed partials give zero Euclidean Laplacian componentwise.
+\end{proof}
+
 \begin{proposition}[Signed lower bound from a boundary net]\label{m2:est-signed}
-\uses{m2:est-error,m2:est-harmonic-shell}
+\uses{m2:est-error,m2:est-harmonic-shell,m2:est-native-chart}
+\lean{SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_integrable_volume_mean,SmoothPoincare.MasterTwo.quarticBallKernel_open_harmonic_signed_closure_lowerBound,SmoothPoincare.MasterTwo.poleSignedNetLowerBound}
+\leanok
 Retain the residual data and the same $u$. Let $\overline\Omega$ be a
 compact domain in an oriented conformally Euclidean chart of $X$. Every
-Euclidean ball of radius $\ell>0$ centered on its boundary lies in a shell
-$S$ in the chart. Take a constant Euclidean unit self-dual form $\gamma$
+open Euclidean ball of radius $\ell>0$ centered on its boundary lies in a measurable shell
+$S$ in the chart, with finite squared trial energy on its physical inverse image. Take a constant Euclidean unit self-dual form $\gamma$
 and a nonempty finite Euclidean $\eta$-net $\{z_j\}$ on the boundary. Set
 \[
  t_j=\int_S k_\ell(z-z_j)\langle Q,\gamma\rangle_{\rm E}\,d^4z .
@@ -128,6 +158,7 @@ Then everywhere on $\overline\Omega$,
 \]
 \end{proposition}
 \begin{proof}
+\leanok
 In this chart the closed self-dual form has harmonic Euclidean
 coefficients. Apply the radial mean-value formula at a boundary point
 and replace the actual scalar component by its trial component. By
@@ -140,6 +171,56 @@ propagates the lower bound inside. To obtain nonvanishing on the complete
 puncture from several domains and the end, every lower bound must hold
 for the same $u$. The test $\gamma$ can vary between domains.
 \end{proof}
+
+\begin{corollary}[The marked end and a signed cover of its complement]\label{m2:est-marked-end-cover}
+\uses{m2:pole-marked-weight,m2:est-signed}
+\lean{SmoothPoincare.MasterTwo.norm_rescaled_poleInversion_pullback,SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_norm_lower,SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_end_with_signedCover}
+\leanok
+On a compact marked manifold, a supplied member with nonzero principal part
+has a zero-free punctured coordinate ball with compact complement in the
+puncture. Suppose that inverse images of chart regions cover that entire
+complement and that the same member has a strictly positive constant
+projection throughout each region. Then the member is nowhere zero on the
+puncture. The projection direction may vary between regions.
+\end{corollary}
+\begin{proof}
+\leanok
+After multiplication by $|y|^4$, the inversion pullback of the principal
+form has exactly its original norm. The rescaled error tends to zero, so
+the rescaled field has norm greater than half that norm on a punctured ball.
+The closed complement in the original compact manifold misses the pole and
+identifies with the complementary core. A positive projection detects a
+nonzero physical form at each inverse chart point. The signed net estimate
+supplies such a projection on each domain with strictly positive margin.
+\end{proof}
+
+\begin{lemma}[Signed margins on the round chart and the native second cap]\label{m2:est-core-trial}
+\uses{m2:est-harmonic-shell,m2:est-kernel-translation}
+\lean{SmoothPoincare.MasterTwo.roundCoreTrialBracket,SmoothPoincare.MasterTwo.roundCoreTrialBracket_gt_half,SmoothPoincare.MasterTwo.roundCoreTrialChart,SmoothPoincare.MasterTwo.nativeSecondCapTrialBracket_lt_negTwentyThousand}
+\leanok
+For a constant unit six-column on the Euclidean unit ball use the shell
+$1/2<|Z|<3/2$, radius $1/4$ and net radius $1/1024$. A finite boundary net
+has all signed moments equal to one, and the bracket on the closed ball is
+$1-\sqrt{3}/4>1/2$. For the second-cap scalar test with all moments one,
+radius $1/50$, nonnegative shell and net costs and $E>13$, the bracket is
+less than $-20000$.
+\end{lemma}
+\begin{proof}
+\leanok
+Compactness yields the boundary net. Each kernel ball lies in the shell,
+whose squared unit-column energy is $5\pi^2/2$. The residual vanishes.
+Apply the signed harmonic estimate. For the second test the residual term
+alone exceeds $20001$.
+\end{proof}
+
+In the mathematical round control the same stereographic constant form has the
+prescribed reflected normal residue. The closed unit ball and the original
+marked end cover the puncture. On the nonflat pilot the actual second-cap
+trial has $E^2>191$. Its first cap contains an open product of a flat disk
+and a unit two-sphere with Weyl entry $1/3$ on the disk plane. A propagation
+argument on that region requires estimates valid in its curved geometry.
+The pilot's signed moment, flux and Weyl calculations and the geometric
+identification on the round sphere are recorded in the trial note.
 
 \begin{definition}[The marked profile and its Fourier data]\label{m2:est-graph}
 Fix profile A on the standard sphere with its original oriented

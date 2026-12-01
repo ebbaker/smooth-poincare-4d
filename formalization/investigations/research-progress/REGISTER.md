@@ -10,6 +10,10 @@
 
 [Assessment](../reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Public types and axiom checks](handoffs/ED07_E54_VERIFICATION_20261127.md) · [Continuation](../continuation-notes/AFTER_E54_RELATIVE_TRACE_AND_PHYSICAL_CAP_20261127.md)
 
+The coefficient-product milestone replayed the 69 E54 public declarations and 287 kernel constants, the exact 64-cell switch calculation, six marked HMP clients and eight physical cap clients. The three open applications above retain their separate geometric inputs. [Independent replay](../../investigations-2/reviews/COEFFICIENT_CORE_REPLAY_20261130.md) · [Rendered marks](../../investigations-2/numerics/COEFFICIENT_FIRST_BLUEPRINT_CHECKS_20261130.json)
+
+The native-chart milestone independently reran the E54 public and kernel audits, the exact 64-cell entry test, six marked HMP clients and eight Euclidean cap clients. The three open obligations above retain their original hypotheses. [Application replay](../../investigations-2/reviews/NATIVE_APPLICATION_REPLAY_20261130.md) · [First-edition blueprint checks](../../investigations-2/numerics/NATIVE_FIRST_BLUEPRINT_CHECKS_20261130.json)
+
 The 30 November nested-gain replay reproduced the 69 E54 type and axiom pairs, the 287 kernel declarations and the three owners’ geometric tests. [Two-edition handoff](../../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md) · [Independent first-edition checks](../../investigations-2/reviews/NESTED_GAIN_AND_HARMONIC_SHELL_20261130.md)
 
 ## Edition 07 · FOT-E53 · 27 November 2026

@@ -1,6 +1,6 @@
 # Lean formalization
 
-The [current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md) covers regularity of the original compact negative field, the marked harmonic shell estimate, all six master-2 owners and the three E54 suppliers.
+The [current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_COEFFICIENT_PRODUCT_20261130.md) records the original annular coefficient-product estimate, the compact-core trials for specified marked members and the three E54 application checks.
 
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth

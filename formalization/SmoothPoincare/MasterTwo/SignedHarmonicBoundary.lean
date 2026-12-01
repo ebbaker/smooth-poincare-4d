@@ -87,12 +87,12 @@ theorem harmonic_le_on_closure_of_le_on_frontier {Ω : Set BallKernelSpace}
 
 /-- The signed estimate for the whole closure in one chart. The test vector is fixed
 on the domain, and harmonicity is imposed on an open chart region containing both
-the closure and the closed test balls centered on its frontier. -/
-theorem quarticBallKernel_harmonic_signed_closure_projection_lowerBound
+the closure and the open test balls centered on its frontier. -/
+theorem quarticBallKernel_open_harmonic_signed_closure_lowerBound
     {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V]
     {ℓ η E H : ℝ} (hℓ : 0 < ℓ) {S Ω U : Set BallKernelSpace} (hS : MeasurableSet S)
     (hΩ : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hDomain : closure Ω ⊆ U)
-    (hBalls : ∀ x ∈ frontier Ω, closedBall x ℓ ⊆ U)
+    (hBalls : ∀ x ∈ frontier Ω, ball x ℓ ⊆ U)
     (hCover : ∀ x ∈ frontier Ω, ball x ℓ ⊆ S)
     {w Q : BallKernelSpace → V} {γ : V} (hγ : ‖γ‖ = 1)
     (hHarmonic : InnerProductSpace.HarmonicOnNhd (fun z => ⟪w z, γ⟫) U)
@@ -111,8 +111,38 @@ theorem quarticBallKernel_harmonic_signed_closure_projection_lowerBound
     (hHarmonic.mono (subset_closure.trans hDomain)) (hc.mono hDomain)
   refine quarticBallKernel_signed_boundary_projection_lowerBound hℓ hS hCover hγ hQ hR
     hE hH (fun x hx => ?_) net hne hnet
-  exact (quarticBallKernel_harmonic_mean hℓ
-    (hHarmonic.mono (ball_subset_closedBall.trans (hBalls x hx))) (hc.mono (hBalls x hx))).2
+  let B := ball x ℓ
+  have hle : (volume : Measure BallKernelSpace).restrict B ≤ volume.restrict S :=
+    Measure.restrict_mono_set _ (hCover x hx)
+  have hW : MemLp w 2 (volume.restrict B) := by
+    change MemLp (w - Q) 2 _ at hR
+    simpa only [sub_add_cancel] using (hR.add hQ).mono_measure hle
+  let : IsFiniteMeasure ((volume : Measure BallKernelSpace).restrict B) :=
+    ⟨by rw [Measure.restrict_apply_univ]; exact measure_ball_lt_top⟩
+  exact (quarticBallKernel_mean_of_integrable_volume_mean hℓ x
+    ((hW.inner_const γ).integrable (by norm_num)) (fun _ hr =>
+      harmonicBall_volume_mean (hHarmonic.mono (hBalls x hx)) hr)).2
+
+/-- The closed-test-ball specialization. -/
+theorem quarticBallKernel_harmonic_signed_closure_projection_lowerBound
+    {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V]
+    {ℓ η E H : ℝ} (hℓ : 0 < ℓ) {S Ω U : Set BallKernelSpace} (hS : MeasurableSet S)
+    (hΩ : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hDomain : closure Ω ⊆ U)
+    (hBalls : ∀ x ∈ frontier Ω, closedBall x ℓ ⊆ U)
+    (hCover : ∀ x ∈ frontier Ω, ball x ℓ ⊆ S)
+    {w Q : BallKernelSpace → V} {γ : V} (hγ : ‖γ‖ = 1)
+    (hHarmonic : InnerProductSpace.HarmonicOnNhd (fun z => ⟪w z, γ⟫) U)
+    (hQ : MemLp Q 2 (volume.restrict S))
+    (hR : MemLp (fun z => w z - Q z) 2 (volume.restrict S))
+    (hE : Real.sqrt (∫ z in S, ‖w z - Q z‖ ^ 2) ≤ E)
+    (hH : Real.sqrt (∫ z in S, ‖Q z‖ ^ 2) ≤ H)
+    (net : Finset (frontier Ω)) (hne : net.Nonempty)
+    (hnet : ∀ x ∈ frontier Ω, ∃ y ∈ net, dist x (y : BallKernelSpace) ≤ η) :
+    ∀ x ∈ closure Ω,
+      net.inf' hne (fun y => quarticBallKernelShellMoment ℓ S (fun z => ⟪Q z, γ⟫) y) -
+        (Real.sqrt (24 / 5) / (Real.pi * ℓ ^ 2)) * E -
+        η * (Real.sqrt (96 / 5) / (Real.pi * ℓ ^ 3)) * H ≤ ⟪w x, γ⟫ :=  quarticBallKernel_open_harmonic_signed_closure_lowerBound hℓ hS hΩ hb hDomain
+    (fun x hx => ball_subset_closedBall.trans (hBalls x hx)) hCover hγ hHarmonic hQ hR hE hH net hne hnet
 
 /-- The chart's conformal measure and covariant two-form length formulas give the
 Euclidean shell inputs to the closure estimate. The residual bound is global in

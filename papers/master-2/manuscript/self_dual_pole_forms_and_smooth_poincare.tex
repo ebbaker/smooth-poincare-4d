@@ -57,7 +57,9 @@ its complete link on a regular tube boundary. A strict bound at one
 scale characterizes an embedded collar. On the independent surface
 route, branched covers give a lower bound on the number of moves from
 a Seifert push-in to a genus-two surface admitting a specified marked
-surgery.
+surgery. A directed sequence of framed disk transfers gives a criterion
+for a knot to obstruct every standard negative stabilization of a
+homotopy sphere in whose puncture it bounds a disk.
 \end{abstract}
 
 \section{The problem on a fixed smooth sphere}
@@ -101,6 +103,63 @@ constant self-dual forms of \(\mathbb R^4\) form a three-dimensional
 space of pole forms. Each nonzero member vanishes nowhere. They play the part of the differential \(dz\) on the
 Riemann sphere, which has a double pole at infinity and no zeros, and
 whose primitive is the coordinate.
+
+The extension across the marked point in the pole-space argument uses a
+local fact about integrable chiral fields. We give the estimate behind
+the regularity statement, since the input at the pole is only a
+distributional solution.
+
+\begin{lemma}[Regularity of a weak chiral field]\label{lem:weak-chiral}
+Let \(F\) be a locally integrable two-form on a smooth oriented Riemannian
+four-manifold without boundary. Suppose \(*F=-F\) almost everywhere and
+\(\int d\beta\wedge F=0\) for every smooth compactly supported one-form
+\(\beta\). Then \(F\) has a unique smooth closed anti-self-dual
+representative for Riemannian volume. The conclusion for positive
+chirality follows by reversing orientation.
+\end{lemma}
+\begin{proof}
+In a positive coordinate chart write
+\(dx^i\wedge dx^j\wedge F=K_{ij}\,d^4x\). These densities include the
+volume Jacobian when the wedge is expressed using the metric. The weak
+equation gives \(\sum_n\partial_n K_{nm}=0\) for each \(m\). To recover
+all the components from these four equations, fix a Euclidean unit
+frequency covector \(\theta\). The map
+\[
+ B_\theta u=\sqrt2 P^-(\theta\wedge u)
+\]
+carries the metric orthogonal complement of \(\theta\) isometrically
+onto \(\Lambda^-\) up to the factor \(|\theta|_g\).
+Indeed the wedge of two forms \(\theta\wedge u,\theta\wedge v\)
+vanishes, so twice the inner product of their negative projections
+equals the full inner product. Both spaces have dimension three.
+For \(T=dx^i\wedge dx^j\), write \(w=\sum_m w_m dx^m\), where
+\(w=|\theta|_g^{-2}B_\theta^*(\sqrt2 P^-T)\).
+Then \(P^-(\theta\wedge w)=P^-T\). Wedging with \(F\) gives
+\(K_{ij}=\sum_{n,m}\theta_n w_m K_{nm}\). The \(w_m\) depend smoothly
+on position and direction with uniformly bounded spatial derivatives
+on any compact chart ball times the unit sphere.
+
+For a smooth amplitude \(a(x,\theta)\) with fixed compact spatial
+support, use \(a w_m e^{-2\pi i r\theta\cdot x}dx^m\) as a test and
+sum over \(m\). With \(\theta\) held fixed in each Fourier transform,
+\[
+  2\pi i r\,\widehat{aK_{ij}}(r\theta)
+   =\sum_{m,n}\widehat{\partial_n(a w_m)K_{nm}}(r\theta).
+\]
+For a cutoff \(a=\chi\) this bounds \(r|\widehat{\chi K_{ij}}|\)
+by a fixed multiple of the sum of the \(L^1\) norms of the rows on a
+larger chart ball. Together with the \(L^1\) bound at low frequency,
+it gives \(\chi K_{ij}\in H^{-2}\), since
+\((1+|\xi|^2)^{-3}\) is integrable in four dimensions. Each amplitude
+on the right is again smooth on the same compact support times the
+direction sphere. Iteration yields \(O((1+|\xi|)^{-N})\) for every
+\(N\), uniformly in direction. Fourier inversion with \(N>j+4\)
+gives a \(C^j\) representative. Taking \(\chi=1\) locally identifies
+all six coefficients of \(F\) almost everywhere there. The smooth
+representatives agree on overlaps by full support of Riemannian volume.
+Their weak closure becomes pointwise closure, and chirality extends
+by continuity. The same full-support argument gives uniqueness.
+\end{proof}
 
 \begin{proposition}[Pole space]\label{prop:pole}
 For every smooth conformal class \(c\) on \(M\) and every \(p\in M\),
@@ -147,11 +206,19 @@ The other two exponents occur for $d(r^{-2})$ and a constant covector.
 
 Use $W^{k,2}_\delta$ with each $j$th derivative weighted by
 $r^{j-\delta}$ in $L^2(r^{-4}d^4x)$ for $0\le j\le k$ on the end.
-In the logarithmic radius variable $rD$ converges with all derivatives
-to a translation-invariant elliptic operator. The weighted Fredholm and
-stability theorems of
+In the logarithmic radius \(z=\log(r/R_0)\), \(rD\) converges with all
+derivatives to a translation-invariant elliptic operator. Multiplication
+by \(r\) takes the target weight from \(\delta-1\) to \(\delta\).
+The factor \(e^{-\delta z}\) in the resulting cylindrical norm gives
+cylindrical weight \(-\delta\): a limiting mode \(e^{i\lambda z}\)
+has Cartesian exponent \(q=i\lambda\) and
+\(\operatorname{Re}q=-\operatorname{Im}\lambda\).
+The weighted Fredholm and stability theorems of
 Lockhart and McOwen \cite[Theorem~6.2 and Lemma~7.1]{LockhartMcOwen1985Elliptic} apply on $-3<\delta<0$.
-At the midpoint, a kernel one-form $a$ satisfies $a=O_\infty(r^{-3/2})$
+A represented weak kernel one-form satisfies the Hodge Laplace
+equation distributionally by the same square identity, so interior
+elliptic regularity gives a smooth representative. At the midpoint it
+satisfies $a=O_\infty(r^{-3/2})$
 by uniform elliptic estimates on rescaled annuli. Since $da$ is
 self-dual, $\int_{r<T}|da|^2=\int_{r=T}a\wedge da=O(T^{-1})$.
 Thus $a=dF$ by $H^1(X)=0$. The bound on $dF$ gives a limit along
@@ -165,8 +232,9 @@ function $f$ vanishes. Thus the anti-self-dual form $\zeta$ is closed,
 with compact norm $O(|y|^{-5/2})$. More generally a closed chiral form
 of compact norm $O(|y|^{-b})$, $b<3$, is removable: cutting it off at
 $\epsilon$ gives a distributional closedness error $O(\epsilon^{3-b})$.
-Chirality gives coclosedness and elliptic regularity gives smoothness.
-As $H^2(M)=0$, such a form vanishes. The weighted operator
+The extension is locally integrable, and the weak wedge identity
+now holds across the point. Lemma~\ref{lem:weak-chiral} upgrades this
+same field to a smooth representative. As $H^2(M)=0$, such a form vanishes. The weighted operator
 $D:W^{1,2}_\delta\to L^2_{\delta-1}$ is therefore invertible at the
 midpoint and throughout $(-3,0)$ by stability.
 
@@ -425,7 +493,11 @@ The strict condition below is \(m(H,v)>0\). Replacing \(v\) by \(bv\),
 with \(b>0\), replaces \(Q\) by \(Q/b\) and an invariant probability
 \(\mu\) by
 \(b\mu/\int_H b\,d\mu\). The means are divided by the positive
-factor \(\int_H b\,d\mu\), so the sign test is independent of the clock.
+factor \(\int_H b\,d\mu\), so the sign test is independent of the clock. Indeed an invariant law integrates \(Qf\) to zero for every
+smooth \(f\). The displayed reweighting then integrates \((Q/b)f\) to
+zero and hence is invariant for the rescaled flow, by applying this
+identity to \(f\) composed with that flow at each time. Reweighting by
+\(1/b\) is the inverse.
 
 \subsection*{Least action and contact type}
 
@@ -943,13 +1015,86 @@ normalization by \(q^*(p)\) gives equality. The opposite inequality
 is the dual norm bound. For a zero minimum, \(p=0\) achieves equality.
 \end{proof}
 
-On the original prepared twisted tube a disk attachment can meet every
-old equatorial orbit while a retained latitude still carries a negative
-invariant probability. Subsequent motions can even clear a chosen
-return disk while a negative periodic orbit closes beyond it.
-Appendix~\ref{sec:twisted-example} gives the construction and its scope.
-The recognition criterion requires one enclosing ball with an estimate
-on its entire boundary for each smooth type.
+\subsection*{Invariant area on a return annulus}
+
+A negative invariant probability can be supported on an entire family
+of trajectories even when several selected closed orbits have positive
+action. To compute such a probability, let \(R\) be the complete
+characteristic return on a compact section annulus
+\(\mathcal B=(\mathbb R/2\pi\mathbb Z)\times[s,v]\), \(0<s<v\),
+and assume \(R\mathcal B=\mathcal B\). In the section coordinates
+\((\psi,h)\) use the primitive \(-h\,d\psi\) and normalized area
+\(dm=d\psi\,dh/(2\pi(v-s))\). Write \(A(z)\) for the raw primitive
+integral and \(T(z)>0\) for the elapsed physical return time. The
+characteristic transport preserves the restricted two-form and hence
+\(m\). Integrating time along the trajectories from \(z\) to \(Rz\)
+with initial measure \(m\), then dividing by \(\int T\,dm\), defines
+an invariant probability. Indeed the outgoing and incoming boundary
+terms cancel by \(R_*m=m\). Its action is \(\int A\,dm/\int T\,dm\).
+
+There is a useful formula when the reference passages are height
+shears and the boundary is edited by successive Hamiltonian motions
+in coordinates following the reference drift. Suppose each motion
+preserves both exterior edges during the passage. For one motion
+generated by an autonomous \(G(\psi,h)\) over unit parameter time,
+the material velocity is \((G_h,-G_\psi)\). Its additional primitive
+integral in these coordinates is
+\(\int_0^1(G-hG_h)(\Phi_G^\tau z)\,d\tau\).
+Pullback through the reference drift also gives its primitive potential
+at the true exit minus its value at the inlet. In the full integral
+these are the drift contributions evaluated at the corresponding
+changed heights. Since the entering area law is \(m\) at each stage,
+the expectation of each drift contribution agrees with its reference
+expectation. With \(\bar G(h)\) denoting angular mean,
+\[
+ \int_{\mathcal B}(A-A_{\rm ref})\,dm
+   =\sum_G\left(2\int_{\mathcal B}G\,dm
+          -\frac{v\bar G(v)-s\bar G(s)}{v-s}\right).
+\]
+Indeed each material flow preserves area and integration by parts gives
+\(\int(G-hG_h)\,dm\) in the displayed form. A change of ambient primitive
+adds a section coboundary, which integrates to zero on \(\mathcal B\).
+
+The
+\href{../08_last_circle_proof/last_circle_and_smooth_recognition.pdf}{companion
+last-circle paper} realizes this situation on a parametrized enclosing
+ball in the prepared twisted tube of Appendix~\ref{sec:twisted-example}.
+At the lower height \(s\), the reference pulse agrees with its scalar
+profile for every phase up to the limiting circle. Smoothness continues
+the actual two-visit return through that circle. The positive \(R\)
+resonance and both selected \(L\) returns can all have positive action
+on the same ball. A further localized motion has material generator
+\(C+\varepsilon\cos\psi\) on a full neighborhood of an interior
+height \(u\). There its unit flow adds \(\varepsilon\sin\psi\) to \(h\),
+so the original subannulus above \(u\) exchanges
+\(\int_0^\pi\varepsilon\sin\psi\,d\psi=2\varepsilon\) of unnormalized
+section area each way with its complement. The larger \(\mathcal B\)
+is invariant. On the marked example its reference mean raw action
+is \(<-1303P/960\), where \(P>0\) is the oriented zero-circle period.
+The two compact insertions contribute less than \(P/4\) and \(P/8\)
+in absolute value by the formula above. Hence
+\(\int_{\mathcal B}A\,dm<-943P/960\), also on the specimen with
+positive actions on both edge circles.
+
+The real angle lift explains how a periodic orbit just across the lower
+edge can change its action on these same preparations. In the second
+insertion let the generator be affine, \(C+\gamma(h-s)\), near \(s\).
+Tune the edge rotation to \(2\pi m/q\) per pair with \((m,q)=1\).
+For the real \(q\)-pair angular displacement the height derivative
+there is \(q\) times the strictly negative reference twist, while
+the slope derivative is \(q\). The implicit function theorem therefore
+solves the displacement equation \(2\pi m\) by a periodic graph of
+heights strictly below \(s\) for a sufficiently small negative
+detuning. On this closed
+graph, exactness \(dA^{(q)}=(R^q)^*(-h\,d\psi)+h\,d\psi\) gives zero
+integral of the terminal minus the initial height. Some point closes in
+both coordinates. On a common narrow plateau, changing \(\gamma\) by
+\(-2\pi K\) for an integer \(K\) leaves those projected section points
+fixed and adds \(2\pi K s\) per pair to \(G-hG_h\). Thus the same
+section cycle gains exactly \(2\pi q K s\) in closed action. This
+changes the sign on that cycle while the complete annulus still
+suspends to a negative invariant probability. The construction tests
+the specified ball in the recognition criterion.
 
 \subsection*{Consequences for embedded surfaces}
 
@@ -985,6 +1130,54 @@ would strongly fill a tight contact sphere, hence the standard one;
 ordinary slice disk \cite[Corollaries~3.3, 3.8]{GeigesZehmisch2013Ball}.
 The hypothesis is a ribbon disk for the specified \(K_0\).
 Its existence remains open.
+
+\subsection*{A signed disk obstruction that survives negative stabilization}
+
+The preceding genus comparison tests a fixed puncture against the
+standard ball. A disk comparison can persist after connected sum.
+Let \(W_p=\#^p\overline{\mathbb{CP}}^{\,2}\), with \(W_0=S^4\), and
+write \(H_p(A)\) for a smooth null-homologous disk for the signed knot
+\(A\) in a coordinate puncture of \(W_p\).
+
+\begin{corollary}\label{cor:negative-sum-disk}
+Suppose \(A=A_0\to A_1\to\cdots\to A_r=B\) is a path of
+orientation-preserving zero-surgery identifications. On the diagram of
+\(A_{i-1}\) let the pullback of the zero-framed meridian of \(A_i\)
+be an unknot of framing \(-d_i\), \(d_i\ge0\).
+If the positive even Steenrod-square coordinate \(s^{\mathrm{Sq}^1}_+(B)\)
+is positive, \(H_p(A)\) fails for every \(p\ge0\).
+Consequently, if \(A\) bounds a smooth disk in a coordinate puncture
+of an oriented smooth homotopy sphere \(\Sigma\), then
+\(\Sigma\#W_p\) and \(W_p\) are not orientation-preservingly
+diffeomorphic for any \(p\ge0\).
+\end{corollary}
+\begin{proof}
+Cap the pulled-back unknot with its disk and tube the disk to one line
+in each of \(d_i\) positive projective planes. Its relative square
+is \(+d_i\). The signed trace embedding therefore carries
+\(H_p(A_{i-1})\) to \(H_{p+d_i}(A_i)\)
+\cite[Lemma~3.5]{Nakamura2023TraceEmbeddings}. Iteration would give a
+null-class disk for \(B\) in the puncture of \(W_{p+\sum_i d_i}\).
+Removing a small interior ball about a point of that disk gives an
+oriented annulus from the unknot to \(B\). Its Euler characteristic
+and its homology class are zero. The even adjunction inequality yields
+\(s^{\mathrm{Sq}^1}_+(B)\le0\)
+\cite[Theorem~1]{Ren2026SpatialAdjunction}. Finally, every disk in a
+homotopy-sphere puncture has relative class zero. Summing away from it
+and straightening the image of the marked coordinate ball under a
+proposed diffeomorphism would give the excluded \(H_p(A)\).
+\end{proof}
+
+For \(B\) the signed green friend of \(17nh_{0010647}\), the measured
+coordinate is \(2\). The signed one-edge transfer recovers the seed's
+nonsliceness, proved using the super-special surgery presentation in
+\cite[Theorem~1.1]{NiedbalaGiraudin2026Slice}. Signed paths in the
+\href{../09_embedded_surface_disproof/embedded_surfaces_and_exotic_spheres.pdf}{companion
+surface paper} extend the exclusion to all six friends in its
+length-five search. Those applications depend on the recorded
+peripheral identifications and invariant value. To apply the closed
+conclusion one still needs a disk for one of these signed boundaries
+in a specified homotopy-sphere puncture.
 
 \section{An exact error identity and a signed local test}
 
@@ -1029,10 +1222,24 @@ most $\|k\|_2 E$ by the conformal invariance of the middle-degree norm.
 Translate that trial kernel to the nearest net point, extending its
 trial scalar by zero off $S$. Cauchy--Schwarz bounds the translation
 error by $\eta\|\partial_e k\|_2\|Q\|_{L^2(S,h)}$, where $e$ is the
-unit translation direction. Radial integration (the mean of each squared
-coordinate on $S^3$ is $1/4$) gives the two constants in
-\eqref{eq:signed}. The harmonic minimum principle extends the boundary
-bound to the domain.
+unit translation direction. To compute both losses set
+\(y=|z|^2/\ell^2\); the radial volume is \(\pi^2\ell^4y\,dy\).
+Then \(12\int_0^1y(1-y)^2\,dy=1\) gives mass one, and
+\[
+ \|k\|_2^2=\frac{144}{\pi^2\ell^4}\int_0^1y(1-y)^4\,dy
+          =\frac{24}{5\pi^2\ell^4},\qquad
+ \|\partial_e k\|_2^2=
+  \frac{48^2}{4\pi^2\ell^6}\int_0^1 y^2(1-y)^2\,dy
+          =\frac{96}{5\pi^2\ell^6}.
+\]
+The \(1/4\) is the mean of the squared directional cosine on \(S^3\).
+The kernel is \(C^1\) across its support boundary. Integrating its
+directional derivative along a translation segment and using the
+triangle inequality in \(L^2\) gives the stated finite-displacement
+bound. The harmonic minimum principle on each component extends the
+frontier bound to the closure. The argument needs only a measurable
+shell containing the open kernel balls, with the closed balls in the
+harmonicity region. The shell itself can have an irregular boundary.
 \end{proof}
 
 The error is accessible without knowing $a$. For example, take a trial
@@ -1845,7 +2052,28 @@ its one disk and four bands lift to a zero-handle and four two-handles
 of \(s\) and \(|s(K)|\le2g_4(K)\) now give \(g_4(K)=2\)
 \cite[Theorems~1--2]{Rasmussen2010Slice}. A punctured torus in the
 original marked puncture would therefore distinguish its smooth type.
-The relevant target \(G\)
+
+For this signed knot the genus also tests definite stabilization. Write
+\(s_\Sigma=s_{\rm las}(\Sigma;0)\) for the rational zero-class invariant
+of the closed native sphere. Any connected oriented spanning surface
+\(F\) in its puncture has relative square zero in the Seifert framing.
+The ball normalization and the interior connected-sum formula give
+relative value \(s_\Sigma+1+s(K)\). Subtracting the single boundary
+component in the genus inequality gives
+\[
+                 2g(F)\ \ge\ s_\Sigma+4 .
+\]
+If \(\Sigma\#W_p\cong W_p\) with orientation for some \(p\ge1\),
+the zero-class value of \(W_p\) is zero, by additivity and the value
+on one negative projective plane. The same formula applied to
+\(\Sigma\#W_p\) gives \(s_\Sigma=0\). The lower bound and the
+genus-two surface in the boundary collar then give genus exactly two
+in the native puncture. This is an obstruction from a positive-genus
+surface, independent of the disk hypothesis in
+Corollary~\ref{cor:negative-sum-disk}
+\cite[Proposition~1.14, Theorem~4.11 and Corollary~4.15]{RenWillis2024Khovanov}.
+
+To produce a genus saving by the marked surgery, the target \(G\)
 must miss the auxiliary belt and meet the chosen original tube in
 exactly one product annulus on a trivial arc with radial ends.
 Its cut surface must be connected, and the other original cap and
@@ -2214,6 +2442,19 @@ serving settings for the lead were unavailable. The boundary estimates
 and constructions are mathematical proofs under their stated geometric
 hypotheses. Existence of a suitable ball or a relative removal on
 every smooth type remains open.
+
+The 30 November manuscript comparison through \texttt{fa997b9},
+including the subsequent scalar-interface derivation on its working
+tree, was prepared for Edward B. Baker III with OpenAI Codex assistance.
+Actual serving variant and effort were unavailable. The compact-manifold
+weak-field recurrence and its smooth representative, the least-action
+variational formula in the physical clock, and the measured quartic
+shell inequality have proofs in the second formal edition under their
+respective inputs. The enclosing-ball suspension and the outer
+whole-turn comparison have independent analytical replays on the fixed
+marked preparation. The full weighted inverse on a general marked
+puncture retains separate analytic and topological inputs in Lean.
+
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

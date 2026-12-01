@@ -1,6 +1,6 @@
 # Continue the master-2 formalization
 
-**Current handoff, 30 November 2026.** The [compact flux and enclosing-frontier handoff](WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) gives the next variable-coefficient step and the six owners’ applications, with the first master retained at E54. The earlier prompt below records the setup.
+**Current handoff, 30 November 2026.** The [coefficient product and core trials](WHOLE_FORMALIZATION_AFTER_COEFFICIENT_PRODUCT_20261130.md) give the next annular supplier, the nonflat and round E03 results, the six owner records and the three E54 routes.
 
 ## Original setup handoff
 

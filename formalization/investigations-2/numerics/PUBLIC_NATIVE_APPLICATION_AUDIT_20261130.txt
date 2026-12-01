@@ -1,0 +1,1744 @@
+SmoothPoincare.MasterTwo.annularFlatGraph : ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+  ContDiff ℝ (↑⊤) w →
+    HasCompactSupport w →
+      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w ≤
+          1 *
+            (SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) +
+              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ w)
+'SmoothPoincare.MasterTwo.annularFlatGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.annularFlatGraph_sq : ∀ (n : ℕ) {w : SmoothPoincare.MasterTwo.AnnularColumn},
+  ContDiff ℝ (↑⊤) w →
+    HasCompactSupport w →
+      SmoothPoincare.MasterTwo.annularSobolevNorm (n + 1) Set.univ w ^ 2 =
+        SmoothPoincare.MasterTwo.annularSobolevNorm n Set.univ
+              (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ^
+            2 +
+          SmoothPoincare.MasterTwo.annularSobolevNorm 0 Set.univ w ^ 2
+'SmoothPoincare.MasterTwo.annularFlatGraph_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] (f : E → ℝ), SmoothPoincare.MasterTwo.coefficientDerivatives f [] = f
+'SmoothPoincare.MasterTwo.coefficientDerivatives.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] (f : E → ℝ) (v : E) (vs : List E),
+  SmoothPoincare.MasterTwo.coefficientDerivatives f (v :: vs) = fun u =>
+    (fderiv ℝ (SmoothPoincare.MasterTwo.coefficientDerivatives f vs) u) v
+'SmoothPoincare.MasterTwo.coefficientDerivatives.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] (f : E → ℝ) (x : List E),
+  SmoothPoincare.MasterTwo.coefficientDerivatives f x =
+    match (motive := List E → E → ℝ) x with
+    | [] => f
+    | v :: vs => fun u => (fderiv ℝ (SmoothPoincare.MasterTwo.coefficientDerivatives f vs) u) v
+'SmoothPoincare.MasterTwo.coefficientDerivatives.eq_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator.eq_1 : ∀ (u : SmoothPoincare.MasterTwo.AnnularColumn)
+  (y : SmoothPoincare.MasterTwo.PoleModel),
+  SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator u y =
+    SmoothPoincare.MasterTwo.markedFourRows SmoothPoincare.MasterTwo.flatCartesianGram 0 (u y)
+      (SmoothPoincare.MasterTwo.rescaledOrdinaryJet u y)
+'SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator_eq_flatWeightedD0 : ∀
+  {w : SmoothPoincare.MasterTwo.AnnularColumn},
+  ContDiff ℝ (↑⊤) w → SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w = SmoothPoincare.MasterTwo.flatWeightedD0 w
+'SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator_eq_flatWeightedD0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                DifferentialGeometry.SmoothRiemannianMetric I M → SmoothPoincare.MasterTwo.SmoothPoleChart I M p → Type
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.absorptionSmall : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C), self.coefficientConstant * self.tolerance ≤ 1 / 2
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.absorptionSmall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.casesOn : {H : Type u_2} →
+  {M : Type u_3} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {motive : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → Sort u_1} →
+                      (t : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C) →
+                        ((cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ) →
+                            (cutoffNonneg : 0 ≤ cutoffConstant) →
+                              (embedNonneg : 0 ≤ embedConstant) →
+                                (radiusFloorPos : 0 < radiusFloor) →
+                                  (tolerancePos : 0 < tolerance) →
+                                    (coefficientNonneg : 0 ≤ coefficientConstant) →
+                                      (absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2) →
+                                        (coefficientProduct :
+                                            ∀ R ≥ radiusFloor,
+                                              SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                                ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                  ContDiff ℝ (↑⊤) w →
+                                                    HasCompactSupport w →
+                                                      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                              (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                w) +
+                                                            coefficientConstant * tolerance *
+                                                              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1)
+                                                                Set.univ w) →
+                                          (commutator :
+                                              ∀ R ≥ radiusFloor,
+                                                SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                                  ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                    (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                                                        ContDiffAt ℝ (↑⊤) u y) →
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                (SmoothPoincare.MasterTwo.annularCut
+                                                                  (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                                                              SmoothPoincare.MasterTwo.annularCut
+                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                                                                (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                  u)) +
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.annularCut
+                                                              (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+                                                        cutoffConstant *
+                                                          if h : 0 < ↑n then
+                                                            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                              (SmoothPoincare.MasterTwo.annularCut
+                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                  ⟨↑n - 1, ⋯⟩)
+                                                                u)
+                                                          else
+                                                            SmoothPoincare.MasterTwo.annularSobolevNorm 0
+                                                              SmoothPoincare.MasterTwo.rescaledAnnulus u) →
+                                            (innerEmbedding :
+                                                ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                  ContDiff ℝ (↑⊤) w →
+                                                    HasCompactSupport w →
+                                                      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                                                          √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                                                            embedConstant *
+                                                              SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ
+                                                                w) →
+                                              motive
+                                                { cutoffConstant := cutoffConstant, embedConstant := embedConstant,
+                                                  coefficientConstant := coefficientConstant,
+                                                  radiusFloor := radiusFloor, tolerance := tolerance,
+                                                  cutoffNonneg := cutoffNonneg, embedNonneg := embedNonneg,
+                                                  radiusFloorPos := radiusFloorPos, tolerancePos := tolerancePos,
+                                                  coefficientNonneg := coefficientNonneg,
+                                                  absorptionSmall := absorptionSmall,
+                                                  coefficientProduct := coefficientProduct, commutator := commutator,
+                                                  innerEmbedding := innerEmbedding }) →
+                          motive t
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.casesOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientConstant : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → ℝ
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientNonneg : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C), 0 ≤ self.coefficientConstant
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientNonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientProduct : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C),
+  ∀ R ≥ self.radiusFloor,
+    SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R self.tolerance →
+      ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+        ContDiff ℝ (↑⊤) w →
+          HasCompactSupport w →
+            tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                  self.coefficientConstant * self.tolerance *
+                    SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.coefficientProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.commutator : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C),
+  ∀ R ≥ self.radiusFloor,
+    SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R self.tolerance →
+      ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+        (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                    (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                  SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                    (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+            self.cutoffConstant *
+              if h : 0 < ↑n then
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+              else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.ctorIdx : {H : Type u_1} →
+  {M : Type u_2} →
+    {inst : TopologicalSpace H} →
+      {inst_1 : TopologicalSpace M} →
+        {inst_2 : ChartedSpace H M} →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            {inst_3 : IsManifold I (↑⊤) M} →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → ℕ
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.ctorIdx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffConstant : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → ℝ
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffNonneg : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C), 0 ≤ self.cutoffConstant
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.cutoffNonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedConstant : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → ℝ
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedNonneg : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C), 0 ≤ self.embedConstant
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.embedNonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.innerEmbedding : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+  ContDiff ℝ (↑⊤) w →
+    HasCompactSupport w →
+      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+          √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+            self.embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.innerEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    (cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ) →
+                      0 ≤ cutoffConstant →
+                        0 ≤ embedConstant →
+                          0 < radiusFloor →
+                            0 < tolerance →
+                              0 ≤ coefficientConstant →
+                                coefficientConstant * tolerance ≤ 1 / 2 →
+                                  (∀ R ≥ radiusFloor,
+                                      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                        ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                          ContDiff ℝ (↑⊤) w →
+                                            HasCompactSupport w →
+                                              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                    (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                                                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                                                    coefficientConstant * tolerance *
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w) →
+                                    (∀ R ≥ radiusFloor,
+                                        SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                          ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                                            (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                                                ContDiffAt ℝ (↑⊤) u y) →
+                                              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                    (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                        (SmoothPoincare.MasterTwo.annularCut
+                                                          (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                                                      SmoothPoincare.MasterTwo.annularCut
+                                                        (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                                                        (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                                                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                    (SmoothPoincare.MasterTwo.annularCut
+                                                      (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+                                                cutoffConstant *
+                                                  if h : 0 < ↑n then
+                                                    SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                      (SmoothPoincare.MasterTwo.annularCut
+                                                        (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+                                                  else
+                                                    SmoothPoincare.MasterTwo.annularSobolevNorm 0
+                                                      SmoothPoincare.MasterTwo.rescaledAnnulus u) →
+                                      (∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                          ContDiff ℝ (↑⊤) w →
+                                            HasCompactSupport w →
+                                              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                                                  √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                                                    embedConstant *
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w) →
+                                        SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.inj : ∀ {H : Type u_1} {M : Type u_2}
+  {inst : TopologicalSpace H} {inst_1 : TopologicalSpace M} {inst_2 : ChartedSpace H M}
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} {inst_3 : IsManifold I (↑⊤) M} {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ} {cutoffNonneg : 0 ≤ cutoffConstant}
+  {embedNonneg : 0 ≤ embedConstant} {radiusFloorPos : 0 < radiusFloor} {tolerancePos : 0 < tolerance}
+  {coefficientNonneg : 0 ≤ coefficientConstant} {absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2}
+  {coefficientProduct :
+    ∀ R ≥ radiusFloor,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+        ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+          ContDiff ℝ (↑⊤) w →
+            HasCompactSupport w →
+              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                    coefficientConstant * tolerance * SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w}
+  {commutator :
+    ∀ R ≥ radiusFloor,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+        ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+          (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                      (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                    SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+              cutoffConstant *
+                if h : 0 < ↑n then
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+                else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u}
+  {innerEmbedding :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w}
+  {cutoffConstant_1 embedConstant_1 coefficientConstant_1 radiusFloor_1 tolerance_1 : ℝ}
+  {cutoffNonneg_1 : 0 ≤ cutoffConstant_1} {embedNonneg_1 : 0 ≤ embedConstant_1} {radiusFloorPos_1 : 0 < radiusFloor_1}
+  {tolerancePos_1 : 0 < tolerance_1} {coefficientNonneg_1 : 0 ≤ coefficientConstant_1}
+  {absorptionSmall_1 : coefficientConstant_1 * tolerance_1 ≤ 1 / 2}
+  {coefficientProduct_1 :
+    ∀ R ≥ radiusFloor_1,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance_1 →
+        ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+          ContDiff ℝ (↑⊤) w →
+            HasCompactSupport w →
+              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                    coefficientConstant_1 * tolerance_1 *
+                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w}
+  {commutator_1 :
+    ∀ R ≥ radiusFloor_1,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance_1 →
+        ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+          (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                      (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                    SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+              cutoffConstant_1 *
+                if h : 0 < ↑n then
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+                else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u}
+  {innerEmbedding_1 :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant_1 * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w},
+  { cutoffConstant := cutoffConstant, embedConstant := embedConstant, coefficientConstant := coefficientConstant,
+        radiusFloor := radiusFloor, tolerance := tolerance, cutoffNonneg := cutoffNonneg, embedNonneg := embedNonneg,
+        radiusFloorPos := radiusFloorPos, tolerancePos := tolerancePos, coefficientNonneg := coefficientNonneg,
+        absorptionSmall := absorptionSmall, coefficientProduct := coefficientProduct, commutator := commutator,
+        innerEmbedding := innerEmbedding } =
+      { cutoffConstant := cutoffConstant_1, embedConstant := embedConstant_1,
+        coefficientConstant := coefficientConstant_1, radiusFloor := radiusFloor_1, tolerance := tolerance_1,
+        cutoffNonneg := cutoffNonneg_1, embedNonneg := embedNonneg_1, radiusFloorPos := radiusFloorPos_1,
+        tolerancePos := tolerancePos_1, coefficientNonneg := coefficientNonneg_1, absorptionSmall := absorptionSmall_1,
+        coefficientProduct := coefficientProduct_1, commutator := commutator_1, innerEmbedding := innerEmbedding_1 } →
+    cutoffConstant = cutoffConstant_1 ∧
+      embedConstant = embedConstant_1 ∧
+        coefficientConstant = coefficientConstant_1 ∧ radiusFloor = radiusFloor_1 ∧ tolerance = tolerance_1
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.injEq : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ) (cutoffNonneg : 0 ≤ cutoffConstant)
+  (embedNonneg : 0 ≤ embedConstant) (radiusFloorPos : 0 < radiusFloor) (tolerancePos : 0 < tolerance)
+  (coefficientNonneg : 0 ≤ coefficientConstant) (absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2)
+  (coefficientProduct :
+    ∀ R ≥ radiusFloor,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+        ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+          ContDiff ℝ (↑⊤) w →
+            HasCompactSupport w →
+              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                    coefficientConstant * tolerance * SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w)
+  (commutator :
+    ∀ R ≥ radiusFloor,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+        ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+          (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                      (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                    SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+              cutoffConstant *
+                if h : 0 < ↑n then
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+                else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u)
+  (innerEmbedding :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w)
+  (cutoffConstant_1 embedConstant_1 coefficientConstant_1 radiusFloor_1 tolerance_1 : ℝ)
+  (cutoffNonneg_1 : 0 ≤ cutoffConstant_1) (embedNonneg_1 : 0 ≤ embedConstant_1) (radiusFloorPos_1 : 0 < radiusFloor_1)
+  (tolerancePos_1 : 0 < tolerance_1) (coefficientNonneg_1 : 0 ≤ coefficientConstant_1)
+  (absorptionSmall_1 : coefficientConstant_1 * tolerance_1 ≤ 1 / 2)
+  (coefficientProduct_1 :
+    ∀ R ≥ radiusFloor_1,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance_1 →
+        ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+          ContDiff ℝ (↑⊤) w →
+            HasCompactSupport w →
+              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                    coefficientConstant_1 * tolerance_1 *
+                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w)
+  (commutator_1 :
+    ∀ R ≥ radiusFloor_1,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance_1 →
+        ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+          (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                      (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                    SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+              cutoffConstant_1 *
+                if h : 0 < ↑n then
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+                else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u)
+  (innerEmbedding_1 :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant_1 * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w),
+  ({ cutoffConstant := cutoffConstant, embedConstant := embedConstant, coefficientConstant := coefficientConstant,
+        radiusFloor := radiusFloor, tolerance := tolerance, cutoffNonneg := cutoffNonneg, embedNonneg := embedNonneg,
+        radiusFloorPos := radiusFloorPos, tolerancePos := tolerancePos, coefficientNonneg := coefficientNonneg,
+        absorptionSmall := absorptionSmall, coefficientProduct := coefficientProduct, commutator := commutator,
+        innerEmbedding := innerEmbedding } =
+      { cutoffConstant := cutoffConstant_1, embedConstant := embedConstant_1,
+        coefficientConstant := coefficientConstant_1, radiusFloor := radiusFloor_1, tolerance := tolerance_1,
+        cutoffNonneg := cutoffNonneg_1, embedNonneg := embedNonneg_1, radiusFloorPos := radiusFloorPos_1,
+        tolerancePos := tolerancePos_1, coefficientNonneg := coefficientNonneg_1, absorptionSmall := absorptionSmall_1,
+        coefficientProduct := coefficientProduct_1, commutator := commutator_1, innerEmbedding := innerEmbedding_1 }) =
+    (cutoffConstant = cutoffConstant_1 ∧
+      embedConstant = embedConstant_1 ∧
+        coefficientConstant = coefficientConstant_1 ∧ radiusFloor = radiusFloor_1 ∧ tolerance = tolerance_1)
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.injEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.noConfusion : {H : Type u_2} →
+  {M : Type u_3} →
+    {inst : TopologicalSpace H} →
+      {inst_1 : TopologicalSpace M} →
+        {inst_2 : ChartedSpace H M} →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            {inst_3 : IsManifold I (↑⊤) M} →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {P : Sort u_1} →
+                      {cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ} →
+                        {cutoffNonneg : 0 ≤ cutoffConstant} →
+                          {embedNonneg : 0 ≤ embedConstant} →
+                            {radiusFloorPos : 0 < radiusFloor} →
+                              {tolerancePos : 0 < tolerance} →
+                                {coefficientNonneg : 0 ≤ coefficientConstant} →
+                                  {absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2} →
+                                    {coefficientProduct :
+                                        ∀ R ≥ radiusFloor,
+                                          SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                            ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                              ContDiff ℝ (↑⊤) w →
+                                                HasCompactSupport w →
+                                                  tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                    SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                        (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                          (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                                                        coefficientConstant * tolerance *
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ
+                                                            w} →
+                                      {commutator :
+                                          ∀ R ≥ radiusFloor,
+                                            SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                              ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                                                    ContDiffAt ℝ (↑⊤) u y) →
+                                                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                        (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                            (SmoothPoincare.MasterTwo.annularCut
+                                                              (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                                                          SmoothPoincare.MasterTwo.annularCut
+                                                            (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                                                            (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                              u)) +
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                        (SmoothPoincare.MasterTwo.annularCut
+                                                          (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+                                                    cutoffConstant *
+                                                      if h : 0 < ↑n then
+                                                        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                          (SmoothPoincare.MasterTwo.annularCut
+                                                            (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩)
+                                                            u)
+                                                      else
+                                                        SmoothPoincare.MasterTwo.annularSobolevNorm 0
+                                                          SmoothPoincare.MasterTwo.rescaledAnnulus u} →
+                                        {innerEmbedding :
+                                            ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                              ContDiff ℝ (↑⊤) w →
+                                                HasCompactSupport w →
+                                                  tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                    ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                                                      √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                                                        embedConstant *
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w} →
+                                          {cutoffConstant' embedConstant' coefficientConstant' radiusFloor' tolerance' :
+                                              ℝ} →
+                                            {cutoffNonneg' : 0 ≤ cutoffConstant'} →
+                                              {embedNonneg' : 0 ≤ embedConstant'} →
+                                                {radiusFloorPos' : 0 < radiusFloor'} →
+                                                  {tolerancePos' : 0 < tolerance'} →
+                                                    {coefficientNonneg' : 0 ≤ coefficientConstant'} →
+                                                      {absorptionSmall' : coefficientConstant' * tolerance' ≤ 1 / 2} →
+                                                        {coefficientProduct' :
+                                                            ∀ R ≥ radiusFloor',
+                                                              SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C
+                                                                  R tolerance' →
+                                                                ∀ (n : Fin 3)
+                                                                  (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                                  ContDiff ℝ (↑⊤) w →
+                                                                    HasCompactSupport w →
+                                                                      tsupport w ⊆
+                                                                          SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                                        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n)
+                                                                            Set.univ
+                                                                            (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator
+                                                                              w) ≤
+                                                                          SmoothPoincare.MasterTwo.annularSobolevNorm
+                                                                              (↑n) Set.univ
+                                                                              (SmoothPoincare.MasterTwo.rescaledAnnularOperator
+                                                                                g C R w) +
+                                                                            coefficientConstant' * tolerance' *
+                                                                              SmoothPoincare.MasterTwo.annularSobolevNorm
+                                                                                (↑n + 1) Set.univ w} →
+                                                          {commutator' :
+                                                              ∀ R ≥ radiusFloor',
+                                                                SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g
+                                                                    C R tolerance' →
+                                                                  ∀ (n : Fin 3)
+                                                                    (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                                    (∀
+                                                                        y ∈
+                                                                          SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                                                                        ContDiffAt ℝ (↑⊤) u y) →
+                                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n)
+                                                                            Set.univ
+                                                                            (SmoothPoincare.MasterTwo.rescaledAnnularOperator
+                                                                                g C R
+                                                                                (SmoothPoincare.MasterTwo.annularCut
+                                                                                  (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                                    n)
+                                                                                  u) -
+                                                                              SmoothPoincare.MasterTwo.annularCut
+                                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                                  n)
+                                                                                (SmoothPoincare.MasterTwo.rescaledAnnularOperator
+                                                                                  g C R u)) +
+                                                                          SmoothPoincare.MasterTwo.annularSobolevNorm
+                                                                            (↑n) Set.univ
+                                                                            (SmoothPoincare.MasterTwo.annularCut
+                                                                              (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                                n)
+                                                                              u) ≤
+                                                                        cutoffConstant' *
+                                                                          if h : 0 < ↑n then
+                                                                            SmoothPoincare.MasterTwo.annularSobolevNorm
+                                                                              (↑n) Set.univ
+                                                                              (SmoothPoincare.MasterTwo.annularCut
+                                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                                  ⟨↑n - 1, ⋯⟩)
+                                                                                u)
+                                                                          else
+                                                                            SmoothPoincare.MasterTwo.annularSobolevNorm
+                                                                              0 SmoothPoincare.MasterTwo.rescaledAnnulus
+                                                                              u} →
+                                                            {innerEmbedding' :
+                                                                ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                                  ContDiff ℝ (↑⊤) w →
+                                                                    HasCompactSupport w →
+                                                                      tsupport w ⊆
+                                                                          SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                                        ∀
+                                                                          y ∈
+                                                                            SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                                                                          √(SmoothPoincare.MasterTwo.cartesianEnergy
+                                                                                (w y)) ≤
+                                                                            embedConstant' *
+                                                                              SmoothPoincare.MasterTwo.annularSobolevNorm
+                                                                                3 Set.univ w} →
+                                                              { cutoffConstant := cutoffConstant,
+                                                                    embedConstant := embedConstant,
+                                                                    coefficientConstant := coefficientConstant,
+                                                                    radiusFloor := radiusFloor, tolerance := tolerance,
+                                                                    cutoffNonneg := cutoffNonneg,
+                                                                    embedNonneg := embedNonneg,
+                                                                    radiusFloorPos := radiusFloorPos,
+                                                                    tolerancePos := tolerancePos,
+                                                                    coefficientNonneg := coefficientNonneg,
+                                                                    absorptionSmall := absorptionSmall,
+                                                                    coefficientProduct := coefficientProduct,
+                                                                    commutator := commutator,
+                                                                    innerEmbedding := innerEmbedding } =
+                                                                  { cutoffConstant := cutoffConstant',
+                                                                    embedConstant := embedConstant',
+                                                                    coefficientConstant := coefficientConstant',
+                                                                    radiusFloor := radiusFloor',
+                                                                    tolerance := tolerance',
+                                                                    cutoffNonneg := cutoffNonneg',
+                                                                    embedNonneg := embedNonneg',
+                                                                    radiusFloorPos := radiusFloorPos',
+                                                                    tolerancePos := tolerancePos',
+                                                                    coefficientNonneg := coefficientNonneg',
+                                                                    absorptionSmall := absorptionSmall',
+                                                                    coefficientProduct := coefficientProduct',
+                                                                    commutator := commutator',
+                                                                    innerEmbedding := innerEmbedding' } →
+                                                                (cutoffConstant = cutoffConstant' →
+                                                                    embedConstant = embedConstant' →
+                                                                      coefficientConstant = coefficientConstant' →
+                                                                        radiusFloor = radiusFloor' →
+                                                                          tolerance = tolerance' → P) →
+                                                                  P
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.noConfusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.sizeOf_spec : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  [inst_4 : SizeOf H] [inst_5 : SizeOf M] (cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ)
+  (cutoffNonneg : 0 ≤ cutoffConstant) (embedNonneg : 0 ≤ embedConstant) (radiusFloorPos : 0 < radiusFloor)
+  (tolerancePos : 0 < tolerance) (coefficientNonneg : 0 ≤ coefficientConstant)
+  (absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2)
+  (coefficientProduct :
+    ∀ R ≥ radiusFloor,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+        ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+          ContDiff ℝ (↑⊤) w →
+            HasCompactSupport w →
+              tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                    coefficientConstant * tolerance * SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1) Set.univ w)
+  (commutator :
+    ∀ R ≥ radiusFloor,
+      SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+        ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+          (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus, ContDiffAt ℝ (↑⊤) u y) →
+            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                      (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                    SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                      (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R u)) +
+                SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                  (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+              cutoffConstant *
+                if h : 0 < ↑n then
+                  SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                    (SmoothPoincare.MasterTwo.annularCut (SmoothPoincare.MasterTwo.markedAnnularCutoffs ⟨↑n - 1, ⋯⟩) u)
+                else SmoothPoincare.MasterTwo.annularSobolevNorm 0 SmoothPoincare.MasterTwo.rescaledAnnulus u)
+  (innerEmbedding :
+    ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+      ContDiff ℝ (↑⊤) w →
+        HasCompactSupport w →
+          tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+            ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+              √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                embedConstant * SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w),
+  sizeOf
+      { cutoffConstant := cutoffConstant, embedConstant := embedConstant, coefficientConstant := coefficientConstant,
+        radiusFloor := radiusFloor, tolerance := tolerance, cutoffNonneg := cutoffNonneg, embedNonneg := embedNonneg,
+        radiusFloorPos := radiusFloorPos, tolerancePos := tolerancePos, coefficientNonneg := coefficientNonneg,
+        absorptionSmall := absorptionSmall, coefficientProduct := coefficientProduct, commutator := commutator,
+        innerEmbedding := innerEmbedding } =
+    1 + sizeOf cutoffConstant + sizeOf embedConstant + sizeOf coefficientConstant + sizeOf radiusFloor +
+                  sizeOf tolerance +
+                sizeOf cutoffNonneg +
+              sizeOf embedNonneg +
+            sizeOf radiusFloorPos +
+          sizeOf tolerancePos +
+        sizeOf coefficientNonneg +
+      sizeOf absorptionSmall
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusion : {P : Sort u_1} →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      {inst : TopologicalSpace H} →
+        {inst_1 : TopologicalSpace M} →
+          {inst_2 : ChartedSpace H M} →
+            {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+              {inst_3 : IsManifold I (↑⊤) M} →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      {t : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C} →
+                        {H' : Type u_2} →
+                          {M' : Type u_3} →
+                            {inst' : TopologicalSpace H'} →
+                              {inst'_1 : TopologicalSpace M'} →
+                                {inst'_2 : ChartedSpace H' M'} →
+                                  {I' : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H'} →
+                                    {inst'_3 : IsManifold I' (↑⊤) M'} →
+                                      {p' : M'} →
+                                        {g' : DifferentialGeometry.SmoothRiemannianMetric I' M'} →
+                                          {C' : SmoothPoincare.MasterTwo.SmoothPoleChart I' M' p'} →
+                                            {t' : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g' C'} →
+                                              H = H' →
+                                                M = M' →
+                                                  inst ≍ inst' →
+                                                    inst_1 ≍ inst'_1 →
+                                                      inst_2 ≍ inst'_2 →
+                                                        I ≍ I' →
+                                                          inst_3 ≍ inst'_3 →
+                                                            p ≍ p' →
+                                                              g ≍ g' →
+                                                                C ≍ C' →
+                                                                  t ≍ t' →
+                                                                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusionType
+                                                                      P t t'
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusionType : Sort u_1 →
+  {H : Type u_2} →
+    {M : Type u_3} →
+      [inst : TopologicalSpace H] →
+        [inst_1 : TopologicalSpace M] →
+          [inst_2 : ChartedSpace H M] →
+            {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+              [inst_3 : IsManifold I (↑⊤) M] →
+                {p : M} →
+                  {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                    {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                      SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C →
+                        {H' : Type u_2} →
+                          {M' : Type u_3} →
+                            [inst' : TopologicalSpace H'] →
+                              [inst'_1 : TopologicalSpace M'] →
+                                [inst'_2 : ChartedSpace H' M'] →
+                                  {I' : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H'} →
+                                    [inst'_3 : IsManifold I' (↑⊤) M'] →
+                                      {p' : M'} →
+                                        {g' : DifferentialGeometry.SmoothRiemannianMetric I' M'} →
+                                          {C' : SmoothPoincare.MasterTwo.SmoothPoleChart I' M' p'} →
+                                            SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g' C' → Sort u_1
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.noConfusionType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloor : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → ℝ
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloorPos : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C), 0 < self.radiusFloor
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.radiusFloorPos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.rec : {H : Type u_2} →
+  {M : Type u_3} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {motive : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → Sort u_1} →
+                      ((cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ) →
+                          (cutoffNonneg : 0 ≤ cutoffConstant) →
+                            (embedNonneg : 0 ≤ embedConstant) →
+                              (radiusFloorPos : 0 < radiusFloor) →
+                                (tolerancePos : 0 < tolerance) →
+                                  (coefficientNonneg : 0 ≤ coefficientConstant) →
+                                    (absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2) →
+                                      (coefficientProduct :
+                                          ∀ R ≥ radiusFloor,
+                                            SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                              ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                ContDiff ℝ (↑⊤) w →
+                                                  HasCompactSupport w →
+                                                    tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                          (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                                                        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R w) +
+                                                          coefficientConstant * tolerance *
+                                                            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1)
+                                                              Set.univ w) →
+                                        (commutator :
+                                            ∀ R ≥ radiusFloor,
+                                              SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                                ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                  (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                                                      ContDiffAt ℝ (↑⊤) u y) →
+                                                    SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                          (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                              (SmoothPoincare.MasterTwo.annularCut
+                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                                                            SmoothPoincare.MasterTwo.annularCut
+                                                              (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                                                              (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                u)) +
+                                                        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                          (SmoothPoincare.MasterTwo.annularCut
+                                                            (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+                                                      cutoffConstant *
+                                                        if h : 0 < ↑n then
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.annularCut
+                                                              (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                ⟨↑n - 1, ⋯⟩)
+                                                              u)
+                                                        else
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm 0
+                                                            SmoothPoincare.MasterTwo.rescaledAnnulus u) →
+                                          (innerEmbedding :
+                                              ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                ContDiff ℝ (↑⊤) w →
+                                                  HasCompactSupport w →
+                                                    tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                      ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                                                        √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                                                          embedConstant *
+                                                            SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ w) →
+                                            motive
+                                              { cutoffConstant := cutoffConstant, embedConstant := embedConstant,
+                                                coefficientConstant := coefficientConstant, radiusFloor := radiusFloor,
+                                                tolerance := tolerance, cutoffNonneg := cutoffNonneg,
+                                                embedNonneg := embedNonneg, radiusFloorPos := radiusFloorPos,
+                                                tolerancePos := tolerancePos, coefficientNonneg := coefficientNonneg,
+                                                absorptionSmall := absorptionSmall,
+                                                coefficientProduct := coefficientProduct, commutator := commutator,
+                                                innerEmbedding := innerEmbedding }) →
+                        (t : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C) → motive t
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.recOn : {H : Type u_2} →
+  {M : Type u_3} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    {motive : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → Sort u_1} →
+                      (t : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C) →
+                        ((cutoffConstant embedConstant coefficientConstant radiusFloor tolerance : ℝ) →
+                            (cutoffNonneg : 0 ≤ cutoffConstant) →
+                              (embedNonneg : 0 ≤ embedConstant) →
+                                (radiusFloorPos : 0 < radiusFloor) →
+                                  (tolerancePos : 0 < tolerance) →
+                                    (coefficientNonneg : 0 ≤ coefficientConstant) →
+                                      (absorptionSmall : coefficientConstant * tolerance ≤ 1 / 2) →
+                                        (coefficientProduct :
+                                            ∀ R ≥ radiusFloor,
+                                              SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                                ∀ (n : Fin 3) (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                  ContDiff ℝ (↑⊤) w →
+                                                    HasCompactSupport w →
+                                                      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                        SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.rescaledAnnularFlatOperator w) ≤
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                              (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                w) +
+                                                            coefficientConstant * tolerance *
+                                                              SmoothPoincare.MasterTwo.annularSobolevNorm (↑n + 1)
+                                                                Set.univ w) →
+                                          (commutator :
+                                              ∀ R ≥ radiusFloor,
+                                                SmoothPoincare.MasterTwo.MarkedAnnularCoefficientClose g C R tolerance →
+                                                  ∀ (n : Fin 3) (u : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                    (∀ y ∈ SmoothPoincare.MasterTwo.rescaledClosedAnnulus,
+                                                        ContDiffAt ℝ (↑⊤) u y) →
+                                                      SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                (SmoothPoincare.MasterTwo.annularCut
+                                                                  (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) -
+                                                              SmoothPoincare.MasterTwo.annularCut
+                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs n)
+                                                                (SmoothPoincare.MasterTwo.rescaledAnnularOperator g C R
+                                                                  u)) +
+                                                          SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                            (SmoothPoincare.MasterTwo.annularCut
+                                                              (SmoothPoincare.MasterTwo.markedAnnularCutoffs n) u) ≤
+                                                        cutoffConstant *
+                                                          if h : 0 < ↑n then
+                                                            SmoothPoincare.MasterTwo.annularSobolevNorm (↑n) Set.univ
+                                                              (SmoothPoincare.MasterTwo.annularCut
+                                                                (SmoothPoincare.MasterTwo.markedAnnularCutoffs
+                                                                  ⟨↑n - 1, ⋯⟩)
+                                                                u)
+                                                          else
+                                                            SmoothPoincare.MasterTwo.annularSobolevNorm 0
+                                                              SmoothPoincare.MasterTwo.rescaledAnnulus u) →
+                                            (innerEmbedding :
+                                                ∀ (w : SmoothPoincare.MasterTwo.AnnularColumn),
+                                                  ContDiff ℝ (↑⊤) w →
+                                                    HasCompactSupport w →
+                                                      tsupport w ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus →
+                                                        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus,
+                                                          √(SmoothPoincare.MasterTwo.cartesianEnergy (w y)) ≤
+                                                            embedConstant *
+                                                              SmoothPoincare.MasterTwo.annularSobolevNorm 3 Set.univ
+                                                                w) →
+                                              motive
+                                                { cutoffConstant := cutoffConstant, embedConstant := embedConstant,
+                                                  coefficientConstant := coefficientConstant,
+                                                  radiusFloor := radiusFloor, tolerance := tolerance,
+                                                  cutoffNonneg := cutoffNonneg, embedNonneg := embedNonneg,
+                                                  radiusFloorPos := radiusFloorPos, tolerancePos := tolerancePos,
+                                                  coefficientNonneg := coefficientNonneg,
+                                                  absorptionSmall := absorptionSmall,
+                                                  coefficientProduct := coefficientProduct, commutator := commutator,
+                                                  innerEmbedding := innerEmbedding }) →
+                          motive t
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.toEuclideanInputs : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                (g : DifferentialGeometry.SmoothRiemannianMetric I M) →
+                  (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C →
+                      SmoothPoincare.MasterTwo.MarkedAnnularEuclideanInputs g C
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.toEuclideanInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerance : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) M] →
+              {p : M} →
+                {g : DifferentialGeometry.SmoothRiemannianMetric I M} →
+                  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} →
+                    SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C → ℝ
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerancePos : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] {p : M}
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (self : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C), 0 < self.tolerance
+'SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs.tolerancePos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_remaining_annular_and_global_inputs : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p} [inst_6 : T2Space (TangentBundle I M)] [CompactSpace M]
+  [inst_8 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  [PreconnectedSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] [NoncompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s}
+  {e : SmoothPoincare.MasterTwo.MarkedEndRadius I C} {A : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g}
+  (N₀ : SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ Set.uIcc (3 / 2) (-δ), -σ ∉ SmoothPoincare.MasterTwo.flatAngularExceptionalWeights) →
+            SmoothPoincare.MasterTwo.markedPrimalNullValues d e δ ⊆
+                SmoothPoincare.MasterTwo.markedPrimalNullValues d e (-(3 / 2)) ∧
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+          ∀ (F₀ : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+            ↑C.chart.toPartialEquiv =ᶠ[nhds p]
+                ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+              (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = inner ℝ v w) →
+                0 < SmoothPoincare.MasterTwo.poleTopFrameValue ν F₀ →
+                  ∀ (annular : SmoothPoincare.MasterTwo.MarkedAnnularRemainingInputs g C),
+                    CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 1) →
+                      CategoryTheory.Limits.IsZero (DifferentialGeometry.DifferentialForm.deRhamCohomology 2) →
+                        ∃ E, ↑E = SmoothPoincare.MasterTwo.markedGaugeRealization d e δ
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_remaining_annular_and_global_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.markedAnnularCutoffs : Fin 3 → SmoothPoincare.MasterTwo.PoleModel → ℝ
+'SmoothPoincare.MasterTwo.markedAnnularCutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.markedAnnularCutoffs_spec : (∀ (j : Fin 3),
+    ContDiff ℝ (↑⊤) (SmoothPoincare.MasterTwo.markedAnnularCutoffs j)) ∧
+  (∀ (j : Fin 3), HasCompactSupport (SmoothPoincare.MasterTwo.markedAnnularCutoffs j)) ∧
+    (∀ (j : Fin 3),
+        tsupport (SmoothPoincare.MasterTwo.markedAnnularCutoffs j) ⊆ SmoothPoincare.MasterTwo.rescaledAnnulus) ∧
+      (tsupport (SmoothPoincare.MasterTwo.markedAnnularCutoffs 1) ⊆
+            interior {y | SmoothPoincare.MasterTwo.markedAnnularCutoffs 0 y = 1} ∧
+          tsupport (SmoothPoincare.MasterTwo.markedAnnularCutoffs 2) ⊆
+            interior {y | SmoothPoincare.MasterTwo.markedAnnularCutoffs 1 y = 1}) ∧
+        ∀ y ∈ SmoothPoincare.MasterTwo.rescaledInnerAnnulus, SmoothPoincare.MasterTwo.markedAnnularCutoffs 2 y = 1
+'SmoothPoincare.MasterTwo.markedAnnularCutoffs_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.SignedChartConformal : {H : Type u_1} →
+  {X : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace X] →
+        [inst_2 : ChartedSpace H X] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) X] →
+              PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+                  SmoothPoincare.MasterTwo.PoleModel ↑⊤ →
+                DifferentialGeometry.SmoothRiemannianMetric I X → (SmoothPoincare.MasterTwo.PoleModel → ℝ) → Prop
+'SmoothPoincare.MasterTwo.SignedChartConformal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.SignedChartPositive : {H : Type u_1} →
+  {X : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace X] →
+        [inst_2 : ChartedSpace H X] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+                SmoothPoincare.MasterTwo.PoleModel ↑⊤ →
+              (X → SmoothPoincare.MasterTwo.PoleFibreScale) → Prop
+'SmoothPoincare.MasterTwo.SignedChartPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedChartFormCoordinates : {H : Type u_1} →
+  {X : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace X] →
+        [inst_2 : ChartedSpace H X] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : IsManifold I (↑⊤) X] →
+              PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+                  SmoothPoincare.MasterTwo.PoleModel ↑⊤ →
+                DifferentialGeometry.DifferentialForm I X 2 →
+                  SmoothPoincare.MasterTwo.PoleModel → EuclideanSpace ℝ (Fin 6)
+'SmoothPoincare.MasterTwo.signedChartFormCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedChart_formEnergy : ∀ {H : Type u_1} {X : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace X] [inst_2 : ChartedSpace H X]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) X]
+  (c :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+      SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  (h : DifferentialGeometry.SmoothRiemannianMetric I X) (ψ : SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  (t : X → SmoothPoincare.MasterTwo.PoleFibreScale),
+  (∀ (q : X) (a b : SmoothPoincare.MasterTwo.PoleCovector),
+      ((t q).dualMetric a) b = a ((DifferentialGeometry.Geometry.Operator.metricFlatMap h q).symm b)) →
+    SmoothPoincare.MasterTwo.SignedChartConformal c h ψ →
+      ∀ (β : DifferentialGeometry.DifferentialForm I X 2) {z : SmoothPoincare.MasterTwo.PoleModel},
+        z ∈ c.target →
+          ((t (↑c.symm.toPartialEquiv z)).formMetric (β (↑c.symm.toPartialEquiv z))) (β (↑c.symm.toPartialEquiv z)) =
+            Real.exp (-(4 * ψ z)) * ‖SmoothPoincare.MasterTwo.signedChartFormCoordinates c β z‖ ^ 2
+'SmoothPoincare.MasterTwo.signedChart_formEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedChart_formSelfDual : ∀ {H : Type u_1} {X : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace X] [inst_2 : ChartedSpace H X]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) X]
+  (c :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+      SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  (h : DifferentialGeometry.SmoothRiemannianMetric I X) (ψ : SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  (t : X → SmoothPoincare.MasterTwo.PoleFibreScale),
+  (∀ (q : X) (a b : SmoothPoincare.MasterTwo.PoleCovector),
+      ((t q).dualMetric a) b = a ((DifferentialGeometry.Geometry.Operator.metricFlatMap h q).symm b)) →
+    SmoothPoincare.MasterTwo.SignedChartConformal c h ψ →
+      SmoothPoincare.MasterTwo.SignedChartPositive c t →
+        ∀ (β : DifferentialGeometry.DifferentialForm I X 2),
+          (∀ (x : X), (t x).formStar (β x) = β x) →
+            ∀ {z : SmoothPoincare.MasterTwo.PoleModel},
+              z ∈ c.target →
+                SmoothPoincare.MasterTwo.flatCoordinateStar
+                    (SmoothPoincare.MasterTwo.signedChartFormCoordinates c β z).ofLp =
+                  (SmoothPoincare.MasterTwo.signedChartFormCoordinates c β z).ofLp
+'SmoothPoincare.MasterTwo.signedChart_formSelfDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedChart_shellVolume : ∀ {H : Type u_1} {X : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace X] [inst_2 : ChartedSpace H X]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) X]
+  (c :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+      SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  (h : DifferentialGeometry.SmoothRiemannianMetric I X) (ψ : SmoothPoincare.MasterTwo.PoleModel → ℝ)
+  [inst_4 : MeasurableSpace SmoothPoincare.MasterTwo.PoleModel] [inst_5 : BorelSpace SmoothPoincare.MasterTwo.PoleModel]
+  [inst_6 : T2Space X] [inst_7 : SigmaCompactSpace X],
+  SmoothPoincare.MasterTwo.SignedChartConformal c h ψ →
+    ∀ {S : Set SmoothPoincare.MasterTwo.PoleModel},
+      MeasurableSet S →
+        S ⊆ c.target →
+          have μ :=
+            (DifferentialGeometry.Integral.Measure.riemannianVolumeMeasure I X h).restrict
+              (↑c.symm.toPartialEquiv '' S);
+          AEMeasurable (↑c.toPartialEquiv) μ ∧
+            MeasureTheory.Measure.map (↑c.toPartialEquiv) μ =
+              (MeasureTheory.volume.restrict S).withDensity fun z => ENNReal.ofReal (Real.exp (4 * ψ z))
+'SmoothPoincare.MasterTwo.signedChart_shellVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedChartFormCoordinates_contDiffOn : ∀ {H : Type u_1} {X : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace X] [inst_2 : ChartedSpace H X]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) X] [I.Boundaryless]
+  (C :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+      SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  (β : DifferentialGeometry.DifferentialForm I X 2),
+  ContDiffOn ℝ (↑⊤) (SmoothPoincare.MasterTwo.signedChartFormCoordinates C β) C.target
+'SmoothPoincare.MasterTwo.signedChartFormCoordinates_contDiffOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.signedChartProjection_harmonic : ∀ {H : Type u_1} {X : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace X] [inst_2 : ChartedSpace H X]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) X] [inst_4 : I.Boundaryless]
+  (C :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel) X
+      SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  (β : DifferentialGeometry.DifferentialForm I X 2),
+  β.exteriorDerivative = 0 →
+    ∀ {U : Set SmoothPoincare.MasterTwo.PoleModel},
+      IsOpen U →
+        U ⊆ C.target →
+          (∀ z ∈ U,
+              SmoothPoincare.MasterTwo.flatCoordinateStar
+                  (SmoothPoincare.MasterTwo.signedChartFormCoordinates C β z).ofLp =
+                (SmoothPoincare.MasterTwo.signedChartFormCoordinates C β z).ofLp) →
+            ∀ (γ : EuclideanSpace ℝ (Fin 6)),
+              InnerProductSpace.HarmonicOnNhd
+                (fun z => inner ℝ (SmoothPoincare.MasterTwo.signedChartFormCoordinates C β z) γ) U
+'SmoothPoincare.MasterTwo.signedChartProjection_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedMarkedProjection_harmonic : ∀ {H : Type u_1} [inst : TopologicalSpace H]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_1 : I.Boundaryless] {M : Type u_2}
+  [inst_2 : TopologicalSpace M] [inst_3 : T1Space M] [inst_4 : ChartedSpace H M] [inst_5 : IsManifold I (↑⊤) M]
+  {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)} {p : M}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s)
+  (β : ↥(SmoothPoincare.MasterTwo.poleSpace I d))
+  (C :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel)
+      (↥(SmoothPoincare.MasterTwo.poleOpen p)) SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  {U : Set SmoothPoincare.MasterTwo.PoleModel},
+  IsOpen U →
+    U ⊆ C.target →
+      (∀ z ∈ U,
+          SmoothPoincare.MasterTwo.flatCoordinateStar
+              (SmoothPoincare.MasterTwo.signedChartFormCoordinates C (↑β) z).ofLp =
+            (SmoothPoincare.MasterTwo.signedChartFormCoordinates C (↑β) z).ofLp) →
+        ∀ (γ : EuclideanSpace ℝ (Fin 6)),
+          InnerProductSpace.HarmonicOnNhd
+            (fun z => inner ℝ (SmoothPoincare.MasterTwo.signedChartFormCoordinates C (↑β) z) γ) U
+'SmoothPoincare.MasterTwo.signedMarkedProjection_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedCartesianCoefficients : SmoothPoincare.MasterTwo.PoleTwoForm → EuclideanSpace ℝ (Fin 6)
+'SmoothPoincare.MasterTwo.signedCartesianCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedCartesianCoefficients_contDiffAt : ∀
+  {β : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleTwoForm}
+  {x : SmoothPoincare.MasterTwo.PoleModel},
+  ContDiffAt ℝ (↑⊤) β x → ContDiffAt ℝ (↑⊤) (fun z => SmoothPoincare.MasterTwo.signedCartesianCoefficients (β z)) x
+'SmoothPoincare.MasterTwo.signedCartesianCoefficients_contDiffAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.signedCartesianProjection_harmonic : ∀ {U : Set SmoothPoincare.MasterTwo.PoleModel},
+  IsOpen U →
+    ∀ (β : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleTwoForm),
+      (∀ x ∈ U, ContDiffAt ℝ (↑⊤) β x) →
+        (∀ x ∈ U, extDeriv β x = 0) →
+          (∀ x ∈ U,
+              SmoothPoincare.MasterTwo.flatCoordinateStar (SmoothPoincare.MasterTwo.flatCoordinateFormEquiv (β x)) =
+                SmoothPoincare.MasterTwo.flatCoordinateFormEquiv (β x)) →
+            ∀ (γ : EuclideanSpace ℝ (Fin 6)),
+              InnerProductSpace.HarmonicOnNhd
+                (fun x => inner ℝ (SmoothPoincare.MasterTwo.signedCartesianCoefficients (β x)) γ) U
+'SmoothPoincare.MasterTwo.signedCartesianProjection_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedConformalGram : ℝ → SmoothPoincare.MasterTwo.PoleCartesianGram
+'SmoothPoincare.MasterTwo.signedConformalGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedConformalGram.eq_1 : ∀ (ψ : ℝ) (i j : Fin 4),
+  SmoothPoincare.MasterTwo.signedConformalGram ψ i j = Real.exp (2 * ψ) * SmoothPoincare.MasterTwo.flatCartesianGram i j
+'SmoothPoincare.MasterTwo.signedConformalGram.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedConformalGram_det : ∀ (ψ : ℝ),
+  (Matrix.of (SmoothPoincare.MasterTwo.signedConformalGram ψ)).det = Real.exp (4 * ψ) ^ 2
+'SmoothPoincare.MasterTwo.signedConformalGram_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedConformalGram_minors : ∀ (ψ : ℝ) (a b : Fin 6),
+  SmoothPoincare.MasterTwo.cartesianExteriorCometric (SmoothPoincare.MasterTwo.signedConformalGram ψ) a b =
+    Real.exp (-(4 * ψ)) * if a = b then 1 else 0
+'SmoothPoincare.MasterTwo.signedConformalGram_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedConformal_formMetric : ∀ (s : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel)
+  (L : SmoothPoincare.MasterTwo.PoleModel ≃ₗ[ℝ] SmoothPoincare.MasterTwo.PoleCovector),
+  (∀ (a c : SmoothPoincare.MasterTwo.PoleCovector), (s.dualMetric a) c = a (L.symm c)) →
+    ∀ (ψ : ℝ),
+      (∀ (i j : Fin 4),
+          SmoothPoincare.MasterTwo.signedConformalGram ψ i j =
+            (L (F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j)))
+              (F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis i))) →
+        ∀ (u v : SmoothPoincare.MasterTwo.PoleTwoForm),
+          have A := F.symm.continuousAlternatingMapCongrLeft;
+          (s.formMetric (A.symm u)) (A.symm v) =
+            Real.exp (-(4 * ψ)) *
+              ∑ a,
+                SmoothPoincare.MasterTwo.flatCoordinateFormEquiv u a *
+                  SmoothPoincare.MasterTwo.flatCoordinateFormEquiv v a
+'SmoothPoincare.MasterTwo.signedConformal_formMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.signedConformal_selfDual_coordinates : ∀ (s : SmoothPoincare.MasterTwo.PoleFibreScale)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] SmoothPoincare.MasterTwo.PoleModel)
+  (L : SmoothPoincare.MasterTwo.PoleModel ≃ₗ[ℝ] SmoothPoincare.MasterTwo.PoleCovector),
+  (∀ (a c : SmoothPoincare.MasterTwo.PoleCovector), (s.dualMetric a) c = a (L.symm c)) →
+    ∀ (ψ : ℝ),
+      (∀ (i j : Fin 4),
+          SmoothPoincare.MasterTwo.signedConformalGram ψ i j =
+            (L (F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis j)))
+              (F (SmoothPoincare.MasterTwo.weightedCartesianTangentBasis i))) →
+        ∀ (u : SmoothPoincare.MasterTwo.PoleTwoForm),
+          (0 <
+              ((SmoothPoincare.MasterTwo.covariantExteriorBridge SmoothPoincare.MasterTwo.PoleModel
+                    (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector))
+                  (s.volume.symm 1))
+                fun i => F (SmoothPoincare.MasterTwo.cartesianTopBasis i)) →
+            s.formStar (ContinuousAlternatingMap.compContinuousLinearMap u ↑F.symm) =
+                ContinuousAlternatingMap.compContinuousLinearMap u ↑F.symm →
+              SmoothPoincare.MasterTwo.flatCoordinateStar (SmoothPoincare.MasterTwo.flatCoordinateFormEquiv u) =
+                SmoothPoincare.MasterTwo.flatCoordinateFormEquiv u
+'SmoothPoincare.MasterTwo.signedConformal_selfDual_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier : ∀
+  {Ω : Set SmoothPoincare.MasterTwo.BallKernelSpace},
+  IsOpen Ω →
+    Bornology.IsBounded Ω →
+      ∀ {f : SmoothPoincare.MasterTwo.BallKernelSpace → ℝ},
+        InnerProductSpace.HarmonicOnNhd f Ω →
+          ContinuousOn f (closure Ω) → ∀ {m : ℝ}, (∀ x ∈ frontier Ω, m ≤ f x) → ∀ x ∈ closure Ω, m ≤ f x
+'SmoothPoincare.MasterTwo.harmonic_le_on_closure_of_le_on_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound : ∀ {X : Type u_1}
+  {V : Type u_2} [inst : MeasurableSpace X] [inst_1 : NormedAddCommGroup V] [inst_2 : InnerProductSpace ℝ V]
+  {μ : MeasureTheory.Measure X} {T : Set X} {S Ω U : Set SmoothPoincare.MasterTwo.BallKernelSpace}
+  {chart : X → SmoothPoincare.MasterTwo.BallKernelSpace},
+  AEMeasurable chart (μ.restrict T) →
+    ∀ {ψ : SmoothPoincare.MasterTwo.BallKernelSpace → ℝ},
+      Measurable ψ →
+        (MeasureTheory.Measure.map chart (μ.restrict T) =
+            (MeasureTheory.volume.restrict S).withDensity fun z => ENNReal.ofReal (Real.exp (4 * ψ z))) →
+          ∀ {ℓ η E H : ℝ},
+            0 < ℓ →
+              MeasurableSet S →
+                IsOpen Ω →
+                  Bornology.IsBounded Ω →
+                    closure Ω ⊆ U →
+                      (∀ x ∈ frontier Ω, Metric.closedBall x ℓ ⊆ U) →
+                        (∀ x ∈ frontier Ω, Metric.ball x ℓ ⊆ S) →
+                          ∀ {w Q : SmoothPoincare.MasterTwo.BallKernelSpace → V} {γ : V},
+                            ‖γ‖ = 1 →
+                              InnerProductSpace.HarmonicOnNhd (fun z => inner ℝ (w z) γ) U →
+                                MeasureTheory.AEStronglyMeasurable Q (MeasureTheory.volume.restrict S) →
+                                  MeasureTheory.AEStronglyMeasurable (fun z => w z - Q z)
+                                      (MeasureTheory.volume.restrict S) →
+                                    ∀ {residualEnergy trialEnergy : X → ℝ},
+                                      (∀ᵐ (x : X) ∂μ.restrict T,
+                                          residualEnergy x =
+                                            Real.exp (-(4 * ψ (chart x))) * ‖w (chart x) - Q (chart x)‖ ^ 2) →
+                                        (∀ᵐ (x : X) ∂μ.restrict T,
+                                            trialEnergy x = Real.exp (-(4 * ψ (chart x))) * ‖Q (chart x)‖ ^ 2) →
+                                          MeasureTheory.Integrable residualEnergy μ →
+                                            0 ≤ᵐ[μ] residualEnergy →
+                                              MeasureTheory.IntegrableOn trialEnergy T μ →
+                                                √(∫ (x : X), residualEnergy x ∂μ) ≤ E →
+                                                  √(∫ (x : X) in T, trialEnergy x ∂μ) ≤ H →
+                                                    ∀ (net : Finset ↑(frontier Ω)) (hne : net.Nonempty),
+                                                      (∀ x ∈ frontier Ω, ∃ y ∈ net, dist x ↑y ≤ η) →
+                                                        ∀ x ∈ closure Ω,
+                                                          (net.inf' hne fun y =>
+                                                                  SmoothPoincare.MasterTwo.quarticBallKernelShellMoment
+                                                                    ℓ S (fun z => inner ℝ (Q z) γ) ↑y) -
+                                                                √(24 / 5) / (Real.pi * ℓ ^ 2) * E -
+                                                              η * (√(96 / 5) / (Real.pi * ℓ ^ 3)) * H ≤
+                                                            inner ℝ (w x) γ
+'SmoothPoincare.MasterTwo.quarticBallKernel_conformal_harmonic_signed_closure_lowerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_signed_closure_projection_lowerBound : ∀ {V : Type u_1}
+  [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] {ℓ η E H : ℝ},
+  0 < ℓ →
+    ∀ {S Ω U : Set SmoothPoincare.MasterTwo.BallKernelSpace},
+      MeasurableSet S →
+        IsOpen Ω →
+          Bornology.IsBounded Ω →
+            closure Ω ⊆ U →
+              (∀ x ∈ frontier Ω, Metric.closedBall x ℓ ⊆ U) →
+                (∀ x ∈ frontier Ω, Metric.ball x ℓ ⊆ S) →
+                  ∀ {w Q : SmoothPoincare.MasterTwo.BallKernelSpace → V} {γ : V},
+                    ‖γ‖ = 1 →
+                      InnerProductSpace.HarmonicOnNhd (fun z => inner ℝ (w z) γ) U →
+                        MeasureTheory.MemLp Q 2 (MeasureTheory.volume.restrict S) →
+                          MeasureTheory.MemLp (fun z => w z - Q z) 2 (MeasureTheory.volume.restrict S) →
+                            √(∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in S, ‖w z - Q z‖ ^ 2) ≤ E →
+                              √(∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in S, ‖Q z‖ ^ 2) ≤ H →
+                                ∀ (net : Finset ↑(frontier Ω)) (hne : net.Nonempty),
+                                  (∀ x ∈ frontier Ω, ∃ y ∈ net, dist x ↑y ≤ η) →
+                                    ∀ x ∈ closure Ω,
+                                      (net.inf' hne fun y =>
+                                              SmoothPoincare.MasterTwo.quarticBallKernelShellMoment ℓ S
+                                                (fun z => inner ℝ (Q z) γ) ↑y) -
+                                            √(24 / 5) / (Real.pi * ℓ ^ 2) * E -
+                                          η * (√(96 / 5) / (Real.pi * ℓ ^ 3)) * H ≤
+                                        inner ℝ (w x) γ
+'SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_signed_closure_projection_lowerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_open_harmonic_signed_closure_lowerBound : ∀ {V : Type u_1}
+  [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] {ℓ η E H : ℝ},
+  0 < ℓ →
+    ∀ {S Ω U : Set SmoothPoincare.MasterTwo.BallKernelSpace},
+      MeasurableSet S →
+        IsOpen Ω →
+          Bornology.IsBounded Ω →
+            closure Ω ⊆ U →
+              (∀ x ∈ frontier Ω, Metric.ball x ℓ ⊆ U) →
+                (∀ x ∈ frontier Ω, Metric.ball x ℓ ⊆ S) →
+                  ∀ {w Q : SmoothPoincare.MasterTwo.BallKernelSpace → V} {γ : V},
+                    ‖γ‖ = 1 →
+                      InnerProductSpace.HarmonicOnNhd (fun z => inner ℝ (w z) γ) U →
+                        MeasureTheory.MemLp Q 2 (MeasureTheory.volume.restrict S) →
+                          MeasureTheory.MemLp (fun z => w z - Q z) 2 (MeasureTheory.volume.restrict S) →
+                            √(∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in S, ‖w z - Q z‖ ^ 2) ≤ E →
+                              √(∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in S, ‖Q z‖ ^ 2) ≤ H →
+                                ∀ (net : Finset ↑(frontier Ω)) (hne : net.Nonempty),
+                                  (∀ x ∈ frontier Ω, ∃ y ∈ net, dist x ↑y ≤ η) →
+                                    ∀ x ∈ closure Ω,
+                                      (net.inf' hne fun y =>
+                                              SmoothPoincare.MasterTwo.quarticBallKernelShellMoment ℓ S
+                                                (fun z => inner ℝ (Q z) γ) ↑y) -
+                                            √(24 / 5) / (Real.pi * ℓ ^ 2) * E -
+                                          η * (√(96 / 5) / (Real.pi * ℓ ^ 3)) * H ≤
+                                        inner ℝ (w x) γ
+'SmoothPoincare.MasterTwo.quarticBallKernel_open_harmonic_signed_closure_lowerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.harmonicBall_volume_mean : ∀ {x : SmoothPoincare.MasterTwo.BallKernelSpace} {ℓ r : ℝ}
+  {f : SmoothPoincare.MasterTwo.BallKernelSpace → ℝ},
+  InnerProductSpace.HarmonicOnNhd f (Metric.ball x ℓ) →
+    r ∈ Set.Ioo 0 ℓ →
+      ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in Metric.ball x r, f z =
+        MeasureTheory.volume.real (Metric.ball x r) * f x
+'SmoothPoincare.MasterTwo.harmonicBall_volume_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernel.eq_1 : ∀ (ℓ : ℝ) (z : SmoothPoincare.MasterTwo.BallKernelSpace),
+  SmoothPoincare.MasterTwo.quarticBallKernel ℓ z = 12 / (Real.pi ^ 2 * ℓ ^ 4) * max (1 - ‖z‖ ^ 2 / ℓ ^ 2) 0 ^ 2
+'SmoothPoincare.MasterTwo.quarticBallKernel.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight : ℝ → ℝ → ℝ
+'SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight.eq_1 : ∀ (ℓ r : ℝ),
+  SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight ℓ r = 48 * r * (ℓ ^ 2 - r ^ 2) / (Real.pi ^ 2 * ℓ ^ 8)
+'SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight_nonneg : ∀ {ℓ r : ℝ},
+  r ∈ Set.Icc 0 ℓ → 0 ≤ SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight ℓ r
+'SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_eq_integral_layers : ∀ {ℓ : ℝ},
+  0 < ℓ →
+    ∀ (x z : SmoothPoincare.MasterTwo.BallKernelSpace),
+      SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) =
+        ∫ (r : ℝ) in Set.Ioc 0 ℓ,
+          (Metric.ball x r).indicator (fun x => SmoothPoincare.MasterTwo.quarticBallKernelLayerWeight ℓ r) z
+'SmoothPoincare.MasterTwo.quarticBallKernel_eq_integral_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean : ∀ {x : SmoothPoincare.MasterTwo.BallKernelSpace} {ℓ : ℝ},
+  0 < ℓ →
+    ∀ {f : SmoothPoincare.MasterTwo.BallKernelSpace → ℝ},
+      InnerProductSpace.HarmonicOnNhd f (Metric.ball x ℓ) →
+        ContinuousOn f (Metric.closedBall x ℓ) →
+          MeasureTheory.Integrable (fun z => SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) * f z)
+              MeasureTheory.volume ∧
+            ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace),
+                SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) * f z =
+              f x
+'SmoothPoincare.MasterTwo.quarticBallKernel_harmonic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_integrable_volume_mean : ∀ {ℓ : ℝ},
+  0 < ℓ →
+    ∀ (x : SmoothPoincare.MasterTwo.BallKernelSpace) {f : SmoothPoincare.MasterTwo.BallKernelSpace → ℝ},
+      MeasureTheory.IntegrableOn f (Metric.ball x ℓ) MeasureTheory.volume →
+        (∀ r ∈ Set.Ioo 0 ℓ,
+            ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in Metric.ball x r, f z =
+              MeasureTheory.volume.real (Metric.ball x r) * f x) →
+          MeasureTheory.Integrable (fun z => SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) * f z)
+              MeasureTheory.volume ∧
+            ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace),
+                SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) * f z =
+              f x
+'SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_integrable_volume_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_volume_mean : ∀ {ℓ : ℝ},
+  0 < ℓ →
+    ∀ (x : SmoothPoincare.MasterTwo.BallKernelSpace) {f : SmoothPoincare.MasterTwo.BallKernelSpace → ℝ},
+      ContinuousOn f (Metric.closedBall x ℓ) →
+        (∀ r ∈ Set.Ioo 0 ℓ,
+            ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace) in Metric.ball x r, f z =
+              MeasureTheory.volume.real (Metric.ball x r) * f x) →
+          MeasureTheory.Integrable (fun z => SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) * f z)
+              MeasureTheory.volume ∧
+            ∫ (z : SmoothPoincare.MasterTwo.BallKernelSpace),
+                SmoothPoincare.MasterTwo.quarticBallKernel ℓ (z - x) * f z =
+              f x
+'SmoothPoincare.MasterTwo.quarticBallKernel_mean_of_volume_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.markedPoleResidualNormEq : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C)
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)] [CompactSpace M]
+  [inst_8 : T2Space (TangentBundle I M)] (atlas : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ (u : ↥s.negativeResidue) (ω₀ : { w // C.HasMarkedPrincipalPart F ↑w ↑u })
+        (A a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1),
+        ↑↑ω₀ = (A + a).exteriorDerivative →
+          ∀ {Ca Cd R₀ : ℝ},
+            0 ≤ Ca →
+              0 ≤ Cd →
+                (∀ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)),
+                    R₀ ≤ e.radius q →
+                      SmoothPoincare.MasterTwo.poleResidualPotentialLength e a q ≤ Ca * e.radius q ^ (-3 / 2)) →
+                  (∀ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)),
+                      R₀ ≤ e.radius q →
+                        SmoothPoincare.MasterTwo.poleResidualDerivativeLength d e a q ≤ Cd * e.radius q ^ (-5 / 2)) →
+                    MeasureTheory.Integrable
+                        (SmoothPoincare.MasterTwo.poleResidualEnergy d e
+                          (↑↑ω₀ - SmoothPoincare.MasterTwo.poleResidualPositivePart d e A.exteriorDerivative))
+                        (SmoothPoincare.MasterTwo.poleGaugeVolume I e g) ∧
+                      MeasureTheory.Integrable
+                          (SmoothPoincare.MasterTwo.poleResidualEnergy d e
+                            (SmoothPoincare.MasterTwo.poleResidualNegativePart d e A.exteriorDerivative))
+                          (SmoothPoincare.MasterTwo.poleGaugeVolume I e g) ∧
+                        SmoothPoincare.MasterTwo.poleResidualL2Norm d e
+                            (↑↑ω₀ - SmoothPoincare.MasterTwo.poleResidualPositivePart d e A.exteriorDerivative) =
+                          SmoothPoincare.MasterTwo.poleResidualL2Norm d e
+                            (SmoothPoincare.MasterTwo.poleResidualNegativePart d e A.exteriorDerivative)
+'SmoothPoincare.MasterTwo.markedPoleResidualNormEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.poleSignedNetLowerBound : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C)
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (c :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel)
+      (↥(SmoothPoincare.MasterTwo.poleOpen p)) SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  [CompactSpace M] [inst_8 : T2Space (TangentBundle I M)] (atlas : SmoothPoincare.MasterTwo.MarkedCartesianAtlas C e g)
+  (F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[nhds p] ↑(SmoothPoincare.MasterTwo.framedNormalPoleChart g p F).chart.toPartialEquiv →
+    (∀ (v w : SmoothPoincare.MasterTwo.PoleModel), ((g.inner p) (F v)) (F w) = inner ℝ v w) →
+      ∀ (u : ↥s.negativeResidue) (ω₀ : { w // C.HasMarkedPrincipalPart F ↑w ↑u })
+        (A a : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 1),
+        ↑↑ω₀ = (A + a).exteriorDerivative →
+          ∀ {Ca Cd R₀ : ℝ},
+            0 ≤ Ca →
+              0 ≤ Cd →
+                (∀ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)),
+                    R₀ ≤ e.radius q →
+                      SmoothPoincare.MasterTwo.poleResidualPotentialLength e a q ≤ Ca * e.radius q ^ (-3 / 2)) →
+                  (∀ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)),
+                      R₀ ≤ e.radius q →
+                        SmoothPoincare.MasterTwo.poleResidualDerivativeLength d e a q ≤ Cd * e.radius q ^ (-5 / 2)) →
+                    ∀ {ψ : SmoothPoincare.MasterTwo.PoleModel → ℝ},
+                      ContinuousOn ψ c.target →
+                        SmoothPoincare.MasterTwo.SignedChartConformal c
+                            (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯) ψ →
+                          (SmoothPoincare.MasterTwo.SignedChartPositive c fun q =>
+                              (d.scale ↑q).conformal (e.logFactor q)) →
+                            ∀ {S Ω : Set SmoothPoincare.MasterTwo.PoleModel},
+                              MeasurableSet S →
+                                S ⊆ c.target →
+                                  MeasureTheory.IntegrableOn
+                                      (SmoothPoincare.MasterTwo.poleResidualEnergy d e
+                                        (SmoothPoincare.MasterTwo.poleResidualPositivePart d e A.exteriorDerivative))
+                                      (↑c.symm.toPartialEquiv '' S) (SmoothPoincare.MasterTwo.poleGaugeVolume I e g) →
+                                    ∀ {ℓ η : ℝ},
+                                      0 < ℓ →
+                                        IsOpen Ω →
+                                          Bornology.IsBounded Ω →
+                                            closure Ω ⊆ c.target →
+                                              (∀ x ∈ frontier Ω, Metric.ball x ℓ ⊆ S) →
+                                                ∀ (γ : EuclideanSpace ℝ (Fin 6)),
+                                                  ‖γ‖ = 1 → ∀ (net : Finset ⋯) (hne : ⋯), ⋯
+'SmoothPoincare.MasterTwo.poleSignedNetLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.signedChart_poleShellEnergy : ∀ {H : Type u_1} {M : Type u_2} [inst : TopologicalSpace H]
+  [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [I.Boundaryless]
+  [inst_5 : T2Space M] {p : M} {g : DifferentialGeometry.SmoothRiemannianMetric I M}
+  {ν : DifferentialGeometry.DifferentialForm I M (Module.finrank ℝ SmoothPoincare.MasterTwo.PoleCovector)}
+  {s : SmoothPoincare.MasterTwo.PoleFibreScale} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  (d : SmoothPoincare.MasterTwo.RiemannianHodgeContract I g ν p s) (e : SmoothPoincare.MasterTwo.MarkedEndRadius I C)
+  [inst_6 : SigmaCompactSpace ↥(SmoothPoincare.MasterTwo.poleOpen p)]
+  (c :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel)
+      (↥(SmoothPoincare.MasterTwo.poleOpen p)) SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  {ψ : SmoothPoincare.MasterTwo.PoleModel → ℝ},
+  ContinuousOn ψ c.target →
+    SmoothPoincare.MasterTwo.SignedChartConformal c (SmoothPoincare.MasterTwo.poleEndMetric I g p e.logFactor ⋯) ψ →
+      ∀ {S : Set SmoothPoincare.MasterTwo.PoleModel},
+        MeasurableSet S →
+          S ⊆ c.target →
+            ∀ (β : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2),
+              MeasureTheory.IntegrableOn (SmoothPoincare.MasterTwo.poleResidualEnergy d e β)
+                  (↑c.symm.toPartialEquiv '' S) (SmoothPoincare.MasterTwo.poleGaugeVolume I e g) →
+                MeasureTheory.MemLp (SmoothPoincare.MasterTwo.signedChartFormCoordinates c β) 2
+                    (MeasureTheory.volume.restrict S) ∧
+                  ∫ (z : SmoothPoincare.MasterTwo.PoleModel) in S,
+                      ‖SmoothPoincare.MasterTwo.signedChartFormCoordinates c β z‖ ^ 2 =
+                    ∫ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)) in ↑c.symm.toPartialEquiv '' S,
+                      SmoothPoincare.MasterTwo.poleResidualEnergy d e β
+                        q ∂SmoothPoincare.MasterTwo.poleGaugeVolume I e g
+'SmoothPoincare.MasterTwo.signedChart_poleShellEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_ne_zero : ∀
+  {A : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleTwoForm}
+  {β : SmoothPoincare.MasterTwo.PoleTwoForm},
+  SmoothPoincare.MasterTwo.HasPolePrincipalPart A β →
+    β ≠ 0 → ∀ᶠ (y : SmoothPoincare.MasterTwo.PoleModel) in nhdsWithin 0 {0}ᶜ, A y ≠ 0
+'SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_norm_lower : ∀
+  {A : SmoothPoincare.MasterTwo.PoleModel → SmoothPoincare.MasterTwo.PoleTwoForm}
+  {β : SmoothPoincare.MasterTwo.PoleTwoForm},
+  SmoothPoincare.MasterTwo.HasPolePrincipalPart A β →
+    β ≠ 0 → ∀ᶠ (y : SmoothPoincare.MasterTwo.PoleModel) in nhdsWithin 0 {0}ᶜ, ‖β‖ / 2 < ‖‖y‖ ^ 4 • A y‖
+'SmoothPoincare.MasterTwo.HasPolePrincipalPart.eventually_norm_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.eventually_ne_zero : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T1Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p}
+  {α : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2}
+  {u : ↥SmoothPoincare.MasterTwo.CovariantPoleTensor},
+  C.HasMarkedPrincipalPart F α u →
+    u ≠ 0 → ∀ᶠ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)) in Filter.comap (fun q => ↑q) (nhds p), α q ≠ 0
+'SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.eventually_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_end_with_signedCover : ∀ {H : Type u_1}
+  {M : Type u_2} [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T1Space M]
+  {p : M} [CompactSpace M] {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p}
+  {α : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2}
+  {u : ↥SmoothPoincare.MasterTwo.CovariantPoleTensor},
+  C.HasMarkedPrincipalPart F α u →
+    u ≠ 0 →
+      ∃ r > 0,
+        Metric.ball 0 r ⊆ C.chart.target ∧
+          (∀ q ∈ C.markedPoleEnd r, α q ≠ 0) ∧
+            IsCompact (C.markedPoleEnd r)ᶜ ∧
+              ∀ {ι : Type u_3}
+                (c :
+                  ι →
+                    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel)
+                      (↥(SmoothPoincare.MasterTwo.poleOpen p)) SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+                (D : ι → Set SmoothPoincare.MasterTwo.PoleModel) (γ : ι → EuclideanSpace ℝ (Fin 6)),
+                (∀ (i : ι), D i ⊆ (c i).target) →
+                  (C.markedPoleEnd r)ᶜ ⊆ ⋃ i, ↑(c i).symm.toPartialEquiv '' D i →
+                    (∀ (i : ι),
+                        ∀ z ∈ D i, 0 < inner ℝ (SmoothPoincare.MasterTwo.signedChartFormCoordinates (c i) α z) (γ i)) →
+                      ∀ (q : ↥(SmoothPoincare.MasterTwo.poleOpen p)), α q ≠ 0
+'SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_end_with_signedCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_markedPoleEnd : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T1Space M]
+  {p : M} {C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p}
+  {F : SmoothPoincare.MasterTwo.PoleModel ≃L[ℝ] TangentSpace I p}
+  {α : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2}
+  {u : ↥SmoothPoincare.MasterTwo.CovariantPoleTensor},
+  C.HasMarkedPrincipalPart F α u → u ≠ 0 → ∃ r > 0, Metric.ball 0 r ⊆ C.chart.target ∧ ∀ q ∈ C.markedPoleEnd r, α q ≠ 0
+'SmoothPoincare.MasterTwo.SmoothPoleChart.HasMarkedPrincipalPart.exists_markedPoleEnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.SmoothPoleChart.isCompact_markedPoleEnd_compl : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : T1Space M] {p : M} [CompactSpace M]
+  (C : SmoothPoincare.MasterTwo.SmoothPoleChart I M p) {r : ℝ}, 0 < r → IsCompact (C.markedPoleEnd r)ᶜ
+'SmoothPoincare.MasterTwo.SmoothPoleChart.isCompact_markedPoleEnd_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SmoothPoincare.MasterTwo.SmoothPoleChart.markedPoleEnd : {H : Type u_1} →
+  {M : Type u_2} →
+    [inst : TopologicalSpace H] →
+      [inst_1 : TopologicalSpace M] →
+        [inst_2 : ChartedSpace H M] →
+          {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} →
+            [inst_3 : T1Space M] →
+              {p : M} → SmoothPoincare.MasterTwo.SmoothPoleChart I M p → ℝ → Set ↥(SmoothPoincare.MasterTwo.poleOpen p)
+'SmoothPoincare.MasterTwo.SmoothPoleChart.markedPoleEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SmoothPoincare.MasterTwo.ne_zero_of_signedChartFormCoordinates_pos : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ SmoothPoincare.MasterTwo.PoleModel H} [inst_3 : IsManifold I (↑⊤) M] [inst_4 : T1Space M]
+  {p : M}
+  (c :
+    PartialDiffeomorph I (modelWithCornersSelf ℝ SmoothPoincare.MasterTwo.PoleModel)
+      (↥(SmoothPoincare.MasterTwo.poleOpen p)) SmoothPoincare.MasterTwo.PoleModel ↑⊤)
+  (α : DifferentialGeometry.DifferentialForm I (↥(SmoothPoincare.MasterTwo.poleOpen p)) 2)
+  (z : SmoothPoincare.MasterTwo.PoleModel) (γ : EuclideanSpace ℝ (Fin 6)),
+  0 < inner ℝ (SmoothPoincare.MasterTwo.signedChartFormCoordinates c α z) γ → α (↑c.symm.toPartialEquiv z) ≠ 0
+'SmoothPoincare.MasterTwo.ne_zero_of_signedChartFormCoordinates_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SmoothPoincare.MasterTwo.norm_rescaled_poleInversion_pullback : ∀ (β : SmoothPoincare.MasterTwo.PoleTwoForm)
+  {y : SmoothPoincare.MasterTwo.PoleModel},
+  y ≠ 0 →
+    ‖‖y‖ ^ 4 • ContinuousAlternatingMap.compContinuousLinearMap β (fderiv ℝ SmoothPoincare.MasterTwo.poleInversion y)‖ =
+      ‖β‖
+'SmoothPoincare.MasterTwo.norm_rescaled_poleInversion_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
