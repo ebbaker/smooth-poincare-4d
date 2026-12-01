@@ -41,6 +41,12 @@ Importing existing scientific material preserves its original status.
 | `continuation-notes/` | Dated handoffs and self-contained continuation prompts |
 | `manuscript/` | Existing or subsequently authorized editable manuscripts |
 
+For subsequent overview, plan and progress sets in the same investigation,
+begin the three filenames with the same two-digit number in their respective
+folders. Count an existing unnumbered opening set as the first set, so the
+next set begins with `02_`. Each numbered progress file identifies the task
+family it tracks.
+
 Keep empty working directories with short purpose READMEs. Do not invent
 calculations, review outcomes or chat registrations to populate them. Existing
 manuscripts may be imported with provenance; routine setup does not create a

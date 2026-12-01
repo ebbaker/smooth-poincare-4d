@@ -2,6 +2,8 @@
 
 29 November 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Input baseline 6949662ad1be. [Plan and stage requirements](../research-plan/PLAN.md) · [Opening choice](../brainstorm/notes/01_OPENING_20261129.md) · [Activation prompt](../continuation-notes/CONTINUATION_20261129.md)
 
+The [02 Dirac–Liouville register](02_DIRAC_LIOUVILLE_PRIMITIVES.md) owns SP4-DLP tasks on equations for the primitive.
+
 **Current marked-ball result.** [B45](#b45--material-exchange-at-the-scalar-interface-30-november) carries positive area both ways across B44’s lower edge. The enlarged annulus retains a negative suspended probability even when both of its endpoint circles are positive. An independently replayed outer periodic cycle tests the actual return on the attachment side. [Current handoff](../continuation-notes/SCALAR_INTERFACE_20261130.md)
 
 **B41 milestone.** [B41, steep profiles on the two physical return charts](#b41--steep-profiles-on-the-two-physical-return-charts-30-november). Both charts force negative first-period orbits at sufficiently small oscillation of the total or B39-relative graph integral. On the two narrow outward corrections the same ball carries at least \(2(n+1)\) negative first-period orbits and both selected positive ones, independently of the disk. [B41 handoff and owner measurements](../continuation-notes/STEEP_CLOSURE_20261130.md)

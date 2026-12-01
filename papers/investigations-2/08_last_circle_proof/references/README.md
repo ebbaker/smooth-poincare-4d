@@ -13,6 +13,10 @@
 
 Append a new source reading here with the exact passage and evidence level before relying on a further global theorem. Project-owned inputs and independent mathematical readings remain indexed with their original owners.
 
+## Dirac equations for the primitive
+
+1 December 2026. The [Dirac brainstorm](../brainstorm/notes/DIRAC_EQUATIONS_FOR_THE_LIOUVILLE_PRIMITIVE_20261201.md) uses the chiral algebra in [Atiyah–Hitchin–Singer, §1, pp. 428–429](https://doi.org/10.1098/rspa.1978.0143) and compares its scalar-line proposal with the [Taubes background construction](../../../../references/README.md#the-scalar-spinor-line-on-a-symplectic-four-manifold). The shell equations, first-hit estimates and proposed control tests belong to the brainstorm.
+
 ## Contact boundaries and framed disks
 
 29 November 2026, for Edward B. Baker III with OpenAI Codex assistance, base fe5ddadc2805. These are checked passages; bibliography keys below refer to the [canonical bibliography](../../../../references/references.bib).
