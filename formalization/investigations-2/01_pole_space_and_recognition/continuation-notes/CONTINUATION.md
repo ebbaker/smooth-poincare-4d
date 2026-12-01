@@ -1,6 +1,6 @@
 # First formalization decision
 
-**30 November 2026.** Use the current compact chart regularity and its remaining marked-inverse suppliers. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md) · [Owner register](../research-progress/REGISTER.md)
+**30 November 2026.** Use the completed local annular estimates to address the remaining global hypotheses of the marked inverse. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 
 29 November 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Source checkout `1abe9c8`. This route awaits activation.
 

@@ -1647,9 +1647,57 @@ product, compact regularity and flat graph estimate. The source and
 target are the original physical completions.
 \end{proof}
 
+\begin{lemma}[Point evaluation in the ordered Cartesian norm]
+\label{m2:pole-ordered-embedding}
+\lean{SmoothPoincare.MasterTwo.annular_inverse_weight_integrable,SmoothPoincare.MasterTwo.annular_weighted_fourier_integrable,SmoothPoincare.MasterTwo.annularPointwise_le_weightedFourier,SmoothPoincare.MasterTwo.annularPointwiseConstant,SmoothPoincare.MasterTwo.annularPointwiseEstimate,SmoothPoincare.MasterTwo.markedAnnularEmbeddingInput}
+\leanok
+For every smooth compactly supported real four-column $w$ on Euclidean
+four-space and every $y$, the Cartesian length $|w(y)|$ is bounded by
+$C\|w\|_{H^3}$. The norm uses volume and every ordered Cartesian partial
+of orders zero through three. A single admissible constant is
+\[
+ C=2\sqrt{3}\left(\int_{\mathbb R^4}(1+|\xi|^2)^{-3}\,d\xi\right)^{1/2}.
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+Complexify each component and apply Fourier inversion with the reciprocal
+weights $(1+|\xi|^2)^{\pm 3/2}$. Cauchy--Schwarz gives the displayed
+integral, finite since $6>4$. In the Fourier transform of the ordered
+derivatives of length $k$, summing their squared symbols gives
+$((2\pi)^2|\xi|^2)^k$. The binomial coefficients of $(1+|\xi|^2)^3$
+are at most three. Plancherel bounds the weighted transform of one component
+by three times the squared column norm. Summing the four squared pointwise
+bounds yields the stated constant.
+\end{proof}
+
+\begin{lemma}[Uniform physical annular estimate and conditional inverse]
+\label{m2:pole-normal-end-inverse}
+\uses{m2:pole-ordered-embedding,m2:pole-embedding-inverse}
+\lean{SmoothPoincare.MasterTwo.markedNormalEndAnnularInputs,SmoothPoincare.MasterTwo.MarkedCartesianAtlas.uniform_midpoint_annularEstimate_on_normal_end,SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_global_inputs_on_normal_end}
+\leanok
+On the original marked, positively oriented normal end there are $L,K$,
+with $L>2R_{\rm atlas}$ and $K\ge0$, valid for every $R\ge L$ and
+every smooth one-form solving the physical homogeneous system on the
+larger annulus. On $R<|x|<2R$ its physical length is bounded by $K$
+times the square root of the rescaled outer mass. For $-3<\delta<0$,
+the original completed real realization is a bounded linear isomorphism
+under the given marked geometry, one-weight Fredholmness, both null-space
+inclusions on the closed segment to the midpoint, and smooth de Rham
+vanishing in degrees one on the puncture and two on the compact manifold.
+\end{lemma}
+\begin{proof}
+\leanok
+Use point evaluation on the final nested cutoff. Insert all three cutoff
+bounds, the coefficient estimate at tolerance $1/1600$, and the flat
+graph bound with constant one. The physical annular comparison accounts
+for the volume density and $R^{-4}$ rescaling. Apply the preceding
+inverse criterion with the supplied cohomology and global analytic inputs.
+\end{proof}
+
 \begin{lemma}[Weighted inverse on the inverted end]
 \label{m2:pole-weighted}
-\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-embedding-inverse}
+\uses{m2:pole-growth,m2:pole-global-completion,m2:pole-cylinder-coefficients,m2:pole-direct-strip,m2:pole-weight-cutoff,m2:pole-null-distributions,m2:pole-primal-stokes,m2:pole-global-wedge,m2:pole-normal-end-inverse}
 In positive orthonormal normal coordinates $y$ at $p$, invert to
 $x=y/|y|^2$ and let $r=|x|$. Extend $h=|y|^{-4}g$ smoothly and
 conformally over the remainder of $X$. For $-3<\delta<0$,
@@ -1665,8 +1713,8 @@ limiting operator is the positive Cartesian space.
 Supply the matched applications of Lockhart--McOwen at the single
 weight and on the closed interval. At the midpoint, interior regularity
 upgrades the weak primal value and the adjoint scalar. Primal Stokes
-gives a closed one-form. Supply its punctured primitive and the $H^3$
-pointwise embedding for the fixed annulus. The checked annular control
+gives a closed one-form. Supply its punctured primitive from degree-one
+cohomology. The checked physical annular estimate
 gives a common end limit, and harmonic uniqueness applies.
 The scalar energy argument leaves a negative two-form whose weak wedge
 equation extends across the compact pole. Apply the proved compact

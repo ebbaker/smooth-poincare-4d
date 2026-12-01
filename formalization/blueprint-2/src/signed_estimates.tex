@@ -286,6 +286,68 @@ enclosing the actual trace of this same marked member on both faces.
 The available trial vanishes on this region, and a measured margin on
 the curved pilot remains open.
 
+\begin{lemma}[Trace budgets on the two proper-patch faces]
+\label{m2:est-proper-faces}
+\uses{m2:est-product-patch}
+\lean{SmoothPoincare.MasterTwo.pilotProperPatch_frontier,SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound,SmoothPoincare.MasterTwo.pilotProperPatch_trial_minBound,SmoothPoincare.MasterTwo.pilotProperPatch_disk_max,SmoothPoincare.MasterTwo.pilotProperPatch_angular_max,SmoothPoincare.MasterTwo.pilotProperPatch_corner_max,SmoothPoincare.MasterTwo.pilotProperPatch_zeroReconstructionFails}
+\leanok
+The frontier of the radius-$1/8$ disk times the stereographic angular
+disk of radius $1/\sqrt3$ is the union of its two closed faces. The
+smaller of the two signed boundary floors bounds a harmonic scalar on
+the closure. For $q=\sqrt2 e^{\sqrt2 x}(p_0\cdot n)$ the lower bound
+is $e^{-\sqrt2/8}/\sqrt2$. The disk-face maximum is
+$\sqrt2 e^{\sqrt2/8}$, and the angular-face and corner maxima are
+$e^{\sqrt2/8}/\sqrt2$. Each maximum exceeds the lower bound.
+\end{lemma}
+\begin{proof}
+\leanok
+Apply the product frontier formula and the minimum principle. The trial
+is monotone in the first base coordinate and in $p_0\cdot n$.
+The positive base endpoint attains the disk maximum at the angular pole
+and the angular maximum on the corner. A zero-centered reconstruction
+charged a nonnegative symmetric error cannot pay this comparison budget.
+\end{proof}
+
+\begin{lemma}[Discarded angular degrees and a signed boundary floor]
+\label{m2:est-angular-tail}
+\uses{m2:est-product-patch}
+\lean{SmoothPoincare.MasterTwo.pilotAngularTail_le_of_modes,SmoothPoincare.MasterTwo.pilotAngularTailBudget,SmoothPoincare.MasterTwo.pilotAngularTailBudget_lt,SmoothPoincare.MasterTwo.pilotProduct_lowerBound_of_low_modes}
+\leanok
+Let the trace tail be the sum of contributions $a_l$ for $l>N$. Assume
+\[
+  |a_l|\le C\frac{\sqrt{(2l+1)e_l}}{l(l+1)},\qquad C,E,e_l\ge0.
+\]
+If every partial energy sum is at most $E^2$, the absolute tail is at
+most $CE/(N+1)$. At $N=319$ the explicit budget
+\[
+  \frac{E\sqrt{33}\,2^{31}(16!)^2\,8^{33}}
+       {\pi\,320\,(320\cdot321)^{15}}
+\]
+is less than $1/256$ for $E\le 1.5\times10^9$. On the product patch,
+a harmonic scalar whose discrepancy from the retained trace satisfies
+this budget on the whole frontier has lower bound $m-1/256$ if the
+retained trace has lower bound $m$ there.
+\end{lemma}
+\begin{proof}
+\leanok
+Apply finite Cauchy--Schwarz and telescope
+$(2l+1)/(l(l+1))^2=l^{-2}-(l+1)^{-2}$. Pass to the supplied limit.
+Use $\sqrt{33}<6$ and $\pi>3$ for the rational comparison, then propagate
+the resulting signed frontier floor with the product minimum principle.
+\end{proof}
+
+For the specified marked first cap the written spectral calculation
+uses the $16$th power-series term of $I_0$ in the circular mean of each
+spherical mode on a planar disk of radius $1/8$. Its inputs are the
+product PDE, zero full-fibre mean and original correction energy.
+It supplies the discarded-mode budget on both faces and their corners.
+The signed degrees $1$ through $319$ still require an enclosure there.
+These $320^2-1$ coefficients are functions of the base point. One possible
+measurement encloses them on the full base rim. For each positive degree
+$l$ the difference from a reconstructed coefficient solving the same
+equation satisfies $(\Delta_D-l(l+1))v=0$. The disk maximum principle
+then propagates a two-sided rim error to the angular face.
+
 \begin{definition}[The marked profile and its Fourier data]\label{m2:est-graph}
 Fix profile A on the standard sphere with its original oriented
 stereographic end at infinity. Put

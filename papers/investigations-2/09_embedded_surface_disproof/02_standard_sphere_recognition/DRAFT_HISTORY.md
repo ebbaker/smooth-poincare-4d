@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Lower-strip clearance.** Two rail words and the pre-twist belt agree on 512 signed darts. Four initial vertical segments give clearance of both entire feet and the high strip for the original disk. [Construction and independent replays](../research-progress/handoffs/RETURN_SSR_E03_LOWER_STRIP_20261130.md)
+
 - **30 November 2026 · All seventeen lifts reach the lower band.** Twelve births and twenty-one mixed IIIs expose the literal last pure II. Its signed endpoint identifies both lower-band slots and their distinct interior-side conventions. [Signed word and lower face](../research-progress/handoffs/RETURN_SSR_E03_MOVE17_MARKED_20261130.md)
 
 - **30 November 2026 · Corner sweeps through saved move 16.** Two 13-operation lifts at 87 crossings and a distinct 15-operation lift at 89 crossings reproduce all 48 pure darts and both arrows of index 15. Puncture 6 distinguishes the three marked endpoints. [Word comparison](../research-progress/handoffs/RETURN_SSR_E03_MOVE16_CORNERS_20261130.md)

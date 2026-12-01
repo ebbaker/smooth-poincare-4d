@@ -8,6 +8,8 @@
 | FOT-E37.S · Recognition of every entered type | Open. The HMP relative shrink transports the complete attachment and meridian through both collar directions and the handle adjunction. The upper $D^*$ comparison and the actual cancellation restrictions on the marked diagram remain. |
 | Fixed-type attainment X | For the specified Euclidean core the measured cap and the entire capped sphere both have Euler integral $16\pi^2$. Nonflat X still requires a source embedding of the connected core and all end buffers, shell estimates, topology and the marked positive exterior return. |
 
+**30 November · Annular embedding and first-cap trace replay.** The E54 exact switch and the public HMP and cap clients reproduced their results in the common build. Both chiral costs on this switch exceed the budget. The actual marked cancellations and nonflat buffered return require the inputs in the table. [Independent E54 applications](../../investigations-2/reviews/ANNULAR_H3_TRACE_REPLAY_20261130.md) · [Rendered marks](../../investigations-2/numerics/ANNULAR_H3_FIRST_BLUEPRINT_CHECKS_20261130.json)
+
 **30 November · Two-edition replay.** The long-cuff finite switch, marked HMP attachment and measured Euclidean cap were reapplied under the common pins. Each route retains the open obligation in its row above. [Independent replay](../../investigations-2/reviews/FIXED_CUTOFF_PILOT_REPLAY_20261130.md) · [First-blueprint marks](../../investigations-2/numerics/FIXED_CUTOFF_FIRST_BLUEPRINT_CHECKS_20261130.json)
 
 [Assessment](../reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Public types and axiom checks](handoffs/ED07_E54_VERIFICATION_20261127.md) · [Continuation](../continuation-notes/AFTER_E54_RELATIVE_TRACE_AND_PHYSICAL_CAP_20261127.md)

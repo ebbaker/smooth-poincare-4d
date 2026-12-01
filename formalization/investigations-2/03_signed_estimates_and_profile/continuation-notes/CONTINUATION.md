@@ -1,6 +1,6 @@
 # Handoff · Euclidean ball kernel
 
-**30 November 2026.** Start with the actual closed self-dual chart component and the two physical change-of-coordinate laws in the proved harmonic shell theorem. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_NESTED_GAIN_20261130.md) · [Owner register](../research-progress/REGISTER.md)
+**30 November 2026.** Use the verified high-mode budget to seek signed low-mode data of the actual first-cap correction on both faces. [Two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 
 29 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance, exact model and effort unavailable, base `1abe9c8`. Setup is complete. The [register](../research-progress/REGISTER.md) is the sole formal task record. [Manuscript](../../../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) · [Signed residual replay](../../../../papers/master-2/reviews/E20_SIGNED_RESIDUAL_REPLAY_20261129.md) · [Plan](../research-plan/PLAN.md)
 

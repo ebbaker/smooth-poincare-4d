@@ -1,6 +1,6 @@
 # Lean blueprint for the second master manuscript
 
-The original marked inverse now uses the commutator and lower norm of each of its three fixed cutoffs. The remaining annular input is the $H^3$ pointwise embedding. On the nonflat first cap, two checked lemmas give the signed consequences of a zero fibre period and comparison on a proper product patch with measured boundary data. [Verification and public types](../investigations-2/numerics/FIXED_CUTOFF_PILOT_VERIFICATION_20261130.md)
+The ordered four-dimensional $H^3$ pointwise estimate supplies the final local input of the marked inverse. On the specified first-cap patch, the two-face trial comparison and the bound on discarded angular degrees leave the signed trace in degrees 1 through 319 to measure. [Verification](../investigations-2/numerics/ANNULAR_H3_TRACE_VERIFICATION_20261130.md) · [Two-edition handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_ANNULAR_H3_20261130.md)
 
 The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the six [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
 

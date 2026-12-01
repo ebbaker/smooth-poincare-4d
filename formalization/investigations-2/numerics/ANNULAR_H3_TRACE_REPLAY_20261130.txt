@@ -1,0 +1,133 @@
+markedAnnularEmbeddingInput : MarkedAnnularEmbeddingInput
+'SmoothPoincare.MasterTwo.markedAnnularEmbeddingInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MarkedFiniteAtlasNorms.inverse_of_global_inputs_on_normal_end : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ PoleModel H} [inst_3 : IsManifold I ∞ M] [inst_4 : I.Boundaryless] [inst_5 : T2Space M]
+  {p : M} {g : SmoothRiemannianMetric I M} {C : SmoothPoleChart I M p} [inst_6 : T2Space (TangentBundle I M)]
+  [CompactSpace M] [inst_8 : SigmaCompactSpace ↥(poleOpen p)] [PreconnectedSpace ↥(poleOpen p)]
+  [NoncompactSpace ↥(poleOpen p)] {ν : DifferentialForm I M (Module.finrank ℝ PoleCovector)} {s : PoleFibreScale}
+  {d : RiemannianHodgeContract I g ν p s} {e : MarkedEndRadius I C} {A : MarkedCartesianAtlas C e g}
+  (N₀ : MarkedFiniteAtlasNorms d A) (δ : ℝ),
+  -3 < δ →
+    δ < 0 →
+      (δ ∉ flatAngularExceptionalWeights → (N₀.complexOperator δ).IsFredholm) →
+        ((∀ σ ∈ uIcc (3 / 2) (-δ), -σ ∉ flatAngularExceptionalWeights) →
+            markedPrimalNullValues d e δ ⊆ markedPrimalNullValues d e (-(3 / 2)) ∧
+              N₀.formalAdjointNullTests δ ⊆ N₀.formalAdjointNullTests (-(3 / 2))) →
+          ∀ (F₀ : PoleModel ≃L[ℝ] TangentSpace I p),
+            ↑C.chart.toPartialEquiv =ᶠ[𝓝 p] ↑(framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+              (∀ (v w : PoleModel), ((g.inner p) (F₀ v)) (F₀ w) = ⟪v, w⟫) →
+                0 < poleTopFrameValue ν F₀ →
+                  IsZero (DifferentialForm.deRhamCohomology 1) →
+                    IsZero (DifferentialForm.deRhamCohomology 2) → ∃ E, ↑E = markedGaugeRealization d e δ
+'SmoothPoincare.MasterTwo.MarkedFiniteAtlasNorms.inverse_of_global_inputs_on_normal_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@MarkedCartesianAtlas.uniform_midpoint_annularEstimate_on_normal_end : ∀ {H : Type u_1} {M : Type u_2}
+  [inst : TopologicalSpace H] [inst_1 : TopologicalSpace M] [inst_2 : ChartedSpace H M]
+  {I : ModelWithCorners ℝ PoleModel H} [inst_3 : IsManifold I ∞ M] [inst_4 : I.Boundaryless] [inst_5 : T2Space M]
+  {p : M} {g : SmoothRiemannianMetric I M} {C : SmoothPoleChart I M p}
+  {ν : DifferentialForm I M (Module.finrank ℝ PoleCovector)} {s : PoleFibreScale} {e : MarkedEndRadius I C}
+  (A : MarkedCartesianAtlas C e g) [CompactSpace M] [inst_7 : SigmaCompactSpace ↥(poleOpen p)]
+  [inst_8 : T2Space (TangentBundle I M)] (d : RiemannianHodgeContract I g ν p s)
+  (F₀ : PoleModel ≃L[ℝ] TangentSpace I p),
+  ↑C.chart.toPartialEquiv =ᶠ[𝓝 p] ↑(framedNormalPoleChart g p F₀).chart.toPartialEquiv →
+    (∀ (u v : PoleModel), ((g.inner p) (F₀ u)) (F₀ v) = ⟪u, v⟫) →
+      0 < poleTopFrameValue ν F₀ →
+        ∃ L K,
+          2 * A.R < L ∧
+            0 ≤ K ∧
+              ∀ R ≥ L,
+                ∀ (a : DifferentialForm I (↥(poleOpen p)) 1),
+                  (∀ q ∈ A.midpointOuterAnnulus R, poleGaugeOperator I d e.logFactor ⋯ a q = 0) →
+                    ∀ (x : PoleModel),
+                      R < ‖x‖ →
+                        ‖x‖ < 2 * R →
+                          √(midpointOneFormSquare a (↑A.param.toPartialEquiv x)) ≤ K * √(A.midpointRescaledMass a R)
+'SmoothPoincare.MasterTwo.MarkedCartesianAtlas.uniform_midpoint_annularEstimate_on_normal_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.actual_cutoff_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.actual_cutoff_unit_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.physical_mass_with_supplied_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.original_inverse_at_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.physical_enclosure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+pilotProperPatch_frontier : frontier pilotProperPatch = pilotProperPatchDiskFace ∪ pilotProperPatchAngularFace
+@pilotProperPatch_lowerBound : ∀ {f : PilotProductChart → ℝ},
+  ContinuousOn f (closure pilotProperPatch) →
+    (∀ z ∈ pilotProperPatch, ContDiffAt ℝ 2 f z) →
+      (∀ z ∈ pilotProperPatch, pilotProductLaplacian f z = 0) →
+        ∀ {diskMargin angularMargin : ℝ},
+          (∀ z ∈ pilotProperPatchDiskFace, diskMargin ≤ f z) →
+            (∀ z ∈ pilotProperPatchAngularFace, angularMargin ≤ f z) →
+              ∀ z ∈ closure pilotProperPatch, min diskMargin angularMargin ≤ f z
+pilotProperPatch_disk_max : IsGreatest (pilotProperPatchTrial '' pilotProperPatchDiskFace) pilotProperPatchDiskMax
+pilotProperPatch_angular_max : IsGreatest (pilotProperPatchTrial '' pilotProperPatchAngularFace)
+  pilotProperPatchAngularMax
+pilotProperPatch_corner_max : IsGreatest (pilotProperPatchTrial '' pilotProperPatchCorner) pilotProperPatchAngularMax
+@pilotProperPatch_zeroReconstructionFails : ∀ {diskError angularError cornerError : ℝ},
+  (∀ z ∈ pilotProperPatchDiskFace, pilotProperPatchTrial z ≤ diskError) →
+    (∀ z ∈ pilotProperPatchAngularFace, pilotProperPatchTrial z ≤ angularError) →
+      (∀ z ∈ pilotProperPatchCorner, pilotProperPatchTrial z ≤ cornerError) →
+        pilotProperPatchTrialMin < diskError ∧
+          pilotProperPatchTrialMin < angularError ∧ pilotProperPatchTrialMin < cornerError
+'SmoothPoincare.MasterTwo.pilotProperPatch_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProperPatch_lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProperPatch_disk_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProperPatch_angular_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProperPatch_corner_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProperPatch_zeroReconstructionFails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.actual_patch_two_face_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.actual_patch_common_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.actual_patch_zero_losses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+pilotAngularTail_le_of_modes : ∀ (N : ℕ) (mode energy : ℕ → ℝ) {C E tail : ℝ},
+  0 ≤ C →
+    0 ≤ E →
+      (∀ (j : ℕ), 0 ≤ energy j) →
+        (∀ (j : ℕ),
+            have l := ↑N + 1 + ↑j;
+            |mode j| ≤ C * √((2 * l + 1) / (l * (l + 1)) ^ 2) * √(energy j)) →
+          (∀ (n : ℕ), ∑ j ∈ Finset.range n, energy j ≤ E ^ 2) →
+            Tendsto (fun n => ∑ j ∈ Finset.range n, mode j) atTop (𝓝 tail) → |tail| ≤ C / (↑N + 1) * E
+@pilotAngularTailBudget_lt : ∀ {E : ℝ}, E ≤ 1500000000 → pilotAngularTailBudget E < 1 / 256
+@pilotProduct_lowerBound_of_low_modes : ∀ {U : Set PilotProductChart},
+  IsOpen U →
+    IsCompact (closure U) →
+      ∀ {f low : PilotProductChart → ℝ},
+        ContinuousOn f (closure U) →
+          (∀ z ∈ U, ContDiffAt ℝ 2 f z) →
+            (∀ z ∈ U, pilotProductLaplacian f z = 0) →
+              (∀ z ∈ frontier U, ‖z.1‖ ^ 2 ≤ (1 / 8) ^ 2) →
+                ∀ {E m : ℝ},
+                  E ≤ 1500000000 →
+                    (∀ z ∈ frontier U, |f z - low z| ≤ pilotAngularTailBudget E) →
+                      (∀ z ∈ frontier U, m ≤ low z) → ∀ z ∈ closure U, m - 1 / 256 ≤ f z
+'SmoothPoincare.MasterTwo.pilotAngularTail_le_of_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotAngularTailBudget_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPoincare.MasterTwo.pilotProduct_lowerBound_of_low_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.degree319_tail_from_weighted_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmoothPoincare.MasterTwo.AnnularH3TraceReplay.actual_patch_retained_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

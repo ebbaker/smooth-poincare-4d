@@ -435,4 +435,9 @@ import SmoothPoincare.MasterTwo.AnnularCutoffInverse
 import SmoothPoincare.MasterTwo.SignedProductPatch
 import SmoothPoincare.MasterTwo.SignedProductPilot
 
+-- The completed normal-end estimates and the two-face pilot trace budget.
+import SmoothPoincare.MasterTwo.AnnularNormalEndInverse
+import SmoothPoincare.MasterTwo.ProperPatchTrace
+import SmoothPoincare.MasterTwo.ProperPatchTailBudget
+
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

@@ -1,0 +1,5 @@
+# M2F-REPLAY-H3 · Public applications
+
+30 November 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Starting checkout `8b71c689c1c9ab14ede69f89ce90d875f74320cc`. Selected lead GPT-6.2 Astra/ultra. Bounded E configuration GPT-6.2 Sol/ultra. Exact serving settings unavailable.
+
+One independent writer owns the [public client](../../reviews/ANNULAR_H3_TRACE_REPLAY_20261130.lean) and its [review](../../reviews/ANNULAR_H3_TRACE_REPLAY_20261130.md). Reapply the completed embedding to the actual last cutoff and the marked inverse at $\delta=-1$. Test the actual two-face comparison, including the available correction data, with the prescribed pilot and its specific budget. Recompute the E54 switch bound and replay the marked HMP and capped-core clients. Preserve the separate given-member, fixed-boundary, relative and universal obligations. Report the mathematical inputs used by both proofs and the limits of independence. Scope ends with the pinned application replay. [Prior independent client](../../reviews/FIXED_CUTOFF_PILOT_REPLAY_20261130.lean)
