@@ -468,6 +468,7 @@ import SmoothPoincare.MasterTwo.FrozenCylinderFirstJet
 import SmoothPoincare.MasterTwo.CompactMarkedCore
 import SmoothPoincare.MasterTwo.FirstCapComplementReduction
 
+import SmoothPoincare.QAF.CollarMoserFilling
 import SmoothPoincare.QAF.DyadicCutoff
 import SmoothPoincare.QAF.DyadicGauge
 import SmoothPoincare.QAF.DyadicShellFilling

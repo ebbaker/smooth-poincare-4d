@@ -342,15 +342,68 @@ The overlap lies inside $15s/8<r<2s$ and the retained open set contains
 the whole rim at $2s$.
 \end{proof}
 
+\begin{lemma}[A common positive band for the entire interpolation]
+\label{qaf:positive-collar-band}
+\uses{qaf:real-curvature}
+\lean{SmoothPoincare.QAF.orientedSquare_interpolation_of_trace_eq,SmoothPoincare.QAF.OrdinaryCut.exists_positiveCollar_of_tangential_eq}
+\leanok
+Let $F_c=dA_c$ on a neighborhood of the closed $s$-ball and let $F_e=dA_e$
+in the same positive chart. If both squares are positive and
+$j_s^*F_c=j_s^*F_e$, there is $d>0$ with $2d<s$ such that
+$F_t=(1-t)F_c+tF_e$ has positive square for all $t\in[0,1]$ and
+all $|r-s|\le 2d$. The closed band lies in both original domains.
+\end{lemma}
+\begin{proof}
+\leanok
+In a basis consisting of a radial vector and three tangential vectors,
+the common tangential entries make the square affine in $t$ at the cut.
+Compactness of the unit sphere times $[0,1]$ gives the common width.
+\end{proof}
+
+\begin{lemma}[The relative radial primitive and the supported field]
+\label{qaf:relative-moser-path}
+\uses{qaf:positive-collar-band}
+\lean{SmoothPoincare.QAF.exists_collarRadialPrimitive,SmoothPoincare.QAF.exists_backwardCollarEstimate,SmoothPoincare.QAF.OrdinaryCut.nonempty_collarMoserPath}
+\leanok
+On the open band the signed radial integral $\Theta$ satisfies
+$d\Theta=F_e-F_c$, annihilates the radial vector and vanishes as a full
+covector on the cut. A smooth compactly supported field solves
+$\iota_{X_t}F_t=-\Theta$ on $|r-s|\le d$ for every $t\in[0,1]$.
+For some $C\ge0$, trajectories ending at $|r-s|<de^{-C}/2$ stay in
+$|r-s|<d$ throughout their backward flow to time zero.
+\end{lemma}
+\begin{proof}
+\leanok
+Pull the closed difference back to the polar cylinder and integrate the
+mixed component from $s$ to $r$ with its sign. The zero initial trace
+recovers both differential components after pullback to Cartesian
+coordinates. Invert contraction on the positive band and apply a smooth
+cutoff there. Compare each backward trajectory with the stationary point
+on its terminal ray by Gr\"onwall's inequality.
+\end{proof}
+
 \begin{lemma}[Matching tangential curvatures on a sphere]
 \label{qaf:collar}
-\uses{qaf:real-curvature}
+\uses{qaf:relative-moser-path,qaf:matched-pasting}
+\lean{SmoothPoincare.QAF.curvature_eq_pullback_timeDependentFlow,SmoothPoincare.QAF.exists_twoSidedCollarGaugeReplacement,SmoothPoincare.QAF.OrdinaryCut.exists_matchedCartesianCap_of_tangential_eq,SmoothPoincare.QAF.OrdinaryCut.exists_positiveFilling_of_tangential_eq}
+\leanok
 If a smooth positive cap on a neighborhood of the closed ball and a
 smooth positive exterior have equal pulled-back tangential curvature on
 $S_s^3$, a two-sided collar Moser flow and a single-valued gauge give a
 positive replacement with literal exterior primitive on an open collar,
 preserving the cap germ at the center.
 \end{lemma}
+\begin{proof}
+\leanok
+Pull the closed spacetime form $F_c+d(t\Theta)$ back along the backward
+flow on the smaller band. The mixed component vanishes by the contraction
+equation, so the spatial restriction is constant in time. The inverse
+time-one map pulls $F_c$ back to $F_e$ there and fixes a neighborhood of
+the center. The primitive difference on the simply connected annulus is
+$df$. Add the differential of a cutoff multiple of $f$, then paste where
+the actual primitives agree. The retained open set contains the entire
+rim and the held end.
+\end{proof}
 
 \begin{proposition}[An exact Hopf trace]
 \label{qaf:hopf-ball}

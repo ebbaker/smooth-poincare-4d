@@ -146,7 +146,7 @@ private theorem orientedSquare_ne_zero_of_min_pos {F : PoleTwoForm}
   rw [hzero, norm_zero] at this
   exact hF.not_ge this
 
-private theorem continuous_orientedSquare : Continuous orientedSquare := by
+theorem continuous_orientedSquare : Continuous orientedSquare := by
   unfold orientedSquare
   simp only [← wedge_productL_apply]
   let w := wedgeProductL (M := PoleModel) (m := 2) (n := 2) (ContinuousLinearMap.mul ℝ ℝ)

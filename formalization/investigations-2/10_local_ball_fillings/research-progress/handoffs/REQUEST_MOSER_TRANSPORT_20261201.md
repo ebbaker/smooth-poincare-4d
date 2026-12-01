@@ -1,0 +1,7 @@
+# QAF-F10-E03d · Transport on the backward trajectories
+
+1 December 2026, for Edward B. Baker III with OpenAI Codex. Selected lead GPT-6.2 Astra/ultra, helper GPT-6.2 Sol/ultra. Same checkout, source, E03 owner and pins as the [collar request](REQUEST_TWO_SIDED_COLLAR_20261201.md).
+
+In `CollarCurvatureTransport.lean` prove the following Euclidean Moser transport implication. Fix s,d,a>0; the open terminal band is |‖y‖-s|<a. Let x↦F_c,F_e,Θ be smooth on |‖x‖-s|<2d, with dF_c=0 and dΘ=F_e−F_c. Fix a global compactly supported smooth time-dependent X, with i_X((1−t)F_c+tF_e)=−Θ for t∈[0,1], |‖x‖-s|<d. Use the actual pinned `Diffeomorph.timeDependentFlow X hX hXc`. Assume its paths from time 1 ending-coordinate y, traced to each t∈[0,1], stay inside |‖x‖-s|<d. Prove throughout the terminal open band that F_e(y) equals F_c(ψ_{1→0}y) pulled back by the differential of ψ_{1→0} at y. The direction and all tensor slots are mandatory.
+
+One direct route pulls the closed spacetime form F_c+d(tΘ) back by (y,t)↦(ψ_{1→t}(y),t), observes that its mixed component is zero throughout the terminal band at each t, and uses `hasDerivAt_cylinderHorizontal_of_closed` there. At t=1 the spatial map is the identity. A local formula for the spacetime form or another equivalent routine calculation is allowed. No assumed transport or Cartan derivative, new axioms or stronger curvature match. Own only that Lean source and a separate dated return. Report any precise missing calculation. Lead owns construction of X, trapping, cap assembly and review.

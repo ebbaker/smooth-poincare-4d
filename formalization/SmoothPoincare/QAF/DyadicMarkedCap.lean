@@ -1,10 +1,10 @@
 import SmoothPoincare.QAF.DyadicGauge
 import SmoothPoincare.QAF.FillingApplication
 
-/-! # A Cartesian dyadic cap in the original ordinary chart
+/-! # Cartesian caps in the original ordinary chart
 
 Prepared for Edward B. Baker III, 1 December 2026, with OpenAI Codex assistance.
-QAF-F10-E02. The given cap is measured in the positive chart at the specified
+QAF-F10-E02 and E03e. The given cap is measured in the positive chart at the specified
 ordinary point. The exterior data belong to the same twice-punctured open.
 -/
 
@@ -18,9 +18,12 @@ namespace SmoothPoincare.QAF
 
 local notation "𝓘₄" => 𝓘(ℝ, PoleModel)
 
+/-- The open Cartesian ball of physical radius `s` through the cap center. -/
+def cartesianCapBall (s : ℝ) : Opens PoleModel :=
+  ⟨ball 0 s, isOpen_ball⟩
+
 /-- The full open Cartesian ball through the center of the dyadic cap. -/
-def dyadicCapBall (s : ℝ) : Opens PoleModel :=
-  ⟨ball 0 (2 * s), isOpen_ball⟩
+def dyadicCapBall (s : ℝ) : Opens PoleModel := cartesianCapBall (2 * s)
 
 theorem dyadicOpen_le_dyadicCapBall (s : ℝ) : dyadicOpen s ≤ dyadicCapBall s :=
   fun _ h => mem_ball_zero_iff.mpr h.2
@@ -46,18 +49,14 @@ structure DyadicCartesianCap (C : OrdinaryCut T q) {s : ℝ} (hs : 0 < s)
     form z = C.dyadicExteriorPrimitive hs hball E (dyadicCapShellPoint hs z hr)
 
 
-namespace DyadicCartesianCap
+namespace OrdinaryCut
 
 set_option backward.isDefEq.respectTransparency false
 
-variable {C : OrdinaryCut T q} {s : ℝ} {hs : 0 < s}
-  {hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart}
-  {E : MarkedPrimitive T (twicePunctured p q)}
-
 private def chartCapSource (C : OrdinaryCut T q) (s : ℝ) : Opens (poleOpen p) :=
-  ⟨C.chart.chart.source ∩ C.chart.chart ⁻¹' (dyadicCapBall s : Set PoleModel),
+  ⟨C.chart.chart.source ∩ C.chart.chart ⁻¹' (cartesianCapBall s : Set PoleModel),
     C.chart.chart.contMDiffOn.continuousOn.isOpen_inter_preimage C.chart.chart.open_source
-      (dyadicCapBall s).isOpen⟩
+      (cartesianCapBall s).isOpen⟩
 
 private def markedCapOpen (C : OrdinaryCut T q) (s : ℝ) : Opens M :=
   ⟨Subtype.val '' (chartCapSource C s : Set (poleOpen p)),
@@ -80,79 +79,74 @@ omit [I.Boundaryless] in
 private theorem center_mem_markedCap (C : OrdinaryCut T q) (hs : 0 < s) :
     q ∈ markedCapOpen C s := by
   refine ⟨⟨q, C.distinct⟩, ⟨C.chart.pole_mem, ?_⟩, rfl⟩
-  change C.chart.chart ⟨q, C.distinct⟩ ∈ ball (0 : PoleModel) (2 * s)
+  change C.chart.chart ⟨q, C.distinct⟩ ∈ ball (0 : PoleModel) s
   rw [C.chart.pole_eq_zero]
-  exact mem_ball_self (by positivity)
+  exact mem_ball_self hs
 
-private def closedInnerImage (C : OrdinaryCut T q) (s : ℝ) : Set M :=
-  (fun z : PoleModel => (C.chart.chart.symm z).val) '' closedBall 0 (31 * s / 16)
-
-private theorem closedInner_subset_ball (hs : 0 < s) :
-    closedBall (0 : PoleModel) (31 * s / 16) ⊆ ball 0 (2 * s) :=
-  closedBall_subset_ball (by linarith)
+private def closedInnerImage (C : OrdinaryCut T q) (r : ℝ) : Set M :=
+  (fun z : PoleModel => (C.chart.chart.symm z).val) '' closedBall 0 r
 
 omit [I.Boundaryless] in
-private theorem closedInnerImage_isClosed (C : OrdinaryCut T q) (hs : 0 < s)
-    (hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart) :
-    IsClosed (closedInnerImage C s) := by
+private theorem closedInnerImage_isClosed (C : OrdinaryCut T q) {r s : ℝ} (hrs : r < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart) :
+    IsClosed (closedInnerImage C r) := by
   apply IsCompact.isClosed
-  apply (isCompact_closedBall (0 : PoleModel) (31 * s / 16)).image_of_continuousOn
+  apply (isCompact_closedBall (0 : PoleModel) r).image_of_continuousOn
   exact continuous_subtype_val.comp_continuousOn
     (C.chart.chart.symm.contMDiffOn.continuousOn.mono
-      (fun _ hz => (hball (ball_subset_closedBall (closedInner_subset_ball hs hz))).1))
+      (fun _ hz => (hball (ball_subset_closedBall (closedBall_subset_ball hrs hz))).1))
 
 omit [I.Boundaryless] in
-private theorem center_mem_closedInner (C : OrdinaryCut T q) (hs : 0 < s) :
-    q ∈ closedInnerImage C s := by
-  refine ⟨0, mem_closedBall_self (by positivity), ?_⟩
-  exact congrArg Subtype.val C.inv_zero
+private theorem center_mem_closedInner (C : OrdinaryCut T q) {r : ℝ} (hr : 0 ≤ r) :
+    q ∈ closedInnerImage C r := by
+  exact ⟨0, mem_closedBall_self hr, congrArg Subtype.val C.inv_zero⟩
 
 omit [I.Boundaryless] in
-private theorem closedInnerImage_subset_cap (C : OrdinaryCut T q) (hs : 0 < s)
-    (hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart) :
-    closedInnerImage C s ⊆ (markedCapOpen C s : Set M) := by
+private theorem closedInnerImage_subset_cap (C : OrdinaryCut T q) {r s : ℝ} (hrs : r < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart) :
+    closedInnerImage C r ⊆ (markedCapOpen C s : Set M) := by
   rintro _ ⟨z, hz, rfl⟩
-  have hb := closedInner_subset_ball hs hz
+  have hb := closedBall_subset_ball hrs hz
   have htarget := (hball (ball_subset_closedBall hb)).1
   refine ⟨C.chart.chart.symm z, ⟨C.chart.chart.map_target htarget, ?_⟩, rfl⟩
-  change C.chart.chart (C.chart.chart.symm z) ∈ ball (0 : PoleModel) (2 * s)
-  exact (congrArg (fun u : PoleModel => u ∈ ball (0 : PoleModel) (2 * s))
+  change C.chart.chart (C.chart.chart.symm z) ∈ ball (0 : PoleModel) s
+  exact (congrArg (fun u : PoleModel => u ∈ ball (0 : PoleModel) s)
     (C.chart.chart.right_inv htarget)).mpr hb
 
-private def retainedOpen (C : OrdinaryCut T q) (hs : 0 < s)
-    (hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart) : Opens M :=
+private def retainedOpen (C : OrdinaryCut T q) {r s : ℝ} (hrs : r < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart) : Opens M :=
   twicePunctured p q ⊓
-    ⟨(closedInnerImage C s)ᶜ, (closedInnerImage_isClosed C hs hball).isOpen_compl⟩
+    ⟨(closedInnerImage C r)ᶜ, (closedInnerImage_isClosed C hrs hball).isOpen_compl⟩
 
 omit [I.Boundaryless] in
-private theorem open_cover (C : OrdinaryCut T q) (hs : 0 < s)
-    (hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart) (x : poleOpen p) :
-    x.val ∈ markedCapOpen C s ∨ x.val ∈ retainedOpen C hs hball := by
-  by_cases hx : x.val ∈ closedInnerImage C s
-  · exact Or.inl (closedInnerImage_subset_cap C hs hball hx)
+private theorem open_cover (C : OrdinaryCut T q) {r s : ℝ} (hr : 0 ≤ r) (hrs : r < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart) (x : poleOpen p) :
+    x.val ∈ markedCapOpen C s ∨ x.val ∈ retainedOpen C hrs hball := by
+  by_cases hx : x.val ∈ closedInnerImage C r
+  · exact Or.inl (closedInnerImage_subset_cap C hrs hball hx)
   · refine Or.inr ⟨⟨x.property, ?_⟩, hx⟩
     intro hq
-    exact hx (hq ▸ center_mem_closedInner C hs)
+    exact hx (hq ▸ center_mem_closedInner C hr)
 
 omit [I.Boundaryless] in
-private theorem end_le_retained (C : OrdinaryCut T q) (hs : 0 < s)
-    (hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart) :
-    T.neighborhood ≤ retainedOpen C hs hball := by
+private theorem end_le_retained (C : OrdinaryCut T q) {r s : ℝ} (hrs : r < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart) :
+    T.neighborhood ≤ retainedOpen C hrs hball := by
   intro x hx
   refine ⟨C.end_le hx, ?_⟩
   rintro ⟨z, hz, rfl⟩
-  have hfree := (hball (ball_subset_closedBall (closedInner_subset_ball hs hz))).2
+  have hfree := (hball (ball_subset_closedBall (closedBall_subset_ball hrs hz))).2
   exact hfree (subset_closure hx)
 
 omit [I.Boundaryless] in
-private theorem retains_outside (C : OrdinaryCut T q) (hs : 0 < s)
-    (hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart)
-    (x : twicePunctured p q) (hx : OutsideCut C (2 * s) x) :
-    x.val ∈ retainedOpen C hs hball := by
+private theorem retains_outside (C : OrdinaryCut T q) {r s : ℝ} (hrs : r < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart)
+    (x : twicePunctured p q) (hx : OutsideCut C s x) :
+    x.val ∈ retainedOpen C hrs hball := by
   refine ⟨x.property, ?_⟩
   intro hinner
   exact hx ((markedCap_mem_iff C s ⟨x.val, x.property.1⟩).mp
-    (closedInnerImage_subset_cap C hs hball hinner))
+    (closedInnerImage_subset_cap C hrs hball hinner))
 
 private def capLift (C : OrdinaryCut T q) (s : ℝ) (x : markedCapOpen C s) : poleOpen p :=
   ⟨x.val, markedCap_le C s x.property⟩
@@ -162,7 +156,7 @@ private theorem capLift_mem (C : OrdinaryCut T q) (s : ℝ) (x : markedCapOpen C
     capLift C s x ∈ chartCapSource C s :=
   (markedCap_mem_iff C s (capLift C s x)).mp x.property
 
-private def capChart (C : OrdinaryCut T q) (s : ℝ) (x : markedCapOpen C s) : dyadicCapBall s :=
+private def capChart (C : OrdinaryCut T q) (s : ℝ) (x : markedCapOpen C s) : cartesianCapBall s :=
   ⟨C.chart.chart (capLift C s x), (capLift_mem C s x).2⟩
 
 omit [I.Boundaryless] in
@@ -236,10 +230,6 @@ private theorem mfderiv_dyadicExteriorMap (C : OrdinaryCut T q) (hs : 0 < s)
     mfderiv_subtype_val, hdg]
   rfl
 
-private def markedPrimitive (D : DyadicCartesianCap C hs hball E) :
-    DifferentialForm I (markedCapOpen C s) 1 :=
-  D.form.pullback (capChart C s) (capChart_smooth C s)
-
 private theorem topForm_positive_in_same_frame
     (ν W : PoleModel [⋀^Fin 4]→L[ℝ] ℝ)
     (hν : 0 < ν (EuclideanSpace.basisFun (Fin 4) ℝ))
@@ -255,14 +245,22 @@ private theorem topForm_positive_in_same_frame
   rw [heval W]
   exact mul_pos hW ((mul_pos_iff_of_pos_left hν).mp hv)
 
-private theorem markedPrimitive_positive (D : DyadicCartesianCap C hs hball E)
+private def markedCapPrimitive (C : OrdinaryCut T q) {s : ℝ}
+    (A : DifferentialForm 𝓘₄ (cartesianCapBall s) 1) :
+    DifferentialForm I (markedCapOpen C s) 1 :=
+  A.pullback (capChart C s) (capChart_smooth C s)
+
+private theorem markedPrimitive_positive (C : OrdinaryCut T q) {s : ℝ}
+    (A : DifferentialForm 𝓘₄ (cartesianCapBall s) 1)
+    (hA : ∀ z, 0 < orientedSquare (A.exteriorDerivative z))
     (x : markedCapOpen C s) (v : Fin 4 → TangentSpace I x.val)
     (hv : 0 < T.volume x.val v) :
-    0 < (D.markedPrimitive.exteriorDerivative.wedge D.markedPrimitive.exteriorDerivative) x v := by
+    0 < ((C.markedCapPrimitive A).exteriorDerivative.wedge
+      (C.markedCapPrimitive A).exteriorDerivative) x v := by
   let z := capChart C s x
   let S : PoleModel →L[ℝ] PoleModel := mfderiv 𝓘₄ I C.chart.chart.symm z.val
   let L : PoleModel →L[ℝ] PoleModel := mfderiv I 𝓘₄ (capChart C s) x
-  let F : PoleTwoForm := D.form.exteriorDerivative z
+  let F : PoleTwoForm := A.exteriorDerivative z
   let ν : PoleModel [⋀^Fin 4]→L[ℝ] ℝ := (T.volume x.val).compContinuousLinearMap S
   let W := wedgeProduct F F (ContinuousLinearMap.mul ℝ ℝ)
   have hSL (w : PoleModel) : S (L w) = w :=
@@ -279,57 +277,118 @@ private theorem markedPrimitive_positive (D : DyadicCartesianCap C hs hball E)
     change 0 < T.volume x.val (fun i => S (L (v i)))
     simpa only [hSL] using hv
   have hW : 0 < W (fun i => L (v i)) :=
-    topForm_positive_in_same_frame ν W hν (D.positive z) _ hνv
-  have hcurv : D.markedPrimitive.exteriorDerivative x = F.compContinuousLinearMap L := by
-    rw [markedPrimitive, ← DifferentialForm.exteriorDerivative_pullback]
+    topForm_positive_in_same_frame ν W hν (hA z) _ hνv
+  have hcurv : (C.markedCapPrimitive A).exteriorDerivative x = F.compContinuousLinearMap L := by
+    rw [markedCapPrimitive, ← DifferentialForm.exteriorDerivative_pullback]
     rfl
-  change 0 < wedgeProduct (D.markedPrimitive.exteriorDerivative x)
-    (D.markedPrimitive.exteriorDerivative x) (ContinuousLinearMap.mul ℝ ℝ) v
+  change 0 < wedgeProduct ((C.markedCapPrimitive A).exteriorDerivative x)
+    ((C.markedCapPrimitive A).exteriorDerivative x) (ContinuousLinearMap.mul ℝ ℝ) v
   rw [hcurv, ← DifferentialForm.wedge_product_compContinuousLinearMap]
   exact hW
 
-private theorem markedPrimitive_agrees (D : DyadicCartesianCap C hs hball E)
-    (x : M) (hx : x ∈ markedCapOpen C s) (hk : x ∈ retainedOpen C hs hball) :
-    D.markedPrimitive ⟨x, hx⟩ = E.form ⟨x, hk.1⟩ := by
-  let y : markedCapOpen C s := ⟨x, hx⟩
-  let z := capChart C s y
-  have h31 : 31 * s / 16 < ‖z.val‖ := by
+private theorem cartesianCapOverlap (C : OrdinaryCut T q) {r s : ℝ}
+    (hr : 0 ≤ r) (hrs : r < s) (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart)
+    (E : MarkedPrimitive T (twicePunctured p q)) (A : DifferentialForm 𝓘₄ (cartesianCapBall s) 1)
+    (hmatch : ∀ (z : cartesianCapBall s) (hchart : z.val ∈ C.chart.chart.target)
+      (hne : z.val ≠ 0), r < ‖z.val‖ →
+      A z = (E.form (C.exteriorPoint hchart hne)).compContinuousLinearMap
+        (mfderiv 𝓘₄ I C.chart.chart.symm z.val))
+    (x : markedCapOpen C s) (hx : x.val ∈ retainedOpen C hrs hball) :
+    (A (capChart C s x)).compContinuousLinearMap (mfderiv I 𝓘₄ C.chart.chart (capLift C s x)) =
+      E.form ⟨x.val, hx.1⟩ := by
+  let z := capChart C s x
+  have hnorm : r < ‖z.val‖ := by
     apply lt_of_not_ge
-    intro hr
-    apply hk.2
-    exact ⟨z.val, mem_closedBall_zero_iff.mpr hr,
-      congrArg (fun w : poleOpen p => w.val) (capChart_left_inv C s y)⟩
-  have hr : 15 * s / 8 < ‖z.val‖ := by linarith
-  let w := dyadicCapShellPoint hs z hr
-  have hmap : C.dyadicExteriorMap hs hball w = ⟨x, hk.1⟩ :=
-    Subtype.ext (congrArg (fun w : poleOpen p => w.val) (capChart_left_inv C s y))
-  let L : PoleModel →L[ℝ] PoleModel := mfderiv I 𝓘₄ (capChart C s) y
-  let S : PoleModel →L[ℝ] PoleModel := mfderiv 𝓘₄ I C.chart.chart.symm z.val
-  have hSL (u : PoleModel) : S (L u) = u :=
-    DFunLike.congr_fun (inverse_comp_mfderiv_capChart C s y) u
-  change (D.form z).compContinuousLinearMap L = E.form ⟨x, hk.1⟩
-  rw [D.agrees z hr, OrdinaryCut.dyadicExteriorPrimitive, DifferentialForm.pullback_apply,
-    mfderiv_dyadicExteriorMap, hmap]
+    intro hle
+    exact hx.2 ⟨z.val, mem_closedBall_zero_iff.mpr hle,
+      congrArg Subtype.val (capChart_left_inv C s x)⟩
+  have hchart := (hball (ball_subset_closedBall z.property)).1
+  have hne : z.val ≠ 0 := norm_pos_iff.mp (hr.trans_lt hnorm)
+  have hpoint : C.exteriorPoint hchart hne = ⟨x.val, hx.1⟩ :=
+    Subtype.ext (congrArg (fun w : poleOpen p => w.val) (capChart_left_inv C s x))
+  have hcomp := inverse_comp_mfderiv_capChart C s x
+  rw [mfderiv_capChart] at hcomp
+  rw [hmatch z hchart hne hnorm, hpoint, compContinuousLinearMap_compContinuousLinearMap, hcomp]
   apply ContinuousAlternatingMap.ext
-  intro u
-  change E.form ⟨x, hk.1⟩ (fun i => S (L (u i))) = E.form ⟨x, hk.1⟩ u
-  simp only [hSL]
+  intro v
+  rfl
 
-/-- Transport the supplied cap to the original marked manifold. The overlap
-lies in the outer matching band, and the retained open contains the rim. -/
-def toLocalBallReplacement (D : DyadicCartesianCap C hs hball E) :
-    LocalBallReplacement C (2 * s) E where
+private def localBallReplacementOfCartesianCap (C : OrdinaryCut T q) {r s : ℝ}
+    (hr : 0 ≤ r) (hrs : r < s) (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart)
+    (E : MarkedPrimitive T (twicePunctured p q)) (A : DifferentialForm 𝓘₄ (cartesianCapBall s) 1)
+    (hpos : ∀ z, 0 < orientedSquare (A.exteriorDerivative z))
+    (hmatch : ∀ (z : cartesianCapBall s) (hchart : z.val ∈ C.chart.chart.target)
+      (hne : z.val ≠ 0), r < ‖z.val‖ →
+      A z = (E.form (C.exteriorPoint hchart hne)).compContinuousLinearMap
+        (mfderiv 𝓘₄ I C.chart.chart.symm z.val)) : LocalBallReplacement C s E where
   cap := markedCapOpen C s
-  retained := retainedOpen C hs hball
+  retained := retainedOpen C hrs hball
   cap_in := markedCap_le C s
   retained_in := inf_le_left
-  center := center_mem_markedCap C hs
-  cover := open_cover C hs hball
-  holds_end := end_le_retained C hs hball
-  primitive := D.markedPrimitive
-  positive := D.markedPrimitive_positive
-  agrees := D.markedPrimitive_agrees
-  retains_outside := retains_outside C hs hball
+  center := center_mem_markedCap C (hr.trans_lt hrs)
+  cover := open_cover C hr hrs hball
+  holds_end := end_le_retained C hrs hball
+  primitive := C.markedCapPrimitive A
+  positive := markedPrimitive_positive C A hpos
+  agrees := fun x hx he => by
+    rw [markedCapPrimitive, DifferentialForm.pullback_apply, mfderiv_capChart]
+    exact cartesianCapOverlap C hr hrs hball E A hmatch ⟨x, hx⟩ he
+  retains_outside := retains_outside C hrs hball
+
+/-- Descend a positive Cartesian cap with literal equality on any open inner
+matching band. The retained exterior contains the entire closed outside and
+the original held end. The cap and overlap formulas use the specified chart. -/
+theorem exists_localBallReplacement_of_cartesianCap (C : OrdinaryCut T q) {s b : ℝ}
+    (hs : 0 < s) (hb : 0 < b) (hbs : b < s)
+    (hball : closedBall (0 : PoleModel) s ⊆ C.freeChart)
+    (E : MarkedPrimitive T (twicePunctured p q)) (A : DifferentialForm 𝓘₄ (cartesianCapBall s) 1)
+    (hpos : ∀ z, 0 < orientedSquare (A.exteriorDerivative z))
+    (hmatch : ∀ (z : cartesianCapBall s) (hz : s - b < ‖z.val‖),
+      A z = (E.form (C.exteriorPoint (hball (ball_subset_closedBall z.property)).1
+        (norm_pos_iff.mp ((sub_pos.mpr hbs).trans hz)))).compContinuousLinearMap
+          (mfderiv 𝓘₄ I C.chart.chart.symm z.val)) :
+    ∃ (R : LocalBallReplacement C s E) (φ : R.cap → cartesianCapBall s)
+      (hφ : ContMDiff I 𝓘₄ ∞ φ),
+      (∀ x, (φ x).val = C.chart.chart (Opens.inclusion R.cap_in x)) ∧
+      R.primitive = A.pullback φ hφ ∧
+      ∀ (x : R.cap) (hx : x.val ∈ R.retained),
+        (A (φ x)).compContinuousLinearMap (mfderiv I 𝓘₄ C.chart.chart (Opens.inclusion R.cap_in x)) =
+          E.form ⟨x.val, R.retained_in hx⟩ := by
+  let r := s - b / 2
+  have hr : 0 ≤ r := by dsimp [r]; linarith only [hs, hbs]
+  have hrs : r < s := by dsimp [r]; linarith
+  have hcut : s - b < r := by dsimp [r]; linarith
+  have hband (z : cartesianCapBall s) (hchart : z.val ∈ C.chart.chart.target)
+      (hne : z.val ≠ 0) (hz : r < ‖z.val‖) :
+      A z = (E.form (C.exteriorPoint hchart hne)).compContinuousLinearMap
+        (mfderiv 𝓘₄ I C.chart.chart.symm z.val) := hmatch z (hcut.trans hz)
+  refine ⟨localBallReplacementOfCartesianCap C hr hrs hball E A hpos hband,
+    capChart C s, capChart_smooth C s, fun _ => rfl, rfl, ?_⟩
+  exact cartesianCapOverlap C hr hrs hball E A hband
+
+end OrdinaryCut
+
+namespace DyadicCartesianCap
+
+variable {C : OrdinaryCut T q} {s : ℝ} {hs : 0 < s}
+  {hball : closedBall (0 : PoleModel) (2 * s) ⊆ C.freeChart}
+  {E : MarkedPrimitive T (twicePunctured p q)}
+
+/-- Transport the supplied dyadic cap to the original marked manifold. The
+overlap lies in the outer matching band and the retained open contains the rim. -/
+def toLocalBallReplacement (D : DyadicCartesianCap C hs hball E) :
+    LocalBallReplacement C (2 * s) E := by
+  apply OrdinaryCut.localBallReplacementOfCartesianCap C
+    (r := 31 * s / 16) (by positivity) (by linarith) hball E D.form D.positive
+  intro z hchart hne hz
+  let w := dyadicCapShellPoint hs z (by linarith)
+  have hmap : C.dyadicExteriorMap hs hball w = C.exteriorPoint hchart hne := rfl
+  change D.form z = (E.form (C.exteriorPoint hchart hne)).compContinuousLinearMap
+    (mfderiv 𝓘₄ I C.chart.chart.symm z.val)
+  rw [show D.form z = C.dyadicExteriorPrimitive hs hball E w from D.agrees z _,
+    OrdinaryCut.dyadicExteriorPrimitive, DifferentialForm.pullback_apply,
+    OrdinaryCut.mfderiv_dyadicExteriorMap, hmap]
+  rfl
 
 end DyadicCartesianCap
 end SmoothPoincare.QAF
