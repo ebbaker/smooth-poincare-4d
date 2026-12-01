@@ -1,6 +1,6 @@
 # Embedded surfaces and a disproof of smooth Poincaré
 
-**Current continuation, 1 December.** [Sharp rim-disk cost and first framed slides](continuation-notes/AFTER_SHARP_RIM_COST_20261201.md)
+**Current continuation, 1 December.** The positive trefoil turn gives a one-hit disk on the two-component pair. Restoring the original rim forces at least two opposite rim hits on every such disk. [Handoff after the two signed turns](continuation-notes/AFTER_TREFOIL_TURNS_20261201.md)
 
 Can one exhibit an exotic homotopy four-sphere by an embedded disk, a strict native genus saving or a closed filtered invariant? The current comparison uses the same row-1 ribbon disk for K13n3162 and the same signed gluing to friend #75 for both obstruction and recognition. The ordinary-ball disk search for $16n68278$ remains a separate route.
 

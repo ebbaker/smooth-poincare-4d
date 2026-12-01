@@ -1,0 +1,86 @@
+# Research plan for quaternionic annular fillings
+
+1 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Setup revision **131bcb3f06e1** plus the [annular-fill note](../../brainstorm/notes/FUETER_FILL_FROM_THE_DISTANT_SPHERE_20261201.md), blob **d8684a754be7**. [Scientific target](../research-overview/OVERVIEW.md) · [Sole live register](../research-progress/REGISTER.md)
+
+## The first contest on a real overlap
+
+Use the native minus Miller–Schupp sphere, both original coordinate-framed belts and the marked north pole. Use the old atlas as a coordinate source for a **new** connection. In its one-based raw inverted \(x\) coordinates take \(\beta_1=(dx^1\wedge dx^2-dx^3\wedge dx^4)/\sqrt2\) and \(\lambda_\infty=\iota_{E_x}\beta_1/2\). Its square is positive for the physical end orientation. Freeze \(H_R\) in the common end with the source's \(R\ge32\). No lower bound on the original field \(Lu_1\) enters this replacement. [Pole, chart signs and radius](../../../01_chiral_transfer_and_pole_forms/brainstorm/notes/B04_MARKED_PILOT_20261127.md) · [Actual transitions, §§3–5](../../../01_chiral_transfer_and_pole_forms/notes/E07_MARKED_ATLAS.md)
+
+Take the transition from \(N_p\) to the north product chart \(P_{(3,+)}\), with coordinates \(b=(X,Y,\xi,\eta)\), \(N=(\xi,\eta,\sqrt{1-\xi^2-\eta^2})\). On the overlap its map back to the end is
+\[
+ h=\sqrt{\xi^2+\eta^2},\quad v=\arcsin h,\quad
+ y=(X,Y,(v/h)\xi,(v/h)\eta),\quad
+ \rho=|y|,\quad G(b)=y/\rho^2 .
+\]
+Use \(G^*\lambda_\infty\) as the incoming primitive. Test the **closed box**
+\[
+ \mathcal B:\quad |X|,|Y|,|\eta|\le 1/64,\qquad
+ 7/64\le\xi\le9/32 .
+\]
+It is chosen to meet the incoming domain, cross the compact-piece boundary \(\rho=1/8\), and reach past the **open** pole-chart edge \(\rho=1/4\). Verify these claims directly and check clearance from the tubes and rounding in the source chart. The expression for \(G\) beyond the old chart is a proposed continuation in \(P_{(3,+)}\). Its equality on the incoming open set and its genuine new coverage must be demonstrated.
+
+1. **Proposer.** Test the homogeneous flat Fueter prescription in both coordinates. On the common physical open set evaluate \(P^-_{\rm prod}G^*\beta_1\) in the positive product coframe. Start at \(b_0=(0,0,1/8,0)\). One nonzero component there rules out the prescribed incoming field in this pair of flat equations. If the projection vanishes there, determine its status on the full overlap. A gauge can change the potential while leaving this projection unchanged.
+2. **Challenger.** Drop the extra Euclidean star and continue the *same* incoming curvature \(F=G^*\beta_1\). Give an analytic domain containing \(\mathcal B\), an actual output primitive, and an explicit \(m>0\) with \(F^2\ge m\,dX\wedge dY\wedge d\xi\wedge d\eta\) throughout it. Use the signed determinant or a rigorous remainder. If this bound fails, locate the first singularity, rank loss, domain error or unbounded remainder and distinguish these possibilities.
+3. **Lead and reader.** Record both predictions before either return. Use the analytic shear \(T(x,y,z,w)=(x,y+x^2,z,w)\) as the positive exact-gauge control. Use the one-axis stretch as a negative control for two Euclidean stars, and \(q=|x|^2x\) for rank loss at the center of a continued ordinary tensor. These are inherited working controls. A reader other than the authors reconstructs the decisive native comparison directly from the marked maps. The central question is what the two methods predict on the same previously uncovered region. [Control calculations](../../brainstorm/notes/FUETER_FILL_FROM_THE_DISTANT_SPHERE_20261201.md#continuing-the-annular-curvature-across-interior-charts)
+
+## An integral with an interior source
+
+If the incoming tensor fails the homogeneous equation in a receiving chart, one can keep the quaternionic integral as the construction. Choose a smoothly bounded compact coordinate region with interior \(U\), outward Euclidean unit quaternion normal \(n\), and kernel \(k(z)=\bar z/|z|^4\). The right-hand Stokes formula on a punctured region gives the following representation for smooth compatible data \(g=a|_{\partial U}\) and \(s=D_Ra\):
+\[
+ a(x)=\frac{1}{2\pi^2}\left[
+ \int_{\partial U} g(\zeta)n(\zeta)k(\zeta-x)\,dS
+ -\int_U s(\zeta)k(\zeta-x)\,d^4\zeta\right],\qquad x\in U.
+\]
+The zero-source case recovers the round end construction. The proposed experiment chooses \(s\) and the free boundary data from geometry *before* solving for \(a\). Fix the incoming gauge and collar, specify the candidate data on the rest of the closed boundary, and compute the actual output. Verify its boundary trace if claimed, equality on the entire incoming open collar, and control of its first derivatives in every region where positivity is asserted. The real one-form decoded from \(a\) must satisfy \((dA)^2=(|(dA)^+|^2-|(dA)^-|^2)dV>0\), including up to any joining faces. Reconstructing a previously assumed positive \(A\) only checks the representation. If \(g\) fails the boundary compatibility test, the failure can distinguish a bad choice of free-face data from an impossible incoming germ. [Frenkel–Libine, §2.2, Proposition 7, (19) and Theorem 9](https://arxiv.org/pdf/0711.2699#page=9)
+
+## The first attachment and an alternative filling
+
+The next target is the **native second** seam and its cap \(C_2=D^2\times S^2\). Require a connected chain from the *same* end germ to an exterior open collar first. An explicit first sector uses \(\Phi_2(t,(1+s)n)\) outside, \(((1+s)(\cos2\pi t,\sin2\pi t),n)\) inside, \(3/56\le t\le5/56\), \(n_3>0,\ n_1^2+n_2^2\le1/64\), and \(-1/32\le s\le1/8\). Freeze the incoming trace on an open subset of \(3/32<s<1/8\). If the end-to-sector chain is missing, its first uncovered transition becomes the test. Keep the longitude, both belts, original attaching maps, orientation and subsequent closing. The native atlas includes smooth flat steps in the slots and rounding. Verify analyticity for each analytic use or switch to a smooth construction with explicit errors. [Native cap, seam and smoothing](../../../01_chiral_transfer_and_pole_forms/notes/E07_MARKED_ATLAS.md) · [Signed enclosure intake](../../01_named_spheres_and_variants/notes/LCP_B21_NATIVE_BALL_INTAKE_20261129.md)
+
+One proposed smooth cap trial uses Cartesian disk variables \((a,b)\), \(n\in S^2\), and
+\[
+ J((a,b),n)=((2+a)n,b)\in\mathbb R^3\times\mathbb R,\qquad
+ A_c=J^*\lambda_{\rm std}.
+\]
+Test its embedding, sign and smoothness at the disk center and its zero period on the whole belt. Compare its primitive with the transported incoming \(A_e\) in the **actual** signed band. For an outward cutoff \(\chi\) and an admissible single-valued \(f\), the trial curvature is
+\[
+ F=(1-\chi)dA_c+\chi dA_e+d\chi\wedge(A_e+df-A_c).
+\]
+Measure its square on the full claimed region. Check changes of longitude lift and all periods for any proposed gauge on a full seam. Record exactly which collar changes extend over each side. The construction is free to change the replacement in the interior.
+
+On a whole positively oriented cut \(T=\partial U\simeq S^1\times S^2\) of this cap, exactness and Stokes give two necessary tests
+\[
+ \int_{Q_2} F=0,\qquad
+ \int_T A_e\wedge dA_e=\int_U F\wedge F>0 .
+\]
+Here \(Q_2\) is the closed belt and \(A_e\) is the prescribed trace up to permissible gauge. A nonpositive integral forbids every positive exact cap extension of *that trace*. A positive integral leaves pointwise sign and matching open. A local sector cannot supply either full-cut integral. This gives the challenger a way to defeat an attractive local construction and the proposer a reason to change the exterior germ before the attachment. [Prior native flux accounting for a different trial](../../../../master-2/notes/B08_EXTERIOR_FLUX_AND_SCALAR_CUTOFF_20261129.md)
+
+## Tasks, evidence and escalation
+
+B tasks stay with the selected lead, recommended Astra/ultra, because they choose hypotheses, change methods or judge implications. E tasks use bounded gpt-6.2-sol/ultra help after activation because the objects and tests below are specified. Keep the author's selected settings. Each issued request freezes one input version, the shared geometry, disjoint output, finite bounds, completion test and B escalation. The register gives current readiness.
+
+| ID | Prerequisite and finite assignment | Return that closes the task and the next decision |
+| --- | --- | --- |
+| QAF-B01 | On activation, fix one native comparison on \(\mathcal B\). Preserve the outer normalization and record opposed predictions and controls. | A decision and packet specifications for E01 and E02. If the physical transition differs from the cited map, repair the marking first or choose a documented equivalent overlap. |
+| QAF-E01 | After B01, compute the incoming projection for the two flat stars on that overlap. Check the shear and stretch normalizations. | One exact nonzero component, or a whole-overlap self-duality proof with a local primitive/gauge. If an input or gauge is missing, report it to B02. |
+| QAF-E02 | After B01, use the displayed \(G\) on the same box. Check the rank-loss control and the positive lower bound, overlap equality, orientation and new coverage in \(P_{(3,+)}\). | One explicit certified box or the precise failure of this estimate. Changing the connection or box returns to B02. |
+| QAF-E03 | Once both returns are frozen, a non-author starts from the atlas, residue and box, independently reconstructing the first comparison. | A signed reconstruction or discrepancy, limitations and shared premises. B02 adjudicates or requests a corrected packet. |
+| QAF-B02 | Compare E01–E03. Pick the first uncovered transition toward the original second cap, a revised chart, or a smooth correction on the same input. | Freeze one connected incoming chain, outgoing sector, equation and alternative prediction. If neither method advances, redesign the trace or switch to the retained-core seam under its own hypotheses. |
+| QAF-E04 | After B02 supplies actual formulas and errors, verify one connecting transition or one sector of the signed seam. Use the full determinant or source/cutoff term. | Positive margin through new points and exact agreements, a rank/sign witness, or the first unavailable trace. Hand a failed premise back to B02. |
+| QAF-B03 | On activation as an independent conceptual route, formulate one relative handle-extension claim. Start with the native cap trial and test for circular assumptions using the Stokes and belt conditions. | State a sufficient hypothesis checkable from incoming data, its falsifier, and how it might be supplied on every type. If irreducibly geometric, narrow the lemma or open a topological competitor. |
+| QAF-E05 | After B02/B03 specify one complete native seam trace, cap trial, gauge and cutoff, check the entire \(S^1\times S^2\), all overlaps, periods, flux, cap center and square bound. | A full relative cap certificate, a fixed-trace Stokes obstruction, failure of the trial, or a quantified missing region. B03 chooses a different exterior trace, trial cap or handle. |
+| QAF-B04 | Available on activation as an alternate. Test one putative negative result against change of charts, metric, pole, residue and filling. Compare it with one exact signed ESD witness. | A proof of the necessary invariance or a list of freedoms still escaping it. If the signed candidate is used, freeze the same disk, gluing and boundary mark with 09. |
+| QAF-E06 | After B04 specifies a closed obstruction statement or fixed signed surface comparison, audit its quantifiers or compare that one native witness to the ordinary bound. | A finite proof/certificate and a handoff to 09, or an identified missing implication. A new knot or marking returns to B04. |
+| QAF-E07 | When a prospective cap, obstruction, coverage or induction milestone is frozen, a non-author reconstructs that single result from source geometry. Use fresh IDs for later milestones. | Independent sign, coverage and marking checks with discrepancies and formal obligations. B05 adjudicates. |
+| QAF-E08 | Conditional retained-core alternative. After B02 selects one marked annulus containing the entire zero set, its positive old core, one actual joining band and a fixed radial or inhomogeneous trial, audit these data and the full band estimate. | A positive replacement on that input, a scoped failed bound or the first absent enclosure/trace. B02 can return to a whole-interior replacement without this prerequisite. |
+| QAF-B05 | At an assessed milestone compare one named construction, one universal lemma and any negative witness by endpoint relevance, discriminatory power and cost. | Decide retain, revise, replace or retire at the tested scope. Route the result, give a reopening condition and issue the next ready test. |
+| QAF-B06 | When B02 identifies a frontier where the independent flat equation loses the germ or transport loses rank/regularity, choose one receiving domain, gauge, quaternionic volume source and full boundary trace from admissible input. | Freeze one integral trial and one direct geometric comparison there. If either needs the unknown positive solution as input, revise the data or choose the smooth cap trial. |
+| QAF-E09 | After B06 freezes \(U,g,s\), the incoming germ and compact test region, evaluate the one right-hand boundary-plus-volume construction with exact formulas or rigorous first-derivative error. | Return trace compatibility, incoming equality and a strict square bound past the frontier, or the first failed condition. Send a change of source family or geometry back to B06. |
+
+## Beyond the first horizon
+
+A **named certificate** must cover the original compact core and the marked end. Track the compact subsets admitted so far, every interface with the remainder, all overlaps including loops, each positive margin and the freedom used at each repair. A subdivision counts when its pieces cover new physical points or resolve a genuine sign or matching question. If an infinite continuation is proposed, prove extension and strict positivity at its accumulation set.
+
+For a **universal proof**, the lead may replace the test atlas by one coming from a relative handle presentation of each puncture. Choose the actual critical attachment, prescribe the incoming open germ, exhibit a candidate local extension, and isolate the first verifiable inequality or topological condition ensuring compatibility with all earlier handles. Explain how the hypothesis is arranged through index-two attachments and final closure without assuming standardness of the compact core, a pre-existing symplectic atlas, or a global compatible form. A conformal developing map is a separate possible proof if its stronger atlas can be constructed. For a **disproof**, a closed smooth obstruction or an independently marked genus gap goes to 09. On the native double sum already shown to have genus two in every integral homology ball, that same genus test is exhausted. The signed #75 ordinary nonsliceness question remains a different possible witness. [Native genus result](../../../09_embedded_surface_disproof/examples/miller_schupp_native/README.md) · [Signed #75](../../../09_embedded_surface_disproof/examples/K13n3162/friend_75/README.md)
+
+Once activated, the lead may continue for arbitrarily many rounds, alter hypotheses, consult adjacent geometry, add new sequential IDs, and pursue a third method inside or outside quaternionic analysis when both contestants fail. Freeze competing predictions before each test. Preserve failed evidence and give the condition that would reverse each decision. Integrate non-author replays with shared inputs identified. Request formal statements through the existing formalization owner. The register is the single decision record.

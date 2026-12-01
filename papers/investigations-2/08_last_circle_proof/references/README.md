@@ -73,3 +73,5 @@ For the collar interpretation the authors' adjusted almost complex structure was
 ## Widdows and SP4-DLP
 
 1 December 2026. Appendix E uses Widdows’s cotangent projection and quaternion-valued double complex in the auxiliary flat triple of a marked four-ball. The reconstruction across the Gerig cutoff and the optimization of the real boundary gauge use the fixed physical form, orientation and characteristic clock. The canonical record gives the edition, checked pages, conventions and bibliography key. [Shared source record](../../../../references/README.md#quaternion-valued-differential-forms-and-the-liouville-primitive) · [Manuscript, Appendix E](../manuscript/last_circle_and_smooth_recognition.tex) · [SP4-DLP derivation](../notes/DLP_WIDDOWS_QUATERNIONIC_POTENTIAL_20261201.md)
+
+The [annular filling calculation](../brainstorm/notes/FUETER_FILL_FROM_THE_DISTANT_SPHERE_20261201.md) uses the right Cauchy–Fueter surface integral on the round parameter sphere for the end connection. [Frenkel and Libine, inspected theorem](../../../../references/README.md#quaternionic-boundary-integral-on-a-marked-annulus)

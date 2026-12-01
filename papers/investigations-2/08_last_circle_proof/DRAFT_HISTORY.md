@@ -106,3 +106,5 @@
 1 December 2026. The receiver exchanges its whole area with two distinct neighbors in the old disk, and both old disk walls fail to return at every finite iterate. All tracked material probabilities have negative action, while the complementary volume has positive mean. [Proposition E.10 and R32](research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r32--first-hits-across-both-old-walls)
 
 1 December 2026. The marked central disk pins an interior radius in a weighted annular action test. An independent full-disk height ceiling also excludes nonradial mixing on the retained folded graph. [Proposition E.11 and R33](research-progress/02_DIRAC_LIOUVILLE_PRIMITIVES.md#r33--two-obstructions-on-the-offset-disk)
+
+1 December 2026. Opened [08/02, quaternionic annular fillings](02_quaternionic_annular_fillings/README.md), from the [annular-fill brainstorm](brainstorm/notes/FUETER_FILL_FROM_THE_DISTANT_SPHERE_20261201.md). The child's [sole register](02_quaternionic_annular_fillings/research-progress/REGISTER.md) seeds the comparison of two continuations across an actual native chart. Setup awaits scientific activation.

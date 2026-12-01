@@ -4,6 +4,8 @@
 
 The [02 Dirac–Liouville register](02_DIRAC_LIOUVILLE_PRIMITIVES.md) owns SP4-DLP tasks on equations for the primitive.
 
+The [quaternionic annular fillings child](../02_quaternionic_annular_fillings/research-progress/REGISTER.md) owns SP4-QAF tasks on continuing a replacement connection from the distant sphere across the compact interior.
+
 **Current marked-ball result.** [B45](#b45--material-exchange-at-the-scalar-interface-30-november) carries positive area both ways across B44’s lower edge. The enlarged annulus retains a negative suspended probability even when both of its endpoint circles are positive. An independently replayed outer periodic cycle tests the actual return on the attachment side. [Current handoff](../continuation-notes/SCALAR_INTERFACE_20261130.md)
 
 **B41 milestone.** [B41, steep profiles on the two physical return charts](#b41--steep-profiles-on-the-two-physical-return-charts-30-november). Both charts force negative first-period orbits at sufficiently small oscillation of the total or B39-relative graph integral. On the two narrow outward corrections the same ball carries at least \(2(n+1)\) negative first-period orbits and both selected positive ones, independently of the disk. [B41 handoff and owner measurements](../continuation-notes/STEEP_CLOSURE_20261130.md)

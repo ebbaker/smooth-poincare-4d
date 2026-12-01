@@ -1,0 +1,3 @@
+# Draft history
+
+- 1 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Set up SP4-QAF at **131bcb3f06e1** from the [parent working note](../brainstorm/notes/FUETER_FILL_FROM_THE_DISTANT_SPHERE_20261201.md), blob **d8684a754be7**. The [plan](research-plan/PLAN.md) defines the first two-chart comparison on the native puncture, the cap-flux challenge and routes to universal recognition or one smooth distinction. The [register](research-progress/REGISTER.md) records prospective predictions and switching conditions. Scientific work awaits [activation](continuation-notes/CONTINUATION.md).

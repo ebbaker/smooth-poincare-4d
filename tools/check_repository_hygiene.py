@@ -38,6 +38,7 @@ BRANCHES = ('master',
             'investigations-1/07_positive_subcritical_entry',
             'investigations-2/08_last_circle_proof',
             'investigations-2/08_last_circle_proof/01_named_spheres_and_variants',
+            'investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings',
             'investigations-2/09_embedded_surface_disproof',
             'initial-investigations/01_generalized_isothermal_coordinates',
             'initial-investigations/02_chiral_descent_and_double_copy')
