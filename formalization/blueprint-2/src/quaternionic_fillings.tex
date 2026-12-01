@@ -194,15 +194,15 @@ chart-disk complement homotopy and integral homology theorems to this disk.
 
 \begin{proposition}[End-relative tangent frame]
 \label{qaf:relative-frame}
-\uses{qaf:real-curvature,m2:pole-inversion,qaf:marked-compact-side,qaf:clutch-degrees,qaf:clutch-collar}
+\uses{qaf:real-curvature,m2:pole-inversion,qaf:marked-compact-side,qaf:clutch-degrees,qaf:clutch-collar,qaf:frame-from-spin-degrees}
 The oriented frame $(\partial_{x^1},\partial_{x^2},
 \partial_{x^3},-\partial_{x^4})$ extends smoothly over $X$ with literal
 agreement on the held tail, allowing collar room. In the ordered
 spin action $v\mapsto avb^{-1}$ the two clutch degrees are $(1,-1)$.
 The corresponding pointwise positive tensor provides the alternating
-symbol of a formal jet. The compact trivialization, characteristic-number
-comparison for its clutch and smooth realization of the comparison homotopy
-remain geometric inputs to the checked pieces below.
+symbol of a formal jet. The compact tangent trivialization and its collar flattening, the ordered lift
+of its transition and the characteristic-number comparison for this lift
+remain inputs to the conditional frame theorem below.
 \end{proposition}
 
 \begin{lemma}[The reflected clutch in a single fiber]
@@ -263,6 +263,51 @@ At time $t$ multiply the matrix by $(1-t)\rho^2+t>0$.
 The inner columns are exactly the inverse inversion derivative on
 the Cartesian basis with the last column negated. Push all columns
 through the inverse marked chart and paste on the outer open overlap.
+\end{proof}
+
+\begin{lemma}[Relative smoothing of the ordered spin clutch]
+\label{qaf:relative-clutch-smoothing}
+\uses{qaf:reflected-fiber}
+\lean{SmoothPoincare.QAF.exists_smoothClutchFactor_close,SmoothPoincare.QAF.clutchSpinMatrix_mulVec_of_unit,SmoothPoincare.QAF.clutchSpinMatrix_eq_reflectedClutchMatrix,SmoothPoincare.QAF.exists_smoothClutchMatrix_of_factorHomotopies}
+\leanok
+On the marked angular sphere let $a,b$ be smooth unit-quaternion factors.
+Given continuous factor homotopies from $(uk,-\bar u k)$ to $(a,b)$,
+there is a jointly smooth matrix path on $\mathbb R\times S^3$ of positive
+determinant. At every angle it equals $S_uQ$ for $t\le 1/4$ and the matrix
+of $v\mapsto avb^{-1}$ in $(1,i,j,k)$ for $t\ge 3/4$.
+\end{lemma}
+\begin{proof}
+\leanok
+Reparametrize each given homotopy to be stationary for $t\le 1/3$ and
+$t\ge 2/3$. Approximate in the quaternionic vector space with error
+strictly below $1/2$, fixing the two smaller closed plateaus where the
+map is smooth on a neighborhood. Normalizing preserves both plateaus
+and gives distance strictly below one from the given reparametrized map.
+Left multiplication and right conjugate multiplication depend smoothly on
+their factors. On unit pairs the determinant never vanishes and has the sign
+of the identity by connectedness. Evaluate the reflected matrix on every
+vector to identify the first plateau.
+\end{proof}
+
+\begin{corollary}[The original marked frame from its compact spin degrees]
+\label{qaf:frame-from-spin-degrees}
+\uses{qaf:clutch-degrees,qaf:relative-clutch-smoothing,qaf:clutch-collar}
+\lean{SmoothPoincare.QAF.clutchFactors_homotopic_of_characteristicNumbers,SmoothPoincare.QAF.MarkedEnd.existsFrame_of_clutchSpinDegrees}
+\leanok
+Supply the compact frame flattened to $g$ on the open overlap of the
+marked collar. Supply smooth unit factors of that very matrix in the
+outward compact-to-ball convention, with degrees satisfying
+$m-n=2$ and $2(m+n)=0$. There is a positive smooth tangent frame on the
+original puncture equal to the compact frame on its open domain and
+to the reflected inverted frame on the open inner collar containing
+the entire closed held tail.
+\end{corollary}
+\begin{proof}
+\leanok
+Degree classification supplies the two homotopies. Reverse them to run
+from the reflected end to the compact end and precompose both with the
+marked angular coordinate. Apply relative smoothing, identify the final
+matrix with $g$ using the supplied lift, and apply the marked collar theorem.
 \end{proof}
 
 \begin{theorem}[A marked primitive on two punctures]

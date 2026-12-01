@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · Smooth ordered clutch on the original collar.** Owner 09 proved relative smoothing with exact endpoint intervals and applied the ordered spin action to extend a supplied flattened compact frame under its lift and degree hypotheses. The compact-side trivialization remains the first geometric supplier. [Public replay](reviews/02_QAF_RELATIVE_CLUTCH_SMOOTHING_REPLAY_20261201.lean) · [Dated handoff](continuation-notes/02_AFTER_RELATIVE_CLUTCH_SMOOTHING_20261201.md)
+
 **1 December 2026 · Characteristic passage and fixed-trace comparison.** Reviewed the QAF manuscript through R37. Opened investigation 12 for native passage and absolute exit action and investigation 13 for the one-disk comparator, supported repair and cut transport. The new blueprint statements carry manuscript status. The interior residual and the original compact-carrier reconstruction remain open. [Manuscript review](reviews/02_QAF_MANUSCRIPT_ALIGNMENT_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_MANUSCRIPT_ALIGNMENT_20261201.md)
 
 **1 December 2026 · Relative clutch in the original pole chart.** Owner 09 checked the compact-side topology, the ordered sphere-map degrees and a smooth frame with literal reflected columns on the held neighborhood given the compact frame and clutch homotopy. Parent B03 records the same-exterior whole-trace inputs. [Verification](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_CLUTCH_EXTENSION_20261201.md) · [Dated handoff](continuation-notes/02_AFTER_CLUTCH_EXTENSION_20261201.md)
