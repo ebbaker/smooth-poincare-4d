@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · Marked move 15.** The literal III on B at 6,33,11 and its inverse preserve a coincident pair and a pair at distinct fractions. The next support has side lengths $(9,6,6)$. [Word and both replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE15_20261130.md)
+
 - **30 November 2026 · The fourteenth bigon.** Three mixed births clear the three same-sign returning pairs on the long side. Independent replay verifies the saved pure deletion and both directed splices. [Word and marked replay](../research-progress/handoffs/RETURN_SSR_E03_MOVE14_20261130.md)
 
 - **30 November 2026 · The second foot in the thirteenth triangle.** A mixed II deletion maps the entire second foot interval into the middle third of its joined strand. Independent replay follows it through the final central III at 71 crossings. Both birth-free shortcuts at 36 fail the foot test. [Word and replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE13_20261130.md)

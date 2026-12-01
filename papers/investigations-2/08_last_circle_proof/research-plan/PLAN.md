@@ -100,3 +100,7 @@ Both measured rectangles have positive signed area budgets for a negative first-
 ## B42 return and B43 · 30 November
 
 The retained radius-\(R\) resonance precludes a positive least mean on every graph confined to the late radius-\(L\) annulus. The local shared-height test remains available for a marked input with measured clearance. B43 tests a support that actually reaches the surviving \(R\) orbit as well as the \(L\) charts, with material transport through both gaps and the original disk and cap marks. [B42 register](../research-progress/REGISTER.md#b42--full-width-on-the-two-guarded-bands-30-november) · [Continuation](../continuation-notes/FULL_COLLAR_20261130.md)
+
+## B43 return and B44 · 30 November
+
+B43's cleared support covers the three target heights. Its whole-boundary obstruction comes from an interval of negative preserved section circles below the original \(R\) angular cutoff. B44 tests whether the enlarged physical footprint covers every phase of every periodic circle in that lower interval, or changes the actual upstream itinerary. If the new graph is azimuth-independent on an entire scalar subinterval, check its suspended invariant measures there even when none of the tested old rational lifts closes. Issue action execution after verifying the physical support and signed clearance. [B43 calculation](../notes/TWO_GUARD_SUPPORT_20261130.md) · [Dated continuation](../continuation-notes/TWO_GUARD_SUPPORT_20261130.md)

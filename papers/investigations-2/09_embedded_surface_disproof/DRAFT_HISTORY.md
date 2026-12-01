@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Signed #75 through move 15.** A single marked III carries the two rim punctures and their ports, with both closed lower feet intact. Independent replay recovers the full 73-crossing B chart. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE15_20261130.md)
+
 **30 November 2026 · Signed #75 through move 14.** A 12-operation lift gives a 73-crossing chart with both lower attaching intervals and every signed disk intersection. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE14_20261130.md)
 
 **30 November 2026 · Signed #75 through move 13.** A marked 17-operation word carries both closed feet through the prescribed central III and reaches 71 crossings. The disk keeps its seven punctures. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE13_20261130.md)
