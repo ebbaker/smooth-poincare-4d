@@ -1,5 +1,7 @@
 # Recognition manuscript history
 
+- **30 November 2026 · The remaining long side of move 16.** The signed inverse at 6,15,18 recovers the entire 73-crossing input. A marked prefix reaches (9,1,1). The four signed height counts require further passages at 13 or 4. [Prefix and rim audit](../research-progress/handoffs/RETURN_SSR_E03_MOVE16_INTERIOR_20261130.md)
+
 - **30 November 2026 · Marked move 15.** The literal III on B at 6,33,11 and its inverse preserve a coincident pair and a pair at distinct fractions. The next support has side lengths $(9,6,6)$. [Word and both replays](../research-progress/handoffs/RETURN_SSR_E03_MOVE15_20261130.md)
 
 - **30 November 2026 · The fourteenth bigon.** Three mixed births clear the three same-sign returning pairs on the long side. Independent replay verifies the saved pure deletion and both directed splices. [Word and marked replay](../research-progress/handoffs/RETURN_SSR_E03_MOVE14_20261130.md)

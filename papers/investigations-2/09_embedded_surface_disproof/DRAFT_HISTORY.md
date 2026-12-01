@@ -1,5 +1,7 @@
 # SP4-ESD draft history
 
+**30 November 2026 · Preparing move 16 on signed #75.** The first mixed III and its inverse carry four named material rows. Twelve operations clear two sides and carry the second closed interval to its new edge at 79 crossings. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE16_INTERIOR_20261130.md)
+
 **30 November 2026 · Signed #75 through move 15.** A single marked III carries the two rim punctures and their ports, with both closed lower feet intact. Independent replay recovers the full 73-crossing B chart. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE15_20261130.md)
 
 **30 November 2026 · Signed #75 through move 14.** A 12-operation lift gives a 73-crossing chart with both lower attaching intervals and every signed disk intersection. [Owner return](research-progress/handoffs/RETURN_SSR_E03_MOVE14_20261130.md)
