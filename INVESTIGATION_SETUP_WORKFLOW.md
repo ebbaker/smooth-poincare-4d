@@ -158,3 +158,7 @@ From 27 November 2026 a second direct series, `papers/investigations-2/`, holds 
 ## Claude sessions
 
 Added 26 November 2026 (America/New_York) by Claude (Anthropic, `claude-fable-5-2`) at the author's instruction, when [investigation 08](papers/investigations-1/08_cut_geometry_and_chirality/README.md) was set up. The author stated that for Claude sessions Fable and Opus stand in the relation of Astra and Sol. Where this workflow and the [model workflow](GPT_RESEARCH_MODEL_WORKFLOW.md) name Astra/ultra as lead and for B tasks, a Claude session uses Fable at its maximum effort; where they name `gpt-6.2-sol`/ultra for bounded E packets, it uses Opus at its maximum effort. Everything else in both workflows applies unchanged: the author's selected lead takes precedence, helpers get frozen requests and disjoint outputs, only the lead edits shared registers, and the model and effort actually used are recorded.
+
+## Patterns to avoid
+
+Added 1 December 2026 for Edward B. Baker III by Claude (Anthropic, `claude-fable-5-2`), at the author's request. [AVOID.md](AVOID.md) lists patterns and traps observed in this repository, each with the place it was seen and what to do instead. Read it before writing an overview or a plan and before a contest review, and name it among the files a launch prompt asks a lead to read. A session that meets a new trap adds a dated entry there with a link to its evidence.

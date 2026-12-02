@@ -1,0 +1,465 @@
+% Section 8. Prepared for Edward B. Baker III with assistance from Claude (Anthropic, claude-fable-5-2),
+% Cowork session, 1 December 2026. Derivations: notes/claude/RIGID_AND_FLEXIBLE_AT_THE_SECOND_PUNCTURE_20261201.md.
+% Working project statements; no independent replay.
+\section{Rigid constraints at the second puncture}\label{sec:rigid}
+
+The constructions of Sections~\ref{sec:relative}--\ref{sec:aperture} are flexible.
+This section collects what is rigid\footnote{This section was prepared for Edward B.
+Baker III with assistance from Claude (Anthropic) on 1 December 2026. Its statements
+are working project theorems resting on the cited imports. They have had no
+independent replay.}. It uses the imports of the enclosing-sphere proposition of the
+parent investigation \cite{Baker2026LastTwistedZeroCircle} at the point \(q\).
+Throughout, a \emph{member} is a one-form \(A\) on \(V=M\setminus\{p,q\}\) as in
+Theorem~\ref{thm:twopoints}, with \(F=dA\). A \emph{cut} is a smoothly embedded
+three-sphere \(S\subset V\) bounding a smooth closed ball \(D\subset X\) with \(q\) in
+its interior, oriented as \(\partial D\). Write \(W_S\) for the compact region between
+\(S\) and a marked end sphere \(H_R\). On \(S\) fix a positive volume form \(\nu\), put
+\(b=F|_{TS}\) and define \(X_b\) by \(\iota_{X_b}\nu=b\). For an \(X_b\)-invariant Borel
+probability measure \(\mu\) and a primitive \(\gamma\) of \(b\), the \emph{action} is
+\(\mathcal A(\mu)=\int\gamma(X_b)\,d\mu\). It is independent of \(\gamma\) since
+\(H^1(S^3)=0\), and its sign is independent of \(\nu\).
+
+\subsection{Homology spheres as controls}
+
+\begin{proposition}\label{prop:homology-control}
+Let \(Y\) be a closed oriented smooth integral homology four-sphere with a marked
+point \(p\). The frame extension of Section~\ref{sec:relative},
+Theorem~\ref{thm:twopoints}, the results of Section~\ref{sec:ball},
+Corollary~\ref{cor:aperture}, equation~\eqref{eq:flux-budget},
+Proposition~\ref{prop:flux-range} without its native data, and
+Corollary~\ref{cor:flux-hopf} hold for \(Y\) with the same proofs. If
+\(\pi_1(Y)\ne1\), there is no marked filling on \(Y\setminus\{p\}\).
+\end{proposition}
+
+\begin{proof}
+The complement \(K\) of an open coordinate ball at \(p\) is a compact acyclic
+four-manifold with nonempty boundary. The obstructions to an oriented framing of
+\(TK\) lie in \(H^k(K;\pi_{k-1}SO(4))\) and those to a homotopy of two framings in
+\(H^k(K;\pi_kSO(4))\); all vanish. The clutching class of \(TY\) is detected by the
+Euler number \(2\) and the Pontryagin number \(3\sigma(Y)=0\), as for \(S^4\), which
+is all that the degree computation of Section~\ref{sec:relative} uses. The other
+proofs use the relative theorem with its exit at \(q\), Stokes' theorem, the
+vanishing of \(H^1\) and \(H^2\) of the three-sphere, and constructions in a chart at
+\(q\). The recognition argument of Section~\ref{sec:problem} needs only
+\(H_2(K;\mathbb Z)=0\) and concludes that the puncture is \(\mathbb R^4\).
+\end{proof}
+
+The spin of the Poincar\'e homology sphere is such a \(Y\), with the binary
+icosahedral group. Every perfect group with a presentation of deficiency zero is the
+group of a smooth homology four-sphere \cite{Kervaire1969HomologySpheres}. Higman's
+group \cite{Higman1951Group} is one; it has no nontrivial finite quotient and
+therefore no nontrivial finite-dimensional linear representation
+\cite{Hillman2002FourManifolds}. On each of these inputs every sufficient
+hypothesis in Sections~\ref{sec:ball} and~\ref{sec:aperture} fails for every member.
+A step proposed for all homotopy spheres must therefore fail on them, and on the
+second it cannot fail for a reason visible to finite covers or to flat bundles with
+compact structure group.
+
+\subsection{Cuts of contact type}
+
+\begin{proposition}[No weakly convex cut]\label{prop:no-convex-cut}
+Let \(A\) be a member and \(N\subset V\) a closed hypersurface which together with
+\(H_R\) bounds a compact region \(W'\). There is no contact structure \(\xi\) on
+\(N\), positive for the orientation of \(N\) as boundary of \(W'\), with
+\(F|_\xi>0\). In particular no cut is of contact type with Liouville field pointing
+into \(D\).
+\end{proposition}
+
+\begin{proof}
+The sphere \(H_R\) is a boundary component of \(W'\) of contact type with outward
+Liouville field and the standard contact structure. With such a \(\xi\) the compact
+symplectic manifold \((W',F)\) would have weakly convex boundary components only, one
+of them the standard contact sphere, and disconnected boundary. This contradicts
+McDuff's theorem \cite[Theorem~1.2]{McDuff1991ContactBoundaries}, in the form
+\cite[Corollary~3.1]{GeigesZehmisch2013Ball}.
+\end{proof}
+
+\begin{theorem}[A cut of contact type]\label{thm:contact-cut}
+Let \(A\) be a member on a homotopy sphere \(M\) and \(S=\partial D\) a cut. Suppose
+a vector field \(Z\) near \(S\), transverse to \(S\) and pointing out of \(D\),
+satisfies \(\mathcal L_ZF=F\). Then the contact structure
+\(\xi=\ker(\iota_ZF|_{TS})\) is tight, \(D\) carries a positive exact filling with
+literal agreement with \(A\) near \(S\) and outside, and \(M\cong S^4\).
+\end{theorem}
+
+\begin{proof}
+Put \(\alpha=\iota_ZF\), so \(d\alpha=F\) and \(A-\alpha=df\) near \(S\). Subtracting
+\(d(\chi f)\) for a cutoff \(\chi\) near \(S\) makes \(A=\alpha\) there and leaves
+the end unchanged. Thus \((W_S,dA)\) is an exact symplectic cobordism with concave
+end \((S,\xi)\) and convex end the standard contact sphere. It is a simply connected
+integral homology cobordism, since \(D\) and the end ball are balls. By
+\cite[Theorem~1]{Echeverria2020Naturality}, with \(\mathbb F_2\) coefficients, the
+map of the reversed cobordism carries the contact class of the standard sphere,
+which is nonzero \cite[Corollary~4]{Echeverria2020Naturality}, to that of \(\xi\).
+This map is an isomorphism. On \(\overline{HM}\) a negative definite cobordism with
+\(b_1=0\) between rational homology spheres induces an isomorphism
+\cite[Proposition~39.1.2]{KronheimerMrowka2007Monopoles}. Its grading shift
+\(\tfrac14(c_1^2-2\chi-3\sigma)\) is zero here, and for the three-sphere the
+group that contains the contact class is the image of \(\overline{HM}\), with
+one-dimensional graded pieces. Hence the class of \(\xi\) is nonzero, so \(\xi\) is not overtwisted
+\cite[Corollary~2]{Echeverria2020Naturality}, \cite{MrowkaRollin2006Legendrian}, and
+is isotopic to the standard structure \cite{Eliashberg1992Contact}.
+
+Choose an orientation-preserving diffeomorphism \(\varphi\colon S^3\to S\) with
+\(\varphi^*\alpha=h\alpha_0\), \(h>0\), where \(\alpha_0\) is the standard form of the
+unit sphere. Since \(D\) is a ball and \(\Gamma_4=0\) \cite{Cerf1968Gamma4},
+\(\varphi\) extends to a diffeomorphism from the closed unit ball to \(D\). The
+star-shaped primitive of Proposition~\ref{prop:ball-hopf} has boundary curvature
+\(d(h\alpha_0)\). Its image in \(D\) has the tangential curvature of \(A\) on \(S\).
+The proof of Lemma~\ref{lem:ball-match} is local at the hypersurface and gives the
+literal match. The result is a marked filling, and Section~\ref{sec:problem} gives
+\(M\cong S^4\).
+\end{proof}
+
+Proposition~\ref{prop:ball-hopf} and Theorem~\ref{thm:cut} are special cases, with
+explicit fillings: each of their hypotheses produces a contact primitive of the
+trace. The constant \(1/10\) is not a threshold of the problem. On a homology sphere
+with nontrivial group the same proof ends in a contradiction with
+Proposition~\ref{prop:homology-control}, so there no cut of any member is of contact
+type with either co-orientation.
+
+\begin{corollary}[Actions of invariant measures]\label{cor:actions}
+For every member on a homotopy sphere \(M\) and every cut:
+\begin{enumerate}
+\item some invariant measure has \(\mathcal A\ge0\);
+\item if every invariant measure has \(\mathcal A>0\), then \(M\cong S^4\);
+\item if \(M\not\cong S^4\), there are invariant measures of action \(\le0\) and of
+action \(\ge0\).
+\end{enumerate}
+The helicity of Section~\ref{sec:flux} is the action of the invariant volume:
+\(\mathcal H(b)=\int_S\gamma(X_b)\,\nu\).
+\end{corollary}
+
+\begin{proof}
+By McDuff's criterion \cite{McDuff1987Convex}, a primitive \(\alpha\) of \(b\) with
+\(\alpha(X_b)>0\) everywhere exists if and only if all actions are positive, and
+similarly for the opposite sign. Since \(\alpha\wedge b=\alpha(X_b)\nu\), a positive
+\(\alpha(X_b)\) gives a Liouville field pointing out of \(D\) and a negative one a
+field pointing into \(D\). The latter is excluded by
+Proposition~\ref{prop:no-convex-cut}, which proves the first item.
+Theorem~\ref{thm:contact-cut} gives the second, and the third is their conjunction.
+Finally \(\mathcal L_{X_b}\nu=db=0\) and \(\gamma\wedge b=\gamma(X_b)\nu\).
+\end{proof}
+
+The signed flux prescribed in Section~\ref{sec:flux} is thus one linear functional of
+the trace. The orbit of Proposition~\ref{prop:negative-action} is a second invariant
+measure, of negative action, and the third item shows that measures of nonpositive
+action occur at every cut of every member unless \(M\) is standard.
+
+\subsection{Tameness on a long shell}
+
+Use a positive chart \(x\) at \(q\) with its Euclidean metric and \(r=|x|\). Let
+\(J_0\) be a linear complex structure, orthogonal for this metric and compatible with
+the orientation. Put \(\omega_0(u,v)=\langle J_0u,v\rangle\) and
+\(\lambda_0=\tfrac12\iota_E\omega_0\).
+
+\begin{proposition}[A long tame shell]\label{prop:tame-shell}
+Let \(A_e\) be a smooth one-form on the shell \(r_a\le r\le r_b\) with curvature
+\(F\), and suppose
+\[
+ F(v,J_0v)\ge c\,|v|^2,\qquad |F(u,v)|\le C\,|u|\,|v|,\qquad \Lambda=C/c .
+\]
+If
+\begin{equation}\label{eq:tame-shell-length}
+ \log\frac{r_b}{r_a}>\tfrac12\log(4+8\pi\Lambda)+\frac{21}{10}\Lambda^2+\log2 ,
+\end{equation}
+there is a smooth one-form \(A'\) on the ball \(r\le r_b\) with
+\(dA'(v,J_0v)\ge\tfrac{c}{64}|v|^2\), equal to \(\tfrac c4\lambda_0\) near the center
+and to \(A_e\) near \(r=r_b\).
+\end{proposition}
+
+\begin{proof}
+Write \(F=dr\wedge p+b\). By Lemma~\ref{lem:ball-average} there is a primitive
+\(a_0\) of \(F|_{S_{r_a}}\) with \(|a_0|\le\pi r_aC\). Pull it back radially and set
+\(A_b=a_0+\int_{r_a}^rp\). Then \(dA_b=F\), \(A_b(\partial_r)=0\), and for a unit
+vector \(u\) tangent to the sphere at \(x=r\hat x\),
+\[
+ A_b(u)=\frac{r_a}{r}a_0(u)+\frac1r\int_{r_a}^r s\,F_{s\hat x}(\hat x,u)\,ds .
+\]
+Put \(N^2=4+8\pi\Lambda\). For \(r\ge Nr_a\) the hypotheses give
+\[
+ A_b(J_0\partial_r)\ge r\Big[\frac c2-\frac{c/2+\pi C}{N^2}\Big]=\alpha r,\quad
+ \alpha=\frac{3c}{8},\qquad
+ |A_b(u)|\le rC\Big[\frac12+\frac{\pi-1/2}{N^2}\Big]\le\beta r,\quad
+ \beta=\frac{3C}{5}.
+\]
+Decompose \(v=a\,\partial_r+b'J_0\partial_r+w\) with \(w\) orthogonal to both and put
+\(\rho^2=a^2+b'^2\). Then
+\begin{align*}
+ (dr\wedge A_b)(v,J_0v)&=\rho^2A_b(J_0\partial_r)+a\,A_b(J_0w)+b'A_b(w)
+ \ge\alpha r\rho^2-\sqrt2\,\beta r\,\rho|w|,\\
+ (dr\wedge\lambda_0)(v,J_0v)&=\tfrac r2\rho^2 .
+\end{align*}
+Choose \(r_4=Nr_a<r_5=r_2\) with \(\log(r_5/r_4)=\tfrac{21}{10}\Lambda^2\) and
+\(2r_2<r_b\). Let \(\eta\) be smooth and nondecreasing, zero for \(r\le r_4\) and
+one for \(r\ge r_5\), with \(r\eta'\le\tfrac{486}{1000}\Lambda^{-2}\). Let \(\psi\)
+be the flat step from one at \(r_2\) to zero at \(2r_2\), with
+\(|\psi'|\le2/r_2\). Put \(\delta=c/4\) and
+\[
+ A'=\eta A_b+\delta\psi\lambda_0,\qquad
+ dA'=\eta F+\eta'\,dr\wedge A_b+\delta\psi\,\omega_0+\delta\psi'\,dr\wedge\lambda_0 .
+\]
+For \(r\le r_4\) this is \(\delta\omega_0\). For \(r_4\le r\le r_5\), the inequality
+\(\sqrt2\beta\rho|w|\le\alpha\rho^2+\beta^2|w|^2/(2\alpha)\) gives
+\[
+ dA'(v,J_0v)\ge\delta\rho^2+\Big(\delta-\frac{r\eta'\beta^2}{2\alpha}\Big)|w|^2,
+ \qquad \frac{2\alpha\delta}{\beta^2}=\frac{25}{48}\Lambda^{-2}>\frac{486}{1000}\Lambda^{-2},
+\]
+so the second coefficient is at least \(\delta/16\). For \(r_2\le r\le2r_2\),
+\(dA'(v,J_0v)\ge c|v|^2-2\delta\rho^2\ge\tfrac c2|v|^2\). For \(r\ge2r_2\),
+\(dA'=F\). Finally \(A_e-A_b\) is closed on the shell, hence \(df\); adding
+\(d(\zeta f)\) for a cutoff \(\zeta\) equal to one near \(r\ge2r_2\) and zero for
+\(r\le r_2\) gives the literal agreement with \(A_e\).
+\end{proof}
+
+The hypothesis is convex in \(F\) and asks for no closeness to a constant form.
+Proposition~\ref{prop:shell} asks for such closeness on one dyadic shell, and its
+hypothesis implies tameness for the complex structure of \(F_0\). The constants in
+\eqref{eq:tame-shell-length} are not sharp. A version with bounds that scale along
+the shell is expected and is not proved here.
+
+\begin{corollary}\label{cor:tame-wild}
+Suppose that on a punctured neighborhood of \(q\) a member satisfies
+\(F(v,Jv)\ge c|v|^2\) and \(\|F\|\le C\), in a chart metric, for an almost complex
+structure \(J\) continuous at \(q\). Then \(M\cong S^4\). Consequently, if
+\(M\not\cong S^4\), then for every member, chart, orthogonal \(J_0\) and
+\(\Lambda\ge1\), every shell in the chart whose logarithmic thickness exceeds the
+right side of \eqref{eq:tame-shell-length} has
+\(\sup\|F\|>\Lambda\inf_{|v|=1}F(v,J_0v)\).
+\end{corollary}
+
+\begin{proof}
+Where \(\|J-J(q)\|\le c/(2C)\) the curvature tames the constant structure
+\(J(q)\), with \(F(v,J(q)v)\ge\tfrac c2|v|^2\). A linear change of coordinates
+makes \(J(q)\) orthogonal and changes the two constants by bounded factors.
+Proposition~\ref{prop:tame-shell} on a sufficiently long shell gives a marked
+filling, and the second assertion is the contrapositive.
+\end{proof}
+
+\subsection{Exact Lagrangian tori in the exterior}
+
+\begin{proposition}\label{prop:lagrangian-torus}
+Let \(M\) be any homotopy sphere, with held data as in Corollary~\ref{cor:aperture},
+and \(U\) a coordinate ball in the free region, disjoint from enlarged held sets.
+Some member with the same held data has an exact Lagrangian torus \(T\subset U\).
+For such a member no cut \(S=\partial D\) with \(T\cap D=\varnothing\) admits a
+positive exact filling of \(D\) agreeing with the member near \(S\).
+\end{proposition}
+
+\begin{proof}
+In complex coordinates on \(U\) take \(T=\{|z_1|=|z_2|=\epsilon\}\). Near \(T\) the
+one-form \(\lambda_T=\kappa\bigl(\lambda-\tfrac{\epsilon^2}{2}(d\theta_1+d\theta_2)\bigr)\)
+has \(d\lambda_T=\kappa\sigma\) and vanishes on \(T\). Deform the positive formal
+tensor to \(\kappa\sigma\) on \(U\) as in the proof of Corollary~\ref{cor:aperture}
+and hold \(\lambda_T\) on a closed neighborhood of \(T\) with boundary a three-torus.
+The free complement is connected and keeps its exit at \(q\), so the relative theorem
+gives a member equal to \(\lambda_T\) near \(T\). If a cut with \(T\) outside \(D\)
+could be filled, the splitting used in Section~\ref{sec:problem} would map the
+compact part of the filled manifold symplectically into a polydisk in standard
+\(\mathbb R^4\). The primitive of the filling vanishes on \(T\), so the image of
+\(T\) would be a closed exact Lagrangian submanifold of \(\mathbb R^4\), which does
+not exist \cite[2.3.B]{Gromov1985PseudoHolomorphic}.
+\end{proof}
+
+Thus even on the standard sphere there are members that fill at no cut inside a
+prescribed neighborhood of \(q\). Whether a member fills is a property of the
+symplectic topology of its whole exterior. The flexible classification of contact
+ends is the one of Eliashberg and Murphy \cite{EliashbergMurphy2015Cobordisms}: on
+the cobordism between two spheres about \(p\) and \(q\), Liouville structures from
+an overtwisted concave end to an overtwisted convex end always exist. A tight
+concave end with the standard convex end exists if and only if \(M\cong S^4\), and
+the two mixed cases are excluded by the proofs above.
+
+\subsection{A fixed almost complex structure}
+
+Call an almost complex structure \(J\) on \(X\) \emph{standard at infinity} if on an
+end tail it is the constant complex structure \(J_1\) of the end chart with
+\(\beta_1(u,J_1v)=\langle u,v\rangle/\sqrt2\), for which \(\beta_1\) is a K\"ahler
+form. A
+\emph{complex cycle} is a closed two-current \(T\) with \(T(\varphi)>0\) for every
+two-form \(\varphi\) with \(\varphi(v,Jv)>0\) for all \(v\ne0\).
+
+\begin{proposition}\label{prop:tame-structure}
+Let \(J\) be standard at infinity. The following are equivalent.
+\begin{enumerate}
+\item There is a one-form \(A\) on \(X\) with \(dA(v,Jv)>0\) for all \(v\ne0\) and
+\(dA=\kappa\beta_1\) on an end tail for some \(\kappa>0\).
+\item \(X\) carries no nonzero complex cycle with compact support.
+\end{enumerate}
+For fixed \(J\) and \(\kappa\) the forms in the first item are a convex set. If the
+conditions hold, \(M\cong S^4\).
+\end{proposition}
+
+\begin{proof}
+A compactly supported cycle \(T\) bounds a compactly supported current, because
+\(H_2(X)=0\). Hence \(T(dA)=0\), which contradicts positivity. Conversely, add the
+line at infinity to obtain a closed almost complex manifold \(\widehat X\). Let
+\(\phi=|x|^2\) on the end and \(\Theta=dd^cg(\log(1+\phi))\), with \(g\) convex and
+nondecreasing, zero below one level and affine above a higher one. This is a closed
+semipositive form on \(\widehat X\), strictly positive near the line. A nonzero
+null-homologous complex cycle \(T\) on \(\widehat X\) has \(T(\Theta)=0\), hence no
+mass near the line, and is a compact cycle in \(X\). Under the second condition
+there is none, and Sullivan's theorem \cite[Theorem~III.2]{Sullivan1976Cycles}, as
+stated in \cite[Proposition~1.1]{Cattalani2026Tameness}, gives a symplectic form
+\(\hat\omega\) on \(\widehat X\) taming \(J\). On \(X\) write \(\hat\omega=d\theta\)
+and set
+\[
+ \omega''=d\bigl((1-\chi(\phi))\theta\bigr)+N\,dd^cg_1(\phi),
+\]
+where \(\chi\) rises from zero to one on \([\phi_1,\phi_2]\) and \(g_1\) is convex,
+zero below \(\phi_0<\phi_1\), strictly convex and increasing on \([\phi_1,\phi_2]\)
+and affine beyond \(\phi_3>\phi_2\). Since
+\(dd^cg_1(\phi)=g_1'\,dd^c\phi+g_1''\,d\phi\wedge d^c\phi\) and
+\((d\phi\wedge d^c\phi)(v,Jv)=d\phi(v)^2+d\phi(Jv)^2\), the term
+\(\chi'\,d\phi\wedge\theta\) is dominated for large \(N\). Then \(\omega''\) tames
+\(J\), equals \(\hat\omega\) on the compact part and is a constant multiple of
+\(\beta_1\) on an end tail. For the recognition, pull a form as in the first item
+back by a diffeomorphism of \(X\) that is a dilation near infinity. This gives a
+marked filling, to which Section~\ref{sec:problem} applies.
+\end{proof}
+
+\begin{corollary}[A reformulation]\label{cor:tame-reformulation}
+A homotopy sphere \(M\) is standard if and only if \(X\) admits an almost complex
+structure, standard at infinity, without nonzero compact complex cycles. On an
+integral homology sphere with nontrivial fundamental group every almost complex
+structure standard at infinity has such a cycle.
+\end{corollary}
+
+This is a reformulation and does not supply existence. It replaces the existential
+member by a dichotomy for each explicit \(J\): a taming form in a convex set, or an
+obstruction current. In the closed manifold \(\widehat X\) of the proof, tameness
+follows if any two points are joined by a closed connected holomorphic curve
+\cite[Theorem~1]{Cattalani2026Tameness}; the line at infinity is the embedded
+rational curve which that theorem asks for. Conversely a tamed structure has a
+holomorphic line through any two points, by Gromov's compactness argument for the
+class of the line \cite{Gromov1985PseudoHolomorphic}.
+
+\begin{proposition}\label{prop:cycles-through-q}
+Let \(J\) be standard at infinity and suppose a closed two-form on
+\(X\setminus\{q\}\) tames \(J\) there. Then every nonzero compact complex cycle of
+\(J\) in \(X\) has \(q\) in its support.
+\end{proposition}
+
+\begin{proof}
+A cycle whose support misses \(q\) bounds a current with compact support in
+\(X\setminus\{q\}\), since removing a point does not change the second homology.
+\end{proof}
+
+The converse would give twice-punctured solutions whose behavior at \(q\) is carried
+by the cycles through \(q\), in place of the unconstrained members of
+Theorem~\ref{thm:twopoints}. The next subsection shows that it fails when one of
+the cycles is a holomorphic curve.
+
+\subsection{A puncture on a holomorphic curve}
+
+Let \(B^*\) be the punctured ball \(0<|z|<r_0\) in \(\mathbb C^2\) with its standard
+complex structure \(J_0\), and \(S_r\) the sphere of radius \(r\). A closed two-form
+on \(B^*\) has a primitive, and the integral of a primitive over a closed curve in
+\(B^*\) does not depend on the primitive, because \(H^2\) and \(H^1\) of \(B^*\)
+vanish.
+
+\begin{theorem}[Positivity at a puncture]\label{thm:puncture}
+Let \(\varphi\) be a closed two-form on \(B^*\) with \(\varphi(v,J_0v)>0\) for all
+\(v\ne0\), and let \(\theta\) be a primitive of \(\varphi\). Then for every complex
+line \(L\) through the origin and every \(r<r_0\),
+\[
+ \mathcal A_L(r)=\oint_{L\cap S_r}\theta>0 ,
+\]
+where the circle is oriented as the boundary of the disk \(L\cap\{|z|\le r\}\).
+\end{theorem}
+
+\begin{proof}
+The structure \(J_0\), the line, the spheres and the circle are invariant under the
+action \(z\mapsto e^{it}z\), and the hypotheses are convex. Averaging over the action
+changes neither the hypotheses nor \(\mathcal A_L(r)\), so we may assume that
+\(\varphi\) and \(\theta\) are invariant. Let \(R\) generate the action, let \(\xi\) be
+the field of complex lines orthogonal to the radial complex lines, and let \(\eta\) be
+the one-form with \(\eta(R)=1\) that vanishes on \(\partial_r\) and on \(\xi\). With
+\(\pi\colon\mathbb C^2\setminus\{0\}\to\mathbb{CP}^1\) the projection,
+\(d\eta=\pi^*\omega_P\) for an area form \(\omega_P\). An invariant one-form is
+\[
+ \theta=u\,\eta+g\,dr+\pi^*\tau_r
+\]
+with invariant functions \(u,g\) and a one-form \(\tau_r\) on \(\mathbb{CP}^1\)
+depending on \(r\), and \(\mathcal A_L(r)=2\pi\,u(r,[L])\). Write
+\(v=a\,\partial_r+b\,J_0\partial_r+w\) with \(w\in\xi\) and \(\rho^2=a^2+b^2\). Then
+\begin{equation}\label{eq:puncture-form}
+ d\theta(v,J_0v)=\frac{u_r}{r}\,\rho^2+\pi^*\kappa_r(w,J_0w)+a\,\epsilon(J_0w)+b\,\epsilon(w),
+\end{equation}
+where \(\kappa_r=u\,\omega_P+d\tau_r=k\,\omega_P\) and \(\epsilon=\pi^*\bar\epsilon_r\)
+with \(\bar\epsilon_r=\partial_r\tau_r-dg-\tfrac1r\,du\circ J\); here \(d\) and \(J\)
+are those of \(\mathbb{CP}^1\). Put \(s=\log r\) and \(e=r\,\bar\epsilon_r\), with
+norms in the metric of area form \(\omega_P\). The form \eqref{eq:puncture-form} is
+positive exactly when
+\[
+ u_s>0,\qquad k>0,\qquad |e|^2<4\,u_s\,k .
+\]
+Differentiating \(\kappa_r\) and using \(d(du\circ J)=-(\Delta u)\,\omega_P\) gives
+\begin{equation}\label{eq:puncture-evolution}
+ k_s=u_s-\Delta u+\operatorname{curl}e,\qquad de=(\operatorname{curl}e)\,\omega_P .
+\end{equation}
+Also \(\int k\,\omega_P=\int u\,\omega_P=m(s)\), which is positive and increasing.
+
+Suppose \(u(s_0,w_0)\le0\). Since \(u_s>0\), there are \(s_1<s_0\), a constant
+\(c>0\) and a function \(\psi\ge0\) on \(\mathbb{CP}^1\) with \(\int\psi\,\omega_P=1\)
+and \(\int u(s,\cdot)\,\psi\,\omega_P\le-c\) for all \(s\le s_1\). Let \(\Psi\ge0\)
+solve \(\Delta\Psi=\psi-1/\!\int\omega_P\), and put
+\(I(s)=\int(k-u)\,\Psi\,\omega_P\). For \(s\le s_1\) we have
+\(I(s)\ge-\int u(s_1,\cdot)\,\Psi\,\omega_P\), because \(k>0\), \(\Psi\ge0\) and
+\(u\) is increasing in \(s\). By \eqref{eq:puncture-evolution},
+\[
+ \frac{dI}{ds}=-\int u\,\Delta\Psi\,\omega_P+\int\Psi\,de
+ \ \ge\ c-\|d\Psi\|_\infty\int|e|\,\omega_P ,
+\]
+and by the Cauchy--Schwarz inequality
+\[
+ \int_s^{s_1}\!\!\int|e|\,\omega_P\,ds'\le2\int_s^{s_1}\Big(\int u_s\,\omega_P\Big)^{1/2}m^{1/2}\,ds'
+ \le2\,m(s_1)\,(s_1-s)^{1/2}.
+\]
+Hence \(I(s)\le I(s_1)-c\,(s_1-s)+2\,\|d\Psi\|_\infty\,m(s_1)\,(s_1-s)^{1/2}\), which
+tends to \(-\infty\) as \(s\to-\infty\). This contradicts the lower bound, so
+\(u>0\) everywhere.
+\end{proof}
+
+\begin{corollary}\label{cor:puncture-area}
+In the situation of Theorem~\ref{thm:puncture}, \(\mathcal A_L\) is increasing in
+\(r\), and every punctured complex line has finite area:
+\[
+ \int_{L\cap\{0<|z|<r\}}\varphi=\mathcal A_L(r)-\lim_{\rho\to0}\mathcal A_L(\rho)\le\mathcal A_L(r).
+\]
+\end{corollary}
+
+\begin{proof}
+By Stokes' theorem the area of \(L\cap\{\rho<|z|<r\}\) is
+\(\mathcal A_L(r)-\mathcal A_L(\rho)\), and it is positive. So \(\mathcal A_L\) is
+increasing, and its limit at the puncture exists and is nonnegative by
+Theorem~\ref{thm:puncture}.
+\end{proof}
+
+\begin{corollary}\label{cor:puncture-curve}
+Let \(J\) be an almost complex structure on \(X\) that is integrable near a point
+\(q\). Suppose a compact \(J\)-holomorphic curve \(Z\subset X\) passes through \(q\)
+and is a single embedded disk near \(q\). Then no closed two-form on
+\(X\setminus\{q\}\) tames \(J\). The same holds on an integral homology sphere.
+\end{corollary}
+
+\begin{proof}
+Choose holomorphic coordinates at \(q\) in which \(Z\) is a complex line \(L\) near
+\(q\). A closed two-form \(\varphi\) on \(X\setminus\{q\}\) is exact,
+\(\varphi=d\theta\), because \(H^2(X\setminus\{q\})=0\). Stokes' theorem on \(Z\)
+minus the disk \(L\cap\{|z|<r\}\) gives
+\(\int_{Z\setminus\{|z|<r\}}\varphi=-\mathcal A_L(r)\). If \(\varphi\) tames \(J\), the
+left side is positive, and the right side is negative by
+Theorem~\ref{thm:puncture}.
+\end{proof}
+
+Consequently a member that tames an almost complex structure defined on all of
+\(X\) and integrable near \(q\) has no compact holomorphic curve of that structure
+through \(q\) of the kind in the corollary, and deleting a point of an obstruction
+curve never produces a twice-punctured solution taming \(J\). Two questions remain
+open. The first is the removal of the puncture: if a closed two-form on
+\(X\setminus\{q\}\) tames a structure that is integrable near \(q\), is there one on
+\(X\)? By Corollary~\ref{cor:puncture-area} the radial areas are finite, and a
+positive answer would show that a member can tame a structure extending over \(q\)
+only on the standard sphere. The second is the case of cycles that are not curves
+near \(q\).

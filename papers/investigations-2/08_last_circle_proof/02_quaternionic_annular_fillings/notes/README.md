@@ -9,3 +9,5 @@ The [one-comparison measurements](ONE_COMPARISON_MEASUREMENTS_20261201.md) deriv
 The [two ends of the marked path](DISPLACED_CUTS_AND_COLLARS_20261201.md) records the verified terminal interval, the width needed to continue from the same ball and the signed inverse tests for a displaced cut.
 
 The [middle sweep and side-cut derivation](MIDDLE_SWEEP_AND_SIDE_CUTS_20261201.md) gives the regional overlap, the original comparison's outer flights, and signed budgets for a folded side return.
+
+The [rigid and flexible statements at the second puncture](claude/RIGID_AND_FLEXIBLE_AT_THE_SECOND_PUNCTURE_20261201.md), written by Claude (Anthropic) on 1 December 2026 after the review, give the controls on homology spheres, the constraints at every cut, the long tame shell, the formulation with a fixed almost complex structure and the positivity theorem at a puncture. They are working statements without replay and are the source of Section 8 of the manuscript.

@@ -52,3 +52,16 @@ R39 uses Smale (1959), Theorem B, p. 621, on the relative square to close the li
 R40 E97 applies Sugimoto, arXiv:1903.07051v1, §2, Theorem 2 and Corollary 1, printed pp. 5–6. The convex symplectic plane contains the passing disk of area \(\pi r^2\); extending a compactly supported candidate generator by zero yields the required displacement-energy comparison. The resulting bound concerns time-integrated oscillation. The original E59 inward cutoff has its own signed height budget. Primary passage checked 1 December 2026. [Sugimoto, primary text](https://arxiv.org/pdf/1903.07051#page=5) · [E97 application](../research-progress/handoffs/RETURN_E97_UNIFORM_CORRECTION_20261201.md)
 
 R44 reuses `CannasDaSilva2006Lectures`, revised January 2006, §7.3, Theorem 7.4, pp. 45–46. Two symplectic forms agree there as ambient tensors at every point of a compact submanifold. Normal homotopy followed by a local Moser flow yields a relative equality on smaller neighborhoods. In the free subarc calculation the argument runs on an extended interval and a uniformly smaller tube, with a smoothly chosen frame over the compact parameter rectangle. The signed action prescribed afterward is a QAF calculation. Author-hosted theorem and proof checked 1 December 2026. [Primary text](https://www.math.ist.utl.pt/~acannas/Books/symplectic.pdf#page=53) · [Existing bibliography](../../../../../references/references.bib) · [Application](../manuscript/grid_passages.tex)
+
+## Sources for the review of 1 December and Section 8 of the manuscript
+
+1 December 2026. Added by Claude (Anthropic, `claude-fable-5-2`, Cowork session) for Edward B. Baker III. The canonical record, with the level at which each source was read, is the [source receipt](../../../../../references/claude/SOURCE_NOTES_QAF_REVIEW_20261201.md) in the shared catalog. Statements were read through a web reader, in search excerpts or in secondary citations, and several were not opened at all. The receipt says which. No reading copy was stored. Uses in this branch:
+
+- `GeigesZehmisch2013Ball`, Corollary 3.1, which quotes `McDuff1991ContactBoundaries`, Theorem 1.2: Proposition 8.2, no weakly convex cut.
+- `Echeverria2020Naturality`, Theorem 1 and Corollaries 2 and 4; `MrowkaRollin2006Legendrian`, Corollary B; `KronheimerMrowka2007Monopoles`, Proposition 39.1.2; `Eliashberg1992Contact`; `Cerf1968Gamma4`: Theorem 8.3, a cut of contact type.
+- `McDuff1987Convex`: Corollary 8.4, the actions of invariant measures.
+- `Gromov1985PseudoHolomorphic`, 2.3.B, and `EliashbergMurphy2015Cobordisms`, Theorem 1.1 and Proposition 1.10: Proposition 8.7 and the paragraph on flexible cobordisms after it.
+- `Sullivan1976Cycles`, Theorem III.2, as stated in `Cattalani2026Tameness`, Proposition 1.1; `Cattalani2026Tameness`, Theorem 1: Proposition 8.8 and the paragraph after Corollary 8.9.
+- `Kervaire1969HomologySpheres`, `Hillman2002FourManifolds`, `Higman1951Group`: the two control inputs of §8.1.
+- Theorem 8.11 and its corollaries use no import.
+- `Sugimoto2019SharpCapacity`: the reading is the one recorded above for R40. Its entry was missing from the canonical bibliography and was added.
