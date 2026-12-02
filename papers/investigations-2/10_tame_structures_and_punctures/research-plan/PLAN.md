@@ -82,3 +82,7 @@ For Edward B. Baker III, with OpenAI Codex assistance. The [sole register](../re
 | E19 | E02 directional-limit replay with the specified Kähler exceptional line. |
 
 For the next contest use an actual returned native contraction/core/primitive if available. Otherwise the unresolved local mathematical claim is positivity of the **total** relative action for arbitrary smoothly extending \(J\); the little-o gauge test already has its sufficient scope and a removable example outside that scope. The [closing handoff](../continuation-notes/CLOSING_20261202.md) specifies the alternative and reopening conditions.
+
+**R06–R08 update.** E20–E21 have checked the single nonintegrable specimen. E22–E24 have checked the subcubic estimate and its signed cubic endpoint. E25–E26 have checked relative removal under all-scale critical gauges with no curvature bound. Prioritize actual native returns. The next local discriminator concerns isolated good shells with unbounded gaps, for which the overlap argument has no input on the intervening annuli. [Current continuation](../continuation-notes/AFTER_CRITICAL_SHELL_R08_20261202.md)
+
+**R09 update.** Isolated good shells suffice, with a sharp bound for the limiting defect. The next proposed local test asks whether a lower bound on the original spherical helicities yields the trace integrability and distributional closedness needed by E30. Priority remains an actual native changed core with its prescribed geometry. [R09 continuation](../continuation-notes/AFTER_ISOLATED_SHELLS_R09_20261202.md)

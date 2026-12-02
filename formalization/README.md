@@ -8,7 +8,7 @@ recognition, zero circles and enclosing spheres, signed estimates, marked
 currents, signed surface tests, and boundary action under deformation. Both series use the pinned Lake package. The [original blueprint](blueprint/README.md) follows the
 curvature and marked-cut program.
 
-The second series also has a dedicated quaternionic annular fillings project. Owners 07–11 handle the original marked reduction and local inputs. Owners 12–13 handle characteristic passage, fixed-trace comparison and cut transport. [Project overview](investigations-2/research-overview/02_OVERVIEW.md) · [Numbered progress register](investigations-2/research-progress/02_REGISTER.md)
+The second series also has a dedicated quaternionic annular fillings project. Owners 07–11 handle the original marked reduction and local inputs. Owners 12–13 handle characteristic passage, fixed-trace comparison and cut transport. Owners 14–16 cover tame puncture removal, twistor sections and definite triples, and closed pole frames for Master-2 Theorems 1.5–1.6 and Proposition 1.7. [Project overview](investigations-2/research-overview/02_OVERVIEW.md) · [Numbered progress register](investigations-2/research-progress/02_REGISTER.md)
 
 **Edition 07 · FOT-E54 · 27 November 2026.** The wider native switch exceeds the entry budget. The returned HMP tube admits a relative trace comparison and the capped Euclidean core has a directly computed Euler integral. [Assessment](investigations/reviews/ED07_E54_RELATIVE_TRACE_WIDENED_SWITCH_AND_CAP.md) · [Verification](investigations/research-progress/handoffs/ED07_E54_VERIFICATION_20261127.md)
 

@@ -1,5 +1,7 @@
 # QAF-F09 · Sole formalization register
 
+**2 December 2026 · Master-2 exterior intake.** E06 remains the scalar construction. QAF-F09-E07 is specified for a single definite triple from a matching frame and the relative jet theorem. QAF-F09-B03 is a reserve comparison if a direct tangent trivialization can improve the current homotopy-sphere proof. QAF-F09-E08/E09 await that decision and the broader geometric inputs. None of these additions is prerequisite to given-filling recognition. [New task definitions](../research-plan/02_PLAN.md#the-exterior-for-master-2-theorems-15-and-16) · [Parent register](../../research-progress/02_REGISTER.md)
+
 **1 December 2026, America/New_York.** Prepared for Edward B. Baker III with OpenAI Codex assistance. Actual serving model and effort unavailable. The [overview](../research-overview/02_OVERVIEW.md) fixes the source revision. Scope and planned declaration names are in the [plan](../research-plan/02_PLAN.md).
 
 | ID | Current status | Release condition or recorded product |

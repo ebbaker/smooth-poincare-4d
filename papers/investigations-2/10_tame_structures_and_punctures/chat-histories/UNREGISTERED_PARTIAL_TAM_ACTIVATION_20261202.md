@@ -25,3 +25,31 @@
 **Assistant, public update**
 
 > The last open line-action calculation also replayed. The limiting action is constant for almost every complex line, and an explicit Kähler example gives \(4\pi\) on generic lines and \(8\pi\) on one exceptional line. For the chamber comparison, the selected affine remainder has boundary \(+[Z]\). Any cap that closes it must have negative flux for the old form, so the next geometric step requires a changed structure on the original core.
+
+## Continuation after the first activated horizon
+
+The same runtime thread ID was available. The source diagnostic again found no exact local source or registered entry. The supported app metadata reader returned error −32000. The following messages were visible in this continuation. The excerpts do not supply platform timestamps or a canonical capture.
+
+**User**
+
+> Resume SP4-TAM from this closing note, R03–R05, the B05/B06 and B03 notes, E13–E19 and the owner handoffs. Preserve my selected lead and effort. Start with an actual native changed core and collar if received. Otherwise test the borderline negative annular term on one smooth fixed structure and one exact tame punctured form, including the mass estimate and freedom of the shell gauge. Freeze the claim, challenger and opposed predictions before execution. Apply the bearing rule and both group controls. Route genuinely new checks to bounded independent readers and retain the one register. No commit.
+
+**Assistant, public update**
+
+> I’ll check the owner handoffs for a native core and collar, then freeze the claim and competing predictions in the register before testing them.
+
+**Assistant, public update**
+
+> The owner returns still lack a changed core and matching collar on the native puncture. I’ve frozen two tests and sent them to independent readers. The first asks whether negative values on individual complex planes survive integration against a closed positive current. The second asks whether a curvature growth bound can rule out that obstruction for a smooth, nonintegrable structure.
+
+**Assistant, public update**
+
+> On the fixed nonintegrable structure, the shell form takes strictly negative values on explicit complex planes. The independent calculation nevertheless gives a nonnegative shell integral for every admissible current at every scale, and the Hopf period prevents any exact gauge from making the primitive small. A separate reader confirmed removal under the subcubic curvature bound. I’ve frozen a further test at the cubic endpoint, where the absolute estimate stops decaying.
+
+**Assistant, public update**
+
+> The cubic curvature bound has now passed both independent checks. The readers showed that the rescaled curvature tends to zero as a distribution, then verified that this suffices even for currents with singular mass. Two further readers also confirmed the result closest to the original question: a uniform \(O(1/r)\) bound after choosing gauges separately on every small shell suffices for removal, with no bound on the curvature. I’m integrating both proofs and their exact hypotheses into the manuscript.
+
+**Assistant, public update**
+
+> The revised manuscript builds cleanly. Theorem 11.1 contains both removal criteria, and Proposition 11.3 gives the exact shell limit. All seven independent reviews are recorded. Neither group control can carry a globally marked member satisfying either criterion, and the owner handoffs still supply no such member on the native unknown type.

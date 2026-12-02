@@ -4,6 +4,18 @@ Prepared for Edward B. Baker III, 29 November 2026 (America/New_York), with Open
 
 Use `leanprover/lean4:v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. The proposed Lean namespace is `SmoothPoincare.MasterTwo`. Module filenames below are relative to `formalization/SmoothPoincare/MasterTwo/`. One owner integrates the common interfaces. All names below are prospective.
 
+## Recognition after filling at the second puncture
+
+2 December 2026. Master-2 1.5(2), 1.6(2–3) and 1.7(1) use the same relative product-cap argument already owned by B03/E06. A supplied positive, constant-end form enters *after* the weighted pole construction and its cutoff. This is the integral-homology generalization selected for the SPC4 work. [Master manuscript](../../../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) · [Independent cap reading, QAF §8.1](../../../../papers/investigations-2/10_tame_structures_and_punctures/reviews/E01_SECTION_EIGHT_20261202.md) · [Parent assembly](../../research-plan/02_PLAN.md#master-2-theorem-assembly)
+
+| Task | Manuscript → blueprint | Intended output and release test |
+| --- | --- | --- |
+| M2F-01-B04 | `prop:recognition-pole` after end cutoff, `thm:second-puncture`(2) → `m2:homology-recognition` | Freeze the shared cap interface at a supplied smooth positive form on the original marked constant end. Identify precisely where excision, \(H_2(X;\mathbb Z)=0\), Mayer–Vietoris and integral periods are used. The cap, matching product germ, splitting and smooth extension continue under B03/E06. |
+| M2F-01-E08 | 1.5(2) proof → `m2:homology-recognition` → `smoothStandard_of_constantEndFilling_homologySphere` | `ConstantEndRecognition.lean` after B04. On a closed oriented smooth integral homology four-sphere with the **given** filled end, derive the integral basis of the capped manifold, match the periods and apply the common splitting and original-germ extension. Specialize to the homotopy sphere and derive the nontrivial-group obstruction. This implication has no premise asserting existence on \(V\) or a quartic residue isomorphism. If a geometric supplier is open, name it in a conditional public statement. |
+| M2F-01-E09 | 1.6(3), 1.7(1), `prop:pole` → `m2:homology-poles` → `poleSpaceEquiv_of_homologySphere` | `PoleSpace.lean`, reserved for later coverage of the full manuscript. Reuse E04 once available. Identify the degree-one primitive and degree-two Hodge inputs actually needed on the punctured and compact carriers. Current SPC4 consumers use the homotopy-sphere instance. |
+
+## Original pole-space and recognition tasks
+
 | Task | Manuscript and blueprint labels | Planned output and finite acceptance test |
 | --- | --- | --- |
 | M2F-01-B01 | `eq:pole-space`, `prop:pole` → `m2:pole-growth` | Choose the bundle and normal-chart representation, the covariant coefficient in a scale, real differential forms on the open puncture, and the derivative-indexed remainder predicate. Compare the pinned exterior-power Hodge API to the smooth field API. Deliver a decision and explicit first E packet. |

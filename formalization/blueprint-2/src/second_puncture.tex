@@ -1,0 +1,315 @@
+\section{Recognition at a second puncture and closed pole frames}
+The targets in this section come from Master-2, Theorems 1.5--1.6
+and Proposition 1.7. The formalization first takes \(M\) to be a smooth
+homotopy four-sphere, \(p\ne q\), \(X=M\setminus\{p\}\) and
+\(V=X\setminus\{q\}\). All squares use the physical orientation.
+Recognition from a supplied filled end has the wider integral-homology
+target below. General exterior existence and the wider pole-space
+isomorphism are deferred. The numbered registers link the independent
+mathematical readings and their corrections. The first lemma records the local gauge comparison.
+
+\begin{lemma}[The primitive in the marked end chart]\label{m2:second-end}
+\uses{qaf:real-curvature,qaf:raw-end,qaf:overlap-gauge}
+\lean{SmoothPoincare.QAF.SecondPuncture.reflectedEndForm_apply,SmoothPoincare.QAF.SecondPuncture.reflectedEndForm_wedge,SmoothPoincare.QAF.SecondPuncture.radial_curvature,SmoothPoincare.QAF.SecondPuncture.firstRadial_eq_endPrimitive,SmoothPoincare.QAF.normalizeEndGauge_restoreExterior}
+\leanok
+In the original inverted coordinate \(x=y/|y|^2\), put
+\(Q=\operatorname{diag}(1,1,1,-1)\). Use the unit basis obtained by
+pulling the positive flat Kähler triple in \(Qx\) back by \(Q\) and
+dividing by \(\sqrt 2\). Its raw wedge matrix is \(-I\) in the increasing
+Cartesian frame. Its first radial primitive is the QAF end primitive.
+Suppose the curvatures of the given scalar primitive or ordered tuple agree
+with their specified constant rows in this basis on the enlarged marked
+tail disjoint from \(D\). On one smaller open tail containing the held
+end, a supported exact gauge puts all components in radial gauge. For
+any replacement on \(X\) equal to that normalized tuple on \(X\setminus D\),
+undoing the gauge gives the original one-forms there and preserves the
+replacement curvatures throughout \(X\).
+\end{lemma}
+\begin{proof}
+\leanok
+Apply the last-coordinate reflection in both alternating slots. Pull back
+the Euler primitives by the actual inversion. The punctured chart ball is
+simply connected, so each difference from its radial primitive is a
+differential \(df_i\). Use one radial cutoff \(\chi\) for the whole family
+and extend \(g_i=\chi f_i\) by zero to \(X\). Subtract \(dg_i\) on \(V\),
+then add it to the given replacement on \(X\). The two restrictions of
+this differential cancel on the entire exterior of the specified ball.
+\end{proof}
+
+\begin{lemma}[Alternative frame on an integral homology sphere]\label{m2:acyclic-frame}
+For the complement of an open coordinate ball about \(p\) in an integral
+homology sphere, construct an
+oriented tangent frame by obstruction theory. The Euler and Pontryagin
+numbers \(2,0\) of the closed manifold identify the ordered clutch with the sphere's clutch.
+Transport the comparison to a frame with the given end marking.
+\end{lemma}
+
+\begin{proposition}[Scalar exterior on a homology sphere]\label{m2:homology-exterior}
+\uses{m2:acyclic-frame,m2:second-end}
+On an integral homology four-sphere there exists a smooth one-form on \(V\) with positive curvature square
+and the prescribed constant curvature at the end. The relative open
+relation requires a genuine jet near the held end and an exit at \(q\).
+\end{proposition}
+
+\begin{proposition}[Definite exterior triple]\label{m2:definite-exterior}
+\uses{m2:second-end,qaf:relative-frame}
+For an oriented orthonormal basis of self-dual end forms, one ordered
+triple of primitives on \(V\) realizes that curvature basis and has
+positive curvature square in every nonzero coefficient direction. The
+relative jet relation is definiteness of the whole wedge matrix. Use
+the end-relative frame of Proposition~\ref{qaf:relative-frame} on the
+primary input. The same construction can consume a frame supplied on
+a wider class of manifolds.
+\end{proposition}
+
+\begin{proposition}[Pole coefficients on a homology sphere]\label{m2:homology-poles}
+\uses{m2:pole-growth}
+For each \(c,p\) on an integral homology four-sphere, identify the quartic-growth closed self-dual forms
+with \(\Lambda^-_p\) by their marked leading coefficients. Audit the
+weighted inverse and the smooth period vanishings on this carrier.
+\end{proposition}
+
+\begin{proposition}[Recognition from a filled constant end]\label{m2:homology-recognition}
+\uses{m2:pole-splitting,m2:pole-extension}
+A positive exact two-form on \(X\) with the stated constant end, on a
+closed oriented smooth integral homology four-sphere, gives a
+diffeomorphism \(M\cong S^4\). Supply the capped periods from integral
+homology, the relative product splitting and the diffeomorphism on the
+original end germ. Consequently a nontrivial fundamental group precludes
+such a filling, independently of existence on \(V\).
+\end{proposition}
+
+\begin{lemma}[The reversed sphere map in the contact flavor]\label{m2:second-contact-map}
+\lean{SmoothPoincare.QAF.rankZeroBarSeries_eq_one,SmoothPoincare.QAF.SphereContactCobordism.map_ker_toContact,SmoothPoincare.QAF.SphereContactCobordism.contactEquiv_apply,SmoothPoincare.QAF.OutwardCutFloerReadback.inner_nonzero}
+\leanok
+Take the completed sphere towers for the negatives of the outer and inner
+boundaries in their common absolute grading. Suppose the turned cobordism
+has the rank-zero bar formula, its projection square commutes, and
+naturality carries the outer contact class to the inner one. If the outer
+class is nonzero, the inner class is nonzero.
+\end{lemma}
+\begin{proof}
+\leanok
+The rank-zero sum is the unit in \(\mathbb F_2((U))\). The bar map thus
+carries the kernel \(U\mathbb F_2[[U]]\) onto the same kernel in the
+inner sphere coordinates. The two projections are surjective. Their
+commutative square identifies the induced quotient equivalence with the
+given contact-flavor map.
+\end{proof}
+
+\begin{lemma}[Filling relative to the given contact exterior]\label{m2:second-contact-relative}
+\uses{m2:second-contact-map,m2:second-end,qaf:hopf-ball}
+\lean{SmoothPoincare.QAF.ContactBallChart.range_rimMap_eq_frontier,SmoothPoincare.QAF.ContactBallChart.exists_positiveFilling_of_contactRim,SmoothPoincare.QAF.existsRelativeFilling_of_outwardContactCut}
+\leanok
+Fix the positive primitive \(A\) on \(V\), its marked constant radial curvature,
+and the outward Liouville collar of the given ball \(D\). Supply the reversed
+Floer comparison above for the actual two boundaries. Supply also a compatible
+mark for the scalar end row and an extension of the inner nonvanishing
+criterion to a positive chart of this very ball in which the Liouville
+primitive pulls back to \(h\alpha_0\) on the rim, with \(h>0\).
+Then \(X\) admits a positive primitive agreeing with \(A\) on
+\(X\setminus D\) and on an open neighborhood of \(\partial D\).
+Its curvature agrees with the prescribed radial curvature on the original marked end.
+\end{lemma}
+\begin{proof}
+\leanok
+Normalize the end by the supported gauge. Differentiating the contact
+pullback gives the whole tangential trace of the normalized curvature on
+the actual rim. Apply the exact Hopf filling there and restore the same
+gauge on both retained opens.
+\end{proof}
+
+\begin{proposition}[Contact-type cut at the ordinary puncture]\label{m2:second-contact}
+Suppose \(D\subset X\) is a smooth closed ball with \(q\) in its interior
+and a Liouville field for \(dA\) points out of \(D\) along its boundary.
+Then a positive exact replacement on this ball matches the given primitive
+on an open collar. The cobordism to the standard end is concave at
+\(\partial D\). The contact-class map, tightness, boundary parametrization
+and extension over the ball enter before collar matching. On the two
+oriented sphere ends the degree-zero bar map must carry the kernel
+of the map to the contact flavor onto its counterpart.
+\uses{m2:second-contact-relative}
+\end{proposition}
+
+\begin{lemma}[Mass and residue at the origin]\label{m2:tame-residue}
+On a punctured ball in \(\mathbb C^2\), let \(F\) be smooth, real, closed
+and tame \(J_0\). Its positive \((1,1)\) part \(\omega\) has trace mass
+\(O(r^2)\). For the extension by zero,
+\(i\partial\bar\partial\omega^0=c\delta_0\), with
+\(c=-i\int_{S_r}\partial\omega=0\).
+\end{lemma}
+
+\begin{theorem}[Relative removal on a complex ball]\label{m2:tame-removal}
+\uses{m2:tame-residue}
+For every smaller ball about the origin there is a smooth closed tame
+form on the whole ball agreeing with \(F\) outside the smaller ball.
+Dolbeault solvability, Hartogs extension and a shell primitive tending
+to zero control the cutoff. For a given potential recover literal
+exterior equality by an exact gauge on the overlap.
+\end{theorem}
+
+\begin{theorem}[Scalar recognition at the second point]\label{m2:second-recognition}
+\uses{m2:second-end,m2:second-contact,m2:tame-removal,qaf:recognition}
+For the given \(A\) on \(V\), either an outward contact cut or taming
+of the complex lines of a smooth positive chart throughout \(D\setminus\{q\}\)
+gives \(A'\) on \(X\), with positive curvature square and \(A'=A\)
+outside \(D\), hence \(M\cong S^4\) by recognition for a filled end.
+The affine round model satisfies both conditions. General exterior
+existence is a separate part of Theorem 1.5, supplied on a homotopy
+sphere by Theorem~\ref{qaf:two-punctures} once its hypotheses are met.
+The wider given-member statement uses Proposition~\ref{m2:homology-recognition}
+and the relative filling on that carrier.
+\end{theorem}
+
+\begin{lemma}[Disc of tamed structures]\label{m2:tamed-disc}
+In a positive quaternionic chart put \(J_uv=uv\) and write
+\(F(v,w)=\langle fv+vg,w\rangle\) with \(f,g\) imaginary.
+The three values \(F(v,e_av)\) give \( |v|^2 f+vg\bar v\).
+For unit imaginary \(u\), \(F\) tames \(J_u\) exactly when
+\(\langle u,f\rangle>|g|\). For positive square the angular radius
+is \(\arccos(|g|/|f|)\) about \(f/|f|\).
+\end{lemma}
+
+\begin{proposition}[A canonical current for simultaneous smoothing]\label{m2:canonical-tame-current}
+\uses{m2:tame-residue}
+A closed form taming some constant \(J_u\) has a unique closed current
+extension \(T\) satisfying \(T(\eta_\delta\tau)\to0\) for every compact
+smooth test two-form and the shrinking cutoffs of the removal theorem.
+Extension is linear on the space admitting this extension. One radial
+convolution preserves every constant direction tamed by the given form.
+\end{proposition}
+
+\begin{proposition}[Local Hopf defects]\label{m2:hopf-defects}
+For an orientation-compatible almost complex structure off a finite
+set in any closed oriented smooth four-manifold \(N\), read its
+orthogonal part in a trivialization extending across each ball. Then
+\[
+  4\sum h_x=2\chi(N)+3\sigma(N)-\langle c_1(J)^2,[N]\rangle .
+\]
+The extended positive spin-\(c\) bundle and the sign relating its
+section degree to \(h_x\) are part of the construction.
+\end{proposition}
+
+\begin{lemma}[Closure along the missing twistor line]\label{m2:twistor-closure}
+The complex surface given by a smooth section on the punctured flat
+chart extends as an analytic divisor of fibre degree one. It meets the
+central line once transversely or contains it. In the former case it
+extends as a smooth integrable section near the centre.
+\end{lemma}
+
+\begin{lemma}[Exclusion using the marked end]\label{m2:contained-line-boundary}
+\uses{m2:twistor-closure}
+In the contained-line case the line has normal bundle \(\mathcal O(1)\)
+in the surface. Take an enclosing pseudoconvex level on the compact side
+of the marked sphere, bounding with it the actual intervening region.
+With these boundary orientations, taming on the complex lines and the
+standard convex sphere give the two-boundary obstruction.
+\end{lemma}
+
+\begin{lemma}[Exclusion by local degree]\label{m2:contained-line-degree}
+\uses{m2:twistor-closure,m2:hopf-defects}
+A tamed section has defect zero at \(q\), since the marked end
+contributes one. Containment of the central line gives defect one in
+the same trivialization.
+\end{lemma}
+
+\begin{theorem}[Relative filling from a twistor section]\label{m2:twistor-section}
+\uses{m2:twistor-closure,m2:contained-line-boundary,m2:tame-removal}
+If the discs of the given curvature contain an integrable section on
+the punctured ball, its closure is a section over the ball and the
+primitive fills relative to its exterior. The displayed dependency
+uses the boundary exclusion. Lemma~\ref{m2:contained-line-degree}
+can replace it in the same argument.
+\end{theorem}
+
+\begin{proposition}[Closed frames and evaluation]\label{m2:closed-frame}
+\uses{m2:pole-space}
+Given the marked residue isomorphism on the carrier, put
+\(K_x=\operatorname{ev}_x\operatorname{res}^{-1}\). The quartic pole
+triple is a frame up to a constant invertible change of basis exactly
+when every \(K_x\) has rank three, equivalently when every nonzero pole
+form is nowhere zero. Any one such form gives recognition via the
+marked cutoff and Proposition~\ref{m2:pole-recognition} on the primary
+input. The wider filled-end target is Proposition~\ref{m2:homology-recognition}.
+\end{proposition}
+
+\begin{theorem}[Filling all directions of a definite triple]\label{m2:joint-tame-filling}
+\uses{m2:canonical-tame-current}
+For a given definite exterior triple with the oriented orthonormal end,
+assume \(\langle u,d\mathbf A(v,uv)\rangle>0\) everywhere on the
+punctured ball for all unit \(u\) and all \(v\ne0\).
+A common smoothing and cutoff give one triple on \(X\) equal to
+\(\mathbf A\) outside \(D\), with the same strict inequalities on the
+ball and positive curvature square in every nonzero direction on \(X\).
+\end{theorem}
+
+\begin{corollary}[Pole basis and twistor chart of a filled triple]\label{m2:joint-triple}
+\uses{m2:closed-frame}
+Given a filled definite triple with the prescribed end, its curvature
+span defines a conformal class extending
+over \(p\). The three curvatures form a pole basis with every nonzero
+combination nowhere zero, using the residue isomorphism on the same
+manifold. The normalized evaluation identifies each
+fibre of \(X\times S^2\) smoothly with the corresponding twistor line.
+\end{corollary}
+
+\begin{corollary}[Hypercomplex recognition and controls]\label{m2:second-hypercomplex}
+\uses{m2:tamed-disc,m2:twistor-section,m2:joint-tame-filling,qaf:recognition}
+Either of the two given-member filling hypotheses of Theorem 1.6
+implies standardness. The flat affine triple realizes both on the
+standard sphere. For a homology sphere, any of the stated tests that
+gives a filled end is ruled out by a nontrivial fundamental group via
+Proposition~\ref{m2:homology-recognition}. Existence of a definite triple
+on \(V\) is a separate clause of the manuscript.
+\end{corollary}
+
+\begin{lemma}[Polar distortion]\label{m2:pole-distortion}
+Where \(\det K_x>0\), write \(K_x=\lambda I_xP_x\), with \(I_x\) an
+oriented isometry and \(P_x\) positive symmetric of determinant one.
+The polar frame is almost hypercomplex. \(P_x=1\) exactly when the
+normalized sphere map is conformal, equivalently when
+\(\lambda^{-1}K_x\) is induced by a quaternionic spin-line isometry.
+The round lift is \(G/|G|\), \(G=y/|y|^4\), up to its projective sign.
+\end{lemma}
+
+\begin{proposition}[Rigidity on the whole puncture]\label{m2:round-rigidity}
+\uses{m2:closed-frame,m2:pole-distortion}
+If \(\det K>0\) and \(P=1\) everywhere on \(X\), the normalized metric
+has a closed orthonormal frame of self-dual forms and is complete with
+Euclidean asymptotic volume ratio one. The target is conformal
+roundness of \((M,c)\).
+\end{proposition}
+
+\begin{corollary}[The sum over balls containing the zeros]\label{m2:pole-zero-defects}
+\uses{m2:hopf-defects,m2:pole-space}
+If all zeros of a nonzero pole form lie inside disjoint closed balls
+in \(X\), the sum of their boundary Hopf invariants is zero.
+The quartic pole contributes \(+1\) at \(p\).
+\end{corollary}
+
+\begin{proposition}[The Laurent filtration at a flat pole]\label{m2:laurent-poles}
+If \(c\) contains a metric flat near \(p\) and \(k\ge0\) is integral,
+the real dimension for growth \(O(r^{-4-k})\) is
+\((k+1)(k+2)(2k+9)/6\). The graded coefficient of order \(j\)
+is a closed anti-self-dual homogeneous polynomial form of degree \(j\)
+in the inverted chart, of dimension \((j+1)(j+3)\).
+\end{proposition}
+
+\begin{proposition}[Recognition at higher order]\label{m2:higher-recognition}
+\uses{m2:laurent-poles}
+If the given form has no zeros on \(X\) and its actual leading degree-\(k\)
+coefficient has none off the origin, then \(M\cong S^4\), \(k\) is even
+and the leading coefficient has Hopf invariant zero in the constant
+positive frame of the reciprocal chart \(x=y^{-1}=\bar y/|y|^2\).
+Conjugation carries the anti-self-dual raw inverted model to this
+positive frame. The convex-end filling classification is a separate import.
+\end{proposition}
+
+\begin{proposition}[The Lee-form condition in the revised remark]\label{m2:lee-frame}
+For an orthonormal frame with \(d\theta_j=a_j\wedge\theta_j\), the
+closed self-dual equation in its coefficients is Widdows's equation
+for one real connection \(d+a\) exactly when all \(a_j=a\). This gives
+a hypercomplex frame, \(da\) anti-self-dual and \(W^+=0\) on that region.
+The flat harmonic Hessian example in the manuscript has varying polar
+distortion under this condition.
+\end{proposition}

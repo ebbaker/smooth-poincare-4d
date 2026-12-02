@@ -1,0 +1,20 @@
+# Proof plan for tame puncture removal
+
+2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. [Master-2 source versions](../../research-overview/02_OVERVIEW.md#the-second-puncture-in-master-2) · [Blueprint](../../../blueprint-2/src/second_puncture.tex)
+
+Prospective declarations use `SmoothPoincare.QAF`. Module paths below are relative to `formalization/SmoothPoincare/QAF/`. Work on actual smooth alternating forms in the chart. Use the exterior derivative from [RealCurvature](../../../SmoothPoincare/QAF/RealCurvature.lean) and the existing [relative filling interface](../../../SmoothPoincare/QAF/FillingApplication.lean).
+
+| Task | Manuscript → blueprint | Intended module, declaration and test |
+| --- | --- | --- |
+| QAF-F14-B01 | TAM `prop:mass`, `prop:residue` → `m2:tame-residue` | Fix the complex decomposition, the test-function/current pairing, outward spheres, \(i\partial\bar\partial\), and extension by zero. Deliver the finite-shell Stokes type with actual measures and domains. |
+| QAF-F14-E01 | TAM `eq:mass`, `eq:massratio` → `m2:tame-residue` | `TameMass.lean`, `tame_traceMass_eq`. After B01, prove \(m(r)=\int_{S_r}F\wedge\eta>0\), its monotonicity and \(\mu(B_r)=r^2m(r)/2\). Check the inner boundary sign and the flat value \(m(r)=2\pi^2r^2\). |
+| QAF-F14-E02 | TAM `prop:residue`, `cor:pluriclosed` → `m2:tame-residue` | `TameResidue.lean`, `tame_zeroExtension_ddbar_eq_zero`. From E01 bound each cutoff error against the trace mass, identify \(c=-i\int\partial\omega\) and use \(\partial\omega=-dF^{2,0}\). Check the nonzero residue of the Hopf example if closedness of \(F\) is dropped. |
+| QAF-F14-B02 | TAM `thm:removal`, `prop:canonical` → `m2:tame-removal`, `m2:canonical-tame-current` | Freeze the Dolbeault and Hartogs statements on the actual ball and the extension on compact smooth test two-forms. Distinguish the positive type component from the full distribution, and a closed form from its chosen primitive. |
+| QAF-F14-E03 | 1.5(2b), TAM `thm:removal`, `thm:test` → `m2:tame-removal` | `TameBallRemoval.lean`, `exists_tameReplacement` and `tameReplacement_eq_givenPrimitive_outside`. From E02 and B02, smooth, restore the holomorphic \((2,0)\) discrepancy on the entire overlap and bound the cutoff derivative against the shell's minimum. For \(F=dA\) take a ball primitive and remove the exact mismatch on an annular collar, or use the degree-two and degree-one vanishing in TAM-E09. Verify equality of the original \(A\) on \(X\setminus D\). |
+| QAF-F14-E04 | 1.6(3), TAM `lem:f1`, `prop:canonical`, `cor:linear` → `m2:canonical-tame-current` | `CanonicalTameCurrent.lean`, `canonicalExtension_linear_on_domain`. From E02 and B02, prove distributional existence with \(T(\eta_\delta\tau)\to0\), uniqueness on every compact test form, and preservation of each tamed constant direction under the same nonnegative radial kernel. Pass the linear extension and shell estimates to [15](../../15_twistor_sections_and_definite_triples/research-plan/02_PLAN.md). |
+
+If a full current theorem lacks a pinned dependency, expose its exact type and continue the finite-shell calculation first. This keeps a conditional shell result usable while the analytic import is formalized.
+
+Lean `v4.35.0-rc3`, mathlib `c55e6e786f49471c72fbddbec5415808896aec1e`, DifferentialGeometry `788efe97894474c032de6dfb1289d515f613d15a`. [Toolchain](../../../lean-toolchain) · [Manifest](../../../lake-manifest.json)
+
+The selected Astra/ultra lead owns the B decisions and register. Upon activation, a bounded Sol 6.2/ultra E assignment receives one fixed public type, its imports and one writer per output file. If the carrier, quantifier, orientation or supplier changes, return the statement to B. For a proposed proof, build the pinned package, inspect the public type and `#print axioms`, and independently replay the marked application. Record explicit suppliers, reject `sorryAx` or unreviewed project axioms, and mark the blueprint statement and proof separately before rebuilding. [Formalization workflow](../../../FORMALIZATION_SETUP_WORKFLOW.md)

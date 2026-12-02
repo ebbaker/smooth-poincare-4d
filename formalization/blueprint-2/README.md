@@ -2,7 +2,7 @@
 
 The signed full-cylinder and compact-core constructions give the written analytic argument on the original marked operator. The checked local Lean results feed the conditional inverse with separate weight gains. The first-cap trial removes complementary energy and leaves zero in the corner interval. [Handoff](../investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md) · [Replay](../investigations-2/reviews/CYLINDER_CORE_CORNER_REPLAY_20261201.md)
 
-The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint gives the mathematical statements, proof sketches and dependencies for the first six [formalization investigations](../investigations-2/README.md). It ends with the universal existence question.
+The manuscript asks whether each smooth homotopy four-sphere admits one marked pole form that is nonzero on its whole puncture. This blueprint covers both formalization projects in the series. The six chapters below develop the pole space, marked recognition and tests on particular forms. Two further chapters treat annular fillings and recognition at a second puncture. The final question asks for a qualifying member on every smooth homotopy four-sphere. [Master manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) · [Formalization investigations](../investigations-2/README.md)
 
 | Chapter source | Principal manuscript entries | Lean proof owner |
 | --- | --- | --- |
@@ -14,6 +14,8 @@ The [manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smoot
 | [Boundary action and deformation](src/boundary_action.tex) | `eq:boundary-minimum`, `eq:boundary-action-variation`, the five boundary propositions and the prepared-tube action obstruction | [06](../investigations-2/06_boundary_action_and_deformation/research-plan/PLAN.md) |
 
 The [quaternionic annular fillings chapter](src/quaternionic_fillings.tex) covers the second project in this series. Its five original owners (07–11) share the real curvature of a marked abelian connection. Owner 12 handles characteristic passage and absolute exit action. Owner 13 compares the fixed native exterior with an ordinary ball and tests transport of the same cut. Their manuscript targets enter the graph at setup. The parent owns the reduction and the interface to common marked recognition. [Project plan](../investigations-2/research-plan/02_PLAN.md) · [Numbered register](../investigations-2/research-progress/02_REGISTER.md)
+
+The second-puncture chapter records Master-2 Theorems 1.5–1.6 and Proposition 1.7. Owners 14–16 cover tame removal, twistor sections and definite triples, and closed pole frames. Existing owners 01, 02 and 09 supply the marked cap, contact-cut argument and exterior construction. The chapter gives recognition from a supplied integral-homology filling its own statement. The marked-end gauge, reversed sphere quotient and relative filling from the specified Floer and boundary inputs have checked statements and proofs. The geometric contact-cut implication and filled-end recognition remain open in Lean. [Chapter source](src/second_puncture.tex) · [Theorem map and owners](../investigations-2/research-overview/02_OVERVIEW.md#the-second-puncture-in-master-2)
 
 ## Read and build
 

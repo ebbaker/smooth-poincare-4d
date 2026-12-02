@@ -18,7 +18,7 @@ variable {H M : Type*} [TopologicalSpace H] [TopologicalSpace M] [T2Space M]
 
 omit [I.Boundaryless] [T2Space M] in
 /-- A cover by open sets of the ambient manifold descends smooth primitives on their union. -/
-private theorem glueOnOpen {ι : Type*} {X : Opens M} (U : ι → Opens M)
+theorem glueOnOpen {ι : Type*} {X : Opens M} (U : ι → Opens M)
     (hsub : ∀ i, U i ≤ X) (hcover : ∀ x : X, ∃ i, x.val ∈ U i)
     (a : ∀ i, DifferentialForm I (U i) 1)
     (hcompat : ∀ i j (x : M) (hi : x ∈ U i) (hj : x ∈ U j), a i ⟨x,hi⟩ = a j ⟨x,hj⟩) :

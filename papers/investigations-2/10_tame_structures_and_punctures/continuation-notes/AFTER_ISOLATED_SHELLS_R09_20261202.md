@@ -1,0 +1,13 @@
+# SP4-TAM after R09 · 2 December 2026
+
+Prepared for Edward B. Baker III with OpenAI Codex assistance, selected lead and effort retained, exact settings unavailable. Checkout `44c03691` with the R08–R09 working text. [Sole register](../research-progress/REGISTER.md) · [Theorem 12.1](../manuscript/removal_of_a_puncture.tex) · [B05 and bounded readings](../notes/B05_ISOLATED_GOOD_SHELLS_20261202.md)
+
+**End state.** A bounded scaled primitive gauge on any sequence tending to the second point suffices for relative removal with the same fixed smoothly extending \(J\), punctured data and exterior marking. Smooth closed coefficient extension with integrable positive Hermitian part and square-integrable anti-invariant part also suffices directly by E30. The signed limiting defect for the shell criterion lies in \([0,2\Theta_T L]\), sharply, even with unbounded logarithmic gaps. The scalar gap accounting alone allows a negative limit. The new proof controls the symplectic volume across the gaps. The fitted torus and chamber results retain the scopes in the R08 handoff.
+
+| Order | Owner and class | Input and disposition |
+| --- | --- | --- |
+| First | TAM-B05 with QAF/LCP/DEC, selected lead for geometric choices | Reopen native testing on receipt of the actual signed minus \(n=2\) changed core with its same smoothly extending tamed \(J\), punctured primitive, two-sided collar, cap and marked end. Measure \(g\) on that member or certify the E30 coefficient hypotheses. |
+| If still absent | TAM-B05, conceptual | The remaining growth case has \(g(r)\to\infty\). A distinct next test is whether a lower bound on the actual helicities \(\int_{S_s}A\wedge F\) suffices to recover the full E30 coefficient hypothesis. Stokes immediately gives finite \(\int F\wedge F\) and \(B\in L^2\). Integrability of \(\operatorname{tr}H\) and distributional closedness at the centre still need proofs without good annular gauges. Freeze the proposed implication and its contrary prediction before work. |
+| After a new proof or countermodel | Bounded E, Sol 6.2/ultra recommended | Check the given sign, coefficient estimates, current and marking on the frozen data. Both group controls and the bearing rule apply. |
+
+> Resume SP4-TAM after R09. Retain my selected lead and effort. Read §12, B05, E27–E30 and the owner handoff. Use an actually received native changed core first, keeping its \(J,F,A\), collar, cap and end fixed. Otherwise freeze the helicity question and its strongest challenge before working. Check the Hermitian trace and the centre derivative separately; the anti-invariant energy follows from the volume identity. Use both group controls, the bearing rule, the sole register and bounded non-author replay. Do not commit.

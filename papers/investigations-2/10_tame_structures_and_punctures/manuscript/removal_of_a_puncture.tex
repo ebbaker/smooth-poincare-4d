@@ -29,7 +29,7 @@
 \maketitle
 
 \begin{abstract}
-Let \(\varphi\) be a closed two-form on a punctured ball of \(\C^2\) that is positive on every complex line. We show that \(\varphi\) can be changed inside an arbitrarily small ball about the puncture into a closed two-form on the whole ball that is still positive on every complex line. The proof computes one residue: the \((1,1)\) part of \(\varphi\) has finite mass, its extension by zero satisfies \(i\partial\dbar\omega^0=c\,\delta_0\), and \(c\) is a period that vanishes because \(\varphi\) is closed. The standard form of a Hopf surface has a nonzero residue, so closedness cannot be weakened to pluriclosedness of the \((1,1)\) part. Consequences in the ball are a mass identity, the positivity of the action of every complex line through the puncture, and the positivity of the helicity of every sphere about it. On a homotopy four-sphere punctured at two points, a positive exact curvature with the standard end that tames the complex structure of some smooth chart at the second point can be filled there, and the sphere is standard. This is a qualitative filling test with no constant. In hypercomplex terms, a two-form of positive square determines an open disc in each twistor line of a chart, the set of orthogonal complex structures that it tames. If over a punctured ball at the second point this disc bundle contains a complex surface that is a section of the twistor fibration, then the section extends over the point, the point can be filled, and the sphere is standard. A one-form with values in the imaginary quaternions whose curvature tames the hypercomplex structure of a chart can be filled as a triple, and its three curvatures are then a basis of pole forms without zeros. The same statements hold on integral homology spheres with nontrivial fundamental group, where they say that no such solution exists, so they do not prove the smooth Poincar\'e conjecture.
+Let \(\varphi\) be a closed two-form on a punctured ball of \(\C^2\) that is positive on every complex line. We show that \(\varphi\) can be changed inside an arbitrarily small ball about the puncture into a closed two-form on the whole ball that is still positive on every complex line. The proof computes one residue: the \((1,1)\) part of \(\varphi\) has finite mass, its extension by zero satisfies \(i\partial\dbar\omega^0=c\,\delta_0\), and \(c\) is a period that vanishes because \(\varphi\) is closed. The standard form of a Hopf surface has a nonzero residue, so closedness cannot be weakened to pluriclosedness of the \((1,1)\) part. Consequences in the ball are a mass identity, the positivity of the action of every complex line through the puncture, and the positivity of the helicity of every sphere about it. On a homotopy four-sphere punctured at two points, a positive exact curvature with the standard end that tames the complex structure of some smooth chart at the second point can be filled there, and the sphere is standard. For a smoothly extending almost complex structure, possibly nonintegrable, we also prove relative removal under either a uniform \(O(r^{-1})\) primitive bound in exact gauges along a sequence of annuli shrinking to zero or a pointwise \(O(r^{-3})\) curvature bound. In hypercomplex terms, a two-form of positive square determines an open disc in each twistor line of a chart, the set of orthogonal complex structures that it tames. If over a punctured ball at the second point this disc bundle contains a complex surface that is a section of the twistor fibration, then the section extends over the point, the point can be filled, and the sphere is standard. A one-form with values in the imaginary quaternions whose curvature tames the hypercomplex structure of a chart can be filled as a triple, and its three curvatures are then a basis of pole forms without zeros. The same statements hold on integral homology spheres with nontrivial fundamental group, where they say that no such solution exists, so they do not prove the smooth Poincar\'e conjecture.
 \end{abstract}
 
 \section{Statements}
@@ -417,7 +417,7 @@ For the graph correspondence and twistor normal bundle see Atiyah, Hitchin and S
 \begin{enumerate}
 \item \emph{Evidence.} The integrable removal theorem and hypercomplex statements have received independent paper readings. TAM-E09 and TAM-E11 record the scope of the replays, including the framing, relative existence and pole-space inputs for the triple. The check script of the round verifies the type identities, the mass identity in two examples and the three values of Example~\ref{ex:hopf}; it tests formulas and not the theorems. A second script verifies the quaternionic identities of Section~\ref{sec:hypercomplex}, with the same limitation.
 \item \emph{No use of simple connectivity.} Theorem~\ref{thm:test} decides when a given solution can be filled, by a local condition. It does not produce a solution that satisfies the condition. By \cite[Proposition~8.1]{Baker2026QuaternionicAnnularFillings} solutions exist on homology spheres with nontrivial fundamental group, and there Corollary~\ref{cor:adverse} applies to all of them. A construction of a tame solution on every homotopy sphere would have to fail on those inputs, including the one whose group has no finite quotient.
-\item \emph{Structures that are not integrable.} See Remark~\ref{rem:nonintegrable}.
+\item \emph{Structures that are not integrable.} Theorem~\ref{thm:critical-gauges} and Theorem~\ref{thm:sparse-gauges} give sufficient growth conditions for preserving a fixed smooth \(J\) across a relative replacement. The unrestricted case of Remark~\ref{rem:nonintegrable} remains open.
 \item \emph{The cone of tamed structures.} A twice-punctured solution tames a contractible set of almost complex structures on \(V\). Corollary~\ref{cor:adverse} says that on a nonstandard input none of them extends over \(q\) to a structure that is integrable near \(q\). The homotopy class of these structures near \(q\) does extend. Section~\ref{sec:smooth-repair} gives a limiting-curvature obstruction for a specified solution. Constructing an appropriate representative on an unknown smooth type remains open.
 \item \emph{Directional densities.} The limits \(\lim_{r\to0}\mathcal A_L(r)\ge0\) exist. They agree almost everywhere by Proposition~\ref{prop:directional-limit}.
 \item \emph{Higher dimension.} In \(\C^n\) with \(n\ge3\) the same proof should apply, with no residue; this was not written out.
@@ -461,6 +461,303 @@ The limiting action of a smooth closed tame form on the punctured complex two-ba
 \begin{proof}
 In logarithmic radius \(s=\log r\) use the Hopf-circle average of \cite[Theorem 8.11]{Baker2026QuaternionicAnnularFillings}. With \(u=\mathcal A_L/(2\pi)>0\), the horizontal coefficient \(k>0\) and mixed covector \(e\) satisfy \(\int k=\int u=m(s)\), \(u_s>0\), \(|e|^2<4u_s k\) and \((k-u)_s=-\Delta u+\operatorname{curl}e\) on the base of area \(2\pi\). The bound \(0<u(s)\le u(s_0)\) gives convergence in \(L^1\) to \(u_-\). Test the evolution against a smooth \(\psi\) on a time interval of length \(T\) ending at \(s_0\). The endpoint difference is at most \(4m(s_0)\|\psi\|_\infty\); Cauchy--Schwarz in space and time bounds the mixed term by \(2m(s_0)\|d\psi\|_\infty\sqrt T\). Divide by \(T\) and take the limit to obtain \(\int u_-\Delta\psi=0\). A harmonic distribution on the connected compact base is constant. With \(d^cf=-df\circ J_0\), the positive form \(\omega_0+dd^c\log(|z_1|^2+|z_2|^4)\) has limiting action \(4\pi\) except on \(z_1=0\), where radial differentiation gives \(8\pi\).
 \end{proof}
+
+\section{Critical shell primitives for a smooth almost complex structure}
+\label{sec:critical-shells}
+
+Fix a smooth positive almost complex structure \(J\) on an oriented coordinate four-ball with \(J(0)=I\), the standard Hermitian structure in the chosen linear coordinates. Write \(s=|x|\), \(U_r=\{r<s<2r\}\). The question in this section is relative to the given \(J\) and to an actual primitive \(A\) of the punctured tame form. All norms below are Euclidean. The results of this section are local project theorems with independent paper readings recorded in rounds R06--R08.
+
+\begin{theorem}\label{thm:critical-gauges}
+Let \(F=dA\) be smooth and strictly tame \(J\) off zero. Either of the following hypotheses suffices for a smooth relative replacement taming the same \(J\):
+\[
+ \sup_{0<r<r_0} r\inf_{h\in C^\infty(U_r)}\|A-dh\|_{L^\infty(U_r)}<\infty,
+ \qquad\text{or}\qquad
+ \sup_{0<s<r_0} s^3|F(x)|<\infty .
+\]
+For every neighborhood of zero the replacing smooth primitive can be chosen equal to \(A\) outside that neighborhood.
+\end{theorem}
+
+\begin{proof}
+Choose a sufficiently small closed ball inside the prescribed neighborhood. Use the normalized positive plane measures \(T\) of Proposition~\ref{prop:relative-action} on this ball. Their Euclidean mass on \(\bar B_s\) is at most \(Cs^2\) uniformly on smaller balls. For unit real \(v\), estimates on \(G(v,Jv)\) for a two-form \(G\) give estimates on normalized plane evaluations, since \(\omega_*(v,Jv)\) stays bounded above and below by positive constants. Write \(\rho_\epsilon\) for a smooth nonnegative convolution kernel of integral one supported in \(B_\epsilon\).
+
+\emph{The shell primitive.} Let \(r_k=(2/3)^kr_0'\) for \(r_0'<r_0\). Choose \(P_k=A-dh_k\) with \(\|P_k\|\le C/r_k\) on \(U_{r_k}\). Consecutive shells overlap on \(r_k<s<4r_k/3\); no three such shells intersect. Adjust the constant in \(h_{k+1}\) to agree with \(h_k\) at one point of the overlap. Any other point can be reached there by a path of length at most \(Cr_k\), so \(|h_k-h_{k+1}|\le C'\). Interpolate the functions by a radial cutoff with derivative at most \(C/r_k\). The resulting smooth gauge \(h\) on the puncture gives \(P=A-dh\) with \(|P(x)|\le C/s\). One exterior cutoff of \(h\) restores the prescribed primitive near the wall.
+
+The distributional derivative \(dP\) exists on the whole ball. For each constant \(v\), the distribution \(dP(v,J(\cdot)v)\) is positive. Indeed, multiply a nonnegative smooth scalar test by a cutoff vanishing on \(B_a\) and equal to one outside \(B_{2a}\). Transferring the derivative to the discarded test gives an error \(O(a^2)\), since \(\int_{B_{2a}} |P|=O(a^3)\). The remaining evaluations are nonnegative by punctured taming. This does not require local integrability of every coefficient of the punctured curvature.
+
+Put \(G_\epsilon=(dP)*\rho_\epsilon\) in the interior. To compare \(G_\epsilon(x)(v,J(x)v)\) with the nonnegative average using \(J(y)v\), move the derivative in \(dP\) onto
+\(\rho_\epsilon(x-y)v\wedge(J(x)-J(y))v\). Smoothness of \(J\), the support of the kernel and its first derivative bound give a pointwise bound for the absolute value of this difference:
+\[
+ C\epsilon^{-4}\int_{B_\epsilon(x)} |P(y)|\,dy
+ \ \le\ \frac{C'}{|x|+\epsilon}\qquad (|v|=1).
+\]
+On \(|x|\le2\epsilon\) use the integral on \(B_{3\epsilon}\); outside use \(|y|\ge |x|/2\). Against any normalized current the negative contribution in \(B_\delta\) is \(O(\delta)\) uniformly for \(\epsilon<\delta/2\): the inner ball costs \(O(\epsilon)\) and each doubled shell of radius \(s\) costs \(O(s)\). On fixed compact annuli the mollifications converge smoothly to \(F\).
+
+\emph{The cubic curvature bound.} The coefficient extension of \(F\) is now locally integrable and closed on the whole ball. Indeed \(\int_{B_{2a}}|F|\le Ca\). Testing \(dF\) by cutting out \(B_a\) makes it a distribution supported at zero depending only on the value of the test one-form there: the error in replacing that test by its constant value is \(O(a)\). Thus \(dF=\gamma\delta_0\) for a constant three-form. Since \(d^2=0\), testing independent first jets gives \(dx_j\wedge\gamma=0\) for every \(j\), hence \(\gamma=0\).
+
+We claim \(H_t(y)=t^3 F(ty)\to0\) distributionally on the expanding coordinate balls, with the formula applied to coefficients. Every sequence admits a subsequence with a distributional limit \(H\) on \(\R^4\), by the common locally integrable bound \(C|y|^{-3}\) and weak compactness on each compact set. The limit is closed and obeys that same bound globally. Its \((1,1)\) part for \(I\) is semipositive: changing \(J(ty)\) to \(I\) costs at most \(Ct|y|^{-2}\) on unit planes. Convolve \(H\) on the whole space with a fixed compactly supported nonnegative smooth kernel of mass one, giving \(S\). For \(m(R)=\int_{B_R}S\wedge\omega_*\) and \(d^c=-d\circ I\), Stokes gives
+\[
+ \frac{m(b)}{b^2}-\frac{m(a)}{a^2}
+ =\frac14\int_{a<|y|<b}S\wedge dd^c\log |y|^2\ \ge 0 .
+\]
+Here \(dd^c|y|^2=4\omega_*\), and \(dd^c\log|y|^2\) is semipositive of type \((1,1)\) by differentiation. The full form is closed and only its \((1,1)\) part enters the integral. The bound at infinity gives \(m(R)=O(R)\), so \(m(R)/R^2=0\) identically. The semipositive part of \(S\) has zero trace and vanishes. A real anti-invariant two-form in complex dimension two is self-dual for the complex orientation. Thus \(S\) is closed and co-closed, with harmonic Euclidean coefficients decaying at infinity. The maximum principle gives \(S=0\). Taking an approximate identity gives \(H=0\), proving the claim for the original family.
+
+Use \(G_\epsilon=F*\rho_\epsilon\) on the interior. For \(|x|\le L\epsilon\), write \(x=\epsilon X,\ y=\epsilon Y\). The error from changing \(J(y)v\) to \(J(x)v\), multiplied by \(\epsilon^2\), pairs \(H_\epsilon(Y)\) with the coefficient tests
+\[
+ \rho(X-Y)\,v\wedge
+       \frac{J(\epsilon X)-J(\epsilon Y)}{\epsilon}\,v .
+\]
+For fixed \(L\) these tests converge uniformly, over \(|X|\le L,\ |v|=1\), to those formed with \(DJ(0)(X-Y)\). The latter form a compact family of smooth tests in the uniform norm. A finite net and the common \(L^1(B_{L+1})\) bound upgrade distributional convergence to uniform convergence of these pairings to zero. Hence the inner loss is \(o_L(\epsilon^{-2})\) on each plane and \(o_L(1)\) after integration by the quadratic current mass bound. Beyond \(L\epsilon\), for \(L\ge2\), the absolute plane error is at most \(C\epsilon s^{-3}\). Summation on doubled shells gives current error \(C/L\), uniformly in \(\epsilon\). First send \(\epsilon\) to zero and then \(L\) to infinity. Taking absolute values before testing the rescaled form in the inner ball would give only an order-one estimate.
+
+\emph{The fixed boundary action.} In both arguments the interior smooth closed approximations can be matched across a fixed annulus to \(F\) near the wall, with smooth convergence to \(F\) on every compact punctured set. In the primitive case interpolate \(P*\rho_\epsilon\) and \(P\) there before differentiating. In the curvature case, on an enlarged annulus the translation homotopy for the translations \(x\mapsto x-ty\) gives
+\[
+ G_\epsilon-F=d b_\epsilon,\qquad
+ b_\epsilon=\int\rho_\epsilon(y)\int_0^1
+     (\tau_{-ty})^*(\iota_{-y}F)\,dt\,dy ,
+\]
+where \(b_\epsilon\to0\) smoothly there. Use \(F+d(\zeta b_\epsilon)\) across the annulus with \(\zeta=1\) on its inner side and zero on its outer side. Each resulting smooth closed form \(D_\epsilon\) admits a primitive agreeing with \(A\) on a wall collar: its primitive difference there is closed and exact since the collar retracts onto \(S^3\), and the scalar potential extends by cutoff. In particular \(T(D_\epsilon)=\partial T(A_b)\) is independent of \(\epsilon\).
+
+Choose a fixed small \(s_0>0\) with \(\mu_T(\bar B_{s_0})\le1/2\) for every normalized test. On \(s\ge s_0\) strict taming on that compact set and smooth convergence yield a uniform positive contribution. For the primitive estimate take \(\delta<s_0\) so that \(C\delta\) costs less than half this contribution, then take \(\epsilon\) small enough for positivity on \(\delta\le s\le s_0\). For the curvature estimate the negative part on the remaining interior has vanishing integrated upper bound by the preceding two limits. Thus the fixed wall actions have a strict positive lower bound. Proposition~\ref{prop:relative-action} gives a relative smooth tame replacement. The approximating \(D_\epsilon\) themselves need not be tame everywhere.
+\end{proof}
+
+For either hypothesis the conclusion also determines the sign of the shell term itself. Given \(r\), take a tame replacement \(dA'\) agreeing with \(dA\) and with \(A'=A\) outside \(B_r\). For a cutoff \(0\le\chi_r\le1\) equal to zero on \(B_r\) and one outside \(B_{2r}\), interior closedness gives \(T(d\chi_r\wedge A)=T((1-\chi_r)dA')\ge0\). This holds for every admissible current at that radius.
+
+\begin{example}[A negative shell density for a fixed smooth structure]\label{ex:critical-density}
+Take \(K(z_1,z_2)=(-\bar z_2,\bar z_1)\), \(\theta=(\operatorname{Im}z_2)^4\), \(J=\cos\theta I+\sin\theta K\), and
+\[
+ Q=|z_1|^2+4|z_2|^2,\qquad
+ A=\lambda_*+d^c\log Q,\qquad \lambda_*=\iota_x\omega_*/2 .
+\]
+In the real coordinate frame for \(x_1,y_1,x_2,y_2\), differentiation gives
+\[
+ N_J(e_1,e_3)=-4y_2^3\cos\theta\,(-\sin\theta\,I+\cos\theta\,K)e_1 .
+\]
+Thus \(J\) fails integrability on every neighborhood of zero.
+For \(a=d^c\log Q\), the form \(da\) is \(I\)-semipositive by Hermitian Cauchy--Schwarz. Its norm is \(O(s^{-2})\) and \(J-I=O(s^4)\), so \(dA\) tames \(J\) on a sufficiently small punctured ball. The Hopf circle at radius \(s\) has action \(\pi s^2+4\pi\). In fact averaging a gauge under the two coordinate circle actions gives an invariant gauge with no larger norm; its differential annihilates the orbit directions containing the Euclidean dual of \(A\). The infimum equals \(\|A\|_\infty\). With \(u=|z_2|^2/s^2\) one has \(|A|^2=s^2/4+2+4(1+15u)/(s^2(1+3u)^2)\), maximal at \(u=1/5\). Hence \(r\inf_h\|A-dh\|_{U_r}\to5/2\).
+
+At the real point \(x=(s/\sqrt2,s/\sqrt2)\), for \(v=(2,-1)/\sqrt5\), one has
+\((ds\wedge A)(v,Jv)=s/20-4/(25s)\).
+This is negative for small \(s\). Let \(\chi_r=\chi(s/r)\) increase from zero to one with \(\chi'\) compactly supported in \((1,2)\). For every relative test \(T\) the integrated shell term is nonnegative at every scale \(2r<R\). Indeed \(A_r=\lambda_*+\psi(Q/r^2)a\), with \(\psi\) increasing from zero near zero to one at one, agrees with \(A\) for \(s\ge r\). The two terms of \(d(A_r-\lambda_*)\) are \(I\)-semipositive and uniformly \(O(s^{-2})\), giving \(dA_r(v,Jv)\ge |v|^2/2\) after one shrinking. Interior closedness yields
+\[
+ T(d\chi_r\wedge A)=T((1-\chi_r)dA_r)\ge0.
+\]
+An arbitrary smooth annular gauge changes the shell test by an interior exact form.
+\end{example}
+
+For an actual test with positive limit, the disk \(z_2=0\) in \(\bar B_R\) is \(J\)-complex and has boundary on the outer wall. Its integration current divided by \(\pi R^2\) has mass \(s^2/R^2\) inside \(\bar B_s\). Directly integrating the Hopf action against \(d\chi_r\) gives \((4+r^2\int_1^2 u^2\chi'(u)\,du)/R^2\).
+
+\begin{proposition}\label{prop:critical-density}
+For the pair in Example~\ref{ex:critical-density} and any fixed normalized relative test,
+\[
+ \lim_{r\downarrow0}T(d\chi_r\wedge A)=4\Theta_T,\qquad
+ \Theta_T=\lim_{s\downarrow0}s^{-2}T(1_{\bar B_s}\omega_*).
+\]
+\end{proposition}
+\begin{proof}
+Represent \(T\) by a probability \(\nu\) on oriented unit \(J\)-planes \(P\) with bivector \(\xi\) evaluated after division by \(a_0=\omega_*(\xi)=\cos\theta\). Put \(m(s)=\nu(|x|\le s)\), \(e=x/s\), \(p=|\operatorname{pr}_P e|^2\), and \(\beta=2(ds\wedge\lambda_*)(\xi)/(s a_0)\). For \(p>0\), using \(v=\operatorname{pr}_P e/\sqrt p\) gives \(ds(Jv)=0\) and \(\beta=p+O(s^4)\); both vanish for \(p=0\). Write \(\sigma=|x|\) for the radial map. Testing \(d(h\lambda_*)\) as in Proposition~\ref{prop:relative-action} gives the signed measure identity
+\(m(s)\,ds=(s/2)\sigma_*(\beta\nu)\). The integrating factor there implies existence of \(\Theta_T\) and the uniform quadratic bound. Under \(s=ru\), both \(r^{-2}\sigma_*\nu(r\,du)\) and \(r^{-2}\sigma_*(\beta\nu)(r\,du)\) converge on compact subintervals of \((0,\infty)\) to \(2\Theta_Tu\,du\). For the first use the cumulative mass and for the second use the exact identity. Hence \(r^{-2}\int\chi'(s/r)(1-p)d\nu\to0\), also when the original radial measure has atoms. Since \(s a(Ie)=2\) for \(a=d^c\log Q\) and \(s|a|\) is bounded, the same frame gives
+\[
+ \left|s(ds\wedge a)(\xi)/a_0-2\right|\le C(\sqrt{1-p}+s^4).
+\]
+Cauchy--Schwarz removes the tilt error. The remaining integral has limit \(2\int_1^2 (\chi'(u)/u)\,2\Theta_Tu\,du=4\Theta_T\); the smooth primitive contributes \(O(r^2)\).
+\end{proof}
+
+A marked exact form on the twice-punctured manifold satisfying either hypothesis of Theorem~\ref{thm:critical-gauges} for a smoothly extending tamed \(J\) near \(q\) now gives a filling, by matching its original primitive. Both local tests run on the spin of the Poincar\'e homology sphere and on the integral homology four-sphere with Higman's group. On each the existence of such a globally marked member fails by the recognition implication. Constructing a qualifying member on an unknown simply connected smooth type and settling relative removal without growth control remain open.
+
+\section{Critical gauges on isolated shells}\label{sec:isolated}
+
+\begin{theorem}\label{thm:sparse-gauges}
+Use the smooth oriented four-ball, fixed smooth \(J\), punctured strictly taming
+\(F=dA\), and coordinates of Section~\ref{sec:critical-shells}. Set
+\[
+ g(r)=r\inf_{h\in C^\infty(U_r,\R)}\|A-dh\|_{L^\infty(U_r)},\qquad
+ L=\liminf_{r\downarrow0}g(r).
+\]
+If \(L<\infty\), then, inside every prescribed neighborhood of zero, there is
+a smooth relative replacement taming the same \(J\), with primitive equal to
+\(A\) on the exterior and an open collar. There is no restriction on the
+ratios of successive radii of the witnessing sequence.
+
+For each fixed normalized relative current \(T\) of
+Proposition~\ref{prop:relative-action}, let \(\mu_T=T(\,\cdot\,\omega_*)\)
+denote its base measure and let \(\mathcal I_T\) be its integral of the
+punctured positive plane evaluation of \(F\), including mass at the outer
+wall. For increasing cutoffs \(\chi_r=\chi(|x|/r)\) as in that proposition,
+\[
+ 0\le D_T^0:=\lim_{r\downarrow0}T(d\chi_r\wedge A)
+ =T(dA_b)-\mathcal I_T\le 2\Theta_T L,\qquad
+ \Theta_T=\lim_{s\downarrow0}\mu_T(\bar B_s)/s^2 .
+\]
+The limiting action is taken through all radii. The upper constant is attained.
+\end{theorem}
+
+\begin{proof}
+Fix a small test ball \(K=\bar B_R\) with a two-sided wall collar. Choose a
+smooth \(J\)-Hermitian metric equal to the Euclidean metric at zero and write
+\(\Omega\) for its fundamental form. Decompose \(F=H+B\) into its
+\(J\)-invariant and anti-invariant parts. The Hermitian part is positive.
+Put \(t=\operatorname{tr} H\), the sum of its eigenvalues
+\(\lambda_1,\lambda_2\) relative to \(\Omega\). In a unitary frame
+\[
+ H\wedge\Omega=t\,dV,\quad |H|\le t,\quad H\wedge B=0,\quad
+ F\wedge F=(2\lambda_1\lambda_2+|B|^2)\,dV .
+\]
+The last identity uses self-duality of the real anti-invariant part for the
+complex orientation.
+
+\emph{Integration across the gaps.} Choose a sequence \(r_i\downarrow0\)
+with \(g(r_i)\to L\) and smooth \(P_i=A-dh_i\) of norm at most \(M/r_i\)
+on \(U_{r_i}\) with one finite \(M\). Let \(\chi_i=\chi_{r_i}\) and choose
+a smooth nonnegative bump \(\eta_i\), compactly supported in \(U_{r_i}\)
+and one on the support of \(d\chi_i\), with derivative bounded by \(C/r_i\).
+Stokes on that shell gives
+\[
+ \int \eta_i t\,dV=\int P_i\wedge d(\eta_i\Omega)=O(r_i^2).
+\]
+This uses smoothness of \(\Omega\), including the term \(\eta_i d\Omega\).
+On the entire ball Stokes gives
+\[
+ E_i:=\int_K\chi_i^2 F\wedge F
+ =\int_{\partial K} A\wedge F-2\int_K\chi_i d\chi_i\wedge P_i\wedge F .
+\]
+Replacing \(A\) by \(P_i\) in the transition integral costs zero for every
+smooth annular \(h_i\): the difference is the integral of an exact form
+supported strictly inside \(U_{r_i}\), since \(dF=0\).
+The term containing \(H\) is at most \(CMr_i^{-2}\int\eta_i t\,dV=O(1)\)
+in absolute value. The term containing \(B\) costs at most
+\[
+ \tfrac12\int_K\chi_i^2 |B|^2\,dV
+   +C\int_{\operatorname{supp}d\chi_i}|d\chi_i|^2 |P_i|^2\,dV
+ \ \le\ \tfrac12 E_i+C M^2 .
+\]
+Thus \(E_i\) is bounded. Positivity and exhaustion give
+\(\int_{K^*}F\wedge F<\infty\) and \(B\in L^2(K^*)\), where
+\(K^*=K\setminus\{0\}\). Each \(E_i\) includes the whole region from
+\(2r_i\) to the fixed wall, however large its intervening gauges.
+
+Stokes against the \emph{constant closed} form \(\omega_*\) yields
+\[
+ \int_K\chi_i F\wedge\omega_*
+ =\int_{\partial K}A\wedge\omega_*-\int d\chi_i\wedge P_i\wedge\omega_* .
+\]
+The last term is \(O(r_i^2)\), again invariant under every exact annular
+gauge. The \(J\)-invariant part of \(\omega_*\) is uniformly positive on
+the fixed \(K\), because \(\omega_*\) tames \(J\) there. In the unitary
+frame diagonalizing \(H\), this gives \(H\wedge\omega_*\ge c t\,dV\)
+for some \(c>0\). Since \(\Omega-\omega_*=O(|x|)\),
+\(|B\wedge\omega_*|\le C|x||B|\,dV\). The latter is integrable by the
+\(L^2\) estimate. Exhaustion now gives \(t\in L^1(K^*)\).
+Consequently \(F\) extends coefficientwise in \(L^1\). For closedness, \(\chi_i F\to F\) in \(L^1\), and
+\(\|d\chi_i\wedge F\|_1\le C r_i(1+\|B\|_2)\), using the subannular trace
+bound and Cauchy--Schwarz on a set of volume \(O(r_i^4)\).
+Each estimate uses only the gauge on its own transition shell.
+
+\emph{Plane evaluations and interior mass.}
+The quadratic bound of Proposition~\ref{prop:relative-action} holds
+at nearby centres \(y\) as well. In a fixed inner ball,
+\(\mu_T(B_e(y))\le C e^2\) uniformly for all sufficiently small \(e\). Indeed translate
+to \(y\) and use the constant metric equal to the chosen Hermitian metric
+at \(y\), with its constant fundamental form. In that metric the
+frozen form evaluates on positively oriented unit complex planes to at least \(1-C|x-y|^2\) by the unit-vector calculation of the proposition. The same radial
+test on metric balls compactly inside \(K\) gives its integrating-factor
+inequality there. The outer comparison radius can be fixed for all these
+centres. Uniform equivalence of the constant metrics and of their positive
+plane evaluations to the original normalization gives the asserted Euclidean
+bound. Wall mass is allowed.
+
+Let \(\rho_e\) be a smooth nonnegative probability kernel supported in \(B_e\)
+with supremum \(O(e^{-4})\). For a Euclidean unit \(v\) and \(|x-y|\le e\)
+put \(h_y(u,w)=H_y(u,J_yw)\), \(b=-J_y(J_x-J_y)v\).
+Then \(h_y\) is positive symmetric and
+\[
+ H_y(v,J_xv)=h_y(v+b/2,v+b/2)-h_y(b,b)/4\ge -C e^2 t(y).
+\]
+The anti-invariant term satisfies \(B_y(v,J_yv)=0\), so its evaluation
+with \(J_xv\) is bounded below by \(-Ce|B_y|\).
+For the closed smooth convolution \(F*\rho_e\) these bounds also hold
+after averaging and dividing by \(\omega_*(v,J_xv)\), up to a uniform
+positive constant.
+
+For a small fixed \(\delta\) and \(0<e<\delta\) set
+\(w_e(y)=\int_{\bar B_\delta}\rho_e(x-y)\,d\mu_T(x)\).
+Its support is in \(B_{2\delta}\) up to endpoints.
+The moving-centre bound gives \(\|w_e\|_\infty\le Ce^{-2}\).
+Its integral in Euclidean coordinates is
+\(\mu_T(\bar B_\delta)\le C\delta^2\), so \(\|w_e\|_2\le C\delta/e\).
+Fubini and Cauchy--Schwarz bound the integrated negative plane evaluations
+on \(\bar B_\delta\) by
+\[
+ C e^2\int t w_e+C e\int |B|w_e
+ \le C\int_{B_{2\delta}}t\,dV+C\delta\,\|B\|_{L^2(B_{2\delta})}.
+\]
+The right side tends to zero as \(\delta\downarrow0\), uniformly in \(T\)
+and \(e<\delta\). This step evaluates only smooth forms on the possibly
+singular test current.
+
+\emph{The fixed wall.} Across a fixed annulus away from zero use the
+translation homotopy and cutoff in the proof of
+Theorem~\ref{thm:critical-gauges} to join \(F*\rho_e\) to \(F\).
+The closed form obtained converges smoothly to \(F\) on each compact
+punctured set and equals \(F\) on the wall collar. A smooth primitive on
+the ball can be made equal to \(A\) there by extending a scalar gauge
+from a narrower collar, since \(H^1(S^3;\R)=0\). Its evaluation by \(T\)
+after differentiation is therefore \(T(dA_b)\). First let \(e\downarrow0\)
+outside \(\bar B_\delta\), using the displayed bound on the inside, then
+let \(\delta\downarrow0\). Positivity off zero gives
+\(T(dA_b)\ge\mathcal I_T\). Fix a radius \(s_0\) so small that
+\(\mu_T(\bar B_{s_0})\le1/2\) for every normalized test. The minimum of
+the normalized \(F\)-evaluation on \(s_0\le |x|\le R\) is strictly
+positive. Thus \(\mathcal I_T\) has a uniform positive lower bound.
+Relative separation gives the asserted primitive, with the given \(J\)
+and collar. The argument works inside arbitrarily small test balls.
+
+\emph{All radii and the sharp bound.} Write \(d\tau_T\) for the positive
+radial pushforward of the punctured normalized \(F\)-evaluation of \(T\).
+Its total mass is \(\mathcal I_T\). Interior closedness gives
+\[
+ D_T(r):=T(d\chi_r\wedge A)=T(dA_b)-\int\chi_r\,d\tau_T .
+\]
+For \(2u\le r\), the difference \(D_T(r)-D_T(u)\) is the sum of
+\(\int_{(u,2u)}\chi_u\,d\tau_T\), \(\tau_T([2u,r])\) and
+\(\int_{(r,2r)}(1-\chi_r)\,d\tau_T\). This includes any atoms at the gap
+endpoints. Thus \(D_T(r)\ge D_T^0\ge0\) and
+\(D_T(r)-D_T^0\le\tau_T((0,2r])\to0\) at all radii.
+The same limit holds for varying cutoffs with the same range and inner and
+outer values. For every smooth annular gauge,
+\(d\chi_r\wedge dh=-d(h\,d\chi_r)\) is an allowed interior variation.
+
+Let \(m(s)=\mu_T(\bar B_s)\). The integrating factor in
+Proposition~\ref{prop:relative-action} shows that \(m(s)/s^2\to\Theta_T\)
+exists and is finite. For \(f=\chi'\) compactly supported in \((1,2)\),
+integration by parts with \(m\) gives
+\[
+ r^{-2}\int f(|x|/r)\,d\mu_T \longrightarrow
+ 2\Theta_T\int_1^2 uf(u)\,du .
+\]
+Indeed the left side equals \(-\int f'(u)m(ru)/r^2\,du\) and the quadratic
+bound supplies domination. The comass estimate and the annular gauge
+infimum bound \(|D_T(r)|\) by \(g(r)(1+Cr^2)\) times this left side.
+Use a sequence attaining \(L\), then take nonnegative profiles \(f\)
+of integral one supported closer and closer to \(1\). The profile-independent
+limit satisfies \(D_T^0\le2\Theta_T L\).
+\end{proof}
+
+The sharpness can already be seen on the standard complex ball with
+\(A=\lambda_*+d^c\log |z|^2\). The central logarithm has norm \(2/s\)
+and circulation \(4\pi\) on a Hopf circle of radius \(s\), giving \(L=2\).
+For integration over the complex disk \(z_2=0\) normalized by \(\pi R^2\),
+\(\Theta_T=1/R^2\) and \(D_T^0=4/R^2\).
+The fixed example in TAM-E28 preserves these three values and has
+\(\limsup_{r\downarrow0}g(r)=\infty\) and
+\(\limsup_{x\to0}|x|^3|F(x)|=\infty\).
+It adds summably weighted, smooth plurisubharmonic logarithms concentrated
+at points between the good shells. Circulations on short circles about
+those points bound the norm below in every exact annular gauge.
+
+Theorem~\ref{thm:sparse-gauges} provides the same local repair in charts
+on both group controls of Section~\ref{sec:critical-shells}. A globally
+marked member satisfying its hypotheses there would give a filling and
+contradict recognition. Existence of such a native member on an unknown
+smooth homotopy four-sphere remains open.
 
 \begingroup
 \small
