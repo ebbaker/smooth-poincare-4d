@@ -1,5 +1,9 @@
 # Formal edition history
 
+**2 December 2026 · The two marked round units.** On the actual two-ball complement the degree-zero bar entry is \(1\) by KMOS Proposition 2.7. Lean checks the inner chart orientation, the stable count and its check projection. The next geometric input is the comparison with the independent inner cone. [Owner 02 handoff](02_zero_circles_and_enclosing_spheres/continuation-notes/E13_ROUND_UNIT_ENTRY_20261202.md)
+
+**2 December 2026 · Outer contact cycle at the first stable eigenline.** The canonical cone on the marked negative sphere has odd count at \(a_0\) for the stationary round data. Lean verifies the deduction from nonvanishing and \(Uc=0\) in the normalized sphere quotient, and the comparison after degree-zero continuation. [Owner 02 derivation and replay](02_zero_circles_and_enclosing_spheres/research-progress/handoffs/E13_OUTER_CONTACT_20261202.md)
+
 **2 December 2026 · Marked outer reducibles.** The full gauge quotient of the boundary equations has a checked two-sided comparison to perturbed Dirac eigenlines. KM’s round spectrum and index data give the stable and unstable levels on the actual outer rim. The independent replay distinguishes ordinary degree −1 from bar degree −2 at the highest unstable line. [Owner 02 packet](02_zero_circles_and_enclosing_spheres/research-progress/handoffs/E13_MARKED_REDUCIBLES_20261202.md)
 
 **2 December 2026 · Monopole counts and the tight rim.** E13 realizes the negative completion from finite truncations, binds both contact cycles to their independent conical counts, and extends the cooriented rim isotopy through the original marked ball. From the geometric theorem inputs, the joined E06 application returns the primitive on both retained opens. [Owning register](02_zero_circles_and_enclosing_spheres/research-progress/REGISTER.md) · [Joined replay](reviews/02_QAF_CRITICAL_COUNTS_REPLAY_20261202.lean)

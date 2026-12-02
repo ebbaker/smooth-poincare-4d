@@ -1,6 +1,20 @@
 # Continue the geometric enclosing-sphere investigation
 
-## 2 December 2026 · QAF-F-E06 after the marked outer reducibles
+## 2 December 2026 · QAF-F-E06 after the round unit entry
+
+On the actual \(K^\dagger:-H\to-\partial D\), the bar and check maps both take the outer degree-zero basis class to the inner one. Owner 02's [dated handoff](E13_ROUND_UNIT_ENTRY_20261202.md) gives the proof, verification and continuation prompt for the comparison with the independent inner cone. [Sole owner register](../research-progress/REGISTER.md)
+
+## Earlier handoff on 2 December 2026 · After the outer contact coefficient
+
+Prepared for Edward B. Baker III with OpenAI Codex assistance on `a01ba9d4`. Selected lead GPT-6.2 Astra/ultra. The outer cone cycle is \(e_{a_0}\) on the actual \(-H\) in stationary round coordinates. The [derivation](../notes/E13_OUTER_CONTACT_COEFFICIENT_20261202.md) identifies each analytic input, including contact-class continuation. The [owner register](../research-progress/REGISTER.md) holds live E13 status.
+
+| Next E task | Dependencies and deliverable |
+| --- | --- |
+| E13, degree-zero entry on \(K^\dagger\). Sol/ultra for the fixed count and projection comparison under the selected lead. | Start with both supplied ball markings, the outer coefficient and KM's rank-zero cobordism formula. Verify the unit on the actual inner bar level, then its stable check projection. The independent inner cone comparison is the subsequent analytic input. |
+
+> Continue QAF-F-E06 in formalization project 02 with GPT-6.2 Astra/ultra as lead. Use the outer contact cycle \(e_{a_0}\). On the same two-ball complement, put compatible round data on \(-\partial D\) via the given ball chart and identify the canonical rank-zero bar entry from the outer to the inner unit. Pass it through the bar-to-check projection in the common absolute grading. State the geometric moduli and continuation inputs and what remains to compare with the independently defined inner cone. Preserve E05's one-form on the same exterior and near the whole rim. Leave supplied-filling recognition with owner 01.
+
+## Earlier handoff on 2 December 2026 · After the marked outer reducibles
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance at checkout `24e55930ff903ac84acc3131bf55b3637b273ca8`. The selected research lead remains GPT-6.2 Astra/ultra. Actual serving configuration is unavailable. [Project 02 register](../../research-progress/02_REGISTER.md) · [Geometric owner’s register](../research-progress/REGISTER.md)
 

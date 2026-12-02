@@ -483,6 +483,9 @@ import SmoothPoincare.QAF.ContactCobordismHomology
 import SmoothPoincare.QAF.MonopoleTrajectoryOperators
 import SmoothPoincare.QAF.MonopoleSmoothGauge
 import SmoothPoincare.QAF.MonopoleRimLevels
+import SmoothPoincare.QAF.MonopoleOuterContact
+import SmoothPoincare.QAF.MonopoleNegativeInnerMarking
+import SmoothPoincare.QAF.MonopoleRoundCobordismEntry
 import SmoothPoincare.QAF.ContactCutFromCriticalCounts
 import SmoothPoincare.QAF.HopfBallFilling
 import SmoothPoincare.QAF.TangentialPinchFilling

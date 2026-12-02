@@ -1,5 +1,7 @@
 # Using the same example in both searches
 
+**Coordination with the marked-disk child, 2 December 2026.** This is the shared input contract for [09/01 obstruction search](../01_obstruction_search/README.md), [09/02 standard-sphere recognition](../02_standard_sphere_recognition/README.md) and [09/03 marked disk witnesses](../03_marked_disk_witnesses/README.md). The third child starts from the parent's case dossier, checks whether the original disk, signed knot, boundary parametrization and gluing agree across the two returns, and sends its finding with evidence links to the [09 lead](../research-progress/REGISTER.md). The [signed #75 dossier](K13n3162/friend_75/README.md) is the first common input. Its archive and identifiers remain here.
+
 30 November 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Source baseline `bcacf7aa9e3b`. Dates and evidence levels of the underlying computations remain with their source records.
 
 **Native comparison.** The stable case identifier is [miller_schupp_native](miller_schupp_native/README.md). The handle input fixes the closed sphere before either search. A question about the embedded surface additionally fixes the north ball, outward reflected boundary parametrization, both belts and signed knot. Standardness of a stabilization and strict genus saving in the original puncture are different statements.

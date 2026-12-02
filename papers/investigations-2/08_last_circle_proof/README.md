@@ -1,5 +1,7 @@
 # The last twisted zero circle and a proof of smooth Poincaré
 
+[03 · Smooth handle cancellation](03_smooth_handle_cancellation/README.md) pursues an independent universal proof through the four-dimensional middle level of a five-dimensional cobordism. Its [own register](03_smooth_handle_cancellation/research-progress/REGISTER.md) tracks geometric intersection removal and the return of all auxiliary handles.
+
 Can the geometry of the exterior of the last zero circle on a punctured smooth homotopy four-sphere force a zero-free pole form, and hence smooth recognition? The opening route constructs a marked current, seeks an embedded collar and a spanning disk, and asks for a relative deformation over the disk. The branch also owns the comparison with routes that obtain a zero-free form directly.
 
 [Working manuscript](manuscript/last_circle_and_smooth_recognition.tex) · [Research overview and tool map](research-overview/OVERVIEW.md) · [Opening choice](brainstorm/notes/01_OPENING_20261129.md) · [Research plan](research-plan/PLAN.md) · [Sole SP4-LCP register](research-progress/REGISTER.md) · [Current brainstorm and manuscript reading guide](continuation-notes/BRAINSTORM_AFTER_B46_20261130.md) · [Technical B46 handoff](continuation-notes/INTERFACE_EXCHANGE_20261130.md) · [Sources](references/README.md) · [Draft history](DRAFT_HISTORY.md)

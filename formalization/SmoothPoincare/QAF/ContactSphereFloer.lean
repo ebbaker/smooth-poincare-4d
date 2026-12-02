@@ -60,6 +60,33 @@ theorem mem_sphereBarKernel_iff {x : SphereBarTower} :
     omega
   simp only [hdegree]
 
+/-- In the completed sphere quotient, the only nonzero class killed by the
+`U` action (multiplication by the degree-minus-two monomial) is the unit
+class. The hypothesis on a lift `x` expresses vanishing after projection. -/
+theorem sphereCheck_eq_unit_of_U_zero (x : SphereBarTower)
+    (nonzero : (Submodule.Quotient.mk x : SphereBarTower ⧸ sphereBarKernel) ≠ 0)
+    (killed : HahnSeries.single (1 : ℤ) (1 : ZMod 2) * x ∈ sphereBarKernel) :
+    (Submodule.Quotient.mk x : SphereBarTower ⧸ sphereBarKernel) = Submodule.Quotient.mk 1 := by
+  have negative (n : ℤ) (hn : n < 0) : x.coeff n = 0 := by
+    have h := killed (n + 1) (by omega)
+    simpa [HahnSeries.coeff_single_mul] using h
+  have constant_ne : x.coeff 0 ≠ 0 := by
+    intro h
+    apply nonzero
+    apply (Submodule.Quotient.mk_eq_zero sphereBarKernel).mpr
+    intro n hn
+    rcases lt_or_eq_of_le hn with hneg | rfl
+    · exact negative n hneg
+    · exact h
+  have constant : x.coeff 0 = 1 := by
+    have h : ∀ c : ZMod 2, c ≠ 0 → c = 1 := by decide
+    exact h _ constant_ne
+  apply (Submodule.Quotient.eq sphereBarKernel).mpr
+  intro n hn
+  rcases lt_or_eq_of_le hn with hneg | rfl
+  · simp [HahnSeries.coeff_one, negative n hneg, ne_of_lt hneg]
+  · simp [HahnSeries.coeff_one, constant]
+
 /-- The characteristic-vector sum of Proposition 39.1.2 for rank zero.
 The single vector has self-intersection zero. -/
 def rankZeroBarSeries : SphereBarTower :=

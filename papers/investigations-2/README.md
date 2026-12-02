@@ -24,6 +24,16 @@ Investigation 12 was opened on 2 December 2026, after the author asked whether t
 
 Investigation 01 comes first. Investigations 02 and 03 depend on its statements and not on its proofs. Investigations 04, 05 and 06 do not depend on the pole-form frame for their own questions. Investigation 05 also collects, for the ledger, the import statements that the other branches read in their sources, and 06 uses handle diagrams produced in 05.
 
+## Three sub-investigations opened 2 December 2026
+
+The [comparative assessment](reviews/GEOMETRIC_TOOLS_FOR_CANCELLATION_AND_SLICING_20261202.md) and [early twistor and descent audit](reviews/EARLY_TOOL_TRANSFER_20261202.md) identify the geometric data each route can use. Each child owns its own plan, register and activation prompt.
+
+| Sub-investigation | First geometric question | Live register |
+| --- | --- | --- |
+| [08/03 · Smooth handle cancellation](08_last_circle_proof/03_smooth_handle_cancellation/README.md) | Can a framed move remove an actual excess intersection pair in a four-dimensional middle level? | [SP4-SHC](08_last_circle_proof/03_smooth_handle_cancellation/research-progress/REGISTER.md) |
+| [09/03 · Marked disk witnesses](09_embedded_surface_disproof/03_marked_disk_witnesses/README.md) | Do a puncture disk and an ordinary-ball obstruction apply to the identical signed boundary knot and gluing? | [Witness register](09_embedded_surface_disproof/03_marked_disk_witnesses/research-progress/REGISTER.md) |
+| [12/01 · Integrability on the puncture](12_hypercomplex_forms_and_quaternionic_lines/01_punctured_hypercomplex_integrability/README.md) | Can an actual attachment carry matching integrable triples with a smoothly compactifying conformal class? | [SP4-PHI](12_hypercomplex_forms_and_quaternionic_lines/01_punctured_hypercomplex_integrability/research-progress/REGISTER.md) |
+
 ## Working rules
 
 The author stated these on 27 November 2026, and they govern every branch of this series.

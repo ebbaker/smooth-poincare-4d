@@ -26,6 +26,9 @@ The [review of Niedbala Giraudin’s proof](reviews/codex/GIRAUDIN_17NH0010647_2
 | --- | --- |
 | [01 · Obstruction search](01_obstruction_search/README.md) | Which surface, filtration or sliceness certificate could distinguish the selected sphere? [Branch register](01_obstruction_search/research-progress/REGISTER.md) |
 | [02 · Standard-sphere recognition](02_standard_sphere_recognition/README.md) | Which trace extension, handle cancellation, marked filling or geometric certificate could identify the same sphere with the standard one? [Branch register](02_standard_sphere_recognition/research-progress/REGISTER.md) |
+| [03 · Marked disk witnesses](03_marked_disk_witnesses/README.md) | Does a puncture disk match an independently verified ordinary-ball obstruction for the same signed knot and surgery? [Branch register](03_marked_disk_witnesses/research-progress/REGISTER.md) |
+
+All three children work from the [same signed input contract](examples/INPUTS.md). For [friend #75](examples/K13n3162/friend_75/README.md), 09/01 supplies the ordinary-ball test, 09/02 checks competing recognition on the very same gluing, and 09/03 verifies the identification with the puncture disk. The [09 register](research-progress/REGISTER.md) is the destination for the combined result and its limitations.
 
 Every nontrivial connected sum with the signed knot is excluded as a one-fusion midpoint. The new upper movie has a [prime satellite midpoint](reviews/E26_AXIS_PATTERN_REPLAY.md). The independent [native genus test](reviews/E23_NATIVE_FORM_REPLAY.md) prescribes the signed rank-two covering form. [Prime-satellite closing](continuation-notes/CLOSING_PRIME_SATELLITE_20261129.md) · [Composite obstruction](reviews/E20_ONE_CROSSING_REPLAY.md)
 
