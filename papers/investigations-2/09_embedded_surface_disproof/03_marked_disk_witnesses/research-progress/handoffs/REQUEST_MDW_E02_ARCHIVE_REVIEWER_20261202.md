@@ -1,0 +1,3 @@
+# Preserve the independent E02 move checker
+
+2 December 2026, for Edward B. Baker III. SP4-MDW lead Codex `gpt-6.2-astra` / ultra. Fixed E reader C, `gpt-6.2-sol` / ultra. On the exact [four move paths](../../numerics/E02_moves/paths.json) and [producer charts](../../numerics/E02_producer/receipt.json), preserve the already executed independent local verifier behind [the review](../../reviews/E02_MOVE_CHECK.md) in `numerics/E02_move_review/replay.py`. Include the exceptional boundary-pairing check and acceptance of the expected marked endpoints. Make the input paths portable, document the command in the review, and repeat the check once. This is a reproducibility deposit of the completed comparison, with no additional candidate search. Reader C owns those two files.

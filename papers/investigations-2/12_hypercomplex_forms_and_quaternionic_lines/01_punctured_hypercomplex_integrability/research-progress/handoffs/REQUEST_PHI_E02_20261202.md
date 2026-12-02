@@ -1,0 +1,5 @@
+# PHI-E02 v1 · Check identity and Gluck overlap with held product tensors
+
+2 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Selected lead retained, exact serving variant and effort unverified. Fixed E assignment to gpt-6.2-sol/ultra. Inputs at 63512a30ce67. [Sole register](../REGISTER.md), [source sheet](../../references/README.md), [overview](../../research-overview/OVERVIEW.md), [plan](../../research-plan/PLAN.md).
+
+Independently compute the complete tensor pullbacks on a signed smooth product collar in (z,t,s), period 2π, R_t a right-handed full rotation about e3, including normal convention and the reverse transition. Check the full orbit, equator and axis. Distinguish the derivative and the value at the axis and the frame from the class. Use Gabai–Naylor–Schwartz Def. 2.1. State precisely which fixed-tensor prescription fails and the one-sided compact piece question. This is a model check. Return only `RETURN_PHI_E02_20261202.md` in this directory. No work on a new frame/compact extension, no register, chat or shared writes.

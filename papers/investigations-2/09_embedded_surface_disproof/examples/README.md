@@ -1,18 +1,18 @@
 # Examples for the paired smooth four-sphere searches
 
-Start with the [native Miller–Schupp sphere](miller_schupp_native/README.md) for two tests on a fixed closed manifold. For knot-surgery constructions, [10_87, friend #862](10_87/README.md) has a saved ribbon disk and an unresolved ordinary invariant. [K13n3162, friend #75](K13n3162/README.md) has a measured zero positive even Sq¹ coordinate despite order-two torsion in reduced integral cohomology. The joint seed-and-lift diagram gives a separate recognition test. [18nh_00000601](18nh_00000601/README.md) supplies a published standardness control.
+Start with the [native Miller–Schupp sphere](miller_schupp_native/README.md) for two tests on a fixed closed manifold. For knot-surgery constructions, [10_87, friend #862](10_87/README.md) has a saved ribbon disk and an unresolved ordinary invariant. On [K13n3162, friend #75](K13n3162/friend_75/README.md), the checked row-1 sewing gives the literal signed recipient a disk in the outward coordinate puncture. Its ordinary smooth nonsliceness is the remaining witness input. [18nh_00000601](18nh_00000601/README.md) supplies a published standardness control.
 
-Each folder identifies its object, the result obtained and the remaining test. These are dated evidence records. The two investigations own their live task decisions. [Obstruction search](../01_obstruction_search/README.md) · [Standard-sphere recognition](../02_standard_sphere_recognition/README.md) · [Shared inputs and gluing conventions](INPUTS.md)
+The parent maintains the shared inputs and case dossiers. The three children own their respective research decisions. [Obstruction search](../01_obstruction_search/README.md) · [Standard-sphere recognition](../02_standard_sphere_recognition/README.md) · [Marked disk witnesses](../03_marked_disk_witnesses/README.md) · [Shared input contract](INPUTS.md)
 
 ## Native sphere, named candidates and surgery comparisons
 
 | Case | Recorded result |
 | --- | --- |
 | [Native Miller–Schupp](miller_schupp_native/README.md) | Signed minimum genus two in every marked integral homology ball. Unstabilized recognition remains open. |
-| [16n68278](16n68278/README.md) | A nonslice friend is known. Seed sliceness open. |
+| [16n68278](16n68278/README.md) | On the signed Table 11 RBG row the recipient has a nonzero reduced comprehensive obstruction. This reverse witness still needs an ordinary smooth disk for the named seed. [Signed row and scope of the #22 identification](../03_marked_disk_witnesses/notes/E01_CONTROL_RESERVE.md) |
 | [17nh_0010647](17nh_0010647/README.md) | The seed and all six recorded friends are nonslice on the checked markings. The full surgery class remains open. [Signed-transfer review](../reviews/codex/GIRAUDIN_17NH0010647_20261130.md) |
 | [18nh_00098198](18nh_00098198/README.md) | A nonslice friend is known. Sliceness of the seed and of trace friend #11 remains open. |
-| [18nh_00000601](18nh_00000601/README.md) | Published standard sphere for a specified gluing. Recognition control. |
+| [18nh_00000601](18nh_00000601/README.md) | Oliveira-Smith’s Figure 2 blue disk and green-to-blue map carry the red \(+1\) attachment. The published cancellation and dual Property R identify this sphere as standard and give the named knot an ordinary disk. [Figure and sign audit](../03_marked_disk_witnesses/notes/E01_CONTROL_RESERVE.md) |
 | [Prism order 11](prism_11/README.md) | Original framing recognized. Opposite framing has standard rational invariant and unresolved smooth type. |
 | [Prism order 17](prism_17/README.md) | Original framing recognized. Opposite framing has standard rational invariant and unresolved smooth type. |
 | [15_2](weight_15_2/README.md) | Proposed weight-element surgery. Marked four-dimensional input pending. |

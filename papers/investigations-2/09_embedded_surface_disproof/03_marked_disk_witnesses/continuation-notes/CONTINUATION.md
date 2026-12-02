@@ -1,5 +1,7 @@
 # Continuation and activation
 
+The author activated the opening comparison on 2 December 2026. The [dated closing](CLOSING_20261202.md) gives the next owner-dependent join. The prompt and readiness table below record the original setup.
+
 2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance, GPT-6 family. Exact serving variant and effort unavailable. Setup baseline `a01ba9d4aada7`. [Overview](../research-overview/OVERVIEW.md) · [Plan](../research-plan/PLAN.md) · [Sole register](../research-progress/REGISTER.md) · [Source receipt](../references/README.md)
 
 **Boundary at setup.** No new scientific packet has run. The primary input is the marked K13n3162 row-1 disk and friend #75. The linked dossier claims signed transport at ordinary precision and records zero for the selected positive even coordinate. The first unresolved interface to audit is the exact map and boundary mark for the combined witness. The ordinary-ball nonsliceness question remains with its existing owner. Use an actual coordinate ball from the trace, not a replacement inferred from a boundary sphere.

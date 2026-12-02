@@ -1,5 +1,8 @@
 # Activate smooth handle cancellation
 
+The activation below has been executed. Use the [2 December closing and reopening input](CLOSING_20261202.md) for the assessed outcomes and next geometric test.
+
+
 2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance, GPT-6 family. Exact serving variant, reasoning effort and tier are unavailable. Setup snapshot at `a01ba9d4aada`, with [input hashes and checked passages](../reviews/SETUP_SOURCE_AUDIT_20261202.md). Work awaits activation. Read the [sole register](../research-progress/REGISTER.md) for the live state.
 
 | Entry | Routing and scope | First output |

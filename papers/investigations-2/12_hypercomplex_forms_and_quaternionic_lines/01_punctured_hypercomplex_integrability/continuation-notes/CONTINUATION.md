@@ -1,5 +1,7 @@
 # Continuation for integrability on the puncture
 
+The opening prompt below is historical. Continue from the [post-activation handoff](CLOSING_20261202.md) and the [sole register](../research-progress/REGISTER.md).
+
 2 December 2026. For Edward B. Baker III with OpenAI Codex assistance, GPT-6 family, exact variant and effort unavailable. Setup at a01ba9d4aada. The [overview](../research-overview/OVERVIEW.md) proves the recognition implication at the stated smooth end condition and calculates the fixed product boundary test. The [register](../research-progress/REGISTER.md) owns readiness, and the [plan](../research-plan/PLAN.md) gives the completion tests.
 
 | Task | Recommendation and reason | Prerequisite and output |
