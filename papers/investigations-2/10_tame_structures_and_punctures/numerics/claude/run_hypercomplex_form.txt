@@ -1,0 +1,27 @@
+PASS 1a omega_i, omega_j, omega_k = dx01+dx23, dx02+dx31, dx03+dx12
+PASS 1b bar-omega_i, bar-omega_j, bar-omega_k = dx01-dx23, dx02-dx31, dx03-dx12
+PASS 1c left multiplication by i is the standard complex structure of C^2 (z1 = x0 + i x1, z2 = x2 + i x3)
+PASS 1d omega_j + i omega_k = dz1 ^ dz2
+PASS 2a <f v + v g, w> = sum f_a omega_a + sum g_a bar-omega_a, antisymmetric
+PASS 2b the map (f, g) -> F is a linear isomorphism onto two-forms
+PASS 2c sum_a F(v, e_a v) e_a = |v|^2 f + v g conj(v), with v g conj(v) imaginary
+PASS 2d F(v, J_u v) = <u, |v|^2 f + v g conj(v)>
+PASS 3 Pf(F) = |f|^2 - |g|^2
+PASS 4 on unit vectors F(v, J_u v) has extreme values <u,f> -+ |g|, each on a two-plane (200 random cases) : largest deviation 5.8e-15
+PASS 5 Omega(v, u v) = |v|^2 u
+PASS 6a Re D_L a = Re D_R a = div A
+PASS 6b Im D_L a = -2 f (self-dual half)
+PASS 6c Im D_R a = -2 g (anti-self-dual half)
+PASS 6d model a = -conj(z) i/2 : D_L a = -2 i and D_R a = 0
+PASS 7a min over unit v of <u, sum_a phi_a(v, u v) e_a> is u.Fm.u - |Gm^T u| (100 random cases) : largest deviation 4.4e-15
+PASS 7b Gram matrix (phi_a ^ phi_b)/vol = 2 (Fm Fm^T - Gm Gm^T) (100 random cases) : largest deviation 3.6e-15
+PASS 8 d F20/d zbar_k = -i (d h_{2k}/dz1 - d h_{1k}/dz2), with h Hermitian
+PASS 9 d_k d_l |x|^-2 = 2 zbar_k zbar_l |x|^-6 ; Laplacian = 4 sum d_k d_kbar ; |x|^-2 harmonic off 0
+PASS 10 i del dbar log|y|^2 vanishes on the radial complex line and equals |a|^2/|y|^2 on the tangent line : value on (-conj y2, conj y1), which has length |y|: 1
+PASS 10b the inverted structure is left multiplication by x i x^{-1}
+PASS 11a calA(v) = A(v) + sum_a A(e_a v) e_a = a conj(v)
+PASS 11b Re d(calA) = dA
+PASS 11c self-dual part of d(calA) = -(div A / 2 + f) Omega
+PASS 11d the components of dh0 + sum_j I_j dh_j are those of the quaternion D_R Psi
+PASS 11e for a = D_R Psi: div A = Laplacian(Re Psi) and f = Laplacian(Im Psi)/2
+ALL CHECKS PASS

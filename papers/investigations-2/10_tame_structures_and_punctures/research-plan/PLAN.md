@@ -42,3 +42,29 @@
 A milestone is one of: Section 8 replayed by a reader who did not write it; TAM-K1 decided; the certificate format of TAM-K2 validated or retired; a statement of TAM-K3 that fails on both controls for a named reason. Components and their end states, in the terms of the [series](../../README.md#how-sessions-work-in-this-series): (a) the inherited rigid statements, *replayed* and then requested for Lean; (b) removal of a puncture, *replayed*, *refuted* or *reduced*; (c) the computation, *certificate* or *refuted* as a format; (d) removal of the cycle, *reduced* to one open statement with an impasse note, or *external* to the decision program.
 
 **Launch.** Use the prompt in the [continuation note](../continuation-notes/CONTINUATION.md).
+
+## Horizon after R01, 1 December 2026
+
+Added by the lead of round R01 (Claude, `claude-fable-5-2`), the same day as the setup. The text above is the setup snapshot and is unchanged. Live status is in the [register](../research-progress/REGISTER.md).
+
+TAM-K1 is decided for structures integrable near the point ([manuscript](../manuscript/removal_of_a_puncture.tex), Theorem 1.1; working). TAM-B02 and TAM-E03 are closed. Three rows continue the numbering.
+
+| Task and routing | Readiness, input and reason for routing | Deliverable, finite scope, stopping test and escalation |
+| --- | --- | --- |
+| SP4-TAM-E09 · E, helper who did not write the manuscript | Ready. Fixed text: the manuscript of R01 and its check script. | A reading statement by statement: confirmed, corrected, or gap located. The primary texts of Fino and Tomassini (Proposition 4.4, the case \(n=2\)), Angella and Otiman (Proposition 4.7) and Miyaoka opened and compared, and the flag of R01 resolved. A gap returns to the lead. |
+| SP4-TAM-B05 · B, lead | After E09. Conceptual: what replaces integrability. | Either a removal statement for a structure that is only smooth near the point, or a countermodel; and an exact description of what obstructs the extension over \(q\) of the structures tamed by one twice-punctured solution when their homotopy class extends. An impasse note if neither is reached. |
+| SP4-TAM-E10 · E, handoff | After E09. | Formal-statement request for Theorem 1.1 to the formalization program, with Dolbeault's lemma on a ball and Hartogs' theorem listed as its imports. |
+
+**Order.** E09 first. The contest TAM-K2 and the tasks E01, E04, E05 and E06 stand as set up. The result of R01 gives contest TAM-K3 a sharper form: a compact cycle through a point cannot be removed by deleting the point, whatever the cycle is, so removal has to change the structure.
+
+## Horizon after R02, 1 December 2026
+
+Added by the lead of round R02 (Claude, `claude-fable-5-2`), the same day. The text above is unchanged. Round R02 answered a question of the author and put the filling test in hypercomplex form: Section 7 of the [manuscript](../manuscript/removal_of_a_puncture.tex), all of it working. Three rows continue the numbering.
+
+| Task and routing | Readiness, input and reason for routing | Deliverable, finite scope, stopping test and escalation |
+| --- | --- | --- |
+| SP4-TAM-E11 · E, helper who did not write the manuscript | Ready, together with E09. Fixed text: Section 7 of the manuscript and its check script. | A reading statement by statement: the estimate of Lemma 7.3; uniqueness, linearity and independence in Proposition 7.4 and Corollary 7.5; both cases of Theorem 7.8, with the degree argument and the plurisubharmonic function; Theorem 7.10(1), the relation and its formal solution. The primary texts of Shiffman, of Salamon and Viaclovsky (Section 2.6 and Theorem 1.3), and of McDuff 1991 with Geiges and Zehmisch opened and compared. A gap returns to the lead. |
+| SP4-TAM-B06 · B, lead | After E11. Conceptual: what in a solution decides whether its disc bundle contains a holomorphic section. | A statement, or a countermodel, relating the Frobenius defect of the centre section \(f/|f|\) to the distance from the disc bundle to a holomorphic section; and Theorem 7.8 for a metric near \(q\) with vanishing self-dual Weyl tensor, proved or shown to need more. An impasse note if neither is reached. |
+| SP4-TAM-E12 · E, handoff | Ready. | Formal-statement request for Lemma 7.1 and the identities of Remark 7.2 to the formalization program. They have no import. |
+
+**Order.** E09 and E11 first, as one reading if the same helper takes both. The statements of R02 do not change the standing of TAM-K2 or TAM-K3.

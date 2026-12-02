@@ -1,3 +1,7 @@
 # Computations and certificates
 
 Authorized bounded computations and small replayable records: the lines of an explicit almost complex structure, the linear program of contest TAM-K2 and interval validations. A finite sample is diagnostic until a bound covers the claimed continuum. Follow the [storage rules](../../../../LARGE_FILES.md).
+
+The checks of round R01 are in [claude/](claude/check_removal_ingredients.py): the type identities of a closed tame form, the mass identity in two examples, and the residue of the Hopf form, with the [output](claude/run_removal_ingredients.txt) of a run in the session's cloud workspace (Python 3.13.18, sympy 1.14.0, mpmath 1.3.0). They test formulas used in the proof and not the theorem.
+
+The checks of round R02 are in [claude/check_hypercomplex_form.py](claude/check_hypercomplex_form.py), with the [output](claude/run_hypercomplex_form.txt) of a run in the same workspace (sympy 1.14.0, numpy): the quaternionic conventions, the identity for the tamed disc and its range, the Fueter identities, the matrix form of the condition on triples, the equation for the \((2,0)\) part and its kernel, the inverted structure, and the identities for the hypercomplex form of a one-form and its potential. They test formulas and conventions of Section 7 of the manuscript and not its theorems. Two lines of the output report a largest floating-point deviation of order \(10^{-15}\); these two figures depend on the machine, and a run on the author's computer reproduced every other line.

@@ -1,0 +1,435 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1.03in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{29,65,98}
+\usepackage[colorlinks,allcolors=linkblue,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Removal of a puncture for tamed complex structures},pdfauthor={Drafted for Edward B. Baker III}}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\dbar}{\bar\partial}
+\newcommand{\HH}{\mathbb H}
+\title{Removal of a puncture for tamed complex structures,\\and the second puncture of a homotopy four-sphere}
+\author{Drafted for Edward B. Baker III\thanks{Working draft of sub-investigation 10 of the second series, prepared on 1 December 2026 with assistance from Claude (Anthropic), model \texttt{claude-fable-5-2}, in a Cowork session. Every project statement below is a \emph{working} statement: none has been read by an independent reader and none is formalized. Imports are marked with the level at which their sources were read.}}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(\varphi\) be a closed two-form on a punctured ball of \(\C^2\) that is positive on every complex line. We show that \(\varphi\) can be changed inside an arbitrarily small ball about the puncture into a closed two-form on the whole ball that is still positive on every complex line. The proof computes one residue: the \((1,1)\) part of \(\varphi\) has finite mass, its extension by zero satisfies \(i\partial\dbar\omega^0=c\,\delta_0\), and \(c\) is a period that vanishes because \(\varphi\) is closed. The standard form of a Hopf surface has a nonzero residue, so closedness cannot be weakened to pluriclosedness of the \((1,1)\) part. Consequences in the ball are a mass identity, the positivity of the action of every complex line through the puncture, and the positivity of the helicity of every sphere about it. On a homotopy four-sphere punctured at two points, a positive exact curvature with the standard end that tames the complex structure of some smooth chart at the second point can be filled there, and the sphere is standard. This is a qualitative filling test with no constant. In hypercomplex terms, a two-form of positive square determines an open disc in each twistor line of a chart, the set of orthogonal complex structures that it tames. If over a punctured ball at the second point this disc bundle contains a complex surface that is a section of the twistor fibration, then the section extends over the point, the point can be filled, and the sphere is standard. A one-form with values in the imaginary quaternions whose curvature tames the hypercomplex structure of a chart can be filled as a triple, and its three curvatures are then a basis of pole forms without zeros. The same statements hold on integral homology spheres with nontrivial fundamental group, where they say that no such solution exists, so they do not prove the smooth Poincar\'e conjecture.
+\end{abstract}
+
+\section{Statements}
+
+Throughout, \(J_0\) is the standard complex structure of \(\C^2\), \(B_r\) the open ball of radius \(r\) about the origin, \(B_r^*=B_r\setminus\{0\}\) and \(S_r=\partial B_r\). A real two-form \(\varphi\) \emph{tames} \(J_0\) if \(\varphi(v,J_0v)>0\) for every \(v\ne0\).
+
+\begin{theorem}[Removal of a puncture]\label{thm:removal}
+Let \(\varphi\) be a closed two-form on \(B_{r_0}^*\) that tames \(J_0\). For every \(\rho\in(0,r_0)\) there is a closed two-form \(\varphi'\) on \(B_{r_0}\) that tames \(J_0\) and equals \(\varphi\) on \(B_{r_0}\setminus B_\rho\).
+\end{theorem}
+
+The form \(\varphi\) is not assumed to be of type \((1,1)\), nothing is assumed about its size near the puncture, and \(\varphi'\) is found by an explicit regularization. For forms of type \((1,1)\), which are K\"ahler forms, extension across a point goes back to Miyaoka. Section~\ref{sec:literature} compares the statement with the literature and records how each source was read.
+
+Let \(\theta\) be a primitive of \(\varphi\) on \(B_{r_0}^*\). Because \(H^1\) and \(H^2\) of a punctured ball vanish, a primitive exists and the integral of a primitive over a closed curve, or the integral of \(\theta\wedge d\theta\) over a sphere \(S_r\), does not depend on the primitive. For a complex line \(L\) through the origin put \(\mathcal A_L(r)=\oint_{L\cap S_r}\theta\), the circle being oriented as the boundary of the disk \(L\cap B_r\).
+
+\begin{theorem}[Positivity]\label{thm:positivity}
+Let \(\varphi\) be a closed two-form on \(B_{r_0}^*\) that tames \(J_0\), and \(0<r<r_0\).
+\begin{enumerate}
+\item \(\mathcal A_L(r)>0\) for every complex line \(L\) through the origin.
+\item \(\tfrac12\oint_{S_r}\theta\wedge d\theta>0\).
+\item \(\displaystyle\int_{B_r^*}\varphi\wedge\omega_0=\frac{r^2}{2}\int_{\CP^1}\mathcal A_L(r)\,\omega_P(L)\), where \(\omega_0\) is the standard K\"ahler form and \(\omega_P\) the area form of total area \(2\pi\) on the space of lines defined in Section~\ref{sec:mass}.
+\end{enumerate}
+\end{theorem}
+
+Item~1 was proved directly, by a different argument, in \cite[Theorem~8.11]{Baker2026QuaternionicAnnularFillings}. Here it follows from Theorem~\ref{thm:removal}, and the two proofs share no step.
+
+For the next statements let \(M\) be a closed, connected, oriented smooth four-manifold with the integral homology of the four-sphere, \(p\ne q\) two points of \(M\), \(X=M\setminus\{p\}\) and \(V=M\setminus\{p,q\}\). Fix an end chart at \(p\) as in \cite[Section~1]{Baker2026QuaternionicAnnularFillings}: an orientation preserving identification of a punctured neighborhood of \(p\) with the complement of a closed ball in \(\C^2\). Let \(\omega_1\) be the standard K\"ahler form of the end chart; in the notation of that manuscript \(\beta_1=\omega_1/\sqrt2\). A \emph{twice-punctured solution} is a one-form \(A\) on \(V\) with \(dA\wedge dA>0\) for the orientation of \(M\) and \(dA=\kappa\,\omega_1\) on an end tail at \(p\), for a constant \(\kappa>0\). A \emph{filling} is such a form on all of \(X\). By the recognition theorem of the series, which rests on Gromov's theorem \cite{Gromov1985PseudoHolomorphic}, a filling exists only if \(X\) is diffeomorphic to \(\R^4\) by a diffeomorphism that is standard at infinity, so that \(M\cong S^4\). Twice-punctured solutions exist on every such \(M\) \cite[Theorem~2.2 and Proposition~8.1]{Baker2026QuaternionicAnnularFillings}.
+
+\begin{theorem}[A qualitative filling test]\label{thm:test}
+Let \(A\) be a twice-punctured solution on \(M\). Suppose that some smooth orientation preserving chart \(\psi\colon U\to\C^2\) of \(M\) with \(\psi(q)=0\) has the property that \(dA\) tames \(\psi^*J_0\) on \(U\setminus\{q\}\). Then for every neighborhood \(U'\subset U\) of \(q\) there is a filling \(A'\) with \(A'=A\) outside \(U'\). In particular \(M\cong S^4\).
+\end{theorem}
+
+\begin{corollary}\label{cor:adverse}
+Let \(M\) be a homotopy four-sphere that is not diffeomorphic to \(S^4\), or an integral homology four-sphere with nontrivial fundamental group. Then for every twice-punctured solution \(A\), every smooth chart \(\psi\) at \(q\) and every neighborhood \(U'\) of \(q\) there are a point \(x\in U'\setminus\{q\}\) and a vector \(v\ne0\) at \(x\) with \(dA(v,\psi^*J_0\,v)\le0\).
+\end{corollary}
+
+\begin{corollary}[Reformulation]\label{cor:reformulation}
+A homotopy four-sphere \(M\) is diffeomorphic to \(S^4\) if and only if some twice-punctured solution is tamed, near the second puncture, by the complex structure of a smooth chart at that point.
+\end{corollary}
+
+\paragraph{The hypercomplex form.}
+Section~\ref{sec:hypercomplex} states the test for all constant orthogonal complex structures of a chart together. A two-form of positive square tames, at each point, the structures of an open round disc of the twistor line, whose centre and radius are given by the two halves of the form (Lemma~\ref{lem:disc}). If the curvature of a twice-punctured solution tames any orthogonal complex structure on a punctured ball about \(q\), with no condition at \(q\), then that structure extends over \(q\), the puncture fills and \(M\cong S^4\) (Theorem~\ref{thm:twistor}). A one-form with values in the imaginary quaternions whose curvature tames the hypercomplex structure of a chart on a punctured neighborhood of \(q\) is filled as a triple, and its three curvatures are a basis of pole forms without zeros for a conformal class on \(M\) (Theorem~\ref{thm:triples}). The removal theorem is used in a linear form that treats all tamed structures at once (Proposition~\ref{prop:canonical} and Theorem~\ref{thm:simultaneous}).
+
+\paragraph{What these statements are and are not.}
+Corollary~\ref{cor:reformulation} is a reformulation of the conjecture and is not counted as progress toward existence. It replaces the quantitative tests of \cite{Baker2026QuaternionicAnnularFillings} at the second puncture (a pinching constant on one sphere, or bounded dilatation on a long shell) by a condition with no constant, and Corollary~\ref{cor:adverse} states what every solution on a nonstandard input must do. No step uses simple connectivity: all statements hold on integral homology spheres with nontrivial fundamental group, such as the spin of the Poincar\'e sphere or a homology sphere whose group is Higman's group \cite{Kervaire1969HomologySpheres,Higman1951Group}, and there they say that no solution is tame near \(q\). Section~\ref{sec:limits} lists what is open.
+
+\section{Types of a tame form}\label{sec:types}
+
+Write a real two-form on an open set of \(\C^2\) as \(\varphi=\varphi^{2,0}+\omega+\overline{\varphi^{2,0}}\) with \(\omega=\varphi^{1,1}\) real and \(\varphi^{2,0}=f\,dz_1\wedge dz_2\). Since \(\varphi(v,J_0v)=\omega(v,J_0v)\), the form \(\varphi\) tames \(J_0\) exactly when \(\omega\) is a positive \((1,1)\)-form, and the part \(\varphi^{2,0}\) is not restricted pointwise.
+
+\begin{lemma}\label{lem:types}
+A real two-form \(\varphi\) on an open set of \(\C^2\) is closed if and only if
+\begin{equation}\label{eq:closed}
+ \partial\omega+\dbar\varphi^{2,0}=0 .
+\end{equation}
+If \(\varphi\) is closed then \(\partial\dbar\omega=0\), and \(\partial\omega=-d\varphi^{2,0}\) is an exact three-form. If moreover \(\varphi\) tames \(J_0\), then \(\varphi\wedge\varphi>0\) for the complex orientation.
+\end{lemma}
+
+\begin{proof}
+The \((3,0)\) part \(\partial\varphi^{2,0}\) of \(d\varphi\) vanishes for reasons of degree, the \((2,1)\) part is the left side of \eqref{eq:closed}, and the remaining parts are the conjugates. Applying \(\dbar\) to \eqref{eq:closed} gives \(\dbar\partial\omega=0\), and \(d\varphi^{2,0}=\dbar\varphi^{2,0}\) again by degree. Finally \(\varphi\wedge\varphi=\omega\wedge\omega+2\,\varphi^{2,0}\wedge\overline{\varphi^{2,0}}\), where \(\omega\wedge\omega>0\) for a positive \((1,1)\)-form and \(\varphi^{2,0}\wedge\overline{\varphi^{2,0}}=|f|^2\,dz_1\wedge dz_2\wedge d\bar z_1\wedge d\bar z_2\) is four times \(|f|^2\) times the volume form.
+\end{proof}
+
+\begin{remark}[Monotone primitives]\label{rem:monotone}
+If \(\varphi=d\theta\) and \(\alpha=\theta^{1,0}=-i\sum_jb_j\,dz_j\), then \(\varphi^{2,0}=\partial\alpha\) and \(\omega=\dbar\alpha+\partial\bar\alpha=i\sum_{j,k}h_{j\bar k}\,dz_j\wedge d\bar z_k\) with \(h=D+D^*\), \(D_{jk}=\partial b_j/\partial\bar z_k\). So on a domain with vanishing second cohomology the closed forms taming \(J_0\) are exactly the forms \(d(\alpha+\bar\alpha)\) for which the Hermitian part of the matrix of \(\dbar\)-derivatives of \(b\) is positive definite. This is a convex condition on \(b\). For a K\"ahler form \(b\) is the gradient of a potential and \(D\) is its complex Hessian.
+\end{remark}
+
+\section{Mass}\label{sec:mass}
+
+Let \(\omega_0=\sum_jdx_j\wedge dy_j\) and \(\gamma=\tfrac12\sum_j(x_j\,dy_j-y_j\,dx_j)\), so that \(d\gamma=\omega_0\). Let \(R=\sum_j(x_j\partial_{y_j}-y_j\partial_{x_j})\) be the generator of the action \(z\mapsto e^{it}z\), let \(\xi\) be the field of complex lines orthogonal to the radial complex lines, and \(\eta=2\gamma/|z|^2\), the one-form with \(\eta(R)=1\) that vanishes on \(\partial_r\) and on \(\xi\). Then \(\gamma=\tfrac{r^2}{2}\eta\) on \(S_r\), and \(d\eta=\pi^*\omega_P\) for the projection \(\pi\colon\C^2\setminus\{0\}\to\CP^1\) and an area form \(\omega_P\) with \(\int_{\CP^1}\omega_P=2\pi\). The form \(d\eta\) is of type \((1,1)\) and semipositive: it vanishes on the radial complex line and is positive on \(\xi\).
+
+\begin{proposition}[Mass]\label{prop:mass}
+Let \(\varphi\) be a closed two-form on \(B_{r_0}^*\) taming \(J_0\), and \(m(r)=\int_{S_r}\varphi\wedge\eta\) for \(0<r<r_0\). Then \(m(r)>0\), \(m\) is nondecreasing, and for \(0<s<r<r_0\)
+\begin{equation}\label{eq:mass}
+ \int_{B_r\setminus B_s}\varphi\wedge\omega_0=\frac{r^2}{2}\,m(r)-\frac{s^2}{2}\,m(s).
+\end{equation}
+Consequently \(\omega=\varphi^{1,1}\) has integrable coefficients on \(B_r\), with
+\begin{equation}\label{eq:massratio}
+ \mu(B_r):=\int_{B_r^*}\varphi\wedge\omega_0=\frac{r^2}{2}\,m(r)\ \le\ \frac{r^2}{2}\,m(r_1)\qquad(r\le r_1<r_0).
+\end{equation}
+Moreover \(m(r)=\int_{\CP^1}\mathcal A_L(r)\,\omega_P(L)\).
+\end{proposition}
+
+\begin{proof}
+On \(S_r\) the tangent space is spanned by \(R\) and \(\xi\), and for \(w\in\xi\) one has \((\varphi\wedge\eta)(R,w,J_0w)=\varphi(w,J_0w)>0\), where \((R,w,J_0w)\) is a positive frame for the boundary orientation. So \(m>0\). Since \(d(\varphi\wedge\eta)=\varphi\wedge d\eta\) is the wedge of a form with positive \((1,1)\) part and a semipositive \((1,1)\)-form, it is nonnegative, and Stokes' theorem on a shell shows that \(m\) is nondecreasing. Similarly \(d(\varphi\wedge\gamma)=\varphi\wedge\omega_0\) and \(\gamma=\tfrac{r^2}{2}\eta\) on \(S_r\) give \eqref{eq:mass}. Pointwise \(\varphi\wedge\omega_0=(\Lambda\omega)\,\omega_0^2/2\), where \(\Lambda\omega>0\) is the trace of \(\omega\) with respect to \(\omega_0\), and the coefficients of a positive \((1,1)\)-form are bounded by its trace. Letting \(s\to0\) in \eqref{eq:mass}, and using that \(m(s)\) is positive and bounded, gives integrability and \eqref{eq:massratio}. For the last statement write \(\varphi=d\theta\); then \(\int_{S_r}\varphi\wedge\eta=\int_{S_r}\theta\wedge d\eta=\int_{S_r}\theta\wedge\pi^*\omega_P\), and integration along the fibers of \(\pi\), which are the circles \(L\cap S_r\), gives the formula. The orientations agree, as the case \(\varphi=\omega_0\) shows: both sides equal \(2\pi^2r^2\).
+\end{proof}
+
+\section{The residue}\label{sec:residue}
+
+For an integrable form \(\omega\) on \(B_{r_0}^*\) let \(\omega^0\) be its extension by zero, regarded as a current on \(B_{r_0}\).
+
+\begin{proposition}[Residue]\label{prop:residue}
+Let \(\omega\) be a positive \((1,1)\)-form on \(B_{r_0}^*\) with \(\partial\dbar\omega=0\) and \(\mu(B_r)\le Cr^2\), where \(\mu\) is its trace measure. Then the closed three-form \(\partial\omega\) has the same period \(P=\oint_{S_r}\partial\omega\) on every sphere, and for every \(\chi\in C_c^\infty(B_{r_0})\)
+\begin{equation}\label{eq:residue}
+ \int_{B_{r_0}^*}\omega\wedge i\partial\dbar\chi=c\,\chi(0),\qquad c=-iP .
+\end{equation}
+That is, \(i\partial\dbar\omega^0=c\,\delta_0\).
+\end{proposition}
+
+\begin{proof}
+The form \(\partial\omega\) is closed because \(d\partial\omega=\dbar\partial\omega=0\). Let \(\eta_\delta(z)=h(|z|/\delta)\) with \(h=1\) on \([0,1]\) and \(h=0\) on \([2,\infty)\). Since \(\omega\) is integrable, the left side of \eqref{eq:residue} is the limit of \(\int(1-\eta_\delta)\,\omega\wedge i\partial\dbar\chi\), and
+\[
+ (1-\eta_\delta)\,\partial\dbar\chi=\partial\dbar\bigl((1-\eta_\delta)\chi\bigr)+\chi\,\partial\dbar\eta_\delta+\partial\eta_\delta\wedge\dbar\chi-\dbar\eta_\delta\wedge\partial\chi .
+\]
+The first term integrates to zero against \(\omega\), because \((1-\eta_\delta)\chi\) has compact support in the punctured ball, where \(\partial\dbar\omega=0\). The last two terms are bounded by \(C\delta^{-1}\) and supported in \(B_{2\delta}\), so their integrals against \(\omega\) are at most \(C\delta^{-1}\mu(B_{2\delta})\le C\delta\). In the second term replace \(\chi\) by \(\chi(0)\); the error is at most \(C\delta\cdot\delta^{-2}\mu(B_{2\delta})\le C\delta\). It remains to compute \(\int\omega\wedge i\partial\dbar\eta_\delta\). On \(B_{r_0}\setminus B_{\delta'}\), with \(\delta'<\delta\), Stokes' theorem and the vanishing of \(\dbar\eta_\delta\) near both boundary spheres give
+\[
+ \int\omega\wedge i\partial\dbar\eta_\delta=-i\int d\omega\wedge\dbar\eta_\delta=-i\int\partial\omega\wedge d\eta_\delta=i\int d(\eta_\delta\,\partial\omega)=-i\oint_{S_{\delta'}}\partial\omega ,
+\]
+where the second equality holds by type, the third because \(\partial\omega\) is closed, and the last because \(\eta_\delta=1\) on \(S_{\delta'}\), which bounds the region with the opposite orientation.
+\end{proof}
+
+\begin{corollary}\label{cor:pluriclosed}
+If \(\omega=\varphi^{1,1}\) for a closed two-form \(\varphi\) on \(B_{r_0}^*\) taming \(J_0\), then \(i\partial\dbar\omega^0=0\) on \(B_{r_0}\).
+\end{corollary}
+
+\begin{proof}
+The hypotheses of Proposition~\ref{prop:residue} hold by Lemma~\ref{lem:types} and \eqref{eq:massratio}, and \(P=0\) because \(\partial\omega\) is exact on the punctured ball by Lemma~\ref{lem:types}.
+\end{proof}
+
+\begin{example}[The Hopf form]\label{ex:hopf}
+Let \(\omega_H=|z|^{-2}\,i\partial\dbar|z|^2\) on \(\C^2\setminus\{0\}\), the lift of the standard metric of a Hopf surface. It is positive, \(\partial\dbar\omega_H=0\), its mass in \(B_r\) is a multiple of \(r^2\), and
+\[
+ \partial\omega_H=-\frac{i}{|z|^4}\,dz_1\wedge dz_2\wedge(\bar z_1\,d\bar z_2-\bar z_2\,d\bar z_1),\qquad \oint_{S_r}\partial\omega_H=-4\pi^2i,\qquad i\partial\dbar\omega_H^0=-4\pi^2\,\delta_0 .
+\]
+So the residue does not vanish. Consequently \(\omega_H\) is not the \((1,1)\) part of any closed two-form on a punctured ball: by \eqref{eq:closed} that would make \(\partial\omega_H\) exact. Equivalently the class of the Bochner--Martinelli form \((\bar z_1d\bar z_2-\bar z_2d\bar z_1)/|z|^4\) in \(H^{0,1}_{\dbar}(\C^2\setminus\{0\})\) is not zero. Also no positive form with \(\partial\dbar\omega'=0\) on a ball agrees with \(\omega_H\) near the boundary, since for such a form \(\oint\partial\omega'=\int\dbar\partial\omega'=0\). The hypothesis that \(\varphi\) is closed can therefore not be replaced, in complex dimension two, by the hypothesis that its \((1,1)\) part is pluriclosed. The three displayed values are verified by the check script of the round.
+\end{example}
+
+\section{Proof of the removal theorem}\label{sec:proof}
+
+Two classical facts are used, for which we refer to H\"ormander's book \cite{Hormander1990Several}. \emph{Dolbeault's lemma on a ball:} a smooth \(\dbar\)-closed \((2,1)\)-form on a ball of \(\C^2\) is \(\dbar\) of a smooth \((2,0)\)-form. \emph{Hartogs' theorem:} a holomorphic function on a spherical shell \(a<|z|<b\) in \(\C^2\) extends holomorphically to the ball \(|z|<b\). We also use the following elementary fact.
+
+\begin{lemma}\label{lem:primitive}
+On a closed shell \(K=\{a\le|z|\le b\}\) there is a constant \(C_K\) such that every closed two-form \(\psi\) defined near \(K\) has a primitive \(\kappa\) near \(K\) with \(\|\kappa\|_{C^1(K)}\le C_K\|\psi\|_{C^2(K)}\).
+\end{lemma}
+
+\begin{proof}
+Write \(\psi=dr\wedge a_r+c_r\) with forms \(a_r,c_r\) on \(S^3\) depending on \(r\). Closedness gives \(d_Sc_r=0\) and \(\partial_rc_r=d_Sa_r\). The form \(c_a\) is exact on \(S^3\); let \(\kappa_0=d_S^*\Delta^{-1}c_a\) be its coexact primitive, which is bounded in \(C^{1,\alpha}\) by the \(C^{0,\alpha}\) norm of \(c_a\). Then \(\kappa=\kappa_0+\int_a^ra_s\,ds\) has \(d\kappa=c_a+dr\wedge a_r+(c_r-c_a)=\psi\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:removal}]
+Let \(\omega=\varphi^{1,1}\) and \(\varphi^{2,0}=f\,dz_1\wedge dz_2\). By Proposition~\ref{prop:mass} the coefficients of \(\omega\) are integrable, and by Corollary~\ref{cor:pluriclosed} the current \(\omega^0\) satisfies \(\partial\dbar\omega^0=0\) on \(B_{r_0}\).
+
+\emph{Regularization.} Let \(\varrho_\epsilon\ge0\) be a smooth radial function supported in \(B_\epsilon\) with integral one, and put \(\omega_\epsilon=\omega^0*\varrho_\epsilon\), the convolution being taken on the coefficients. It is a smooth \((1,1)\)-form on \(B_{r_0-\epsilon}\). It is positive definite, because at each point it is an average of the positive definite forms \(\omega(z-y)\) over a set of positive measure. It satisfies \(\partial\dbar\omega_\epsilon=0\), because convolution commutes with operators with constant coefficients. On \(\{|z|>\epsilon\}\) it equals \(\omega*\varrho_\epsilon\).
+
+\emph{A closed tame form on the ball.} The form \(\partial\omega_\epsilon\) is \(\dbar\)-closed, so by Dolbeault's lemma there is a smooth \((2,0)\)-form \(\beta_\epsilon\) on \(B_{r_0-\epsilon}\) with \(\dbar\beta_\epsilon=-\partial\omega_\epsilon\). By Lemma~\ref{lem:types} the real form \(\Phi_\epsilon=\beta_\epsilon+\omega_\epsilon+\bar\beta_\epsilon\) is closed, and it tames \(J_0\).
+
+\emph{Comparison on a shell.} On \(\{\epsilon<|z|<r_0-\epsilon\}\) the form \(\varphi_\epsilon=\varphi*\varrho_\epsilon\) is defined, closed, and has \((1,1)\) part \(\omega_\epsilon\). Hence \(\Phi_\epsilon-\varphi_\epsilon=F_\epsilon\,dz_1\wedge dz_2+\overline{F_\epsilon\,dz_1\wedge dz_2}\) is a closed form without \((1,1)\) part, and \eqref{eq:closed} gives \(\dbar F_\epsilon=0\). By Hartogs' theorem \(F_\epsilon\) extends to a holomorphic function on \(B_{r_0-\epsilon}\). Then
+\[
+ \Phi'_\epsilon=\Phi_\epsilon-F_\epsilon\,dz_1\wedge dz_2-\overline{F_\epsilon\,dz_1\wedge dz_2}
+\]
+is a smooth closed two-form on \(B_{r_0-\epsilon}\) with \((1,1)\) part \(\omega_\epsilon\), so it tames \(J_0\), and it equals \(\varphi_\epsilon\) on the shell.
+
+\emph{Gluing.} It suffices to treat small \(\rho\). Fix \(\rho<r_0/2\), take \(\epsilon<\rho/4\), and let \(K=\{\rho/2\le|z|\le\rho\}\). As \(\epsilon\to0\) the forms \(\varphi_\epsilon\) converge to \(\varphi\) in \(C^2\) near \(K\), so by Lemma~\ref{lem:primitive} there are primitives \(\kappa_\epsilon\) of \(\varphi_\epsilon-\varphi\) near \(K\) that tend to zero in \(C^1(K)\). Let \(\chi\) be a smooth function of \(|z|\) equal to one for \(|z|\le\rho/2\) and to zero for \(|z|\ge\rho\). Define \(\varphi'\) as \(\Phi'_\epsilon\) on \(B_{\rho/2}\), as \(\varphi+d(\chi\kappa_\epsilon)\) on \(K\) and as \(\varphi\) outside \(B_\rho\). This is a smooth closed form, since near \(|z|=\rho/2\) it equals \(\varphi+d\kappa_\epsilon=\varphi_\epsilon=\Phi'_\epsilon\). On \(K\) it differs from \(\varphi\) by \(\chi(\varphi_\epsilon-\varphi)+d\chi\wedge\kappa_\epsilon\), which tends to zero uniformly, and \(\varphi\) tames \(J_0\) uniformly on the compact set \(K\). So \(\varphi'\) tames \(J_0\) for small \(\epsilon\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:positivity}]
+Given \(r\), apply Theorem~\ref{thm:removal} with \(\rho<r\) and let \(\theta'\) be a primitive of \(\varphi'\) on the ball. Near \(S_r\) the forms \(\theta'\) and \(\theta\) differ by an exact form. Hence \(\mathcal A_L(r)=\oint_{L\cap S_r}\theta'=\int_{L\cap B_r}\varphi'>0\), and \(\tfrac12\oint_{S_r}\theta\wedge d\theta=\tfrac12\oint_{S_r}\theta'\wedge d\theta'=\tfrac12\int_{B_r}\varphi'\wedge\varphi'>0\) by Lemma~\ref{lem:types}. Item~3 is \eqref{eq:massratio} with the last statement of Proposition~\ref{prop:mass}.
+\end{proof}
+
+\begin{remark}\label{rem:shell}
+The puncture cannot be replaced by a ball. On a shell there are closed forms taming \(J_0\) with negative helicity on the inner sphere: in the notation of \cite[Section~8.6]{Baker2026QuaternionicAnnularFillings} the helicity of an invariant form is \(\pi\int_{\CP^1}u(2k-u)\,\omega_P\), and on a short shell the functions \(u>0\) and \(k>0\) with equal means can be prescribed freely. By item~2 such a form does not extend to a tame form on a punctured ball. For shells the available test is the quantitative one of \cite[Proposition~8.5]{Baker2026QuaternionicAnnularFillings}.
+\end{remark}
+
+\section{The second puncture of a homotopy sphere}\label{sec:sphere}
+
+\begin{proof}[Proof of Theorem~\ref{thm:test}]
+Shrink \(U'\) so that \(\psi(U')\) is a ball \(B_{r_0}\). The form \((\psi^{-1})^*dA\) is closed on \(B_{r_0}^*\) and tames \(J_0\). Theorem~\ref{thm:removal} gives a closed form \(\varphi'\) on \(B_{r_0}\) taming \(J_0\) and equal to it outside \(B_\rho\). Let \(\Phi\) be \(dA\) outside \(\psi^{-1}(B_\rho)\) and \(\psi^*\varphi'\) inside. It is a closed two-form on \(X\) with \(\Phi\wedge\Phi>0\) by Lemma~\ref{lem:types}, because \(\psi\) preserves orientation. Since \(H^2(X)=0\), \(\Phi=dA_1\). On the complement of \(\psi^{-1}(\overline{B_\rho})\) in \(X\), which has the homology of a three-sphere, \(A_1-A\) is closed, hence equal to \(dg\); with a cutoff \(\chi\) that is one outside \(\psi^{-1}(B_{2\rho})\) and zero near \(\psi^{-1}(\overline{B_\rho})\), the form \(A'=A_1-d(\chi g)\) is a filling that equals \(A\) outside \(\psi^{-1}(B_{2\rho})\). The recognition theorem gives \(M\cong S^4\).
+\end{proof}
+
+Corollary~\ref{cor:adverse} is the contrapositive, together with the fact that an integral homology sphere with nontrivial fundamental group has no filling. For Corollary~\ref{cor:reformulation}, on \(S^4\) the restriction of the standard filling is a twice-punctured solution that tames the complex structure of an affine chart at \(q\).
+
+\begin{corollary}[One-point reduction]\label{cor:onepoint}
+Let \(J\) be an almost complex structure on \(X\), equal to the standard structure of the end chart on an end tail and integrable near \(q\). If a closed two-form on \(X\setminus\{q\}\) tames \(J\) and equals \(\kappa\omega_1\) on an end tail, then a closed two-form on \(X\) with the same properties tames \(J\). Hence \(M\cong S^4\), and \(J\) has no nonzero compact complex cycle in the sense of \cite[Section~8.5]{Baker2026QuaternionicAnnularFillings}.
+\end{corollary}
+
+\begin{proof}
+In holomorphic coordinates at \(q\) apply Theorem~\ref{thm:removal}. The new form tames \(J\) near \(q\) because \(J=J_0\) there. The last statement is \cite[Proposition~8.8]{Baker2026QuaternionicAnnularFillings}.
+\end{proof}
+
+This answers, for structures integrable near \(q\), the question left open at the end of \cite[Section~8.6]{Baker2026QuaternionicAnnularFillings}, and it extends \cite[Corollary~8.13]{Baker2026QuaternionicAnnularFillings} from holomorphic curves through \(q\) to all compact cycles through \(q\).
+
+\begin{remark}[Structures that are not integrable]\label{rem:nonintegrable}
+Let \(J\) be a smooth almost complex structure near \(q\), in a chart with \(J(0)=J_0\), and let a closed form \(\varphi\) on the punctured ball satisfy \(c(x)|v|^2\le\varphi(v,Jv)\) and \(|\varphi(v,w)|\le C(x)|v||w|\). If \(|x|\,C(x)/c(x)\to0\) as \(x\to0\), then \(\varphi\) tames \(J_0\) near the origin, since \(|J(x)-J_0|\le K|x|\), and Theorem~\ref{thm:removal} applies. Without a bound of this kind the removal problem for a structure that is not integrable is open.
+\end{remark}
+
+\section{The hypercomplex form and the twistor fibration}\label{sec:hypercomplex}
+
+The statements above use one complex structure. A chart carries a two-sphere of constant orthogonal complex structures, the fibre of its twistor fibration, and a real two-form meets all of them at once. This section gives the corresponding form of the filling test. It has three parts: a pointwise description of the structures tamed by a positive two-form, a statement about sections of the twistor fibration over a punctured ball, and a statement about one-forms with values in the imaginary quaternions.
+
+\subsection{Quaternionic notation}
+
+Identify \(\C^2\) with the quaternions \(\HH\) by \((z_1,z_2)\mapsto z_1+z_2\mathbf j\), so that \(x=x_0+x_1\mathbf i+x_2\mathbf j+x_3\mathbf k\) with \(z_1=x_0+ix_1\) and \(z_2=x_2+ix_3\). Let \(\langle v,w\rangle=\operatorname{Re}(v\bar w)\), let \((e_1,e_2,e_3)=(\mathbf i,\mathbf j,\mathbf k)\), and let \(S\) be the unit sphere of the imaginary quaternions. For \(u\in S\) let \(J_u\) be left multiplication by \(u\). These are the constant orthogonal complex structures that induce the orientation of \(\C^2\), and \(J_{\mathbf i}=J_0\). Put
+\[
+ \omega_u(v,w)=\langle uv,w\rangle,\qquad \bar\omega_u(v,w)=\langle vu,w\rangle,\qquad \Omega=\omega_{\mathbf i}\,\mathbf i+\omega_{\mathbf j}\,\mathbf j+\omega_{\mathbf k}\,\mathbf k .
+\]
+The form \(\omega_u\) is the K\"ahler form of \(J_u\). The \(\omega_u\) span the self-dual two-forms and the \(\bar\omega_u\) the anti-self-dual ones; \(\omega_{\mathbf i}=\omega_0\), \(\omega_{\mathbf j}+i\omega_{\mathbf k}=dz_1\wedge dz_2\) and \(\Omega=-\tfrac12\,dx\wedge d\bar x\). Every real two-form on an open set \(U\subset\HH\) is
+\begin{equation}\label{eq:halves}
+ F(v,w)=\langle fv+vg,\,w\rangle
+\end{equation}
+for unique functions \(f,g\colon U\to\operatorname{Im}\HH\), which we call its self-dual and anti-self-dual \emph{halves}: \(F=\sum_af_a\,\omega_{e_a}+\sum_ag_a\,\bar\omega_{e_a}\).
+
+The \emph{twistor space} of \(U\) is \(Z(U)=U\times S\) with its projection to \(U\), the bundle of the structures \(J_u\) \cite{AHS1978}. It has a complex structure for which it is an open subset of \(\CP^3\), the fibres \(L_x=\{x\}\times S\) are projective lines with normal bundle \(\mathcal O(1)\oplus\mathcal O(1)\), and the image of a smooth section \(x\mapsto u(x)\) is a complex surface exactly when the almost complex structure \(J(x)=J_{u(x)}\) is integrable \cite{AHS1978}, \cite[Section~2.6]{SalamonViaclovsky2009Orthogonal}. Such a \(J\) is called an \emph{orthogonal complex structure} of \(U\), and the projection of the surface onto \((U,J)\) is then a biholomorphic map.
+
+\begin{lemma}[The tamed disc]\label{lem:disc}
+Let \(F\) be a two-form at a point of \(\HH\) with halves \(f\) and \(g\). For \(v\in\HH\) and \(u\in S\),
+\begin{equation}\label{eq:hyperform}
+ F(v,\mathbf iv)\,\mathbf i+F(v,\mathbf jv)\,\mathbf j+F(v,\mathbf kv)\,\mathbf k=|v|^2f+vg\bar v,\qquad F(v,J_uv)=\bigl\langle u,\ |v|^2f+vg\bar v\bigr\rangle .
+\end{equation}
+Consequently:
+\begin{enumerate}
+\item the left side of the first equation maps the unit sphere onto the round sphere with centre \(f\) and radius \(|g|\);
+\item \(F\wedge F=2\,(|f|^2-|g|^2)\,dV\);
+\item \(F\) tames \(J_u\) if and only if \(\langle u,f\rangle>|g|\).
+\end{enumerate}
+The set of \(u\in S\) for which \(F\) tames \(J_u\) is therefore the open spherical disc with centre \(f/|f|\) and angular radius \(\arccos(|g|/|f|)\), and it is nonempty exactly when \(F\wedge F>0\).
+\end{lemma}
+
+\begin{proof}
+We have \(\langle fv,uv\rangle=\operatorname{Re}(fv\bar v\bar u)=|v|^2\langle f,u\rangle\) and \(\langle vg,uv\rangle=\operatorname{Re}(vg\bar v\bar u)=\langle vg\bar v,u\rangle\). This is the second equation, and the first is its case \(u=e_a\). For a unit quaternion \(v\) the map \(g\mapsto vg\bar v\) is a rotation of \(\operatorname{Im}\HH\), and every rotation occurs, which gives (1). The basic forms satisfy \(\omega_{e_a}\wedge\omega_{e_b}=2\delta_{ab}\,dV\), \(\bar\omega_{e_a}\wedge\bar\omega_{e_b}=-2\delta_{ab}\,dV\) and \(\omega_{e_a}\wedge\bar\omega_{e_b}=0\), which gives (2). By (1) the minimum of \(F(v,J_uv)\) over unit vectors \(v\) is \(\langle u,f\rangle-|g|\), which gives (3).
+\end{proof}
+
+So a two-form of positive square is the same thing, pointwise, as a nonempty round disc in the twistor line. In the normalization of the series, in which a self-dual form has \(F\wedge F=|F|^2dV\), the radius of the disc is \(\arccos(|F^-|/|F^+|)\). For \(F=dA\) the quotient \(|d^-A|/|d^+A|\) compares the two halves that the transfer operator of \cite{Baker2026SelfDualPoleMaster} exchanges; it plays the part of a Beltrami coefficient, and positivity of \(dA\) says that it is less than one.
+
+\begin{remark}[The hypercomplex form of a one-form]\label{rem:potentials}
+Let \(A=\sum_\mu A_\mu\,dx_\mu\) be a one-form on \(U\) and \(a=A_0+A_1\mathbf i+A_2\mathbf j+A_3\mathbf k\). The quaternion-valued one-form
+\[
+ \mathcal A(v)=A(v)+A(\mathbf iv)\,\mathbf i+A(\mathbf jv)\,\mathbf j+A(\mathbf kv)\,\mathbf k=a\,\bar v
+\]
+is the hypercomplex form of \(A\) that the series uses for boundary primitives, in the appendix on quaternionic potentials of \cite{Baker2026LastTwistedZeroCircle}, following Widdows \cite{Widdows2000QuaternionAlgebraicGeometry}. Its real part is \(A\), the real part of its curvature \(d\mathcal A=da\wedge d\bar x\) is \(dA\), and the self-dual part of \(d\mathcal A\) is \(-(\tfrac12\operatorname{div}A+f)\,\Omega\), where \(f\) is the self-dual half of \(dA\). If \(a=D_R\Psi=\partial_0\Psi+\sum_\ell(\partial_\ell\Psi)\,e_\ell\) for a quaternion-valued potential \(\Psi\), which can be arranged on a ball by the proposition of that appendix, then \(\operatorname{div}A=\Delta\operatorname{Re}\Psi\) and
+\[
+ f=\tfrac12\,\Delta\operatorname{Im}\Psi,\qquad (d\mathcal A)^+=-\tfrac12\,(\Delta\Psi)\,\Omega .
+\]
+The centre of the tamed disc of \(dA\) is thus the direction of the Laplacian of the imaginary part of the potential. In \cite[Section~5]{Baker2026QuaternionicAnnularFillings} the one-form is encoded by \(\bar a\), and the two halves of its curvature are \(-2f=\operatorname{Im}D_L\bar a\) and \(-2g=\operatorname{Im}D_R\bar a\), where \(D_L\bar a=\partial_0\bar a+\sum_\ell e_\ell\,\partial_\ell\bar a\). The check script of the round verifies these identities.
+\end{remark}
+
+\subsection{The canonical extension}
+
+The form \(\varphi'\) of Theorem~\ref{thm:removal} was built with one complex structure. We show that near the puncture it is the regularization of a current that does not depend on that structure. Let \(\eta_\delta\) be the cutoffs of the proof of Proposition~\ref{prop:residue}.
+
+\begin{lemma}\label{lem:f1}
+Let \(\omega=i\sum_{j,k}h_{j\bar k}\,dz_j\wedge d\bar z_k\) be a positive \((1,1)\)-form on \(B_{r_0}^*\) with \(\partial\dbar\omega^0=0\) on \(B_{r_0}\) and \(\mu(B_r)\le Cr^2\), and let \(r_1<r_0\). There is a distribution \(f_1\) on \(B_{r_1}\) such that
+\[
+ \dbar(f_1\,dz_1\wedge dz_2)=-\partial\omega^0\quad\text{on }B_{r_1},\qquad |\langle f_1,\eta_\delta b\rangle|\le C_b\,\delta^2
+\]
+for every smooth function \(b\) on \(B_{r_1}\) and all small \(\delta\).
+\end{lemma}
+
+\begin{proof}
+For a function \(f\) the equation \(\dbar(f\,dz_1\wedge dz_2)=-\partial\omega\) reads
+\begin{equation}\label{eq:rho}
+ \frac{\partial f}{\partial\bar z_k}=\rho_k:=-i\Bigl(\frac{\partial h_{2\bar k}}{\partial z_1}-\frac{\partial h_{1\bar k}}{\partial z_2}\Bigr),\qquad k=1,2 .
+\end{equation}
+Let \(\theta\) be a cutoff equal to one on \(B_{r_1'}\) for some \(r_1<r_1'<r_0\), let \(w_{jk}=\theta h^0_{j\bar k}\in L^1(\C^2)\), and let \(E=-(4\pi^2|x|^2)^{-1}\) be the fundamental solution of the Laplacian \(\Delta=4\sum_k\partial^2/\partial z_k\partial\bar z_k\). Put
+\[
+ f_1^0=-4i\sum_k\Bigl(\frac{\partial^2E}{\partial z_k\partial z_1}*w_{2k}-\frac{\partial^2E}{\partial z_k\partial z_2}*w_{1k}\Bigr).
+\]
+On \(B_{r_1'}\) we have \(\Delta f_1^0=4\sum_k\partial\rho_k/\partial z_k\), with \(\rho_k\) formed from \(h^0\) in the sense of distributions, and the hypothesis \(\partial\dbar\omega^0=0\) says that \(\rho=\sum_k\rho_k\,d\bar z_k\) is \(\dbar\)-closed there. Hence the distributions \(e_k=\partial f_1^0/\partial\bar z_k-\rho_k\) satisfy
+\[
+ \Delta e_k=4\sum_l\frac{\partial}{\partial z_l}\Bigl(\frac{\partial\rho_l}{\partial\bar z_k}-\frac{\partial\rho_k}{\partial\bar z_l}\Bigr)=0\quad\text{on }B_{r_1'} .
+\]
+They are harmonic functions, the form \(e=\sum_ke_k\,d\bar z_k\) is smooth and \(\dbar\)-closed, and Dolbeault's lemma gives a smooth function \(G\) with \(\dbar G=e\) on \(B_{r_1}\). Let \(f_1=f_1^0-G\).
+
+For the estimate, \(\partial^2|x|^{-2}/\partial z_k\partial z_l=2\bar z_k\bar z_l|x|^{-6}\). So \(f_1^0\) is a sum of convolutions \(K*w\) with kernels \(K\) that are smooth off the origin, homogeneous of degree \(-4\) and of mean zero on spheres, taken as principal values. No multiple of \(\delta_0\) occurs, because \(\bar z_k\bar z_l\) has mean zero on spheres. Let \(b_\delta=\eta_\delta b\). It is supported in \(B_{2\delta}\), with \(|b_\delta|\le C\) and \(|\nabla b_\delta|\le C/\delta\). Let \(K^t(x)=K(-x)\). For \(|x|\ge4\delta\) we have \(|K^t*b_\delta(x)|\le C|x|^{-4}\delta^4\). For \(|x|<4\delta\) the mean-zero property gives
+\[
+ K^t*b_\delta(x)=\int_{|y-x|\le6\delta}K^t(x-y)\,\bigl(b_\delta(y)-b_\delta(x)\bigr)\,dy ,
+\]
+which is bounded by \(C\delta^{-1}\int_{|t|\le6\delta}|t|^{-3}\,dt=C'\). The coefficients of \(\omega\) are bounded by its trace, so
+\[
+ |\langle K*w,b_\delta\rangle|=\Bigl|\int w\,(K^t*b_\delta)\Bigr|\le C\mu(B_{4\delta})+C\delta^4\int_{|x|\ge4\delta}|x|^{-4}\,d\mu\le C''\delta^2 ,
+\]
+where the last integral is at most \(C\delta^{-2}\) by integration by parts in the radius and \(\mu(B_r)\le Cr^2\). Finally \(\langle G,b_\delta\rangle=O(\delta^4)\).
+\end{proof}
+
+\begin{proposition}[Canonical extension]\label{prop:canonical}
+Let \(\varphi\) be a closed two-form on \(B_{r_0}^*\) that tames \(J_u\) for some \(u\in S\).
+\begin{enumerate}
+\item There is exactly one closed current \(\varphi^\natural\) on \(B_{r_0}\) that restricts to \(\varphi\) on \(B_{r_0}^*\) and satisfies \(\langle\varphi^\natural,\eta_\delta\tau\rangle\to0\) as \(\delta\to0\) for every smooth two-form \(\tau\) with compact support in \(B_{r_0}\).
+\item The \((1,1)\) part of \(\varphi^\natural\) for \(J_u\) is the extension by zero of the \((1,1)\) part of \(\varphi\) for \(J_u\).
+\item For \(0<\epsilon<r_0\) the form \(\varphi^\natural*\varrho_\epsilon\) is smooth and closed on \(B_{r_0-\epsilon}\), tames \(J_u\) there, and equals \(\varphi*\varrho_\epsilon\) on \(\{\epsilon<|x|<r_0-\epsilon\}\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Uniqueness.} The difference \(T\) of two such currents is supported at the origin. Since \(\eta_\delta=1\) near the origin, \(\langle T,\eta_\delta\tau\rangle=\langle T,\tau\rangle\) for every \(\delta\), and letting \(\delta\to0\) gives \(T=0\).
+
+\emph{Existence.} Left multiplication by a unit quaternion \(c\) with \(cu\bar c=\mathbf i\) is an isometry that carries \(J_u\) to \(J_0\) and preserves the cutoffs, so we may assume \(u=\mathbf i\). Let \(\omega=\varphi^{1,1}\) and \(\varphi^{2,0}=f\,dz_1\wedge dz_2\). The hypotheses of Lemma~\ref{lem:f1} hold by Corollary~\ref{cor:pluriclosed} and \eqref{eq:massratio}; let \(f_1\) be the distribution it gives on \(B_{r_1}\). On \(B_{r_1}^*\) the difference \(f-f_1\) is annihilated by \(\dbar\). It is therefore a holomorphic function, and by Hartogs' theorem it extends to a holomorphic function \(H\) on \(B_{r_1}\). Let \(\varphi^\natural\) be \(\varphi\) on \(B_{r_0}^*\) and
+\[
+ (f_1+H)\,dz_1\wedge dz_2+\omega^0+\overline{(f_1+H)\,dz_1\wedge dz_2}
+\]
+on \(B_{r_1}\). The two definitions agree on \(B_{r_1}^*\). The current is closed by \eqref{eq:closed}, which holds for currents. It satisfies the limit condition: the pairing of \(\omega^0\) with \(\eta_\delta\tau\) is at most \(C\mu(B_{2\delta})\), that of \(H\) is \(O(\delta^4)\), and that of \(f_1\) is \(O(\delta^2)\) by the lemma. Statement (2) holds by construction. For (3), convolution commutes with \(d\) and with the decomposition into types, the \((1,1)\) part of \(\varphi^\natural*\varrho_\epsilon\) is the positive definite form \(\omega^0*\varrho_\epsilon\), and for \(|x|>\epsilon\) the convolution involves only \(\varphi\).
+\end{proof}
+
+For \(u=\mathbf i\) the form \(\varphi^\natural*\varrho_\epsilon\) is the form \(\Phi'_\epsilon\) of the proof of Theorem~\ref{thm:removal}, since both are closed, have the same \((1,1)\) part and agree on a shell.
+
+\begin{corollary}\label{cor:linear}
+Let \(\mathcal D\) be the set of closed two-forms on \(B_{r_0}^*\) that have an extension as in Proposition~\ref{prop:canonical}(1). Then \(\mathcal D\) is a vector space, the map \(\varphi\mapsto\varphi^\natural\) is linear on it, and \(\mathcal D\) contains every closed two-form that tames some \(J_u\). For \(\varphi\in\mathcal D\) and \(0<\epsilon<r_0\) the smooth closed form \(\varphi^\natural*\varrho_\epsilon\) tames every \(J_u\) that \(\varphi\) tames.
+\end{corollary}
+
+\begin{proof}
+A linear combination of extensions is an extension of the linear combination with the same two properties, and extensions are unique. If \(\varphi\) tames \(J_u\), the extension that the proposition constructs with this \(u\) is \(\varphi^\natural\) by uniqueness, and (3) applies to it.
+\end{proof}
+
+\begin{theorem}[Simultaneous removal]\label{thm:simultaneous}
+Let \(\varphi_1,\varphi_2,\varphi_3\) be closed two-forms on \(B_{r_0}^*\) such that \(\varphi_u=\sum_au_a\varphi_a\) tames \(J_u\) for every \(u\in S\). For every \(\rho\in(0,r_0)\) there are closed two-forms \(\varphi_1',\varphi_2',\varphi_3'\) on \(B_{r_0}\), equal to \(\varphi_1,\varphi_2,\varphi_3\) outside \(B_\rho\), such that \(\varphi'_u=\sum_au_a\varphi'_a\) tames \(J_u\) on \(B_{r_0}\) for every \(u\in S\).
+\end{theorem}
+
+\begin{proof}
+Each \(\varphi_a\) tames \(J_{e_a}\), so it lies in \(\mathcal D\), and \(\varphi_u^\natural=\sum_au_a\varphi_a^\natural\) by linearity. Repeat the gluing step of the proof of Theorem~\ref{thm:removal} for the three forms, with the same \(\epsilon\), \(\chi\) and \(K\): let \(\varphi_a'\) be \(\varphi_a^\natural*\varrho_\epsilon\) on \(B_{\rho/2}\), \(\varphi_a+d(\chi\kappa_{a,\epsilon})\) on \(K\) and \(\varphi_a\) outside \(B_\rho\), where \(\kappa_{a,\epsilon}\) is the primitive of \(\varphi_a*\varrho_\epsilon-\varphi_a\) given by Lemma~\ref{lem:primitive}, whose construction is linear. On \(B_{\rho/2}\) the form \(\varphi_u'=\varphi_u^\natural*\varrho_\epsilon\) tames \(J_u\) by Corollary~\ref{cor:linear}, for every \(\epsilon\). On \(K\) it differs from \(\varphi_u\) by a form that tends to zero as \(\epsilon\to0\), uniformly in \(x\in K\) and \(u\in S\), and \(\varphi_u(v,J_uv)\) has a positive lower bound on the compact set of all \((x,v,u)\) with \(x\in K\), \(|v|=1\) and \(u\in S\). So for small \(\epsilon\) every \(\varphi'_u\) tames \(J_u\).
+\end{proof}
+
+\begin{remark}\label{rem:matrix}
+Write \(\varphi_a=\sum_b\mathsf F_{ab}\,\omega_{e_b}+\sum_b\mathsf G_{ab}\,\bar\omega_{e_b}\) with matrix functions \(\mathsf F\) and \(\mathsf G\), and \(\boldsymbol\varphi=\varphi_1\mathbf i+\varphi_2\mathbf j+\varphi_3\mathbf k\). By Lemma~\ref{lem:disc} the hypothesis of the theorem is
+\[
+ \langle u,\boldsymbol\varphi(v,uv)\rangle>0\quad(u\in S,\ v\ne0),\qquad\text{that is}\qquad u^{\mathsf T}\mathsf F\,u>|\mathsf G^{\mathsf T}u|\quad(u\in S) .
+\]
+It implies that the Gram matrix \((\varphi_a\wedge\varphi_b)/dV=2(\mathsf F\mathsf F^{\mathsf T}-\mathsf G\mathsf G^{\mathsf T})\) is positive definite. The standard triple has \(\Omega(v,uv)=|v|^2u\). The proof gives more: for a finite-dimensional subspace of \(\mathcal D\) and a compact set of pairs \((\varphi,u)\) in which \(\varphi\) tames \(J_u\), one linear modification inside \(B_\rho\) preserves all these relations.
+\end{remark}
+
+\subsection{Sections of the twistor fibration over a punctured ball}
+
+We return to the setting of Section~\ref{sec:sphere}: \(M\) is an integral homology four-sphere, \(X=M\setminus\{p\}\), \(V=M\setminus\{p,q\}\), and \(A\) is a twice-punctured solution.
+
+\begin{theorem}[Twistor sections]\label{thm:twistor}
+Let \(\psi\colon U\to\HH\) be a smooth orientation preserving chart of \(M\) with \(\psi(q)=0\), and let \(J\) be an orthogonal complex structure of \(\psi(U)\setminus\{0\}\). If \(dA\) tames \(\psi^*J\) on \(U\setminus\{q\}\), then \(J\) extends to an orthogonal complex structure of a neighborhood of the origin, and for every neighborhood \(U'\subset U\) of \(q\) there is a filling \(A'\) with \(A'=A\) outside \(U'\). In particular \(M\cong S^4\).
+\end{theorem}
+
+In the language of Lemma~\ref{lem:disc}: the structures tamed by \(dA\) form an open disc bundle \(\mathcal C(A)\subset Z(\psi(U)\setminus\{0\})\), and the hypothesis is that \(\mathcal C(A)\) contains a complex surface that is a smooth section. The conclusion is that the closure of this surface meets the twistor line of the origin in one point, transversally. Theorem~\ref{thm:test} is the case of a constant section. No condition is imposed on \(J\) at the puncture.
+
+\begin{proof}
+Work in the chart, on a ball \(B=B_{r_0}\subset\psi(U')\), and write \(F\) for \(dA\) there. Let \(W=Z(B)\), let \(L_0\) be the twistor line of the origin, and let \(\Sigma\subset W\setminus L_0\) be the image of the section defined by \(J\), a closed complex surface in \(W\setminus L_0\). The line \(L_0\) is a smooth real surface, so its Hausdorff measure of dimension three is zero, and by Shiffman's theorem \cite{Shiffman1968Removal} the closure \(\bar\Sigma\) of \(\Sigma\) in \(W\) is an analytic set of pure dimension two. Let \(s\) be the canonical section of the line bundle \([\bar\Sigma]\) on \(W\). For \(x\ne0\) the line \(L_x\) meets \(\bar\Sigma\) in the single point \((x,J(x))\), transversally, so \([\bar\Sigma]\) has degree one on \(L_x\). The twistor lines are homologous in \(W\), so the degree on \(L_0\) is also one. The set \(\bar\Sigma\cap L_0\) is not empty, because \(\bar\Sigma\) is closed and the fibres are compact.
+
+\emph{First case: \(s\) does not vanish identically on \(L_0\).} Then \(s|_{L_0}\) has exactly one zero \(z_0\), and it is simple. So \(\bar\Sigma\cap L_0=\{z_0\}\), and \(\bar\Sigma\) is smooth at \(z_0\) and transverse to \(L_0\). The projection therefore maps a neighborhood \(O\) of \(z_0\) in \(\bar\Sigma\) diffeomorphically onto a neighborhood of the origin. Since \(\bar\Sigma\) is closed and the fibres are compact, \(\bar\Sigma\cap Z(B_\delta)\subset O\) for small \(\delta\). Hence \(\bar\Sigma\cap Z(B_\delta)\) is the image of a smooth section over \(B_\delta\), which extends \(J\). The extension is integrable, since its Nijenhuis tensor is continuous and vanishes off the origin. By the Newlander--Nirenberg theorem \cite{Hormander1990Several} there are holomorphic coordinates for it at the origin, and in the resulting chart of \(M\) the form \(dA\) tames the standard structure on a punctured neighborhood of \(q\). Theorem~\ref{thm:test} gives the filling.
+
+\emph{Second case: \(L_0\subset\bar\Sigma\).} We show that this does not occur. The derivative of \(s\) along \(L_0\) is a section of \(N^*\otimes[\bar\Sigma]|_{L_0}\), where \(N\cong\mathcal O(1)\oplus\mathcal O(1)\) is the normal bundle of \(L_0\). This bundle is trivial of rank two, so the derivative is constant. Suppose it is zero. Then \(\bar\Sigma\) has multiplicity at least two at every point \(z\) of \(L_0\). A projective line \(L'\ne L_0\) through \(z\) and close to \(L_0\) lies in \(W\) and is homologous to \(L_0\), so \([\bar\Sigma]\) has degree one on it, while \(s|_{L'}\) vanishes to order at least two at \(z\) unless \(L'\subset\bar\Sigma\). So all these lines lie in \(\bar\Sigma\). They cover an open subset of \(W\), which contradicts the dimension of \(\bar\Sigma\). Hence the derivative of \(s\) vanishes nowhere on \(L_0\): the surface \(\bar\Sigma\) is smooth near \(L_0\), and the normal bundle of \(L_0\) in \(\bar\Sigma\) is the kernel of a surjection \(\mathcal O(1)\oplus\mathcal O(1)\to\mathcal O(1)\) with constant coefficients, which is \(\mathcal O(1)\).
+
+Let \(t\) be the canonical section of the line bundle \([L_0]\) on a neighborhood \(N_0\) of \(L_0\) in \(\bar\Sigma\). The restriction of \([L_0]\) to \(L_0\) is the normal bundle \(\mathcal O(1)\), so there is a Hermitian metric \(h_0\) on \([L_0]\) whose curvature form is positive on the tangent lines of \(L_0\). Put \(h=h_0\exp(-C|t|^2_{h_0})\). Its curvature form is that of \(h_0\) plus \(C\,i\partial\dbar|t|^2_{h_0}\), and at the points of \(L_0\) the second term is semipositive, zero on the tangent line of \(L_0\) and positive on every other complex line, because \(t\) vanishes to first order. For large \(C\) the curvature form of \(h\) is therefore positive at every point of \(L_0\), and then on a neighborhood, which we take to be \(N_0\). The function \(\tau=-\log|t|^2_h\) on \(N_0\setminus L_0\) satisfies \(i\partial\dbar\tau>0\), tends to \(+\infty\) at \(L_0\), and for large \(c\) its level sets \(\{\tau=c\}\) are compact regular hypersurfaces which bound the neighborhoods \(\{\tau>c\}\cup L_0\) of \(L_0\).
+
+The projection maps \(\bar\Sigma\setminus L_0=\Sigma\) biholomorphically onto \((B\setminus\{0\},J)\) and \(L_0\) to the origin, and it is proper. So \(\tau\) becomes a function on a punctured neighborhood of the origin that is strictly plurisubharmonic for \(J\), and for large \(c\) the image \(O_c\) of \(\{\tau>c\}\cup L_0\) is an open neighborhood of the origin with compact closure and boundary \(N_c=\{\tau=c\}\). Near \(N_c\) the complement of \(O_c\) is \(\{\tau\le c\}\). Hence \(N_c\) is strictly pseudoconvex for \(J\) as boundary of the complement of \(O_c\): its field \(\xi\) of \(J\)-complex lines is a contact structure, positive for that boundary orientation. The form \(F\) is positive on \(\xi\) because it tames \(J\). In \(M\), the hypersurface \(\psi^{-1}(N_c)\) and a marked end sphere bound a compact region, and by \cite[Proposition~8.2]{Baker2026QuaternionicAnnularFillings}, which rests on McDuff's theorem \cite{McDuff1991ContactBoundaries} on symplectic manifolds with a standard convex boundary sphere, no such contact structure exists.
+\end{proof}
+
+\begin{remark}\label{rem:polar}
+The second case is excluded by the standard end at \(p\) and not by a local argument. Let \(\iota(x)=x^{-1}\) be quaternionic inversion and \(J_{\rm pol}=\iota^*J_0\). This is an orthogonal complex structure of \(\HH\setminus\{0\}\), equal to \(J_{u(x)}\) with \(u(x)=x\mathbf ix^{-1}\), which takes every value on every sphere about the origin. Its section is the complement of \(L_0\) in a plane of \(\CP^3\), and it does not extend over the origin. The closed form \(\iota^*\omega_0\) on a punctured ball has positive square and tames it. The helicity of this form on the spheres about the origin is negative, so by Theorem~\ref{thm:positivity}(2), applied after a rotation, it tames no \(J_u\) on any punctured ball. Salamon and Viaclovsky \cite[Theorem~1.3]{SalamonViaclovsky2009Orthogonal} prove the corresponding global statement: an orthogonal complex structure of class \(C^1\) on the complement in \(\R^4\) of a closed set of zero one-dimensional Hausdorff measure is the image of \(J_0\) under a conformal map, and is either constant or defined exactly off one point. The second case also follows from a degree count that does not use the theorem of McDuff: the class in \(\pi_3(S^2)\) of a structure tamed by \(dA\) is zero at \(q\), because the classes at the two punctures add up to one and the class at \(p\) is one, while a structure whose surface contains \(L_0\) has class one \cite[Theorem~5.5, Proposition~5.6 and Corollary~5.7]{Baker2026QuaternionicLines}.
+\end{remark}
+
+\subsection{Triples}
+
+Let \(\Omega_\infty\) be the form \(\Omega\) of the end chart at \(p\), so that its \(\mathbf i\)-component is \(\omega_1\). A \emph{twice-punctured triple} is a one-form \(\mathbf A=A_1\mathbf i+A_2\mathbf j+A_3\mathbf k\) on \(V\) with values in \(\operatorname{Im}\HH\) such that \(d\mathbf A=\kappa\,\Omega_\infty\) on an end tail at \(p\) for a constant \(\kappa>0\), and such that for every \(u\in S\) the real two-form \(dA_u=\langle u,d\mathbf A\rangle\) has positive square on \(V\). A \emph{filling triple} is such a form on all of \(X\). Each component \(A_u=\langle u,\mathbf A\rangle\) of a twice-punctured triple is a twice-punctured solution for the end chart turned by a unit quaternion, and at each point the three curvatures span a three-plane of two-forms on which the wedge product is positive definite.
+
+\begin{theorem}[Triples at the second puncture]\label{thm:triples}
+Let \(M\) be an integral homology four-sphere and \(p\ne q\) two of its points.
+\begin{enumerate}
+\item \(M\) has a twice-punctured triple.
+\item Let \(\mathbf A\) be a twice-punctured triple and \(\psi\colon U\to\HH\) a smooth orientation preserving chart with \(\psi(q)=0\). Suppose that
+\begin{equation}\label{eq:triple-tame}
+ \bigl\langle u,\ d\mathbf A(v,\psi^*J_u\,v)\bigr\rangle>0
+\end{equation}
+for every \(u\in S\) and every nonzero tangent vector \(v\) at every point of \(U\setminus\{q\}\). Then for every neighborhood \(U'\subset U\) of \(q\) there is a filling triple \(\mathbf A'\) with \(\mathbf A'=\mathbf A\) outside \(U'\).
+\item Let \(\mathbf A'\) be a filling triple. There is exactly one conformal class \(c\) on \(X\) for which its three curvatures are self-dual, and \(c\) extends smoothly over \(p\). The three curvatures are a basis of the space of pole forms of \((M,c,p)\) in the sense of \cite{Baker2026SelfDualPoleMaster}, and every nonzero pole form of \((M,c,p)\) is free of zeros. The map \((x,u)\mapsto dA'_u(x)/|dA'_u(x)|\) is a diffeomorphism of \(X\times S\) onto the twistor space of \((X,c)\). Finally \(M\cong S^4\).
+\item On \(S^4\) the standard triple, with curvature \(\Omega\) on \(X=\HH\), is a filling triple, and it satisfies \eqref{eq:triple-tame} in an affine chart at \(q\). If \(\pi_1(M)\ne1\), then \(M\) has no filling triple, and no twice-punctured triple satisfies \eqref{eq:triple-tame} for any chart.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) The proof of \cite[Theorem~2.2]{Baker2026QuaternionicAnnularFillings} applies with three forms in place of one; on homology spheres its ingredients hold by \cite[Proposition~8.1]{Baker2026QuaternionicAnnularFillings}. That proof extends the frame of the end chart to an oriented tangent frame of \(X\) which is unchanged on a held end tail. Transporting by this frame the three constant forms that represent \(\kappa\,\Omega_\infty\) in the end frame gives two-forms \(\Omega_1,\Omega_2,\Omega_3\) on \(X\) which agree with the components of \(\kappa\,\Omega_\infty\) on the tail. At each point they are the images of the three standard forms under one linear isomorphism, so every \(\sum_au_a\Omega_a\) with \(u\in S\) has positive square. Consider, on first jets of triples of one-forms of \(V\), the relation that the square of \(\sum_ac_a\,dA_a\) is nonzero for every \(c\ne0\). It is open, and invariant under all diffeomorphisms of \(V\). Taking for each component the formal section used in that proof, with derivative part \(\operatorname{Sym}(\nabla a_{0,a})+\tfrac12\Omega_a\), gives a formal solution that is genuine near the held tail. The relative theorem for open invariant relations \cite{EliashbergMishachev2002HPrinciple}, with the exit to infinity at \(q\), gives a genuine solution that agrees with the prescribed primitives near the tail and is homotopic to the formal one within the relation. The squares are positive for the formal solution and never vanish along the homotopy, so they are positive for the genuine one.
+
+(2) Shrink \(U'\) so that \(\psi(U')\) is a ball \(B_{r_0}\). The forms \(\varphi_a=(\psi^{-1})^*dA_a\) satisfy the hypothesis of Theorem~\ref{thm:simultaneous}. Let \(\varphi_a'\) be the forms it gives for some \(\rho<r_0/2\), and let \(\Phi_a\) be \(dA_a\) outside \(\psi^{-1}(B_\rho)\) and \(\psi^*\varphi_a'\) inside. These forms are closed on \(X\), and \(\sum_au_a\Phi_a\) has positive square for every \(u\in S\): inside because it tames \(\psi^*J_u\), outside because it is \(dA_u\). Primitives \(A_a'\) that agree with \(A_a\) outside \(\psi^{-1}(B_{2\rho})\) are found as in the proof of Theorem~\ref{thm:test}.
+
+(3) Let \(P\) be the bundle spanned by the three curvatures. It has rank three and the wedge product is positive definite on it. A subbundle of the two-forms with these properties is the bundle of self-dual forms of exactly one conformal class \cite{DonaldsonKronheimer1990,Donaldson2006TwoForms}. On the end tail \(P\) is spanned by the forms \(\omega_u\) of the end chart, so \(c\) is the class of the Euclidean metric of that chart, which is conformal to a smooth metric near \(p\) by inversion. The curvatures are closed, self-dual for \(c\), and constant in the end chart, hence of order \(d(p,\cdot)^{-4}\) for a smooth metric near \(p\). So they are pole forms. They are linearly independent, and the space of pole forms has dimension three \cite[Proposition~1.2]{Baker2026SelfDualPoleMaster}. A nonzero pole form is therefore a positive multiple of some \(dA'_u\), which has positive square. On each fibre the map of the statement is the radial projection of a linear isomorphism of \(\R^3\) onto \(P_x\), and the unit sphere bundle of \(P\) is the twistor space of \((X,c)\). The last assertion is \cite[Proposition~1.3]{Baker2026SelfDualPoleMaster}.
+
+(4) For the standard triple \(\Omega(v,uv)=|v|^2u\), and translations preserve \(\Omega\) and the structures \(J_u\). The remaining assertions follow from (2) and (3).
+\end{proof}
+
+By (3), a filling triple is the same thing as a conformal class and a point for which the space of pole forms has rank three at every point of \(X\), after the modification of the end used in the recognition theorem. So the statement that every homotopy four-sphere has a filling triple is a further reformulation of the conjecture, with three forms in place of one; it asks for more than the reformulation with one zero-free pole form and is not known to be easier or harder. The sphere map of a filling triple is a global chart of the twistor fibration. It is conformal on the fibres exactly when the Gram matrix of the triple is a multiple of the identity.
+
+\section{Relation to the literature}\label{sec:literature}
+
+The session searched the web on 1 December 2026 and read the sources below through a web reader that returns summaries of the arXiv files; no proof in them was read line by line. The repository's source receipt records each reading.
+
+For K\"ahler forms the extension across a point is due to Miyaoka \cite{Miyaoka1974Extension}, as cited in \cite{AngellaOtiman2023Compatibility}; this source was not opened. Closed forms taming a complex structure are called Hermitian-symplectic by Streets and Tian \cite{StreetsTian2010Pluriclosed}. Angella and Otiman \cite[Proposition~4.7]{AngellaOtiman2023Compatibility} prove that a complex manifold carries a Hermitian-symplectic structure if its blow-up at a point does. As summarized by the reader, their proof extends the \((1,1)\) part across the point by a theorem of Fino and Tomassini on pluriclosed metrics \cite[Theorem~4.3]{FinoTomassini2009Blowups} and then uses that the blow-down map induces an isomorphism on \(H^{2,1}_{\dbar}\). Fino and Tomassini rely on the extension theorem of Alessandrini and Bassanelli for positive \(\partial\dbar\)-closed currents \cite{AlessandriniBassanelli1993Extension}, which was not opened.
+
+Theorem~\ref{thm:removal} differs from these statements in two ways. It concerns an arbitrary closed tame form on a punctured ball and not one that comes from a blow-up, and it keeps the form unchanged outside a small ball, which the application in Section~\ref{sec:sphere} needs. Its proof is self-contained apart from Dolbeault's lemma and Hartogs' theorem.
+
+One point should be checked against the primary text. The summary of \cite[Proposition~4.4]{FinoTomassini2009Blowups} states that a pluriclosed metric on a punctured ball of \(\C^n\), \(n\ge2\), can be replaced by one on the ball that agrees with it near the boundary, the residue being excluded by a support theorem for normal currents. In complex dimension two a current \(c\,\delta_0\) of top degree is not excluded by its support, and Example~\ref{ex:hopf} gives a pluriclosed metric with \(c\ne0\) for which no such replacement exists. Either the summary misstates the proposition or the case \(n=2\) needs the vanishing of the residue as a hypothesis. This does not affect the results quoted above for forms that come from a closed two-form, for which the residue vanishes by Corollary~\ref{cor:pluriclosed}.
+
+For Section~\ref{sec:hypercomplex}, the twistor space and the correspondence between orthogonal complex structures and complex surfaces transverse to the twistor lines are classical \cite{AHS1978}. Salamon and Viaclovsky \cite{SalamonViaclovsky2009Orthogonal} classify the orthogonal complex structures defined off small closed subsets of \(\R^4\), and their use of Shiffman's theorem is the model for the proof of Theorem~\ref{thm:twistor}. Their paper was read through the same web reader, in a rendering that lacked parts of its second section. The statement of Shiffman's theorem \cite{Shiffman1968Removal} was taken from citations of it, and the paper was not opened. A triple of closed two-forms that spans a positive three-plane at each point is a hypersymplectic structure in the sense of Donaldson \cite{Donaldson2006TwoForms}, whose paper was not opened; a filling triple is such a structure on the puncture with the flat end. The quaternionic formalism of Remark~\ref{rem:potentials} is that of Widdows as it is used in the series. Theorems~\ref{thm:twistor} and~\ref{thm:triples} were not found in these sources, and no search beyond them was made.
+
+\section{Limits and open questions}\label{sec:limits}
+
+\begin{enumerate}
+\item \emph{Evidence.} All statements are working statements of one session. The check script of the round verifies the type identities, the mass identity in two examples and the three values of Example~\ref{ex:hopf}; it tests formulas and not the theorems. A second script verifies the quaternionic identities of Section~\ref{sec:hypercomplex}, with the same limitation.
+\item \emph{No use of simple connectivity.} Theorem~\ref{thm:test} decides when a given solution can be filled, by a local condition. It does not produce a solution that satisfies the condition. By \cite[Proposition~8.1]{Baker2026QuaternionicAnnularFillings} solutions exist on homology spheres with nontrivial fundamental group, and there Corollary~\ref{cor:adverse} applies to all of them. A construction of a tame solution on every homotopy sphere would have to fail on those inputs, including the one whose group has no finite quotient.
+\item \emph{Structures that are not integrable.} See Remark~\ref{rem:nonintegrable}.
+\item \emph{The cone of tamed structures.} A twice-punctured solution tames a contractible set of almost complex structures on \(V\). Corollary~\ref{cor:adverse} says that on a nonstandard input none of them extends over \(q\) to a structure that is integrable near \(q\). The homotopy class of these structures near \(q\) does extend. What geometric quantity of the solution obstructs the extension is not known.
+\item \emph{Directional densities.} The limits \(\lim_{r\to0}\mathcal A_L(r)\ge0\) exist. Whether they agree for almost every line, as they do for K\"ahler forms, was not examined.
+\item \emph{Higher dimension.} In \(\C^n\) with \(n\ge3\) the same proof should apply, with no residue; this was not written out.
+\item \emph{The hypercomplex statements.} Lemma~\ref{lem:f1} rests on a bound for singular integrals that is written out in its proof. Theorem~\ref{thm:twistor} uses Shiffman's theorem and, in its second case, \cite[Proposition~8.2]{Baker2026QuaternionicAnnularFillings}, whose import from McDuff was taken from a secondary statement; neither was read in the primary source. A second argument for the second case, which does not use that import, is \cite[Corollary~5.7]{Baker2026QuaternionicLines}. The theorem concerns structures that are orthogonal for the Euclidean metric of a chart. For a metric that is not conformally flat near \(q\) the twistor space is not a complex manifold, and the argument does not apply. Condition \eqref{eq:triple-tame} asks more of each component of a triple than Theorem~\ref{thm:test} asks of one solution. Whether a triple whose components satisfy Theorem~\ref{thm:test} separately, for unrelated charts, can be filled as a triple was not examined.
+\item \emph{The controls, again.} Twice-punctured triples exist on integral homology spheres with nontrivial fundamental group. There every one of them violates \eqref{eq:triple-tame} near \(q\) in every chart, and no disc bundle \(\mathcal C(A)\) contains a complex surface that is a section over a punctured ball about \(q\).
+\end{enumerate}
+
+\begingroup
+\small
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\endgroup
+\end{document}

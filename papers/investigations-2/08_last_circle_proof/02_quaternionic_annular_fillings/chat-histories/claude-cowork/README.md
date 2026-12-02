@@ -38,6 +38,19 @@ from a planned answer, and do not hand-edit a registered record.
      [11](../../../../11_contact_convexity_and_open_books/README.md). The
      session also wrote the repository's
      [list of traps](../../../../../../AVOID.md).
+     In later turns it ran a first round in each of the two new
+     sub-investigations, with a draft manuscript in each
+     ([10](../../../../10_tame_structures_and_punctures/manuscript/removal_of_a_puncture.tex),
+     [11](../../../../11_contact_convexity_and_open_books/manuscript/presentation_spheres_as_convex_hypersurfaces.tex)),
+     and added Theorems 1.5 and 1.6 to the
+     [master manuscript](../../../../../master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex),
+     the second after a round R02 of sub-investigation 10 on the
+     hypercomplex form of the filling test.
+     On 2 December, at the author's request, it evaluated where that
+     formulation belongs, set up sub-investigation
+     [12](../../../../12_hypercomplex_forms_and_quaternionic_lines/README.md)
+     and wrote its
+     [draft manuscript](../../../../12_hypercomplex_forms_and_quaternionic_lines/manuscript/quaternionic_lines_and_hypercomplex_forms.tex).
    - *Session.* A Claude Cowork cloud session in project Smooth Poincare
      Conjecture 4d with Claude Fable 5.2 (`claude-fable-5-2`, reasoning effort
      max per the session's configuration), started 1 December 2026 at 17:18

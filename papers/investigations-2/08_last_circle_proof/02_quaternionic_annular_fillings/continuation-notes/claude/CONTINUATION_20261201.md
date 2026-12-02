@@ -6,7 +6,7 @@
 
 - **SP4-QAF.** Rounds R01 to R48 are on record, and the overview, plan and register are as the lead left them. The [review](../../reviews/claude/REVIEW_02_QUATERNIONIC_ANNULAR_FILLINGS_20261201.md) found no error. It recommends suspending the analysis of the frozen member (B22, B23): its data are given by an existence theorem, and every step of the universal route so far holds on integral homology spheres with nontrivial fundamental group, where no filling exists.
 - **Manuscript.** Section 8 is new: controls, cuts of contact type, actions of invariant measures, a long tame shell, exact Lagrangian tori, a fixed almost complex structure, positivity at a puncture. It is working and unreplayed. The session's build has 108 pages, 141 labels and 34 cited records, with no warnings. One missing bibliography entry was added.
-- **Where the work continues.** At the author's suggestion the forward plan is in two new sub-investigations, each with its own continuation note and launch prompt: [10, tame structures and punctures](../../../../10_tame_structures_and_punctures/continuation-notes/CONTINUATION.md) and [11, contact convexity and open books](../../../../11_contact_convexity_and_open_books/continuation-notes/CONTINUATION.md).
+- **Where the work continues.** At the author's suggestion the forward plan is in two new sub-investigations, each with its own continuation note and launch prompt: [10, tame structures and punctures](../../../../10_tame_structures_and_punctures/continuation-notes/CONTINUATION.md) and [11, contact convexity and open books](../../../../11_contact_convexity_and_open_books/continuation-notes/CONTINUATION.md). Later the same day sub-investigation 10 ran two rounds. Their statements use Proposition 8.2 and the notation of Section 5 of this manuscript, and a [handoff](../../../../10_tame_structures_and_punctures/research-progress/handoffs/TO_QAF_AND_DEC_REMOVAL_OF_A_PUNCTURE_20261201.md) to this branch says how.
 - **Not done.** No replay of any statement of the session. No Lean. No commit.
 
 ## What is left for this branch
@@ -32,7 +32,7 @@ SHA-256 prefixes of the files as the session left them.
 | [Manuscript, Section 8](../../manuscript/rigidity_and_tameness.tex) | `55d7e97d74be37dc` |
 | [Check scripts](../../reviews/claude/REVIEW_02_QUATERNIONIC_ANNULAR_FILLINGS_20261201_checks/README.md) | `check_r01_native_box.py` `62bb09feaae41ad3`, `check_long_tame_shell.py` `5fffac350eecc47b`, `check_puncture_positivity.py` `86cb90c5d1fddb71` |
 | [Source receipt](../../../../../../references/claude/SOURCE_NOTES_QAF_REVIEW_20261201.md) | `637a29c5da249053` |
-| [Canonical bibliography](../../../../../../references/references.bib), with eleven entries added at its end | `5d3f2508fda6b6ac` |
+| [Canonical bibliography](../../../../../../references/references.bib), as left at the end of the session, with two groups of entries added on 1 December | `29806915f07ab315` |
 
 ## Boundaries
 

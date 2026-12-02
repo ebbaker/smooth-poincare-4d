@@ -1,0 +1,141 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1.03in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{29,65,98}
+\usepackage[colorlinks,allcolors=linkblue,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Presentation spheres as convex hypersurfaces of the standard contact five-sphere},pdfauthor={Drafted for Edward B. Baker III}}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\OB}{\mathrm{OB}}
+\title{Presentation spheres as convex hypersurfaces\\of the standard contact five-sphere:\\a frame and its first test}
+\author{Drafted for Edward B. Baker III\thanks{Working draft of sub-investigation 11 of the second series, prepared on 1 December 2026 with assistance from Claude (Anthropic), model \texttt{claude-fable-5-2}, in a Cowork session. Project statements are \emph{working} statements with no independent reading. The contact-topological imports were read only through a web reader's summaries of the arXiv files, and each is marked. The draft records a frame and what the first round found about it. It contains no step toward the smooth Poincar\'e conjecture.}}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a balanced presentation \(P\) of the trivial group let \(\Sigma_P\) be the boundary of the five-dimensional handlebody of \(P\), a homotopy four-sphere. We record, with proofs or with marked imports, that \(\Sigma_P\) is a convex hypersurface of the standard contact five-sphere: it bounds a neighborhood of a page of an open book with trivial monodromy whose page is a Stein thickening \(W_P\) of the presentation complex, so both of its halves are \(W_P\) and its dividing set is the homology sphere \(\partial W_P\). A convex homotopy sphere whose dividing set is a three-sphere is standard. The first round then tests what this adds to smooth topology. Three findings are negative. Convexity in the standard contact five-sphere does not use simple connectivity, because the homology spheres of balanced presentations of nontrivial perfect groups are convex there too. The comparison of open books given by the Giroux correspondence is, at the level of hypersurfaces, Wall's stable diffeomorphism theorem. And the bypass moves of Breen and Christian between neighborhoods of Weinstein hypersurfaces preserve the five-dimensional handlebody and translate into moves on the presentation that keep its words. One point is flagged for a primary reading: as summarized to us, a theorem of that paper in dimension four would imply that every \(\Sigma_P\) is standard.
+\end{abstract}
+
+\section{Objects}
+
+Everything is smooth. A \emph{balanced presentation} \(P=\langle x_1,\dots,x_n\mid r_1,\dots,r_n\rangle\) has as many relators as generators; \(K_P\) is its presentation complex. \(H_P\) denotes a five-dimensional handlebody with one zero-handle, a one-handle for each generator and a two-handle for each relator, the attaching circle of the \(j\)-th two-handle representing \(r_j\) in the free group of the boundary of the one-handlebody. When \(P\) presents the trivial group, \(H_P\) is contractible and \(\Sigma_P=\partial H_P\) is a homotopy four-sphere, called a \emph{presentation sphere}. When \(Q\) presents a nontrivial perfect group \(G\), we write \(Y_Q=\partial H_Q\); it is an integral homology four-sphere with fundamental group \(G\). The spin of the Poincar\'e sphere and a homology sphere with Higman's group \cite{Higman1951Group} are of this form, and they are the two negative controls of the series.
+
+Whether every homotopy four-sphere is a presentation sphere is, as far as we know, open. So statements about \(\Sigma_P\) concern a subclass.
+
+\begin{proposition}[Framings]\label{prop:framings}
+Let \(P\) be a balanced presentation of a perfect group. The diffeomorphism type of \(H_P\) does not depend on the framings of its two-handles.
+\end{proposition}
+
+\begin{proof}
+The one-handlebody is a boundary sum of copies of \(S^1\times B^4\) with boundary a connected sum of copies of \(S^1\times S^3\). In a four-manifold homotopic circles are isotopic, so the attaching circles are determined by the words, and each two-handle has two framings, since \(\pi_1(SO(3))=\Z/2\). Let \(\tau_i\) be the diffeomorphism of the one-handlebody that rotates the \(B^4\) factor of the \(i\)-th one-handle once along its core by a loop generating \(\pi_1(SO(4))=\Z/2\). The loop can be taken in the stabilizer \(SO(3)\) of a point of \(S^3\), where it also generates the fundamental group. So \(\tau_i\) preserves each arc of an attaching circle that runs over the \(i\)-th handle and changes the normal framing by the generator. Hence \(\tau_i\) changes the framing of the \(j\)-th two-handle by the parity of the exponent sum \(w_{ij}\) of \(x_i\) in \(r_j\). The matrix \((w_{ij})\) presents the abelianization, which is trivial, so it is unimodular, and its reduction modulo two is invertible. Therefore every change of framings is realized by a composition of the \(\tau_i\).
+\end{proof}
+
+Let \(W\) be a four-dimensional handlebody with the same handles, the two-handles attached along knots representing the relators in the boundary of the one-handlebody, with any framings. Then \(W\times[-1,1]\) is a handlebody of the kind above, hence equal to \(H_P\) by Proposition~\ref{prop:framings}, and \(\Sigma_P\) is the double of \(W\). A \emph{Stein thickening} \(W_P\) is such a \(W\) whose two-handles are attached along Legendrian knots with framing one less than the Thurston--Bennequin number; it carries a Stein, hence Weinstein, structure by the theorem of Eliashberg and Gompf \cite{Gompf1998Handlebody} (import, from memory). One exists for every \(P\), since stabilizing a Legendrian knot lowers the Thurston--Bennequin number.
+
+\section{The convex hypersurface}
+
+A hypersurface in a contact manifold is \emph{convex} if a contact vector field is transverse to it. If \(\alpha\) is a contact form and \(v\) such a field, the \emph{dividing set} is \(\Gamma=\{\alpha(v)=0\}\) and the two \emph{halves} are \(R_\pm=\{\pm\alpha(v)>0\}\) \cite[Definitions~1.1 and 1.2]{HondaHuang2019Convex}.
+
+\begin{proposition}[Neighborhood of a Weinstein hypersurface]\label{prop:nbhd}
+Let \((W,\lambda)\) be a Liouville domain with Liouville field \(Z\), and let \(N=W\times[-\epsilon,\epsilon]\) carry the contact form \(\alpha=dz+\lambda\). The vector field \(v=z\,\partial_z+Z\) is a contact vector field, transverse to the smoothed boundary of \(N\) and pointing out of \(N\). The boundary is a convex hypersurface diffeomorphic to the double of \(W\), with dividing set \(\partial W\times\{0\}\), on which \(\alpha\) restricts to \(\lambda\), and with both halves diffeomorphic to the interior of \(W\).
+\end{proposition}
+
+\begin{proof}
+Since \(\lambda(Z)=d\lambda(Z,Z)=0\) and \(\iota_Zd\lambda=\lambda\), we get \(\mathcal L_v\alpha=d(z)+\iota_Zd\lambda=\alpha\), so the flow of \(v\) preserves the contact structure. On the faces \(z=\pm\epsilon\) the component \(z\partial_z\) points outward, and on \(\partial W\times[-\epsilon,\epsilon]\) the field \(Z\) does; the corner is smoothed inside the region where both hold. Finally \(\alpha(v)=z\), so the dividing set is the part of the boundary with \(z=0\) and the halves are the parts with \(z>0\) and \(z<0\), each the union of a face \(W\times\{\pm\epsilon\}\) and a collar.
+\end{proof}
+
+An open book with page \(W\) and trivial monodromy, written \(\OB(W,\mathrm{id})\), is the boundary of \(W\times D^2\); a slightly shrunk page has a neighborhood as in Proposition~\ref{prop:nbhd}, and the complement of that neighborhood is a neighborhood of the opposite page.
+
+\begin{proposition}[The ambient manifold]\label{prop:ambient}
+Let \(W\) be a contractible Weinstein domain of dimension four. Then \(\OB(W,\mathrm{id})\) is contactomorphic to the standard contact five-sphere.
+\end{proposition}
+
+\begin{proof}[Proof, resting on a marked import]
+The manifold \(W\times D^2\) is compact, contractible and has handles of index at most two, so its boundary is simply connected and it is diffeomorphic to the six-ball by the h-cobordism theorem \cite{Smale1961}. Its product Weinstein structure has critical points of index at most two and is subcritical. By Cieliebak and Eliashberg a subcritical structure in dimension greater than four is flexible, and two flexible structures on a domain are joined by a homotopy of Weinstein structures when their Morse functions are joined by a path of functions without critical points of index greater than three and their symplectic forms are homotopic through nondegenerate forms \cite[Section~2 and Theorem~5.4]{CieliebakEliashberg2014Flexible} (import; read through a web reader's summary). On the six-ball both conditions hold for the product structure and the standard one: nondegenerate forms inducing the orientation on a contractible manifold are homotopic, and the cancellation of the handles of \(W\times D^2\) in the proof of the h-cobordism theorem passes through functions with critical points of index at most three. Along a homotopy of Weinstein domain structures the contact structures of the boundary are isotopic by Gray's theorem.
+\end{proof}
+
+The case of Mazur manifolds is stated by Breen and Christian \cite[Example~1.7]{BreenChristian2024Bypass} (summary).
+
+\begin{corollary}\label{cor:convex}
+For every balanced presentation \(P\) of the trivial group and every Stein thickening \(W_P\), the presentation sphere \(\Sigma_P\) is a convex hypersurface of the standard contact five-sphere, with dividing set the homology three-sphere \(\partial W_P\) and with both halves \(W_P\). Both complementary regions are neighborhoods of pages of \(\OB(W_P,\mathrm{id})\).
+\end{corollary}
+
+\begin{proposition}[Recognition by the dividing set]\label{prop:dividing}
+Let \(\Sigma\) be a closed convex hypersurface of a contact five-manifold whose halves are Weinstein. If its dividing set is diffeomorphic to the three-sphere, then \(\Sigma\) is diffeomorphic to \(S^4\).
+\end{proposition}
+
+\begin{proof}
+The contact structure induced on \(\Gamma\) is filled by each half, so it is tight, and a tight contact structure on the three-sphere is the standard one \cite{Eliashberg1992Contact}. A Weinstein filling of the standard contact three-sphere is diffeomorphic to the four-ball \cite{Gromov1985PseudoHolomorphic,Eliashberg1990Filling}. Two balls glued along their boundary give the standard sphere \cite{Cerf1968Gamma4}.
+\end{proof}
+
+By the theorem of Honda and Huang every closed hypersurface in a contact manifold can be \(C^0\)-approximated by a Weinstein convex one \cite[Theorem~1.4]{HondaHuang2019Convex} (import; summary). With the embedding of every homotopy four-sphere in the five-sphere, a replayed statement of investigation~04 of this series, this gives the reformulation: \emph{the smooth Poincar\'e conjecture holds if and only if every convex hypersurface of the standard contact five-sphere that is a homotopy four-sphere is isotopic to the round sphere.} It is a reformulation and is not counted as progress.
+
+\section{What the first round found}
+
+\subsection{Convexity does not use simple connectivity}
+
+\begin{proposition}\label{prop:controls}
+Let \(Q\) be a balanced presentation of a nontrivial perfect group. Then \(Y_Q\) embeds in \(S^5\) as the boundary of a regular neighborhood of the presentation complex, and after a \(C^0\)-small isotopy it is a Weinstein convex hypersurface of the standard contact five-sphere.
+\end{proposition}
+
+\begin{proof}
+A two-complex embeds in \(\R^5\) by general position. A regular neighborhood of the image is a handlebody with a handle for each cell, attached along circles in the classes of the relators, so it is \(H_Q\) by Proposition~\ref{prop:framings}. The second statement is the theorem of Honda and Huang quoted above.
+\end{proof}
+
+So neither convexity in the standard contact five-sphere nor the existence of Weinstein halves distinguishes a homotopy sphere from the controls; the second is in any case available on every closed oriented four-manifold \cite{AkbulutMatveyev1998Convex,Baykur2006Kahler}. What the controls lack is Proposition~\ref{prop:ambient}: the construction of Proposition~\ref{prop:nbhd} places \(Y_Q\) in \(\OB(W_Q,\mathrm{id})\), whose fundamental group is \(G\). For \(\Sigma_P\) both complementary regions are neighborhoods of pages, and by van Kampen's theorem a hypersurface of the five-sphere with that property is simply connected. So this property restates the hypothesis in contact terms, and it translates a known smooth fact, that the double of \(H_P\) is the five-sphere. A first draft of the setup of this investigation said that the first step of the frame fails on the controls; only the page construction does.
+
+\subsection{The Giroux correspondence gives Wall's theorem}
+
+By Breen, Honda and Huang, any two strongly Weinstein open book decompositions of a closed contact manifold are related by positive stabilizations and destabilizations, conjugations and strong Weinstein homotopies \cite[Theorem~1.1.8]{BreenHondaHuang2023Giroux} (import; summary; whether \(\OB(W_P,\mathrm{id})\) is strongly Weinstein in their sense was not checked). A positive stabilization of \((W,\phi)\) along a regular Lagrangian disk \(L_0\subset W\) with Legendrian boundary attaches a Weinstein two-handle \(h\) along \(\partial L_0\) and composes the monodromy with the Dehn twist along the sphere \(L_0\cup\mathrm{core}(h)\) \cite[Definition~1.1.5]{BreenHondaHuang2023Giroux}.
+
+\begin{proposition}\label{prop:wall}
+If \(W'\) is obtained from a four-dimensional domain \(W\) by attaching a two-handle along a knot that bounds a disk in \(W\), then the double of \(W'\) is the connected sum of the double of \(W\) with an \(S^2\)-bundle over \(S^2\).
+\end{proposition}
+
+\begin{proof}
+The double of \(W'\) is the boundary of \(W'\times[-1,1]\), which is \(W\times[-1,1]\) with a five-dimensional two-handle attached along a circle in the double of \(W\). The circle is null-homotopic, hence unknotted, and surgery on an unknotted circle in a four-manifold is a connected sum with an \(S^2\)-bundle over \(S^2\).
+\end{proof}
+
+So after the stabilizations that make \(\OB(W_P,\mathrm{id})\) and \(\OB(B^4,\mathrm{id})\) equivalent, the boundaries of the page neighborhoods are \(\Sigma_P\) and \(S^4\), each summed with the same number of \(S^2\)-bundles over \(S^2\), and the equivalence identifies them. This is the stable diffeomorphism theorem of Wall \cite{Wall1964SimplyConnected} (from memory), which holds for every homotopy four-sphere. The contact statement adds a common page, in which the two monodromies are two products of Dehn twists along Lagrangian spheres that represent the same class up to conjugation. Recognizing \(\Sigma_P\) would require cancelling the stabilizing handles, and nothing in the correspondence does that.
+
+\subsection{Bypass moves between Weinstein hypersurfaces}
+
+Breen and Christian construct bypass attachments which, attached to a neighborhood \(H=W\times[-1,1]\) of a Weinstein hypersurface, give a neighborhood \(H'=W'\times[-1,1]\), where the Legendrian handle diagram of \(W'\) differs from that of \(W\) by a local move: clasping or unclasping two Legendrian sheets, stabilizing or destabilizing an attaching sphere, and for \(W\) of dimension four a crossing change; these moves preserve \(\OB(W,\mathrm{id})\) up to contactomorphism \cite[Theorem~1.1, Proposition~3.5 and Theorem~1.6]{BreenChristian2024Bypass} (import; summary). They note that in dimension four the hypersurface \(W\) can change its diffeomorphism type under these moves.
+
+For a Stein thickening of a presentation these moves have a simple meaning. A clasp or a crossing change alters an attaching knot within its homotopy class, and a double stabilization changes a framing by two. So they change the four-dimensional thickening \(W\) and keep the words of the presentation and the five-dimensional handlebody, in agreement with Proposition~\ref{prop:framings} and with the fact that a bypass attachment is a pair of cancelling handles. Together with Weinstein homotopies of \(W\), which slide handles and create or cancel pairs of index one and two, they generate the moves of five-dimensional handle calculus without three-handles, that is, stable Andrews--Curtis moves on \(P\). On this evidence the convex structure \((W_P,\partial W_P,W_P)\) on \(\Sigma_P\), taken up to these bypass moves, remembers the handlebody \(H_P\) and nothing finer. This supports the challenger of the second contest of the plan. A general bypass, whose data are two Legendrian knots in the dividing set meeting once and two Lagrangian disks in the halves \cite{HondaHuang2018Bypass}, does not keep the two halves equal, and whether such moves see more is not decided here.
+
+\begin{remark}[A point to be read in the primary text]\label{rem:flag}
+As summarized by the reader, \cite[Theorem~1.8]{BreenChristian2024Bypass} states, for Weinstein domains \(W\), \(W'\) of dimension \(2n\ge4\), that \(W\times D^2\) and \(W'\times D^2\) are almost symplectomorphic if and only if \(W\) and \(W'\) admit Weinstein handle decompositions related by the moves above, and \cite[Corollary~1.3]{BreenChristian2024Bypass} states that for a contractible Weinstein domain \(W\) there is a convex sphere in a Darboux ball with positive half \(W\). For \(2n=4\), \(W=W_P\) and \(W'=B^4\) the first condition always holds, since both products are the six-ball. The moves preserve the five-dimensional handlebody, so the second condition would give \(H_P\cong B^5\) for every balanced presentation of the trivial group, that is, every presentation sphere would be standard; with Weinstein homotopies it would even relate \(P\) to the trivial presentation by stable Andrews--Curtis moves. These are open problems, and the visible part of the proof works handle by handle over a common subcritical part with homotopic attaching links. We therefore import nothing from these two statements in dimension four. Reading them in the primary text is the first task of the next round: either they carry a hypothesis the summary lost, or the question deserves to be put to the authors.
+\end{remark}
+
+\section{The problem that remains}
+
+\begin{question}[Cancellation]
+Let \(P\) be a balanced presentation of the trivial group. Is there a sequence of bypass attachments in the standard contact five-sphere from the convex structure \((W_P,\partial W_P,W_P)\) to a convex structure with dividing set \(S^3\)?
+\end{question}
+
+By Proposition~\ref{prop:dividing} a positive answer implies that \(\Sigma_P\) is standard. The converse needs the one-parameter theorem of Honda and Huang \cite[Theorems~1.6 and 1.7]{HondaHuang2019Convex} (summary), which is stated for a contact structure on a product \(\Sigma\times[0,1]\) with convex ends, and an isotopy of \(\Sigma_P\) to the round sphere has to be cut into such products; this was not done. Smoothly the question is whether \(H_P\) is a ball, and the moves that are not handle slides must involve three-handles. In contact terms a three-handle is not a handle of a Weinstein hypersurface of dimension four, so such a move leaves the class of boundaries of page neighborhoods. Whether tightness of the ambient sphere restricts these moves is the content of the frame, and the first round found no evidence that it does.
+
+\paragraph{Limits.} No source was read line by line. No bypass was drawn. The statements of Section~2 have no independent reading. Nothing here distinguishes a presentation sphere from the standard sphere, and by Proposition~\ref{prop:controls} nothing after Proposition~\ref{prop:ambient} uses simple connectivity.
+
+\begingroup
+\small
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\endgroup
+\end{document}

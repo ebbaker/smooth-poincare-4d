@@ -11,7 +11,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \title{Self-dual forms with a pole and the smooth\\four-dimensional Poincar\'e conjecture}
 \author{Edward B. Baker III}
-\date{Working draft, 30 November 2026}
+\date{Working draft, 1 December 2026}
 
 \begin{document}
 \maketitle
@@ -28,6 +28,14 @@ has no zero, modifying its distant end and applying Gromov's relative
 splitting theorem identifies \(M\) smoothly with \(S^4\). Whether every
 smooth homotopy four-sphere admits a class, point and coefficient with a
 zero-free pole form remains open and is equivalent to smooth Poincar\'e.
+After a second point \(q\) is deleted, a positive exact two-form with the
+marked end exists on every input. It extends over \(q\), and \(M\) is
+standard, as soon as some three-sphere about \(q\) is of contact type or
+the form is positive on the complex lines of a smooth chart at \(q\).
+The same holds if the form tames any orthogonal complex structure on a
+punctured ball at \(q\), and a triple of such forms that tames the
+hypercomplex structure of a chart there extends to a basis of pole forms
+without zeros.
 Allowing the conformal class to vary, the minimum number of transverse zero
 circles is zero on the standard smooth sphere and would be one on every
 other smooth type. An identity for the error of an approximate pole form
@@ -374,6 +382,297 @@ question whether every class \(c\) on the standard \(S^4\) satisfying
 \(Y(c)>0\) and \(E_+(c)<8\pi^2\) admits some pole and some
 zero-free direction.
 
+
+\subsection*{Recognition at a second puncture}
+
+After a second point is deleted the existence question has a positive
+answer on every input, and the local results at that point combine into
+one statement. It is taken from the companion manuscripts
+\cite{Baker2026QuaternionicAnnularFillings,Baker2026RemovalOfAPuncture},
+where its two halves are working statements without an independent
+reading. Let \(q\in X\) and \(V=X\setminus\{q\}\). A
+\emph{twice-punctured solution} is a one-form \(A\) on \(V\) with
+\(dA\wedge dA>0\) for the orientation of \(M\) whose curvature \(dA\)
+equals a nonzero constant self-dual form \(\beta\) of the marked chart
+outside a compact subset of \(X\). Let \(J_0\) be the standard complex
+structure of \(\mathbb C^2\).
+
+\begin{theorem}[Recognition at a second puncture]\label{thm:second-puncture}
+Let \(M\) be a closed oriented smooth four-manifold with the integral
+homology of \(S^4\), and let \(p\ne q\) be two of its points.
+\begin{enumerate}
+\item \(M\) has a twice-punctured solution.
+\item Let \(A\) be a twice-punctured solution and \(D\subset X\) a smooth
+closed ball with \(q\) in its interior. Suppose that
+\begin{enumerate}
+\item[(a)] \(\partial D\) is of contact type for \(dA\), with a Liouville
+field pointing out of \(D\), or
+\item[(b)] \(dA(v,\psi^*J_0\,v)>0\) for every nonzero tangent vector \(v\)
+at every point of \(D\setminus\{q\}\), for some smooth orientation
+preserving chart \(\psi\colon D\to\mathbb C^2\) with \(\psi(q)=0\).
+\end{enumerate}
+Then there is a one-form \(A'\) on \(X\) with \(dA'\wedge dA'>0\) and
+\(A'=A\) outside \(D\), and \(M\) is diffeomorphic to \(S^4\).
+\item On \(S^4\) the restriction of a zero-free pole form has a primitive
+that satisfies (a) for every small round ball about \(q\) and (b) in an
+affine chart.
+\end{enumerate}
+Hence a smooth homotopy four-sphere is diffeomorphic to \(S^4\) if and
+only if one of its twice-punctured solutions satisfies (a) or (b) for
+some ball. If \(\pi_1(M)\ne1\), no twice-punctured solution satisfies
+(a) or (b).
+\end{theorem}
+
+\begin{proof}
+For (1), the tangent bundle of the compact part is trivial with the
+clutching degrees of \(S^4\), which gives a formal solution on \(V\), and
+the relative h-principle for open manifolds
+\cite{EliashbergMishachev2002HPrinciple} makes it genuine
+\cite[Theorem~2.2 and Proposition~8.1]{Baker2026QuaternionicAnnularFillings}.
+
+For (2a), the region between \(\partial D\) and the end, with the form
+\(dA\), is a strong symplectic cobordism from \(\partial D\) with its
+contact structure to the standard contact sphere of the end, and it has
+the homology of a product. Naturality of the monopole contact invariant
+under strong cobordisms \cite{Echeverria2020Naturality} and the
+isomorphism induced by a homology cobordism
+\cite{KronheimerMrowka2007Monopoles} show that the contact structure of
+\(\partial D\) is not overtwisted. It is then the standard one
+\cite{Eliashberg1992Contact}, a contact form for it is induced on the
+boundary of a star-shaped domain of \(\mathbb C^2\), and that domain
+fills \(D\)
+\cite[Theorem~8.3]{Baker2026QuaternionicAnnularFillings}.
+
+For (2b), let \(\omega\) be the \((1,1)\) part of \(dA\) in the chart. It
+is positive and has finite mass near \(q\), and its extension by zero
+satisfies \(i\partial\bar\partial\omega^0=c\,\delta_q\), where
+\(c=-i\oint\partial\omega\) is a period over a small sphere. The period
+vanishes because \(\partial\omega\) is exact when \(dA\) is closed. A
+regularization of \(\omega^0\), completed to a closed form by Dolbeault's
+lemma and corrected by a holomorphic \((2,0)\)-form that Hartogs' theorem
+extends over \(q\), is positive on complex lines, and a gluing in a thin
+shell makes it equal to \(dA\) near \(\partial D\)
+\cite[Theorems~1.1 and~1.3]{Baker2026RemovalOfAPuncture}.
+
+In both cases \(dA'\) is a positive exact form on \(X\) with the constant
+end, and the proof of Proposition~\ref{prop:recognition-pole} applies to
+it, since that proof uses only \(H_2(X;\mathbb Z)=0\). Part (3) holds
+because the form is constant in an affine chart. If \(\pi_1(M)\ne1\) the
+conclusion of (2) is impossible.
+\end{proof}
+
+Condition (a) contains the quantitative tests of
+\cite{Baker2026QuaternionicAnnularFillings}: a sphere on which the
+tangential curvature differs from a positive multiple of the Hopf
+curvature by a relative error of one tenth is of contact type. By
+McDuff's criterion \cite{McDuff1987Convex} condition (a) is a sign
+condition on the mean actions of all invariant probability measures of
+the characteristic flow of \(\partial D\), as in
+Theorem~\ref{thm:enclosing} at the other puncture, and the signed flux
+that a soft construction can prescribe is the action of one such
+measure. Condition (b) has no constant. For a shell in place of the
+punctured ball it has a quantitative form, bounded dilatation
+\(\Lambda\) on a shell of logarithmic length greater than
+\(\tfrac12\log(4+8\pi\Lambda)+2.1\Lambda^2+\log2\)
+\cite[Proposition~8.5]{Baker2026QuaternionicAnnularFillings}; on a short
+shell (b) alone does not suffice. The theorem uses only the homology of
+\(M\). It reduces Corollary~\ref{cor:equivalence} to a local property of
+one solution at one point, and it cannot by itself supply a solution
+with that property: on the spin of the Poincar\'e homology sphere, and
+on a homology sphere whose group is Higman's group, every solution
+violates (a) and (b) at every ball.
+
+\subsection*{The second puncture in hypercomplex form}
+
+Theorem~\ref{thm:second-puncture} uses one real potential and one complex
+structure. A chart at \(q\) has a two-sphere of constant orthogonal
+complex structures, the fibre of its twistor fibration, and the pole
+space has three dimensions. The next statement keeps track of all of
+them. Its proofs are in \cite[Section~7]{Baker2026RemovalOfAPuncture},
+and like Theorem~\ref{thm:second-puncture} it is a working statement
+without an independent reading.
+
+Identify \(\mathbb R^4\) with the quaternions \(\mathbb H\), with
+\(x=x_0+x_1\mathbf i+x_2\mathbf j+x_3\mathbf k\) and
+\(\langle v,w\rangle=\operatorname{Re}(v\bar w)\), and let \(S\) be the
+unit sphere of \(\operatorname{Im}\mathbb H\). For \(u\in S\), left
+multiplication by \(u\) is a complex structure \(J_u\) with K\"ahler form
+\(\omega_u(v,w)=\langle uv,w\rangle\). These are the constant orthogonal
+complex structures of the orientation, and
+\(\Omega=\omega_{\mathbf i}\mathbf i+\omega_{\mathbf j}\mathbf j
++\omega_{\mathbf k}\mathbf k\) is the flat hyperk\"ahler triple. The
+twistor space of an open set \(U\subset\mathbb H\) is \(Z(U)=U\times S\),
+an open subset of \(\mathbb{CP}^3\) fibred by projective lines
+\cite{AHS1978}. A smooth section of it is a complex surface exactly when
+the almost complex structure that it defines is integrable, and such a
+structure is called an orthogonal complex structure of \(U\). Every
+two-form on \(U\) is \(F(v,w)=\langle fv+vg,w\rangle\) for unique
+functions \(f\) and \(g\) with values in \(\operatorname{Im}\mathbb H\),
+its self-dual and anti-self-dual halves.
+
+\begin{theorem}[Recognition at a second puncture, hypercomplex form]
+\label{thm:second-puncture-hypercomplex}
+Let \(M\), \(p\), \(q\) and \(D\) be as in
+Theorem~\ref{thm:second-puncture}, and let
+\(\psi\colon D\to\mathbb H\) be a smooth orientation preserving chart
+with \(\psi(q)=0\), by which tangent vectors of \(D\) are regarded as
+quaternions.
+\begin{enumerate}
+\item Let \(A\) be a twice-punctured solution and \(f,g\) the halves of
+\(dA\) in the chart. For every tangent vector \(v\) of
+\(D\setminus\{q\}\),
+\[
+ dA(v,\mathbf iv)\,\mathbf i+dA(v,\mathbf jv)\,\mathbf j
+ +dA(v,\mathbf kv)\,\mathbf k=|v|^2f+vg\bar v ,\qquad |g|<|f| .
+\]
+At each point, \(dA\) tames \(J_u\) exactly for the \(u\) in the open
+disc of the twistor line with centre \(f/|f|\) and angular radius
+\(\arccos(|d^-A|/|d^+A|)\). The positivity of \(dA\) is the statement
+that these discs are not empty.
+\item If the bundle of these discs over \(D\setminus\{q\}\) contains a
+complex surface that is a smooth section of the twistor fibration, that
+is, if \(dA\) tames some orthogonal complex structure of
+\(D\setminus\{q\}\), then the closure of the surface is a section over
+\(D\), there is a one-form \(A'\) on \(X\) with \(dA'\wedge dA'>0\) and
+\(A'=A\) outside \(D\), and \(M\) is diffeomorphic to \(S^4\).
+Condition (b) of Theorem~\ref{thm:second-puncture} is the case of a
+constant section.
+\item Let \(\mathbf A=A_1\mathbf i+A_2\mathbf j+A_3\mathbf k\) be a
+one-form on \(V\) with values in \(\operatorname{Im}\mathbb H\) such that
+\(\langle u,d\mathbf A\rangle\) has positive square for every \(u\in S\),
+and such that \(d\mathbf A=\beta_1\mathbf i+\beta_2\mathbf j
++\beta_3\mathbf k\) outside a compact subset of \(X\) for an oriented
+orthonormal basis of the constant self-dual forms of the marked chart.
+Such triples exist on \(M\). If
+\[
+ \bigl\langle u,\ d\mathbf A(v,uv)\bigr\rangle>0
+\]
+for every \(u\in S\) and every nonzero tangent vector \(v\) of
+\(D\setminus\{q\}\), then there is such a one-form \(\mathbf A'\) on all
+of \(X\) with \(\mathbf A'=\mathbf A\) outside \(D\). Its three
+curvatures are a basis of \(\mathcal H_p(c)\) for a conformal class
+\(c\) on \(M\), every nonzero element of \(\mathcal H_p(c)\) is free of
+zeros, the sphere map
+\(u\mapsto\langle u,d\mathbf A'\rangle/|\langle u,d\mathbf A'\rangle|\)
+is a chart of the twistor fibration of \((X,c)\) over all of \(X\), and
+\(M\) is diffeomorphic to \(S^4\).
+\item On \(S^4\) the flat triple and each of its components satisfy the
+hypotheses of (3) and (2) in an affine chart. If \(\pi_1(M)\ne1\), then
+for every twice-punctured solution and every chart the disc bundle
+contains no complex surface that is a section over a punctured ball
+about \(q\), and no triple as in (3) satisfies the displayed inequality
+there.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The numbered statements cited are those of
+\cite{Baker2026RemovalOfAPuncture}. Part (1) is Lemma~7.1:
+\(\langle fv,uv\rangle=|v|^2\langle f,u\rangle\) and
+\(\langle vg,uv\rangle=\langle vg\bar v,u\rangle\), the rotations
+\(g\mapsto vg\bar v\) are transitive on spheres, and
+\(dA\wedge dA=2(|f|^2-|g|^2)\,dV\).
+
+Part (2) is Theorem~7.8. The closure \(\bar\Sigma\) of the surface in the
+twistor space of \(D\) is an analytic set by Shiffman's theorem
+\cite{Shiffman1968Removal}, because the twistor line \(L_q\) of \(q\) has
+zero three-dimensional Hausdorff measure, and its line bundle has degree
+one on twistor lines. So either \(\bar\Sigma\) meets \(L_q\) in one
+point, transversally, or it contains \(L_q\). In the first case the
+complex structure extends smoothly over \(q\), and
+Theorem~\ref{thm:second-puncture}(2b) applies in holomorphic coordinates
+for it. In the second case \(\bar\Sigma\) is smooth along \(L_q\), which
+has self-intersection one in it. A metric of positive curvature on the
+line bundle of \(L_q\) then gives a strictly plurisubharmonic function
+near \(q\) that tends to \(+\infty\) at \(q\). Its level sets are
+hypersurfaces around \(q\), pseudoconvex as boundaries of their outside,
+and \(dA\) is positive on their complex lines. A compact symplectic
+manifold with such a boundary component, and with the standard convex
+sphere of the marked end as another, does not exist, by McDuff's theorem
+\cite{McDuff1991ContactBoundaries} in the form of
+\cite[Proposition~8.2]{Baker2026QuaternionicAnnularFillings}.
+A second argument for this case uses no symplectic import. The unit
+spinor of a complex structure tamed by \(dA\) has degree zero on small
+spheres about \(q\), because its degrees at \(p\) and \(q\) add up to
+one and the degree at the marked end is one, while in the second case
+the degree at \(q\) is one
+\cite[Theorem~5.5, Proposition~5.6 and Corollary~5.7]{Baker2026QuaternionicLines}.
+
+Part (3) is Theorem~7.10. Existence follows from the proof of part (1) of
+Theorem~\ref{thm:second-puncture} with three forms in place of one: the
+frame of the compact part transports the three constant forms, and the
+relation that every nonzero combination of the three exterior
+derivatives is nondegenerate is open and invariant under
+diffeomorphisms. For the filling, a closed two-form \(\varphi\) on a
+punctured ball that tames some \(J_u\) has exactly one extension to a
+closed current \(\varphi^\natural\) on the ball without mass at the
+centre, in the sense that its pairings with test forms cut off at scale
+\(\delta\) tend to zero. This extension is linear in \(\varphi\) and
+does not depend on \(u\), and its regularizations tame every \(J_u\)
+that \(\varphi\) tames (Proposition~7.4 and Corollary~7.5). Regularizing
+the three components with the same kernel and gluing in a thin shell
+gives \(\mathbf A'\) (Theorem~7.6). The span of its curvatures is the
+bundle of self-dual forms of exactly one conformal class, which is flat
+on the end and extends over \(p\). The curvatures are closed, self-dual
+and constant on the end, so they are pole forms, and by
+Proposition~\ref{prop:pole} they span \(\mathcal H_p(c)\).
+Proposition~\ref{prop:recognition-pole} gives the diffeomorphism. Part
+(4) holds because \(\Omega(v,uv)=|v|^2u\), and because the conclusions of
+(2) and (3) fail when \(\pi_1(M)\ne1\).
+\end{proof}
+
+The quotient \(|d^-A|/|d^+A|\) in (1) compares the two halves that the
+transfer \eqref{eq:transfer} exchanges. It plays the part of the Beltrami
+coefficient, and a positive curvature is one for which it is less than
+one at every point. For the hypercomplex form
+\(\mathcal A(v)=A(v)+A(\mathbf iv)\mathbf i+A(\mathbf jv)\mathbf j
++A(\mathbf kv)\mathbf k\) of a potential, which
+\cite{Baker2026LastTwistedZeroCircle} uses for boundary primitives, and
+a quaternionic potential \(\Psi\) of \(A\), the self-dual part of
+\(d\mathcal A\) is \(-\tfrac12(\Delta\Psi)\,\Omega\) and
+\(f=\tfrac12\Delta\operatorname{Im}\Psi\). So the centre of the disc in
+(1) is the direction of the Laplacian of the imaginary part of the
+potential \cite[Remark~7.2]{Baker2026RemovalOfAPuncture}. Part (2) needs
+the standard end at \(p\). On a punctured ball alone, the pull-back of
+the flat K\"ahler form by quaternionic inversion tames an orthogonal
+complex structure whose section passes through every point of every
+nearby twistor line, and this structure does not extend. Part (3) is the
+existence question for the whole pole space. With the cutoff on the end
+used in Proposition~\ref{prop:recognition-pole}, a triple on \(X\) as in
+(3) exists exactly when some class \(c\) has a pole space of rank three
+at every point of \(X\), which is the condition for the sphere map
+considered above to be a fibre chart everywhere. For homotopy spheres
+this is again equivalent to the conjecture, and again the theorem does
+not produce such a triple: part (4) applies to the two homology spheres
+named after Theorem~\ref{thm:second-puncture}.
+
+\subsection*{Closed frames, local spinors and the classes of zero sets}
+
+The punctured manifold \(X\) is almost hypercomplex: \(\Lambda^+_c\) is trivial over \(X\), its orthonormal frames form one homotopy class, and a frame winds once around \(p\). A triple of closed self-dual forms that is a frame of \(\Lambda^+_c\) at every point is a hypersymplectic structure in the sense of \cite{Donaldson2006TwoForms,FineYao2018Hypersymplectic}, and it is hyperk\"ahler when it is orthonormal. The next statement places the pole space in this setting. It collects working statements of \cite[Sections~8 and~9]{Baker2026QuaternionicLines}, which have no independent reading. Write \(K_x\colon\Lambda^-_p\to\Lambda^+_x\) for the map that sends a leading coefficient at \(p\) to the value at \(x\) of its pole form (Proposition~\ref{prop:pole}).
+
+\begin{proposition}[The pole triple as a closed frame]\label{prop:closed-frame}
+Let \(M\) be an integral homology four-sphere, \(c\) a conformal class on \(M\) and \(p\in M\).
+\begin{enumerate}
+\item Up to a constant matrix, the pole triple is the only triple of closed self-dual forms on \(X\) of growth \(O(d_g(p,\cdot)^{-4})\) that can be a frame of \(\Lambda^+_c\). It is one exactly when \(K_x\) has rank three for all \(x\), that is, when every nonzero pole form is without zeros. Then \(M\cong S^4\) by Proposition~\ref{prop:recognition-pole}.
+\item Where \(\det K_x>0\), write \(K_x=\lambda\,I_x\,P_x\) with \(\lambda>0\), \(I_x\) an isometry and \(P_x\) positive symmetric of determinant one. Then \(I\) is an almost hypercomplex structure compatible with \(c\), and \(P_x=1\) exactly when the sphere map of the pole space is conformal at \(x\), equivalently when \(K_x\) is \(\lambda\) times the map induced by a quaternionic linear map from the negative spinors at \(p\) to the positive spinors at \(x\). On the round sphere \(P=1\), and that linear map is the kernel \(y/|y|^4\) of the Cauchy--Fueter operator divided by its length, where \(y\) is the difference of the two points in a flat chart. If \(P=1\) on all of \(X\), then \((M,c)\) is the round sphere.
+\item Let \(N\) be a closed oriented four-manifold and \(J\) an almost complex structure on the complement of a finite set \(F\subset N\) that induces the orientation. The Hopf invariants \(h_x(J)\) of \(J\) on small spheres about the points of \(F\), read in local trivializations of the bundle of orthogonal complex structures, satisfy
+\[
+ \sum_{x\in F}h_x(J)=\tfrac14\bigl(2\chi(N)+3\sigma(N)-c_1(J)^2\bigr).
+\]
+No spin structure is needed. For a nonzero pole form \(\omega\) on \(X\) whose zeros lie in the interiors of disjoint closed balls \(B_j\subset X\), the Hopf invariants of \(J_\omega\) on the spheres \(\partial B_j\) add up to zero.
+\item If \(c\) contains a metric that is flat near \(p\), the closed self-dual forms on \(X\) of growth \(O(d_g(p,\cdot)^{-4-k})\) form a space of dimension \(\frac16(k+1)(k+2)(2k+9)\), and their leading terms are the inversions of the closed anti-self-dual forms with homogeneous polynomial coefficients of degree at most \(k\). A member without zeros whose leading term of degree \(k\) has no zero off the origin gives \(M\cong S^4\). In that case \(k\) is even and that leading term has Hopf invariant zero.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The proofs are in \cite[Propositions~8.1, 8.3, 8.4, 9.1 and~9.5 and Corollary~9.3]{Baker2026QuaternionicLines}. (1) is the definition \eqref{eq:pole-space} and Proposition~\ref{prop:pole}. (2) uses that a closed orthonormal frame is parallel and, for the last sentence, the equality case of the Bishop--Gromov comparison theorem and \cite{Kuiper1949}. (3) counts the zeros of the canonical spinor of the \(\mathrm{spin}^c\) structure of \(J\), with \(c_1^2-4c_2=p_1(\Lambda^+)=2\chi+3\sigma\); the Hopf invariant of the structure of a pole form at \(p\) is one. (4) solves \(d\eta=d(\chi\omega_0)\) with \(\eta\) self-dual for a model \(\omega_0\) and a cutoff \(\chi\), which is possible because \(H^3(M;\mathbb R)=0\) and \(M\) has no anti-self-dual harmonic forms, and then uses fillings of the three-sphere \cite{Eliashberg1990Filling,Eliashberg1992Contact,McDuff1991ContactBoundaries}.
+\end{proof}
+
+Three remarks say what the proposition adds. First, the map \(P\), with values in \(SL(3,\mathbb R)/SO(3)\), is a distortion in the sense in which a Beltrami coefficient is one. The sphere map of the pole space identifies the twistor line of \(x\) with the sphere of complex structures of the other chirality at \(p\), and \(P_x\) measures the failure of that identification to be conformal. The hyperk\"ahler case \(P=1\) is rigid. So the extension of the hyperk\"ahler picture to a general class is the hypersymplectic one, and its existence on \(X\) is the existence question of this section. The quaternionic algebra of Joyce and Widdows \cite{Joyce2000QuaternionicAlgebra,Widdows2000QuaternionAlgebraicGeometry} divides accordingly \cite[Proposition~8.6, Remark~8.7 and Proposition~8.8]{Baker2026QuaternionicLines}. The module structure and the multiplication of q-holomorphic functions need only the quaternion relations of an almost hypercomplex structure, and exist on \(X\). The identification of the closed self-dual forms with q-holomorphic objects needs more. Let \(\theta\) be an orthonormal frame of \(\Lambda^+_c\) on a region, with \(d\theta_\ell=a_\ell\wedge\theta_\ell\). The closed self-dual forms on the region are the sections with imaginary values that are q-holomorphic for a connection \(d+a\) with a real one-form \(a\), in the sense of Widdows, exactly when \(a_1=a_2=a_3=a\). This is the case in which the frame is hypercomplex. Then \(da\) is anti-self-dual and the self-dual Weyl tensor of \(c\) vanishes on the region. So this part of the theory is available on flat regions, and for no orthonormal frame near a point where the self-dual Weyl tensor is not zero. It does not control \(P\). On flat space the triple \(\sum_\ell(\delta_{\ell m}+\varepsilon\,\partial_\ell\partial_mh)\,\omega_\ell\), \(m=1,2,3\), with \(h\) harmonic in the three imaginary coordinates and \(\omega_\ell\) the constant self-dual forms, is closed, its polar frame is the flat frame, and its distortion is not constant for \(h=x_1x_2x_3\). Relative to the polar frame, the trace-free part of \(P\) is the component of the triple in the top space of Widdows's decomposition of the two-forms with values in \(\mathbb H\), as a Beltrami coefficient is the component of type \((0,1)\) of a coframe. At the pole, for a class that is flat near \(p\), the leading coefficient of order \(k\) of a closed self-dual form is a real section of \(\mathcal O(k,k+2)\) over the quadric of null directions at \(p\), the product of the two twistor lines at \(p\); for \(k=0\) the complexified pole space is the space of sections of \(\mathcal O(2)\) over the sphere of complex structures of the other chirality. The covariant form of the equation is \(d\varphi+d^*\eta=0\) for a function \(\varphi\) and a self-dual form \(\eta\), and the covariant form of the quaternionic potential of \cite{Baker2026LastTwistedZeroCircle} is \(A=d\varphi+d^*\eta\), which needs no flat triple.
+
+Second, the spin representations of \(SO(4)\) are projective representations, so spinor bundles exist locally and every expression with an even number of spinor factors is global \cite[Section~1 and the note after Theorem~4.1]{AHS1978}. A homology sphere is spin, with one spin structure, so this is not needed for \(M\). It is what makes (3) hold on \(M\#\mathbb{CP}^2\), the manifold obtained by closing the end with a projective line, where the count of even zero circles modulo two applies \cite[Theorem~1.8]{Perutz2006ZeroSets}.
+
+Third, the Hopf invariant in (3) is not always zero for a zero set inside a ball. The closed self-dual form on \(\mathbb H\) with coefficients \(A(x\,\mathbf i\,\bar x)\), \(A=\operatorname{diag}(2,-1,-1)\), has an isolated zero with Hopf invariant one. After a constant is added the zero becomes an untwisted zero circle with Hopf invariant one. A zero circle born in a birth is twisted with Hopf invariant zero \cite[Proposition~9.2]{Baker2026QuaternionicLines}. So a single remaining zero circle of a pole form has Hopf invariant zero on every ball that contains it, in agreement with its being twisted (Section~\ref{sec:twisted-current}). In the examples the invariant is congruent modulo two to the number of untwisted circles in the ball; this has not been proved in general. In a numerical search every quadratic closed self-dual form with an isolated zero had Hopf invariant one, so no form as in (4) with \(k=2\) is known, even on the round sphere.
 
 \section{The minimum number of zero circles}
 

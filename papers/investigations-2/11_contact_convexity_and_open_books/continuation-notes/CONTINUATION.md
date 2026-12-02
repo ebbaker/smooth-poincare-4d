@@ -4,7 +4,7 @@
 
 ## Status boundary
 
-Set up and not activated. The frame is a proposal. Its imports were read at abstract level only, and its own statements S0, S2, S3, S6 and S9 are sketched and unreplayed. No computation was made.
+Round R01 ran on 1 December 2026 with the setup session as lead, at the author's request. The setup statements S0, S2, S3, S6 and S9 are written out in the [manuscript](../manuscript/presentation_spheres_as_convex_hypersurfaces.tex), and the main sources were read through a web reader's summaries. The round found no evidence that the frame adds to smooth topology, and it flagged one statement of the literature that would, as summarized, make every presentation sphere standard. Everything is working and unreplayed. No bypass was drawn. The family has no standing lead; the author chooses one.
 
 ## The unresolved question
 
@@ -18,7 +18,8 @@ Prove that every closed, connected, oriented smooth homotopy four-sphere is diff
 
 | Task | Type, recommendation and reason | Readiness and dependencies | Output |
 | --- | --- | --- | --- |
-| CVX-B01 | B · Astra/ultra: freezes the claims and the order | Ready, first | Decision in the register; requests for E01, E02, E03 |
+| CVX-E08 | E · Sol/ultra: one primary reading with one question | Ready, first | The exact form of Theorem 1.8 and Corollary 1.3 of Breen and Christian in dimension four, and a verdict in one of the three forms of the plan |
+| CVX-B01 | B · Astra/ultra: freezes the claims and the order | After E08 | Decision in the register; requests for E01, E02, E03 |
 | CVX-E01, CVX-E02 | E · Sol/ultra: readings with fixed sources | After B01, in parallel | Exact statements with hypotheses and passages; ledger drafts for 05 |
 | CVX-E03 | E · Sol/ultra, a reader who did not write the overview | After E01 and E02 | Written proofs of S0, S2, S3, S5, S6 and S9, or the first gap |
 | CVX-E04 | E · Sol/ultra: four fixed inputs | After B01 | Legendrian diagrams of Stein thickenings |
@@ -35,11 +36,14 @@ SHA-256 prefixes of the files as the setup session left them.
 | File | Prefix |
 | --- | --- |
 | [Overview](../research-overview/OVERVIEW.md) | `7c5ae1b306043441` |
-| [Plan](../research-plan/PLAN.md) | `872cb43c13250bef` |
-| [Register](../research-progress/REGISTER.md) | `dd3cce1668c618d6` |
-| [Sources](../references/README.md) | `23e8ad1fba351ebb` |
+| [Plan](../research-plan/PLAN.md) | `d1e74bb42d7d19c4` |
+| [Register](../research-progress/REGISTER.md) | `728074e736e68573` |
+| [Sources](../references/README.md) | `b6063a31074a984b` |
 | [Brainstorm note of 08/02](../../08_last_circle_proof/02_quaternionic_annular_fillings/brainstorm/notes/claude/PATHS_FORWARD_AFTER_THE_QAF_REVIEW_20261201.md) | `2402b042d1ee1d5a` |
 | [Source receipt](../../../../references/claude/SOURCE_NOTES_QAF_REVIEW_20261201.md) | `637a29c5da249053` |
+| [Manuscript of R01](../manuscript/presentation_spheres_as_convex_hypersurfaces.tex) | `d6c4726ca690768c` |
+| [Record of R01](../notes/claude/FIRST_ROUND_READINGS_AND_STATEMENTS_20261201.md) | `427316156537178f` |
+| [Receipt of the first rounds](../../../../references/claude/SOURCE_NOTES_TAM_CVX_FIRST_ROUND_20261201.md) | `8387728580a90b84` |
 
 ## Boundaries and finite scope
 
@@ -51,7 +55,7 @@ The lead edits this branch only and sends results for 04, 05, the second master 
 >
 > The frame is a proposal and none of its sources has been read beyond the abstract. It says that the sphere of a balanced presentation P of the trivial group is a convex hypersurface of the standard contact five-sphere whose two halves are a Stein thickening of the presentation complex, and that it is the standard sphere exactly when a finite sequence of bypass attachments leads to the round sphere. One step uses simple connectivity, the identification of the ambient contact manifold with the standard five-sphere, and it translates a known smooth statement. The homology spheres used as negative controls are also convex hypersurfaces of the standard contact five-sphere, and a decomposition into Stein halves exists on every closed oriented four-manifold, so neither carries information by itself. Treat the whole frame as a claim to be tested, and close the investigation if it does not survive.
 >
-> Begin with CVX-B01. Freeze the reading packets CVX-E01 and CVX-E02 and then the replay CVX-E03, by a reader who did not write the overview. Do not use a source as an import before its primary text has been read and its hypotheses recorded under the reference workflow. Then decide contest CVX-K2 with CVX-B02, E04, E05 and E06: whether a convex structure remembers more than a handle decomposition. If it does not, retire the universal use of the frame, say whether a certificate format for named spheres is still worth offering to investigation 05, and close. Open CVX-K3 only if CVX-K2 retains the frame.
+> Round R01 has run: read its manuscript in `manuscript/` and its record in `notes/claude/`. Begin with CVX-E08, a primary reading of Theorem 1.8 and Corollary 1.3 of Breen and Christian (arXiv:2410.04564) in dimension four. As summarized to the first round they would imply that the five-dimensional handlebody of every balanced presentation of the trivial group is a ball, which is an open problem; find the exact hypotheses and where the proof matches handle structures, and report the verdict to me before anything else if the statement covers that case. Then take CVX-B01, freeze the reading packets CVX-E01 and CVX-E02 and the independent reading CVX-E03, by a reader who did not write the manuscript. Do not use a source as an import before its primary text has been read and its hypotheses recorded under the reference workflow. Then decide contest CVX-K2 with CVX-B02, E04, E05 and E06: whether a convex structure remembers more than a handle decomposition. If it does not, retire the universal use of the frame, say whether a certificate format for named spheres is still worth offering to investigation 05, and close. Open CVX-K3 only if CVX-K2 retains the frame.
 >
 > Apply two rules to every proposed universal step and record the result in the round: nothing counts as progress on existence unless it changes the standing of the first unproved implication on an input not known to be standard; and a step that also runs on the spin of the Poincaré homology sphere or on a homology four-sphere with Higman's group is not the step that proves the conjecture.
 >

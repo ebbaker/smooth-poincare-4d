@@ -41,3 +41,13 @@
 A milestone is one of: the setup statements replayed with their imports read; the neighbors of the round sphere listed; a checked sequence for one named sphere; the frame retired with reasons. Components and their end states, in the terms of the [series](../../README.md#how-sessions-work-in-this-series): (a) the foundations, *replayed* or *refuted*; (b) discriminating power, decided as *retained* or *retired* in the register, with the certificate for the Mazur double as a *certificate* if it is checked independently; (c) cancellation, *reduced* to one open statement with an impasse note, or not opened.
 
 **Launch.** Use the prompt in the [continuation note](../continuation-notes/CONTINUATION.md).
+
+## Horizon after R01, 1 December 2026
+
+Added by the lead of round R01 (Claude, `claude-fable-5-2`), the same day as the setup. The text above is the setup snapshot and is unchanged. Live status is in the [register](../research-progress/REGISTER.md).
+
+| Task and routing | Readiness, input and reason for routing | Deliverable, finite scope, stopping test and escalation |
+| --- | --- | --- |
+| SP4-CVX-E08 · E, helper | Ready, first. A reading with one question: Breen and Christian, arXiv:2410.04564, Theorem 1.8, Corollary 1.3 and Section 5, in dimension four. | The exact statements with hypotheses. Whether the second condition of Theorem 1.8 allows changes of the handle decomposition beyond Weinstein homotopy, and where the proof of the first implication matches the handle structures of \(W\times D^2\) and \(W'\times D^2\). A verdict in one of three forms: a hypothesis excludes \(W_P\) against the ball; the statement covers it and the proof is complete, in which case the lead stops everything else and has the proof read a second time; or the proof has a gap in this dimension, in which case the lead writes to the author before anything is said outside the repository. |
+
+**Order.** E08 first. Then the independent reading E03, and B02 with the question of general bypasses: a bypass whose data do not keep the two halves equal corresponds smoothly to a move with a three-handle, and the test of CVX-K2 is whether tightness restricts such moves. If E08 confirms the flagged statements, the plan is replaced.

@@ -1,0 +1,658 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1.03in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{29,65,98}
+\usepackage[colorlinks,allcolors=linkblue,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Quaternionic lines, hypercomplex forms and the class of a puncture},pdfauthor={Drafted for Edward B. Baker III}}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\bi}{\mathbf i}
+\newcommand{\bj}{\mathbf j}
+\newcommand{\bk}{\mathbf k}
+\newcommand{\Hp}{\HH_+}
+\newcommand{\Hm}{\HH_-}
+\newcommand{\Lp}{\Lambda^+}
+\newcommand{\Lm}{\Lambda^-}
+\newcommand{\Sp}{S^+}
+\newcommand{\Sm}{S^-}
+\newcommand{\Zp}{Z_+}
+\newcommand{\Zm}{Z_-}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\title{Quaternionic lines, hypercomplex forms\\and the class of a puncture}
+\author{Drafted for Edward B. Baker III\thanks{Working draft of sub-investigation 12 of the second series, prepared on 1 and 2 December 2026 with assistance from Claude (Anthropic), model \texttt{claude-fable-5-2}, in a Cowork session. Every project statement below is a \emph{working} statement: none has been read by an independent reader and none is formalized. Imports are marked with the level at which their sources were read. Remarks marked \emph{heuristic} are not used in any proof.}}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An oriented conformal four-manifold carries two bundles of quaternion algebras, \(\Hp=\R\oplus\Lp\) and \(\Hm=\R\oplus\Lm\), which act on the tangent bundle and commute, and every tangent space is a line over each of them. This draft records what the objects of the series become in that language, and answers three questions put by the author. A real one-form is a section of a quaternionic line bundle. Its hypercomplex form is a quotient of two tangent vectors, and its two quaternionic derivatives are \((d^*A,d^+A)\) and \((d^*A,d^-A)\). Positivity of \(dA\) is the inequality \(|d^-A|<|d^+A|\) between them. A two-form is a function on the bundle of oriented planes \(\Zp\times_M\Zm\), the sum of a linear function on each factor, and it tames a complex structure exactly when this function is positive on a whole fibre. A self-dual form without zeros is, up to a circle of phases, a nowhere vanishing section \(\psi\) of the quaternionic line bundle \(\Sp\), and it is closed exactly when \(\psi\) solves a Dirac equation whose connection is determined by \(\psi\). The unit sphere bundle of \(\Sp\) is the principal \(SU(2)\) bundle. Sections without zeros always exist on the punctured manifold, so the content of the search for a zero-free pole form is the equation together with the behaviour at the pole. That behaviour is measured by one integer, the class of a puncture in \(\pi_3(S^2)\). On an integral homology four-sphere the classes of the punctures of an almost complex structure add up to one. The pole has class one, the second puncture of a twice-punctured solution has class zero, and an orthogonal complex structure whose twistor surface closes up over a whole twistor line has class one. This removes the imported theorem of McDuff from the twistor-section theorem of sub-investigation 10. Finally, the twice-punctured manifold immerses in \(\HH\) by a map that is the end chart near the pole, so it carries a flat hyperk\"ahler triple with the standard end. In such a model the closed self-dual forms are the functions with values in the imaginary quaternions that are q-holomorphic in the sense of Joyce and Widdows, and Zorich's theorem on isolated singularities removes the second puncture topologically under a condition on the dilatation, leaving a problem of Schoenflies type. No statement here uses simple connectivity. All of them hold on integral homology spheres with nontrivial fundamental group, so they do not prove the smooth Poincar\'e conjecture. A second round adds the following. The spin representations enter only projectively, so the class of a puncture is a Hopf invariant on every oriented four-manifold, with a sum formula that needs no spin structure. The punctured manifold is almost hypercomplex, and the pole triple is the only candidate for a closed frame on it: it is one exactly when all pole forms are without zeros, and it is hyperk\"ahler only on the round sphere. In between, a distortion with values in \(SL(3,\R)/SO(3)\) plays the part of a Beltrami coefficient, and the quaternionic algebra of Joyce and Widdows splits into a part that needs only an almost hypercomplex structure and a part that needs a hypercomplex one, which a class has only where its self-dual Weyl tensor vanishes. Polynomial closed forms give explicit zeros and zero circles with their classes.
+\end{abstract}
+
+\section{Questions and answers}
+
+\subsection{The setting}
+
+Throughout, \(M\) is a closed, connected, oriented smooth four-manifold with the integral homology of the four-sphere, \(p\ne q\) are two points, \(X=M\setminus\{p\}\) and \(V=M\setminus\{p,q\}\). The frame is that of the second master \cite{Baker2026SelfDualPoleMaster}: for a conformal class \(c\) on \(M\) the \emph{pole space} \(\cH_p(c)\) is the three-dimensional space of closed self-dual two-forms on \(X\) with a pole of order four at \(p\), and \(M\cong S^4\) as soon as one nonzero pole form has no zero, by Gromov's theorem \cite{Gromov1985PseudoHolomorphic}. An \emph{end chart} at \(p\), a \emph{twice-punctured solution} \(A\) on \(V\) (a one-form with \(dA\wedge dA>0\) and \(dA=\kappa\,\omega_1\) on an end tail) and a \emph{twice-punctured triple} are as in \cite{Baker2026QuaternionicAnnularFillings} and \cite[Sections~1 and~7]{Baker2026RemovalOfAPuncture}. Section~7 of \cite{Baker2026RemovalOfAPuncture} and Theorem~1.6 of \cite{Baker2026SelfDualPoleMaster} state filling tests for forms with values in the imaginary quaternions, in a chart. The questions below ask what the invariant content of that is.
+
+\subsection{The questions}
+
+The author asked, in a session of 1 and 2 December 2026:
+\begin{enumerate}
+\item whether it is natural to think of the quaternions as a quaternionic line bundle, and to formulate the search for the nonvanishing form as a search for a section of that bundle;
+\item whether one should restrict to unit quaternions and work with a principal \(SU(2)\) bundle, or with \(SU(2)\times SU(2)\) for the left and the right action, as in the ambitwistor picture;
+\item whether the quaternionic algebraic geometry of Joyce and Widdows \cite{Joyce2000QuaternionicAlgebra,Widdows2000QuaternionAlgebraicGeometry} and the point of view of Atiyah, Hitchin and Singer \cite{AHS1978} suggest a formulation.
+\end{enumerate}
+
+\subsection{Answers in brief}
+
+\emph{First question.} Yes, in two different senses, and they should be kept apart. The quaternions that act on a conformal four-manifold are not one algebra but two bundles of algebras \(\Hp\) and \(\Hm\) (Section~\ref{sec:algebras}). The tangent bundle is a line bundle over each. A real one-form \(A\) is a section of the dual line, its hypercomplex form \(\cA\) is that section written in a frame, and \(A\) vanishes where \(\cA\) does (Proposition~\ref{prop:quotient}). But the condition asked of \(A\) in the series is not that it be nonzero. It is the open inequality \(|d^-A|<|d^+A|\) (Proposition~\ref{prop:derivatives}). The object that has to be nowhere zero is the self-dual form \(d^+A\), or a pole form \(\omega\), and such a form is the square of a section of a second quaternionic line bundle, the spinor bundle \(\Sp\): \(\omega=\psi\,\bi\,\bar\psi\), with \(\psi\) determined up to a phase (Lemma~\ref{lem:lift}). The form is closed exactly when \(D_{b_\psi}\psi=0\), a Dirac equation whose connection is computed from \(\psi\) (Proposition~\ref{prop:dirac}). So the search for a pole form without zeros is the search for a nowhere vanishing section of \(\Sp\) over \(X\) that solves this equation and has the right form at \(p\). The formulation is exact. It does not make existence easier, because nowhere vanishing sections of \(\Sp\) over \(X\) always exist; the equation and the end carry the content (Remark~\ref{rem:content}).
+
+\emph{Second question.} The unit sphere bundle of \(\Sp\) is the principal \(SU(2)\) bundle \(P_+\) of the conformal structure, and a unit section is a frame of \(\Lp\), that is, a trivialization of \(\Hp\). Dividing by the circle gives the twistor bundle \(\Zp=P_+/U(1)\), and a section of it is an almost complex structure. A closed form is determined by its unit part up to a constant (Remark~\ref{rem:lee}). The pair \(P_+\times_MP_-\) has group \(SU(2)\times SU(2)=\mathrm{Spin}(4)\) and is the bundle of spin frames. Its quotient by the two circles is \(\Zp\times_M\Zm\), the bundle of oriented two-planes, which is the correspondence space of ambitwistor theory. A two-form is a function on it of a special kind, and taming is positivity on a fibre (Proposition~\ref{prop:planes}). The restriction to unit quaternions is what makes the one invariant of Section~\ref{sec:class} visible: the class of a puncture is the degree of the unit spinor on a small sphere.
+
+\emph{Third question.} On a hyperk\"ahler four-manifold, the closed self-dual two-forms are exactly the functions with values in \(\im\HH\) that are q-holomorphic in Joyce's sense (Proposition~\ref{prop:joyce}). This applies literally to the twice-punctured manifold, which is a flat hyperk\"ahler manifold with the standard end by an immersion into \(\HH\) (Proposition~\ref{prop:developing}). There the pole space is a finite-dimensional linear system of such functions, and the evaluation matrix of \cite{Baker2026ChiralTransferPoleForms} is its evaluation map. In four dimensions the two Dolbeault operators of Widdows on one-forms are \(d^+\) and \(d^-\). The twistor space of Atiyah, Hitchin and Singer is \(\Zp\), and it is a complex manifold only for a conformal class with vanishing self-dual Weyl tensor, which a general class on \(M\) does not have. All holomorphic arguments in this draft therefore take place in a chart with a flat metric or in the flat model of Section~\ref{sec:flat}.
+
+\subsection{What is new, and what it is worth}
+
+The statements of Sections~\ref{sec:algebras} to~\ref{sec:spinors} are a dictionary. They are reformulations and are not counted as progress. Three statements are not in the earlier manuscripts of the series.
+\begin{enumerate}
+\item \emph{The class of a puncture} (Section~\ref{sec:class}): Theorem~\ref{thm:classes} computes it at the pole and at the second puncture, and Corollary~\ref{cor:import} uses it to exclude the second case in the proof of \cite[Theorem~7.8]{Baker2026RemovalOfAPuncture} without the theorem of McDuff.
+\item \emph{Developing immersions} (Section~\ref{sec:flat}): Proposition~\ref{prop:developing} strengthens the existence of twice-punctured triples to flat hyperk\"ahler ones, and Proposition~\ref{prop:zorich} states exactly what conformal rigidity gives at the second puncture and where it stops.
+\item \emph{The kernel-line map} (Section~\ref{sec:triple}): Proposition~\ref{prop:kernel} says when the zeros of a pole form are transverse, in terms of the degeneracy locus of the pole triple.
+\end{enumerate}
+All of them hold on every integral homology four-sphere, including those with nontrivial fundamental group such as the spin of the Poincar\'e sphere and a homology sphere with Higman's group \cite{Kervaire1969HomologySpheres,Higman1951Group}. None uses null-homotopies of loops. Section~\ref{sec:limits} says what would count as progress.
+
+The second round (Sections~\ref{sec:local} and~\ref{sec:poly}) adds four statements: the sum formula without a spin structure (Proposition~\ref{prop:sum-general}); the description of closed frames on the punctured manifold, with the distortion of the pole triple and the rigidity of the hyperk\"ahler case (Proposition~\ref{prop:closed-frames}); the count of closed self-dual forms with poles of higher order (Proposition~\ref{prop:laurent}); and explicit zeros with their classes, with the rule that the classes of the zero set of a pole form add up to zero (Proposition~\ref{prop:isolated} and Corollary~\ref{cor:zero-classes}). Proposition~\ref{prop:three} and Remark~\ref{rem:import} say which parts of the quaternionic algebra of Joyce and Widdows extend from hyperk\"ahler manifolds to the punctured manifold. An addendum, written after the text of Widdows's thesis had been read, adds Proposition~\ref{prop:lee}: for an orthonormal frame the closed self-dual forms are the q-holomorphic sections with imaginary values, for a scalar connection, exactly when the three Lee forms of the frame agree; this is the hypercomplex case and needs \(W_+=0\); and it does not determine the distortion. These statements also hold on all integral homology spheres.
+
+\section{Two quaternion algebras and the tangent line}\label{sec:algebras}
+
+Let \((M,c)\) be an oriented conformal four-manifold; in this section \(M\) is arbitrary. For a metric \(g\in c\) a two-form \(\alpha\) corresponds to the skew endomorphism \(\alpha^\sharp\) with \(g(\alpha^\sharp v,w)=\alpha(v,w)\). The bundle of skew endomorphisms depends only on \(c\), and so does its splitting into the images \(\mathfrak{so}^\pm(TM)\) of the self-dual and anti-self-dual forms.
+
+\begin{definition}\label{def:algebras}
+\(\Hp=\R\cdot1\oplus\mathfrak{so}^+(TM)\) and \(\Hm=\R\cdot1\oplus\mathfrak{so}^-(TM)\), as subbundles of \(\operatorname{End}(TM)\). We write \(\im\Hp=\mathfrak{so}^+(TM)\cong\Lp\), \(\im\Hm\cong\Lm\), and \(\bar a\) for the adjoint of \(a\).
+\end{definition}
+
+The \emph{flat model} is \(\HH\) with \(x=x_0+x_1\bi+x_2\bj+x_3\bk\), \(\langle v,w\rangle=\re(v\bar w)\), and the notation of \cite[Section~7]{Baker2026RemovalOfAPuncture}: \(S\) is the unit sphere of \(\im\HH\), \(J_u\) is left multiplication by \(u\in S\), \(\omega_u(v,w)=\langle uv,w\rangle\), \(\bar\omega_u(v,w)=\langle vu,w\rangle\), \(\Omega=\omega_\bi\bi+\omega_\bj\bj+\omega_\bk\bk=-\tfrac12dx\wedge d\bar x\), and a two-form is \(F(v,w)=\langle fv+vg,w\rangle\) with halves \(f,g\in\im\HH\).
+
+\begin{proposition}\label{prop:algebras}
+\begin{enumerate}
+\item \(\Hp\) and \(\Hm\) are bundles of algebras whose fibres are isomorphic to \(\HH\), with \(a\bar a=|a|^2\). They depend only on \(c\) and the orientation.
+\item They commute, and \(\operatorname{End}(T_xM)=\HH_{+,x}\otimes_\R\HH_{-,x}\) at every point.
+\item The unit spheres \(\Zp\) of \(\im\Hp\) and \(\Zm\) of \(\im\Hm\) are the bundles of complex structures on the tangent spaces that are orthogonal for \(c\) and induce the orientation, respectively the opposite one.
+\item Every tangent space is free of rank one over \(\HH_{+,x}\) and over \(\HH_{-,x}\). For \(v\ne0\) and \(w\) in \(T_xM\) there are unique elements \((w:v)_+\in\HH_{+,x}\) and \((w:v)_-\in\HH_{-,x}\) that carry \(v\) to \(w\), and \(|(w:v)_\pm|=|w|/|v|\).
+\item In the flat model \(\Hp\) consists of the left multiplications and \(\Hm\) of the right multiplications, \((w:v)_+\) is left multiplication by \(wv^{-1}\) and \((w:v)_-\) is right multiplication by \(v^{-1}w\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+All statements are pointwise, and an oriented conformal isomorphism \(T_xM\cong\HH\) reduces them to (5). Left multiplication by an imaginary quaternion is skew, and \(\omega_u\) is self-dual; right multiplication is skew, and \(\bar\omega_u\) is anti-self-dual. The two spaces of multiplications have dimension three each, so they are \(\mathfrak{so}^+\) and \(\mathfrak{so}^-\). Left and right multiplications commute, and the sixteen products of basis elements are linearly independent. The rest is quaternion algebra. (Checks 1a to 1c.)
+\end{proof}
+
+So a conformal four-manifold has no preferred quaternionic line bundle over a fixed copy of \(\HH\). It has two bundles of quaternion algebras, and the tangent bundle is a line over both, the left and the right action of the second question. The two quotients \((w:v)_\pm\) are the two fractions \(wv^{-1}\) and \(v^{-1}w\) of quaternions.
+
+When \(M\) is spin, as an integral homology sphere is, there are quaternionic line bundles in the usual sense: the spinor bundles \(\Sp\) and \(\Sm\), right \(\HH\)-modules of rank one with structure group \(Sp(1)=SU(2)\). Then \(\HH_\pm=\operatorname{End}_\HH(S^\pm)\), \(\Lambda^\pm=\im\operatorname{End}_\HH(S^\pm)\) and \(TM=\operatorname{Hom}_\HH(\Sm,\Sp)\) \cite{AHS1978}. In the flat model \(\Sp=\Sm=\HH\), a vector \(v\) acts from \(\Sm\) to \(\Sp\) by left multiplication, and the scalars act on the right.
+
+\begin{definition}\label{def:hyperform}
+For a covector \(A\) and a vector \(v\) at \(x\), the \emph{hypercomplex form} of \(A\) is
+\[
+ \cA_A(v)=A(v)\cdot1+\sum_{\ell=1}^3A(J_\ell v)\,J_\ell\ \in\HH_{+,x},
+\]
+where \((J_1,J_2,J_3)\) is an oriented orthonormal basis of \(\im\HH_{+,x}\).
+\end{definition}
+
+\begin{proposition}[The form as a quotient of vectors]\label{prop:quotient}
+\begin{enumerate}
+\item \(\cA_A(v)\) does not depend on the basis, on the metric in \(c\), or on anything but \(c\) and the orientation: it is the element of \(\HH_{+,x}\) that carries \(v\) to \(|v|^2A^\sharp\), that is, \(\cA_A(v)=|v|^2\,(A^\sharp:v)_+\). Under \(\mathfrak{so}^+\cong\Lp\) its imaginary part is \(2\,(v^\flat\wedge A)^+\).
+\item \(\cA_A(hv)=\cA_A(v)\,\bar h\) for \(h\in\HH_{+,x}\), and \(|\cA_A(v)|=|A|\,|v|\).
+\item The map \(A\mapsto\cA_A\) identifies \(T^*M\) with the bundle of conjugate-linear maps from the \(\Hp\)-line \(TM\) to \(\Hp\). In particular \(\cA_A\) vanishes exactly where \(A\) does.
+\item In the flat model, with \(a=A_0+A_1\bi+A_2\bj+A_3\bk\) the quaternion of the components of \(A\), \(\cA_A(v)=a\bar v\). This is the hypercomplex form of \cite[Remark~7.2]{Baker2026RemovalOfAPuncture}. It is the unique quaternion-valued one-form in the lower summand of Widdows's splitting of the quaternionic cotangent space whose real part is \(A\), the form used for boundary primitives in the appendix on quaternionic potentials of \cite{Baker2026LastTwistedZeroCircle}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In the flat model \(A(w)=\langle a,w\rangle\) and \(\langle a,e_\ell v\rangle\) is the \(e_\ell\)-component of \(a\bar v\), which gives (4) and the independence of the basis. Then \((a\bar v)v=|v|^2a\), and \(a\) is the quaternion of \(A^\sharp\); under a change of metric \(|v|^2\) and \(A^\sharp\) scale inversely. This is (1), with the formula for the imaginary part read off from the pairing of \(v^\flat\wedge A\) with \(\omega_\ell\). The identities \(a\,\overline{hv}=a\bar v\bar h\) and \(|a\bar v|=|a||v|\) give (2), and (3) follows. For the last sentence of (4): with Widdows's action \(I_\ell\eta=-\eta\circ I_\ell\) on covectors, \(\cA_A=A-\sum_\ell(I_\ell A)\,e_\ell\), which is the formula of that appendix, quoted there from \cite[Lemma~6.2.3]{Widdows2000QuaternionAlgebraicGeometry}. (Checks 2a to 2f.)
+\end{proof}
+
+There is a mirror form \(\cA^-_A(v)=|v|^2(A^\sharp:v)_-\) with values in \(\Hm\); in the flat model it is right multiplication by \(\bar va\).
+
+\begin{remark}[Frames]\label{rem:frames}
+To read \(\cA_A\) as a form with values in the fixed algebra \(\HH\) one needs an isomorphism of algebra bundles \(\Hp\cong X\times\HH\), which is an oriented orthonormal frame of \(\Lp\), also called a hyper-almost-complex structure compatible with \(c\). On \(X\) such frames exist, because \(\Lp|_X\) is trivial \cite[Section~2]{Baker2026QuaternionicAnnularFillings}, and two of them differ by a map \(X\to SO(3)\) that acts on \(\cA_A\) by conjugation. On \(M\) there is none: \(p_1(\Lp)[M]=2\chi+3\sigma=4\) \cite{HirzebruchHopf1958Felder}. The exterior derivative of the \(\HH\)-valued form depends on the frame. The two derivatives of the next section do not.
+\end{remark}
+
+\section{Two derivatives, planes, and positivity}\label{sec:planes}
+
+\subsection{The derivatives}
+
+For a one-form \(A\) and a metric in \(c\) put \(\mathfrak D_+A=(d^*A,\,d^+A)\), a section of \(\R\oplus\Lp=\Hp\), and \(\mathfrak D_-A=(d^*A,\,d^-A)\), a section of \(\Hm\). The imaginary parts \(d^\pm A\) depend only on \(c\).
+
+\begin{proposition}\label{prop:derivatives}
+\begin{enumerate}
+\item In the flat model let \(f\) and \(g\) be the halves of \(dA\), and let \(D_L=\partial_0+\sum_\ell e_\ell\partial_\ell\) and \(D_R=\partial_0+\sum_\ell(\partial_\ell\,\cdot\,)e_\ell\) be the two Cauchy--Fueter operators. Then
+\[
+ D_L\bar a=\operatorname{div}A-2f,\qquad D_R\bar a=\operatorname{div}A-2g .
+\]
+\item In dimension four the operators \(\mathcal D\) and \(\overline{\mathcal D}\) of Widdows's double complex, applied to one-forms, are \(d^+\) and \(d^-\) \cite[Definition~4.4 and Example~4.6]{Widdows2000DolbeaultDoubleComplex}.
+\item \(dA\wedge dA>0\) for the orientation of \(M\) if and only if \(|d^-A|<|d^+A|\) pointwise, that is, \(|\im\mathfrak D_-A|<|\im\mathfrak D_+A|\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) is a direct computation (checks 3a to 3c). For (2): in Widdows's decomposition of the forms on a four-manifold into representations of the group of unit quaternions that acts through the complex structures, the self-dual forms are the summand \(E_{2,2}\) and the anti-self-dual forms the summand \(E_{2,0}\), and \(\mathcal D\), \(\overline{\mathcal D}\) are the components of \(d\) into them. (3) is \(F\wedge F=2(|f|^2-|g|^2)\,dV\) \cite[Lemma~7.1]{Baker2026RemovalOfAPuncture}.
+\end{proof}
+
+So a one-form on a conformal four-manifold has two derivatives of Dirac type, with values in the two quaternion algebras, sharing their real part. In the gauge \(d^*A=0\) both are imaginary, and the twice-punctured problem of the series asks that the second be pointwise smaller than the first. This is the analogue of the Beltrami inequality \(|\bar\partial w|<|\partial w|\) for an orientation preserving map of surfaces, with the difference that in dimension two a one-form has only one derivative of this kind. The quotient \(|d^-A|/|d^+A|\) was called a Beltrami coefficient in \cite{Baker2026RemovalOfAPuncture} for this reason.
+
+\subsection{Planes}
+
+\begin{proposition}[The plane function]\label{prop:planes}
+\begin{enumerate}
+\item For \(J_+\in Z_{+,x}\) and \(J_-\in Z_{-,x}\) the endomorphism \(J_+J_-\) is a symmetric involution, and \(\Pi(J_+,J_-)=\{v:J_+v=J_-v\}\), oriented by \((v,J_+v)\), is an oriented two-plane whose orthogonal complement is \(\{v:J_+v=-J_-v\}=\Pi(J_+,-J_-)\). This is a bijection of \(Z_{+,x}\times Z_{-,x}\) onto the oriented two-planes of \(T_xM\). In the flat model \(\Pi_{u,w}=\{v:uv=vw\}\) for \(u,w\in S\).
+\item For a two-form \(F\) with halves \(f,g\) in the flat model, and \(v\in\Pi_{u,w}\),
+\[
+ \hat F(u,w):=\frac{F(v,uv)}{|v|^2}=\langle f,u\rangle+\langle g,w\rangle .
+\]
+So \(F\mapsto\hat F\) identifies the two-forms at a point with the functions on \(S\times S\) that are sums of a linear function of each factor; \(F\) is self-dual exactly when \(\hat F\) does not depend on \(w\).
+\item \(F\) tames \(J_u\) if and only if \(\hat F>0\) on \(\{u\}\times S\). Hence \(F\wedge F>0\) if and only if \(\hat F\) is positive on some whole fibre of the projection to the first factor, and the tamed disc of \cite[Lemma~7.1]{Baker2026RemovalOfAPuncture} is the set of such fibres.
+\item If \(f\) and \(g\) are nonzero, \(\hat F\) has its maximum \(|f|+|g|\) at the plane \(\Pi=\Pi_{f/|f|,\,g/|g|}\), and \(F=(|f|+|g|)\operatorname{vol}_\Pi+(|f|-|g|)\operatorname{vol}_{\Pi^\perp}\).
+\item Two oriented planes \(\Pi_{u,w}\) and \(\Pi_{u',w'}\) are transverse if and only if \(\langle u,u'\rangle\ne\langle w,w'\rangle\), and then the sign of their intersection is the sign of \(\langle u,u'\rangle-\langle w,w'\rangle\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) In the flat model \(v\mapsto uvw\) squares to the identity and has trace zero, so its eigenspaces for \(-1\) and \(+1\) are two-planes; they are \(\{uv=vw\}\) and \(\{uv=-vw\}\). Conversely an oriented orthonormal pair \((v_1,v_2)\) lies in \(\Pi_{u,w}\) for \(u=v_2\bar v_1\) and \(w=\bar v_1v_2\) only. (2) By \cite[Lemma~7.1]{Baker2026RemovalOfAPuncture}, \(F(v,uv)=\langle u,|v|^2f+vg\bar v\rangle=|v|^2\langle u,f\rangle+\langle\bar vuv,g\rangle\), and \(\bar vuv=|v|^2w\) on \(\Pi_{u,w}\). (3) The minimum of \(\hat F(u,\cdot)\) is \(\langle f,u\rangle-|g|\). (4) The area form of \(\Pi_{u,w}\), extended by zero on the orthogonal plane, is \(\tfrac12(\omega_u+\bar\omega_w)\): its self-dual and anti-self-dual parts are half the fundamental forms of the two structures that turn \(\Pi_{u,w}\) positively, which are \(J_u\) and right multiplication by \(w\). So it has halves \(u/2\) and \(w/2\), the area form of the orthogonal plane \(\Pi_{u,-w}\) has halves \(u/2\) and \(-w/2\), and the right side of (4) has halves \(f\) and \(g\). (5) The two planes \(\Pi_{u',w'}\) and \(\Pi_{u',-w'}\) together carry the orientation of \(\HH\), so the sign of the intersection of \(\Pi_{u,w}\) with \(\Pi_{u',w'}\) is the sign of the area form of \(\Pi_{u',-w'}\) on \(\Pi_{u,w}\), which by (2) and (4) is \(\tfrac12(\langle u',u\rangle-\langle w',w\rangle)\). (Checks 4a to 4e.)
+\end{proof}
+
+\begin{remark}[The name]\label{rem:ambitwistor}
+An oriented plane in a Euclidean four-space is the same as a null line in its complexification, and a null vector is a product of a positive and a negative spinor. So \(\Zp\times_M\Zm\) is the bundle of projectivized null cones of \(T_\C M\), with fibre a quadric \(\CP^1\times\CP^1\). This is the correspondence space from which ambitwistor space is formed, as the space of complex null geodesics of a complexification \cite{Witten1978,IsenbergYasskinGreen1978,LeBrun1980ComplexGeodesics}. That quotient needs a complexification, hence a real analytic conformal structure, and in Riemannian signature it has no real points. This draft uses only the real bundle of planes and no complex structure on it. The gauge group that goes with it is \(SU(2)\times SU(2)\), acting on the frames \(P_+\times_MP_-\) of Section~\ref{sec:spinors}.
+\end{remark}
+
+\section{Unit quaternions and sections of the spinor bundle}\label{sec:spinors}
+
+In this section \(M\) is spin with a metric \(g\in c\), and \(S^\pm\) are its spinor bundles. An integral homology sphere is spin with one spin structure. The statements of this section are local, and Section~\ref{sec:local} says in which form they hold without a spin structure. Let \(P_\pm\) be the unit sphere bundles of \(S^\pm\). Each is a principal \(SU(2)\) bundle, the unit quaternions acting on the right. A unit section of \(\Sp\) is the same thing as a trivialization of \(P_+\), and it determines the frame \((\psi\bi\bar\psi,\psi\bj\bar\psi,\psi\bk\bar\psi)\) of \(\Lp\); two unit sections give the same frame exactly when they differ by a sign. Dividing by the circle \(U(1)=\{e^{\bi t}\}\) gives \(P_+/U(1)=\Zp\). The fibre product \(P_+\times_MP_-\) is the bundle of spin frames, a double cover of the bundle of oriented orthonormal frames, with group \(SU(2)\times SU(2)\).
+
+Let \(q\colon\Sp\to\Lp\) be the quadratic map \(q(\psi)=\psi\,\bi\,\bar\psi\). In the flat model it sends a quaternion \(\psi\) to the self-dual form with half \(\psi\bi\bar\psi\). We norm \(\Lp\) so that the forms \(\omega_u\) are unit; then \(|q(\psi)|=|\psi|^2\).
+
+\begin{lemma}[Lifting]\label{lem:lift}
+Let \(W\subset M\) be open with \(H^2(W;\Z)=0\). Every nowhere vanishing section \(\omega\) of \(\Lp\) over \(W\) is \(q(\psi)\) for a nowhere vanishing section \(\psi\) of \(\Sp\) over \(W\), and \(\psi\) is unique up to \(\psi\mapsto\psi e^{\bi\theta}\) for a function \(\theta\colon W\to\R/2\pi\Z\). If also \(H^1(W;\Z)=0\), then \(\theta\) is a real function. This applies to \(X\), to \(V\) and to punctured balls.
+\end{lemma}
+
+\begin{proof}
+The unit spinors \(\psi\) with \(q(\psi)=\omega/|\omega|\) form a principal circle bundle over \(W\), a reduction of \(P_+\). Circle bundles are classified by their Chern class in \(H^2(W;\Z)\). A section, multiplied by \(|\omega|^{1/2}\), is the required \(\psi\). The fibres of \(q\) on nonzero spinors are the orbits of \(U(1)\).
+\end{proof}
+
+Let \(\nabla\) be the Levi-Civita connection on spinors and \(D\) the Dirac operator on \(\Sp\). For a real one-form \(b\) put \(\nabla^b\psi=\nabla\psi+b\otimes\psi\bi\) and \(D_b\psi=D\psi+b\cdot(\psi\bi)\), the dot being Clifford multiplication. This is the Dirac operator of the spinor bundle twisted by the trivial line bundle with connection \(\bi b\). In the flat model \(D\psi=\bar D_L\psi=\partial_0\psi-\sum_\ell e_\ell\partial_\ell\psi\) and \(D_b\psi=\bar D_L\psi+\bar b\,\psi\bi\), where \(b=b_0+b_1\bi+b_2\bj+b_3\bk\).
+
+\begin{proposition}[The equation]\label{prop:dirac}
+Let \(\psi\) be a nowhere vanishing section of \(\Sp\) over an open set, and
+\[
+ b_\psi=-\frac{\langle\nabla\psi,\psi\bi\rangle}{|\psi|^2}.
+\]
+\begin{enumerate}
+\item \(b_\psi\) is the only \(b\) with \(\langle\nabla^b\psi,\psi\bi\rangle=0\). If \(\psi\) is replaced by \(\psi e^{\bi\theta}\) then \(b_\psi\) is replaced by \(b_\psi-d\theta\).
+\item In the flat model
+\begin{equation}\label{eq:spinor-identity}
+ \bar D_L\bigl(\psi\,\bi\,\bar\psi\bigr)=2\,\bigl(D_{b_\psi}\psi\bigr)\,\bi\,\bar\psi .
+\end{equation}
+For every metric, the self-dual form \(q(\psi)\) is closed if and only if \(D_{b_\psi}\psi=0\).
+\item For every nowhere vanishing \(\psi\) there is exactly one real one-form \(b\) with \(D_b\psi=0\). The equation \(D_{b_\psi}\psi=0\) says that this form is \(b_\psi\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) is immediate. (2) Write \(\partial_m\psi=\psi c_m\) with \(c_m=\alpha_m+\beta_m\bi+\gamma_m\), where \(\alpha_m,\beta_m\) are real and \(\gamma_m\) lies in the span of \(\bj,\bk\). Then \(\beta_m=-b_{\psi,m}\). Since \(\bi\gamma=-\gamma\bi\) for such \(\gamma\), one finds \(\bi\bar c_m=c_m\bi+2\beta_m\), hence
+\[
+ \bar D_L(\psi\bi\bar\psi)=\sum_m\bar e_m\psi c_m\bi\bar\psi+\sum_m\bar e_m\psi\,\bi\bar c_m\bar\psi
+   =2\,(\bar D_L\psi)\,\bi\bar\psi+2\,|\psi|^2\sum_m\bar e_m\beta_m ,
+\]
+and \((D_b\psi)\bi\bar\psi=(\bar D_L\psi)\bi\bar\psi-|\psi|^2\bar b\). With \(b=b_\psi\) this is \eqref{eq:spinor-identity}. A self-dual form with half \(f\) is closed exactly when \(D_Rf=0\), and for an imaginary \(f\) the conjugate of \(D_Rf\) is \(-\bar D_Lf\), which proves the second sentence in the flat model. For a general metric both sides of the equivalence are first-order expressions in \(\psi\) built from \(\nabla\psi\) by parallel bilinear maps, so the identity may be checked at the centre of normal coordinates in a synchronous frame, where it is the flat one. (3) For \(\psi\ne0\) the map \(b\mapsto b\cdot(\psi\bi)\) from covectors to \(\Sm\) is injective between spaces of dimension four. (Checks 5a, 5b, 6a, 6b.)
+\end{proof}
+
+\begin{corollary}\label{cor:search}
+Let \(W\) be \(X\), \(V\) or a punctured ball. The closed self-dual forms without zeros on \(W\) correspond to the nowhere vanishing sections \(\psi\) of \(\Sp|_W\) with \(D_{b_\psi}\psi=0\), modulo \(\psi\mapsto\psi e^{\bi\theta}\) for real functions \(\theta\). In particular a pole form of \((M,c,p)\) without zeros is the same thing as such a section over \(X\) with \(q(\psi)\) in the pole space.
+\end{corollary}
+
+For the metric in \(c\) in which \(|\omega|\) is constant, \(\omega\) is a symplectic form with a compatible metric, \(\psi\) is the canonical spinor and \(\bi b_\psi\) the canonical connection, and the equivalence in (2) is the starting point of Taubes's analysis \cite{Taubes1994SymplecticForms} (cited from memory of that paper; it was not reopened).
+
+\begin{remark}[Where the content is]\label{rem:content}
+The bundle \(\Sp|_X\) is trivial, so it has nowhere vanishing sections, and every such section is \(q\)-related to a self-dual form without zeros. So the existence of a nonvanishing section is no condition. The conditions are the equation, which is quasilinear of first order and equivalent to \(d\omega=0\), and the form of \(\psi\) at \(p\). The linear equation \(D\psi=0\) is a different one. In the flat model the pole triple with pole at the origin is \(\psi w\bar\psi\) for \(\psi=x|x|^{-3}\), while the Green spinor is \(x|x|^{-4}=|\psi|^{1/2}\psi\) (checks 6c, 6d). The three forms \(\psi\bi\bar\psi\), \(\psi\bj\bar\psi\), \(\psi\bk\bar\psi\) of one spinor are all closed exactly when \(|\psi|^2g\) is a hyperk\"ahler metric with these K\"ahler forms; then \(|\psi|^{1/2}\psi\) is harmonic and \(|\psi|^{-3/2}\psi\) is a twistor spinor, by the conformal weights of the two operators \cite{Friedrich1990TwistorSpinors}. This is the rigid case: for twistor spinors on the closed manifold it is treated in the first series, where a nontrivial chiral twistor spinor on a homotopy four-sphere forces the round class \cite{Baker2026DiracYamabe}, and a triple with scalar Gram matrix is parallel by \cite{Baker2026ChiralTransferPoleForms}. For a general class the three pole forms are the squares of three different spinors. The square of a spinor with a transverse zero is never closed near the zero: \(D_R(x\bi\bar x)=6x\bi\) (check 6e). Zeros of closed self-dual forms are circles in general, and around a transverse zero circle the unit form has degree \(\pm1\) on the linking two-sphere, so it has no lift to \(\Sp\) there; it lifts to \(\Sp\) twisted by a line bundle, which is the setting of \cite{Taubes1999SelfDualHarmonic} and of sub-investigations 02 and 03.
+\end{remark}
+
+\begin{remark}[The unit part]\label{rem:lee}
+A unit section of \(\Sp\) modulo the circle is a section \(u\) of \(\Zp\), an almost complex structure. Every nondegenerate two-form \(u\) in dimension four satisfies \(du=\theta_u\wedge u\) for a unique one-form \(\theta_u\), its Lee form, and \(d(\rho u)=0\) for a positive function \(\rho\) exactly when \(d\log\rho=-\theta_u\). So on \(X\), where \(H^1=0\), a section \(u\) of \(\Zp\) is the unit part of a closed self-dual form if and only if \(d\theta_u=0\), and the form is then unique up to a constant. In the language of the second question: the search is for a reduction of \(P_+|_X\) to the circle, of class one at \(p\) in the sense of the next section, whose Lee form is closed. The modulus \(|\psi|\) carries no further freedom.
+\end{remark}
+
+\section{The class of a puncture}\label{sec:class}
+
+Let \(U\) be an open ball in an oriented four-manifold, \(x_0\in U\) and \(U^*=U\setminus\{x_0\}\).
+
+\begin{definition}\label{def:class}
+Let \(J\) be a continuous almost complex structure on \(U^*\) that induces the orientation. Choose a metric on \(U\) and replace \(J\) by its orthogonal part, a section \(u\) of \(\Zp\) over \(U^*\). Trivialize \(\Sp\) over \(U\), and let \(\psi\colon U^*\to\HH\setminus\{0\}\) be a lift of \(u\) as in Lemma~\ref{lem:lift}, so that \(u=\psi\bi\psi^{-1}\). The \emph{class} of \(J\) at \(x_0\) is the degree
+\[
+ h_{x_0}(J)=\deg\Bigl(\frac{\psi}{|\psi|}\colon S_\varepsilon\to S^3\Bigr)
+\]
+on a small sphere about \(x_0\), oriented as the boundary of its ball. For a two-form \(F\) on \(U^*\) with \(F\wedge F>0\), the class \(h_{x_0}(F)\) is the class of any almost complex structure tamed by \(F\).
+\end{definition}
+
+\begin{lemma}\label{lem:class}
+\begin{enumerate}
+\item \(h_{x_0}(J)\) does not depend on \(\varepsilon\), on the lift, on the trivialization or on the metric, and it is unchanged by a homotopy of \(J\) through almost complex structures on \(U^*\). It is the class of \(u|_{S_\varepsilon}\) in \(\pi_3(S^2)\cong\Z\), with the Hopf map \(\psi\mapsto\psi\bi\bar\psi\) as generator.
+\item If \(J\) extends continuously over \(x_0\), then \(h_{x_0}(J)=0\).
+\item \(h_{x_0}(F)\) is well defined, and for any metric it is the class of the structure with \(u=F^+/|F^+|\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Two lifts differ by \(e^{\bi\theta}\) with \(\theta\) a real function, because \(H^1(U^*)=0\), and \(t\theta\) is a homotopy. Two trivializations of \(\Sp|_U\) differ by a map \(U\to Sp(1)\), which is null-homotopic. The orthogonal part depends continuously on the metric and on \(J\), and the complex structures of an oriented Euclidean four-space that induce the orientation retract onto the orthogonal ones. The Hopf map induces an isomorphism \(\pi_3(S^3)\to\pi_3(S^2)\). (2) Then \(u\) extends over the ball, and so does a lift. (3) The complex structures tamed by a nondegenerate two-form on a vector space form a contractible set \cite{Gromov1985PseudoHolomorphic}, so the tamed almost complex structures on \(U^*\) are the sections of a bundle with contractible fibres and are all homotopic. The centre of the tamed disc is tamed \cite[Lemma~7.1]{Baker2026RemovalOfAPuncture}.
+\end{proof}
+
+\begin{proposition}[Sum formula]\label{prop:sum}
+Let \(M\) be an integral homology four-sphere, \(x_1,\dots,x_k\) distinct points and \(J\) an almost complex structure on \(M\setminus\{x_1,\dots,x_k\}\) that induces the orientation. Then
+\[
+ \sum_{i=1}^kh_{x_i}(J)=1 .
+\]
+\end{proposition}
+
+\begin{proof}
+\(M\) is spin with one spin structure, and \(W=M\setminus\{x_1,\dots,x_k\}\) has \(H^2(W;\Z)=0\), by the exact sequence of the pair \((M,W)\). By Lemma~\ref{lem:lift} the orthogonal part of \(J\) lifts to a nowhere vanishing section \(\psi\) of \(\Sp|_W\). Multiplied by a function that vanishes at the \(x_i\), it becomes a continuous section of \(\Sp\) over \(M\) with zeros only at the \(x_i\), of local degrees \(h_{x_i}(J)\). By the Poincar\'e--Hopf theorem the sum is the Euler number of the oriented real bundle \(\Sp\). For an \(SU(2)\) bundle the Euler number is, up to a universal sign, the second Chern number, and this is \(-\tfrac14\) of the Pontryagin number of the adjoint bundle, which here is \(\Lp\). Since \(p_1(\Lp)[M]=2\chi(M)+3\sigma(M)=4\) \cite{HirzebruchHopf1958Felder}, the Euler number is the same for all integral homology four-spheres. It remains to compute one example. On \(S^4=\HH\cup\{\infty\}\) take the constant structure \(J_\bi\) on \(\HH\). The quaternionic inverse \(y=x^{-1}\) is an orientation preserving chart at infinity with \(dy=-x^{-1}dx\,x^{-1}\), so \(J_\bi\) becomes \(J_{u(y)}\) with \(u(y)=y\bi y^{-1}\). A lift is \(\psi(y)=y/|y|\), of degree one. So the sum is \(1\). (Checks 7a to 7c.)
+\end{proof}
+
+\begin{example}\label{ex:classes}
+On the round sphere, the structure \(J_{u}\) with \(u(x)=xwx^{-1}\), \(w\in S\), has class \(1\) at the origin and \(0\) at infinity, where it is constant in the chart \(y\). The structure with lift \(x^2/|x|^2\) has classes \(2\) and \(-1\). In words, the sum formula says that an almost complex structure on the complement of finitely many points of a homology sphere has exactly one pole, counted by class. The pull-back of \(\omega_\bi\) by the quaternionic inversion centred at a point \(q\) has positive square on \(\HH\setminus\{q\}\) and is smooth at infinity: its pole is at \(q\), and its class at infinity is zero.
+\end{example}
+
+\begin{theorem}[The classes of the two punctures]\label{thm:classes}
+Let \(M\) be an integral homology four-sphere.
+\begin{enumerate}
+\item A two-form that equals \(\kappa\,\omega_1\) on an end tail at \(p\), with \(\kappa>0\), has class \(1\) at \(p\). So does every nonzero pole form of \((M,c,p)\), for every conformal class \(c\).
+\item For every twice-punctured solution \(A\), \(h_p(dA)=1\) and \(h_q(dA)=0\).
+\item For a twice-punctured triple \(\mathbf A\), the self-dual parts of the three curvatures are a frame of \(\Lp\) over \(V\). The unit spinor that lifts its orthonormalization has degree \(0\) on small spheres about \(q\). So on such spheres this frame is homotopic to the frame of a chart at \(q\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) By the definition of the end chart \cite[Sections~1 and~2]{Baker2026QuaternionicAnnularFillings}, its coordinate is \(y^{-1}\) for a smooth orientation preserving chart \(y\) at \(p\): it is the inversion of a smooth chart followed by a reflection, and a reflection composed with quaternionic conjugation is a rotation. The form \(\kappa\omega_1\) tames the constant structure \(J_\bi\) of the end chart, which in the chart \(y\) is \(J_{y\bi y^{-1}}\), of class one by the computation in the proof of Proposition~\ref{prop:sum}. A pole form is, near \(p\), a nonzero constant self-dual form of an end chart plus a term that is smaller by a positive power of the distance to \(p\) \cite[Proposition~1.2]{Baker2026SelfDualPoleMaster}, so its unit part is homotopic on small spheres to that of the constant form. (2) Choose an almost complex structure on \(V\) tamed by \(dA\). By (1) its class at \(p\) is \(1\), and Proposition~\ref{prop:sum} gives the class \(0\) at \(q\). (3) If a combination of the self-dual parts vanished at a point, the corresponding combination of the curvatures would be anti-self-dual there and could not have positive square. The orthonormalized frame lifts to a unit spinor \(\hat\psi\) on \(V\), since \(H^1(V;\Z/2)=0\), and \(\hat\psi\bi\hat\psi^{-1}\) is the unit part of \((dA_1)^+\). So the degree of \(\hat\psi\) at \(q\) is \(h_q(dA_1)=0\) by (2).
+\end{proof}
+
+\begin{proposition}\label{prop:polarclass}
+Let \(B\) be a ball about the origin of \(\HH\), \(J\) an orthogonal complex structure of \(B\setminus\{0\}\), and \(\Sigma\) the complex surface in the twistor space \(Z(B)\) that is the image of its section. If the closure \(\bar\Sigma\) contains the twistor line \(L_0\) of the origin, then \(h_0(J)=1\).
+\end{proposition}
+
+\begin{proof}
+By the first paragraph of the second case in the proof of \cite[Theorem~7.8]{Baker2026RemovalOfAPuncture}, which uses Shiffman's theorem \cite{Shiffman1968Removal} and no symplectic input, \(\bar\Sigma\) is a smooth complex surface near \(L_0\), and the normal bundle \(\nu\) of \(L_0\) in \(\bar\Sigma\) is the kernel of a surjection with constant coefficients from the normal bundle \(N\cong\mathcal O(1)\oplus\mathcal O(1)\) of \(L_0\) in \(Z(B)\) onto \(\mathcal O(1)\). The fibre of \(N\) at \((0,a)\) is \(T_0\HH\) with the complex structure \(J_a\). For \(w\in S\) the closure \(P_w\) of the section \(x\mapsto xwx^{-1}\) is a plane of \(\CP^3\) that contains \(L_0\) \cite[Remark~7.9]{Baker2026RemovalOfAPuncture}, and its normal bundle along \(L_0\) is \(\nu_w=\{\Pi_{a,w}\}_{a\in S}\), because the points \(x\) with \(xwx^{-1}=a\) are the nonzero points of the plane \(\Pi_{a,w}\) of Proposition~\ref{prop:planes}. The kernels of constant surjections \(N\to\mathcal O(1)\) are parametrized by a projective line, and \(w\mapsto\nu_w\) is a continuous injective map from the sphere \(S\) into it, hence onto. So \(\nu=\nu_{w_0}\) for one \(w_0\in S\).
+
+The second projection \(\bar\Sigma\to S\) restricts to the identity on \(L_0\), so near \(L_0\) it is a submersion, and its fibres \(C_a\) are smooth discs through \((0,a)\), transverse to \(L_0\), with tangent plane \(\nu(a)\). The first projection maps \(C_a\setminus\{(0,a)\}\) onto the set where \(J=J_a\), near the origin, and maps \(C_a\) onto a smooth disc through the origin with tangent plane \(\Pi_{a,w_0}\) there. By compactness of \(S\) this holds uniformly in \(a\): a point \(x\) near the origin with \(J(x)=J_a\) satisfies \(x=v+O(|v|^2)\) with \(v\in\Pi_{a,w_0}\), and \(vw_0v^{-1}=a\). Hence the section \(u_J\) of \(J\) satisfies \(|u_J(x)-xw_0x^{-1}|=O(|x|)\). On small spheres the two maps are never antipodal, so they are homotopic, and \(h_0(J)\) is the class of \(x\mapsto xw_0x^{-1}\). Its lift is \(x\mapsto xc/|x|\) with \(c\bi c^{-1}=w_0\), of degree one.
+\end{proof}
+
+\begin{corollary}[The twistor-section theorem without the symplectic import]\label{cor:import}
+In the proof of \cite[Theorem~7.8]{Baker2026RemovalOfAPuncture} the second case, in which \(L_0\subset\bar\Sigma\), is excluded by Theorem~\ref{thm:classes}(2) and Proposition~\ref{prop:polarclass}: the structure of that theorem is tamed by \(dA\), so its class at \(q\) is \(0\), while in the second case it is \(1\). The theorem, and with it part~(2) of \cite[Theorem~1.6]{Baker2026SelfDualPoleMaster}, therefore does not need \cite[Proposition~8.2]{Baker2026QuaternionicAnnularFillings} or the theorem of McDuff \cite{McDuff1991ContactBoundaries} on which that proposition rests. Its imports are Shiffman's theorem, the twistor correspondence in a flat chart, the Newlander--Nirenberg theorem, and Gromov's theorem through the recognition theorem of the series.
+\end{corollary}
+
+\begin{remark}[What the class does not see]\label{rem:noobstruction}
+Theorem~\ref{thm:classes} holds on every integral homology four-sphere, with any fundamental group. It says that the formal problem at the second puncture has no obstruction: the tamed almost complex structures near \(q\) are homotopic to structures that extend over \(q\). This agrees with the h-principle, which gives symplectic forms on the open manifold \(X\) with no control at its end \cite{EliashbergMishachev2002HPrinciple}. The class is the only invariant of this kind, since \(\pi_3(S^2)\) is the only group involved, and it cannot separate the standard sphere from the controls.
+\end{remark}
+
+\begin{remark}[Zeros of spinors]\label{rem:green}
+When the Dirac operator of \((M,g)\) is invertible, the Green spinors with pole at \(p\) form a right quaternionic line of harmonic sections of \(\Sp|_X\) \cite{Baker2026DiracYamabe}. Quaternionic linearity gives them common zeros. The flat Green spinor \(x|x|^{-4}\) has unit part of degree one, so by the argument of Proposition~\ref{prop:sum} the zeros on \(X\), counted with their degrees when they are isolated, add up to \(0\). So the zero set of the Green line has expected dimension zero and no forced points, while the zero set of a pole form has expected dimension one. The two are related only in the rigid case of Remark~\ref{rem:content}.
+\end{remark}
+
+\section{Flat hypercomplex models}\label{sec:flat}
+
+\subsection{The twice-punctured flat space}
+
+\begin{proposition}\label{prop:mc}
+On \(\HH^\times=\HH\setminus\{0\}\) let \(\theta=dx\,x^{-1}\), the right-invariant Maurer--Cartan form of the group \(\HH^\times=\R_+\times SU(2)\). Then \(d\theta=\theta\wedge\theta\), \(|\theta(v)|=|v|/|x|\), and
+\[
+ \Omega=-\tfrac12\,dx\wedge d\bar x=-\tfrac12\,|x|^2\,\theta\wedge\bar\theta,\qquad
+ \Omega_0:=\tfrac12\,|x|^{-2}\,\bar\theta\wedge\theta=\tfrac12\,|x|^{-6}\,x\,(d\bar x\wedge dx)\,\bar x=-\iota^*\Omega ,
+\]
+where \(\iota(x)=x/|x|^2\). The components of \(\Omega\) are the self-dual pole triple with pole at infinity, and those of \(\Omega_0\) are closed, anti-self-dual, and of order \(|x|^{-4}\): the anti-self-dual pole triple with pole at the origin.
+\end{proposition}
+
+\begin{proof}
+Direct computation (checks 8a to 8f).
+\end{proof}
+
+So on the cylinder \(\HH^\times\) with its conformal coframe \(\theta\) and \(t=\log|x|\), the two pole triples are \(e^{2t}\) and \(e^{-2t}\) times the constant self-dual and anti-self-dual triples of the coframe. The coframe extends over neither puncture: relative to the chart at the origin it turns by the unit quaternion \(x/|x|\), of degree one. The frame of \(\Lp\) given by \(\Omega\) extends over the origin, and in the chart at infinity it is the lift \(y/|y|\) of class one; for \(\Lm\) and \(\Omega_0\) the roles of the two points are exchanged. This is the model of Theorem~\ref{thm:classes}: on a general \(M\) the self-dual frame of a twice-punctured triple has class one at \(p\) and class zero at \(q\).
+
+\subsection{Closed self-dual forms as q-holomorphic functions}
+
+\begin{proposition}\label{prop:joyce}
+Let \((N,g,I_1,I_2,I_3)\) be a hyperk\"ahler four-manifold with K\"ahler forms \(\omega_\ell\), and \(f_1,f_2,f_3\) real functions on \(N\). Then
+\[
+ d\Bigl(\sum_\ell f_\ell\,\omega_\ell\Bigr)=0\quad\Longleftrightarrow\quad\sum_\ell df_\ell\circ I_\ell=0 .
+\]
+The equation on the right says that \(f=f_1\bi+f_2\bj+f_3\bk\) is q-holomorphic in the sense of Joyce, in the form \(df_0+I_1df_1+I_2df_2+I_3df_3=0\) with \(f_0=0\) quoted by Widdows \cite[Section~6, equation~(24)]{Widdows2000DolbeaultDoubleComplex}. On flat \(\HH\) it is the Cauchy--Fueter equation \(D_Rf=0\).
+\end{proposition}
+
+\begin{proof}
+The forms \(\omega_\ell\) are closed, so the left side is \(\sum_\ell df_\ell\wedge\omega_\ell=0\). For a covector \(\alpha\) and the fundamental form \(\omega\) of an orthogonal complex structure \(I\) in dimension four, \(\alpha\wedge\omega\) is the Hodge dual of \(\alpha\circ I\) up to a sign that does not depend on \(I\). In the flat model \(\sum_\ell df_\ell\circ I_\ell\) is minus the covector of components of \(D_Rf\) (checks 5a to 5c).
+\end{proof}
+
+Joyce shows that the q-holomorphic functions on a hypercomplex manifold form an AH-module, a left \(\HH\)-module \(U\) with a real subspace \(U'\), and an H-algebra, in which some pairs of functions can be multiplied \cite[Introduction; Definitions~1.1.1 and~1.1.4]{Joyce2000QuaternionicAlgebra}; Quillen identifies AH-modules with sheaves on \(\CP^1\) \cite{Quillen1998QuaternionicAlgebra}.
+
+\begin{remark}[Heuristic: the pole space as a linear system]\label{rem:linear-system}
+The real subspace of Joyce's module of functions is the space of functions with values in \(\im\HH\) \cite[Section~6.1]{Widdows2000QuaternionAlgebraicGeometry}. So Proposition~\ref{prop:joyce} says that on a hyperk\"ahler four-manifold the closed self-dual forms are exactly the real part of the module of q-holomorphic functions. A finite-dimensional real space \(\cH\) of such forms generates the AH-module \(U=\HH\otimes\cH\) with \(U'=\cH\) when the forms are independent over \(\HH\), as the flat pole triple is, and evaluation at a point \(x\) is an AH-morphism to \((\HH,\im\HH)\), an element of \(\operatorname{Hom}_\R(\cH,\im\HH)\). For the pole space this is the evaluation matrix of \cite{Baker2026ChiralTransferPoleForms}. So the pole space plays the part of a linear system with a pole of order four at \(p\), and the evaluation matrix is its map to the dual space. In Quillen's picture the sphere \(\CP^1\) is the sphere \(S\) of complex structures, the fibre of \(\Zp\) in a hypercomplex frame. The quaternionic tensor product enters only in Remark~\ref{rem:import}.
+\end{remark}
+
+\subsection{Developing immersions}
+
+\begin{proposition}[Flat twice-punctured triples]\label{prop:developing}
+Let \(M\) be an integral homology four-sphere with an end chart at \(p\), and \(q\ne p\). There is an immersion \(\phi\colon V\to\HH\) that equals the end chart on an end tail. Consequently:
+\begin{enumerate}
+\item \(\mathbf A=\kappa\,\phi^*\mathbf A_0\), with \(\mathbf A_0=-\tfrac12\im(x\,d\bar x)\) and \(\kappa>0\), is a twice-punctured triple whose curvature \(\kappa\,\phi^*\Omega\) is a flat hyperk\"ahler triple;
+\item \(V\) with the structures \(\phi^*I_\ell\) is a flat hypercomplex manifold, standard at \(p\), and Proposition~\ref{prop:joyce} applies to it;
+\item the conformal class of \(\phi^*|dx|^2\) extends smoothly over \(p\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The proof of \cite[Theorem~2.2]{Baker2026QuaternionicAnnularFillings} applies with a different relation. That proof extends the frame of the end chart to an oriented tangent frame of \(X\), unchanged on a held end tail; on homology spheres this holds by \cite[Proposition~8.1]{Baker2026QuaternionicAnnularFillings}. Let \(\phi_0\colon V\to\HH\) be a smooth map that equals the end chart near the held tail, for instance the end chart multiplied by a cutoff function, and let \(\Phi\colon TV\to\HH\) be the fibrewise isomorphism that sends the frame to the standard basis. Near the held tail \(\Phi=d\phi_0\). The pair \((\phi_0,\Phi)\) is a formal solution of the relation in the first jets of maps \(V\to\HH\) that asks the derivative to be invertible. This relation is open and invariant under the diffeomorphisms of \(V\). The relative theorem for open invariant relations \cite[Sections~4.5, 6.2C and Theorem~7.2.4]{EliashbergMishachev2002HPrinciple}, used in the same way as in that proof, with the exit to infinity at \(q\), gives an immersion \(\phi\) that equals \(\phi_0\) near the held tail. Then (1) and (2) follow, since \(d\mathbf A_0=\Omega\) and every \(\sum_au_a\phi^*\omega_a\) is a K\"ahler form of the flat metric \(\phi^*|dx|^2\). For (3), the end chart is \(y^{-1}\) for a smooth chart \(y\) at \(p\), and \(|d(y^{-1})|^2=|dy|^2/|y|^4\).
+\end{proof}
+
+So the freedom of the second puncture can be spent to make everything flat: on every integral homology sphere, the twice-punctured manifold is a flat hyperk\"ahler manifold with the standard end, by a developing map that is in general far from injective near \(q\). This is the setting in which the algebra of Joyce and Widdows applies literally.
+
+\begin{proposition}\label{prop:flatclass}
+Let \(\phi\) be as in Proposition~\ref{prop:developing}, \(B\) a closed ball about \(q\) in a chart, \(N=M\setminus\operatorname{int}B\), and \(c\) a conformal class on \(M\) that equals the class of \(\phi^*|dx|^2\) near \(N\setminus\{p\}\).
+\begin{enumerate}
+\item There is a basis \(\omega_1,\omega_2,\omega_3\) of the pole space \(\cH_p(c)\) such that on \(N\setminus\{p\}\)
+\[
+ \omega_b=\sum_aE_{ab}\,\phi^*\omega_a ,
+\]
+where each column of \(E\) is q-holomorphic for the structures \(\phi^*I_\ell\), each entry is harmonic for the flat metric \(\phi^*|dx|^2\), and \(E\to1\) at \(p\).
+\item \(\sup_{N\setminus\{p\}}|E_{ab}-\delta_{ab}|\le\max_{\partial B}|E_{ab}-\delta_{ab}|\). If the right side is less than \(\tfrac13\) for all \(a,b\), the pole triple of \((M,c,p)\) has rank three at every point of \(N\setminus\{p\}\).
+\item If \(\psi\) is a chart at \(q\) and \(\langle u\,d\phi(v),d\phi(\psi^*J_u\,v)\rangle>0\) for all \(u\in S\) and all nonzero \(v\) on a punctured neighborhood of \(q\), then \(M\cong S^4\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) The forms \(\phi^*\omega_a\) are closed and self-dual for \(c\) on \(N\setminus\{p\}\), and near \(p\) they are the constant forms of the end chart. The pole forms correspond to their leading coefficients \cite[Proposition~1.2]{Baker2026SelfDualPoleMaster}, so there is a basis with \(\omega_b-\phi^*\omega_b\) of smaller order at \(p\). Near \(p\) the class is flat, and a closed self-dual form on a punctured flat ball that is \(O(r^{-3})\) is smooth: its half is a Cauchy--Fueter function, whose singular parts of order above \(-4\) would be left multiples \(c\,\bar x|x|^{-4}\) of the Cauchy kernel, and these have values in \(\im\HH\) only for \(c=0\). A form that is smooth at \(p\) has coefficients \(O(|\phi|^{-4})\) in the frame \(\phi^*\omega_a\). The columns are q-holomorphic by Proposition~\ref{prop:joyce}, and the components of a Cauchy--Fueter function are harmonic. (2) is the maximum principle on \(N\setminus\{p\}\), whose end at \(p\) is a neighborhood of infinity in flat space on which \(E-1\) tends to zero; a matrix whose distance from the identity has all entries below \(\tfrac13\) is invertible. (3) is \cite[Theorem~7.10(2) and (3)]{Baker2026RemovalOfAPuncture} for the triple of Proposition~\ref{prop:developing}: its condition (7.4) reads \(\langle u,\phi^*\Omega(v,\psi^*J_uv)\rangle=\langle u\,d\phi(v),d\phi(\psi^*J_uv)\rangle\) (check 10a).
+\end{proof}
+
+Nothing here bounds \(E\) on \(\partial B\). Part (2) only says that, for such a class, rank three can fail outside \(B\) no worse than it does on \(\partial B\). The condition in (3) holds when \(d\phi\) commutes with the structures \(J_u\) and fails for the conformal map \(v\mapsto\bj v\) (check 10b): it measures how far the frame \(\phi^*\Omega\) is from the frame of the chart, and is not a bound on the dilatation of \(\phi\).
+
+One might hope for more than the maximum principle for the entries: a minimum principle for \(\det E\) would give rank three on \(N\) from positivity on \(\partial B\) alone. There is none. For matrices \(E=1+R\) whose columns are linear Cauchy--Fueter functions with values in \(\im\HH\), both \(\Delta\det E\) and \(\Delta\log\det E\) take both signs on the set where \(\det E>0\) (checks 11a to 11c, a test on examples). The flat pole triple with pole at the origin has determinant \(|x|^{-12}\), which is subharmonic.
+
+\begin{proposition}[What conformal rigidity gives, and where it stops]\label{prop:zorich}
+Let \(\phi\) be as in Proposition~\ref{prop:developing}, and suppose that the dilatation \(|d\phi|^4/\det d\phi\) is bounded on a punctured neighborhood of \(q\), for one and then every smooth chart at \(q\). Then:
+\begin{enumerate}
+\item \(\phi\) extends to a homeomorphism \(\bar\phi\colon X\to\HH\), and \(\phi\) is a diffeomorphism of \(V\) onto \(\HH\setminus\{\bar\phi(q)\}\). In particular \(V\) is diffeomorphic to \(S^3\times\R\).
+\item Let \(B\) be a smooth closed ball about \(q\) and \(\Delta\subset\HH\) the compact domain bounded by the smooth sphere \(\phi(\partial B)\). Then \(M\cong S^4\) if and only if \(\Delta\) is diffeomorphic to the four-ball. This is so if \(\phi(\partial B)\) is star-shaped about an interior point.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) By Zorich's theorem on isolated singularities \cite{Zorich1970IsolatedSingularity}, a locally homeomorphic map of a punctured ball of dimension at least three with bounded dilatation is injective near the puncture and extends to a homeomorphism of the ball, with a value in \(\HH\cup\{\infty\}\). Together with the end chart this extends \(\phi\) to a local homeomorphism \(M\to S^4\), which is a covering and hence a homeomorphism. So \(\bar\phi(q)\) is finite, \(\bar\phi\) maps \(X\) onto \(\HH\), and \(\phi\) is a bijective local diffeomorphism of \(V\) onto \(\HH\setminus\{\bar\phi(q)\}\). (2) For large \(R\) the preimage of the exterior of the ball \(B_R\), with \(p\), is a smooth ball about \(p\), and \(\phi\) identifies \(M\setminus(\operatorname{int}B\cup\{p\})\) with \(\HH\setminus\operatorname{int}\Delta\). So \(M\setminus\operatorname{int}B\) is diffeomorphic to \(S^4\setminus\operatorname{int}\Delta\), and \(M=(S^4\setminus\operatorname{int}\Delta)\cup B\). If \(\Delta\) is a ball, both pieces of \(S^4=(S^4\setminus\operatorname{int}\Delta)\cup\Delta\) are balls by the disc theorem \cite{Palais1960Extending}, and \(M\) is the union of two balls, which is \(S^4\) because every diffeomorphism of \(S^3\) extends over the ball \cite{Cerf1968Gamma4}. Conversely, if \(M\cong S^4\) then the complement \(S^4\setminus\operatorname{int}\Delta\) of the ball \(B\) in \(M\) is a ball, and then so is its complement \(\Delta\) in \(S^4\). A domain with star-shaped smooth boundary is a ball by radial rescaling.
+\end{proof}
+
+\begin{remark}\label{rem:schoenflies}
+This is a second recognition mechanism, independent of Gromov's theorem, and it stops one conjecture short. The extension \(\bar\phi\) is a homeomorphism that is smooth away from \(q\), and whether \(\Delta\) is a smooth ball is an instance of the smooth Schoenflies problem in dimension four, which is open. This is the trap recorded as entry~11 of the repository's list of traps: recognition without control of one sphere. Zorich's abstract allows the dilatation to grow slowly; we state the bounded case because the comparison between the different dilatations is then harmless. The hypothesis is again a property of a map given only by an existence theorem.
+\end{remark}
+
+\section{The pole triple as one object}\label{sec:triple}
+
+Let \(c\) be a conformal class on \(M\), \(\cH=\cH_p(c)\), and \(\operatorname{ev}_x\colon\cH\to\Lp_x\) the evaluation at \(x\in X\) \cite{Baker2026ChiralTransferPoleForms}. Orient \(\cH\) by the leading coefficients at \(p\), so that \(D(x)=\det\operatorname{ev}_x\) has a sign, positive near \(p\). Let \(\cZ=\{D=0\}\), a compact subset of \(X\), and for \(x\in\cZ\) of corank one let \(\kappa(x)=\ker\operatorname{ev}_x\in\mathbb P(\cH)\cong\RP^2\).
+
+\begin{proposition}[The kernel-line map]\label{prop:kernel}
+\begin{enumerate}
+\item The union of the zero sets of the nonzero pole forms is \(\cZ\), and the set \(K\subset\mathbb P(\cH)\) of directions of pole forms that have a zero is compact. A pole form without zeros exists if and only if \(K\ne\mathbb P(\cH)\). All nonzero pole forms are without zeros if and only if \(\cZ=\emptyset\).
+\item Let \(x_0\in\cZ\) have corank one with \(dD(x_0)\ne0\), and let \(\omega_w\) be the pole form with \([w]=\kappa(x_0)\). Then
+\[
+ \operatorname{rank}\,(\nabla\omega_w)(x_0)=1+\operatorname{rank}\,d\kappa_{x_0}.
+\]
+So \(x_0\) is a transverse zero of \(\omega_w\) exactly when \(d\kappa_{x_0}\) is onto.
+\item Suppose \(\cZ\) is a smooth hypersurface of corank-one points. Then for almost every direction all zeros of the pole form are transverse. If moreover some pole form has no zero, then \(\kappa^*\) vanishes on \(H^2(\RP^2;\Z/2)\), and for every regular value the zero set of the corresponding pole form is null-homologous modulo two in \(\cZ\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) \(\omega_w(x)=\operatorname{ev}_xw\). The evaluation is invertible near \(p\), where the pole triple is asymptotic to the flat one. (2) In local frames let \(E(x)\) be the matrix of \(\operatorname{ev}_x\), \(E(x_0)w=0\), and \(\ell\) a covector spanning the cokernel. Then \(dD(v)\) is a nonzero multiple of \(\ell((\partial_vE)w)\), and \(\nabla_v\omega_w(x_0)=(\partial_vE)w\). Along \(\cZ\) choose kernel vectors \(w(x)\); differentiating \(E(x)w(x)=0\) gives \((\partial_vE)w=-E(x_0)\,\partial_vw\) for \(v\) tangent to \(\cZ\), and \(E(x_0)\) is injective on \(\cH/\langle w\rangle\), which is the tangent space of \(\mathbb P(\cH)\) at \([w]\). So the vectors \((\partial_vE)w\) with \(v\) tangent to \(\cZ\) span a space of dimension \(\operatorname{rank}d\kappa\) inside the image of \(E(x_0)\), and a normal direction adds one dimension outside it. (3) The first statement is Sard's theorem and (2). If \(\kappa\) misses a point, it maps into the complement of a point in \(\RP^2\), which retracts onto a circle. The fibre over a regular value is Poincar\'e dual to the pull-back of the generator of \(H^2(\RP^2;\Z/2)\). (Check 9a.)
+\end{proof}
+
+The proposition belongs to the pointwise algebra owned by sub-investigation 01 and to the zero circles of sub-investigation 02, and goes to them by handoff. It gives the form of the question in the language of this draft: a zero-free pole form exists when the kernel lines of the degenerate evaluations miss a direction. We know no reason for that.
+
+\section{Local spinors, closed frames and the two-point kernel}\label{sec:local}
+
+This section and the next were added in a second round, on 2 December 2026, after a reading of \cite{AHS1978} and three remarks of the author: that the spin representations are needed only projectively, so that spin structures can be used locally; that the punctured manifold is almost hypercomplex; and that the hyperk\"ahler results of the quaternionic work may extend to more general manifolds when both chiralities are used. The answers are Proposition~\ref{prop:sum-general}, Proposition~\ref{prop:closed-frames} with Remark~\ref{rem:two-point}, and Proposition~\ref{prop:three} with Remark~\ref{rem:import}.
+
+\subsection{What needs no spin structure}
+
+The structure group of an oriented Riemannian four-manifold is \(SO(4)=(Sp(1)\times Sp(1))/\pm1\). Its two spin representations \(V_+\) and \(V_-\) are projective representations. So the bundles \(V_\pm\) exist over every ball and need not exist globally, while every tensor expression with an even total number of factors \(V_+\), \(V_-\) is a bundle on the manifold. Atiyah, Hitchin and Singer use this to define the twistor space without a spin structure \cite[Section~1 and the note after Theorem~4.1]{AHS1978}. In their notation \(\Lambda^1\otimes\C=\operatorname{Hom}(V_+,V_-)\), \(\Lambda^\pm\otimes\C=S^2V_\pm\), and \(P(V_\pm)\) is the bundle of orthogonal complex structures of one orientation type. In the notation of Section~\ref{sec:algebras}, \(\Hp\otimes\C=\operatorname{End}V_+\), \(\Zp=P(V_+)\), and the quotients \((w:v)_\pm\) are, up to the conjugations of the two algebras, the compositions \(v^{-1}\circ w\) and \(w\circ v^{-1}\) of Clifford multiplications. Widdows makes the same remark for the representation \(V_1\) of his double complex: it is defined locally, and the decomposition of forms is global because the Casimir operator is \cite[Section~4]{Widdows2000DolbeaultDoubleComplex}.
+
+An integral homology four-sphere has \(H^1(M;\Z/2)=H^2(M;\Z/2)=0\). It is spin, with exactly one spin structure, and Sections~\ref{sec:spinors} and~\ref{sec:class} did not need the remark for \(M\) itself. It is needed in three places.
+\begin{enumerate}
+\item \emph{Local statements.} Lemma~\ref{lem:lift}, the identity \eqref{eq:spinor-identity}, Proposition~\ref{prop:dirac} and Corollary~\ref{cor:search} are statements over an open set \(W\) with \(H^2(W;\Z)=0\) on which a spinor bundle is chosen, and they hold on every oriented Riemannian four-manifold. For a self-dual form without zeros on a manifold that is not spin, the local lifts form the canonical section of the positive spinor bundle of the \(\mathrm{spin}^c\) structure of \(J_\omega\), and \(\bi b_\psi\) is a connection form on its determinant. This is the setting of \cite[Lemma~1]{Taubes1994SymplecticForms}.
+\item \emph{Auxiliary manifolds.} Closing the end of \(X\) by a projective line gives \(M\#\CP^2\), which is not spin. The series applies the count of even zero circles there \cite[Theorem~1.8]{Perutz2006ZeroSets}. Proposition~\ref{prop:sum-general} is the form of the sum formula for such manifolds.
+\item \emph{Objects at two points.} The pole kernel defined below is an element of \(\Lp_x\otimes\Lm_p\). It exists without spinors. Its description as a square uses \(V_+\) at \(x\) and \(V_-\) at \(p\), each up to sign.
+\end{enumerate}
+
+\begin{proposition}[Sum formula without a spin structure]\label{prop:sum-general}
+Let \(N\) be a closed oriented smooth four-manifold, \(P\subset N\) a finite set, and \(J\) an almost complex structure on \(N\setminus P\) that induces the orientation. For \(x\in P\) let \(h_x(J)\in\Z\) be the Hopf invariant of the orthogonal part of \(J\) on a small sphere about \(x\), read in a trivialization of \(\Zp\) over a ball about \(x\). When \(N\) is spin this is the class of Definition~\ref{def:class}. Then
+\[
+ \sum_{x\in P}h_x(J)=\tfrac14\bigl(2\chi(N)+3\sigma(N)-c_1(J)^2\bigr),
+\]
+where \(c_1(J)\in H^2(N\setminus P;\Z)=H^2(N;\Z)\).
+\end{proposition}
+
+\begin{proof}
+On a ball the Hopf invariant of a map from a three-sphere to the unit sphere of \(\Lp\) is the degree of its lift to the unit sphere of \(V_+\), so the definition agrees with Definition~\ref{def:class}. The restriction \(H^2(N;\Z)\to H^2(N\setminus P;\Z)\) is an isomorphism, because \(H^k(B,B\setminus x)=0\) for \(k=2,3\).
+
+The structure \(J\) defines a \(\mathrm{spin}^c\) structure on \(N\setminus P\) with positive spinor bundle \(W=\Lambda^{0,0}\oplus\Lambda^{0,2}\) and with the nowhere vanishing section \(\psi_J=(1,0)\), whose line is the point of \(P(W)=\Zp\) given by \(J\). On a punctured ball every \(\mathrm{spin}^c\) structure is the restriction of the one of the ball, uniquely up to homotopy, because \(H^1\) and \(H^2\) of a three-sphere vanish. So the structure and \(W\) extend over \(N\), with \(c_1(W)\) restricting to \(c_1(J)\), and over a ball about \(x\) the bundle \(W\) is \(V_+\) tensored with a trivial line bundle. With the complex orientation of \(W\), the degrees of \(\psi_J\) on the small spheres add up to \(c_2(W)[N]\). The bundle \(\Lp\) is the bundle of trace-free skew-Hermitian endomorphisms of \(W\) \cite[Section~1]{AHS1978}, so \(c_1(W)^2-4c_2(W)=p_1(\Lp)\), which evaluates to \(2\chi+3\sigma\) \cite{HirzebruchHopf1958Felder}. Hence the degrees add up to \(\frac14(c_1(J)^2-2\chi-3\sigma)\). The class \(h_x\) is minus the degree at \(x\): in our conventions the complex scalars act on \(V_+=\HH\) from the right, and the complex basis \(1,\bj\) gives the real basis \(1,\bi,\bj,\bj\bi=-\bk\), of the orientation opposite to the one used in Definition~\ref{def:class}. The sign agrees with the round sphere, where the left side is \(1\) (Example~\ref{ex:classes}) and \(c_2(V_+)=-1\) \cite[Section~7, Remark~1]{AHS1978}.
+\end{proof}
+
+\begin{example}\label{ex:sum-general}
+(1) For an integral homology sphere the right side is \(1\). This is Proposition~\ref{prop:sum}. (2) For \(P=\emptyset\) the formula is the condition \(c_1^2=2\chi+3\sigma\) for an almost complex structure \cite{HirzebruchHopf1958Felder}. (3) The blow-up of \(\C^2\) at the origin is the complement of a point in \(\overline{\CP}{}^2\). Its complex structure is \(J_\bi\) near the removed point, of class \(1\), and \(c_1^2=-1\): indeed \(\frac14(3+1)=1\). (4) An orthonormal frame of \(\Lp\) over a punctured ball consists of three structures \(\psi e_\ell\bar\psi\) with one unit spinor \(\psi\), so the three have the same class. On \(X=M\setminus p\) the common class of a frame at \(p\) is \(1\): the frame of Remark~\ref{rem:frames} winds once around \(p\).
+\end{example}
+
+\subsection{The punctured manifold is almost hypercomplex: frames and closed frames}
+
+Let \(M\) be an integral homology sphere with a conformal class \(c\), and \(X=M\setminus p\). A \emph{frame} on an open set \(U\subset X\) is a triple \(\theta=(\theta_1,\theta_2,\theta_3)\) of self-dual forms that is a positively oriented basis of \(\Lp\) at each point of \(U\). It is \emph{orthonormal}, for a metric \(g\in c\), if the \(\theta_\ell\) are pairwise orthogonal of length \(\sqrt2\), and \emph{closed} if \(d\theta_\ell=0\). An orthonormal frame is the same as an almost hypercomplex structure \((I_1,I_2,I_3)\) compatible with \(g\), with \(\theta_\ell=g(I_\ell\,\cdot,\cdot)\). Orthonormal frames exist on \(X\) and form one homotopy class (Remark~\ref{rem:frames}). A closed frame is a triple of symplectic forms whose matrix of wedge products is positive definite. Such triples are the hypersymplectic structures of \cite{Donaldson2006TwoForms,FineYao2018Hypersymplectic}, and a hypersymplectic structure is a closed frame for exactly one conformal class.
+
+A frame that is closed and orthonormal is hyperk\"ahler. We give the short proof, because the same mechanism appears below. Let \(\nabla\theta_\ell=\sum_ma_{\ell m}\otimes\theta_m\) with \(a_{\ell m}=-a_{m\ell}\), and write \(\alpha_1=a_{23}\), \(\alpha_2=a_{31}\), \(\alpha_3=a_{12}\). Up to one universal sign \(*(\alpha\wedge\theta_m)=I_m\alpha\), so the three equations \(d\theta_\ell=\sum_ma_{\ell m}\wedge\theta_m=0\) read
+\[
+ I_2\alpha_3=I_3\alpha_2,\qquad I_3\alpha_1=I_1\alpha_3,\qquad I_1\alpha_2=I_2\alpha_1 .
+\]
+The last two express \(\alpha_2\) and \(\alpha_3\) through \(\alpha_1\), and the first then gives \(2\alpha_1=0\). So the frame is parallel.
+
+For \(x\in X\) let
+\[
+ K_x=\operatorname{ev}_x\circ\operatorname{res}^{-1}\colon\Lm_p\to\Lp_x ,
+\]
+where \(\operatorname{res}\colon\cH_p(c)\to\Lm_p\) is the leading coefficient at \(p\) \cite[Proposition~1.2]{Baker2026SelfDualPoleMaster} and \(\operatorname{ev}_x\) is the evaluation of Section~\ref{sec:triple}. We call \(K\) the \emph{pole kernel}. It depends on the metrics at \(p\) and at \(x\) through positive factors only. Recall \(D(x)=\det K_x\), positive near \(p\).
+
+\begin{proposition}[Closed frames on the punctured manifold]\label{prop:closed-frames}
+\begin{enumerate}
+\item Every closed self-dual form on \(X\) that is \(O(|y|^{-4})\) at \(p\) is \(Kw\) for one \(w\in\Lm_p\). So every closed frame on \(X\) of this growth is \((Ke_1,Ke_2,Ke_3)A\) with a constant matrix \(A\) of positive determinant: up to constant matrices there is at most one. There is one if and only if \(K_x\) has rank three for every \(x\), that is, if and only if every nonzero pole form is without zeros. In that case \(M\) is diffeomorphic to \(S^4\).
+\item On the open set \(X_+=\{D>0\}\), which contains a punctured neighbourhood of \(p\), let \(K_x=\lambda(x)\,I_x\,P_x\) be the polar decomposition: \(\lambda>0\), \(I_x\colon\Lm_p\to\Lp_x\) an orientation preserving isometry for the chosen scales, and \(P_x\) a positive symmetric endomorphism of \(\Lm_p\) of determinant one. Then \(I\) and \(P\) depend only on \(c\) and \(p\); \(I\) is an orthonormal frame on \(X_+\), that is, an almost hypercomplex structure, in the class of Remark~\ref{rem:frames} near \(p\); and \(P\) tends to the identity at \(p\). We call \(P\colon X_+\to SL(3,\R)/SO(3)\) the \emph{distortion} of the pole triple.
+\item For \(x\in X_+\) the following are equivalent: \(P_x=1\); the complexification of \(K_x\) maps null vectors to null vectors; \(K_x=\lambda\operatorname{Ad}(\gamma)\) for an invertible element \(\gamma\) of the real four-dimensional space \(\mathbb T_{x,p}\) of quaternionic linear maps \(\Sm_p\to\Sp_x\); the map \(1\oplus\lambda^{-1}K_x\colon\HH_{-,p}\to\HH_{+,x}\) is an isomorphism of algebras.
+\item If \(X_+=X\) and \(P=1\) everywhere, then \(X\), with the metric of \(c\) in which the forms \(Ke_\ell\) have length \(\sqrt2\), is isometric to flat \(\R^4\), and \((M,c)\) is the round sphere.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) The first sentence is the definition of the pole space together with the isomorphism \(\operatorname{res}\). The pole form of \(w\) at \(x\) is \(K_xw\), so the triple is a frame exactly when no pole form has a zero, and then \cite[Proposition~1.3]{Baker2026SelfDualPoleMaster} applies. (2) The factors of the polar decomposition are not changed when the two inner products are scaled. In normal coordinates \(K_xw=-|y|^{-4}\Lambda^2R_y\,w+O(|y|^{-2})\) \cite[Proposition~1.2]{Baker2026SelfDualPoleMaster}, and \(-\Lambda^2R_y\) is the isometry \(w\mapsto\hat yw\hat y^{-1}\) (check 14c), which lifts to \(\hat y\) and winds once. (3) A real linear map between Euclidean three-spaces is a similarity exactly when the quadratic form \(z\mapsto(Kz)\cdot(Kz)\) vanishes on the conic \(z\cdot z=0\). The orientation preserving similarities are the maps \(\lambda\operatorname{Ad}(\gamma)\), because the unit elements of \(\mathbb T_{x,p}\) cover the orientation preserving isometries twice, and the isomorphisms of the algebra \(\HH\) are the maps \(1\oplus R\) with \(R\) a rotation (check 14d). The element \(\gamma\) is determined up to a real factor, so only the projective spin representations enter. (4) The three forms \(Ke_\ell\) are then closed and orthonormal for that metric, hence parallel. By the expansion in (2) the metric is asymptotically Euclidean in the inverted chart. It is complete and Ricci-flat with Euclidean volume growth of ratio one, hence flat by the equality case of the Bishop--Gromov comparison theorem. So \(c\) is conformally flat on \(M\) and \(M\) is simply connected, and \((M,c)\) is round \cite{Kuiper1949}.
+\end{proof}
+
+\begin{proposition}[The flat kernel is a square]\label{prop:square}
+On the round sphere, in a flat chart that contains \(p\) and \(x\), with \(y=x-p\),
+\[
+ K_xw=|y|^{-6}\,y\,w\,\bar y=\frac{G\,w\,\bar G}{\Gamma},\qquad G=\frac{y}{|y|^4},\qquad\Gamma=\frac1{|y|^2},
+\]
+up to a positive constant. Here \(G\) is the kernel of the Cauchy--Fueter operator, which annihilates it from both sides \cite[Section~2.2]{FrenkelLibine2008QuaternionicAnalysis}, and \(\Gamma\) is the fundamental solution of the Laplacian. Also \(K_x=-|y|^{-4}\Lambda^2R_y\). So \(P=1\), \(\gamma=G/|G|\) and \(\lambda=|G|^2/\Gamma\).
+\end{proposition}
+
+\begin{proof}
+Checks 6c, 6d, 14a, 14b and 14c.
+\end{proof}
+
+For a general class with invertible Dirac and Yamabe operators the expression \(Gw\bar G/\Gamma\), formed with their Green kernels, is a self-dual form with the same leading term at \(p\) and the correct conformal weights. It is closed only when the spinor satisfies the equation of Proposition~\ref{prop:dirac} for its own connection (Remark~\ref{rem:content}). The distortion \(P\) measures the failure of the pole kernel to be a square of this kind.
+
+\begin{remark}[The two-point form of the ambitwistor picture]\label{rem:two-point}
+At one point \(\Lp\otimes\Lm\) is the bundle of trace-free symmetric tensors, and a pair \((u,w)\in\Zp\times_M\Zm\) is an oriented plane (Proposition~\ref{prop:planes}). The pole kernel is an element of \(\Lp_x\otimes\Lm_p\) at two points. The function \(k(u,w)=\langle u,K_xw\rangle\) on \(Z_{+,x}\times Z_{-,p}\) is a real section of \(\mathcal O(2,2)\) over the product of the twistor line of \(x\) and the line of the other chirality at \(p\), and it induces the fibre map \(w\mapsto K_xw/|K_xw|\) from \(Z_{-,p}\) to \(Z_{+,x}\) wherever \(K_xw\ne0\). By Proposition~\ref{prop:closed-frames} this map is a diffeomorphism for every \(x\) exactly when the pole triple is a closed frame. Then \(\Zp|_X\cong X\times Z_{-,p}\): the twistor bundle of the punctured manifold is trivialized by the complex structures of the other chirality at the puncture, and the constant sections are the structures \(J_{\omega_w}\) of the pole forms, each compatible with a symplectic form in \(c\). The fibre map is conformal exactly where \(P=1\).
+
+So the sphere of parallel complex structures of a hyperk\"ahler manifold is replaced by the sphere \(Z_{-,p}\), the parallel structures by structures with a closed fundamental form, and the conformal identification of the spheres by one with distortion \(P\). This is the extension of the hyperk\"ahler picture to a general class that the pole space provides. In dimension two the corresponding object is a Beltrami coefficient, and every Beltrami coefficient can be integrated. Here the corresponding statement is the conjecture of Donaldson that a hypersymplectic structure on a compact manifold can be deformed to a hyperk\"ahler one \cite{Donaldson2006TwoForms,FineYao2018Hypersymplectic}, and on \(X\) the existence of the closed frame is itself equivalent to the open problem, by Proposition~\ref{prop:closed-frames} (1) and the round case.
+\end{remark}
+
+\subsection{The quaternionic algebra of Joyce and Widdows on the punctured manifold}
+
+On a hypercomplex manifold with complex structures \(I_\ell\), a function \(f=f_0+\sum_\ell f_\ell e_\ell\) with values in \(\HH\) is called q-holomorphic if \(df_0+\sum_\ell I_\ell df_\ell=0\) \cite{Joyce2000QuaternionicAlgebra}, \cite[equation~(24)]{Widdows2000DolbeaultDoubleComplex}. The q-holomorphic functions form a left \(\HH\)-module \(P\). With the real subspace \(P'\) of those with imaginary values it is an augmented module, and it has a multiplication defined on the quaternionic tensor product \cite[Definitions~1.1.1 and~1.1.4]{Joyce2000QuaternionicAlgebra}. On a flat or hyperk\"ahler four-manifold \(P'\) is the space of closed self-dual forms (Proposition~\ref{prop:joyce}). The punctured manifold is almost hypercomplex, but for a general class no orthonormal frame is closed. The equation then has three versions.
+
+\begin{proposition}[Three versions of the equation]\label{prop:three}
+Let \(U\subset X\) be open and \(g\in c\) a metric on \(U\).
+\begin{enumerate}
+\item \emph{Frame version.} For an orthonormal frame \(I\) on \(U\) and \(f\colon U\to\HH\) let \(\mathcal D_If=df_0+\sum_\ell I_\ell df_\ell\). This operator is elliptic. Its kernel \(P_I\) is a left \(\HH\)-module. If \(F\colon U\times U\to\HH\) is annihilated by \(\mathcal D_I\) in each variable, then its restriction to the diagonal lies in \(P_I\). None of this uses integrability of the \(I_\ell\). An imaginary \(f\) lies in \(P_I\) if and only if \(d(\sum_\ell f_\ell\theta_\ell)=\sum_\ell f_\ell\,d\theta_\ell\).
+\item \emph{Covariant version.} The operator \(\mathfrak D_+^*(\varphi,\eta)=d\varphi+d^*\eta\) on sections of \(\Hp=\R\oplus\Lp\) is the formal adjoint of \(\mathfrak D_+\). It needs neither a frame nor a spin structure. Its imaginary solutions are the closed self-dual forms. It is a Dirac operator with coefficients in \(V_+\) \cite[Section~6]{AHS1978}, and \(\mathfrak D_+\mathfrak D_+^*=(d^*d,\,d^+d^*)\) is of Laplace type. In an orthonormal frame it is \(\mathcal D_I\) plus a term of order zero, the intrinsic torsion \((d\theta_\ell)\) of the frame.
+\item \emph{Closed frame version.} For a closed frame \(\theta\) on \(U\) and \(f\colon U\to\HH\) let \(\mathcal D_\theta f=df_0+\sum_\ell*(df_\ell\wedge\theta_\ell)\), with the sign for which \(\mathcal D_\theta=\mathcal D_I\) when the frame is orthonormal. Constants are solutions, the imaginary solutions correspond to the closed self-dual forms on \(U\) by \(f\mapsto\sum_\ell f_\ell\theta_\ell\), and the statement about the diagonal holds. The kernel is a left \(\HH\)-module when the frame is orthonormal. For a constant frame of flat space, with the real part scaled by any constant, it is a left \(\HH\)-module only if the frame is a constant multiple of an orthonormal one.
+\end{enumerate}
+The three versions agree exactly when the frame is closed and orthonormal, that is, in the hyperk\"ahler case.
+\end{proposition}
+
+\begin{proof}
+(1) The symbol at a covector \(\zeta\) sends \((h_0,h)\) to \(h_0\zeta+\sum_\ell h_\ell I_\ell\zeta\), and the covectors \(\zeta,I_1\zeta,I_2\zeta,I_3\zeta\) are orthogonal of equal length. The cotangent spaces are modules over \(\HH\) through the frame, and \(\mathcal D_If\) is the image of \(df\) under the module map \(\HH\otimes T^*U\to T^*U\), which commutes with multiplication by constants. For the diagonal, \(d(F(x,x))\) is the sum of the two partial differentials, and the coefficients \(I_\ell\) of the two operators agree on the diagonal. For imaginary \(f\), \(\sum_\ell I_\ell df_\ell\) is \(*\sum_\ell df_\ell\wedge\theta_\ell\) up to sign. (2) For self-dual \(\eta\), \(\langle d^+A,\eta\rangle=\langle dA,\eta\rangle\), which gives the adjoint, and \(d^*\eta=0\) is equivalent to \(d\eta=0\). The composition is \((d^*d\varphi+d^*d^*\eta,\ d^+d\varphi+d^+d^*\eta)\). In a frame, \(d^*(\sum f_\ell\theta_\ell)\) is \(*(\sum df_\ell\wedge\theta_\ell+\sum f_\ell\,d\theta_\ell)\) up to sign. (3) \(d(\sum f_\ell\theta_\ell)=\sum df_\ell\wedge\theta_\ell\) for a closed frame, and the argument for the diagonal is the same. For the last statement let the frame be \(\theta_m=\sum_\ell K_{\ell m}\omega_\ell\) with a constant matrix \(K\), and let \(E=s\oplus K\) on \(\HH=\R\oplus\im\HH\). The solutions are the functions \(E^{-1}\circ h\) with \(D_Rh=0\). For \(c\in\HH\) the function \(h(x)=c\,e_m\,x_0-c\,x_m\) satisfies \(D_Rh=0\), so a linear map \(T\) of the values that preserves the solutions of \(D_Rh=0\) satisfies \(T(c\,e_m)=T(c)\,e_m\): it commutes with right multiplications and is therefore a left multiplication. If the kernel is a left module, this applies to \(T=E\,L_q\,E^{-1}\) for every \(q\), which gives \(E(qa)=s^{-1}E(q)E(a)\). So \(s^{-1}E\) is an automorphism of \(\HH\) and \(K\) is \(s\) times a rotation (check 15c).
+\end{proof}
+
+\begin{remark}[What can be imported]\label{rem:import}
+The algebra of Joyce needs the quaternion relations at each point and nothing else. It is available on \(X\) for every orthonormal frame, in particular for the polar part \(I\) of the pole kernel. The link between q-holomorphic functions and closed self-dual forms needs more. For an orthonormal frame it holds, after a scalar connection is added, exactly when the frame is hypercomplex, and this needs \(W_+=0\) on the region (Proposition~\ref{prop:lee}). For the pole triple itself to be such a frame, up to a factor, the condition is \(P=1\), and this holds on all of \(X\) only for the round sphere. The following can be imported.
+\begin{enumerate}
+\item The pair \((\R\oplus\cH_p(c),\cH_p(c))\cong(\HH_{-,p},\Lm_p)\) is the augmented module \((\HH,\mathbb I)\), the unit of the quaternionic tensor product, which is \(U_0\) in the list of irreducible modules of \cite[Section~5.1]{Widdows2000QuaternionAlgebraicGeometry}, and evaluation at \(x\) is a map of pairs to \((\HH_{+,x},\Lp_x)\) that is a morphism of algebras exactly where \(P_x=1\).
+\item The closed self-dual forms with poles of higher order at \(p\) have the dimensions of the primed parts of the modules of q-holomorphic polynomials on \(\HH\) (Proposition~\ref{prop:laurent}). In the notation of Widdows, with \(V_n\) the irreducible representation of dimension \(n+1\) of the group of unit quaternions: the module of linear q-holomorphic functions on \(\HH\) is \(Z\cong U_1\); the tensor product \(U_m\otimes_\HH U_n\) is \(U_{m+n}\), or four copies of it when \(m\) and \(n\) are odd; and the module \(U^{(k)}\) of q-holomorphic polynomials of degree \(k\) is the symmetric power \(S^k_\HH Z\), which is \((k+1)V_1\otimes V_{k+1}\) as a representation, of real dimension \(2(k+1)(k+2)\), with primed part \((k+1)V_{k+2}\) of dimension \((k+1)(k+3)\) \cite[Theorem~5.2.1, Examples~5.4.2 and~6.1.8]{Widdows2000QuaternionAlgebraicGeometry}. So \(Z\otimes_\HH Z\cong4U_2\) and \(S^2_\HH Z\cong3U_2\), and the antisymmetric part has the dimensions of \(U_2\): the total and primed dimensions are \((32,20)\), \((24,15)\) and \((8,5)\). The bilinear functions on \(\HH\times\HH\) that are q-holomorphic in each variable have exactly these dimensions, and restriction to the diagonal maps the symmetric ones bijectively onto the quadratic q-holomorphic functions (checks 15a, 15b and 15d). The identification behind this is the map from \(P_M\otimes_\HH P_N\) to the q-holomorphic functions on \(M\times N\), which are the functions that are q-holomorphic in each variable, and the multiplication of q-holomorphic functions is its composition with the restriction to the diagonal \cite[Definition~6.1.6 and Theorem~6.1.7]{Widdows2000QuaternionAlgebraicGeometry}. The same numbers come from the formulas of \cite[Theorem~1.2.6 and Proposition~1.2.8]{Joyce2000QuaternionicAlgebra} for a module with \(j=3\) and \(r=2\).
+\item \emph{Potentials.} In a flat triple the series writes a one-form as \(dh_0+\sum_\ell I_\ell dh_\ell\) \cite{Baker2026LastTwistedZeroCircle}, following \cite[Section~6.2]{Widdows2000QuaternionAlgebraicGeometry}. The covariant form is \(A=\mathfrak D_+^*\Psi\) for a section \(\Psi\) of \(\Hp\). It needs no triple and no marking. Then \(d^+A=d^+d^*\im\Psi\) and \(d^-A=d^-d^*\im\Psi\), so the inequality of Proposition~\ref{prop:derivatives} (3) is a condition on \(\im\Psi\) alone.
+\item Widdows's double complex in dimension four is the splitting \(d=d^++d^-\) and exists for every oriented conformal four-manifold. His complex of forms with values in \(\HH\) is defined on a hypercomplex manifold and uses its torsion-free connection \cite[Theorem~7.1.5]{Widdows2000QuaternionAlgebraicGeometry}. In dimension four, for a frame \(\theta\), the self-dual forms with values in \(\HH\) split as \(F_{2,2}\oplus\HH\Psi\). Here \(F_{2,2}=\{\sum_\ell q_\ell\theta_\ell:\sum_\ell q_\ell e_\ell=0\}\) is a copy of the module \(Y\cong U_2\), \(\Psi=\sum_\ell e_\ell\theta_\ell\), and the line \(\HH\Psi\) belongs to \(F_{2,0}\) together with the anti-self-dual forms \cite[Examples~5.4.1 and~7.1.8]{Widdows2000QuaternionAlgebraicGeometry}. Two things follow by a direct computation, since \(\sum_\ell e_\ell e_\ell=-3\) (check 15g). A real self-dual form \(\sum_\ell f_\ell\theta_\ell\) has the component \(-\tfrac13f\,\Psi\) in the line \(\HH\Psi\), with \(f=\sum_\ell f_\ell e_\ell\), so the function of Proposition~\ref{prop:joyce} is the coordinate of the form along \(\Psi\). And for a closed triple \(K=\lambda IP\) the form \(\sum_me_m\,Ke_m\) with values in \(\im\HH\) is \(\tfrac13\lambda\operatorname{tr}P\) times the form \(\Psi\) of the polar frame \(I\), plus \(\lambda\) times the trace-free part of \(P\), which lies in \(F_{2,2}\) of that frame. So the distortion is the component of the triple in the top space of this decomposition, as a Beltrami coefficient is the component of type \((0,1)\) of a coframe. For the bundle \(\Hp\) with the Levi-Civita connection the first operators are the Dirac and twistor operators with coefficients in \(V_+\), and the squares of the operators are curvature terms, which vanish in the hyperk\"ahler case.
+\item Quillen describes augmented modules by sheaves on the projective line \cite{Quillen1998QuaternionicAlgebra}. In Widdows's account the irreducible module \(U_n\) corresponds to the line bundle \(\mathcal O(n)\), with a factor \(\HH\) for odd \(n\), and for even \(n\) its primed part is, as a representation, the real form of the space of sections of \(\mathcal O(n+2)\) \cite[Sections~4.5 and~5.1]{Widdows2000QuaternionAlgebraicGeometry}. Here the line is \(Z_{-,p}\). The pair of (1) is \(U_0\) and corresponds to the trivial line bundle, and the complexified pole space is the space of sections of \(\mathcal O(2)\) over \(Z_{-,p}\). The text after Proposition~\ref{prop:laurent} gives the corresponding statement for poles of higher order. Quillen's paper itself was not opened.
+\item Bundles of augmented modules with connections, and their q-holomorphic sections \cite[Sections~6.3 and~6.4]{Widdows2000QuaternionAlgebraicGeometry}, apply to the closed self-dual forms exactly on the regions that have a hypercomplex frame. This is Proposition~\ref{prop:lee}.
+\end{enumerate}
+\end{remark}
+
+\begin{proposition}[Lee forms and the connections of Widdows]\label{prop:lee}
+Let \(\theta\) be an orthonormal frame of \(\Lp\) on an open set \(U\subset X\) for a metric \(g\in c\), with complex structures \(I_\ell\), and let \(a_1,a_2,a_3\) be the one-forms with \(d\theta_\ell=a_\ell\wedge\theta_\ell\), the Lee forms of the frame.
+\begin{enumerate}
+\item A self-dual form \(\sum_\ell f_\ell\theta_\ell\) on \(U\) is closed if and only if \(\sum_\ell I_\ell(df_\ell+f_\ell a_\ell)=0\).
+\item \(I_1\) is integrable if and only if \(a_2=a_3\), and in the same way for the other two. So the frame is hypercomplex if and only if \(a_1=a_2=a_3\).
+\item A connection on the trivial bundle with fibre \(\HH\) that commutes with the left multiplications and preserves the imaginary quaternions is \(\nabla f=df+fa\) for a real one-form \(a\). These are the connections of the bundle with fibre the augmented module \((\HH,\mathbb I)\) in the sense of \cite[Definition~6.3.4]{Widdows2000QuaternionAlgebraicGeometry}. The equation of the q-holomorphic sections is \(\mathcal D_I^af=\mathcal D_If+f_0a+\sum_\ell f_\ell I_\ell a=0\). On imaginary \(f\) it is the equation of (1) if and only if \(a_1=a_2=a_3=a\). In that case the solutions form a left \(\HH\)-module whose imaginary members are the closed self-dual forms on \(U\); a function on \(U\times U\) that is annihilated by \(\mathcal D_I\) in the first variable and by \(\mathcal D_I^a\) in the second restricts on the diagonal to a solution; the curvature \(da\) is anti-self-dual; and \(W_+=0\) on \(U\).
+\item The matrix of a closed triple in such a frame is not determined. On \(\HH\) with the flat frame \(\omega\), let \(h\) be a harmonic function of the three imaginary coordinates and \(M=1+\varepsilon\operatorname{Hess}h\). The three forms \(\sum_\ell M_{\ell m}\omega_\ell\) are closed. Where \(M\) is positive they form a closed frame whose polar part is the flat frame and whose distortion is \(M(\det M)^{-1/3}\), which is not constant for \(h=x_1x_2x_3\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) \(d(\sum_\ell f_\ell\theta_\ell)=\sum_\ell(df_\ell+f_\ell a_\ell)\wedge\theta_\ell\), and \(\alpha\wedge\theta_\ell\) is the Hodge dual of \(I_\ell\alpha\) up to a sign that does not depend on \(\ell\), as in the proof of Proposition~\ref{prop:three}. (2) The form \(\sigma=\theta_2+i\theta_3\) has type \((2,0)\) for \(I_1\) and no zeros, and \(I_1\) is integrable exactly when \(d\sigma\) has no component of type \((1,2)\). Now \(d\sigma=\tfrac12(a_2+a_3)\wedge\sigma+\tfrac12(a_2-a_3)\wedge\bar\sigma\). The first term has type \((2,1)\). The component of type \((1,2)\) of the second term is the product of \(\bar\sigma\) with the part of type \((1,0)\) of \(\tfrac12(a_2-a_3)\), and it vanishes only if this real form vanishes (check 15f is an example). (3) The real endomorphisms of \(\HH\) that commute with the left multiplications are the right multiplications, and \(f\mapsto fb\) preserves the imaginary quaternions only for real \(b\). On imaginary \(f\) the two operators differ by \(\sum_\ell f_\ell I_\ell(a_\ell-a)\), which vanishes for all \(f\) only if \(a_\ell=a\). The module property and the statement about the diagonal are proved as in Proposition~\ref{prop:three} (1), because the term of order zero is the image of \(fa\) under the module map. From \(0=d(d\theta_\ell)=da\wedge\theta_\ell-a\wedge a\wedge\theta_\ell=da\wedge\theta_\ell\) the form \(da\) is orthogonal to \(\Lp\). For the last claim, which is standard: a hypercomplex manifold has a torsion-free connection that preserves the three structures, the connection used in \cite[Theorem~7.1.5]{Widdows2000QuaternionAlgebraicGeometry}. In dimension four the three structures determine \(c\), so it is a Weyl connection of \(c\). Its curvature commutes with the \(I_\ell\) and therefore acts on \(\Lp\) by scalars, and the component of the curvature of a Weyl connection of \(c\) in the trace-free symmetric endomorphisms of \(\Lp\) is \(W_+\). (4) The columns of \(\operatorname{Hess}h\) are the gradients \(\nabla u=\sum_\ell\partial_\ell u\,e_\ell\) of the harmonic functions \(u=\partial_mh\), and \(D_R(\nabla u)=-\Delta u\) for a function of the imaginary coordinates, so the forms are closed by Proposition~\ref{prop:joyce}. The frame \(\omega\) is orthonormal and \(M\) is symmetric, which gives the polar decomposition. For \(h=x_1x_2x_3\) the matrix \(\operatorname{Hess}h\) is trace-free and vanishes only where \(x_1=x_2=x_3=0\). The linear functions with values in the symmetric matrices whose columns satisfy \(D_R=0\) form a space of dimension \(12\), which contains the Hessians of the seven harmonic cubics (check 15e).
+\end{proof}
+
+The connections of (3) are among those for which Widdows develops q-holomorphic sections; his criterion is that the curvature is anti-self-dual \cite[Theorem~6.4.3]{Widdows2000QuaternionAlgebraicGeometry}, in agreement with (3). Frames as in (2) exist on flat regions, on the flat twice-punctured manifold of Proposition~\ref{prop:developing}, and wherever \(c\) is the class of a hypercomplex structure. They do not exist near a point with \(W_+\ne0\). For a frame that is not hypercomplex the equation of (1) has the symbol of \(\mathcal D_I\), but its term of order zero uses three different connections for the three imaginary components and does not commute with the left multiplications; the differences \(a_\ell-a_m\) carry the Nijenhuis tensors of the frame. On a region with a hypercomplex frame \(\theta\) the pole triple is \(\theta M\) for a matrix \(M\) whose columns are q-holomorphic sections; in a flat class this is the matrix \(E\) of Proposition~\ref{prop:flatclass}. Its polar frame is \(\theta\) rotated by the orthogonal part of \(M\), and its distortion is the symmetric part of \(M\), normalized. By (4) the equations satisfied by \(M\) do not make the distortion constant, so the quaternionic algebra alone does not bound \(P\). A bound has to come from the pole and from the rest of the manifold, as the maximum principle of Proposition~\ref{prop:flatclass} (2) takes it from the boundary of a ball.
+
+\section{Polynomial forms, isolated zeros and zero circles}\label{sec:poly}
+
+\subsection{Poles of higher order}
+
+\begin{proposition}[The Laurent filtration]\label{prop:laurent}
+Let \(M\) be an integral homology sphere and \(c\) a class that contains a metric flat near \(p\), with flat coordinates \(y\). For \(k\ge0\) let \(\cH_p^{(k)}(c)\) be the space of closed self-dual forms on \(X\) that are \(O(|y|^{-4-k})\) at \(p\), so that \(\cH_p^{(0)}(c)=\cH_p(c)\).
+\begin{enumerate}
+\item On \(\R^4\) the closed self-dual forms whose coefficients are homogeneous polynomials of degree \(j\) form a space \(\mathcal P_j\) of dimension \((j+1)(j+3)\), and the q-holomorphic polynomials of degree \(j\) form a space of dimension \(2(j+1)(j+2)\).
+\item Near \(p\) every element of \(\cH_p^{(k)}(c)\) is the sum of a smooth closed self-dual form and of forms \(\iota^*\beta_j\), \(0\le j\le k\), where \(\iota(y)=y/|y|^2\) and \(\beta_j\) is a closed anti-self-dual form with homogeneous polynomial coefficients of degree \(j\). A closed self-dual form on a punctured ball has no terms of degree \(-1\), \(-2\) or \(-3\).
+\item The leading term \(\beta_k\) can be prescribed, and it vanishes exactly on \(\cH_p^{(k-1)}(c)\). So
+\[
+ \dim\cH_p^{(k)}(c)=\sum_{j=0}^k(j+1)(j+3)=\tfrac16(k+1)(k+2)(2k+9),
+\]
+as for the round sphere, where the space is that of the closed self-dual forms on \(\HH\) with polynomial coefficients of degree at most \(k\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Let \(\bar D_R=\partial_0-\sum_\ell(\partial_\ell\,\cdot\,)e_\ell\). Then \(D_R\bar D_R=\Delta\), and the Laplacian maps polynomials of degree \(j+1\) onto those of degree \(j-1\), so \(D_R\) maps the quaternion valued polynomials of degree \(j\) onto those of degree \(j-1\). Its kernel has dimension \(4\binom{j+3}{3}-4\binom{j+2}{3}=2(j+1)(j+2)\). The real part of a solution is harmonic, and every harmonic polynomial \(\varphi\) of degree \(j\) is such a real part: it is \(\partial_0\psi\) for a harmonic \(\psi\) of degree \(j+1\), by a count of dimensions, and \(\bar D_R\psi\) is a solution with real part \(\partial_0\psi\). The harmonic polynomials of degree \(j\) have dimension \((j+1)^2\), which leaves \((j+1)(j+3)\) for the solutions with imaginary values, and these are the closed self-dual forms by Proposition~\ref{prop:joyce} (checks 12a and 12b for \(j\le3\)).
+
+(2) The coefficients of a closed self-dual form in flat coordinates are harmonic, since \(\Delta f=\bar D_RD_Rf\). So the form has a Laurent expansion in homogeneous harmonic terms of degree \(m\ge0\) and of degree \(-2-m\), and each homogeneous part is closed, because \(D_R\) lowers the degree by one. The terms of degree \(m\ge0\) add up to a smooth form. The inversion is conformal and reverses the orientation, and it takes a form with coefficients of degree \(d\) to one of degree \(-4-d\). So a term of degree \(-2-m\) is \(\iota^*\beta\) with \(\beta\) closed, anti-self-dual and of degree \(m-2\) with harmonic coefficients. There are no harmonic functions of degree \(-1\). A form \(|y|^{-2}\beta_0\) with \(\beta_0\) constant and not zero is not closed, because \(\beta_0\) is nondegenerate. For \(m\ge2\) the coefficients of \(\beta\) are harmonic polynomials. The bound on the growth leaves the terms with \(m-2\le k\).
+
+(3) Let \(\chi\) be a cutoff that is \(1\) near \(p\) and supported in the flat ball. The form \(\chi\,\iota^*\beta_k\) is self-dual, and \(d(\chi\,\iota^*\beta_k)\) is a smooth closed three-form on \(M\) supported away from \(p\). It is \(d\mu\) for a smooth two-form \(\mu\), because \(H^3(M;\R)=0\). Since \(M\) has no anti-self-dual harmonic forms, \(d^-\) maps the one-forms onto the anti-self-dual forms, so \(\mu^-=d^-a\). Then \(\eta=\mu-da\) is self-dual with \(d\eta=d\mu\), and \(\chi\,\iota^*\beta_k-\eta\) lies in \(\cH_p^{(k)}(c)\) with leading term \(\beta_k\). The kernel is given by (2).
+\end{proof}
+
+For \(k=0\) this is the pole space, for classes that are flat near \(p\). As representations of \(SO(4)\) the spaces \(\mathcal P_j\) are the irreducible modules \(S^{j+2}V_+\otimes S^jV_-\), which are representations of \(SO(4)\) and not only of its double cover because the number of factors is even; for \(j=2\) this is Proposition~\ref{prop:isolated} (1). The reason is that the coefficients are harmonic, so \(\mathcal P_j\) lies in \((S^jV_+\otimes S^jV_-)\otimes S^2V_+\), in which \(S^{j+2}V_+\otimes S^jV_-\) occurs once; this summand is annihilated by \(d\) because it does not occur among the three-forms with harmonic coefficients of degree \(j-1\); and the dimensions agree. It is the primed part \((j+1)V_{j+2}\) of the module \(U^{(j)}\) of q-holomorphic polynomials of \cite[Example~6.1.8]{Widdows2000QuaternionAlgebraicGeometry}, with \(S^jV_-\) as the space of multiplicities. In the language of Remark~\ref{rem:import} (5), the leading coefficient of order \(k\) of a form in \(\cH_p^{(k)}(c)\), which is anti-self-dual, is a real section of \(\mathcal O(k,k+2)\) over the quadric \(Z_{+,p}\times Z_{-,p}\) of null directions at \(p\), the fibre at \(p\) of the bundle of oriented planes (Proposition~\ref{prop:planes}). For \(k=0\) it is a section of \(\mathcal O(2)\) over \(Z_{-,p}\). This is the form of the ambitwistor picture at one point, and Remark~\ref{rem:two-point} is its form at two points. We do not use it. The filtration has no gaps: the dimensions do not depend on \((M,c)\). The pair formed by the q-holomorphic polynomials and those with imaginary values is the module of Remark~\ref{rem:import} (2).
+
+\subsection{Zeros and their classes}
+
+Let \(\omega\) be a closed self-dual form on a neighbourhood of a closed ball \(B\) in an oriented conformal four-manifold, without zeros on \(\partial B\). Let \(h(\omega;B)\in\Z\) be the Hopf invariant of \(J_\omega\) on \(\partial B\), read in the trivialization of \(\Zp\) over \(B\). It is the class, in the sense of Proposition~\ref{prop:sum-general}, at the centre of \(B\) of any structure on the punctured ball that agrees with \(J_\omega\) near \(\partial B\). It vanishes when \(\omega\) has no zero in \(B\).
+
+\begin{proposition}[Explicit zeros]\label{prop:isolated}
+\begin{enumerate}
+\item A self-dual form on \(\HH\) with homogeneous quadratic coefficients is closed if and only if its half is
+\[
+ f(x)=\sum_{m=1}^3A_m(x\,e_m\,\bar x),
+\]
+with trace-free symmetric endomorphisms \(A_1,A_2,A_3\) of \(\im\HH\).
+\item If \(A\) is trace-free, symmetric and invertible, the form with half \(A(x\,\bi\,\bar x)\) vanishes only at the origin, and \(h=1\) on every ball about the origin.
+\item For \(A=\operatorname{diag}(2,-1,-1)\) and \(\varepsilon>0\) the form with half \(A(x\,\bi\,\bar x)+\varepsilon\bj\) vanishes exactly on the circle \(\{x\,\bi\,\bar x=\varepsilon\bj\}\), transversally, and \(h=1\) on every ball about the origin that contains the circle. The circle is even (untwisted) in the terminology of \cite{Honda2004LocalProperties,Perutz2006ZeroSets}: the line of the eigenvalue of odd sign of the intrinsic derivative is orientable.
+\item On \(\C^2\), with \(x=z_1+z_2\bj\), the form with half
+\[
+ f_s=\bigl(|z_1|^2-|z_2|^2-s\bigr)\bi+\bigl(\bi z_1z_2+\bar z_2\bigr)\bj
+\]
+is closed and self-dual. For \(0<s<1\) it vanishes exactly on the circles \(\{z_2=0,\ |z_1|^2=s\}\) and \(\{z_1=\bi\bar z_2/z_2,\ |z_2|^2=1-s\}\), transversally. The first circle is born at \(s=0\). It is odd (twisted), and \(h=0\) on the ball of radius \(\frac12\) about the origin for \(s<\frac14\). The second circle is even, and \(h=1\) on large balls.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) These forms are closed and span a space of dimension \(15=\dim\mathcal P_2\) (check 12c). (2) \(A\) is injective and \(x\bi\bar x\) vanishes only at the origin. Write \(A=SO\) with \(S\) positive symmetric and \(O\) orthogonal. Deforming \(S\) to the identity through positive matrices does not change the Hopf invariant. If \(\det A>0\) then \(O=\operatorname{Ad}(g)\) for a unit quaternion \(g\) and \(O(x\bi\bar x)=(gx)\bi\overline{(gx)}\), with lift \(gx/|x|\) of degree one. If \(\det A<0\) then \(-O=\operatorname{Ad}(g)\) and \(O(x\bi\bar x)=(gx\bj)\bi\overline{(gx\bj)}\), with lift \(gx\bj/|x|\) of degree one (checks 13b and 13c). (3) \(A\bj=-\bj\), so the zeros are the solutions of \(x\bi\bar x=\varepsilon\bj\), a fibre of the Hopf map on the sphere of radius \(\sqrt\varepsilon\), and the Hopf map is a submersion. The forms with half \(A(x\bi\bar x)+t\varepsilon\bj\), \(0\le t\le1\), have no zeros outside the ball of radius \(\sqrt\varepsilon\), which gives the class by (2). Right multiplication by \(e^{\bi\vartheta}\) preserves the form and acts freely and transitively on the circle, so every line bundle over the circle that is defined by the form is trivial (check 13d). (4) The form is closed by Proposition~\ref{prop:joyce} (check 13f). A zero has \(|z_1|^2-|z_2|^2=s\) and \(z_2=0\) or \(\bi z_1z_2=-\bar z_2\). For \(s<0\) there is no zero in the unit ball, so \(h=0\) on the ball of radius \(\frac12\), and the homotopy in \(s\) has no zero on its boundary for \(s<\frac14\). On large balls \(h\) is that of the quadratic part, which is \(1\) by (2). Transversality and the two types were found numerically (check 13f): the line of the eigenvalue of odd sign changes its orientation once around the first circle and not around the second.
+\end{proof}
+
+\begin{corollary}[Classes of the zero set of a pole form]\label{cor:zero-classes}
+Let \(M\) be an integral homology sphere, \(\omega\) a nonzero pole form, and \(B_1,\dots,B_n\subset X\) disjoint closed balls such that \(\omega\) has no zero outside their interiors. Then
+\[
+ \sum_{j=1}^nh(\omega;B_j)=0 .
+\]
+In particular the zero set of a pole form is not a single zero or a single circle of the kinds in Proposition~\ref{prop:isolated} (2) and (3). If it is one circle, then \(h=0\) on every ball that contains it.
+\end{corollary}
+
+\begin{proof}
+Let \(J\) be an almost complex structure on the complement in \(M\) of \(p\) and the centres of the balls that equals \(J_\omega\) outside the balls. Its classes at the centres are the numbers \(h(\omega;B_j)\). Its class at \(p\) is \(1\): by \cite[Proposition~1.2]{Baker2026SelfDualPoleMaster} and check 14c the structure \(J_\omega\) is asymptotic to \(J_u\) with \(u=\hat yw\hat y^{-1}\), whose lift is \(\hat y\) times a constant. Proposition~\ref{prop:sum} gives the sum.
+\end{proof}
+
+\begin{remark}[Parity, and what is observed]\label{rem:parity}
+(1) In the examples the residue of \(h(\omega;B)\) modulo two is the number of even circles in \(B\): one even circle in Proposition~\ref{prop:isolated} (3), one odd circle in the small ball of (4), one of each in the large ball. This is what the count of even circles modulo two suggests, whose proof uses obstructions of the same kind \cite[Theorem~1.8]{Perutz2006ZeroSets}. With it, Corollary~\ref{cor:zero-classes} gives that a transverse pole form has an even number of even circles, and that a single zero circle is twisted, which the series knows from that theorem applied to \(M\#\CP^2\). We have not proved the parity statement for a general ball. The integer \(h(\omega;B)\) belongs to the ball and not to a circle: when there are other circles, two balls around the same circle need not give the same integer.
+
+(2) In a numerical search among the quadratic forms of Proposition~\ref{prop:isolated} (1), every form without zeros on the unit sphere that was found had \(h=1\): \(87\) forms, of which \(59\) were perturbations of the forms in (2), \(27\) had two nonzero matrices \(A_m\) and one was a general sample; one further sample of the second kind, close to a form with a zero, was not resolved. We do not know whether the class of an isolated zero of a closed self-dual form is always positive. If it is, then by the corollary a pole form has no isolated zeros at all unless it has other zero components of negative class.
+\end{remark}
+
+\begin{proposition}[Recognition with a pole of higher order]\label{prop:higher-pole}
+Let \(M\), \(c\) and \(k\) be as in Proposition~\ref{prop:laurent}, and let \(\omega\in\cH_p^{(k)}(c)\) have no zero on \(X\) and a leading term \(\iota^*\beta_k\) such that \(\beta_k\) has no zero off the origin. Then \(M\) is diffeomorphic to \(S^4\). Moreover \(k\) is even, and the Hopf invariant of \(\beta_k\) on the unit sphere, read in the constant frame of the inverted chart, is zero.
+\end{proposition}
+
+\begin{proof}
+In the inverted chart \(x=\iota(y)\), with the orientation for which \(\omega\) is self-dual, \(\omega=\beta_k+O(|x|^{k-1})\) with all derivatives, and \(\beta_k\) is homogeneous: the radial field \(V=(k+2)^{-1}r\partial_r\) satisfies \(L_V\beta_k=\beta_k\). The end is simply connected, so \(\omega=d\lambda\) there with \(\lambda=\iota_V\beta_k+O(|x|^k)\). Since \(\beta_k\wedge\beta_k\) is a positive multiple of \(|x|^{2k}\) times the volume form, the vector field dual to \(\lambda\) by \(\omega\) is \(V+O(1)\), a Liouville field transverse to large spheres and pointing outwards. So the region inside a large sphere is a compact symplectic manifold \(W\) with boundary of contact type, convex, and with \(H_2(W;\Z)=0\). A contact structure on the three-sphere with a symplectic filling is tight \cite{Gromov1985PseudoHolomorphic,Eliashberg1990Filling} and hence the standard one \cite{Eliashberg1992Contact}, and a filling of the standard contact sphere without exceptional spheres is diffeomorphic to the ball \cite{Gromov1985PseudoHolomorphic,McDuff1991ContactBoundaries}. So \(M\) is the union of two balls, and \(M\cong S^4\) \cite{Cerf1968Gamma4}. The plane field of the standard contact structure is homotopic to the field of complex lines of a constant complex structure, which gives the statement on the Hopf invariant; it also follows from Proposition~\ref{prop:sum}. If \(k\) is odd the half of \(\beta_k\) is an odd map from the three-sphere to \(\R^3\) and has a zero by the theorem of Borsuk and Ulam.
+\end{proof}
+
+For \(k=0\) this is the recognition by a pole form \cite[Proposition~1.3]{Baker2026SelfDualPoleMaster}. For \(k=2\) the observation of Remark~\ref{rem:parity} (2) says that no leading term satisfies the last condition: all those found have Hopf invariant one. So the larger spaces \(\cH_p^{(k)}(c)\) have not produced a second route. The forms \(\re(g\,dz_1\wedge dz_2)+\omega_\bi\) on \(\C^2\) with \(g\) a holomorphic polynomial are closed, self-dual and without zeros, with leading terms that vanish on complex cones, so the condition on the leading term is not necessary for the absence of zeros.
+
+\section{Limits, controls, and what would count}\label{sec:limits}
+
+\begin{enumerate}
+\item \emph{Status.} Every project statement above is working. The identities used in proofs were verified by a script, which tests no theorem about a homology sphere. Nothing was read by an independent reader.
+\item \emph{The controls.} Every statement holds on integral homology four-spheres with nontrivial fundamental group. On those, no pole form is without zeros, no twice-punctured triple fills, no developing immersion has bounded dilatation with a star-shaped image sphere, and \(K=\mathbb P(\cH)\) for every class. No step uses a null-homotopy of a loop.
+\item \emph{Reformulations.} Corollary~\ref{cor:search}, Remark~\ref{rem:lee}, the statement that some developing immersion extends over \(q\), and \(K\ne\mathbb P(\cH)\) for some class are each equivalent to \(M\cong S^4\). They are not counted as progress.
+\item \emph{Imports and how they were read.} Gromov's theorem and the relative theorem for open invariant relations are used as in \cite{Baker2026QuaternionicAnnularFillings}. Shiffman's theorem was read as a quoted statement. Zorich's theorem was read in the abstract of the paper. The formula \(p_1(\Lp)=2\chi+3\sigma\), the disc theorem and \(\Gamma_4=0\) are cited from memory. Of Joyce's paper the introduction and the first two chapters were read through a web reader, of Widdows's paper on the double complex the statements cited, of his thesis the contents, the first chapters and what the series had already checked; in the second round its later chapters could again not be opened. After that round the author supplied the text of the thesis, extracted from the file of the Oxford archive, and it was read in full by the same reader, with attention to Chapters~3 to~7. The formulas of that text are damaged in places by the extraction, no file was kept, and the statements cited from it were compared with our own computations where that was possible (checks 15a to 15g). Quillen's paper was not opened; what is said about it is taken from Widdows's account. The paper of Atiyah, Hitchin and Singer was read in the second round, Sections~1 to~7, from a copy supplied by the author. For Section~\ref{sec:local} and Section~\ref{sec:poly} the results on hypersymplectic structures, on zero circles, on fillings of the three-sphere and on tight contact structures are cited through the records of the series and were not opened again; the comparison theorem used in Proposition~\ref{prop:closed-frames} (4) is cited without a record.
+\item \emph{Twistor geometry.} For a general class on \(M\) the twistor space \(\Zp\) has no complex structure. Holomorphic arguments are used only for the flat metric of a chart, which need not belong to \(c\), and for the flat class of a developing immersion. The bundle of planes is used as a real bundle only. The spinor bundles are used through the spin structure of a homology sphere, which is unique, or locally (Section~\ref{sec:local}). Forms with values in \(\HH\) need a frame of \(\Lp\), which exists on \(X\) and not on \(M\).
+\item \emph{What would count as progress.} A bound for the matrix \(E\) of Proposition~\ref{prop:flatclass} on \(\partial B\) for some class adapted to a developing immersion; a reason, on homotopy spheres and failing on the controls, why the kernel lines of Proposition~\ref{prop:kernel} miss a direction; a property of developing immersions that uses simple connectivity; or a use of the multiplication of q-holomorphic functions that constrains the pole space. From the second round: an estimate for the distortion \(P\) of Proposition~\ref{prop:closed-frames} that keeps the pole kernel of rank three, for some class on a homotopy sphere; or a proof that the class of an isolated zero or of a zero circle has a sign. By Proposition~\ref{prop:lee} (4) such an estimate cannot come from the local equations alone. We have none of these.
+\item \emph{Not examined.} Whether Proposition~\ref{prop:polarclass} holds for almost complex structures that are not integrable, with the closure taken in the sphere bundle; the conformal behaviour of \(\mathfrak D_\pm\) beyond the remark made; the relation between the twisting of a zero circle and the framing given by \(\kappa\); the plane function of a closed form as a function on the plane bundle. From the second round: the parity statement of Remark~\ref{rem:parity} for a general ball; zeros of polynomial forms of degree four and higher; the equation satisfied by the distortion \(P\); Proposition~\ref{prop:laurent} for classes that are not flat near \(p\); the pole space of a class that is anti-self-dual on a region, beyond Proposition~\ref{prop:lee}; the theory of forms with values in \(\HH\) of \cite[Chapter~7]{Widdows2000QuaternionAlgebraicGeometry} beyond the statements quoted; Joyce's own treatment of functions of two points; an independent reading of the thesis.
+\end{enumerate}
+
+\begingroup
+\small
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\endgroup
+\end{document}
