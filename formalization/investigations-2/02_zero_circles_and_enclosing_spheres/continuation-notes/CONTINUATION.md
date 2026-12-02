@@ -1,6 +1,6 @@
 # Continue the geometric enclosing-sphere investigation
 
-**2 December 2026 · QAF-F-E06.** Resume the analytic realization of the canonical monopole map at the completed boundary complexes and the separate extending parametrization on the original ball. The construction of the strong cobordism and both integral homology isomorphisms is checked. [Next-session prompt](../../continuation-notes/02_AFTER_STRONG_COBORDISM_20261202.md) · [Owner register](../research-progress/REGISTER.md)
+**2 December 2026 · QAF-F-E06.** The marked outer reducible gauge classes have ordinary and bar degrees fixed by their perturbed eigenlines. Continue with the outer cone coefficient at the first stable line. [Packet and continuation prompt](../research-progress/handoffs/E13_MARKED_REDUCIBLES_20261202.md) · [Owner register](../research-progress/REGISTER.md)
 
 **30 November 2026.** Use the proved fixed-frontier outward criterion. The exterior and relative filling need the actual outward collar flow, cobordism and topology of the supplied inside. [Current two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 

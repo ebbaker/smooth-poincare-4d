@@ -125,8 +125,65 @@ They are all the one-cycles, and the integral cycle retraction extends
 that factor to the required one-cochain.
 \end{proof}
 
+\begin{lemma}[Reducibles on the marked negative rim]\label{m2:second-rim-reducibles}
+\uses{m2:second-cobordism}
+\lean{SmoothPoincare.QAF.MarkedEnd.outerSphereDiffeomorph,SmoothPoincare.QAF.MarkedEnd.outerSphere_normalFirst_volume_sign,SmoothPoincare.QAF.MarkedEnd.outerSmoothGauge_fixesConnection_iff,SmoothPoincare.QAF.MarkedEnd.outerSphereGaugeClassesEquiv,SmoothPoincare.QAF.RimMonopoleEquations.gaugeClassEquivEigenline,SmoothPoincare.QAF.markedStableLevelEquiv,SmoothPoincare.QAF.markedUnstableLevelEquiv,SmoothPoincare.QAF.RoundRimSpectrum.Grading.bar_degree}
+\leanok
+Equip the original negative rim with the round data transported in the positive
+compactifying chart. Supply the perturbed boundary operator, a single
+unblown reducible orbit, simple ordered nonzero spectrum, and the absolute
+origin and adjacent Fredholm indices of the round calculation. Then the full
+gauge quotient of the reducible equations at $\lambda_i$ is the space of
+complex lines in its eigenspace. For $\lambda_{-1}<0<\lambda_0$, its
+stable ordinary levels are $2i$ for $i\ge0$ and its unstable ordinary levels
+are $2i+1$ for $i<0$. Its bar level is $2i$ for every $i$.
+\end{lemma}
+\begin{proof}
+\leanok
+The map $n\mapsto y^{-1}(r_0 n)$ parametrizes the physical sphere.
+The pole-ball normal gives this negative end the round outward-first
+orientation. Reindexing the connection, spinor and gauge action gives an
+equivalence on solution orbits. Gauge the connection to its chosen
+representative and take the span of the unit spinor. Two gauges reaching
+that connection differ by a constant phase. The inverse uses any normalized
+vector in the line. The normal mode $e^{-\lambda_i s}$ decays for positive
+eigenvalues and grows for negative ones. Starting with degree zero at
+$i=0$, the adjacent index increment is two on each side and one across
+zero. Moving the unstable summand down by one gives the asserted bar levels.
+The geometric equation, spectral and Fredholm inputs use Kronheimer and
+Mrowka, Propositions 10.3.1 and 12.2.5, Corollary 14.6.2, Section 22.7
+and Definition 28.3.1.
+\end{proof}
+
+\begin{lemma}[Negative completion and the two contact cycles]\label{m2:second-critical-counts}
+\uses{m2:second-rim-reducibles}
+\lean{SmoothPoincare.QAF.negativeMonopoleCompletionEquiv,SmoothPoincare.QAF.IsolatedMonopoleCounts.operator_coeff,SmoothPoincare.QAF.NegativeMonopoleEnd.checkCoefficient_contactCycle,SmoothPoincare.QAF.CriticalContactConeData.toContactConeCounts}
+\leanok
+Fix the three finite sets of critical points in each integer grading at each
+negative boundary. The bounded-above coefficient vectors correspond bijectively
+to compatible finite degree truncations. Isolated moduli with prescribed
+index define linear operators on those vectors. Given the cylinder and
+contact-cycle identities, the bar and check complexes and their projection
+are defined. At every check generator the contact cycle has coefficient
+the mod-two cardinality of its own conical moduli space.
+\end{lemma}
+\begin{proof}
+\leanok
+Cut a chain at each lower degree. Conversely, read its coefficient at degree
+$j$ in the $j$-truncation. Finiteness of the truncation at zero bounds all
+higher occupied degrees. The matrix sum has a finite source fiber for
+each target. For total degree $d$, the barred stable-to-unstable block
+has ordinary shift $d+1$, and the reverse block has shift $d-1$.
+The cylinder has $d=-1$ and the turned homology cobordism has $d=0$.
+Evaluate the two endpoint cycles on their irreducible and stable summands.
+These coefficients separate cycles, so cone gluing compares to the
+already fixed inner cycle. The identification of the finite sets with
+Seiberg--Witten gauge classes and of their compactification boundaries
+with these algebraic identities uses the monopole theorems.
+\end{proof}
+
 \begin{lemma}[The contact map from canonical trajectory counts]\label{m2:second-contact-chains}
-\uses{m2:second-cobordism,m2:second-cobordism-homology}
+\uses{m2:second-cobordism,m2:second-cobordism-homology,m2:second-critical-counts}
 \lean{SmoothPoincare.QAF.ReversedMonopoleTrajectoryCounts.projection_homotopy_identity,SmoothPoincare.QAF.OutwardCutFloerReadback.ofTrajectoryCounts,SmoothPoincare.QAF.ReversedMonopoleOperators.contact_naturality,SmoothPoincare.QAF.ContactConeCounts.stretching,SmoothPoincare.QAF.ContactConeCounts.cone_comparison}
 \leanok
 Supply the completed negative-end monopole complexes, contact cycles,
@@ -186,6 +243,34 @@ the actual rim. Apply the exact Hopf filling there and restore the same
 gauge on both retained opens.
 \end{proof}
 
+\begin{lemma}[Tightness and extension through the given ball]\label{m2:second-rim-extension}
+\uses{m2:second-contact-chains,m2:second-contact-map,m2:second-contact-relative}
+\lean{SmoothPoincare.QAF.ContactBoundaryIsotopy.ofKernel,SmoothPoincare.QAF.ContactBoundaryIsotopy.toExtendedContactParametrization,SmoothPoincare.QAF.existsRelativeFilling_of_criticalModuli}
+\leanok
+Use the degree-zero canonical counts, sphere coordinates, reducible unit
+and cone comparisons above. Assume overtwisted vanishing for the inner
+cycle and that a tight positive cooriented contact structure on this rim
+gives a smooth boundary isotopy to the standard structure.
+Then the rim is tight and the original ball admits an extending positive
+parametrization. The relative filling preserves the prescribed one-form
+on the whole exterior and on a neighborhood of the whole rim, with the
+prescribed radial curvature on the original end.
+\end{lemma}
+\begin{proof}
+\leanok
+An embedded disk tangent to the contact planes along its boundary would
+force the nonzero inner class to vanish. Apply the sphere isotopy in the
+original chart. Extend its endpoint by running the isotopy for a smooth
+time depending on squared radius, equal to zero near the center and one
+at the rim. The inverse uses the same radius. The Jacobian determinant
+has constant positive sign and the chart sends the same closed ball to
+$D$. Comparing the smooth contact forms on a transverse tangent direction
+gives the smooth positive factor. The preceding relative filling
+then restores the original gauge. The geometric vanishing and isotopy
+hypotheses use Echeverria's Corollary~2, Eliashberg's Theorem~2.1.1 and
+Gray stability.
+\end{proof}
+
 \begin{proposition}[Contact-type cut at the ordinary puncture]\label{m2:second-contact}
 Suppose \(D\subset X\) is a smooth closed ball with \(q\) in its interior
 and a Liouville field for \(dA\) points out of \(D\) along its boundary.
@@ -195,7 +280,7 @@ on an open collar. The cobordism to the standard end is concave at
 and extension over the ball enter before collar matching. On the two
 oriented sphere ends the degree-zero bar map must carry the kernel
 of the map to the contact flavor onto its counterpart.
-\uses{m2:second-cobordism,m2:second-cobordism-homology,m2:second-contact-chains,m2:second-contact-relative}
+\uses{m2:second-cobordism,m2:second-cobordism-homology,m2:second-rim-extension}
 \end{proposition}
 
 \begin{lemma}[Mass and residue at the origin]\label{m2:tame-residue}

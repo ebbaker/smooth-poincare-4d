@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 2 December 2026 · Signed inner helicity and native contractions
+
+For Edward B. Baker III, OpenAI Codex lead and bounded mathematical readers. E38's original cleared cuts have negative helicity. A new working construction on the marked specimen matches the standard inner primitive off one angular disk and matches the standard total helicity. Both based contractions have a native geometric realization and an exact word replay. The disk estimate needed for recognition remains open. [Derivation](notes/SIGNED_N2_INNER_HELICITY_AND_NATIVE_DISKS_20261202.md) · [Register](research-progress/REGISTER.md#2-december-2026--signed-minus-inner-cut)
+
 ## 27 November 2026 · Setup with an introduction-only manuscript draft
 
 At the author's request a Claude Cowork session (`claude-fable-5-2`, maximum configured effort) created this branch and the [second series](../investigations-2/README.md) at repository state `b607bd1`, with the session's earlier additions of the same day uncommitted, following the [setup workflow](../../INVESTIGATION_SETUP_WORKFLOW.md). It wrote the [overview](research-overview/OVERVIEW.md), [plan](research-plan/PLAN.md), [register](research-progress/REGISTER.md), [continuation note](continuation-notes/CONTINUATION.md), the purpose READMEs of the working folders and, as the author asked, a [manuscript draft](manuscript/self_dual_pole_forms_and_smooth_poincare.tex) that contains an introduction and nothing more.

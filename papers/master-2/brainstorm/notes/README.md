@@ -5,3 +5,6 @@ These notes record research judgments, decisions on the three gates, and changes
 ## Numbered notes
 
 - [01 · Which tools have the best chance of deciding smooth Poincaré?](01_MOST_PROMISING_ROUTES_TO_SPC4_20261129.md) — 29 November 2026
+- [02 · Progress and obstacles after investigations 10–12](02_PROGRESS_AND_OBSTACLES_AFTER_INVESTIGATIONS_10_TO_12_20261202.md) — 2 December 2026
+- [03 · Continuation for the signed minus Miller–Schupp example, \(n=2\)](03_SIGNED_MINUS_N2_CONTINUATION_20261202.md) — 2 December 2026
+- [04 · Tame punctures, finite volume and the choice of a marked representative](04_TAME_PUNCTURES_FINITE_VOLUME_AND_THE_NATIVE_GERM_20261202.md) — 2 December 2026

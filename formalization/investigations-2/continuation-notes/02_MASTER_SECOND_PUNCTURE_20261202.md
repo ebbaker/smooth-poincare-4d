@@ -2,7 +2,7 @@
 
 2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Master revision `813e2c205e51fd4fa7c9a5757579b965cd018ad8`, read in checkout `273b32711d0171b65d4b7fadfbbd292b512460f5`. The second numbered project owns the application of Theorems 1.5 and 1.6. Owner 16 takes Proposition 1.7. The opening handoff below predates activation. [Overview and hashes](../research-overview/02_OVERVIEW.md#the-second-puncture-in-master-2) · [Task definitions](../research-plan/02_PLAN.md#master-2-theorem-assembly) · [Sole project register](../research-progress/02_REGISTER.md) · [Blueprint](../../blueprint-2/src/second_puncture.tex)
 
-The [continuation after constructing the strong cobordism](02_AFTER_STRONG_COBORDISM_20261202.md) supersedes the task prompt below for E06.
+For E06, the [marked reducible and grading packet](../02_zero_circles_and_enclosing_spheres/research-progress/handoffs/E13_MARKED_REDUCIBLES_20261202.md) continues the [critical-point and same-ball packet](../02_zero_circles_and_enclosing_spheres/research-progress/handoffs/E13_NEGATIVE_ENDS_AND_RIM_20261202.md) and the [signed cobordism work](02_AFTER_STRONG_COBORDISM_20261202.md).
 
 ## After the E06 outward contact cut on 2 December
 

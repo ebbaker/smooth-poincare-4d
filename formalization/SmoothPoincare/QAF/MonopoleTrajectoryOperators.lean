@@ -7,7 +7,7 @@ Bounded M2F-02-E13 / QAF-F-E06 packet, checkout `da84286b`.
 Actual serving model and effort are unavailable.
 
 Inputs are completed linear count maps over `ZMod 2` for the labelled region
-and Spin-c structure. The chain formulas use Kronheimer–Mrowka (22.9),
+and Spin-c structure. The chain formulas use Kronheimer–Mrowka (22.6)–(22.8),
 Definitions 22.1.3 and 25.3.3, Proposition 22.2.1, and (25.5). The broken
 terms in the check map are Echeverria, arXiv:1808.06564, §2, (6) and (7).
 The two unstable-source identities are Kronheimer–Mrowka Lemma 25.3.6

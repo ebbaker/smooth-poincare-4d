@@ -29,7 +29,9 @@ Append a new source reading here with the exact passage and evidence level befor
 | [Gerig2021Homotopy, arXiv v3, Example 1.7, p. 3 and p. 4 after Thm. 1.9](https://arxiv.org/pdf/1905.10938v3) | The original raw core and matched Euclidean region have different explicit forms. The twice-punctured homotopy-sphere cobordism acts by the identity in the three ordinary monopole flavors. |
 | [Echeverria2020Naturality, Thm. 1, Cor. 2 and 4, pp. 1797, 1800–01](https://doi.org/10.2140/agt.2020.20.1795) | Under a strong symplectic cobordism the canonical map takes the positive end contact class to the negative end contact class, over the field of two elements. Overtwisted vanishing and standard nonvanishing. [E06](../notes/E06_CONTACT_SPHERE_20261129.md) |
 | [KronheimerMrowka2007Monopoles, Prop. 3.3.1, (3.9)–(3.10), Prop. 39.1.2](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kronmrowka.pdf#page=738) | The bar map has unit multiplier for an integral homology cobordism between spheres. Its projection to the to flavor is surjective on the sphere. The [E06 receipts](../notes/E06_CONTACT_SPHERE_20261129.md#source-receipts) identify the degree conventions. |
-| [Eliashberg1992Contact, Thms. 2.1.1 and 2.4.1, pp. 169–70](https://www.numdam.org/item/10.5802/aif.1288.pdf) | The positive tight structure on a three-sphere is isotopic to standard; the required boundary diffeomorphism extends over an already parametrized smooth ball. |
+| [Eliashberg1992Contact, Thms. 2.1.1 and 2.4.1, pp. 169, 171](https://www.numdam.org/item/10.5802/aif.1288.pdf) | The positive tight structure on a three-sphere is isotopic to standard. The required boundary diffeomorphism extends over an already parametrized smooth ball. |
+
+For the 2 December E13 application on the original ordinary cut, the [shared contact and monopole source record](../../../../references/README.md#monopole-contact-counts-and-tight-rim-marking) locates the independent contact-cycle count, the rank-zero comparison, the tangent-disk convention and the smooth rim isotopy.
 
 ## Birth cores and stable collars
 
