@@ -12,3 +12,7 @@
 | §4 | The cancellation question and the limits | Open |
 
 A build in the session's cloud workspace gave 6 pages and 15 cited records. [Record of the round](../notes/claude/FIRST_ROUND_READINGS_AND_STATEMENTS_20261201.md) · [Source receipt](../../../../references/claude/SOURCE_NOTES_TAM_CVX_FIRST_ROUND_20261201.md)
+
+## Subsequent primary-reading corrections
+
+The table above dates from R01. For current use see the [sole CVX register](../research-progress/REGISTER.md). Breen–Christian v2, Theorem 1.8, includes the four-dimensional pages at issue. The reverse proof leaves the identification of their prescribed handle presentations unverified ([E08](../notes/E08_PRIMARY_READING_20261202.md)). Strong stable equivalence in Breen–Honda–Huang allows destabilizations. Theorem 1.1.8 alone supplies no common positive successor or two positive factorizations on it ([E02](../notes/E02_PAGES_AND_FILLINGS_20261202.md)). An already standard embedded sphere does provide the product required in §4 ([ball-side product](../notes/B01_BALL_SIDE_PRODUCT_20261202.md)). The negative-control result concerns the actual two named homology spheres and their smooth types. The universal cancellation question is still open.

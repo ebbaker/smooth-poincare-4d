@@ -2,6 +2,8 @@
 
 2 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `ba6e4e5f`; the setup session's files are uncommitted. On resumption the [SP4-HCX register](../research-progress/REGISTER.md) has priority. Routing follows the [model workflow](../../../../GPT_RESEARCH_MODEL_WORKFLOW.md): Astra/ultra for the lead and B tasks, bounded `gpt-6.2-sol`/ultra helpers for E tasks; in a Claude session Fable leads and Opus takes E packets. The author's selection takes precedence. Saving this prompt activates nothing.
 
+This was the launch document. For the disposition after activation and the conditional resumption prompt, use the [R03 closing note](CLOSING_20261202.md).
+
 ## Status boundary
 
 Set up, with one round. Round R01 was run in the setup session and gave the [draft manuscript](../manuscript/quaternionic_lines_and_hypercomplex_forms.tex): working, with no replay and nothing in Lean. Its Section 5 is cited by the manuscript of 10 and by the master manuscript for a second argument in one proof; the first argument is still there. The branch is a formulation. None of its statements uses simple connectivity.

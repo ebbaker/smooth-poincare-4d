@@ -1,0 +1,3 @@
+# E02 remaining clause and independent E19 replay
+
+2 December 2026, selected Codex lead for Edward B. Baker III, checkout 273b32711d01. Bounded gpt-6.2-sol/ultra. E02 producer owns notes/E02_DIRECTIONAL_LIMIT_20261202.md only. On the R01 punctured complex two-ball use the circle average in QAF §8, u_s>0, u>0, k>0, ∫k=∫u, |e|²<4u_s k and (k-u)_s=-Δu+curl e. Test the limiting base distribution by logarithmic time averages. Decide a.e. equality. Test the stronger all-lines claim with ωstd+dd^c log(|z1|²+|z2|⁴). E19 independently reconstructs the result, errors, constants, examples and scope after receipt; own reviews/E19_DIRECTIONAL_LIMIT_20261202.md only. No new models or other edits.

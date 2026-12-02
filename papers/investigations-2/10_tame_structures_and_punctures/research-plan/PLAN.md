@@ -68,3 +68,17 @@ Added by the lead of round R02 (Claude, `claude-fable-5-2`), the same day. The t
 | SP4-TAM-E12 · E, handoff | Ready. | Formal-statement request for Lemma 7.1 and the identities of Remark 7.2 to the formalization program. They have no import. |
 
 **Order.** E09 and E11 first, as one reading if the same helper takes both. The statements of R02 do not change the standing of TAM-K2 or TAM-K3.
+
+## Activated work and resumption · 2 December 2026
+
+For Edward B. Baker III, with OpenAI Codex assistance. The [sole register](../research-progress/REGISTER.md) records the lead's opposed predictions and their disposition; the earlier task tables are the issued opening plan.
+
+| Stable packet | Method and completion at the activated horizon |
+| --- | --- |
+| E13 / E14 | Separate reconstructions of the fixed-\(J\) relative-action alternative and variable-structure rotating germ; return sign, boundary, normalization and countermodel scope. |
+| E15 | Curved twistor normal jets and both exclusions of the whole fibre, with the orientation conversion and primary texts. |
+| E16 / E17 | Independent readings of E04–E05 and E06 respectively; check the existing three meshes and analytic line limits, or the radial Hopf gauge and sign constants. |
+| E18 | Independent comparison of Gerig's signed disk and the selected DEC remainder, changed support, all-generator test and both controls. |
+| E19 | E02 directional-limit replay with the specified Kähler exceptional line. |
+
+For the next contest use an actual returned native contraction/core/primitive if available. Otherwise the unresolved local mathematical claim is positivity of the **total** relative action for arbitrary smoothly extending \(J\); the little-o gauge test already has its sufficient scope and a removable example outside that scope. The [closing handoff](../continuation-notes/CLOSING_20261202.md) specifies the alternative and reopening conditions.

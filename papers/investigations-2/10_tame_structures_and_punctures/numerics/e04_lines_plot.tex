@@ -1,0 +1,56 @@
+\documentclass[border=0pt]{standalone}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\definecolor{lineblue}{RGB}{23,79,123}
+\definecolor{blocked}{RGB}{242,229,221}
+\definecolor{limitgreen}{RGB}{29,117,94}
+\begin{document}
+\setlength{\fboxsep}{5pt}
+\scalebox{2.5}{\colorbox{white}{%
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1,horizontal sep=1.55cm},
+  width=8.25cm,height=6.4cm,axis lines=left,tick align=outside,
+  title style={font=\bfseries},label style={font=\small},tick label style={font=\small},
+]
+\nextgroupplot[
+  title={Swept set in polar radii},
+  xlabel={$r_1$},ylabel={$r_2$},
+  xmin=0,xmax=2,ymin=0,ymax=1.55,
+  xtick={0,0.5,1,1.5,2},ytick={0,0.5,0.875,1.125,1.5},
+  yticklabels={0,0.5,$7/8$,$9/8$,1.5},
+]
+\fill[lineblue!9] (axis cs:0,0) rectangle (axis cs:2,0.875);
+\fill[lineblue!9] (axis cs:0,1.125) rectangle (axis cs:2,1.55);
+\fill[blocked] (axis cs:0,0.875) rectangle (axis cs:2,1.125);
+\draw[gray,densely dashed] (axis cs:0.75,0.75) rectangle (axis cs:1.25,1.25);
+\draw[limitgreen,very thick] (axis cs:0.875,0.875) -- (axis cs:1.125,0.875);
+\draw[limitgreen,very thick] (axis cs:0.875,1.125) -- (axis cs:1.125,1.125);
+\fill[black] (axis cs:1,1) circle[radius=1.8pt];
+\node[font=\small,anchor=west] at (axis cs:1.04,1) {$T_{1,1}$};
+\node[font=\small,text=lineblue] at (axis cs:0.41,0.5) {swept};
+\node[font=\small,text=lineblue] at (axis cs:0.41,1.37) {swept};
+\node[font=\small] at (axis cs:0.41,1) {unswept};
+\node[font=\small,anchor=west,text=limitgreen] at (axis cs:1.19,1.36) {limit support};
+\draw[limitgreen,thin] (axis cs:1.23,1.31) -- (axis cs:1.12,1.14);
+\nextgroupplot[
+  title={Euclidean area in $B_2$},
+  xlabel={slope magnitude $|c|$},ylabel={area, log scale},
+  xmin=0.75,xmax=1.25,ymin=5,ymax=3e27,
+  ymode=log, log basis y=10, ytick={10,1e6,1e12,1e18,1e24},
+  xtick={0.75,0.875,1,1.125,1.25},
+  xticklabels={0.75,$7/8$,1,$9/8$,1.25},
+  unbounded coords=jump,
+  legend style={at={(0.5,0.89)},anchor=north,font=\small,draw=none,fill=white},
+]
+\fill[blocked] (axis cs:0.875,5) rectangle (axis cs:1.125,3e27);
+\addplot[black,densely dashed,thick] table[x=rho,y=flat_area,col sep=comma] {e04_lines_grid.csv};
+\addlegendentry{Flat}
+\addplot[lineblue,thick,mark=*,mark size=1.3pt] table[x=rho,y=planted_area,col sep=comma] {e04_lines_grid.csv};
+\addlegendentry{Planted torus}
+\node[font=\small] at (axis cs:1,1e13) {blocked};
+\end{groupplot}
+\end{tikzpicture}
+}}
+\end{document}

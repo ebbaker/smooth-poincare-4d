@@ -1,0 +1,3 @@
+# CVX-E08 · primary reading request
+
+2 December 2026. For Edward B. Baker III, by the Codex lead. Freeze R01 at 273b3271, its flag and arXiv:2410.04564v1/v2. A bounded gpt-6.2-sol/ultra reader owns only notes/E08_PRIMARY_READING_20261202.md. Inspect the actual theorem, corollary, proof of the reverse implication and of the corollary, permitted moves, dimension, and equality of lower handlebodies and critical attaching data. Distinguish a paper statement from a validated consequence and check later versions/corrections. Return the verdict immediately to the lead, with text locations, before other packets. No external correspondence.

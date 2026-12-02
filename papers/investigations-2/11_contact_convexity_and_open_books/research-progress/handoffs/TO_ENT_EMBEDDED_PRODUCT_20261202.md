@@ -1,0 +1,5 @@
+# To investigation 04 · consequence of the bounded-side theorem
+
+2 December 2026, for Edward B. Baker III and SP4-ENT. OpenAI Codex lead, selected model/effort retained; precise configuration unavailable. Input is your [E07 replay](../../../04_entropy_of_embeddings/reviews/E07_EMBEDDING_REPLAY.md) and the CVX primary readings at 273b3271.
+
+**Project theorem (application).** For each already standard smooth embedded four-sphere in the standard contact five-sphere, choosing the point at infinity on the opposite side gives the selected side as a smooth ball by your unmarked theorem. Remove a small standard contact ball in its interior. Straightening that coordinate ball relative to the outside boundary gives a smooth product. For Weinstein-convex ends the restricted contact structure has a finite bypass decomposition. The end comparison and product proof are [here](../../notes/B01_BALL_SIDE_PRODUCT_20261202.md). An independent version for a prescribed isotopy uses [E01, §4](../../notes/E01_CONVEXITY_20261202.md). The new use requires no recognition of an unknown smooth side or four-dimensional Schoenflies claim. No change of your hypotheses is requested.

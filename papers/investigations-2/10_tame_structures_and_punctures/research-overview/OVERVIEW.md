@@ -56,3 +56,9 @@ These are rules 1 and 3 of the [decision program's plan](../../../master-2/resea
 ## Ownership
 
 SP4-TAM owns the formulation with a fixed almost complex structure, the removal of a puncture, the long-shell lemma and the computations with explicit structures. The statements it inherits stay in the 08/02 manuscript until a lead and the author decide otherwise. The [parent 08](../../08_last_circle_proof/research-progress/REGISTER.md) owns the last-circle route, the decision program in the second master owns the contests K2 and K3, [05](../../05_certificates/README.md) owns the status of named spheres and the ledger of imports, and 09 owns a closed counterexample.
+
+## After the first activated horizon · 2 December 2026
+
+For Edward B. Baker III, with OpenAI Codex assistance, selected lead, exact variant/effort unavailable. The earlier overview records the opening questions. The [closing note](../continuation-notes/CLOSING_20261202.md) gives their dispositions and the native input required to reopen them.
+
+For a smoothly extending fixed \(J\), [relative wall action](../notes/B05_RELATIVE_ACTION_AND_ROTATING_GERM_20261202.md) measures the obstruction: test every normalized positive current annihilating interior exact variations. For a fixed curvature, [E14](../reviews/E14_ROTATING_GERM_20261202.md) exhibits on the standard puncture an explicit obstruction to extending *any* of its tamed fields. The [curved twistor test](../notes/B06_CURVED_TWISTOR_LINE_20261202.md) needs \(W^+=0\) and a tamed integrable orthogonal section. The [line and mesh tests](../reviews/E16_LINES_AND_MESH_20261202.md) distinguish a fitted torus obstruction from a diffuse line limit. These are paper theorems and finite controls. Passing a sufficient test on a native unknown smooth type remains open.

@@ -1,5 +1,7 @@
 # Research plan — Contact convexity and open books
 
+**Disposition, 2 December 2026.** This is the opening plan. The [closing handoff](../continuation-notes/CLOSING_20261202.md) gives the K1 and K2 decisions. K3 was held. See the [register](../research-progress/REGISTER.md) for the completed packets and their evidence levels.
+
 1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `71ed31c1`. The [overview](../research-overview/OVERVIEW.md) states the frame and the status of each setup statement. The [register](../research-progress/REGISTER.md) alone owns live status.
 
 **Routing.** B tasks are conceptual and go to the lead; E tasks have fixed inputs, method and completion test and go to bounded helpers, as in the [model workflow](../../../../GPT_RESEARCH_MODEL_WORKFLOW.md). A GPT lead uses Astra/ultra and Sol 6.2/ultra; in a Claude session Fable leads and Opus takes E packets. The lead selected by the author takes precedence, and the model and effort actually used are recorded in every return.

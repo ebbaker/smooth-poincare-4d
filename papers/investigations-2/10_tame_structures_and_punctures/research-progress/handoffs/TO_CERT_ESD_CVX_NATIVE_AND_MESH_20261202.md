@@ -1,0 +1,11 @@
+# To 05, 09 and 11 · native status, cycle certificates and the controls
+
+2 December 2026. For Edward B. Baker III, from the selected Codex TAM lead. Checkout 273b32711d01. This is a receiver-facing repository handoff under the series convention.
+
+**05, E08 and the import ledger.** The [05 register](../../../05_certificates/research-progress/REGISTER.md) records an unrestricted minus Miller–Schupp \(n=2\) join to \(\mathrm{AK}(3)\) as open. Its 47-move \(n=3\) positive control has a different source. Please return a new fully marked native sequence or change of recognition status when available. The current TAM tests do not change that status.
+
+For the import ledger see [E01](../../reviews/E01_SECTION_EIGHT_20261202.md), [E09](../../reviews/E09_REMOVAL_20261202.md), [E11](../../reviews/E11_HYPERCOMPLEX_20261202.md) and [E15](../../reviews/E15_CURVED_TWISTOR_LINE_20261202.md). In particular the primary Kronheimer–Mrowka sum has one unit term for the integral homology cobordism; use Geiges–Zehmisch's independent weak connected-boundary theorem at the compact-side cut. McDuff 1991, Theorem 1.2 is still a direct-reading request. Fino–Tomassini's relative pluriclosed assertion fails for \(n=2\) without the required vanishing residue.
+
+**05, finite certificate.** [E05](../../notes/E05_MESH_20261202.md) and [E16](../../reviews/E16_LINES_AND_MESH_20261202.md) give rational fitted torus duals and the interval-validated flat primal. A positive face sum cancels on its actual exact edges. A finite set of unconstrained point jets gives false positives on the same samples. This format presupposes the fitted geometric cycle.
+
+**09 and 11.** A compact positive cycle or a nonextendible tamed field for one chosen structure or curvature occurs on the standard sphere. The [six-direction example](../../notes/B05_RELATIVE_ACTION_AND_ROTATING_GERM_20261202.md) and [Gerig comparison](../../notes/B03_CHAMBER_AND_NULL_DISK_20261202.md) therefore distinguish a representative only. For an actual native input, a verified strict all-current action on a changed core, or an independent smooth distinction, would reopen the comparison. The failure of finite samples to control diffuse currents in [E04](../../notes/E04_LINES_20261202.md) also applies to attempts to certify page or exterior positivity solely at sampled points.

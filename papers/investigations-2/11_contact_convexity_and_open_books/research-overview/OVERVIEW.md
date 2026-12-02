@@ -1,5 +1,7 @@
 # Research overview — Contact convexity and open books
 
+**Current scope, 2 December 2026.** The claims below are the original proposal. The [closing assessment](../continuation-notes/CLOSING_20261202.md) gives the revised hypotheses, the independently replayed statements and the decision to retire universal use. The [source index](../references/README.md) records the change from summaries to primary readings.
+
 1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session, with no subagents. Setup baseline `71ed31c1`. Task family **SP4-CVX**. This set follows the [setup workflow](../../../../INVESTIGATION_SETUP_WORKFLOW.md) and activates nothing. [Plan](../research-plan/PLAN.md) · [Register](../research-progress/REGISTER.md) · [Activation prompt](../continuation-notes/CONTINUATION.md)
 
 ## Why this investigation

@@ -1,0 +1,15 @@
+# Additional statements and source ownership for formalization and 05
+
+2 December 2026, for Edward Baker by the selected GPT-6 Codex lead (variant/effort unavailable). R03 at 273b3271. The [flat identities request](TO_FORMALIZATION_HCX_FLAT_IDENTITIES_20261202.md) remains the first finite request. The following additional public statements are proposed for the existing formal or import-ledger owners. No Lean edition is opened by this handoff.
+
+| Target | Hypotheses and acceptance check |
+| --- | --- |
+| Puncture degree for the twistor filling | Record [E01](RETURN_E01_DICTIONARY_20261202.md) on the oriented spin homology sphere with its held inverse chart. For the flat integrable orthogonal section, analytic closure and degree one imply smoothness along a contained line. The two classes there are \(1\) and \(0\). Preserve the local filling and global recognition implications separately. |
+| Developing immersion and topological removal | [E02](RETURN_E02_IMMERSIONS_20261202.md): carry the relative framed tail and escape end through the open relation, the exact annular linear-distortion integral, and the topological category at \(q\). Preserve the independent smooth-ball premise. |
+| Higher-pole pencil | In [E07](RETURN_E07_ZERO_CLASSES_20261202.md) specify the real Wirtinger closure identities, nonvanishing off the origin, class zero and zero-free constant shift; keep exterior and smooth pole coordinates distinct. For the [pencil estimate](../../notes/KERNEL_FIBRES_AND_HIGHER_POLE_PENCIL_20261202.md) check the explicit \(1/18\) flat inequality, the \(1/36\) estimate with bounded remainders and compact bad-parameter projection. Scope is every integral homology sphere flat near \(p\). |
+| Relative parity and incidence | Using [E05](RETURN_E05_LOCAL_FRAMES_20261202.md), [E07](RETURN_E07_ZERO_CLASSES_20261202.md) and [E09](../../reviews/END_AND_INCIDENCE_REPLAY_20261202.md), formulate the ball with nonzero boundary and transverse finite zero set, including both puncture orientations. The sign of the spin lift of the normal involution detects the negative eigenline. Distinguish rank-two wall kernels from all lines over higher corank. |
+| Source ledger | [Branch reference index](../../references/README.md) links the passage-level primary readings, limitations and canonical keys. Shared-source owner may integrate the ancillary Zorich 1967/2003, Whitney, Boyer, Dunajski and Apostolov–Gauduchon records if needed by the receiving texts. |
+
+Replayed means an independent written reading at the recorded scope. None of these requests is a declaration checked in Lean, an activation, or a report of recipient acceptance.
+
+**Additional conditional request.** [E10](../../reviews/CLOSING_REPLAY_20261202.md) and [E11](RETURN_E11_CRITICAL_ENERGY_20261202.md) give a developing-map theorem with an explicit held end, a smooth positive local diffeomorphism and a shrinking-image sequence of spheres at its other puncture. Its conclusion is a homeomorphism on compactification. Finite \(L^4\) energy gives the sequence by a three-sphere estimate. Type the smooth image-ball requirement separately.

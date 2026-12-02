@@ -1,6 +1,6 @@
 # Manuscript
 
-[Quaternionic lines, hypercomplex forms and the class of a puncture](quaternionic_lines_and_hypercomplex_forms.tex) is the draft of round R01, prepared on 2 December 2026 for Edward B. Baker III by Claude (Anthropic, `claude-fable-5-2`, Cowork session) at the author's request. Every project statement in it is working, with no independent reading.
+[Quaternionic lines, hypercomplex forms and the class of a puncture](quaternionic_lines_and_hypercomplex_forms.tex) began with the Claude R01/R02 draft for Edward B. Baker III. The current edition incorporates the independent R03 readings, corrected conventions, the quadratic counterexample and the developing-map energy criterion. The [register](../research-progress/REGISTER.md#r03-results-and-dispositions) records the evidence for each component. The table below describes the original rounds.
 
 | Part | Content | Derivation and check |
 | --- | --- | --- |
@@ -18,3 +18,13 @@
 A build in the session's cloud workspace after round R02 gave 26 pages and 35 cited records (17 and 27 after round R01), with no warnings about references or citations. The repository's build tool has no entry for this manuscript and was not run. Corollary 5.7 is cited in Remark 7.9 of the [manuscript of 10](../../10_tame_structures_and_punctures/manuscript/removal_of_a_puncture.tex) and in the proof of Theorem 1.6 of the [master manuscript](../../../master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex).
 
 After the addendum to round R02 (Remark 8.7 revised, Proposition 8.8 added, the text after Proposition 9.1 extended; written when the text of Widdows's thesis had been read) the build gave 28 pages and 35 cited records, again with no warnings about references or citations. No statement was renumbered.
+
+## R03 checked reading copy
+
+2 December 2026. The selected Codex lead built the revised TeX and canonical bibliography from clean copies in a fresh temporary directory with `latexmk -pdf -halt-on-error`. The manuscript and bibliography were compared byte-for-byte with the working sources again after the build. The PDF has 33 pages and 35 bibliography entries; the final TeX and BibTeX logs had no undefined references or citations, BibTeX warnings or overfull boxes. Ghostscript processed all pages successfully. No result is labelled established in Lean. [R03 reading PDF](../../../../output/pdf/12_hypercomplex_forms_and_quaternionic_lines/quaternionic_lines_and_hypercomplex_forms.pdf) · [Closing note](../continuation-notes/CLOSING_20261202.md)
+
+| Input or output | SHA-256 |
+| --- | --- |
+| Manuscript TeX | `95238e1da370571c2d5814c2da60cba00c1c57a5a4d2ac46010aa15541dd0ef9` |
+| Canonical bibliography | `e2e49ca581f98d8de92d72468426775d5d855c78574f4c3e24843c22f7a9401f` |
+| Reading PDF | `6617105452f4d952173f99b91fc33a9f0f8c91a37419df675ce1b1c6c82f8c71` |

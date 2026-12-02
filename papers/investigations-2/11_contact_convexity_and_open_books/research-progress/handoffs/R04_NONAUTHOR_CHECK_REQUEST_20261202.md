@@ -1,0 +1,8 @@
+# R04 · independent sign and diagram checks
+
+2 December 2026. For Edward B. Baker III. Codex lead. Two disjoint bounded replays under the existing E05 and E06 assignments. Test only the recorded moves and examples; return any first failure. Inputs are the dated E05/E06 notes and the indicated primary figures. Readers are configured gpt-6.2-sol/ultra. The lead owns status.
+
+- E05 replay: reconstruct the local one-point Legendrian pair, ordering, regularity, and disk restrictions, and test any assertion about trivial or overtwisted bypasses. Separate aggregate endpoint from fixed-boundary filling data and the chosen side from an abstract gluing. Output reviews/E05_SIGN_REPLAY_20261202.md.
+- E06 replay: recover Figure 26 and the local crossing-change recipe from the primary arXiv v2 HTML, inspect the move code in E06, and audit its first move, any terminal cancellation, and realization in the given contact five-sphere. Output reviews/E06_MAZUR_REPLAY_20261202.md. No certificate inferred from an incomplete sequence.
+- E04 word check (addendum): independently read the original signed handle table, cyclically reduce both native words, and verify or correct B02_FIXED_BELTS_20261202.md for the four marked knot/belt pairs. Check the scope under free conjugacy, isotopy and page local moves. Write reviews/E04_FIXED_BELTS_REPLAY_20261202.md only.
+- E04 comparison (final short replay). Apply the same unsigned counting test to the AK(2) and AK(3) word thickenings in B04. Confirm that the native second word and the E14 comparison are distinct even up to cyclic permutation and reversal in the indicated basis.

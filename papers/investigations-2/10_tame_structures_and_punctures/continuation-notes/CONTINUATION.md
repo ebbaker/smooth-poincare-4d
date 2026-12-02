@@ -1,5 +1,7 @@
 # Continuation — Tame structures and punctures
 
+This is the 1 December opening packet. Resume from [the 2 December closing note](CLOSING_20261202.md) after activation.
+
 1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `71ed31c1`; the setup session's files are uncommitted. On resumption the [SP4-TAM register](../research-progress/REGISTER.md) has priority. Routing follows the [model workflow](../../../../GPT_RESEARCH_MODEL_WORKFLOW.md): Astra/ultra for the lead and B tasks, bounded `gpt-6.2-sol`/ultra helpers for E tasks. The author's selection takes precedence. Saving this prompt activates nothing.
 
 ## Status boundary

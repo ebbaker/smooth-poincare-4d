@@ -2,6 +2,8 @@
 
 2 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `ba6e4e5f` plus the uncommitted files of the same session. The [overview](../research-overview/OVERVIEW.md) states the question, the conventions and the closing rule. The [register](../research-progress/REGISTER.md) alone owns live status.
 
+For the executed disposition and criteria for resumption, see the [R03 assessment](../continuation-notes/CLOSING_20261202.md).
+
 **Routing.** B tasks are conceptual and go to the lead; E tasks have fixed inputs, method and completion test and go to bounded helpers, as in the [model workflow](../../../../GPT_RESEARCH_MODEL_WORKFLOW.md). A GPT lead uses Astra/ultra and Sol 6.2/ultra; in a Claude session Fable leads and Opus takes E packets. The lead selected by the author takes precedence, and the model and effort actually used are recorded in every return.
 
 **Evidence.** The [working rules of the series](../../README.md#working-rules) apply. Every statement in a return is labelled *import*, *project theorem* (*working*, *replayed*, or *established* when Lean proves it), *certificate* or *heuristic*. An E task that meets a change of mechanism, target or evidence standard stops and returns to the B task named in its row. A failed estimate is recorded for the class actually examined.
@@ -45,3 +47,9 @@
 A milestone is one of: Sections 2 to 5 read independently; the imports of Section 6 read in their primary sources; the example of E03 computed; Sections 8 and 9 read independently; the sign of the class decided for quadratic zeros; the closing decision. Components and their end states, in the terms of the [series](../../README.md#how-sessions-work-in-this-series): (a) the dictionary, *replayed*, then requested for Lean where it has no import; (b) the class of a puncture, *replayed* or *refuted*; (c) flat models, *reduced* to one open statement with an impasse note, or *refuted* as a source of estimates; (d) leverage, a named statement or *reduced* with the closing note.
 
 **Launch.** Use the prompt in the [continuation note](../continuation-notes/CONTINUATION.md).
+
+### Activation horizon, 2 December 2026
+
+B05 tests the quadratic class-zero end against the actual compact core, under the pre-result K6 predictions in the [register](../research-progress/REGISTER.md). E08 integrates the checked corrections in the current draft, E09 independently reconstructs the higher-pole and kernel tests, and E10 challenges the B03 closing assessment. Each follows the bounds of the [issued requests](../research-progress/handoffs/REQUEST_R03_E08_E10_20261202.md).
+
+B06 tests the fresh critical-energy criterion proposed by the closing reader. [E11](../research-progress/handoffs/REQUEST_R03_E11_CRITICAL_ENERGY_20261202.md) replays it on one explicit comparison with Zorich's rate and checks whether any unknown-input hypothesis is now available.
