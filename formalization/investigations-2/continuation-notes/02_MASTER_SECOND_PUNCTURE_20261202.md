@@ -2,6 +2,8 @@
 
 2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. Master revision `813e2c205e51fd4fa7c9a5757579b965cd018ad8`, read in checkout `273b32711d0171b65d4b7fadfbbd292b512460f5`. The second numbered project owns the application of Theorems 1.5 and 1.6. Owner 16 takes Proposition 1.7. The opening handoff below predates activation. [Overview and hashes](../research-overview/02_OVERVIEW.md#the-second-puncture-in-master-2) · [Task definitions](../research-plan/02_PLAN.md#master-2-theorem-assembly) · [Sole project register](../research-progress/02_REGISTER.md) · [Blueprint](../../blueprint-2/src/second_puncture.tex)
 
+The [continuation after constructing the strong cobordism](02_AFTER_STRONG_COBORDISM_20261202.md) supersedes the task prompt below for E06.
+
 ## After the E06 outward contact cut on 2 December
 
 The [frozen E13 application](../02_zero_circles_and_enclosing_spheres/research-progress/handoffs/REQUEST_M2F_02_E13_OUTWARD_CONTACT_20261202.md) now returns the positive filled primitive with its original exterior, rim neighborhood and end curvature. The [parent register](../research-progress/02_REGISTER.md#2-december-2026--outward-contact-cut-on-the-given-ball) records the independent source and application replays.

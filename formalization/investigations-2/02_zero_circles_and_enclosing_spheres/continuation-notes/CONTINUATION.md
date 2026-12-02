@@ -1,5 +1,7 @@
 # Continue the geometric enclosing-sphere investigation
 
+**2 December 2026 · QAF-F-E06.** Resume the analytic realization of the canonical monopole map at the completed boundary complexes and the separate extending parametrization on the original ball. The construction of the strong cobordism and both integral homology isomorphisms is checked. [Next-session prompt](../../continuation-notes/02_AFTER_STRONG_COBORDISM_20261202.md) · [Owner register](../research-progress/REGISTER.md)
+
 **30 November 2026.** Use the proved fixed-frontier outward criterion. The exterior and relative filling need the actual outward collar flow, cobordism and topology of the supplied inside. [Current two-edition handoff](../../continuation-notes/WHOLE_FORMALIZATION_AFTER_COMPACT_FLUX_20261130.md) · [Owner register](../research-progress/REGISTER.md)
 
 30 November 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex assistance. Current [master manuscript](../../../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) at `801ea1905e830f163d8f1ec7f037bcdceaa47e1f`, SHA-256 `c3a711382c41443eac808b2039d436ba9526364efec93a0c70b4725eab2cfa9e`. Selected lead GPT-6.2 Astra/ultra. Actual serving settings unavailable.

@@ -79,6 +79,73 @@ original end germ. Consequently a nontrivial fundamental group precludes
 such a filling, independently of existence on \(V\).
 \end{proposition}
 
+\begin{lemma}[The compact region with its signed contact boundaries]\label{m2:second-cobordism}
+\uses{m2:second-end}
+\lean{SmoothPoincare.QAF.exists_exactContactCobordism,SmoothPoincare.QAF.contactRegionCurvature_interior,SmoothPoincare.QAF.OutwardContactCut.innerContactVolume_pos,SmoothPoincare.QAF.MarkedEnd.outerContactVolume_pos,SmoothPoincare.QAF.liouville_spacetimePullback_eq_exp,SmoothPoincare.QAF.OutwardContactCut.exists_innerLiouvilleCollar}
+\leanok
+Remove the interiors of the given ordinary ball and the marked pole ball of
+compactifying radius \(T.\mathrm{held}/2\). The remainder has a compact smooth
+half-space atlas. Its primitive, curvature and volume are smooth restrictions
+of the ambient forms. The curvature square is positive through the boundary
+and the curvature is the intrinsic differential of the primitive on the
+interior. The inner field points into the region and the outer field points out.
+The inner flow identifies one open product strip about the whole given rim
+with an open collar. Its time-zero map is the original rim parametrization
+and the given ball occupies the side \(t\leq 0\).
+In smooth flow coordinates the Liouville primitive pulls back to \(e^t\)
+times the initial spatial one-form, including zero in the time direction.
+\end{lemma}
+\begin{proof}
+\leanok
+The defining levels have nonzero derivatives along the two Liouville fields.
+Their half-space charts identify the entire intrinsic boundary.
+The inclusion derivative is bijective even at its rim, so the physical square
+pulls back positively. The pole field is \(-y/2\) in compactifying coordinates
+and \(x/2\) after inversion. Contraction determines the time slot, and the
+mixed curvature slot gives the scalar transport differential equation.
+\end{proof}
+
+\begin{lemma}[Integral homology of the actual two-ball complement]\label{m2:second-cobordism-homology}
+\lean{SmoothPoincare.QAF.contactCobordism_homologyIso_of_integralHomologySphere,SmoothPoincare.QAF.contactCobordism_integralHomology,SmoothPoincare.QAF.contactCobordism_cohomologyTwo,SmoothPoincare.QAF.contactCobordism_spinC_eq}
+\leanok
+On a closed integral homology four-sphere both actual boundary inclusions
+induce integral singular homology isomorphisms in every degree.
+The region has \(H_0=H_3=\mathbb Z\), all other homology zero and
+\(H^2=0\). Every element of a Spin\(^c\) torsor for this cohomology
+group equals its canonical element once supplied.
+\end{lemma}
+\begin{proof}
+\leanok
+Excision for the two specified disks reduces each relative inclusion
+to a one-ball complement relative to a contractible ball. Local homology
+and the coefficient sequences give acyclicity of the one-puncture
+complement. Apply the relative exact sequence and the homology of the
+parametrized rim. A closed two-cochain factors through the one-boundaries.
+They are all the one-cycles, and the integral cycle retraction extends
+that factor to the required one-cochain.
+\end{proof}
+
+\begin{lemma}[The contact map from canonical trajectory counts]\label{m2:second-contact-chains}
+\uses{m2:second-cobordism,m2:second-cobordism-homology}
+\lean{SmoothPoincare.QAF.ReversedMonopoleTrajectoryCounts.projection_homotopy_identity,SmoothPoincare.QAF.OutwardCutFloerReadback.ofTrajectoryCounts,SmoothPoincare.QAF.ReversedMonopoleOperators.contact_naturality,SmoothPoincare.QAF.ContactConeCounts.stretching,SmoothPoincare.QAF.ContactConeCounts.cone_comparison}
+\leanok
+Supply the completed negative-end monopole complexes, contact cycles,
+canonical trajectory counts and compactification identities for the turned
+cobordism. With the rank-zero graded bar coefficient, outer nonvanishing,
+the parity of stretching ends, the large-dilation gluing bijections and the
+continuation boundary, these
+data give the frozen Floer input for the original cut.
+\end{lemma}
+\begin{proof}
+\leanok
+Assemble the bar and check operators from the reducible and irreducible
+counts and the two cylinder differentials. The unstable summand gives the
+homotopy between the two projection composites. A stretching boundary
+vanishes in homology. The gluing bijection identifies the dilated cycle
+coefficient by coefficient, and continuation identifies its class with the
+original mixed class. The absolute degree-zero Laurent coefficient is one.
+\end{proof}
+
 \begin{lemma}[The reversed sphere map in the contact flavor]\label{m2:second-contact-map}
 \lean{SmoothPoincare.QAF.rankZeroBarSeries_eq_one,SmoothPoincare.QAF.SphereContactCobordism.map_ker_toContact,SmoothPoincare.QAF.SphereContactCobordism.contactEquiv_apply,SmoothPoincare.QAF.OutwardCutFloerReadback.inner_nonzero}
 \leanok
@@ -128,7 +195,7 @@ on an open collar. The cobordism to the standard end is concave at
 and extension over the ball enter before collar matching. On the two
 oriented sphere ends the degree-zero bar map must carry the kernel
 of the map to the contact flavor onto its counterpart.
-\uses{m2:second-contact-relative}
+\uses{m2:second-cobordism,m2:second-cobordism-homology,m2:second-contact-chains,m2:second-contact-relative}
 \end{proposition}
 
 \begin{lemma}[Mass and residue at the origin]\label{m2:tame-residue}

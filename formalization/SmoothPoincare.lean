@@ -477,6 +477,10 @@ import SmoothPoincare.QAF.FillingApplication
 import SmoothPoincare.QAF.GaugeTransport
 import SmoothPoincare.QAF.SecondPunctureRecognition
 import SmoothPoincare.QAF.OrdinaryContactCut
+import SmoothPoincare.QAF.StrongContactCobordism
+import SmoothPoincare.QAF.ContactCobordismInnerCollar
+import SmoothPoincare.QAF.ContactCobordismHomology
+import SmoothPoincare.QAF.MonopoleTrajectoryOperators
 import SmoothPoincare.QAF.HopfBallFilling
 import SmoothPoincare.QAF.TangentialPinchFilling
 import SmoothPoincare.QAF.NativeCurvature
