@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 2 December 2026 · Curvature tests on the signed residual disk
+
+For Edward B. Baker III with OpenAI Codex assistance. The fixed first hit forces inner volume concentration. A same-construction comparison separates both proposed cut tests from the measured volumes and based disks. Hopf arc propagation gives the explicit \(8/5\) sufficient derivative bound and a one-fibre circulation falsifier. The genuine residual coefficients remain unavailable. [Research and control checks](notes/SIGNED_N2_RESIDUAL_DISK_20261202.md) · [Dated continuation](continuation-notes/SIGNED_N2_RESIDUAL_DISK_20261202.md)
+
 ## 2 December 2026 · Signed inner helicity and native contractions
 
 For Edward B. Baker III, OpenAI Codex lead and bounded mathematical readers. E38's original cleared cuts have negative helicity. A new working construction on the marked specimen matches the standard inner primitive off one angular disk and matches the standard total helicity. Both based contractions have a native geometric realization and an exact word replay. The disk estimate needed for recognition remains open. [Derivation](notes/SIGNED_N2_INNER_HELICITY_AND_NATIVE_DISKS_20261202.md) · [Register](research-progress/REGISTER.md#2-december-2026--signed-minus-inner-cut)
