@@ -338,6 +338,41 @@ bottom labels in both directions. Compose the resulting marked equivalence
 with the homeomorphism to the universe lift of the small CW model.
 \end{proof}
 
+\begin{proposition}[The integral point map on the marked telescope]
+\label{qaf:telescope-point-map}
+\uses{qaf:actual-puncture-cw,qaf:marked-compact-side}
+\lean{SmoothPoincare.QAF.integralHomologyEquivToPoint_iff_acyclic,SmoothPoincare.QAF.homotopyTwoThree_of_integralHomologyEquivToPoint,SmoothPoincare.QAF.MarkedEnd.poleOpen_countableTelescope_pointMap}
+\leanok
+For every positive tolerance let $Y$ be the lift, to the manifold universe,
+of the actual countable cellular telescope specified above.
+The map $Y\to *$ induces an integral singular homology isomorphism in
+every degree. At each $y\in Y$ both $\pi_2(Y,y)$ and $\pi_3(Y,y)$ vanish.
+The lifted inverse still sends every labelled compact-side bottom to its
+original point in $M$.
+\end{proposition}
+\begin{proof}
+\leanok
+Transport simple connectivity and acyclicity along the marked equivalence
+composed with the lift homeomorphism. In degree zero the point-map square
+commutes with the two augmentation isomorphisms. Both positive-degree
+homology groups vanish. Conversely the point-map isomorphisms recover
+vanishing of reduced degree zero and all positive homology. Apply the
+degree-two Hurewicz isomorphism at $y$, then use the resulting trivial
+second homotopy group in the degree-three isomorphism at $y$.
+\end{proof}
+
+\begin{proposition}[Homological Whitehead for the map to a point]
+\label{qaf:point-map-whitehead}
+\lean{SmoothPoincare.QAF.HomologicalWhiteheadAtPoint}
+Every simply connected Hausdorff classical CW complex whose point map
+induces integral homology isomorphisms in every degree is contractible.
+Hatcher's Corollary 4.33 supplies this implication in topology.
+On the absolute Hurewicz route the pinned calculation reaches degree
+three. The first remaining degree is four, and conversion from weak
+equivalence to homotopy equivalence for a classical CW space also
+requires a Lean proof.
+\end{proposition}
+
 \begin{lemma}[Contractibility from a CW model of the marked puncture]
 \label{qaf:compact-cw-contraction}
 \uses{qaf:marked-compact-side}

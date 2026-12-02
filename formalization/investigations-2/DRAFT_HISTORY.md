@@ -1,5 +1,7 @@
 # Formal edition history
 
+**1 December 2026 · The marked point map and low homotopy groups.** Owner 09 proved the integral point-map criterion in every degree on the actual lifted telescope, with every original bottom label, and verified π₂ = π₃ = 0 at all basepoints. Degree four and the classical CW Whitehead implication remain open. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_POINT_MAP_WHITEHEAD_20261201.md) · [Handoff](continuation-notes/02_AFTER_POINT_MAP_WHITEHEAD_20261201.md)
+
 **1 December 2026 · Countable telescope and CW type of the original puncture.** Owner 09 constructed the countable CW structure on the cellular quotient and transferred it to CW homotopy type in the manifold universe. The inverse recovers every original compact-side bottom. The next topology supplier is point-map Whitehead. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COUNTABLE_TELESCOPE_CELLS_20261201.md) · [Handoff](continuation-notes/02_AFTER_COUNTABLE_TELESCOPE_20261201.md)
 
 **1 December 2026 · Common classical skeleta.** Owner 09 identified all skeleta of one finite triangulation on the marked stage and proved cellularity of its homotopic approximant. The countable telescope CW structure remains open. Owner 13 began B01 on the original-labelled comparison. [Verified return](09_relative_symplectic_exterior/research-progress/handoffs/RETURN_COMMON_SKELETA_20261201.md) · [Handoff](continuation-notes/02_AFTER_COMMON_SKELETA_20261201.md)

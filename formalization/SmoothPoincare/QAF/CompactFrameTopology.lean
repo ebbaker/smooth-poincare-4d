@@ -32,7 +32,8 @@ def HomologicalWhiteheadAtPoint : Prop :=
   ∀ (Y : TopCat.{u}) [T2Space Y] [CWComplex (univ : Set Y)] [SimplyConnectedSpace Y],
     IntegralHomologyEquivToPoint Y → ContractibleSpace Y
 
-private theorem integralHomologyEquivToPoint_of_acyclic (Y : TopCat.{u}) [Nonempty Y]
+/-- A nonempty acyclic space has the integral homology of the point via its actual point map. -/
+theorem integralHomologyEquivToPoint_of_acyclic (Y : TopCat.{u}) [Nonempty Y]
     (h : SingularPair.acyclic SingularPair.integerCoefficients Y) :
     IntegralHomologyEquivToPoint Y := by
   let R := SingularPair.integerCoefficients.{u}
