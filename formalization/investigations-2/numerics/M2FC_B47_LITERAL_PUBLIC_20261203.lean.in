@@ -1,0 +1,61 @@
+import SmoothPoincare
+
+/-! Literal B47 non-pullback, 3 December 2026, for Edward B. Baker III
+with OpenAI Codex assistance. Input is the changed station-one figure-eight
+presentation, canonical digest 6b0e3dd7a88b1cf921a322e8cc438d5e49f20e7303933e6d6354f5f9b31bd674.
+Actual serving variant and realized effort unavailable. The kernel checks
+the supplied words and colors. The exterior identifications are geometric. -/
+
+namespace M2FCB47LiteralReplay
+
+open SmoothPoincare.MasterTwo.MarkedMeridianWitness
+
+abbrev LetterIndex := Fin 16301
+abbrev Word := SignedWord LetterIndex
+abbrev Target := alternatingGroup (Fin 5)
+
+-- GENERATED LITERAL WORD CHECKS
+
+-- GENERATED LITERAL B47 INPUT
+
+def relators : List Word := chunks.flatMap Subtype.val
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem relator_count : relators.length = 16303 := by decide +kernel
+
+theorem relators_satisfied : ∀ w ∈ relators, evalWord assignment w = 1 := by
+  intro w hw
+  obtain ⟨chunk, _, hword⟩ := List.mem_flatMap.mp hw
+  exact checkWord_sound (List.all_eq_true.mp chunk.property w hword)
+
+/-- The first and second doubled-braid block products, in low-stem order.
+For a word in one-based generator names these are [36,35] and [-38,-37]. -/
+def axis : Word := [(35, true), (34, true)]
+def secondBlock : Word := [(37, false), (36, false)]
+
+theorem literal_extra_representation :
+    ∃ φ : PresentedGroup (relatorSet relators) →* Target,
+      φ (PresentedGroup.of (31 : LetterIndex)) = b46PositiveMeridian ∧
+      ¬ Commute (φ (PresentedGroup.mk _ (FreeGroup.mk axis)))
+        (φ (PresentedGroup.mk _ (FreeGroup.mk secondBlock))) := by
+  refine ⟨presentationHom relators assignment relators_satisfied, ?_, ?_⟩
+  · rw [presentationHom_of]
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  · simp only [presentationHom_mk, Commute, SemiconjBy]
+    intro h
+    have probe := congrArg (fun p : Target => p.val (1 : Fin 5)) h
+    revert probe
+    decide +kernel
+
+#check relator_count
+#print axioms relator_count
+#check relators_satisfied
+#print axioms relators_satisfied
+#check literal_extra_representation
+#print axioms literal_extra_representation
+
+end M2FCB47LiteralReplay

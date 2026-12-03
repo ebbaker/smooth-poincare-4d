@@ -527,5 +527,8 @@ import SmoothPoincare.MasterTwo.CarveOneSurvivorInversion
 import SmoothPoincare.MasterTwo.CarveOneSurvivorAssembly
 import SmoothPoincare.MasterTwo.CarveRayPhysical
 import SmoothPoincare.MasterTwo.MarkedMeridianWitness
+import SmoothPoincare.MasterTwo.CarveRimTransition
+import SmoothPoincare.MasterTwo.CarveMeridianPullback
+import SmoothPoincare.MasterTwo.BandCompanionColors
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

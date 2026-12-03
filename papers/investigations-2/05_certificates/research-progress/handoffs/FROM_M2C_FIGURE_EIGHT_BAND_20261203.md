@@ -1,0 +1,3 @@
+# A figure-eight band on the outward minus two specimen
+
+3 December 2026 for Edward B. Baker III with OpenAI Codex assistance. B47 on `8d67e6684994`, Astra/ultra lead with bounded Sol 6.2/ultra readers. The master and E82 independently generated identical indexed relators, both physical slopes and two complete detecting assignments. The changed knot has 16,301 generators, 16,303 filled relations and positive meridian image (2 3 4). The exact word map is reproducible. The formal companion coloring also extends both outside assignments. The resulting two orbits certify at least 240 additional homomorphisms. [Master result and evidence](../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_FIGURE_EIGHT_BAND_20261203.md)

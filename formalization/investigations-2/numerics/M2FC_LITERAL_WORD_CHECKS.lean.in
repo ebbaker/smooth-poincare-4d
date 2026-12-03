@@ -1,0 +1,27 @@
+private def swapPair (a b c d : Fin 5) (hab : a ≠ b) (hcd : c ≠ d) : Target :=
+  ⟨Equiv.swap a b * Equiv.swap c d, by
+    rw [Equiv.Perm.mem_alternatingGroup, map_mul, Equiv.Perm.sign_swap hab,
+      Equiv.Perm.sign_swap hcd]
+    decide⟩
+
+private inductive ColorTree where
+  | leaf (color : ℕ)
+  | node (cut : ℕ) (low high : ColorTree)
+
+private def ColorTree.lookup (i : ℕ) : ColorTree → ℕ
+  | .leaf color => color
+  | .node cut low high => if i < cut then low.lookup i else high.lookup i
+
+private def checkWord (assignment : LetterIndex → Target) (word : Word) : Bool :=
+  ([0, 1, 2, 3, 4] : List (Fin 5)).all fun point =>
+    decide ((evalWord assignment word).val point = point)
+
+private theorem checkWord_sound {assignment : LetterIndex → Target} {word : Word}
+    (h : checkWord assignment word = true) : evalWord assignment word = 1 := by
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  have hmem : point ∈ ([0, 1, 2, 3, 4] : List (Fin 5)) := by fin_cases point <;> decide
+  unfold checkWord at h
+  exact of_decide_eq_true (List.all_eq_true.mp h point hmem)
+

@@ -24,32 +24,7 @@ abbrev LetterIndex := Fin 16281
 abbrev Word := SignedWord LetterIndex
 abbrev Target := alternatingGroup (Fin 5)
 
-private def swapPair (a b c d : Fin 5) (hab : a ≠ b) (hcd : c ≠ d) : Target :=
-  ⟨Equiv.swap a b * Equiv.swap c d, by
-    rw [Equiv.Perm.mem_alternatingGroup, map_mul, Equiv.Perm.sign_swap hab,
-      Equiv.Perm.sign_swap hcd]
-    decide⟩
-
-private inductive ColorTree where
-  | leaf (color : ℕ)
-  | node (cut : ℕ) (low high : ColorTree)
-
-private def ColorTree.lookup (i : ℕ) : ColorTree → ℕ
-  | .leaf color => color
-  | .node cut low high => if i < cut then low.lookup i else high.lookup i
-
-private def checkWord (assignment : LetterIndex → Target) (word : Word) : Bool :=
-  ([0, 1, 2, 3, 4] : List (Fin 5)).all fun point =>
-    decide ((evalWord assignment word).val point = point)
-
-private theorem checkWord_sound {assignment : LetterIndex → Target} {word : Word}
-    (h : checkWord assignment word = true) : evalWord assignment word = 1 := by
-  apply Subtype.ext
-  apply Equiv.ext
-  intro point
-  have hmem : point ∈ ([0, 1, 2, 3, 4] : List (Fin 5)) := by fin_cases point <;> decide
-  unfold checkWord at h
-  exact of_decide_eq_true (List.all_eq_true.mp h point hmem)
+-- GENERATED LITERAL WORD CHECKS
 
 -- GENERATED LITERAL B44 INPUT
 
@@ -85,5 +60,25 @@ theorem actual_positive_meridian :
 #print axioms positive_value
 #check actual_positive_meridian
 #print axioms actual_positive_meridian
+
+/- R14 reads the raw cup generators from the same assignment as the 16,283
+relators. The B44 exporter uses one-based indices; these indices are zero-based.
+Every later positive root is the inverse of its raw cup generator. -/
+open SmoothPoincare.MasterTwo.BandCompanionColors (firstRoot penultimateRoot)
+
+theorem station_one_and_last_positive_roots :
+    (assignment 32)⁻¹ = firstRoot ∧
+    (assignment 14967)⁻¹ = penultimateRoot ∧
+    (assignment 15196)⁻¹ = b46PositiveMeridian := by
+  constructor
+  · apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  constructor <;> apply Subtype.ext <;> apply Equiv.ext <;> intro point <;>
+    fin_cases point <;> decide +kernel
+
+#check station_one_and_last_positive_roots
+#print axioms station_one_and_last_positive_roots
 
 end M2FCB46LiteralReplay

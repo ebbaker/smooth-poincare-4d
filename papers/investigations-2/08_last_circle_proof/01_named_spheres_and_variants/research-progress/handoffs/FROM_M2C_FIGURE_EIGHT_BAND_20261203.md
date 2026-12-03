@@ -1,0 +1,3 @@
+# A figure-eight band on the outward minus two specimen
+
+3 December 2026 for Edward B. Baker III with OpenAI Codex assistance. B47 on `8d67e6684994`, Astra/ultra lead with bounded Sol 6.2/ultra readers. On the same outward minus two Miller–Schupp sphere a different attaching knot has compact exterior of relative simplicial volume at least two greater. Its detected physical meridian excludes the old-belt singleton. Smooth recognition of the named sphere is open. [Master result and evidence](../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_FIGURE_EIGHT_BAND_20261203.md)

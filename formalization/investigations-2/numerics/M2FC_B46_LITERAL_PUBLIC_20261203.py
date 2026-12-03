@@ -18,6 +18,7 @@ from m2c_e80_replay import INDEX, MARKED, PALETTE, digest, indexed_lift
 WITNESS = "1bf31204eafc432b1806a73f3f1188830dba5cea1558e19bed79f09ea70e1709"
 LIFT = "1992da64250e8747974a830f4f1ce2b23b08a72985a39fbe5caaa841807727a8"
 MARKER = "-- GENERATED LITERAL B44 INPUT"
+CHECKS_MARKER = "-- GENERATED LITERAL WORD CHECKS"
 
 
 def require(condition, message):
@@ -36,6 +37,9 @@ def extract():
     require(digest(colors) == WITNESS, "B46 witness assignment digest changed")
     require(len(colors) == 61 and all(0 <= c < 60 for c in colors), "bad witness colors")
     require(marked["root_meridian"] == 32, "unexpected marked meridian")
+    cups = [i for i, name in enumerate(marked["generator_names"]) if name.startswith("cup ")]
+    require(len(cups) == 30 and [cups[i] for i in (0, 1, 28, 29)] == [31, 32, 14967, 15196],
+            "station-one or station-29 root indexing changed")
     movie = marked["movie_relators"]
     slopes = marked["inverse_product_longitudes"]
     require(len(movie) == 16281 and list(map(len, slopes)) == [1494, 193], "bad relator lengths")
@@ -112,22 +116,30 @@ private theorem check{index} : words{index}.all (checkWord assignment) = true :=
 """
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+def render(template, data_marker, movie, slopes, lift):
+    """Insert the common kernel word checker and one fixed finite assignment."""
+    source = template.read_text()
+    require(source.count(CHECKS_MARKER) == 1 and source.count(data_marker) == 1,
+            "ambiguous input markers in Lean audit")
+    checks = (AUDIT.parent / "M2FC_LITERAL_WORD_CHECKS.lean.in").read_text().rstrip()
+    return source.replace(CHECKS_MARKER, checks).replace(
+        data_marker, "\n".join(insert_input(movie, slopes, lift)))
+
+
+def run_audit(template, marker, extract_input, description):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--emit", type=Path, help="write the generated audit without running Lean")
     args = parser.parse_args()
-    source = AUDIT.read_text()
-    require(source.count(MARKER) == 1, "ambiguous input marker in Lean audit")
-    generated = source.replace(MARKER, "\n".join(insert_input(*extract())))
+    generated = render(template, marker, *extract_input())
     if args.emit:
         args.emit.write_text(generated)
         return
     with tempfile.TemporaryDirectory() as scratch:
-        path = Path(scratch) / AUDIT.with_suffix("").name
+        path = Path(scratch) / template.with_suffix("").name
         path.write_text(generated)
         subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", path],
                        cwd=FORMAL, check=True)
 
 
 if __name__ == "__main__":
-    main()
+    run_audit(AUDIT, MARKER, extract, __doc__)

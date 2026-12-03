@@ -427,6 +427,23 @@ For the inverse, opposite velocities on the flat wall give height
 derivatives zero in the outward direction and one in the inward direction.
 \end{proof}
 
+\begin{lemma}[Testing a rim transition in both directions]\label{m2:rim-transition-jet}
+\uses{m2:one-survivor-raw-rim}
+\lean{SmoothPoincare.MasterTwo.OneSurvivor.no_differentiable_flattenRay_transition_at_rim, SmoothPoincare.MasterTwo.OneSurvivor.no_differentiable_restoreRay_transition_at_rim, SmoothPoincare.MasterTwo.OneSurvivor.flattenRay_height_jet_error_bound, SmoothPoincare.MasterTwo.OneSurvivor.restoreRay_height_jet_error_bound}
+\leanok
+At a unit rim point, neither raw map factors as a germ through three
+differentiable coordinate maps on their respective local domains.
+A linear height functional on the normalized forward probe velocities
+has maximum error at least $1/3$. The corresponding inverse bound is $1/2$.
+\end{lemma}
+\begin{proof}
+\leanok
+The chain rule on the three successive domains would give a derivative of
+the raw map. In the forward reading the second probe vector is the sum of
+the other two, whereas its height differs from their sum by one. In the
+inverse reading the two vectors sum to zero and their heights sum to one.
+\end{proof}
+
 \begin{lemma}[Detecting the positive marked generator]\label{m2:marked-positive-meridian}
 \lean{SmoothPoincare.MasterTwo.MarkedMeridianWitness.presentationHom, SmoothPoincare.MasterTwo.MarkedMeridianWitness.b46PositiveMeridian_order, SmoothPoincare.MasterTwo.MarkedMeridianWitness.b46_detectedPositiveMeridian}
 \leanok
@@ -449,6 +466,51 @@ $g_{32}$ to the positive meridian of the frozen knot. In the ambient
 refilling its longitude represents $y$, so a primitive slope bounding
 a disk in this exterior would have to be $\pm\mu$. The finite witness
 therefore obstructs a compression on the surviving marked torus.
+
+\begin{lemma}[Pullback through the actual filling slopes]\label{m2:band-meridian-pullback}
+\uses{m2:marked-positive-meridian}
+\lean{SmoothPoincare.MasterTwo.CarveMeridianPullback.filledMeridianWitness_pullback, SmoothPoincare.MasterTwo.CarveMeridianPullback.primitiveSlope_ne_one_of_pullback, SmoothPoincare.MasterTwo.CarveMeridianPullback.b46_meridianWitness_pullback}
+\leanok
+A homomorphism killing the filling slopes descends through their normal
+closure. If it carries the new meridian to a conjugate of the detected
+old meridian or its inverse, the new meridian is detected. If an ambient
+homomorphism kills the new meridian and gives the new longitude infinite
+order, every primitive peripheral slope has nonidentity exterior image.
+\end{lemma}
+\begin{proof}
+\leanok
+Compose the descended homomorphism with the old witness. For a null
+slope with exponents $(p,q)$ the ambient image forces $q=0$.
+Primitivity then gives $p=\pm1$, contradicting detection.
+\end{proof}
+
+\begin{lemma}[Distinguishing groups by companion colors]\label{m2:band-companion-colors}
+\lean{SmoothPoincare.MasterTwo.BandCompanionColors.hom_count_lt_of_commuting_images, SmoothPoincare.MasterTwo.BandCompanionColors.figureEight_extension, SmoothPoincare.MasterTwo.BandCompanionColors.trefoil_extension}
+\leanok
+Let $f:G'\twoheadrightarrow G$ be surjective and let both sets of
+homomorphisms into $T$ be finite. If two elements have commuting images
+under $f$ and noncommuting images under some $G'\to T$, then
+$|\operatorname{Hom}(G,T)|<|\operatorname{Hom}(G',T)|$.
+For the direct B46 colors, the first-station figure-eight braid and
+the final-station trefoil relation each admit noncommuting $A_5$ colors
+with the specified axis image and trivial companion longitude.
+\end{lemma}
+\begin{proof}
+\leanok
+Pullback is injective. Every pullback carries the two elements to a
+commuting pair, so the additional homomorphism is outside its image.
+For the figure-eight close the three lanes of the four crossings and
+multiply the three conjugators around their single cycle. For the
+trefoil evaluate $u^2=v^3$, the meridian $uv^{-1}$ and the longitude
+$u^2(uv^{-1})^{-6}$ in the five-letter permutation group.
+\end{proof}
+
+The geometric application uses the cut torus of each specified band.
+Restoring the old solid torus gives the surjection. Its image on the
+companion group is cyclic. The noncommuting colors agree with the
+restriction of the direct B46 witness on both curves of that torus,
+so they extend by van Kampen. The attachments, the based axis and the
+identity on both physical hole fillings are checked in the R14 return.
 
 \begin{theorem}[The compact partial carving]\label{m2:partial-carve}
 \uses{m2:carve-product,m2:carve-counts,m2:carve-signed-transport,m2:one-survivor-sewing,m2:one-survivor-ray}

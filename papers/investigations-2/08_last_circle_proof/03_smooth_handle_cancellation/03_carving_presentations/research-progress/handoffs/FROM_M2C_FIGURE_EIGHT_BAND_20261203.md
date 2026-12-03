@@ -1,0 +1,3 @@
+# A figure-eight band on the outward minus two specimen
+
+3 December 2026 for Edward B. Baker III with OpenAI Codex assistance. B47 on `8d67e6684994`, Astra/ultra lead with bounded Sol 6.2/ultra readers. The degree-one comparison of knot exteriors fixes the remaining torus and preserves the obstructing meridian. Whole-exterior recognition still requires the oriented four-dimensional comparison with the standard exterior and the restriction on the actual cap seam. [Master result and evidence](../../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_FIGURE_EIGHT_BAND_20261203.md)

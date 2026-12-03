@@ -1,0 +1,3 @@
+# A figure-eight band on the outward minus two specimen
+
+3 December 2026 for Edward B. Baker III with OpenAI Codex assistance. B47 on `8d67e6684994`, Astra/ultra lead with bounded Sol 6.2/ultra readers. The ambient 1,687-letter tape still gives positive y. Its two material realizations have nonhomeomorphic compact knot exteriors with detected meridian. The same signed spelling and ordinary framing zero therefore admit two geometrically distinguished placements. [Master result and evidence](../../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_FIGURE_EIGHT_BAND_20261203.md)
