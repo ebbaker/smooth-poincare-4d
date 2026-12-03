@@ -1,0 +1,3 @@
+# E52 revision 2 · Two characters on the same 42 charts
+
+3 December 2026, for Edward B. Baker III, OpenAI Codex. Selected Astra/ultra, bounded Sol 6.2/ultra. This supplements the [issued E52 request](REQUEST_M2C_E52_SECOND_R_DIRECT_20261203.md). E49 receipt SHA-256 66548c524843567776a6672640549b8a78dbe5f4fe590178bffe531e57d94b92. The lead found that the two triples (2,2,3) and (2,2,5) cover all 42 powers in that receipt. For each of the same intact rotations compare both direct pairs with the corresponding E49 trials, including the equal cases, and verify that at least one separates. Retain the first-witness and ten even F5 checks. Bounds are 84 additional direct comparisons on the same 42 charts, with shared pairs reused. Same E52 files and failure disposition.

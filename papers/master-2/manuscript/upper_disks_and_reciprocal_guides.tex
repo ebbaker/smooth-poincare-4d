@@ -1,0 +1,348 @@
+% Drafted for Edward B. Baker III with OpenAI Codex assistance, 3 December 2026.
+% Inputs e245e5423dde through 54ac9cca2b03, including the R01--R16 paper replays.
+% Actual service variant and realized effort unavailable.
+
+\subsection*{Whitney disks in the upper exterior}
+\label{sec:m2-upper-exterior-disks}
+
+Consider a normalized relative handle presentation from \(S^4\) to a smooth
+homotopy sphere \(M\), with \(k\) handles of each index two and three. In
+the oriented smooth four-dimensional middle level let \(A_i\) be the
+framed belts and \(B_j\) the framed upper attaching spheres. Each family
+is internally disjoint. Orient the spheres so the signed intersection
+matrices satisfy \(N^+-N^-=I_k\), as in
+\href{https://arxiv.org/pdf/1811.02753#page=3}{Schwartz, \S2, Definition~2.3}. We allow
+freely chosen Whitney arcs and inward collar directions. The requirement
+on a disk interior is disjointness from the entire upper family.
+Intersections with the belts are counted, including on the belt
+carrying its lower boundary arc.
+
+\begin{proposition}[Simultaneous return and its intersection cost]
+\label{prop:m2-upper-exterior-return}
+All negative points on a normalized presentation as above admit pairings
+by mutually disjoint smoothly embedded framed Whitney disks with
+interiors disjoint from every \(B_j\). Let \(h_{ij}\) count the interior
+points on \(A_i\) of all disks assigned to \(B_j\), including the
+framing corrections. The simultaneous moves of the upper spheres give
+\[
+ N^+_{\mathrm{out}}=I_k+h,\qquad N^-_{\mathrm{out}}=h,\qquad
+ e_{\mathrm{out}}=2\sum_{i,j}h_{ij},
+\]
+where \(e=\sum_{i,j}(n^+_{ij}+n^-_{ij})-k\). The comparison holds on
+the same cobordism relative to its original end collars.
+\end{proposition}
+
+\begin{proof}
+The compact exterior \(X\) of the upper product neighborhoods becomes
+the outgoing level by gluing \(D^3\times S^1\) to each \(S^2\times S^1\)
+boundary component. Each boundary inclusion into the attached piece
+induces an isomorphism of fundamental groups. Van Kampen therefore
+identifies \(\pi_1(X)\) with \(\pi_1(M)\). Keeping a collared coordinate
+ball in the exterior fixed has the same group calculation. Simple
+connectivity of the outgoing end gives the relative path comparison
+used below.
+
+In each matrix entry match opposite points, leaving one positive
+point in each diagonal entry. Choose disjoint arcs on each sphere
+joining the paired points and avoiding the other points. One can
+choose the arcs successively, since removing a small closed disk
+about an arc with both ends interior leaves the punctured sphere
+connected. In each chosen upper product take a radial strip over
+the upper arc, matching the truncated lower arc at the two signed
+corners. Continue the strip to an embedded collar bigon in \(X\);
+its free edge has the short end germs of the desired lower arc.
+Choose these products and bigons disjointly.
+
+In \(X\) the free edges are homotopic to the respective truncated
+lower arcs relative to their end germs. Perturb the homotopies
+together. A coincidence at distinct arc parameters at the same
+time, including for two different arcs, has three parameters
+against codimension four. A vanishing spatial derivative has two
+parameters against codimension four. Thus the family is one
+isotopy of disjoint arcs. Its velocity extends to an ambient
+isotopy fixed near the boundary products
+\cite[ch.~8, \S1]{Hirsch1976DifferentialTopology}. Apply it to the
+exterior parts of the bigons, rejoining along the unchanged upper
+seams. Keep the belts as the stationary reference surfaces. Make the
+disk interiors transverse to the belts and the inward ribbons
+transverse to the lower sheets. On an unprotected lower interval,
+a signed boundary twist changes the relative normal Euler number by
+one and adds one point on that belt. Distinct short twist boxes give
+the required framing with all upper sheets clear
+(\href{https://arxiv.org/html/2111.15658#S2.SS2.SSS1}{Singh, \S2.2.1}).
+
+Use disjoint full Whitney neighborhoods. A remote belt hit is copied
+onto two oppositely oriented sheets of the moving upper, so it adds
+one point of each sign in that column. The selected pairs disappear
+and the unselected positive diagonal points are unchanged. The
+upper isotopy carries the attaching framings. Its comparison extends
+over the regular upper slab with the original identification at
+the outgoing end, preserving the collars and sewing. This proves
+the matrices and excess formula. The
+\href{../../../papers/master-2/notes/M2C_UPPER_EXTERIOR_AND_SPECTATOR_COUNTS_20261203.md}{relative construction and product comparisons}
+give the associated marked choices.
+\end{proof}
+
+For one move in entry \((a,b)\) with \(t_i\) remote belt hits the
+formula is \(\Delta n_{ij}^{\pm}=\delta_{jb}(t_i-\delta_{ia})\).
+Strict descent in the simultaneous construction requires
+\(\sum h_{ij}<\sum n^-_{ij}\). The normalized signed matrix by itself
+gives no such estimate. The construction uses the freedom of the
+lower collars at the beginning. For the Poincar\'e spin and the
+Higman homology sphere the same surgery exterior calculation retains
+their nontrivial outgoing groups, so two specified arcs can fail
+to be homotopic with their end germs fixed.
+
+\subsection*{Clearing spectator intersections}
+
+Suppose one of these disks, intended to remove a pair on \(A_a\),
+has a hit of sign \(s\) on a different belt \(A_l\). Suppose a
+fresh framed parallel of \(B_l\) and a positive diagonal foot on
+\(A_l\) are available. Take the parallel with orientation \(-s\),
+excise the two small transverse disks, and tube between their
+boundaries along a normal meridian-circle product over an arc in
+\(A_l\). The arc must miss the other hit and foot charts and the
+held Whitney and handle neighborhoods. The full parallel must
+clear the disk bodies, and the required products must be disjoint
+or be verified for each successive replacement. The annulus adds
+no point on its core belt. The tube conormal matches the normal
+framings along the excision circles, so the relative framing is
+preserved by the sum with the zero-square parallel. This is the
+local meridian tube of
+\href{https://arxiv.org/html/2111.15658#S2.SS2.SSS3}{Singh, \S2.2.3};
+here the other intersections of the parallel need to be counted.
+
+A residual point of sign \(t\) in column \(l\) contributes a child
+of sign \(-st\). The matrix of unsigned offspring is
+\[
+ C_{il}=n^+_{il}+n^-_{il}-\delta_{il}=2n^-_{il}.
+\]
+Draw an arrow \(l\to i\) when \(C_{il}>0\). If the graph reachable
+from the initial sites is acyclic and stays among eligible
+spectators, reserve the stated supports and process sites in their
+graph order. For initial unsigned vector \(u\), the number of
+replacements is
+\(\mathbf 1^{\mathsf T}(I+C+\cdots+C^d)u\), where \(d\) bounds
+the reached path lengths. If a directed cycle is reachable,
+every replacement rule that uses these columns and treats the
+offspring separately leaves a branch following that cycle. Thus
+this fixed one-foot rule cannot finish there by a finite sequence.
+Different donor choices or moves cancelling an opposite pair at
+once require their own geometric comparisons.
+
+In a split rank-two product, finger \(B_1\) once across \(A_1\)
+and once across \(A_2\), and sum the clean inverse disk for the
+first finger with a \(B_2\) parallel. Direct use of this disk
+replaces the removed pair by an \(A_2\)-pair, giving excess \(4\)
+from \(4\). A second \(B_2\) parallel clears the spectator site
+and gives excess \(2\). In rank three, first finger \(B_2\)
+across \(A_3\), so the first \(B_2\) parallel already adds two
+\(A_3\)-hits. Correcting the single \(A_2\)-site adds two more,
+then four clean \(B_3\) parallels remove all four. The same one
+upper move gives excess \(10\) directly and \(4\) after clearing,
+from an initial excess of \(6\). These are supported product
+examples with an inverse disk available before modification.
+The donor products and the acyclicity condition are geometric
+hypotheses beyond normalization of the signed matrix.
+
+There is also a signed balancing operation on the fresh disk
+family in Proposition~\ref{prop:m2-upper-exterior-return}. Along
+each upper's disjoint disk intervals, including the corner ends,
+choose a normal ray opposite the corresponding inward disk
+direction. Lift its angle in the upper product over each interval
+and extend with cutoffs on disjoint ribbons. Small positive normal
+offsets in the resulting field give parallel uppers disjoint from
+the disk collars and, by compact separation, their remote bodies.
+Use finitely many different radii. If a disk has signed and unsigned
+vectors \(s\) and \(u\), sum it along free interior arcs with
+\(\lvert s_l\rvert\) full \(B_l\) parallels of sign
+\(-\operatorname{sgn}(s_l)\). The sums retain the old hits and
+add the full columns.
+By the normalized signed matrix the new signed vector vanishes,
+whereas its new unsigned count is
+\[
+              u'_i=u_i+\lvert s_i\rvert+
+                         2\sum_l \lvert s_l\rvert n^-_{il}.
+\]
+The disk framing extends across the zero-square sums. Every
+\(u'_i\) is even, and the returned excess is divisible by four.
+In particular a balanced rank-one return starting at excess two
+improves only if its disk is geometrically clear of the belt.
+Signed duality alone therefore leaves the unsigned descent problem.
+
+\subsection*{The first native guide and its reciprocal counts}
+\label{sec:m2-reciprocal-guide}
+
+Return to the original signed minus \(n=2\) cut of the native
+example, with \(B=B_3\). The pair at the first positive and the
+negative foot is the chosen Whitney pair, and the third, positive
+foot is held. The framed lower belt \(A\) and auxiliary \(T\) are
+disjoint. The two held \(T\)-piercings of the primary in the
+secondary construction are distinct from the three old handle
+points. In the
+\href{../../../papers/master-2/notes/M2C_SIGNED_TRACE_AND_RECIPROCAL_GUIDE_20261203.md}{separated one-donor placement}
+both proposed opposite-sign cap landings have a whole core
+neighborhood inside the corresponding protected normal disk.
+They have no initial core exit in the fully stopped exterior.
+For an individual labelled cap, a transverse homotopy holding its
+boundary off the two core disks and its track off their rims
+preserves the signed intersection with each disk. The inverse image
+of that disk has oriented boundary only at the two times. Thus
+repositioning one copy with these constraints cannot remove the
+specified opposite contacts on the two distinct disks.
+
+The adjacent corner nevertheless admits a deliberately installed
+hit in a compatible thin placement. In coordinates with retained
+core \(z=w=0\) and compressed sheet \(x=y=0\), a compact bump on
+the secondary graph \((x,w)\mapsto(x,0,f(x,w),w)\) gives two
+opposite core hits along an exposed core interval. The nearer
+hit and the existing corner give a sum tube in the normal
+product. From an initial ordinary retained-core count \(k_0\),
+installation gives \(k_0+2\). The trade consumes the nearer
+hit, keeps the other and adds the four station hits of the
+compressed sphere, giving \(k_0+5\). Even removing both newly
+available opposite pairs would leave \(k_0+1\). These are
+secondary counts with the cap germs and old handle points held.
+
+At a different accessible site the larger split group
+\(G=Q*\langle v\rangle\), with \(v\) the donor meridian, gives
+a separate necessary transport test. Put \(L=x^{-9}\),
+\(P_1=L^2v^{-1}L^{-2}\), \(P_2=Lv^{-1}L^{-1}\),
+\(H=\langle P_1,P_2\rangle\), and \(w=P_1P_2\). If \(b\)
+is the marked transport from the negative start to the common
+rim root and \(H_K\) is the core subgroup in a conjugate of
+\(\langle L\rangle\), the two-rim comparison is
+\[
+                     1\in H_K w\,bHb^{-1}
+                     \quad\Longleftrightarrow\quad b\in H .
+\]
+Projection to \(Q\) removes the core factor because the
+projection is injective on every conjugate of \(\langle L\rangle\).
+Abelian support in the free kernel on \(qvq^{-1}\), \(q\in Q\),
+then forces the projection of \(b\) to fix \(\{L,L^2\}\) by
+left translation, hence to be the identity since \(L\) has
+infinite order. In the kernel
+\(H\) is a free factor, so a nontrivial conjugate intersection
+forces \(b\in H\), which also suffices for the displayed group
+test. A smaller transported rim subgroup must additionally contain
+the transported inverse word. This calculation takes place in the
+larger group and provides no exit through the held cap.
+
+For the reciprocal problem, take the original first \emph{primary}
+guide, hold \(T\) clear and allow \(A\)-piercings. Keep the actual
+upper arc from the first positive to the negative foot, with its
+marked product corners, and place \(j\in\mathbb Z\) meridional turns
+on the lower return. The upper band paths, relative to the two
+reference whiskers compared by the zero-turn lower return, have
+prefixes \(x^{-24}y^2\) and \(x^{-24}y^2x^{-9}\). The displaced
+loop in \(Q\) thus reads \(Lm^j\) with \(m=x^{-1}y^2xy^{-3}\)
+the positive \(A\)-meridian. Successive powers of the relation
+\(yx^2y^{-1}=x^3\) give
+\(y^{-3}x^{27}y^3=x^8\) and \(y^2x^8y^{-2}=x^{18}\).
+Writing \({}^ag=aga^{-1}\), this yields
+\[
+ mx^{27}m^{-1}=x^{18},\qquad
+ L=m\,{}^{x^{27}}\!m^{-1},\qquad
+ Lm={}^{x^{-27}}\!m,\qquad Lm^{-1}={}^{x^{18}}\!m^{-1}.
+\]
+The four identities have a separate
+\href{../../../papers/master-2/research-progress/handoffs/RETURN_M2C_E15_LEAN_WORDS_20261203.md}{Lean replay}
+with empty axiom reports. Their geometric interpretation uses the
+marked paths and collars in the
+\href{../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/relative_handle_moves_and_word_lifts.pdf}{relative handle manuscript}.
+
+Puncturing any transverse filling disk at its \(A\)-hits expresses
+the boundary word as a product of signed conjugates of \(m\). The
+height \(x\mapsto0,\ y\mapsto1\) sends \(m\) to \(-1\);
+it requires at least \(\lvert j\rvert\) hits. At \(j=0\) it
+excludes one, and \(x(z)=z+1,\ y(z)=3z/2\) detects \(L\ne1\),
+excluding zero. The displayed identities supply two opposite
+factors for \(j=0\), and one conjugated factor followed by
+\(\lvert j\rvert-1\) factors of the same sign for \(j\ne0\).
+Thus the exact reciprocal \(A\)-cost is two at zero and
+\(\lvert j\rvert\) otherwise, with signs \(+,-\) in the zero-turn
+band order and \(\operatorname{sgn}(j)\) on every nonzero-turn hit.
+
+There are two realizations with different clearance hypotheses.
+In the compatible three-sheet exterior, drilling \(B\) leaves the
+marked group \(Q\): a fresh \(T\)-parallel punctured at its one
+\(B\)-point caps the extra \(B\)-meridian, while missing \(A,T\).
+The resulting based relation fills the punctured planar disk with
+the specified boundary and cap collars. Filling its inner circles
+by signed normal \(A\)-disks and perturbing relative to the
+collars gives an immersion clear of \(B,T\) at the stated \(A\)-cost.
+For the even complete zero-turn germ calibrated by the chosen
+native collar, interior kinks correct the framing defect by
+twos at the cost of self-intersections. An independently fixed
+germ requires its own Euler number comparison.
+
+For an embedded realization, take the actual \(j\)-turn radial
+ribbon on \(A\) and join distinct signed normal caps in unused
+\(A\)-fibers to its free edge by a tree of narrow bands in the
+compact \(A,T\) exterior. Put the bands on small exterior
+extensions of the cap rims, in the exact based factor order
+above. General position for the band cores and thin widths keep
+the seed embedded. The new free edge has the marked upper arc's
+relative path class, so the arc isotopy and its ambient extension
+carry the seed to that arc, holding the caps and their collars.
+This room permits \(B\)-body contacts. If the upper-side germ
+allows free short intervals, boundary twists correct its normal
+degree by units, charged as \(B\)-hits, with the \(A\)-count and
+\(T\)-clearance intact. A framed embedded disk with upper
+clearance at these counts needs an additional comparison. At
+the sharp zero-turn \(A\)-cost, moving \(B\) over an otherwise
+eligible disk would give five old handle points by
+Proposition~\ref{prop:m2-upper-exterior-return}.
+
+\subsection*{The original receiving strip}
+
+Release \(T\) and retain the actual zero-turn upper germ, the
+unused foot, the puncture and the two end collars. The original
+seed takes two \(T\)-normal caps, since
+\(L=(x^{18}yx^{-18})y^{-1}\), and is embedded in the compatible
+thin placement with no \(A\)-piercings. The compact stopped
+\(A,B\) exterior is simply connected. Restoring \(T\) kills
+\(y\), so \(x^2=x^3\), and the once-punctured \(T\) caps the
+\(B\)-meridian. These facts give a relative ambient transport of
+the trimmed body's free edge to an interior arc displaced off
+\(B\).
+
+In a strip chart \((s,r,p,q)\), take \(B=\{r=q=0\}\) and join
+the actual upper arc to the displaced one by
+\(\Sigma=\{(s,r,0,0):0\le r\le\delta\}\) in the prescribed
+upper normal direction, with the original product quadrants at
+the ends. The inward seam of the transported body must approach
+from \(r>\delta\) at the displaced edge. The prescribed directions
+along this edge extend over the isotopy rectangle as unit vectors
+in the trivialized rank-three normal bundle, using
+\(\pi_1(S^2)=0\). This controls a short inward collar. Whole-body
+clearance is a further condition. In the interior of the strip
+chart a body patch \((s,r,r-r_0,(s-s_0)^2-a^2)\) can have two
+opposite transverse intersections with the strip and with its
+small normal face displacements, with the seam unchanged. This
+checks the inference from the seam condition and says nothing
+about actual intersections of the transported native seed.
+
+One must measure clearance from the whole receiving strip and
+both thickened faces on the same body, and the degree of the
+native Whitney section in a trivialization over the joined disk.
+The zero-turn upper arc fixes a local direction. The normal
+degree also uses the transition at the seam and the rest of
+the rounded boundary. In the spin level the ambient boundary
+frame has spin-lift obstruction \(1+e\) modulo two: the tangent
+frame contributes the disk turning number one and the normal pair
+contributes the relative Euler number \(e\). An upper boundary
+twist adds a physical upper hit and an interior kink adds a
+self-point. The
+\href{../../../papers/master-2/research-progress/handoffs/RETURN_M2C_E16_ORIGINAL_STRIP_20261203.md}{original strip comparison}
+leaves the terminal clearance and the degree for this germ open.
+For the earlier achieved germ the simply connected plumbed exterior,
+framed immersed input and its algebraic dual with vanishing reduced
+self-intersection give a locally flat disk with the same boundary
+framing by
+\href{https://doi.org/10.1007/s00029-025-01069-y}{Powell--Ray--Teichner, Theorem~A}.
+This supplies a framed topological move with \(T\) released.
+A smooth support on the original germ
+would cancel the chosen pair and leave the unused positive
+point. On the original smooth cut the counts remain \((2,1)\)
+in the positive and negative entries.

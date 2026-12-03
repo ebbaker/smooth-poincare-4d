@@ -1,0 +1,253 @@
+% Prepared for Edward B. Baker III with OpenAI Codex assistance, 3 December
+% 2026. R40 and R41 input releases and E45--E52. The symbolic reduction uses
+% the E49 exterior pivots on the pinned R41 carrier. Serving telemetry is
+% unavailable.
+
+\subsection{The winding transfer}
+
+\begin{proposition}[Powers of the five-strand transfer]
+\label{prop:m2-marked-winding-transfer}
+Let \(A\) be the positive meridian of the physical copy and \(X_j\),
+\(0\le j\le 3\), the positive meridians on the four tracks, in outward
+order. Use meridians oriented by the actual knot, with gluing directions
+opposite to the knot traversal on tracks \(0\) and \(2\). Put
+\(L=X_0^{-1}X_1X_2^{-1}X_3\) and \(P=AL\). For a framed stack of winding
+\(n\in\mathbb Z\), its output meridians are
+\[
+ A_n=P^{-n}AP^n,\qquad
+ X_{j,n}=C_n^{-1}X_jC_n,\qquad C_n=L^{-n}P^n .
+\]
+If these meridians act by \(z\mapsto tz+b\) with the same unit multiplier
+\(t\), write \(a\) for the copy translation and \(b_j\) for the track
+translations. Set \(q=t^{-1}\), \(Q=q^n\), and
+\(h=b_1-b_0+b_3-b_2\). The transfer on translations has the formula
+\begin{equation}\label{eq:m2-marked-winding-affine}
+ a_n=a+(1-Q)h,\qquad
+ b_{j,n}=Qb_j+(1-Q)(a+h)-n(1-q)Qh .
+\end{equation}
+Over a finite field \(\mathbb F_{p^f}\) its least positive period is
+\(1\) for \(t=1\), and \(p\operatorname{ord}(t)\) for \(t\ne1\).
+\end{proposition}
+
+\begin{proof}
+The crossing convention sends a positive under-meridian \(x\) to
+\(o^{-s}xo^s\) at a crossing of writhe \(s\) with over-meridian \(o\).
+In the first mouth of the positive cell the copy reads the four signed
+underpasses in the order \((-1,1,-1,1)\). In the second mouth the copy is
+above all four tracks. With the reversal of transport on tracks \(0,2\),
+each track has the same outward conjugation. The resulting transfer is
+\(A'=L^{-1}AL\) and \(X'_j=(A')^{-1}X_jA'\). In the negative cell the
+tracks first become \(\widetilde X_j=AX_jA^{-1}\). The copy then becomes
+\(\widetilde L A\widetilde L^{-1}\), where \(\widetilde L\) is the
+alternating word in the \(\widetilde X_j\). Substitution in either order
+gives the inverse transfer. The high-mouth control conjugates the copy
+and then undoes the conjugation. Joining the framed cells in their
+geometric order composes these transfers.
+
+The alternating word in the output tracks is \(L'=(A')^{-1}LA'\), so
+\(A'L'=LA'=AL=P\). The copy recurrence becomes
+\(A_{n+1}=P^{-1}A_nP\). Also \(P^{-1}A=L^{-1}\), so
+\(C_nA_{n+1}=L^{-n}P^{-1}AP^{n+1}=C_{n+1}\). These recurrences and the
+initial conditions give the word formula for positive and negative
+integers.
+
+For affine maps the alternating word \(L\) is a translation by \(qh\).
+Therefore \(a'=a+(1-q)h\) and \(b'_j=qb_j+(1-q)a'\). In the coordinates
+\(u=a+h\), \(h\), and \(b_j-u\), the update fixes \(u\), sends \(h\) to
+\(qh\), and sends \(b_j-u\) to \(q(b_j-u)-(1-q)qh\). Formula
+\eqref{eq:m2-marked-winding-affine} solves these recurrences, with the
+inverse available because \(q\) is a unit. If \(t=1\) it gives the
+identity. Otherwise the identity on \(h\) forces \(q^n=1\), and the last
+term on the track coordinates then forces \(p\mid n\) by taking \(h\ne0\).
+Conversely these two conditions give the identity on all coordinates.
+The order of \(t\) divides \(p^f-1\), so it is coprime to \(p\), proving
+the claimed least period. In particular \(p(p^f-1)\) is a period common
+to all multipliers on that field.
+\end{proof}
+
+For either access, remove the omitted components and the crossings
+that lose a visit. Cut the five consecutive runs of visits at 1814--1821
+on the oriented \(K\) cycle. In stacking order the input and output arc
+labels in the exterior Wirtinger presentation are
+\[
+ (146,-10),\quad(-11,1849),\quad(2217,-12),\quad
+ (-13,1848),\quad(2225,-14).
+\]
+The negative labels denote cut arcs. The two reversed lanes already
+have their physical ends exchanged in this ordering. The drilled
+exterior retains \((U_1,R,K)\), with 1,952 generators and 1,947 crossing
+rows. Its own \(U_1\) deletion retains \((R,K)\), with 1,846 generators
+and 1,841 crossing rows. The five gluing rows set the outputs equal to
+\eqref{eq:m2-marked-winding-affine}, with \(t=t_K\). The local meridian
+model adds the \(U_1\) meridian \(y\) with the commutation row
+\begin{equation}\label{eq:m2-marked-winding-commutation}
+ (1-t_{U_1})b_{\mu_K}+(t_K-1)b_y=0,
+\end{equation}
+where the positive \(\mu_K\) is on the outgoing arc after \(10.0\),
+outside the gate. The fixed exterior equations imply that both
+solution counts inherit the period of the boundary transfer.
+
+\subsection{Integral Fox determinants}
+
+\begin{proposition}[The parity obstruction on both accesses]
+\label{prop:m2-marked-winding-fox}
+On each of the two fixed \(R\) accesses, the absolute drilled
+determinant is \(16\) for every winding. The determinant of its own
+\(U_1\) deletion is \(8\) on even windings and \(72\) on odd windings.
+Thus the local-meridian determinant condition excludes every odd winding.
+\end{proposition}
+
+\begin{proof}
+Give all meridians multiplier \(-1\) over \(\mathbb Z\), fix the color on
+the marked \(K\) arc to zero, and use the Fox crossing row
+\(x_{\rm in}+x_{\rm out}=2x_{\rm over}\). For the connected checkerboard
+graphs, the based coloring group over an abelian coefficient group is
+the kernel of the reduced Goeritz matrix, by splitting off the constant
+color in \cite[Theorem~15]{Traldi2017LinkColoringsGoeritz}. The order of
+the finite integral coloring presentation is consequently the absolute
+Goeritz determinant. Equivalently this order is the greatest common
+divisor of the maximal minors of the integral based presentation at
+full column rank.
+
+Formula \eqref{eq:m2-marked-winding-affine} is valid integrally for
+\(q=-1\). On even powers the copy is fixed and each track becomes
+\(b_j-2nh\). On odd powers the copy becomes \(a+2h\) and the tracks become
+\(2a-b_j+2(n+1)h\). Integral unit elimination on each fixed exterior
+retains the ten named boundary colors. Appending the five output-minus-
+input-transfer rows gives residual matrices \(14\times13\) for the
+drilled system and \(13\times12\) for the deletion on either access.
+Within each parity the matrix has the form \(B+nuv^{\mathsf T}\), with
+\(v^{\mathsf T}\) reading \(h\) and \(u\) supported on the four track
+gluing rows. Each maximal minor, indexed by its row set \(I\), equals
+\[
+ \det B_I-n\det\begin{pmatrix} B_I&u_I\\ v^{\mathsf T}&0\end{pmatrix}.
+\]
+Multilinearity gives this identity for any \(B_I\). On both access choices
+every bordered determinant vanishes in both gluings. The fourteen drilled constant
+minors all have magnitude \(16\) in both parities. The thirteen deletion
+constant minors all have magnitude \(8\) on the even branch and \(72\) on
+the odd branch. The exact matrices and all constant and slope evaluations
+are given in the E46 and E50 receipts below. Thus every maximal minor
+stays nonzero on its parity. The additional based model color in
+\eqref{eq:m2-marked-winding-commutation} satisfies \(2b_y=0\) independently
+of the deleted presentation. Equality with the model would require the
+drilled determinant to be twice the deleted determinant, which holds
+precisely on the even branch.
+\end{proof}
+
+\subsection{The affine obstruction on the two fixed accesses}
+
+\begin{theorem}[Both fixed winding families are obstructed]
+\label{thm:m2-two-access-obstruction}
+In the oriented regular three-sphere of signed positive \(\#75\), choose
+either of the two outside \(m\) passages at the \(R\) station. Let \(K_n\)
+be the resulting attaching knot with winding \(n\in\mathbb Z\) in the
+fixed five-strand box. Every smooth oriented embedded spanning disk for \(U_1\)
+disjoint from \(R\) and transverse to \(K_n\) has at least two positive
+and one negative \(K_n\) intersections. This holds in the projection with
+\(U_0\) and both stationary attachments omitted.
+\end{theorem}
+
+\begin{proof}
+At the first access, Proposition~\ref{prop:m2-marked-winding-transfer}
+reduces the test to a period of 42. The seven characters in
+\eqref{eq:m2-first-access-witnesses} partition that period into cases
+where the drilled and model counts are \(49,7\) or \(7,49\).
+The table uses the ordered positive meridians \((U_1,R,K)\).
+
+At the second access we use \((2,2,t)\) for \(t=3,5\) over \(\mathbb F_7\).
+Use the signed crossing equations of Lemma~\ref{lem:m2-local-meridian}
+and its affine comparison. Eliminate the interior columns of the
+drilled and model presentations first. The reduced matrices in
+\eqref{eq:m2-second-r-exterior-matrices} have five input and five output
+columns. In every case the common row is \(00000\mid04316\).
+
+Each row annihilates simultaneous constant shifts of the ten colors.
+Split off that one dimension by imposing \(a+h=0\). The common row,
+after gluing, is \(Q(6h+3b_0+4b_1)=0\), hence \(b_1=b_0+2h\).
+Set \(x=b_0\), \(z=b_2\), and \(W=n(1-q)Q\). The input vector becomes
+\(s=(-h,x,x+2h,z,z-h)^{\mathsf T}\), and its output is
+\(Qs-Wh(0,1,1,1,1)^{\mathsf T}\).
+For \(t=3\) in the drilled system the second row of
+\eqref{eq:m2-second-r-exterior-matrices} solves
+\(z=x+(3+3Q)h\). In the model the second row is \(2Qh=0\), so \(h=0\).
+For \(t=5\) in the drilled system the third row solves
+\(x=(2+6Q)h+4z\). The model keeps all four rows. The maximal minors
+of the remaining matrices, in lexicographic row order, are as follows.
+\begin{equation}\label{eq:m2-second-r-affine-minors}
+\begin{array}{c|c|c}
+  \text{System}&\text{Residual size}&\text{Maximal minors over }\mathbb F_7\\ \hline
+ t=3\text{ drilled}&3\times2&(6,5,2)(Q^2-2)\\
+ t=3\text{ model}&3\times2&(6,6,5)(Q-5)\\
+ t=5\text{ drilled}&3\times2&(1,4,1)(Q^2-1)\\
+ t=5\text{ model}&4\times3&(4,0,2,1)(Q^2-2)
+\end{array}
+\end{equation}
+For example, after solving for \(z\), the two remaining columns of the
+\(t=3\) drilled system are
+\[
+ \begin{pmatrix}
+ 3+3W+Q+3Q^2 & 5+4Q\\
+ 6W+4Q+6Q^2 & 3+Q\\
+ 6+4W+3Q+4Q^2 & 2+3Q
+ \end{pmatrix}.
+\]
+The minors in \eqref{eq:m2-second-r-affine-minors} follow by substitution
+from the four row pairs for each system. The linear winding term affects
+only the \(h\) column and cancels from all these minors.
+
+At a root of the indicated factor the rank drops by exactly one.
+For \(t=3\) drilled, \(Q=3\) leaves a nonzero second column and \(Q=4\)
+leaves first-column entries \(6+3W,6W\), which cannot both vanish. For
+\(t=3\) model at \(Q=5\) the coefficient \(5Q\) stays nonzero. For
+\(t=5\) drilled, \(Q=6\) leaves a nonzero second column, and at \(Q=1\)
+the last two first-column entries differ by one. For \(t=5\) model,
+when \(Q=3\) the second row has nonzero \(h\) coefficient \(5+4Q\) and
+the first row has nonzero \(x\) coefficient \(4Q\). When \(Q=4\) the minor
+on \((x,z)\) in the first and third rows is \(6\). Restoring the free
+constant color, the four full solution dimensions are respectively
+\[
+ 1+\mathbf 1_{Q^2=2},\qquad 1+\mathbf 1_{Q=5},\qquad
+ 1+\mathbf 1_{Q^2=1},\qquad 1+\mathbf 1_{Q^2=2}.
+\]
+For \(t=5\) one has \(q=3\), so \(Q^2=1\) for \(n\equiv0\pmod3\) and
+\(Q^2=2\) for \(n\equiv1\pmod3\). The two dimensions on those classes
+are \((2,1)\) and \((1,2)\). For \(t=3\) one has \(q=5\), so
+\(n\equiv2\pmod3\) implies \(Q\in\{3,4\}\), with \(Q^2=2\) and \(Q\ne5\).
+The dimensions are then \((2,1)\). This separates the actual and model
+counts for every integer on the second access.
+
+The printed orientations of the zero-winding diagram give linking
+number \(+1\). The changed exterior crossings and local stack crossings
+involve only the knot, so \(\operatorname{lk}(U_1,K_n)=+1\) in both families. For a disk
+transverse to \(K_n\), the positive and negative intersection numbers
+\(p_+,p_-\) satisfy \(p_+-p_-=1\). The affine discrepancy rules out
+\((p_+,p_-)=(1,0)\), giving the asserted lower bounds.
+\end{proof}
+
+\begin{corollary}[Minimum number of marked characters]
+For the fixed affine counting test over \(\mathbb F_7\), the least
+number of multiplier triples that suffice for all windings is seven on
+the first access and two on the second. Both minima still hold if the
+ordinary determinant is used first.
+\end{corollary}
+\begin{proof}
+The preceding proof gives the upper bounds. For the lower bounds it
+suffices to consider even windings, where the determinant agrees.
+At the seven even residues \(0,6,12,18,24,30,36\), the sets of
+separating characters have sizes \(16,16,20,14,8,8,6\), respectively,
+and are pairwise disjoint. The
+\href{../../../papers/master-2/numerics/m2c_rim/integer_r_character_minimum.py}{exact rank check}
+tests all 216 multiplier triples at those residues on the pinned first
+exterior and records the sets in its
+\href{../../../papers/master-2/numerics/m2c_rim/integer_r_character_minimum.json}{receipt}.
+Thus a single first-access character covers at most one of these seven
+residues. On the second access compare the even residues \(0,2,4\).
+Among the \(6^3\) triples the only ones separating both \(0\) and \(2\)
+are \((2,5,2)\) and \((4,3,4)\). On each of these triples the drilled
+and model nullities at \(4\) are both two, as the
+\href{../../../papers/master-2/numerics/m2c_rim/second_r_affine.json}{complete
+second-access exterior rows and ranks} verify. One triple therefore
+cannot cover even these three windings. The minima concern the specified
+field and marked test.
+\end{proof}

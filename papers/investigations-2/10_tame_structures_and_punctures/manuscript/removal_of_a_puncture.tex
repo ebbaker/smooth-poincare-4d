@@ -23,13 +23,13 @@
 \newcommand{\dbar}{\bar\partial}
 \newcommand{\HH}{\mathbb H}
 \title{Removal of a puncture for tamed complex structures,\\and the second puncture of a homotopy four-sphere}
-\author{Drafted for Edward B. Baker III\thanks{Working draft of sub-investigation 10 of the second series, prepared on 1 December 2026 with assistance from Claude (Anthropic), model \texttt{claude-fable-5-2}, in a Cowork session. Independent readings TAM-E09 and TAM-E11 and subsequent results were integrated on 2 December 2026 with OpenAI Codex assistance. The exact lead variant and effort are unavailable. The branch register records the paper proof replays and dependencies. No Lean proof is claimed here. Imports are marked with the level at which their sources were read.}}
-\date{2 December 2026}
+\author{Drafted for Edward B. Baker III\thanks{Working draft of sub-investigation 10 of the second series, prepared on 1 December 2026 with assistance from Claude (Anthropic), model \texttt{claude-fable-5-2}, in a Cowork session. Independent readings TAM-E09 and TAM-E11 and subsequent results were integrated on 2 December 2026 with OpenAI Codex assistance. The exact lead variant and effort are unavailable. The finite-volume consequence was added on 3 December 2026 with OpenAI Codex assistance from master R04 and E04. The branch register records the paper proof replays and dependencies. No Lean proof is claimed here. Imports are marked with the level at which their sources were read.}}
+\date{2 December 2026, revised 3 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Let \(\varphi\) be a closed two-form on a punctured ball of \(\C^2\) that is positive on every complex line. We show that \(\varphi\) can be changed inside an arbitrarily small ball about the puncture into a closed two-form on the whole ball that is still positive on every complex line. The proof computes one residue: the \((1,1)\) part of \(\varphi\) has finite mass, its extension by zero satisfies \(i\partial\dbar\omega^0=c\,\delta_0\), and \(c\) is a period that vanishes because \(\varphi\) is closed. The standard form of a Hopf surface has a nonzero residue, so closedness cannot be weakened to pluriclosedness of the \((1,1)\) part. Consequences in the ball are a mass identity, the positivity of the action of every complex line through the puncture, and the positivity of the helicity of every sphere about it. On a homotopy four-sphere punctured at two points, a positive exact curvature with the standard end that tames the complex structure of some smooth chart at the second point can be filled there, and the sphere is standard. For a smoothly extending almost complex structure, possibly nonintegrable, we also prove relative removal under either a uniform \(O(r^{-1})\) primitive bound in exact gauges along a sequence of annuli shrinking to zero or a pointwise \(O(r^{-3})\) curvature bound. In hypercomplex terms, a two-form of positive square determines an open disc in each twistor line of a chart, the set of orthogonal complex structures that it tames. If over a punctured ball at the second point this disc bundle contains a complex surface that is a section of the twistor fibration, then the section extends over the point, the point can be filled, and the sphere is standard. A one-form with values in the imaginary quaternions whose curvature tames the hypercomplex structure of a chart can be filled as a triple, and its three curvatures are then a basis of pole forms without zeros. The same statements hold on integral homology spheres with nontrivial fundamental group, where they say that no such solution exists, so they do not prove the smooth Poincar\'e conjecture.
+Let \(\varphi\) be a closed two-form on a punctured ball of \(\C^2\) that is positive on every complex line. We show that \(\varphi\) can be changed inside an arbitrarily small ball about the puncture into a closed two-form on the whole ball that is still positive on every complex line. The proof computes one residue: the \((1,1)\) part of \(\varphi\) has finite mass, its extension by zero satisfies \(i\partial\dbar\omega^0=c\,\delta_0\), and \(c\) is a period that vanishes because \(\varphi\) is closed. The standard form of a Hopf surface has a nonzero residue, so closedness cannot be weakened to pluriclosedness of the \((1,1)\) part. Consequences in the ball are a mass identity, the positivity of the action of every complex line through the puncture, and the positivity of the helicity of every sphere about it. On a homotopy four-sphere punctured at two points, a positive exact curvature with the standard end that tames the complex structure of some smooth chart at the second point can be filled there, and the sphere is standard. For a smoothly extending almost complex structure, possibly nonintegrable, we also prove relative removal under either a uniform \(O(r^{-1})\) primitive bound in exact gauges along a sequence of annuli shrinking to zero or a pointwise \(O(r^{-3})\) curvature bound. Finite unhalved symplectic volume at a puncture tamed by one smoothly extending structure is equivalent to relative removal for that structure. In hypercomplex terms, a two-form of positive square determines an open disc in each twistor line of a chart, the set of orthogonal complex structures that it tames. If over a punctured ball at the second point this disc bundle contains a complex surface that is a section of the twistor fibration, then the section extends over the point, the point can be filled, and the sphere is standard. A one-form with values in the imaginary quaternions whose curvature tames the hypercomplex structure of a chart can be filled as a triple, and its three curvatures are then a basis of pole forms without zeros. The same statements hold on integral homology spheres with nontrivial fundamental group, where they say that no such solution exists, so they do not prove the smooth Poincar\'e conjecture.
 \end{abstract}
 
 \section{Statements}
@@ -758,6 +758,55 @@ on both group controls of Section~\ref{sec:critical-shells}. A globally
 marked member satisfying its hypotheses there would give a filling and
 contradict recognition. Existence of such a native member on an unknown
 smooth homotopy four-sphere remains open.
+
+\section{Finite volume for the fixed extending structure}\label{sec:finite-volume}
+
+\begin{corollary}[Finite volume and the prescribed wall]\label{cor:finite-volume}
+Keep the fixed smooth positive \(J\) and smooth punctured primitive \(A\) of
+Proposition~\ref{prop:relative-action}. Require \(F=dA\) to tame \(J\)
+strictly through the wall collar of the chosen closed coordinate ball.
+Finite unhalved volume \(\int_{B_R\setminus\{0\}}F\wedge F\), a common lower
+bound on the outward helicity \(\int_{S_r}A\wedge F\) along a sequence
+\(r\downarrow0\), and same-\(J\) relative repairs in arbitrarily small
+balls are equivalent. The repairs agree with \(A\) on the exterior and an
+open collar. In the reference normalization of
+Proposition~\ref{prop:relative-action}, finite volume also supplies a
+repair with the original wall held.
+\end{corollary}
+
+\begin{proof}
+Stokes identifies the integral of \(F\wedge F\) on a round shell with the
+outward helicity difference, and strict taming makes the difference
+positive. A repair supported inside any given test sphere computes its
+helicity as the square of a smooth tame curvature integrated over the
+ball, hence as a strictly positive number.
+
+Under the volume hypothesis, the cutoff and point-test argument in the
+finite-volume subsection of \cite{Baker2026SelfDualPoleMaster} gives
+\(H\in L^1\), \(B\in L^2\), and a distributionally closed coefficient
+extension of \(F=H+B\). These are the inputs to the wall argument in the
+proof of Theorem~\ref{thm:sparse-gauges}, starting with the plane
+evaluations and moving-center mass estimate. That part of the proof
+gives uniform positive action and relative separation on the original
+reference-normalized ball and on each smaller ball. The R04 coefficient
+argument and its use of the TAM E30 wall proof were replayed in master
+E04 on 3 December 2026.
+\end{proof}
+
+For the normalized test \(T\) of Proposition~\ref{prop:relative-action},
+choose \(A'\) agreeing with \(A\) on a neighborhood of the exterior of
+\(B_r\). The test
+\(d((1-\chi_r)A')\) then gives
+\[
+ T(d\chi_r\wedge A)=T((1-\chi_r)dA')\ge0
+\]
+at every allowed radius. With the increasing cutoff profile used in
+Theorem~\ref{thm:sparse-gauges}, it follows that \(\mathcal I_T\le T(dA_b)\)
+and the defect \(T(dA_b)-\mathcal I_T\) is nonnegative. Finite scaled gauge
+liminf remains sufficient for volume finiteness, by the transition
+estimate in that theorem. The logarithmic example in
+\cite{Baker2026SelfDualPoleMaster} has finite volume with scaled gauge
+tending to infinity.
 
 \begingroup
 \small

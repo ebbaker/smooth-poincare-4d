@@ -2,6 +2,10 @@
 
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. Sole live owner of the task family `SP4-M2`. The 27 November activation covered the original six investigations. The scientific series now comprises investigations 01–09 and their children. OpenAI Codex lead, precise variant/effort unavailable; bounded helpers dispatched as gpt-6.2-sol/ultra. Working base `6a422ce`. [Plan](../research-plan/PLAN.md) · [Overview](../research-overview/OVERVIEW.md) · [29 November Gate 3 and B08 handoff](../continuation-notes/EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) · [Gate 2 continuation](../continuation-notes/TWISTED_CIRCLE_20261127.md)
 
+## 3 December 2026 · Finite-volume repair, upper Whitney disks and marked meridian winding
+
+Sections 1, 8 and 10 of the master include the equivalent fixed-germ removal tests, the simultaneous signed return formula, the sharp reciprocal cost with its clearance hypotheses and the two fixed-access theorems. Four boundary systems over the field of seven elements give a symbolic proof on the second access. Seven and two are the respective minimum character counts for this test. The master and four companions received the scoped manuscript results. [Comparative review and input versions](../reviews/M2C_MANUSCRIPT_INTEGRATION_20261203.md)
+
 ## 3 December 2026 · Recognition criteria and native three-point reduction
 
 [Sections 8–9](../manuscript/carves_and_relative_cancellation.tex) now include the sharp constrained minimum three on the old signed cut, the eligible old-level count bound, the partial-carve equivalence and the reflected-product equivalence. Actual smooth cancellation, identification of the singly carved four-manifold, and the fixed-set product remain open. The [cross-branch assessment](../reviews/HANDLE_MANUSCRIPTS_AND_SPC4_20261203.md) records the scope of the partial filling obstructions and the separate requirements on the pole-form route. The primary proofs and independent readings remain with the contributing branch owners.

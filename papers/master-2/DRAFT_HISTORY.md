@@ -1,5 +1,13 @@
 # Draft history — second master
 
+## 3 December 2026 · Manuscript integration through the second rim access
+
+Sections 1, 8 and 10 now derive the fixed-germ volume criterion, the upper-disk and reciprocal piercing counts, and the all-integer obstruction on both frozen accesses. The exact minimum numbers of marked affine characters over the field of seven elements are seven and two, respectively. The comparison covers ten commits since the prior master integration and reconciles the embedded-surface, obstruction, recognition and puncture-removal manuscripts. [Commit and manuscript audit](reviews/M2C_MANUSCRIPT_INTEGRATION_20261203.md) · [Reading guide](manuscript/README.md)
+
+## 3 December 2026 · The second outside R passage is obstructed at every winding
+
+With 1518–1521 high and 1522–1525 low, two F7 characters exclude a one-hit disk on signed #75 at every integer winding. Their 42-residue direct replay permits a three-class selector. The integral determinant excludes every odd power, and a single F5 character independently excludes every even power. Both station products, the original signed disk and the framed inverse were replayed. [Proof](notes/M2C_SECOND_R_ACCESS_20261203.md) · [Decision](research-progress/02_PROGRESS.md#decision-after-the-second-r-access) · [Continuation](continuation-notes/M2C_AFTER_SECOND_R_ACCESS_20261203.md)
+
 ## 3 December 2026 · Every winding at the fixed R gate is obstructed
 
 The signed five-strand action gives drilled determinant 16 for every integer winding and deletion determinant 8 or 72 by parity. Seven affine characters over F7 distinguish every class modulo 42 from the marked local-meridian group. A direct replay on 42 stacked diagrams verifies the finite certificate. The fixed family is retired with the original marked disk and sewing preserved. [Proof](notes/M2C_INTEGER_R_WINDING_20261203.md) · [Decision](research-progress/02_PROGRESS.md#decision-after-the-integer-r-winding-test) · [Continuation](continuation-notes/M2C_AFTER_INTEGER_R_WINDING_20261203.md)

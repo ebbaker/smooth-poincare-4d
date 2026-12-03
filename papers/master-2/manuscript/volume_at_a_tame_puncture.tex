@@ -1,0 +1,222 @@
+% Prepared for Edward B. Baker III with OpenAI Codex assistance, 3 December 2026.
+% Sources: SP4-M2C R04 and E04, checkout e245e5423dde, and TAM E13/E30.
+% The bounded E04 request specified Sol 6.2/ultra. Serving telemetry is unavailable.
+\subsection*{Finite volume at a tame puncture}\label{sec:tame-puncture-volume}
+
+\begin{theorem}[Finite volume and relative removal]\label{thm:tame-puncture-volume}
+Let \(\overline B_R\) be a positively oriented coordinate four-ball, and let
+\(J\) be a smooth positive almost complex structure on a neighborhood of
+the ball, including the center. Let \(A\) be a smooth real one-form on a
+punctured neighborhood of the ball with \(F=dA\) strictly taming this same
+\(J\). Use coordinates Hermitian at the center and orient each \(S_r\) as
+the boundary of \(B_r\). Put \(\mathcal H(r)=\int_{S_r}A\wedge F\).
+The following are equivalent.
+\begin{enumerate}
+\item The unhalved symplectic volume \(\int_{B_R\setminus\{0\}}F\wedge F\)
+is finite.
+\item \(\mathcal H\) is bounded below along some sequence of radii tending
+to zero.
+\item For every \(0<\rho<R\) there is a smooth primitive \(A'\) on the
+ball with \(dA'\) strictly taming \(J\), and \(A'=A\) on an open neighborhood
+of the exterior of \(B_\rho\) in the ball.
+\end{enumerate}
+These conditions imply \(\mathcal H(r)>0\) at every positive radius in the
+ball. A single nonpositive value implies \(\mathcal H(r)\to-\infty\) as
+\(r\downarrow0\).
+\end{theorem}
+
+\begin{proof}
+Stokes gives \(\mathcal H(r)-\mathcal H(t)=\int_{B_r\setminus B_t}F\wedge F\)
+for \(0<t<r\). Strict taming in real dimension four makes the square
+positive. Thus \(\mathcal H\) is strictly increasing, with a finite inner
+limit exactly when it has a lower bound on a sequence approaching zero.
+At any prescribed radius \(r\), a repair supported in a smaller ball gives
+\(\mathcal H(r)=\int_{B_r}dA'\wedge dA'>0\). The repair can depend on \(r\).
+
+For the implication from finite volume to repair, choose a smooth
+\(J\)-Hermitian metric that is Euclidean at zero. Decompose \(F=H+B\) into
+its real \(J\)-invariant and anti-invariant parts. The Hermitian eigenvalues
+\(\lambda_1,\lambda_2\) of \(H\) are positive, and in the complex orientation
+\[
+ F\wedge F=(2\lambda_1\lambda_2+|B|^2)\,dV .
+\]
+The two parts wedge to zero with each other, and \(B\) is self-dual for
+the Hermitian metric. Finite volume gives \(B\in L^2\), and hence
+\(B\in L^1\) on the bounded chart. To estimate the trace of \(H\), put
+\(s=|x|^2\), \(\eta=-ds\circ J\), and \(D=d\eta\). At the center,
+\(D=4\omega_0\), where \(\omega_0(v,w)=\langle J(0)v,w\rangle\) is extended
+as a constant form in the chart. The invariant part of \(D\) has a uniform
+positive lower bound on a small fixed ball \(B_a\). There
+\(H\wedge D\ge c(\lambda_1+\lambda_2)\,dV\) and
+\(|B\wedge D|\le C|B|\,dV\). The form \(ds\wedge\eta\) is invariant and
+semipositive, since its value on \((v,Jv)\) is
+\(ds(v)^2+ds(Jv)^2\). It wedges nonnegatively with \(H\) and to zero
+with \(B\).
+
+Let \(u_\epsilon(s)\) be smooth and nondecreasing, zero for
+\(s\le\epsilon^2\) and one for \(s\ge4\epsilon^2\). Stokes applied to
+\(F\wedge u_\epsilon\eta\) on the punctured ball, with the inner test
+vanishing, gives
+\[
+ c\int_{B_a\setminus B_{2\epsilon}}(\lambda_1+\lambda_2)\,dV
+ \le \int_{S_a} F\wedge\eta+C\int_{B_a\setminus\{0\}}|B|\,dV .
+\]
+The term containing \(u_\epsilon'\) is nonnegative. The bound is uniform
+in \(\epsilon\), giving \(H\in L^1\) and an \(L^1\) coefficient extension
+of \(F\). For any compactly supported smooth test one-form \(\alpha\),
+choose a compactly supported smooth function \(f\) with
+\(df(0)=\alpha(0)\). Then \(\gamma=\alpha-df=O(|x|)\) and
+\(d\gamma=d\alpha\). Test off the origin against \(d(\chi_\epsilon\gamma)\),
+where \(\chi_\epsilon\) goes from zero to one on the shell from
+\(\epsilon\) to \(2\epsilon\) and \(|d\chi_\epsilon|\le C/\epsilon\).
+The integral against \(F\) vanishes by Stokes. The term with
+\(d\chi_\epsilon\wedge\gamma\) tends to zero by absolute continuity of
+the \(L^1\) integral on its shrinking support. The other term tends to
+\(\int F\wedge d\alpha\). Thus the coefficient extension is
+distributionally closed.
+
+Apply the relative wall argument of
+\cite[Proposition~10.1 and the wall argument in the proof of Theorem~12.1]{Baker2026RemovalOfAPuncture}
+on any sufficiently small prescribed ball. The constant reference form
+\(\omega_0\) tames \(J\) on that closed ball. For every positive
+\(J\)-plane current normalized by \(T(\omega_0)=1\) and closed against
+interior exact variations, the quadratic mass estimate at moving
+interior centers controls the inner smoothing error at the exponents
+\(H\in L^1\), \(B\in L^2\). Matching the smoothing to \(F\) in an annulus
+and correcting the primitive by a scalar gauge on the wall collar gives
+the original primitive there. Strict taming on the compact outer region,
+including the wall, supplies a uniform positive lower bound for the
+actions of the normalized tests. Relative cone separation then yields a
+strictly taming smooth primitive with that collar agreement. Gluing by
+equality with \(A\) gives (3). This is the R04 cutoff proof and the TAM E30
+wall argument, with the non-author E04 replay of 3 December 2026.
+\end{proof}
+
+The helicity at a fixed sphere is unchanged by replacing \(A\) by \(A-df\)
+for a smooth real function on a neighborhood of that sphere, since the
+change in the integrand is exact there. A finite lower limit of the
+scaled shell gauge
+\[
+ r\inf_{f\in C^\infty(\{r<|x|<2r\},\mathbb R)}
+       \|A-df\|_{L^\infty(\{r<|x|<2r\})}
+\]
+as \(r\downarrow0\) implies finite volume, even for a sequence of shells
+with unrestricted radius ratios. The shell transition estimate absorbs
+the anti-invariant contribution into half the weighted square integral
+from the shell to the fixed wall \cite[Theorem~12.1]{Baker2026RemovalOfAPuncture}.
+The converse fails. On the standard complex chart take the radial
+primitive \(\lambda_0=\iota_x\omega_0/2\) and
+\(A=\lambda_0+d^c\log(|z_1|^2+|z_2|^4)\), where \(d^c=-d\circ J(0)\).
+The logarithmic curvature \(D_0\) is semipositive and has square zero, by
+pullback under \((z_1,z_2)\mapsto(z_1,z_2^2)\). Hence
+\(F\wedge F=2F\wedge\omega_0-\omega_0\wedge\omega_0\). On each sphere
+\(\lambda_0\) annihilates the complex tangent plane and
+\(\lambda_0\wedge\omega_0\) is outward positive. Taming therefore makes
+\(\lambda_0\wedge F\) outward positive, so Stokes bounds the integral of
+\(F\wedge\omega_0\) toward zero. On the loop
+\(z_2=t=3r/2\), \(|z_1|=t^2\), contained in the open shell for small \(r\),
+the logarithmic one-form has integral \(2\pi\), the flat contribution is
+positive, and the length is \(2\pi t^2\). Thus the scaled gauge is at least
+\(r/t^2\), which tends to infinity. The \(z_1\)-plane evaluation of \(F\)
+at \((0,t)\) grows as \(t^{-4}\).
+
+The same curvature tames a genuinely nonintegrable extending structure.
+Write \(I=J(0)\), let \(K(z_1,z_2)=(-\overline z_2,\overline z_1)\), and
+put \(J_\theta=\cos\theta\,I+\sin\theta\,K\), where
+\(\theta=(\operatorname{Im}z_2)^6\). The identities \(IK=-KI\) and
+\(K^2=-1\) give \(J_\theta^2=-1\). The logarithmic curvature is
+\(O(|z|^{-4})\), since it is a pullback of a form bounded by
+\(C/(|z_1|^2+|z_2|^4)\) under a map with bounded derivative. The change
+of structure is \(O(|z|^6)\), so \(F(v,Iv)\ge |v|^2\) implies strict
+taming of \(J_\theta\) near zero. At \(z=(0,it)\), take the constant
+vectors \(v=\partial_{y_2}\) and \(w=\partial_{x_1}\). Only \(v\) among
+\(v,w,J_\theta v,J_\theta w\) has a nonzero derivative of \(\theta\).
+Thus the Nijenhuis tensor on \((v,w)\) is
+\(-6t^5 J_\theta(\partial_\theta J_\theta)w\ne0\) for \(t\ne0\).
+
+For a twice-punctured solution in Theorem~\ref{thm:second-puncture}, the
+finite-volume criterion applies when the curvature tames one smooth
+positive \(J\) extending over the second point. The local repair agrees
+with the original primitive on an overlap and leaves the prescribed
+constant end in the marked chart at \(p\). The resulting exact symplectic
+form on \(X\) gives recognition by Proposition~\ref{prop:recognition-pole}.
+On either of the homology-sphere controls with nontrivial fundamental
+group, a globally marked solution taming such an extending \(J\) would
+therefore have infinite square volume at the second puncture. Existence
+of a qualifying globally marked member on an unknown smooth homotopy
+four-sphere remains open.
+
+\subsection*{A direction test for radial compression}
+
+There is a way to produce a finite-volume member for which the
+remaining taming hypothesis can be read on one sphere. In a positive
+Cartesian chart let \(F'\) be a smooth symplectic form near the sphere
+of radius \(a>0\), inducing the given orientation. Write
+\(P_n=1-n\otimes n\) for projection to the tangent of the unit sphere
+at \(n\), and let \(\ell_n\subset n^\perp\) be the characteristic line
+of \(F'|_{T_{an}S_a}\). Use the radial map
+\(\Psi(rn)=\rho(r)n\), where \(\rho=a+cr\) near zero, \(c>0\), and
+\(\rho=r\) near the outer gluing collar, with \(\rho'>0\) in between.
+The image near zero is a finite annulus with smooth closure, so the
+pullback has finite square volume. The following test isolates the
+other hypothesis of Theorem~\ref{thm:tame-puncture-volume}.
+
+\begin{proposition}\label{prop:m2-radial-directions}
+The pullback near zero tames an almost complex structure continuous
+across zero precisely when there is one orientation-compatible linear
+complex structure \(I\) on \(\mathbb R^4\) such that
+\(\ell_n=\mathbb R P_n I n\) for every unit \(n\). In that event one
+of the constant structures \(I,-I\) is tamed on a punctured ball.
+\end{proposition}
+
+\begin{proof}
+The derivative has radial factor \(\rho'\) and tangential factor
+\(\rho/r\). Thus \(r^2(\Psi^*F')_{rn}\) tends uniformly to
+\(G_n(v,w)=a^2F'_{an}(P_nv,P_nw)\). Its kernel is
+\(K_n=\mathbb Rn\oplus\ell_n\). If a tamed structure tends to \(I\)
+at zero, \(G_n(v,Iv)\ge0\) for every \(v\). Evaluate this inequality at
+\(u+\epsilon v\) for \(u\in K_n\) and both signs of \(\epsilon\).
+The linear term forces \(G_n(v,Iu)=0\) for every \(v\). Hence \(K_n\)
+is \(I\)-invariant, giving the required line since \(In\notin\mathbb Rn\).
+
+Conversely the line equation makes \(K_n\) a complex plane. Choose a
+fixed \(I\)-Hermitian inner product and write \(E_n=K_n^\perp\) in that
+metric. The form induced by \(G_n\) on the quotient by \(K_n\) is an
+area form. Its sign on the complex line is constant on \(S^3\).
+Choose \(I\) or \(-I\) so that the sign is positive. For \(w\ne0\)
+in \(E_n\), evaluate \((F')^2/2\) on
+\((n,P_nIn,P_nw,P_nIw)\). This is a positive basis, and \(P_nIn\)
+annihilates the tangential trace of \(F'\). The positive square and
+the positive last area factor then give \(F'_{an}(n,P_nIn)>0\).
+The derivative preserves \(K_n\) and has positive determinant
+\(\rho'\rho/r\) there. The tame quadratic form of the pullback
+therefore has lower bounds \(c_1/r\) on unit vectors in \(K_n\)
+and \(c_2/r^2\) on unit vectors in \(E_n\). The mixed terms are
+\(O(1/r)\), since their \(r^{-2}\) coefficient vanishes and
+\(F'_{\rho(r)n}-F'_{an}=O(r)\). All constants are uniform by compactness.
+Completing the square proves strict positivity near zero.
+\end{proof}
+
+The signed minus \(n=2\) specimen illustrates how much information
+the line equation requires. On the changed primitive \(B\), the trace
+agrees with the standard one outside a single angular disk at the free
+cut \(S_a\), and the outward helicity there is \(h=\pi^2a^4\). On the
+uncompressed member a transported compact ball below \(S_b\) has square
+mass \(m_J>\mathcal H(b)\). Since the whole shell from \(a\) to \(b\)
+has mass \(\mathcal H(b)-h\), at least \(m_J-\mathcal H(b)+h\) of the
+ball's mass lies inside \(S_a\). Below the ball, Stokes therefore gives
+\(\mathcal H(r)\le\mathcal H(b)-m_J<0\). This excludes a positive-square
+repair on every sufficiently small cut of that member. Compression at
+\(S_a\) changes the member and gives positive limiting helicity. On the
+known open patch the standard lines force the only possible linear
+center structures to be \(\pm J_0\): the polynomial identity
+\(n\wedge J_0n\wedge In=0\) extends to all directions, so \(I\)
+preserves every \(J_0\)-complex line. Applying this to independent
+complex vectors and their sums makes \(I\) multiplication by a single
+complex scalar, whose square is \(-1\). Verification on the residual
+angular disk remains open. The
+\href{../../../papers/master-2/notes/SIGNED_N2_INNER_HELICITY_AND_NATIVE_DISKS_20261202.md}{marked
+construction} and the
+\href{../../../papers/master-2/notes/SIGNED_N2_RESIDUAL_DISK_20261202.md}{transported
+mass and residual trace} give the two different primitives and both
+outer overlaps.

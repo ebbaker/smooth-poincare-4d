@@ -73,7 +73,7 @@ def outward_lows(stage, switches, signs, contacts):
     return rows
 
 
-def freeze(name):
+def freeze(name, *, portal_keys=None, task='SP4-M2C B39'):
     source = pin(ESD / 'e142_trefoil_gate.json', E142)
     marked = pin(ESD / 'e144_marked_gate.json', E144)
     band = pin(HERE / 'exact_band.json', BAND)
@@ -88,7 +88,10 @@ def freeze(name):
             for word in old for d in word}
     protected = set(AXES.values()) | set(OLD_BASINGS) | {FORWARD[0], RETURN[0], COPY[0]}
     protected.update(a if a in subs else b for a, b in marked_edges(marked))
-    boxes = [b for b in family[name] if b['labels'][0] in KEYS[name]]
+    if portal_keys is None:
+        portal_keys = KEYS[name]
+    boxes = [b for b in family[name] if b['labels'][0] in portal_keys]
+    assert tuple(b['labels'][0] for b in boxes) == tuple(portal_keys)
     words = old
     stages = []
     contacts = {}
@@ -146,7 +149,7 @@ def freeze(name):
                           raw_crossings=inv['restored_raw_crossings'])
     # Store the geometric data once for the common projection. Slot rotations
     # prescribed in each case also transport every stored dart and both physical rails.
-    return dict(task='SP4-M2C B39', projection=name, E142=E142, E144=E144,
+    return dict(task=task, projection=name, E142=E142, E144=E144,
                 E31=PARENT_HASH, R35_family=FAMILY_HASH, exact_band=BAND,
                 components=['U0','U1','R','K','upper','lower'], parallel=COPY, stationary=HELD,
                 feet=[marked[k] for k in ('original_slide_foot','auxiliary_parallel_cut','stationary_lower_foot')],
