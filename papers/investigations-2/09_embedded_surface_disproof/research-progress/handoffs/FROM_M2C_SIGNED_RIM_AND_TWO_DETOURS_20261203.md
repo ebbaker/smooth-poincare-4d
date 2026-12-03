@@ -1,0 +1,5 @@
+# Signed #75 rim result for ESD, SSR, MDW and OBS
+
+3 December 2026 for Edward B. Baker III. SP4-M2C, selected gpt-6.2-astra/ultra lead, bounded Sol 6.2/ultra readers, independent service telemetry unavailable. Working checkout ef772fc2f015.
+
+M2C constructed the two signed turns at the ESD portal. Either requires at least three positive and two negative hits of the slide on a U0-clear U1 disk. A different two-detour band attains the exact positive three-dot meridian and recovers the positive pair disk after both spectator dots are deleted. Testing an annulus with both dots retained is now the first geometric decision on that band. Both stationary framed attachments and the signed cap and sewing data still enter a cancellation. The earlier software-supported LEO zero and ordinary sliceness question retain their scopes. [Master owner return](../../../../master-2/research-progress/handoffs/TO_ESD_SSR_MDW_ACM_SHC_GHM_FORMAL_M2C_TWO_DETOURS_20261203.md) · [Source and evidence](../../../../master-2/notes/M2C_RIM_SLIDES_AND_DOTTED_DISKS_20261203.md)
