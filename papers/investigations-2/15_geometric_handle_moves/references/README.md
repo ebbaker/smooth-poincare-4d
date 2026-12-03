@@ -38,3 +38,95 @@ The first proposed replay is one decreasing lap on \(L_{3,1}^{*}\to L_{2,1}^{*}\
 **`Gompf1991Killing` and `GayKirby2007LefschetzType`.** At \((n,k)=(3,1)\) GST Figure 9 left reproduces Gompf's framed diagram. GST §7 gives \(b=(ba)^{-1}a(ba)\) and \(a^4=b^3\). In the SPB generator and orientation conventions the ordered pair is \((xyxYXY,x^3y^{-4})\), where uppercase letters are inverses. GST §8 reports that the actual compact four-dimensional body \(K_{3,1}\) is \(D^4\), and §10 reports the added direct 2/3 pair. Publisher metadata for the 1991 article were available. Its original slide sequence remains unreplayed. [Gompf 1991 publisher record](https://doi.org/10.1016/0040-9383%2891%2990036-4) · [GST §8, p. 2334](https://msp.org/gt/2010/14-4/gt-v14-n4-p13-p.pdf#page=30) · [SPB E02 exact endpoint and markings](../../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/reviews/E02_AK_THICKENING_20261202.md)
 
 Gay–Kirby §4.1 and Lemma 4.7 identify the unmarked smooth five-dimensional thickening of a balanced trivial presentation with the rounded interval product of a four-dimensional realization. Its boundary is the identity double. Here \(H(\mathrm{AK}(3))\cong (K_{3,1}\times I)_{\mathrm{rounded}}\cong D^5\). Product with \(I\) keeps handle indices. For a geometric 2/3 cancellation in dimension five, the 3-handle's attaching sphere meets the paired 2-handle's belt sphere in one transverse point in the four-dimensional level. The direct four-dimensional 2/3 pair therefore gives an auxiliary 2/3 pair in the product handle description. Gay–Kirby's separate example \(x^4=y^5\) corresponds to the adjacent index after renaming generators. Ordinary Andrews–Curtis equivalence, marked relative cancellation and the unmarked \(D^5\) identification are distinct conclusions. [Gay–Kirby §4.1, Lemma 4.7 and Remark 4.9](https://msp.org/gt/2007/11-4/gt-v11-n4-p03-p.pdf#page=21) · [Investigation 14 realization and source scope](../../14_andrews_curtis_and_handle_presentations/references/README.md#rank-two-and-handle-results) · [Investigation 08 protected handle work](../../08_last_circle_proof/03_smooth_handle_cancellation/README.md)
+
+## Reciprocal presentation and descent on 2 December 2026
+
+Prepared for Edward B. Baker III. Lead routing Astra/ultra, with bounded Sol/ultra readers. Serving details unavailable. Base `fd274ac32958007de87788c1a8a3aaa609b6adc0`. Prefixes below identify working input bytes at integration. The register entry is the R03 input before R04/R05 were appended.
+
+| Input | SHA-256 prefix |
+| --- | --- |
+| [RESUME_STABLE_ENDPOINT_AND_AUXILIARY_BELT_20261202.md](../continuation-notes/RESUME_STABLE_ENDPOINT_AND_AUXILIARY_BELT_20261202.md) | `93bed407f28ed3a0` |
+| [REGISTER.md](../research-progress/REGISTER.md) | `3a8356b65aaadab5` |
+| [E07_STABLE_TRANSFER_REPLAY_20261202.md](../reviews/E07_STABLE_TRANSFER_REPLAY_20261202.md) | `0d1e261291a64062` |
+| [E10_SINGLETON_AND_DESCENT_20261202.md](../reviews/E10_SINGLETON_AND_DESCENT_20261202.md) | `ca647b1a4c6362e0` |
+| [self_dual_pole_forms_and_smooth_poincare.tex](../../../master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) | `ed139c4af7d0050a` |
+| [E14_COLUMN.md](../../08_last_circle_proof/03_smooth_handle_cancellation/notes/E14_COLUMN.md) | `229eb68728d3d3e0` |
+| [E17_FINAL_DUAL.md](../../08_last_circle_proof/03_smooth_handle_cancellation/notes/E17_FINAL_DUAL.md) | `e1174e5379714f23` |
+| [E23_UPPER.md](../../08_last_circle_proof/03_smooth_handle_cancellation/notes/E23_UPPER.md) | `f9e40e8b3c30b7fb` |
+| [common_torus.tex](../../08_last_circle_proof/03_smooth_handle_cancellation/manuscript/common_torus.tex) | `7c341e61dc86045c` |
+| [RETURN_E19_RELAXED_DUAL.md](../../08_last_circle_proof/03_smooth_handle_cancellation/research-progress/handoffs/RETURN_E19_RELAXED_DUAL.md) | `b500ec50d6390825` |
+| [RETURN_E20_THREE_FACTORS.md](../../08_last_circle_proof/03_smooth_handle_cancellation/research-progress/handoffs/RETURN_E20_THREE_FACTORS.md) | `02d30bd73031ade5` |
+| [RETURN_E24_LAST_REVIEW.md](../../08_last_circle_proof/03_smooth_handle_cancellation/research-progress/handoffs/RETURN_E24_LAST_REVIEW.md) | `003088ddd3a8cefc` |
+| [FROM_ACM_THREE_POINT_MIXED_RETURN_20261202.md](../research-progress/handoffs/FROM_ACM_THREE_POINT_MIXED_RETURN_20261202.md) | `e3bb6d0af45dd34c` |
+| [THREE_INTERSECTIONS_ON_THE_NATIVE_TRACE_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/notes/THREE_INTERSECTIONS_ON_THE_NATIVE_TRACE_20261202.md) | `69935d81f710c845` |
+
+Orson and Powell, *Mapping class groups of simply connected 4-manifolds with boundary*, Journal of Differential Geometry 131 (2025), 199–275. Definition 2.4 (p. 213) specifies a product diffeomorphism with fixed lateral face. Definition 2.11 and Remark 2.13 give the relative variation and its composition with the absolute-to-relative map. Theorem 3.1(1), p. 219, gives injectivity in the smooth relative pseudo-isotopy category for simply connected compact oriented spin four-manifolds. Here the relative spin group is zero and the relative variation vanishes. A smooth level-preserving path on this exact middle level is a further requirement. [Journal text](https://www.maths.gla.ac.uk/~mpowell/JDG-131-1-a6-Orson.pdf#page=21) · [DOI](https://doi.org/10.4310/jdg/1755544135)
+
+AKMRS §2 and Gabai Theorem 1.2 are used in the inspected versions above. For the embedded disk the prescribed seam is on the reference sphere T. The homotopy moves a proper arc off A in four dimensions. Boundary twists into the moving sheet alter the relative Whitney framing and may add moving-sheet hits. [Powell and Ray, §15.2.2, Figure 15.4](https://people.math.ethz.ch/~dkosanovic/24-FS/DET-book-chapter-15.pdf#page=4) · [E18 construction](../reviews/E18_TWO_PIERCED_GUIDES_20261202.md) · [E20 replay](../reviews/E20_ANCHORED_BAND_DISK_20261202.md)
+
+## The marked stabilization fiber and the reciprocal disk collars
+
+For Edward B. Baker III, 2 December 2026 working session, checkout `fd274ac32958007de87788c1a8a3aaa609b6adc0`. The register hash is the pre-integration R05 text. Master 2 §8 concerns the one-birth minimum and its singleton criterion. ACM supplies both the three-point mixed return and a later HNN argument for its own ordered pair. The new calculations use the reciprocal pair and its own signed meridians.
+
+| Input read | Working SHA-256 prefix |
+| --- | --- |
+| [REGISTER.md](../research-progress/REGISTER.md) | `68510abc1bfc35ed` |
+| [RESUME_DESCENDED_SPHERE_AND_THREE_POINT_TRACE_20261202.md](../continuation-notes/RESUME_DESCENDED_SPHERE_AND_THREE_POINT_TRACE_20261202.md) | `1effaf04e958b742` |
+| [reciprocal_presentation.tex](../manuscript/reciprocal_presentation.tex) | `4188ecf5ef35b050` |
+| [self_dual_pole_forms_and_smooth_poincare.tex](../../../master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) | `ed139c4af7d0050a` |
+| [FROM_ACM_THREE_POINT_MIXED_RETURN_20261202.md](../research-progress/handoffs/FROM_ACM_THREE_POINT_MIXED_RETURN_20261202.md) | `e3bb6d0af45dd34c` |
+| [TO_SHC_GHM_NSV_NATIVE_GUIDES_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/research-progress/handoffs/TO_SHC_GHM_NSV_NATIVE_GUIDES_20261202.md) | `b76c7a202c1f33db` |
+| [NATIVE_WHITNEY_GUIDES_AND_CORNER_SPHERES_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/notes/NATIVE_WHITNEY_GUIDES_AND_CORNER_SPHERES_20261202.md) | `d1e904352d883e6f` |
+| [E12_INDEPENDENT_NATIVE_GUIDE_REPLAY_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/reviews/E12_INDEPENDENT_NATIVE_GUIDE_REPLAY_20261202.md) | `6b157c94f6cab8a6` |
+| [E13_EXTERIOR_AND_TOPOLOGICAL_DISK_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/reviews/E13_EXTERIOR_AND_TOPOLOGICAL_DISK_20261202.md) | `d93ed6af7eaaed9c` |
+| [E14_CORNER_SPHERE_AND_MERIDIAN_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/reviews/E14_CORNER_SPHERE_AND_MERIDIAN_20261202.md) | `9fe7c8e33694c0bb` |
+| [E11_FACTOR_TRACK_20261202.md](../reviews/E11_FACTOR_TRACK_20261202.md) | `45f2bbf74627a5ab` |
+| [E12_NECK_EXCHANGE_20261202.md](../reviews/E12_NECK_EXCHANGE_20261202.md) | `3271c26c7a94c339` |
+| [E13_INTERCHANGE_CLASSES_20261202.md](../reviews/E13_INTERCHANGE_CLASSES_20261202.md) | `bc2fc6d5da4a5689` |
+| [E14_PSEUDOISOTOPY_TRACE_20261202.md](../reviews/E14_PSEUDOISOTOPY_TRACE_20261202.md) | `bfd4395a87efe77b` |
+| [E15_REPLAY_DESCENDED_ENDPOINT_20261202.md](../reviews/E15_REPLAY_DESCENDED_ENDPOINT_20261202.md) | `2d528ef7e1d7315a` |
+| [E16_RECIPROCAL_WHITNEY_20261202.md](../reviews/E16_RECIPROCAL_WHITNEY_20261202.md) | `cebc0f42ea11188e` |
+| [E17_ACM_THREE_POINT_INTAKE_20261202.md](../reviews/E17_ACM_THREE_POINT_INTAKE_20261202.md) | `68da8de6609ee74e` |
+| [E18_TWO_PIERCED_GUIDES_20261202.md](../reviews/E18_TWO_PIERCED_GUIDES_20261202.md) | `461a15d7832982a1` |
+| [E19_DESCENDED_SINGLETON_20261202.md](../reviews/E19_DESCENDED_SINGLETON_20261202.md) | `f06497590e35dff3` |
+| [E20_ANCHORED_BAND_DISK_20261202.md](../reviews/E20_ANCHORED_BAND_DISK_20261202.md) | `34caef5feb517f26` |
+| [E21_INTEGRATED_ENDPOINT_REPLAY_20261202.md](../reviews/E21_INTEGRATED_ENDPOINT_REPLAY_20261202.md) | `3a1b7ca3c4c33838` |
+
+Giansiracusa, arXiv:math/0510599v4, Propositions 3.1 and 3.7 and Lemma 3.6, gives the boundary-twist capping kernels for connected sums of sphere products. Gabai, Theorem 1.2, needs a common geometric dual to the two homotopic embedded spheres. The normal-circle tubes and Whitney twists use the smooth local models of Singh §2.2 and Powell–Ray §15.2.2. Orson–Powell’s stable mapping class computation allows an unspecified number of stabilizations. The specific additional-birth statement here uses the two compatible plumbing exchanges. [Giansiracusa](https://arxiv.org/pdf/math/0510599#page=11) · [Gabai](https://web.math.princeton.edu/facultypapers/Gabai/Light.Bulb.pdf) · [Singh](https://arxiv.org/pdf/2111.15658#page=8) · [Powell–Ray](https://doi.org/10.1093/oso/9780191876929.003.0015) · [Orson–Powell](https://doi.org/10.4310/jdg/1755544135)
+
+Launch receipt for R06–R08. The selected lead remained GPT-6.2 Astra/ultra. The six existing readers were originally launched with the explicit model and effort arguments GPT-6.2 Sol/ultra. Each new finite assignment resumed its reader under that launch. Reader headers that describe inheritance from the lead are inaccurate as descriptions of the launch arguments. Neither the reader nor lead has an independent serving-variant or effort readout. The local Git baseline and working input hashes above identify the scientific inputs separately.
+
+## Relative braid and framed sweep on 3 December 2026
+
+For Edward B. Baker III, checkout `fd274ac32958007de87788c1a8a3aaa609b6adc0`. The GHM register hash below is the R08 input. The individual readers resumed their explicitly selected Sol/ultra configurations on disjoint finite requests. The selected lead remained Astra/ultra. Serving variant, effort and tier were unavailable independently. The earlier launch clarification applies to the new review headers.
+
+| Working input | SHA-256 prefix |
+| --- | --- |
+| [REGISTER.md](../research-progress/REGISTER.md) | `a107849c585082df` |
+| [RESUME_PLUMBING_COMPONENT_AND_SECONDARY_DISKS_20261202.md](../continuation-notes/RESUME_PLUMBING_COMPONENT_AND_SECONDARY_DISKS_20261202.md) | `bceb574a460834c5` |
+| [plumbing_minimum.tex](../manuscript/plumbing_minimum.tex) | `de2de3702d0817c3` |
+| [anchored_disk_intersections.tex](../manuscript/anchored_disk_intersections.tex) | `5abd3a2555f7663f` |
+| [self_dual_pole_forms_and_smooth_poincare.tex](../../../master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) | `ed139c4af7d0050a` |
+| [REGISTER.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/research-progress/REGISTER.md) | `0b2df0f167f2f3ea` |
+| [E11_DUAL_TUBE_REPLAY_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/reviews/E11_DUAL_TUBE_REPLAY_20261202.md) | `9bc623320ee8e994` |
+| [NATIVE_WHITNEY_GUIDES_AND_CORNER_SPHERES_20261202.md](../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/notes/NATIVE_WHITNEY_GUIDES_AND_CORNER_SPHERES_20261202.md) | `d1e904352d883e6f` |
+| [E22_TRIPLE_EXTERIOR_20261202.md](../reviews/E22_TRIPLE_EXTERIOR_20261202.md) | `26d2338ef8c0348a` |
+| [E23_DOUBLE_POINTS_AFTER_CLEARANCE_20261202.md](../reviews/E23_DOUBLE_POINTS_AFTER_CLEARANCE_20261202.md) | `93daff64184a710a` |
+| [E24_STABILIZATION_FIBER_20261202.md](../reviews/E24_STABILIZATION_FIBER_20261202.md) | `6bb228096742b1ed` |
+| [E25_ARC_TRACK_LEDGER_20261202.md](../reviews/E25_ARC_TRACK_LEDGER_20261202.md) | `b6e3b4e5d56312c4` |
+| [E26_LOCALIZATION_AND_SWAPS_20261202.md](../reviews/E26_LOCALIZATION_AND_SWAPS_20261202.md) | `86239e621a371ed1` |
+| [E27_SECONDARY_GUIDE_REPLAY_20261202.md](../reviews/E27_SECONDARY_GUIDE_REPLAY_20261202.md) | `b3fa0a3b222231ea` |
+| [E28_THREE_DISK_ENDPOINT_REPLAY_20261202.md](../reviews/E28_THREE_DISK_ENDPOINT_REPLAY_20261202.md) | `09feaafda31e5a04` |
+| [E29_LOCALIZED_MINIMUM_20261202.md](../reviews/E29_LOCALIZED_MINIMUM_20261202.md) | `bd92fdb8193aa9ab` |
+| [E30_POINT_PUSHED_SECONDARY_20261202.md](../reviews/E30_POINT_PUSHED_SECONDARY_20261202.md) | `1d6fb06352f88161` |
+| [E31_SECONDARY_DISKS_20261202.md](../reviews/E31_SECONDARY_DISKS_20261202.md) | `130f768102a09bca` |
+| [E32_COMPRESSED_CORNER_TORUS_20261202.md](../reviews/E32_COMPRESSED_CORNER_TORUS_20261202.md) | `9553ee6b16a4c00e` |
+| [E33_COMPLETION_AND_PUSH_REPLAY_20261202.md](../reviews/E33_COMPLETION_AND_PUSH_REPLAY_20261202.md) | `5d2b98e04ada588e` |
+| [E34_CORNER_TUBING_REPLAY_20261202.md](../reviews/E34_CORNER_TUBING_REPLAY_20261202.md) | `84735f67cdc85e3d` |
+| [E35_INTEGRATED_PLUMBING_AND_DISKS_20261202.md](../reviews/E35_INTEGRATED_PLUMBING_AND_DISKS_20261202.md) | `c23f7a8a7baf27a5` |
+| [E36_TWO_BIRTH_EXCHANGES_20261202.md](../reviews/E36_TWO_BIRTH_EXCHANGES_20261202.md) | `af9dfaf81c1c9dda` |
+| [E37_TWO_BIRTH_REPLAY_20261202.md](../reviews/E37_TWO_BIRTH_REPLAY_20261202.md) | `b49af473515bee5d` |
+| [E38_RECIPROCAL_CORNER_EXTERIOR_20261202.md](../reviews/E38_RECIPROCAL_CORNER_EXTERIOR_20261202.md) | `1d8cc20d8b7b7e0d` |
+| [E39_RECIPROCAL_MERIDIAN_REPLAY_20261202.md](../reviews/E39_RECIPROCAL_MERIDIAN_REPLAY_20261202.md) | `05dde944c8bdc63b` |
+
+Krannich–Kupers, proof of Theorem A, equation (2), provides the restriction fibration for parametrized born tubes. Its filling operation is used at one specified stage. Gay §§1–2 gives the relation between parametrized spheres, their normal gauges and surgery. Giansiracusa, Lemma 3.6 and Propositions 3.1, 3.7, supplies the two-mark spin and capping comparison. The Whitney and fiber energy calculations are worked out in the assigned reviews. The grope assertion uses finite products of commutators with literal boundary maps. [Krannich–Kupers](https://doi.org/10.1112/blms.70009) · [Gay](https://arxiv.org/pdf/2102.12890) · [Giansiracusa](https://arxiv.org/pdf/math/0510599#page=10) · [Freedman–Teichner](https://math.berkeley.edu/~teichner/Papers/Freedman2.pdf)

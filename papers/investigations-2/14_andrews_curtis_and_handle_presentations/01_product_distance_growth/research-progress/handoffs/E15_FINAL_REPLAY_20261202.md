@@ -1,0 +1,5 @@
+# E15 final non-author replay
+
+2 December 2026, New York, for Edward B. Baker III with OpenAI Codex. Same source HEAD fd274ac32958007de87788c1a8a3aaa609b6adc0 plus E12 and E14, selected lead gpt-6.2-astra/ultra, helper configured gpt-6.2-sol/ultra, service metadata unavailable. [Register](../REGISTER.md).
+
+One bounded execution on two new refinements proposed by different readers. Independently review the [symbolic quotient, wreath root and fixed finite list after specialization](../../reviews/E12_IMPASSE.md) and [explicit coefficient improvement to three times the defect per product](../../reviews/E14_CHANGE_COUNTS.md). Verify both for the literal domains, including the possible labelled reversal in the tree proof, normalization at the reduced exit and on the original path for three returning-slot changes (exchange names in the proof only). Do not assume arbitrary conjugators lift to the symbolic group. Scope the result to its actual proof if any deduction fails. Write only reviews/E15_FINAL.md. No graph searches or new hypotheses. End upon explicit agreement or first discrepancy.

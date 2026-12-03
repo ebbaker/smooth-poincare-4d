@@ -1,0 +1,269 @@
+\subsection{Descent of the braid and the horizontal disk test}
+\label{sec:relative-braid}
+
+Write \(M_2=Y\#(\sphereprod)\), \(M_3=M_2\#(\sphereprod)\) and
+\(N_1,N_2\) for the two born plumbings. Keep the old chart \(j\),
+the protected \(K\), the old cap \(J\), and denote the second birth
+ball in \(M_2\) by \(J_2\). The proof of
+Proposition~\ref{prop:third-factor} gives more information about
+which part of its isotopy would have to descend.
+
+\begin{proposition}\label{prop:braid-loop}
+Use capital letters \(P_0,Q_0,R\) for the actual symmetric exchanges
+with components \(p,q,r\). Let \(i:N_2\hookrightarrow M_3\),
+\(i_1=R^{-1}i\) and \(Z=RP_0R\). One may choose a path of
+parametrized old plumbings \(\zeta\) from the source plumbing to the
+target plumbing in the complement of \(N_2\), for which the residual
+loop in the braid proof is
+\[
+                 \omega=Z\big(\overline\zeta*(R^{-1}\zeta)\big).
+\]
+Here concatenation runs from left to right. The endpoint of an ambient
+lift of \(\omega\), capped in the fixed chart \(J_2\), represents
+\(\kappa\). For this placement \(\kappa=1\) precisely when the
+restriction of this loop to one parametrized born factor sphere is
+the restriction of an ambient loop up to based homotopy. A sufficient
+condition for \(\rho\le3\) is that, modulo such ambient loops, the
+framed core loop is supported in the second born summand and a
+connecting collar to a small ball on the \(M_2\) side.
+\end{proposition}
+\begin{proof}
+In each comparison of two braid words, track the three parametrized
+capped balls in its connector. On either outer nucleus the two words
+give the same two cap motions in the same order, with a different
+waiting time. The paths and their inverse restrictions agree there
+after matching the inner parametrizations. In the quotient motion
+of the three balls the center paths have no pure braid in dimension
+four. Relative to the outer collar only the middle ball can carry
+a nonzero frame loop. Kill its boundary twist on the middle
+once-punctured product, away from both end nuclei. Equivalently use
+isotopy extension on the ball traces to absorb their null loops
+before regluing. Thus the two braid comparisons can have stationary
+forward and inverse restrictions on the two outer parametrized nuclei.
+The two comparisons share the same \(R\).
+
+Let \(\mathcal F=\Diff^+(M_3\ \mathrm{rel}\ K,N_2)\), using
+collared sets. Capping the \(N_2\) exterior identifies its components
+with the twice-marked group of \(M_2\) relative to \(K,J_2\).
+Choose an old-side representative \(E\) of \(\kappa\), fixing
+\(N_1,N_2\) and commuting literally with \(R\). Its class in
+\(\mathcal F\) can be made \([P_0Q_0^{-1}]\) by the possible
+two-ball twist at \(K\), supported away from \(R\). Both original
+exchanges square to the identity in components already off \(J_2\).
+There are therefore paths in \(\mathcal F\)
+\[
+ Q_t:Q_0\leadsto E^{-1}P_0,\qquad
+ U_t:E^{-1}P_0E^{-1}\leadsto P_0.
+\]
+Put \(\zeta(t)=Q_t^{-1}i_1\). Its ends are on the two actual old
+plumbings and are fixed by \(R^{-1}\). The path
+\(Q_t R Q_t\) followed by \(U_t R P_0\) runs from \(Q_0RQ_0\) to
+\(P_0RP_0\), with inverse \(i\)-track \(\zeta\) then a constant.
+The path \(R Q_t R\) runs from \(RQ_0R\) to \(E^{-1}Z\), with
+inverse track \(R^{-1}\zeta\). Start at \(Z\), use the reversed
+\(P_0\) braid, the reversed first path, the \(Q_0\) braid and the
+second path, ending at \(E^{-1}Z\). Calling this concatenation
+\(W_t\), the path \(ZW_t^{-1}\) starts at the identity, ends at
+\(E\), and has the asserted trace on \(i\). This calculation keeps
+the substitutions as well as the two braids.
+
+For a product normal tube of one core, restrict this same path.
+In the isotopy-extension fibration the fiber consists of maps
+fixing the parametrized tube. The connecting class is the endpoint
+component of a lift starting at the identity. Surgery on the core replaces its
+tube by \(S^1\times D^3\) and recovers \(M_2\) in the original
+product chart. The surgered lift endpoint has class \(\kappa\),
+since \(E\) fixes \(N_2\) and changes only the exterior. An ambient
+trace can be subtracted from the lift, making the tube track
+stationary after homotopy. If only the parametrized core is used,
+the normal gauge loops reduce to
+\(\pi_1\operatorname{Map}(S^2,SO(2))=\mathbb Z\).
+For a winding \(k\), the rotation by \(2\pi k t\) extends by the
+same rotation on the \(S^1\) of \(S^1\times D^3\). At \(t=1\)
+the filling rotation has returned to the identity, killing the seam
+twist after surgery.
+This is the finite-stage restriction and filling construction of
+\href{https://doi.org/10.1112/blms.70009}{Krannich--Kupers,
+proof of Theorem~A, equation~(2)}.
+
+Conversely, if \(\kappa=1\), the twice-marked lift could a priori
+differ by the \(K\)-twist. The relative spin difference of each
+of \(P_0,Q_0\) vanishes on an arc joining \(K,J_2\). For each
+exchange its two-nucleus support has connected boundary and connected
+exterior containing the two balls, so one may choose that arc and
+its germ fixed. All such arcs give the same relative spin evaluation
+in the simply connected \(M_2\). The nontrivial two-mark twist has
+evaluation one (\href{https://arxiv.org/abs/math/0510599}
+{Giansiracusa, Lemma~3.6 and Proposition~3.7}). Their product lift
+has evaluation zero. Thus \(E\) is already trivial in \(\pi_0\mathcal F\),
+and a return path in \(\mathcal F\) closes the lift to an ambient loop.
+Finally, a framed core loop supported in the indicated punctured
+product with collar lifts there by isotopy extension. Its support
+after factor surgery is a standard four-ball, giving the last
+claim by Theorem~\ref{thm:localized-minimum}. The proof does not
+locate \(\zeta\) outside the support of \(R\).
+\end{proof}
+
+\paragraph{The actual midpoint.}
+Set \(\gamma(t)=Z\zeta(t)\) and \(\lambda=ZR^{-1}Z^{-1}\).
+The loop is \(\bar\gamma*(\lambda\gamma)\). The two paths compared
+in the same time direction agree as parametrized embeddings on the
+whole inverse image of a neighborhood of the stationary \(N_2\),
+including its framed collar: \(Z^{-1}(N_2)=N(C,A)\) and \(R\)
+is the identity there. In particular each contact with a stationary
+dual is retraced at the same physical point, with the same disk
+germ. The midpoint reads
+\[
+\begin{array}{c|cc}
+ &\text{stationary }V_2&\text{stationary }U_2\\ \hline
+ \text{moving }Z(B)&5^+,4^-& Z(B\cap C)\\
+ \text{moving }Z(T)&\varnothing&2^+,1^-
+\end{array}
+\]
+because \(Z(A,C)=(V_2,U_2)\). The undetermined entry is an
+intersection of the actual old spheres. If one first prepares
+ACM's three-point \(B_3\), the first count in the rebuilt path is
+\(2^+,1^-\). On the original first core four more opposite pairs
+die than are born in a generic half-path from midpoint to base.
+On the second core the corresponding difference is one. Additional
+births and deaths can occur. Cutting the midpoint \(Z(T)\) at the
+three transverse disks on stationary \(U_2\) leaves an exterior
+pair of pants. Its oriented meridian circles have total degree of
+absolute value one in the \(S^1\) of the surgery piece. They cannot
+be filled by an oriented 2-chain in that piece alone.
+
+At any time transverse to the stationary dual sphere \(D\), remove
+a sufficiently thin common tube of \(D\) and the protected ball.
+The two exterior punctured spheres are homotopic as maps rel their
+common boundary collars. Indeed the exterior \(X\) is simply
+connected, since the punctured other born factor kills the meridian
+of \(D\). The map on \(H_2\) into the uncut ball exterior is
+injective by the Thom isomorphism and \(H_1(D)=0\). Gluing the two
+exterior maps with opposite orientations gives a cycle mapping to
+the difference of the closed classes, which is zero. By Hurewicz
+and relative obstruction theory on the two-dimensional punctured
+sphere, this is precisely the obstruction to boundary-relative
+homotopy. The conclusion holds separately at regular times.
+
+The fixed comparison \(\lambda\) exchanges the other two
+hyperbolic summands on homology. To replace it by an ambient loop
+one needs a comparison of the exterior portions of the moving core,
+including the boundary changes at tangencies. For example, suppose
+a based ambient loop \(\beta_t\), fixed on the stationary tube,
+satisfies \(\beta_t\gamma(t)=\lambda\gamma(t)\) on the chosen core.
+The square \((t,s)\mapsto\beta_t\gamma(s)\) then identifies
+\(\bar\gamma*(\lambda\gamma)\) up to based homotopy with the trace
+of \(\beta\) on that core. Proposition~\ref{prop:braid-loop}
+would give descent. The signed midpoint and the equality of all
+local germs leave precisely the exterior comparison in this test.
+
+\paragraph{A necessary condition for a singleton.}
+In this native chart \(\rho=1\) implies \(\kappa=1\).
+Indeed the descended singleton test provides \(d\) in the specified
+fiber with \(d(T)\) isotopic to \(A\). Correct \(d\) within its
+component to match \(T\) to \(A\). Its image of \(B\) and \(C\)
+are now homotopic spheres with the actual common dual \(A\).
+Align their crossings, apply the relative light-bulb theorem and
+straighten the ordered germs. Both marked balls can be held as
+in Proposition~\ref{prop:descended-endpoint}. This gives an old
+paired comparison \(b\) with \(\sigma[b]=\kappa\).
+
+For any such ordered comparison one has
+\(\sigma[b]q\sigma[b]^{-1}=p\).
+To verify naturality, match the collared plumbing parametrizations
+by shrinking into the matched germs and expanding in the target
+chart. The two symmetric connectors now join the same two plumbings.
+Their exterior off \(K\) is simply connected by van Kampen, since
+both removed plumbings are simply connected with \(S^3\) boundaries.
+Move the ports on their outer collars and isotope the connecting
+arcs rel germs by general position. In the common connector choose
+one cap chart comparison and transfer it to the second cap by the
+mutually inverse exchange maps. The capped quotient fixes both
+parametrized balls and is isotopic to the identity in the outer
+ball. Its two possible frame twists die on the attached punctured
+products. This proves naturality for the symmetric exchanges used
+here. Substituting \(\sigma[b]=\kappa\) and \(p=\kappa q\) gives
+\(\kappa=1\). Equivalently a singleton exists precisely when an old
+paired comparison has trivial one-step extension: in the reverse
+direction the extension itself is an eligible endpoint fixing the
+birth pair. Triviality of \(\kappa\) alone supplies the three-point
+exchange. If \(\kappa\) has ball support it is central, by moving
+oriented support charts, so \(p\kappa p^{-1}=\kappa^{-1}\) gives
+\(\kappa^2=1\). In particular, if the native ball-supported class
+is nontrivial, the unrestricted one-birth minimum is exactly three.
+
+\paragraph{Counting the full exterior of \(T\).}
+For any transverse \(d\) in the fiber write
+\(a_i=\geom{C}{d(D_i)}\), \(b_i=\geom{C}{d(E_i)}\) for the three
+actual disks and their complementary caps, oriented together with
+the signs of \(T\). Let \(p_T=\geom{C}{d(\Pi)}\) for the exterior
+pair of pants, and \(m=p_T+\sum a_i\). Arrange the seams off \(C\).
+The signed difference of \(\Pi\) and the union of the caps bounds
+in the original complementary ball. It still bounds after removing
+the two marked balls, since the second homology there vanishes.
+Consequently \(\Delta=\sum b_i-p_T\) is even, with excess
+\(\Delta/2\) in each sign. A singleton on any capped fiber gives
+ball support by the common-dual argument regardless of the support
+of \(d\). If \(\kappa\) has no ball support, \(a_i+b_i\ge3\) for
+every \(i\), giving
+\[
+                  m+\Delta\ge9.
+\]
+Thus a five- or seven-point representative outside the localized
+test would require at least four or two excess cap hits, respectively.
+The singleton case is already ruled out under this hypothesis.
+Interior-disjoint shallow caps do not force the excess to vanish.
+For this example choose boundary-parallel caps on split spanning
+disks of the three seam circles on \(\partial P\), pushed shallowly
+into the complementary ball off the pants and both marked balls,
+with agreed boundary before rounding. This choice can change cap
+counts for a previously placed \(d\). Starting with the identity map, use independent local
+fingers on a disk or its shallow cap to add opposite pairs while
+keeping \(\Pi\) fixed. Choosing one finger for each capped sphere
+realizes \((m,\Delta)=(3,6),(5,4),(7,2)\) as disk counts in the
+identity component. Identifying that component with the native fiber
+would require \(\kappa=1\).
+
+\paragraph{A transverse disk in the \(A\)-arm.}
+For \(d\) supported in the thin plumbing, orient the capped
+\(F_z=D_z\cup E_z\) as \(A\). Set \(f_z=\operatorname{pr}_y
+\circ d|D_z\) in the fixed smooth product metric. For regular
+\(y\) in an exterior patch \(O\subset S^2_y\setminus D_y\)
+the fixed cap meets the horizontal sphere once positively. Thus
+the positive and negative preimage counts on \(D_z\) are equal.
+If \(\int_O n_-(y)\,dA<|O|\), a regular slice misses the actual
+transported disk. The horizontal dual in the proof of
+Theorem~\ref{thm:localized-minimum} then gives an eligible three-point
+endpoint. One can take a patch whose slices miss both marked balls,
+or use the horizontal dual first on the closed product and restore
+the marks by the capping argument. By the area formula, absence of
+ball support implies, on every such fiber,
+\[
+  \tfrac12\int_{D_z}|Df_z|_{\rm HS}^2\ge2|O|,\qquad
+  \|Df_z\|_{L^p(D_z)}\ge2\sqrt{|O|}\,|D_y|^{1/p-1/2}
+  \quad (2\le p<\infty).
+\]
+Indeed \(\int_{f_z^{-1}(O)}|\det Df_z|\ge2|O|\) and
+\(|Df_z|_{\rm HS}^2\ge2|\det Df_z|\). H\"older gives the last
+inequality. Keeping a positive-area \(O\) in one fixed product
+metric, a uniformly bounded \(L^p\) estimate for \(p>2\) on
+eligible fibers with \(|D_y|\to0\) would therefore suffice.
+
+There is a finer obstruction for a fixed placement. Take \(O\)
+to be a closed disk transverse at its boundary. Each connected
+component \(S_j\) of \(d(D_z)\cap(D_x\times O)\) has boundary
+on \(D_x\times\partial O\), with separate relative degree \(v_j\).
+Every transverse proper horizontal comparison disk representing the horizontal
+generator with boundary on \(\partial D_x\times O\) meets these
+components at least \(\sum_j|v_j|\) times, by relative intersection
+on the two complementary boundary faces. This applies also when
+the comparison disk bends. For a smooth control, push a patch of
+\(D_z\) across a three-ball formed from a short interval in \(D_x\)
+times an exterior \(y\)-disk, joined to the patch by a thin
+three-dimensional handle inside the \(C\)-tube. Extend the patch
+isotopy off both marks. The resulting two full product faces in
+the arm have degrees \(+1,-1\). They saturate the slice
+multiplicity bound and prevent clearance by changes confined to
+the arm with its faces fixed. Neither the degrees nor an upper
+energy estimate for a representative of the native \(\kappa\)
+have been obtained.

@@ -1,5 +1,9 @@
 # Relative handle moves and word lifts · SP4-ACM
 
+**3 December 2026.** On the original three-point pair, disjoint framed secondary disks pass through every missing donor and core cap while preserving the two physical piercings on the first primary. Their remote intersections with the old core are the remaining smooth test. [Proof](notes/SMOOTH_DONOR_CAP_PASSAGES_AND_TWISTED_CORDS_20261203.md) · [Current continuation](continuation-notes/RESUME_RETAINED_CORE_AFTER_DONOR_PASSAGES_20261203.md)
+
+**Working result, 2 December 2026.** One split even birth, a protected framed upper isotopy, two mixed slides and a geometric old-upper/born-lower death return this trace with three actual points on the old lower belt. Three is the exact minimum for the native upper with one \(T\)-point. The original singleton remains open. [Proof](notes/THREE_INTERSECTIONS_ON_THE_NATIVE_TRACE_20261202.md) · [Cut and word comparison](notes/E02_MOVIE_AND_BASED_ENDPOINTS_20261202.md) · [Closing note](continuation-notes/CLOSING_THREE_POINT_MIXED_RETURN_20261202.md)
+
 Can one local even 2/3 birth, framed slides, and one geometric death pairing an old handle with a born handle return the original signed minus Miller–Schupp trace to a single middle pair with at most seven intersections? The starting upper representative meets the old belt nine times. The child prepares marked candidates for the geometric owner, extracts word readings where the charts support them, and compares the geometric and ordinary Andrews–Curtis moves on their actual endpoints.
 
 [Overview](research-overview/OVERVIEW.md) · [Plan and first contest](research-plan/PLAN.md) · [Sole live register](research-progress/REGISTER.md) · [Sources](references/README.md) · [Activation prompt](continuation-notes/ACTIVATE_20261202.md) · [History](DRAFT_HISTORY.md)

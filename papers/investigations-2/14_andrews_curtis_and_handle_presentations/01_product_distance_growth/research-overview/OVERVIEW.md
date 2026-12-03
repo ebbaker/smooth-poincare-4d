@@ -13,3 +13,7 @@ The parent obtains the upper bound \(d(k)\le 2|k|\) by holding \(H\), using the 
 3. How do proposed uniform estimates compare with the sharp controls at \(0,\pm1,\pm2,\pm3\)? Check the estimates on these literal ordered endpoints and declare the signs covered by any formula. When a checked \(k=4\) result is available from SP4-ACS, it can extend the set of controls by handoff. [SP4-ACS register](../../02_six_product_paths/research-progress/REGISTER.md)
 
 A family-level result concerns distance in this graph. A native presentation, a stabilization or a smooth recognition consequence needs its own comparison hypotheses and an owner handoff. [Parent continuation](../../continuation-notes/ACP_GROWTH_SIX_PRODUCTS_AND_NATIVE_MOVES_20261202.md) · [Series rules](../../../README.md)
+
+## Result of the activation
+
+The full ordered distance diverges at least logarithmically in both signs. A reversible logarithmic construction reaches the literal second word with first slot equal to \(y\). Restoring \(H\) from there and returning the same long partner defines a distance of the same asymptotic order as the original question. That remaining order is open. ACS supplies the additional exact value at positive four. [Register](../research-progress/REGISTER.md) · [Literal path and reduction](../notes/B05_LITERAL_PARTNER.md) · [First unclosed word equations](../notes/B07_FOUR_CHANGES.md)

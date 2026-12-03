@@ -1,0 +1,35 @@
+# Unregistered partial public record for the native Whitney guides
+
+For Edward B. Baker III. The verified current runtime thread ID is 6b10f707-45b0-83ea-88e0-a53745ccc0c0. The repository source diagnostic returned unavailable and the supported application reader failed. Native title, original message timestamps and current turn ID were unavailable. This is a manually retained excerpt of visible public text, outside the registered archive. The heading describes the task. It is not a verified conversation title.
+
+## User
+
+Resume sustained SP4-ACM in papers/investigations-2/14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/ from continuation-notes/RESUME_NATIVE_THREE_POINT_WHITNEY_GUIDE_20261202.md. Read the sole register through R02, the three-point proof and E04/E06/E08, the latest SHC and GHM handoffs, and GHM R04–R05 and E16–E20. Retain my selected GPT-6.2 Astra/ultra lead. Use bounded GPT-6.2 Sol/ultra helpers on frozen disjoint tasks and independent replays. Record the settings actually available and the input versions.
+
+Work on the original pair \((A,B_3)\). Keep the protected puncture, both ordered end collars and the unpaired positive \(A\)-crossing. Allow \(T\)-crossings to change. Begin with the positive \(b_1\) disk and negative \(b_2\) disk. Freeze the arc on \(B_3\), the return on \(A\), their based push-offs, the boundary framing and opposed predictions. Derive the guide word with its winding from the actual placement. Seek an embedded framed Whitney disk with interior and thickening clear of \(A,B_3\). Track all \(T\)-piercings and every \(B_3\)-hit through the boundary isotopy and framing correction. If the guide fails, test the other positive disk or a new received mixed pivot. Record which placement the failure excludes. Keep GHM's reciprocal pair \((C_3,T)\) and its fixed-level minimum \(\rho\) at their proved scopes.
+
+For a successful move, replay the remaining singleton, frame, puncture, both end maps and inverse. Return the protected framed comparison to \(C_3\), or an extending identification supplying the singleton on the original \(A\), to SHC. Return the movie to GHM and marked recognition to NSV. If a common based free survivor chart arrives, pursue its endpoint and checkpoint comparisons with SPB and ACP. Route numerical certificates through CERT with frozen caps and formal statements through the formalization owner. Continue through ready alternatives, obtain a non-author replay of a milestone or a scoped impasse, maintain the sole ACM register and authentic public capture, and leave edits uncommitted.
+
+## Assistant commentary
+
+I’ll reconstruct the two boundary arcs from the recorded band placements and check what survives the framing correction. I’ll keep the original pair and GHM’s reciprocal pair separate throughout the calculation.
+
+Both band guides now have a sharp count in the relaxed problem. At zero winding each disk needs two \(T\)-piercings. They have opposite signs on the first guide and the same sign on the second. I’m checking whether clearing the remaining \(B_3\)-hits preserves embeddedness, and whether the two signs lead to different repair options.
+
+The first guide does admit a locally flat Whitney disk with the prescribed attaching data when \(T\)-intersections are free. On the smooth side, I tested a specific sphere made from two parallels of \(T\). Its complement detects why that sphere cannot clear either zero-winding guide. I’m integrating the two arguments with their different conclusions for the original trace.
+
+## Further user request, publicly visible on the resumed turn
+
+Resume sustained SP4-ACM on the original \((A,B_3)\) after R03–R04 and E09–E14. Read the new proof, the SHC/GHM owner returns and their current registers. Hold the puncture, both ordered collars, the unused positive foot and the achieved Whitney boundary framing. The first zero-winding guide requires two opposite physical \(T\)-piercings. The alternate requires two alike, or two opposite at winding two. Each achieved even germ bounds a locally flat framed disk in the two-sheet exterior with \(T\) free. Seek the smooth relative disk. Prefer an actual new embedded secondary disk through the removed donor-cap patch with its cap center, B-sheet and full tube controlled, or a new smooth dual and its meridian calculation. A simple \(B_3\) cord crossing the tested guide once with the indicated face groups fails at the two zero windings and at alternate winding two. For a multiply crossed cord, first freeze its native arcs, cut the pushed-off guide at every crossing of the Seifert hypersurface, read all base intervals in the marked \(Q\), and check each HNN pinch and the surviving meridian equation. For an untested winding retain the literal based edge generators and compare the forced powers, including the endpoint basings. Test the alternate protected positive disk independently. Report an achieved smooth singleton, its frame, puncture, two end maps and inverse to SHC/GHM/NSV. Check any new free survivor chart with SPB/ACP. Keep topological disk embedding, smooth pair cancellation and GHM’s fixed-level minimum distinct. Use the selected lead and bounded independent readers, route capped numerical work and formal statements to their owners, maintain this sole register and authentic chat capture, and leave edits uncommitted.
+
+## Assistant commentary on the resumed turn
+
+I’ll check the latest owner returns for a cap or dual with enough placement data to test. I’ll then trace the guide on the original sheets, keeping its boundary framing and the unused crossing fixed.
+
+For the original once-crossed cord, the based edge calculation now excludes every integer winding on both guides. I’m testing a different construction through the missing donor cap. It lets us prescribe where a secondary disk crosses the cap and the full tube, while checking its intersections with the rest of the primary disk separately.
+
+The direct secondary disks now pass through the deleted cap patches with their tube intersections controlled. On the first guide, a change of the return arc may also preserve the two original physical \(T\)-piercings. An independent reader is checking the endpoint paths and signs. The remaining smooth obstruction is intersection with the retained part of the primary disk.
+
+The independent replay confirms the changed first guide. Each secondary disk crosses every restored donor cap twice, both times negatively, and misses physical \(T\). The resulting primary still has exactly its original two \(T\)-points. I’ve also checked why concentrating the remaining core intersections in a small ball does not remove them there.
+
+Joining two opposite hits along their actual secondary disk still does not cancel them inside a neighborhood of the two sheets. They meet different lifts of that disk in the universal cover. I’m checking which of those distinctions survive in the larger native exterior with the cap and framing collars held fixed.

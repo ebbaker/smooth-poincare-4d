@@ -1,0 +1,282 @@
+\subsection{A reciprocal three-point presentation of the same trace}
+\label{sec:reciprocal-presentation}
+
+Set \(C=C_3\). There are two different ways to compare middle levels here.
+A smooth ambient isotopy gives an endpoint in the definition of \(\rho\).
+A diffeomorphism of the five-dimensional product between regular levels
+can also be used to choose a new height function on the same trace. The
+following construction computes the upper attachment in the latter case.
+
+\begin{proposition}\label{prop:reciprocal}
+On the original signed trace there is a presentation with one lower and one
+upper handle whose middle-level spheres, in an oriented identification with
+the old \(Y\), are respectively \(C,T\). Their three intersections have signs
+\(+,+,-\). The change uses the existing end collars, the fixed coordinate
+puncture and the framed tubes of the one even birth. In particular the
+unrestricted minimum geometric count among rank-one presentations of this
+trace is either one or three.
+\end{proposition}
+\begin{proof}
+The positive transverse pair \((B,T)\) has a regular neighborhood
+diffeomorphic to the plumbing of two trivial oriented disk bundles at one
+point. This is a punctured \(\sphereprod\), as seen from the neighborhoods
+of its two factor spheres. The same description holds for \((C,A)\) and
+\((U,V)\). Use the corresponding ordered product charts at the crossing and
+oriented framings on the sheets. For either old pair, connect its neighborhood
+to the birth neighborhood by a thin neck along an arc off the protected
+ball. An orientation-preserving diffeomorphism of their boundary connected
+sum interchanges the two plumbings, taking the ordered cores and their disk
+germs to one another. For example, write the joining region as a four-ball
+with two inner balls removed. Exchange equal inner balls by a half-turn
+cut off at the outer boundary, using round, compatibly parametrized inner
+balls. Undo the rotation in their collars. For preassigned boundary
+charts the remaining orientation-preserving seam map can be interpolated
+in the collar by the connectedness of \(\mathrm{Diff}^+(S^3)\) \cite{Hatcher1983Smale}. This
+permutes the two labeled pieces and extends by the identity outside.
+The two exchanges are constructed separately. Their supports may overlap.
+
+Denote the resulting maps by \(s_B,s_C\). Both take the first old core
+to \(U\) and the second to \(V\), and vice versa. Thus both act on integral
+homology by the same permutation of the two ordered hyperbolic bases.
+The map \(h=s_C^{-1}s_B\) acts trivially there. In the actual charts,
+\[
+ h(B)=C,\qquad h(T)=A,\qquad D=h(V)=s_C^{-1}(T),\qquad
+ A\cap D=\varnothing,\qquad U\cap D=s_C^{-1}(C\cap T).
+\]
+Indeed \(s_C(A)=V\) misses \(T\), and \(s_C(U)=C\). Shrinking the tubes
+preserves their frames and all three intersection signs.
+
+Remove the interior of a slightly enlarged protected ball. The resulting
+\(X\) is compact, simply connected, oriented and spin with boundary \(S^3\).
+Hence \(H^1(X,\partial X;\mathbb Z/2)=0\), and the natural map
+\(j:H_2(X;\mathbb Z)\to H_2(X,\partial X;\mathbb Z)\) is an isomorphism.
+The Poincar\'e variation \(\Delta_h\) satisfies \(\Delta_h j=1-h_*=0\).
+The smooth case of Orson--Powell, Definition~2.11 and
+\href{https://doi.org/10.4310/jdg/1755544135}{Theorem~3.1(1)},
+therefore gives a smooth pseudo-isotopy from the identity to \(h\) relative
+to the boundary. In their Definition~2.4 this is a diffeomorphism
+\(F:X\times I\to X\times I\) with the stated face values. Straighten the
+product collars relative to those values and extend by the identity across
+the protected ball. The endpoint is already the identity near its boundary.
+
+Decompose the stabilized trace into the lower handles, a regular product
+slab, and the original upper piece. In a second copy of this presentation
+glue the slab top to the original upper piece by \(h^{-1}\). The identity
+on the two outer pieces and \(F\) on the slab give a smooth identification:
+on the upper seam \(h^{-1}h=1\), including normal disk coordinates.
+Its inverse uses \(F^{-1}\) on the slab. Both original end parametrizations
+remain literal. In the new slab coordinates the upper attaching charts are
+\(h\circ e_B,h\circ e_V\). Equivalently pull the ordinary slab height back
+by \(F\); its differential is everywhere nonzero. No critical points have
+been added in choosing this height.
+
+The old \(A,C\) pair now cancels at its single positive point. Both other
+cross entries are empty. Applying \(s_C\) as a chart for this cancellation
+carries the dying pair to \((V,U)\) and the survivor to \((C,T)\). The
+inverse circle surgery at the split factor \(V\) restores a ball with its
+chosen product seam. The surviving spheres and their germs lie in the old
+part, where this surgery is the identity. The oriented identification with
+\(Y\) follows. The algebraic pairing in a rank-one presentation of this
+homology cobordism is a unit by its relative handle complex, so the
+minimum is a positive odd integer at most three.
+\end{proof}
+
+This proof supplies a local prescription for the two exchange maps and a
+relative existence theorem for the slab map. The latter has no specified
+level-preserving parametrization. The fixed-level claim \(\rho\le3\)
+would follow if the two particular exchanges had the same smooth relative
+mapping class. Another sufficient condition for the same pair of upper
+images is that the inverse component of \(h\) have a representative
+preserving the source ordered framed pair \((B,V)\): composing on the right
+then gives a map in the identity component. Conversely, any eligible map
+with exactly the same ordered framed images yields such a representative
+by left composition with \(h^{-1}\).
+
+\subsection{Tracking an eligible endpoint on the old level}
+\label{sec:descended-three}
+
+\begin{proposition}\label{prop:descended-endpoint}
+There is an eligible endpoint \(g\) matching the ordered pair \((B,T)\)
+to \((C,A)\), and an orientation-preserving diffeomorphism \(d\) of the
+original \(Y=\sphereprod\), trivial on homology and fixed near the
+protected ball and the capped birth ball, such that
+\[
+        g(V)=s_C^{-1}j^{-1}(d(T)),\qquad
+        U\cap g(V)=s_C^{-1}(C\cap d(T)).
+\]
+Here \(j\) identifies the exterior of the birth plumbing with the exterior
+of its collared cap in \(Y\) and is the identity near \(C\).
+For every oriented smooth isotopy representative \(T'\) of \(d(T)\) disjoint from the two collared balls and
+transverse to \(C\), its signed list on \(C\) is attained by an eligible
+endpoint. In particular, if \(\rho>3\), then \(d(T)\) and \(T\) are
+smoothly ambiently nonisotopic even in the closed \(S^2\times S^2\).
+\end{proposition}
+\begin{proof}
+Take a protected stable isotopy from \(B\) to \(C\) as in
+Corollary~\ref{cor:native}, carrying the full upper pair and also marking
+the image of \(T\). Its image of \(T\) and the stationary \(A\) have the
+common transverse sphere \(C\). They are homologous, hence homotopic in
+the simply connected ball complement. Move their positive intersection
+germs together along \(C\) by an ambient isotopy preserving \(C\) setwise.
+Gabai's Theorem~1.2 \cite{Gabai2020LightBulb} now gives an isotopy fixing
+a neighborhood of \(C\) that matches the two duals. Extend the compact
+sphere motions away from the protected collar. This gives an eligible
+map \(g_0\) matching both ordered cores. It may move the birth factors.
+
+The map \(l=s_Cg_0s_B^{-1}\) preserves the two oriented birth cores.
+Make it the identity on a small regular neighborhood of their union.
+Here are the germ adjustments. First straighten the map at their unique
+crossing in a product chart: rescaling to the derivative preserves both
+coordinate planes, and each oriented diagonal block lies in the connected
+group \(\mathrm{GL}^+(2,\mathbb R)\). On the remaining two core disks
+straighten the base parametrizations relative to a disk at the crossing
+by the connectedness of \(\mathrm{Diff}^+(D^2\ \mathrm{rel}\ \partial)\)
+\cite{Smale1959DiskDiffeomorphisms}. Rescaling in the two normal
+bundles then leaves gauges with values in \(\mathrm{GL}^+(2,\mathbb R)\).
+Relative to the straightened disk their classes lie in
+\(\pi_2(SO(2))=0\). Extend the germ isotopies to a small neighborhood by
+isotopy extension. All corrections preserve the oriented cores at the
+endpoint. They can miss \(K,C,T,l(T)\), which are disjoint from the birth
+cores. Write \(l'\) for the result and use
+\(g=s_C^{-1}l's_B\). These corrections preserve eligibility and
+\(g(V)=g_0(V)\), and the exchange charts can match the prescribed framed
+germ on \(C\).
+
+The complement of a small product plumbing of the two coordinate cores
+in the birth summand is a ball before the summing ball is removed: outside
+the two coordinate tubes it is a product of two disks with rounded corners.
+The region between this plumbing and a standard small summing ball is
+thus a product collar. Cap the identity boundary of the smaller plumbing
+exterior by a standard ball. Use a radial reparametrization of this extra
+collar and a thin outer collar of the original birth ball to identify the
+new cap with that birth ball in \(Y\). This identification \(j\) is
+literal near the old spheres and \(K\). The map induced by \(l'\) on
+the capped level is \(d\), fixed near the cap. Its action on \(H_2(Y)\)
+is the identity by the splitting along the summing \(S^3\) and the
+action of \(l'\) on the two hyperbolic summands. On the exterior one
+has \(d(T)=j(l'(T))\) and \(s_Cg(V)=l'(T)\). Thus the lift in the first
+formula of the proposition is explicitly \(j^{-1}\); near \(C\) it is
+the identity. This gives the signed point correspondence, including
+parts of a transported sphere which enter the intervening collar.
+
+For the last assertion use the extended capped chart, with its possibly
+smaller fixed ball. A closed isotopy between two spheres missing both
+protected balls can be arranged off their union: move the shrunk balls
+along disjoint paths in the complement of the two end spheres into balls
+missing the compact three-dimensional track and pull the isotopy back,
+as in Lemma~\ref{lem:ball}. For two balls the paths can be chosen successively
+away from the other one. Extend this isotopy by the identity over the birth
+plumbing and conjugate it by \(s_C^{-1}\) on the left and \(s_C\) on the
+right. Its endpoint fixes \(C=s_C^{-1}(U)\) with its germ and sends
+\(g(V)\) to the lift of \(T'\) under \(s_C^{-1}\). Taking \(T'=T\)
+gives the exact list \(+,+,-\) whenever the two spheres are smoothly
+isotopic in the closed old level.
+\end{proof}
+
+\begin{corollary}\label{cor:descended-singleton}
+The fixed-level minimum is one if and only if, for some descended
+map \(d\) of Proposition~\ref{prop:descended-endpoint}, \(d(T)\) is
+smoothly isotopic to \(A\) in the closed original \(Y\).
+\end{corollary}
+\begin{proof}
+Starting with \(\rho=1\), choose an eligible endpoint fixing \(U\) setwise
+by Theorem~\ref{thm:singleton}. Its image of \(T\), the sphere \(A\) and
+their common dual \(C\) all miss \(U\). The exterior of \(U\) with the
+protected ball deleted is simply connected, since its normally generating
+meridian bounds the punctured \(V\). Its \(H_2\) injects into the ambient
+\(H_2\) by the Thom isomorphism and \(H_1(U)=0\). Thus the two duals of
+\(C\) are homologous and homotopic there. Perform the second light-bulb
+isotopy in that exterior and do the plumbing corrections near \(C\cup A\),
+away from \(U\). The resulting eligible \(g\) still preserves \(U\), so
+\(d(T)\) meets \(C\) once in the descended level. There, \(d(T)\) and
+\(A\) are homologous with common geometric dual \(C\). Gabai gives the
+claimed old-level isotopy.
+
+Conversely use the two-ball lift with \(T'=A\). The resulting eligible
+endpoint carries \(V\) to \(s_C^{-1}(A)=V\). It has a singleton on \(U\).
+Its image of \(U\) and \(U\) itself now have common dual \(V\) in the
+exterior of \(C\), as in Theorem~\ref{thm:singleton}. Aligning the
+positive germs along \(V\) and applying Gabai there yields an endpoint
+preserving both birth cores. The intermediate isotopy on the full
+stabilized level may move the birth cores.
+\end{proof}
+
+The three points of Proposition~\ref{prop:reciprocal} isolate one remaining
+Whitney pair and a reference sphere it must encounter. In the old chart
+the reference is \(A\), disjoint from the new upper \(T\) and meeting the
+new lower \(C\) once. If an ambient endpoint preserving \(A\) sends
+\(T\) to a sphere meeting \(C\) once, its inverse carries \(C\) to a
+sphere meeting each of \(A,T\) once. Removing the two normal disks
+would give an annulus in the doubly drilled exterior conjugating their
+meridians up to orientation. The different cyclic stable-letter lengths
+in \(Q\) exclude this. More locally, take Whitney boundary arcs for the
+opposite signs on \(C,T\) avoiding \(A\) and the remaining point. An
+immersed Whitney disk with interior off both \(A,T\) would suffice for
+the same contradiction: boundary-twist into the moving \(C\) sheet to
+frame it, and push that sheet across the immersed disk. Self-intersections
+of the disk or intersections with \(C\) give allowable self-intersections
+of the moved sphere. The resulting immersed sphere would still provide
+the forbidden annulus map. An embedded framed Whitney disk for a
+cancellation here must therefore encounter the carried reference \(A\)
+if its boundary misses \(A\). This places a support condition on the
+last move. The existence of such a disk meeting \(A\) is open.
+
+For the two Whitney arcs along the bands of the actual three-disk star
+one can be more precise. The E19--E20 conjugators of the signed
+\(T\)-meridians are \(b_0=x^{-1}, b_1=x^2yx, b_2=x^{-3}\).
+Join the negative point on the central fiber to either positive point.
+A return arc on \(T\) lifts to its tube with a choice of normal winding.
+The two pushed-off loops, up to conjugacy and reversal, have forms
+\[
+ b_0^{-1}b_1y^j=x^3yx\,y^j\sim x^3y^{j+1},
+ \qquad b_0^{-1}b_2y^j=x^{-2}y^j .
+\]
+The relation \(x^3y=yx^2\) gives the first equality up to conjugacy.
+The old boundary-circle transport takes place off \(T\).
+Drilling its attaching circle before surgery has no effect on \(\pi_1\)
+by general position of loops and disks against a circle in dimension
+four. Thus these are labels in the actual drilled exterior.
+A disk missing \(T\) in its interior and meeting \(A\) at most once would
+make its pushed-off loop trivial or conjugate to \(m^{\pm1}\).
+In the first case the height in \(y\) forces exponent zero and the
+remaining power of \(x\) is nontrivial. In the second case the exponent
+must be \(\pm1\), with cyclic stable-letter length one instead of five.
+
+The minimum of two \(A\)-piercings on each of these particular guides
+is attained when interior intersections with \(C\) are allowed.
+Choose the normal winding to leave \(x^3\) or \(x^{-2}\).
+The ACM identity
+\[
+ x^3={}^{y^{-1}x^{-9}}(m^{-1})\,{}^{y^{-1}}m,\qquad
+ x^{-2}=y^{-1}(x^3)^{-1}y
+\]
+gives two opposite normal fibers of \(A\) in either case, where
+\({}^ab=aba^{-1}\).
+Here is the embedded disk construction. Remove a small tube of \(T\)
+and keep the chosen arc on its seam with the product strip running
+inward to the core arc. Start with a small boundary-parallel disk along
+that seam arc, whose other boundary arc is free in the interior except
+at its endpoints. Band this disk along its free boundary to the two
+signed normal fibers using the indicated based conjugators, rebased to
+the actual common endpoint. The band cores and fibers can be chosen
+disjoint except at the designated feet by general position and thinning.
+The free arc of the resulting embedded disk is homotopic relative to
+its endpoint germs to the truncated arc on \(C\): closing by the same
+seam arc gives the same based group element. The homotopy is taken off
+\(A\) and the puncture. Push its variable segment into the interior
+outside a thinner seam collar. General position makes it an isotopy
+of arcs, since two separate parameters at one time give dimension
+\(3<4\), and the vanishing of the arc derivative has codimension four.
+An ambient extension fixed near the seam and \(A\) matches the free
+arc. Reattach the literal product strip on the \(T\)-side. The disk
+stays embedded and has one positive and one negative \(A\)-point.
+A local boundary twist along its \(C\)-arc can adjust its relative
+Whitney framing, permitting another interior crossing on \(C\).
+The construction controls the entire seam along \(T\); it uses freedom
+to pass through \(C\) on matching the other arc. The direct Whitney isotopy across this disk
+requires its framed interior to be clear of \(C,T\).
+Each sufficiently close parallel of the proposed cleaning sphere \(A\)
+still meets the disk on both piercing sheets. Tubing the disk into
+such a parallel to remove a \(C\)-intersection consequently requires
+controlling new disk self-intersections. The two-piercing result leaves
+this clearance open.

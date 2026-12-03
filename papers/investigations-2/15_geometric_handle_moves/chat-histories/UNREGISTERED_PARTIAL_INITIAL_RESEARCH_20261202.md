@@ -41,3 +41,15 @@ master-2*
 **Assistant, public commentary**
 
 I’m adding a new Section 8 to `papers/master-2`. It will state the cancellation and descent criteria in general form, then connect them to the master’s zero-circle theorem. The signed Miller–Schupp construction and its unresolved intersection count will point directly to the companion manuscript.
+
+## Next-session handoff · 2 December 2026
+
+Same thread and unregistered partial status. The recorder could not locate an exact local source and the app metadata reader returned error -32000.
+
+**User**
+
+Fantastic, please provide a continuation note for the next session
+
+**Assistant, public commentary**
+
+I’ll check the investigation register and the new Master 2 section, then write a dated continuation note with a pasteable prompt for the next research session.

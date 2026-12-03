@@ -1,3 +1,3 @@
 # Continuation
 
-The [setup handoff and activation prompt](ACTIVATE_20261202.md) gives the initial question and routing. Consult the [sole register](../research-progress/REGISTER.md) for the current research position.
+Use the [closing note for the 2 December activation](CLOSING_20261202.md) and the [sole register](../research-progress/REGISTER.md). The [opening prompt](ACTIVATE_20261202.md) preserves the original scope and controls.
