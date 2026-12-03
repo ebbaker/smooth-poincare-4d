@@ -1,0 +1,5 @@
+# B09. The arc at a prescribed boundary letter
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+E38 and E39 exhausted their respective state cap inside tag 17, with zero completed tag decisions. The builder predicts exact compatibility of both surface rows for a short candidate. The challenger predicts that reading a prescribed boundary letter and allowing a separating cut will decide negative candidates before the new graph's cap. Test the same free-group equations with one anchored cut and exact abelian restrictions on each component. The old pass retains its own zero-decision outcome. [CERT freeze](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E40_MARKED_LETTER_20261202.md)

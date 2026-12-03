@@ -1,3 +1,3 @@
 # Continue SP4-CRV
 
-Use the [2 December 2026 setup handoff and pasteable activation prompt](ACTIVATION_20261202.md) with the [current register](../research-progress/REGISTER.md).
+Resume from the [dated closing note and continuation prompt](CLOSING_20261202.md) and the [sole live register](../research-progress/REGISTER.md). The [original activation](ACTIVATION_20261202.md) preserves the opening input.

@@ -1,0 +1,44 @@
+\appendix
+\section{The inherited signed comparison}\label{acp:specimen}
+
+The following data locate the preceding results in a single application. Capital letters denote inverses. All pairs are ordered.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Presentation & Ordered pair\\
+\midrule
+Coordinate minus \(P_6\) & \texttt{(XyyxYYY,XyxxYXX)}\\
+Shehper v2, final \(y\) & \texttt{(XyyxYYY,XXXYxxy)}\\
+Symmetric \(P_1\) & \texttt{(XyyxYYY,YxxyXXX)}\\
+Carreras \(P_3\) & \texttt{(XyyyxYYYY,Xyxxy)}\\
+Carreras \(P_4\) & \texttt{(XyyyxYYYY,XYxxY)}\\
+Exact \(\mathrm{AK}(3)\) & \texttt{(xyxYXY,xxxYYYY)}\\
+Exit after 66 moves from \(P_1\) & \texttt{(XXXXXyxxxYxYXYXYxyy,XXXYxxy)}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+From the raw final-\(y\) pair, conjugate the second word by \(x\) three times to obtain \(P_1\). Exchanging \(x\) and \(y\) interchanges the two words of \(P_1\), so following the generator exchange by a slot exchange fixes the ordered tuple. The native normalization is given in Section~\ref{acp:geom:section}. Shehper et al.\ report the \(n=2\) equivalence \cite[\S3.3]{ShehperEtAl2025AC}. The authenticated elementary trajectory starting at the displayed final-\(y\) input is still missing from the inspected material. Carreras's Theorem~1 identifies the native pair with its symmetric counterpart. Theorems~3 and~4 treat the two \(n=3\) controls separately. Corollary~5 assumes the reported \(n=2\) links and Theorem~6 measures minimax height for its specified raw representatives in the canonical substitution graph with a cancelling junction \cite[arXiv v1]{Carreras2026Length14}.
+
+The CERT E24 ledger realizes \(P_4\) to exact AK(3) by 47 elementary moves, of which five are products. Its first slot begins with \texttt{XyyyxYYYY}. The 66-step prefix starts at \(P_1\). Inverting its exit's first slot at the proposed splice produces the pair \texttt{(YYXyxyxyXyXXXYxxxxx,XXXYxxy)}. The suffix produces \texttt{(yyyyXYYYx,XYxxY)} at that step. The mismatch occurs before any choice of subsequent moves. A separate two-ended experiment exhausted the native conjugate-product component at cyclic height 24 and the \(P_4\) component at height 18. Their common-basis orbit keys are disjoint at those two bounds. The \ownerrecord{05_certificates/reviews/E24_SEED_REPLAY_20261129.md}{ordered suffix replay} and \ownerrecord{08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/reviews/E08_PREFIX_AND_SEAMS_REPLAY_20261202.md}{based splice replay} give the two input streams.
+
+Applying the terminal argument and the free-group surface comparisons in CERT E34--E50, \ownerrecord{08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/research-progress/REGISTER.md}{SPB R08 and R11} summarize the comparison. R08 excludes fewer than five products from either \(P_1\) or the specified 66-step exit to each of \(P_3,P_4,\mathrm{AK}(3)\). The absence of a cap on whiskers in this assertion comes from the algebraic necessary conditions and exact factor tests. The height-bounded experiment alone could not imply it. Eight individually realized pairs of two-product arms nevertheless agree on one based relator. Six of their remaining partner pairs have unequal full trace distributions in a finite group. One pair is distinguished by the cycle types of degree-seven permutation actions. Proposition~\ref{acp:count} converts these inequalities into obstructions even when the partial-group marking varies.
+
+For the eighth pair, the cyclically reduced held word is \texttt{xyXyyyyXyxYXYxYYY}. With \(t=x,\ q=y,\ p=t^{-1}qt\), solving that word for \(tqt^{-1}\) yields \(f(q)=q^3[p,q]q^{-3}\), while \(tpt^{-1}=q\). Eliminating \(p\) recovers the original cyclic word. The partner inverses have the form \(s=c_s t,\ r=c_r t\); reading the \(t\)-height of each \(y\)-letter expresses the offsets on \(F_1\) in reduced words of lengths 84 and 27. CERT E63 and E64 record both complete words, both basis images and the inverse reconstruction. After descent, an intertwiner induces a matrix commuting with \(f_{\rm ab}=\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)\). Up to one inner automorphism its lift has \(p\mapsto p^\eta q^j,\ q\mapsto q^\eta\), \(\eta=\pm1\). The first generator requires \(q^\eta[p,q]^j\) to have cyclic length one, giving \(j=0\) or \(j=\eta\). Once its conjugator has been chosen, every remaining choice differs on the left by \(q^\ell\). Removing the outer \(q\)-powers from the oriented second-generator images gives different cores in the three nonidentity cases. In the stage alphabet, the respective core pairs at \((1,1),(-1,0),(-1,-1)\) are \((\mathtt{pqP},\mathtt{PQp})\), \((\mathtt{PQp},\mathtt{pQP})\) and \((\mathtt{PQp},\mathtt{Pqp})\). The \ownerrecord{05_certificates/notes/E63_NATIVE_ASCENDING_20261202.md}{E63 based offsets}, \ownerrecord{05_certificates/reviews/E64_ASCENDING_GROUP_REPLAY_20261202.md}{E64 simultaneous reconstruction} and \ownerrecord{08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/notes/B22_ALL_LAG_RIGIDITY_20261202.md}{SPB B22 descent} distinguish the literal check from the all-lag implication.
+
+An inner intertwiner would give \(z c_s=c_r f(z)\), since the nonabelian image of \(f\) has trivial centralizer in the free group. This would make \(s,r\) conjugate. In the actual representation over \(\mathbb F_5\) sending the original \(x,y\) to
+\(\left(\begin{smallmatrix}0&4\\1&1\end{smallmatrix}\right)\) and \(\left(\begin{smallmatrix}0&4\\1&3\end{smallmatrix}\right)\),
+the held word is the identity and the two partners have traces \(4\) and \(1\). This excludes the inner intertwiner. Thus all eight mounted partial pieces admit an identification after the first handle, and every such identification fails to carry their second attaching circles to one another. Each obstruction fixes the chosen decomposition of the filling. Accepting the reported word equivalence as an external premise supplies the algebraic part of the unmarked recognition argument. Independently recovering its signed trajectory and producing the original protected cancellation remain open project tasks.
+
+\section*{Outstanding questions}
+\addcontentsline{toc}{section}{Outstanding questions}
+\paragraph{Can a lower bound survive a change of held relator?}
+Theorem~\ref{acp:chains:family} gives a sharp cost for all \(k\) with the braid relator held. When both slots may change, Corollary~\ref{acp:chains:ordered} leaves a concrete first question. For \(k=3\) in the fixed ordered basis, is there a four-product path, or is the six-product held path already shortest? There is no height or conjugator bound in this question. A four-product witness must change the first slot and restore its signed class. To prove six, every four-product alternative must be excluded, including all its conjugators. The enlarged graph with free simultaneous basis changes has a separate endpoint minimization.
+
+\paragraph{When does a projected lower bound give a construction?}
+The edge-chain bound forgets the order of factors and their individual whiskers. For a given positive comparison, one can ask whether a minimizing chain has a lift to an annular diagram with precisely those faces and both prescribed boundary words. A chain together with its signed ordered factorization would give an elementary ledger. A discrepancy at the word level identifies what the projection lost.
+
+\paragraph{Which geometric input is still needed?}
+For the native sphere a useful next input is an authenticated final-\(y\) move stream or a changed two-word intermediate presentation outside the eight mounted comparisons. Positive data must reach the exact endpoint under inverse replay. The full ordered belts, neighborhoods, closing maps and the native cut require the separate maps of Section~\ref{acp:geom:section}. Passing from one specimen to a theorem for every smooth homotopy four-sphere would first require a suitable smooth presentation model for each sphere and a justified recognition argument on that model. No such coverage is assumed in the algebra above.
+
+\medskip\noindent\textit{Provenance.} Draft of 2 December 2026 for Edward B. Baker III. The exact example in Theorem~\ref{acp:chains:family} is derived in this draft. The specimen inputs and their independent checks belong to SP4-SPB R08--R11, CERT E06, E23--E24, E31--E64, NSV's signed quotient comparisons, and the SHC fixed-cut investigation. Checkout \texttt{cf64966} with the dated working-tree returns. The selected lead was Astra/ultra and the bounded assistants were configured as Sol/ultra. The served variants and reasoning effort were unavailable. The companion source index and register give the inspection level and proof status. No Lean verification is claimed here.

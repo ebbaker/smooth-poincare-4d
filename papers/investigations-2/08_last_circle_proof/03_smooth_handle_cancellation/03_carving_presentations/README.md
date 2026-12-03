@@ -6,4 +6,4 @@ This child owns the carving-disk placements and criteria for simplifying them. T
 
 [Overview](research-overview/OVERVIEW.md) · [Research plan](research-plan/PLAN.md) · [Sole SP4-CRV register](research-progress/REGISTER.md) · [References](references/README.md)
 
-Set up on 2 December 2026 for Edward B. Baker III with OpenAI Codex assistance. Research awaits activation. The [dated activation prompt](continuation-notes/ACTIVATION_20261202.md) gives the exact first input and the checks to make. The [parent investigation](../README.md) links all three approaches.
+Activated on 2 December 2026 for Edward B. Baker III. The named trace now has a cut-plumbing model and a nine-holed surface that obstructs one proposed boundary push. Identifying the entire exterior after one carve would suffice to recognize the original sphere. [Closing note and next input](continuation-notes/CLOSING_20261202.md) · [Original activation](continuation-notes/ACTIVATION_20261202.md) · [Parent investigation](../README.md)

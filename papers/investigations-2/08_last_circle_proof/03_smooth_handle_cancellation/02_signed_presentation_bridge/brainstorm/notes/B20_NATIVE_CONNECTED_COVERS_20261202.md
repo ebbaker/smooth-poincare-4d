@@ -1,0 +1,5 @@
+# B20. Connected finite covers of the last native partial piece
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+The degree-seven action separates the changed-source residual 81. Native 182 is distinguished if the belt is preserved, while its full finite-field trace counts through prime 17 agree. Builder predicts the residual can persist after forgetting the belt; challenger predicts the lift types of the other circle distinguish the two sides in the connected covers of the actual common partial piece. Use the exact one mounted H and finitely many degrees. Close this family with either an unmarked extension obstruction or a specific residual abstract-automorphism/realization problem. [CERT scope](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E61_CONNECTED_COVERS_20261202.md)

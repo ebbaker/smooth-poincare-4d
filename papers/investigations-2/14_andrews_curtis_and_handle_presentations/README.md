@@ -1,0 +1,9 @@
+# Andrews–Curtis moves and handle presentations
+
+How much of an explicit smooth handle comparison can be constructed from the ordered relators of a balanced presentation? The group itself can be trivial at both ends while the cost of changing one attaching word, with the other fixed, is arbitrarily large.
+
+Investigation 14 owns the general combinatorial group theory of this question and its hypotheses for smooth realization. Its first manuscript gives the exact cost of one block, a lower bound from lifted edge chains, an infinite family attaining that bound, backward tests for short sequences and a rank-two rigidity result for changes of marking. The original minus Miller–Schupp filling supplies one application. [Draft manuscript](manuscript/relator_area_and_handle_presentations.tex) · [Overview](research-overview/OVERVIEW.md) · [Plan](research-plan/PLAN.md) · [Sole SP4-ACP register](research-progress/REGISTER.md) · [Sources](references/README.md) · [Dated continuation](continuation-notes/CLOSING_20261202.md)
+
+[SPB](../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/README.md) retains ownership of the named bridge, [CERT](../05_certificates/README.md) of the canonical numerical graphs and ledgers, [NSV](../08_last_circle_proof/01_named_spheres_and_variants/README.md) of recognition and marked transport, and [SHC](../08_last_circle_proof/03_smooth_handle_cancellation/README.md) of the original cancellation. The [second master](../../master-2/README.md) owns the universal program.
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra. Bounded editorial and review helpers configured gpt-6.2-sol/ultra. The available runtime identifies Codex in the GPT-6 family. The served variant, effort and tier are unreported. Source baseline `cf64966eb4d2a835fc98a1dacf6ff0387a61a717` with the uncommitted SP4-SPB R11 and CERT E32–E64 records.

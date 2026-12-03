@@ -20,3 +20,19 @@ The direct proposal is that a supported framed slide on a fixed named one-pair d
 The first discriminating test is whether a jointly realizable diagram can be supplied from the named inputs and supports one fully tracked slide. The proposed positive outcome is one certified change with geometric separation in the supported model. Rival outcomes are an unavailable joint input or an available joint input with a specific framing, incidence, disjointness or collar failure. Record the exact outcomes, predictions, frozen inputs, independent reading, scope, and the premise that would reopen a failed route. Use E01 as a control whenever the named placements cannot be fixed. A new contest must change an accessible datum or premise. Test a substitute general criterion on the two group controls before extending a local success to universal recognition.
 
 A significant milestone is a non-author replay of an actual marked move, an ambient embedding with the marked puncture identified, a complete marked simplification, or a checked obstruction that identifies a precise next dependency. After activation continue useful ready work and revise the horizon within the same problem. End at a definite result for the active components, a genuine dependency or execution limit, or the author's stop. Write an assessed closing or a resumable handoff. [Second-series working rules](../../../../README.md#working-rules) · [Repository patterns to avoid](../../../../../../AVOID.md)
+
+## Activated horizon of 2 December 2026
+
+The lead retains B01–B02. B03 chooses the partial-carve capping criterion, B04 the surviving-disk test after opening a first carve, and B05 the two plumbings on the residual signed level. The [register](../research-progress/REGISTER.md) owns the current status, exact packet revisions and resulting dependencies.
+
+| Fixed task | Input and finite decision |
+| --- | --- |
+| E05 | Check signed recognition and available geometric coordinates for one named member against Certificates, SHC and named owners. |
+| E06 | Determine the two labelled inverse surgery slopes on one outward Hopf boundary. |
+| E07 | Independently check the partial-exterior classification and its one-handle stopping test, including the two group controls. |
+| E08–E09 | Compute the boundary-dual disk classification in one partial exterior; commission a separate replay. |
+| E10–E11 | Recover one upper and one lower dual-sphere plumbing on the same original level and test the fixed-cap obstruction; obtain a separate reading. |
+
+These tasks output disjoint notes or reviews. E02 enters execution only on a jointly presented pair, supported band, and whole-collar identification.
+
+B06 tests the native nine-boundary planar surface in the original puncture; E12 computes the gluing map on its exterior group and tests the boundary push. B07 caps the surface and tests the all-automorphisms meridian issue. E13 independently checks the single fixture and its lower comparator. E14 routes the remaining replayed assertions to the existing formal owner. Geometry still needed for the original slide goes to SHC/NSV, signed status and imports to Certificates, and the length-five meridian comparison to WGT/ESD.

@@ -1,0 +1,5 @@
+# B15. The common single-attached piece
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+E47's literal two-ended mounts produce the same based word \(H\) on both sides, with actual remaining partners \(U,V\). Builder predicts a diffeomorphism of the two five-dimensional partial handlebodies that aligns the first framed 2-handle, followed by a possible comparison of their remaining framed circles in the outgoing four-dimensional boundary. Challenger tests the framing of the first curve, its spin parity, the exact induced \(\pi_1\) action and whether this supplies either original belt chart on the fixed cut. The positive partial construction and the residual obstruction should be stated separately from the full filling and from the prescribed SHC pair. No new surface or geometric isotopy of \(B'_y\) is presumed.

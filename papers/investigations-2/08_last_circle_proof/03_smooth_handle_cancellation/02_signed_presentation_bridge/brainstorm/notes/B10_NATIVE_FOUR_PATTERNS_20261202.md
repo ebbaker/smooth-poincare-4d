@@ -1,0 +1,5 @@
+# B10. The original symmetric input at four products
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+Apply the unbounded-outer-block lemma to the original P1 instead of extending the E31 search to five. A four-product bridge must have an alternating update or a three-block update with its two middle moves in the same slot. The common generator swap plus the relator swap returns P1 exactly, so either itinerary can start in slot zero for this comparison. Builder predicts that an exceptional four-move fit for this more symmetric input can pass a terminal two-factor equation even though the changed E31 input did not. Challenger predicts every such fit fails. [Exact CERT bounds](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E42_NATIVE_FOUR_20261202.md)

@@ -90,6 +90,9 @@ MANUSCRIPTS = {
     '05_certificates': (
         'investigations-2', 'marked_prism_and_presentation_certificates.tex'
     ),
+    '14_andrews_curtis_and_handle_presentations': (
+        'investigations-2', 'relator_area_and_handle_presentations.tex'
+    ),
     '06_invariants_and_candidates': (
         'investigations-2', 'smooth_sphere_invariant_comparisons.tex'
     ),

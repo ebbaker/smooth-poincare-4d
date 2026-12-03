@@ -23,3 +23,5 @@ The ordinary punctured six-ball has a product structure. Its fixed cobordism has
 > Continue through useful dependencies and revise the mechanism after a scoped failure. When trying an equivariant theorem, check the actual fixed stratum and codimension. When trying disproof, verify invariance under every unmarked conjugacy and identify the given homotopy sphere. Keep one register, obtain an independent reading of each prospective milestone, use local owner handoffs for new fixed-level data and formal statements, and follow the series rules for a definite outcome or dated continuation. Keep the originating conversation and brainstorm material in the designated master-2 location, and leave edits uncommitted.
 
 The activation recorded above has since run. The [dated continuation through R13](RESUME_20261202.md) supersedes this setup prompt for research.
+
+The current resumption is the [R46 handoff after the angular-sphere obstruction](RESUME_AFTER_THE_ANGULAR_SPHERE_OBSTRUCTION_20261202.md).

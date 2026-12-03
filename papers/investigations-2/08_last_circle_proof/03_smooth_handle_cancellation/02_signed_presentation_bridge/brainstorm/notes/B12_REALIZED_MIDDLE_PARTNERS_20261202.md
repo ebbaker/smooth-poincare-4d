@@ -1,0 +1,5 @@
+# B12. Realize the three positive native midpoint surfaces
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+Both readers found actual oriented free-group surfaces for the same three individual native middle slots. Builder predicts one new intervening product on a realized opposite partner can splice these two-ended trajectories. Challenger predicts all of these particular mounts fail, leaving concrete common relators and two actual partners for a different middle block. Test the three actual certificates, every permitted sign and the free-group pants equation before asking for another broad frontier. [Canonical request](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E47_REALIZED_PARTNERS_20261202.md)

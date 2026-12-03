@@ -1,0 +1,5 @@
+# B07. Two conjugates on the return from the terminal pair
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+E34 and E35 excluded three updates. At four updates the backward calculation allows two independently whiskered terminal partners in one of the source images. Builder predicts that an exact two-factor decomposition occurs for at least one complete alignment in the infinite free-product image. Challenger predicts that a cyclic word or its tree-axis alignment forbids every tag. Freeze the one literal E31→AK comparison before execution. An actual witness upstairs remains the completion condition. Test this finite family before expanding to arbitrary lengths. [Canonical request](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E36_TWO_FACTORS_20261202.md)

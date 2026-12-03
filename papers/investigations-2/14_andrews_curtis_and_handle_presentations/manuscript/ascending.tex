@@ -1,0 +1,180 @@
+% SP4-ACP-D02, 2 December 2026 (America/New_York).
+% Drafted for Edward B. Baker III with OpenAI Codex assistance (GPT-6 family).
+% Actual serving variant, effort and tier are unavailable.
+% Inputs: cf64966eb4d2a835fc98a1dacf6ff0387a61a717 and the frozen
+% SPB B22/E19/E20 and CERT E63/E64 returns. Publisher theorem passages checked.
+\section{Finite-lag descent in ascending free-group presentations}
+\label{acp:lag}
+
+An ascending presentation realizes its time kernel as a direct limit of
+free groups. An isomorphism of two such kernels can move the initial copies
+of the free groups. The finite-lag equations record how far forward one
+must shift the isomorphism and its inverse to obtain maps of the initial
+copies. A restriction on rank-two overgroups then reduces the comparison
+to an automorphism of a single free group.
+
+\subsection{From direct limits to finite lag}
+
+Let \(F\) be free of rank two and \(A,B:F\to F\) injective endomorphisms.
+We compose maps from right to left. A pair of endomorphisms \(P,R:F\to F\)
+has lag \(L\in\mathbb Z_{\ge 0}\) if
+\begin{equation}
+\label{acp:lag:equations}
+ PA=BP,\qquad RB=AR,\qquad RP=A^L,\qquad PR=B^L.
+\end{equation}
+
+\begin{proposition}
+\label{acp:lag:limits}
+Let \(K_A,K_B\) be the direct limits under \(A,B\), with forward shifts
+\(\widehat A,\widehat B\). There is an isomorphism \(C:K_A\to K_B\) satisfying
+\(C\widehat A=\widehat B C\) if and only if
+\eqref{acp:lag:equations} holds at some finite lag.
+\end{proposition}
+
+\begin{proof}
+For the direct limit under \(A\), the stage embeddings satisfy
+\(i_n(x)=i_{n+1}(Ax)\). The shift \(\widehat A\) sends \(i_n(x)\) to
+\(i_n(Ax)\), with inverse \(i_n(x)\mapsto i_{n+1}(x)\).
+Identify \(F\) with its initial copy. The limit is the increasing union
+of \(\widehat A^{-n}(F)\), and the same construction applies to \(B\).
+Since \(F\) is finitely generated, choose \(u,v\ge 0\) with
+\(\widehat B^u C(F)\subseteq F\) and
+\(\widehat A^v C^{-1}(F)\subseteq F\) in the respective limits.
+Define \(P=\widehat B^u C|_F\) and \(R=\widehat A^v C^{-1}|_F\).
+Equivariance gives the two intertwining identities. Commuting the
+shifts past \(C\) and \(C^{-1}\) gives the two composite identities
+with \(L=u+v\).
+
+Conversely, \(PA=BP\) makes \(P\) compatible with the successive stage
+embeddings, so it induces \(\widehat P:K_A\to K_B\) by applying \(P\)
+at every stage. The same construction gives \(\widehat R:K_B\to K_A\).
+These maps intertwine the shifts, and their composites are
+\(\widehat A^L\) and \(\widehat B^L\), respectively. Thus
+\(\widehat A^{-L}\widehat R\) is the inverse of \(\widehat P\).
+\end{proof}
+
+For semidirect products with these shift actions, an equivariant
+isomorphism extends by sending the specified stable letter to the
+specified stable letter. In the other direction, the comparison must
+preserve the time kernels and identify the specified stable letters
+exactly to give the displayed equivariance. When the marked elements
+are given up to signed conjugacy, the permitted sign must be determined
+before making this reduction.
+
+\subsection{Reduction to lag zero}
+
+\begin{theorem}
+\label{acp:lag:descent}
+Suppose \(B(F)\) is proper and the only rank-two subgroups of \(F\)
+containing \(B(F)\) are \(B(F)\) and \(F\).
+Then \eqref{acp:lag:equations} holds at some finite lag if and only if
+there is an automorphism \(P_0:F\to F\) satisfying \(P_0A=BP_0\).
+\end{theorem}
+
+\begin{proof}
+At lag zero \(P,R\) are inverse automorphisms. Conversely, \(P_0\)
+and its inverse realize lag zero. Suppose now that \(L>0\), and put
+\[
+ D=P(F),\qquad M=D\cap B(F),\qquad J=\langle D,B(F)\rangle.
+\]
+Since \(RP=A^L\) is injective, \(D\) and \(B(F)\) both have rank two.
+The equation \(PR=B^L\) puts \(B^L(F)\) inside \(M\), so \(M\) is
+noncyclic. Kent's rank-two inequality gives
+\(\operatorname{rk}(M)\leq 4-\operatorname{rk}(J)\)
+\cite[Theorem~3, p.~306]{Kent2009IntersectionsJoins}.
+It follows that \(\operatorname{rk}(J)\leq 2\), and \(J\) contains the
+noncyclic group \(B(F)\), so its rank is two.
+
+The independent argument of Louder and McReynolds also gives this
+conclusion. The vertex groups of \(D*_{M} B(F)\) have rank two, and the
+edge group embeds in both. Here \(M\) is finitely generated because its
+based core lies in the finite fiber product of the two subgroup cores.
+If the free group \(J\) had rank at least three, the surjection from
+the amalgam onto \(J\), followed by projection onto three free basis
+elements, would give a surjection onto a free group of rank three.
+Their theorem would then force \(M\) to be cyclic or trivial
+\cite[Theorem~1.1, p.~327]{LouderMcReynolds2009GraphsSubgroups}.
+
+If \(J=F\), the equation \(BP=PA\) gives \(B(D)\subseteq D\).
+Apply \(B^i\) to the join equality to get
+\(B^i(F)=\langle B^i(D),B^{i+1}(F)\rangle\).
+Since \(B^i(D)\subseteq D\), induction gives
+\(F=\langle D,B^i(F)\rangle\) for all \(i\geq 1\).
+Take \(i=L\). Because \(B^L(F)=PR(F)\subseteq D\), we have \(D=F\),
+so \(P\) is an intertwining automorphism.
+
+If \(J=B(F)\), the inclusion \(D\subseteq B(F)\) gives a map
+\(P':F\to F\) with \(P=BP'\). Cancelling the injective \(B\) in
+\(BP'A=B^2P'\) and \(BP'R=B^L\) gives
+\(P'A=BP'\) and \(P'R=B^{L-1}\). Also,
+\(A RP'=RBP'=A^L\), so injectivity of \(A\) gives \(RP'=A^{L-1}\).
+The equation \(RB=AR\) still holds. The pair \((P',R)\) has lag
+\(L-1\), and induction completes the proof.
+\end{proof}
+
+\begin{lemma}
+\label{acp:lag:two-overgroups}
+In \(F=F(p,q)\), the proper subgroup \(H_0=\langle q,pqp^{-1}\rangle\)
+has rank two. The rank-two subgroups of \(F\) containing \(H_0\)
+are exactly \(H_0\) and \(F\). The same holds for each conjugate of \(H_0\).
+\end{lemma}
+
+\begin{proof}
+The two generators belong to the Schreier basis
+\(\{p^i q p^{-i}:i\in\mathbb Z\}\) of the kernel of the \(p\)-exponent
+homomorphism, so they freely generate a proper subgroup of \(F\).
+For a rank-two overgroup \(J\), take the based cover of the
+\((p,q)\)-rose corresponding to \(J\). Both the basepoint and the
+endpoint of its outgoing \(p\)-edge carry \(q\)-loops, by the two
+included words. If the vertices coincide, \(p,q\in J\), giving \(J=F\).
+Otherwise extend that \(p\)-edge to a spanning tree of the cover.
+The two \(q\)-loops are distinct non-tree edges and their based
+generators are \(q,pqp^{-1}\). Because \(J\) has rank two, these two
+generators form a basis of \(J\), giving \(J=H_0\). Conjugation
+preserves the entire inclusion relation among the subgroups.
+\end{proof}
+
+\subsection{Application to the eighth partial filling}
+
+Let \(Q_H\) be the quotient by the held relator and \(U,V\) the two
+remaining attaching words in the chosen partial filling. The
+presentation and literal word checks in Appendix~\ref{acp:specimen}
+are those of CERT E63 and E64. In this presentation
+\(tpt^{-1}=q\) and \(tqt^{-1}=q^3[p,q]q^{-3}\), with
+\([p,q]=pqp^{-1}q^{-1}\). The substitution \(f\) on \(F_0=F(p,q)\)
+is injective, since its images are obtained from the displayed basis
+of \(H_0\) by multiplying the second generator by powers of \(q\).
+Its image is proper. The time kernel is
+\(K=\bigcup_{n\geq 0}F_n\) with \(F_n=t^{-n}F_0t^n\), a strictly
+increasing chain. This follows by identifying the presentation with
+the semidirect product of the direct limit under \(f\) and the shift.
+The stage maps send \(i_n(g)\) to \(t^{-n}gt^n\), with the inverse
+identification determined by the initial copy and the stable letter.
+On abelianization the relations kill \(p,q\), so the time map
+\(\chi:Q_H\to\mathbb Z\), with \(\chi(t)=1\), is the abelianization.
+
+If an automorphism \(\alpha\) reversed time, then
+\(\alpha(t^{-1})=ct\) with \(c\in K\). Choose \(F_N\) containing both
+\(c\) and \(\alpha(F_0)\). Conjugation by \(ct\) sends \(F_N\)
+into itself, so every \(\alpha(F_n)\) lies in \(F_N\).
+Their union would have to equal \(K\), contradicting strict increase.
+Both \(U,V\) have time \(-1\), so a signed match must preserve their
+signs. After inner conjugation a matching automorphism takes
+\(s=U^{-1}\) exactly to \(r=V^{-1}\).
+
+Write \(s=c_s t\) and \(r=c_r t\), with the offsets \(c_s,c_r\in F_1\)
+as in Appendix~\ref{acp:specimen}. For \(n\geq 1\), conjugating \(F_n\) by \(s^{-1}\)
+or \(r^{-1}\) gives \(F_{n+1}\), since the respective offset belongs
+to \(F_n\). Thus both actions exhaust \(K\) from \(F=F_1\).
+Their restrictions on this stage are \(A=\operatorname{Ad}(c_s)f\)
+and \(B=\operatorname{Ad}(c_r)f\), using the shifted basis for \(f\).
+Proposition~\ref{acp:lag:limits} and Theorem~\ref{acp:lag:descent}
+reduce the abstract match to lag zero by
+Lemma~\ref{acp:lag:two-overgroups}. The separate simultaneous
+conjugacy calculation at lag zero excludes an intertwiner for these
+actual offsets (Appendix~\ref{acp:specimen}). This is the all-lag
+obstruction of SPB B22, with checks in E19 and E20. A diffeomorphism of
+the chosen partial pieces taking one remaining attaching circle to the
+other would induce the excluded map of the outgoing boundary groups,
+regardless of how it moves the mounted belt. A comparison of the completed
+fillings that uses a different intermediate split is outside this argument.

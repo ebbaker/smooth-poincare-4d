@@ -1,0 +1,5 @@
+# SP4-SPB-E09 · Independent check of the native power word
+
+2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra. The session identifies Codex/GPT-6. Independent lead variant, execution effort and service tier are unavailable. Activation checkout `cf64966eb4d2a835fc98a1dacf6ff0387a61a717`, setup baseline `094e9818e098f44378a5c95bf6376a1caa0e4bf8`.
+
+Bounded gpt-6.2-sol/ultra. Challenge the lead's [two-run proof](../../notes/B02_AK_POWER_AT_P1_20261202.md) directly from P1 and c. Verify the adapted c word, behavior of equal internal turns under every admissible automorphism, the disjoint distance-one geodesic shape and all cut positions and signs. Return proof or first countercase, and scope of the no-two-products corollary including unchanged W2 vs W3 via the indexed cyclic-cover polynomial. Check that the E31 unchanged 18-letter stable-length case cannot equal c. No numerical graph run. Sole writer reviews/E09_NATIVE_POWER_REPLAY_20261202.md. Independent of the lead's power proof.

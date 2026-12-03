@@ -1,0 +1,5 @@
+# SP4-SPB-E05 · Independent geometric reconstruction
+
+2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra. The session identifies Codex/GPT-6. Independent lead variant, execution effort and service tier are unavailable. Activation checkout `cf64966eb4d2a835fc98a1dacf6ff0387a61a717`, setup baseline `094e9818e098f44378a5c95bf6376a1caa0e4bf8`.
+
+Read the native E06, SHC E09/E14/E17/E23 and manuscript, the cited GST/Gay–Kirby/GNS/Gabai passages, then challenge the [B03 inference](../../notes/B03_FILLING_AND_BOUNDARY_20261202.md), [B04 cut comparison](../../brainstorm/notes/B04_FIXED_TRACE_20261202.md) and [E02 endpoint](../../reviews/E02_AK_THICKENING_20261202.md). Bounded to this diagram, collar and fixed trace. Check signs, dimensions, hypotheses, lower vs upper extensions, relevant contemporary SHC/IWP changes if actually received, and stronger conclusions overlooked. State exactly what would reach B≃C3 and the one puncture, plus a formal statement. Sole writer reviews/E05_GEOMETRIC_REPLAY_20261202.md, gpt-6.2-sol/ultra. No word-graph search or new formalization.

@@ -1,0 +1,5 @@
+# B22. The invariant rank-two intermediate image
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+The previous proof did not assert that all rank-two groups above a deep iterate form a chain. For the precise middle image of a shift equivalence there is another restriction: it is forward invariant. Builder predicts that the rank-two join with the first iterate could still generate a genuine higher-lag isomorphism when zero lag fails. Challenger predicts that the rank-two join bound and forward invariance remove one lag or already give an automorphism of the base. Freeze this analytical argument for separate non-author review before promoting from lag one. [E19 inspection](../../research-progress/handoffs/REQUEST_SPB_E19_ALL_LAG_REPLAY_20261202.md)

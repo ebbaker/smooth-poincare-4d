@@ -1,0 +1,5 @@
+# B13. The changed E31 word in the remaining four-product control shapes
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+The native result uses source symmetry; E31 lacks that symmetry. Compare the dead terminal partner on every singleton-middle and at-most-two-block shape, using the E31 words in their actual degree-four matrix lifts. In the two double-middle shapes ask whether the relator untouched by the two middle updates admits both independent two-factor expressions in F2. Builder predicts a common complete alignment; challenger predicts these shapes fail too. Preserve the distinct full alternating evidence without widening the pre-existing E40 cutoffs. [CERT freeze](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E49_PREFIX_CONTROL_FOUR_20261202.md)

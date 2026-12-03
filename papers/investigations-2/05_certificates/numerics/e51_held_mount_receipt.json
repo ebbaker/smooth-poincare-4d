@@ -1,0 +1,648 @@
+{
+  "task": "SP4-CERT-E51",
+  "revision": "cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus signed-bridge returns",
+  "bounds": {
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "matrix_pairs": 350000,
+    "input_letters": 15000,
+    "phases_per_orientation_per_sign_pair": 128,
+    "seconds": 600
+  },
+  "ordering": {
+    "fields": "increasing primes, then frozen mount order in each phase",
+    "phases": "identity searches first, then remaining finite stabilizer searches; each new H=I assignment is reused for all candidates",
+    "x": "companions in increasing trace, then scalar I and scalar -I when distinct",
+    "y": "lexicographic matrix entries, determinant one"
+  },
+  "mounts": [
+    {
+      "tag": 168,
+      "slot": 1,
+      "held": "yyyXYYYxYYxYYYxYXYxyyyXyyXyyyxYYYYXyyyxYYY",
+      "native_partner": "xYYYxYYYxYXyxYYYXyxyXyyyXyyyXYxYYYxyXyyyXyyyX",
+      "control_partner": "XyyyxYXYYYxyyyyXYYYxYYxYYYXyxyXyyyXyyXyyyxYYY",
+      "basis": [
+        "y",
+        "xYYY"
+      ],
+      "inverse_basis": [
+        "yxxx",
+        "x"
+      ],
+      "literal_source": [
+        "XyyxYYY",
+        "YxxyXXX"
+      ],
+      "literal_target": [
+        "XyyyxYYYY",
+        "XYxxY"
+      ],
+      "aligned_source": [
+        "YxYYYxyXyyyXyyyX",
+        "yyyXyyxYYYYYY"
+      ],
+      "signed_ordered_target": [
+        "XyyyxYYYY",
+        "XYxxY"
+      ],
+      "schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "held_exponent": [
+        1,
+        -3
+      ],
+      "partner_exponent": [
+        -1,
+        2
+      ],
+      "det_held_native": -1,
+      "stabilizer": {
+        "normalization": [
+          "xyyy",
+          "y"
+        ],
+        "inverse_normalization": [
+          "xYYY",
+          "y"
+        ],
+        "normal_held": "XYYYxyxxYXYxyyyXYXyyyxYYYYXyyyx",
+        "cyclic_phase_count": 12,
+        "anchor": 1,
+        "phase_tests": 96,
+        "compatible_sign_phases": 4,
+        "word_cap_candidates": [],
+        "candidates": [
+          [
+            [
+              -1,
+              -1,
+              0
+            ],
+            [
+              [
+                -1,
+                6
+              ]
+            ]
+          ],
+          [
+            [
+              -1,
+              1,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              -1,
+              0
+            ],
+            [
+              [
+                -1,
+                6
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ]
+        ],
+        "status": "complete"
+      },
+      "signed_candidates": [
+        {
+          "triangular": [
+            1,
+            1,
+            0
+          ],
+          "basis": [
+            "x",
+            "y"
+          ],
+          "transported_native": "xYYYxYYYxYXyxYYYXyxyXyyyXyyyXYxYYYxyXyyyXyyyX",
+          "witness": {
+            "prime": 11,
+            "x": [
+              0,
+              10,
+              1,
+              2
+            ],
+            "y": [
+              1,
+              0,
+              8,
+              1
+            ],
+            "held_image": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "native_image": [
+              9,
+              5,
+              3,
+              3
+            ],
+            "control_image": [
+              10,
+              9,
+              1,
+              1
+            ],
+            "traces": [
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "transport_word_cap": [],
+      "field_coverage": {
+        "2": {
+          "total": 18,
+          "tested": 18,
+          "relator_hits": 6
+        },
+        "3": {
+          "total": 120,
+          "tested": 120,
+          "relator_hits": 19
+        },
+        "5": {
+          "total": 840,
+          "tested": 840,
+          "relator_hits": 49
+        },
+        "7": {
+          "total": 3024,
+          "tested": 3024,
+          "relator_hits": 157
+        },
+        "11": {
+          "total": 17160,
+          "tested": 2759,
+          "relator_hits": 16
+        }
+      },
+      "fixed_basis": "excluded",
+      "signed_stabilizer_scope": "excluded"
+    },
+    {
+      "tag": 219,
+      "slot": 1,
+      "held": "yyXyyyyXyyyXYxyXXyyxYYYxYYYYxyXYYYxy",
+      "native_partner": "YxYYYxyXYYYxyyyXyyyyXyyyX",
+      "control_partner": "yyyyXYYYxyyXyyyyXyyyXYxyXXyyxYYYxYYYYxyXYYYxy",
+      "basis": [
+        "y",
+        "xYYY"
+      ],
+      "inverse_basis": [
+        "yxxx",
+        "x"
+      ],
+      "literal_source": [
+        "XyyxYYY",
+        "YxxyXXX"
+      ],
+      "literal_target": [
+        "XyyyxYYYY",
+        "XYxxY"
+      ],
+      "aligned_source": [
+        "YxYYYxyXyyyXyyyX",
+        "yyyXyyxYYYYYY"
+      ],
+      "signed_ordered_target": [
+        "yyyyXYYYx",
+        "yXXyx"
+      ],
+      "schedule": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "held_exponent": [
+        -1,
+        3
+      ],
+      "partner_exponent": [
+        -1,
+        4
+      ],
+      "det_held_native": -1,
+      "stabilizer": {
+        "normalization": [
+          "YYYX",
+          "Y"
+        ],
+        "inverse_normalization": [
+          "Xyyy",
+          "Y"
+        ],
+        "normal_held": "YYxYxxyXYxyyyxYYXXyXYxyyyXY",
+        "cyclic_phase_count": 16,
+        "anchor": 2,
+        "phase_tests": 128,
+        "compatible_sign_phases": 2,
+        "word_cap_candidates": [],
+        "candidates": [
+          [
+            [
+              -1,
+              1,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ]
+        ],
+        "status": "complete"
+      },
+      "signed_candidates": [
+        {
+          "triangular": [
+            1,
+            1,
+            0
+          ],
+          "basis": [
+            "x",
+            "y"
+          ],
+          "transported_native": "YxYYYxyXYYYxyyyXyyyyXyyyX",
+          "witness": {
+            "prime": 11,
+            "x": [
+              0,
+              10,
+              1,
+              2
+            ],
+            "y": [
+              3,
+              6,
+              1,
+              6
+            ],
+            "held_image": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "native_image": [
+              2,
+              8,
+              6,
+              8
+            ],
+            "control_image": [
+              9,
+              5,
+              10,
+              2
+            ],
+            "traces": [
+              10,
+              0
+            ]
+          }
+        }
+      ],
+      "transport_word_cap": [],
+      "field_coverage": {
+        "2": {
+          "total": 18,
+          "tested": 18,
+          "relator_hits": 4
+        },
+        "3": {
+          "total": 120,
+          "tested": 120,
+          "relator_hits": 19
+        },
+        "5": {
+          "total": 840,
+          "tested": 840,
+          "relator_hits": 45
+        },
+        "7": {
+          "total": 3024,
+          "tested": 3024,
+          "relator_hits": 119
+        },
+        "11": {
+          "total": 17160,
+          "tested": 3060,
+          "relator_hits": 4
+        }
+      },
+      "fixed_basis": "excluded",
+      "signed_stabilizer_scope": "excluded"
+    },
+    {
+      "tag": 182,
+      "slot": 0,
+      "held": "yyyXyyyxYYYYXyxyXyyyyXyxYXYxYYYYxyyyyXYYYxYYY",
+      "native_partner": "xYYYYxYXyyyyXyyyyXyyyyXyyyxYYYYXyyyyXyxyXYxYYYYxYXYxyyyyXYYYxYYY",
+      "control_partner": "XyyyyXyxyXYxYYYYXyxyXyyyyXyxYXYxYYYYxyyyyXYYYx",
+      "basis": [
+        "YxYYY",
+        "yyyX"
+      ],
+      "inverse_basis": [
+        "YYXYXYX",
+        "YX"
+      ],
+      "literal_source": [
+        "XyyxYYY",
+        "YxxyXXX"
+      ],
+      "literal_target": [
+        "XyyyxYYYY",
+        "XYxxY"
+      ],
+      "aligned_source": [
+        "yyyXyyyyXyyyXYxYYYxYYYxYYYxYYY",
+        "xYYYYxYXyyyyXyyyyXy"
+      ],
+      "signed_ordered_target": [
+        "XYxxY",
+        "yyyyXYYYx"
+      ],
+      "schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "held_exponent": [
+        0,
+        1
+      ],
+      "partner_exponent": [
+        -1,
+        3
+      ],
+      "det_held_native": 1,
+      "stabilizer": {
+        "normalization": [
+          "Y",
+          "x"
+        ],
+        "inverse_normalization": [
+          "y",
+          "X"
+        ],
+        "normal_held": "xxxyxxxYXXXXyxYxyxxxxyxYXyXYXXXXYxxxxyXXXYXXX",
+        "cyclic_phase_count": 6,
+        "anchor": 1,
+        "phase_tests": 48,
+        "compatible_sign_phases": 4,
+        "word_cap_candidates": [],
+        "candidates": [
+          [
+            [
+              -1,
+              1,
+              7
+            ],
+            [
+              [
+                -1,
+                0
+              ]
+            ]
+          ],
+          [
+            [
+              -1,
+              1,
+              8
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              [
+                -1,
+                0
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ]
+        ],
+        "status": "complete"
+      },
+      "signed_candidates": [
+        {
+          "triangular": [
+            1,
+            1,
+            0
+          ],
+          "basis": [
+            "x",
+            "y"
+          ],
+          "transported_native": "xYYYYxYXyyyyXyyyyXyyyyXyyyxYYYYXyyyyXyxyXYxYYYYxYXYxyyyyXYYYxYYY",
+          "witness": {
+            "prime": 5,
+            "x": [
+              0,
+              4,
+              1,
+              1
+            ],
+            "y": [
+              0,
+              4,
+              1,
+              3
+            ],
+            "held_image": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "native_image": [
+              3,
+              2,
+              1,
+              1
+            ],
+            "control_image": [
+              0,
+              2,
+              2,
+              1
+            ],
+            "traces": [
+              4,
+              1
+            ]
+          }
+        }
+      ],
+      "transport_word_cap": [],
+      "field_coverage": {
+        "2": {
+          "total": 18,
+          "tested": 18,
+          "relator_hits": 3
+        },
+        "3": {
+          "total": 120,
+          "tested": 120,
+          "relator_hits": 5
+        },
+        "5": {
+          "total": 840,
+          "tested": 139,
+          "relator_hits": 2
+        }
+      },
+      "fixed_basis": "excluded",
+      "signed_stabilizer_scope": "excluded"
+    }
+  ],
+  "matrix_pairs": 14100,
+  "cutoff": null,
+  "counts": {
+    "fixed": {
+      "excluded": 3
+    },
+    "signed_stabilizer": {
+      "excluded": 3
+    }
+  },
+  "source_hashes": {
+    "e47_realized_partners_receipt.json": "969b46b6d7ede64764dff8640c78a951aa507e37a22fc38aeae0a405f13490c6",
+    "e48_realized_partner_replay_receipt.json": "be2b033b74fe4cb90349942229976095e89095b091dbf182fb19722e7e39155f",
+    "e51_held_mount.py": "e008e114678c49f9582f2688831b717c1076a06d3471f08d85721218332336f8",
+    "e32_three_product.py": "cbefa0a32851f7e52bbcba12178f7b75ae14544965e12534502ef4dce7b3ed28",
+    "e34_terminal_quotient.py": "6c845713fa6967475bc853bb2b1c17b810aa30f952e480e8c3d1aab4d0f31c14",
+    "e27_ledger_replay.py": "964adf7ce5c77313302e14cd1a4c2fd3c57c0ed353221d76102ad78c19878e09",
+    "e40_marked_letter.py": "2a4dc94789fc1dad7c905dfe579b8a5d76a0110a1088991623f05a66daa6e9e1",
+    "e44_native_control_middle.py": "10c109fae4a02bc52f3751ea95b69f3cef4c2f2afa41b894231fc3cb85cfea1d",
+    "REQUEST_CERT_E51_HELD_MOUNT_20261202.md": "a7909abd178bf7b9e6e628c90322d6fc23daec65623f7979baeebdd8bd636228"
+  },
+  "execution": {
+    "seconds": 0.114422,
+    "python": "3.10.0",
+    "system": "Darwin",
+    "machine": "arm64"
+  }
+}

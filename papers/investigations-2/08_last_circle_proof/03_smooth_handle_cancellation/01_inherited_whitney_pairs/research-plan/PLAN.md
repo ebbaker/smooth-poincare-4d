@@ -78,3 +78,19 @@ dependency needs a named owner handoff. Apply the
 [series outcomes](../../../../README.md#how-sessions-work-in-this-series),
 record every milestone in the register and draft history, and continue
 through useful in-scope alternatives on activation.
+
+## B01 and B02 extensions on 2 December 2026
+
+The native E01–E04 prerequisites remain those of the first horizon. The following finite tasks use the original signed input to assess what it identifies, and the explicit Whitney ball to check what a relative attachment of that model would imply. The sole register owns their outcomes.
+
+| Task | Fixed route and stop condition | Frozen request |
+| --- | --- | --- |
+| SP4-IWP-E06 | Trace the first E27 guide and E31 crossing ledger to a marked input or the first absent attachment. | [Native guide audit](../research-progress/handoffs/REQUEST_E06_guide.md) |
+| SP4-IWP-E07 | Reconstruct one smooth strip movie, frame and (D)-clearance test on an adapted parallel, plus its reverse control. | [Product chart](../research-progress/handoffs/REQUEST_E07_product.md) |
+| SP4-IWP-E08 | Compute the one-disk seam inclusion and test moving the original immersion out of the stipulated closed support. | [Three-sheet deletion](../research-progress/handoffs/REQUEST_E08_deletion.md) |
+| SP4-IWP-E09 | Check all implications from a clean framed cap to the native adjacent cancellation, with both end-group controls. | [Conditional trace](../research-progress/handoffs/REQUEST_E09_chain.md) |
+| SP4-IWP-E10 | In one rounded box with a mixed pair, test the based commutator in its seam and interior. | [Two-sheet deletion](../research-progress/handoffs/REQUEST_E10_link.md) |
+| SP4-IWP-E11 | Glue back the split two-disk tangle and test both directions of the framed replacement criterion for the specified outer loop. | [Endpoint exterior](../research-progress/handoffs/REQUEST_E11_new_exterior.md) |
+| SP4-IWP-E12 | Non-author replay of the two seam maps, quotient and relative filling, checking the fixed truncation. | [Exterior replay](../research-progress/handoffs/REQUEST_E12_exterior_replay.md) |
+
+All seven are bounded E tasks with disjoint returns and Sol/ultra launches. The pre-existing E05 is the separate non-author reading of the first placement impasse. New native geometry returns to B01, a changed support or filling to B02, and the disposition to B04. [Placement replay request](../research-progress/handoffs/REQUEST_E05_placement_replay.md)

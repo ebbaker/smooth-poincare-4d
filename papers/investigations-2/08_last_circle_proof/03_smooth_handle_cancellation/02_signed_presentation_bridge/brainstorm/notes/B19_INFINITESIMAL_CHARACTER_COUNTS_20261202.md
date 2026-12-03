@@ -1,0 +1,5 @@
+# B19. The two unmarked partial comparisons that survived the field census
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+For native 182 a single finite representation separates U,V in the marked group, yet the full trace distributions agree through prime 17. E31 local 81 also has equal finite-field spectra. Compare the multiplicities of formal lifts of representations, an invariant of the actual group and the signed conjugacy class of its partner. Builder predicts that these two spectra remain compatible at first order; the challenger predicts that their tangent dimensions or trace functionals yield an actual unmarked mismatch. [Exact bounds](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E59_DUAL_TRACE_COUNTS_20261202.md)

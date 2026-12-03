@@ -1,0 +1,28 @@
+# SPB E21 · Publisher sources for the rank-two join
+
+2 December 2026, America/New_York (3 December UTC). Prepared for Edward B. Baker III with OpenAI Codex assistance. The packet designates gpt-6.2-astra/ultra leadership and gpt-6.2-sol/ultra execution. The runtime identifies Codex/GPT-6, with actual serving variant, effort and tier unavailable. Input checkout `cf64966eb4d2a835fc98a1dacf6ff0387a61a717` plus the preceding signed-bridge returns. The inspection used online publisher passages. [Frozen request](../research-progress/handoffs/REQUEST_SPB_E21_RANK_TWO_SOURCES_20261202.md) · [Canonical references](../../../../../../references/README.md#rank-two-subgroup-joins)
+
+## Publisher statements and editions
+
+**Autumn Kent, *Intersections and joins of free groups*.** *Algebraic & Geometric Topology* **9**(1) (2009), 305–325, DOI `10.2140/agt.2009.9.305`. The publisher text gives publication on 23 February 2009 and records receipt on 31 January 2008 and revision on 18 August 2008. The 2009 PDF byline is Richard Peabody Kent IV, and the arXiv metadata abbreviates that byline as Richard P. Kent IV. The current MSP author index lists the same paper under Autumn Kent, which the author-hosted publication list and manuscript corroborate. The author-hosted manuscript is dated 14 August 2008. ArXiv:0802.0033 v1 is dated 31 January 2008 and v2 is dated 20 August 2008. The cited theorems use the publisher version and printed pagination. [Publisher first page](https://msp.org/agt/2009/9-1/agt-v9-n1-p13-p.pdf#page=1) · [Publisher receipt and revision](https://msp.org/agt/2009/9-1/agt-v9-n1-p13-p.pdf#page=21) · [Current MSP author index](https://msp.org/index/ail.php?jpath=agt&l=K) · [Author publication list](https://people.math.wisc.edu/~aekent2/text.html) · [Author manuscript](https://people.math.wisc.edu/~aekent2/join.pdf#page=1) · [ArXiv version history](https://arxiv.org/abs/0802.0033)
+
+**Checked passage, printed p. 306.** In Theorem 2, $H,K$ are nontrivial finitely generated subgroups of a free group with ranks $h\leq k$, and $H\cap K\ne 1$. Writing $H\vee K=\langle H,K\rangle$, the bound is
+\[
+\operatorname{rk}(H\cap K)-1
+\leq 2(h-1)(k-1)-(h-1)\bigl(\operatorname{rk}(H\vee K)-1\bigr).
+\]
+Theorem 3 states for any two rank-two subgroups of a free group that
+\[
+\operatorname{rk}(H\cap K)\leq 4-\operatorname{rk}(H\vee K).
+\]
+The printed attribution of Theorem 3 is Kent and Louder–McReynolds. The text and footnote 1 record independent proofs. [Publisher Theorems 2–3 and attribution](https://msp.org/agt/2009/9-1/agt-v9-n1-p13-p.pdf#page=2)
+
+**Larsen Louder and D. B. McReynolds, *Graphs of subgroups of free groups*.** *Algebraic & Geometric Topology* **9**(1) (2009), 327–335, DOI `10.2140/agt.2009.9.327`. The publisher text gives publication on 23 February 2009 and records receipt on 27 August 2008 and revision on 25 January 2009. ArXiv:0901.3774 v1 was posted on 25 January 2009. The PDF and arXiv title are *Graphs of subgroups of free groups*. The current MSP author indexes display *Intersections, joins, and a theorem of Dicks* at the same volume and pages under Larsen Louder and David McReynolds. The canonical citation follows the title and byline of the publisher version with this DOI. [Publisher first page](https://msp.org/agt/2009/9-1/agt-v9-n1-p14-p.pdf#page=1) · [Publisher receipt and revision](https://msp.org/agt/2009/9-1/agt-v9-n1-p14-p.pdf#page=9) · [MSP author index, Louder](https://msp.org/index/ail.php?jpath=agt&l=L) · [MSP author index, McReynolds](https://msp.org/index/ail.php?jpath=agt&l=M) · [ArXiv version history](https://arxiv.org/abs/0901.3774)
+
+**Checked passage, Theorem 1.1 on p. 327 with its proof on pp. 332–333.** Let $G=H_1*_M H_2$ be a graph of free groups with the two vertex groups free of rank two and with the shared group $M$ embedded into both. If $G$ admits a surjection onto the rank-three free group $F_3$, then $M$ is cyclic or trivial. The proof handles a failure of injectivity on one vertex group separately. The statement requires a rank-three free quotient of the amalgam. [Theorem 1.1](https://msp.org/agt/2009/9-1/agt-v9-n1-p14-p.pdf#page=1) · [Proof](https://msp.org/agt/2009/9-1/agt-v9-n1-p14-p.pdf#page=6)
+
+## Use in the all-lag descent
+
+In the frozen all-lag step, $A,B:F\to F$ are injective endomorphisms of a rank-two free group, $L>0$, and the shift equations include $RP=A^L$ and $PR=B^L$. Hence $P$ is injective, so $K=P(F)$ and $B(F)$ both have rank two. Since $PR(F)=B^L(F)$ lies in $K$ and inside $B(F)$, their intersection contains the noncyclic rank-two subgroup $B^L(F)$. Kent's Theorem 3 gives $\operatorname{rk}(J)\leq 2$ for $J=\langle K,B(F)\rangle$. The inclusion of $B(F)$ gives $\operatorname{rk}(J)\geq2$ because a cyclic group has only cyclic subgroups. [Kent, Theorem 3, p. 306](https://msp.org/agt/2009/9-1/agt-v9-n1-p13-p.pdf#page=2) · [Frozen all-lag comparison](../research-progress/handoffs/REQUEST_SPB_E19_ALL_LAG_REPLAY_20261202.md)
+
+Alternatively, $K*_{K\cap B(F)}B(F)$ surjects naturally onto $J$. If $\operatorname{rk}(J)\geq3$, projecting a free basis of $J$ onto a basis of $F_3$ gives the quotient in Louder–McReynolds' Theorem 1.1, contrary to the same noncyclicity. This proves the needed rank conclusion independently of any further description of the intermediate subgroup lattice. The subsequent dichotomy $J=B(F)$ or $J=F$ uses the project's separate rank-two overgroup hypothesis on $B(F)$. [Louder–McReynolds, Theorem 1.1, p. 327](https://msp.org/agt/2009/9-1/agt-v9-n1-p14-p.pdf#page=1) · [Frozen application and geometric review scope](../research-progress/handoffs/REQUEST_SPB_E20_ASCENDING_GEOMETRY_20261202.md)

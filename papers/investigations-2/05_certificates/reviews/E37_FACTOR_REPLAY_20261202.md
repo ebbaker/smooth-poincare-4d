@@ -1,0 +1,46 @@
+# CERT E37 · Four-product terminal factor replay
+
+2 December 2026, America/New_York, continued on 3 December UTC. Prepared for Edward B. Baker III with OpenAI Codex assistance. The packet designates gpt-6.2-astra/ultra for the lead and gpt-6.2-sol/ultra for bounded execution. The runtime identifies Codex/GPT-6, with actual serving variant, effort and tier unavailable. Input checkout `cf64966eb4d2a835fc98a1dacf6ff0387a61a717` plus the signed-bridge returns. [Frozen request](../research-progress/handoffs/REQUEST_CERT_E37_FACTOR_REPLAY_20261202.md) · [B07 decision](../../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/brainstorm/notes/B07_TWO_TERMINAL_FACTORS_20261202.md)
+
+## Result and independent envelope
+
+**E37 excluded all 1,093 completed tags in its 600-second run.** The completed source slot tests comprised 128 zero-factor failures, 960 one-factor failures and 549 two-factor failures. A further 549 lists had three factors, outside the frozen slot test. At tag 1093, the clock stopped the attempted two-factor check in source slot 0 before a verdict. The other 954 tags were unstarted. The largest expanded source word had 1,241 symbols. The sweep tested 223,658 disjoint and 694 intersecting placements, with first-time queries cached by their oriented cyclic classes. The completed rows contain no survivor.
+
+The independent receipt was locked before reading the E36 artifact. Its 1,093 completed rows matched E36 on the tag, literal held slot, each factor sign list, each source slot outcome and the combined verdict. Independent normal-form checks also verified the E36 based positive and negative controls and the basis, inverse and projections at suffix tags 1093, 1096, 1536 and 2047. At those four tags each applicable zero- or one-factor failure was rechecked. These checks leave the full 2,048-tag exclusion to the canonical E36 computation. The four-product conclusion is scoped to the literal E31 and AK pair with the stated signed rank-two operations. [E37 receipt](../numerics/e37_factor_replay_receipt.json) · [E36 receipt](../numerics/e36_two_factors_receipt.json)
+
+As a representative failure, tag 285 uses updates `((0,+),(1,+),(0,+),(1,-))`, signed target `(yyyyXXX, xyxYXY)` and lift `(xYY, yyXyyyX)) with inverse `(xxyxxyx, xyx)`. The final held relator is the negative power word. In $C_3*C_4$ let `A` and `B` denote inverses and let `c` denote $b^2$. The based image `cAcABacabA` of source slot 1 has oriented cyclic form `abAcAcABac`. The slot requires a product of two conjugates of `abaBAB`, both positive. The cyclic lengths are 10 for the target and 6 for each factor. All applicable intersecting placements miss, and the disjoint case requires length greater than 12.
+
+## Signed factors and terminal projections
+
+The E31 source is `(XXXXXyxxxYxYXYXYxyy, XXXYxxy)`. The terminal AK pair is `(xyxYXY, xxxYYYY)` before terminal signs and order. The replay independently checked E31's 66 exact based moves in both directions and reused the checked E33 rank-two basis construction. An exponent matrix $A$ after the four updates and signed terminal matrix $B$ determine the substitution matrix $A^{-1}B$. Both inverse compositions and the resulting aligned exponent rows were checked for every tag. The Nielsen kernel input has the same scope as in E33. [E31 ledger](../numerics/e31_ordered_classical_ledger.json) · [E33 review](E33_THREE_PRODUCT_REPLAY_20261202.md)
+
+Let $i$ be the updated slot of the final operation, $j$ the held slot, and $W$ the signed and ordered terminal word in slot $i$. Project to the specified cyclic free product in which the terminal relator in slot $j$ vanishes. For the held braid use $C_3*C_2$ with $x=a^{-1}b$ and $y=ba^2$. The braid and its inverse vanish, and $xy=a$, $xyx=b$ verify the images of the free-product generators. For the held power relator use $C_3*C_4$ with $x=a$, $y=b$, in which $x^3 y^{-4}=1$. The cyclic lengths of the projected changed word and its inverse are 14 and 6 in the two projections, respectively. These are necessary quotient tests. [Fixed quotient inputs](../research-progress/handoffs/REQUEST_CERT_E34_TERMINAL_QUOTIENT_20261202.md)
+
+Inductively represent each slot as an ordered list of independently conjugated copies of the image of $W$ with prescribed signs. At the terminal pair the lists in slots $i,j$ are $(+)$ and empty. Reversing the forward update $U_i'=U_i g U_j^s g^{-1}$ recovers $U_i=U_i'gU_j^{-s}g^{-1}$. Thus reverse a positive step by appending the partner list in reverse order with signs negated, and reverse a negative step by appending it in its existing order and orientation. Conjugation by $g$ changes the independent whiskers. The first inverse step leaves the lists unchanged since the held list is empty. The remaining three inverse steps can reach sizes $(3,2)$ up to swapping, with a list of at most two factors in every case. The replay checked every slot with zero, one or two factors. For zero it checked equality to the identity, and for one it compared the oriented cyclic normal form. A pass certifies the slot's product of conjugacy classes in the quotient. Lifting requires compatible factors in the two slots of one free-group sequence.
+
+## Exact placement decision for two factors
+
+Use the Bass–Serre tree of $C_m*C_n$ with edge lengths one and base edge $e$. Edges are indexed by group elements. Each edge stabilizer is trivial and the endpoint stabilizers of $e$ are the two finite factors. For cyclically reduced hyperbolic $p$, the edges on its axis are $p^k u e$, where $u$ ranges over prefixes of lengths $0,\ldots,\ell(p)-1$. Indeed the reduced alternating syllables of each cyclic period concatenate to a geodesic in the tree. The cyclic normal form uses rotations only and records a whisker taking it back to the based input.
+
+**Intersecting axes.** Conjugate the product so that its first factor is the cyclic representative $p$. Write the second as $gqg^{-1}$. If their axes share an edge, choose that edge on both axes. If they meet just at a vertex, choose one incident edge in each axis at that vertex. In both cases there are period prefixes $u,v$, integers $k,l$ and an element $h$ equal to the identity or one nonzero syllable such that
+\[
+gq^l v e=p^k u h e.
+\]
+The one-syllable case accounts for all pairs of incident edges, since their relative group element is in the stabilizer of the common endpoint. Edge freeness gives equality of the two edge representatives. Conjugating the product by $p^{-k}$ and absorbing $q^l$ into the choice of second whisker leaves $g=u h v^{-1}$. The replay enumerates these relative positions and compares the resulting cyclic product with the signed target. When the axes meet at a point $z$, the triangle inequality at $pz$ gives $d(z,pq'z)\leq \ell(p)+\ell(q')$. Consequently this case can be omitted when the target translation length exceeds the sum.
+
+**Disjoint axes.** Let the bridge of length $d>0$ run from $a\in A(p')$ to $b\in A(q')$ for a putative $w=p'q'$. The path
+\[
+b\longrightarrow a\longrightarrow p'a\longrightarrow p'b\longrightarrow p'q'b
+\]
+is geodesic. The bridge leaves both axes immediately, and its two translates at the junctions keep this property. At the last junction the incoming path lies in $p'A(q')$ and the next $w$-translate of the bridge leaves that axis. Thus the consecutive $w$-translates form the axis of $w$, with period length $\ell(p')+\ell(q')+2d$. In particular this axis contains the full segment from $a$ to $p'a$ on $A(p')$. If $p'=gpg^{-1}$, a shared edge is $w^k u e = gp^l v e$, where $u$ and $v$ are prefixes in one respective period of cyclic $w$ and $p$. Conjugate both factors by $w^{-k}$ and absorb the right power of $p$. It now suffices to take $g=u v^{-1}$ and check whether $(gpg^{-1})^{-1}w$ has cyclic form $q$. This case is absent when $w$ is elliptic or its translation length is at most the sum. [Disjoint-axis length comparison, Conder, Proposition 3.5 and Appendix A](https://arxiv.org/pdf/1908.11114#page=8)
+
+Every returned witness was transported from cyclic representatives back to the based projected source and checked by direct normal-form multiplication. The controls in $C_3*C_4$ use $p=ab$. A second copy with whisker $a^2b^2$ has disjoint axis with bridge edge $a^2e$, while a second copy with whisker $b^2$ meets the first axis at a single vertex. With factors $p,p^{-1}$ the identity has a witness. Replacing $p^{-1}$ by $p$ yields a checked miss at the same target, since the oriented classes of $ab$ and $b^{-1}a^{-1}$ differ.
+
+## Reproduction
+
+Use Python 3.10 from the CERT `numerics` directory. The first command reruns the timed sweep and the cutoff can vary by machine. The second checks the recorded receipts without another placement sweep. The recorded E37 receipt has SHA-256 `08afab77a623694ed0508a90e21ae15ca8a0597d27d1e1caa3ed3fcc4e0f9369` and the compared E36 receipt has SHA-256 `61a4f3fa581af0a4c32225770e5282b0d13d928047490944e030cc0fad0658ef`. [Independent implementation](../numerics/e37_factor_replay.py)
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 e37_factor_replay.py --out /tmp/e37_replay.json
+PYTHONDONTWRITEBYTECODE=1 python3 e37_factor_replay.py --compare-receipts e37_factor_replay_receipt.json e36_two_factors_receipt.json
+```

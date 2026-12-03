@@ -1,0 +1,5 @@
+# B08. A five-boundary calculation for the four alternating updates to the control
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+B07 dispatches a return from AK. On the P4 side use two equations in the literal free group at the middle of an alternating four-product attempt. Builder predicts a pair of compatible surfaces for a short aligned native lift; the challenger predicts at least one row fails for every such lift. Only the exact common H and K give a seam. A capped incomplete family is reported at its actual boundary. Competing outcome after a cap is a proof reducing a positive witness or a provenance-matched native artifact. [CERT request](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E38_FIVE_BOUNDARIES_20261202.md)

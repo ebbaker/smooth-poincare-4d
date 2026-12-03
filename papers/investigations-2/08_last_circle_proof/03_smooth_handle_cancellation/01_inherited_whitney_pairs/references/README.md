@@ -84,3 +84,29 @@ this child. Reading copies were consulted online.
   E25–E32. [E14](../../notes/E14_COLUMN.md) · [E17](../../notes/E17_FINAL_DUAL.md) ·
   [E24](../../research-progress/handoffs/RETURN_E24_LAST_REVIEW.md) ·
   [Parent register](../../research-progress/REGISTER.md)
+
+## Passages checked on activation, 2 December 2026
+
+For Edward B. Baker III, Codex assistance under the selected Astra/ultra lead. The dated receipt above describes setup. During activation the local proof used the following passages at the indicated steps.
+
+- Powell–Ray §§11.2.1–2 in the full reading copy give the extending Whitney section, the thickening past the stationary arc, the two additional incidences with a third sheet per transverse interior crossing, and the inverse for the finger just made. Published §15.1 gives the based meridian commutator quotient, via the meridian of the inverse disk on the punctured Clifford torus. In E10–E12 the commutator uses the **cap** meridian and the \(C_3\) meridian. E27 uses the **attachment** meridian and the \(C_3\) meridian. [Whitney and finger models](https://people.math.ethz.ch/~dkosanovic/24-FS/DET-book.pdf#page=153) · [Published commutator calculation](https://people.math.ethz.ch/~dkosanovic/24-FS/DET-book-chapter-15.pdf#page=1)
+- Hatcher, *Algebraic Topology*, §1.2, Theorem 1.20, gives the group pushout for connected open sides with connected collared overlap. Each seam inclusion was calculated in the indicated local pair before gluing. The meridian isomorphism for a single proper unknotted disk, the free two-meridian calculation and the common basing are part of this branch's proof. [Theorem 1.20](https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf#page=23)
+- Kasprowski–Powell–Ray–Teichner, Theorem 2.32 and proof of (4) in the dated reading copy, fix the boundary framing and give the two-unit change of the normal Euler number under a cusp. E11 uses the elementary spin boundary turn of E29 to select the parity on the *same germ*, and the signed relative push-off count fixes the correction sign. Conway–Orson–Pencovitch, Construction 2.3, identifies the normal-section obstruction to thickening in the conormal direction for compression. [Cusp and relative Euler calculation](https://www.maths.gla.ac.uk/~mpowell/surface-embedding-01-02-23.pdf#page=20) · [Compression framing](https://arxiv.org/html/2507.00431v1#S2.SS1)
+- Powell–Ray §15.2.1 and Powell–Ray–Teichner, Eq. (1.1) and the opening of the proof of Theorem A on PDF p. 19, supply geometric tubing into a given dual and the push-off count. E09 checks that the tubes fit in the proper exterior, computes the signed changes there and preserves the radial germ. Gabai, Theorem 1.2, supplies smooth ambient isotopy of the two homotopic spheres with their common transverse sphere in the orientable protected level with no 2-torsion. Milnor, §5, Theorem 5.4, uses the single transverse middle-level incidence and modifies the field near the unique trajectory. The lead verified the actual theorem in the Auckland reading copy. [Tubing](https://people.math.ethz.ch/~dkosanovic/24-FS/DET-book-chapter-15.pdf#page=2) · [Dual-sphere proof](https://www.maths.gla.ac.uk/~mpowell/s00029-025-01069-y.pdf#page=19) · [Light bulb theorem](https://web.math.princeton.edu/facultypapers/Gabai/Light.Bulb.pdf#page=1) · [First cancellation theorem](https://www.math.auckland.ac.nz/~hekmati/Books/Milnor2.pdf#page=54)
+- The marked input, two control end groups, and first native cancellation are used at their inherited parent scopes. E09 checks the product consequence against both nontrivial end groups. The [E09 return](../research-progress/handoffs/RETURN_E09_chain.md) identifies the Kervaire passage and the shared parent inputs. The [E06 audit](../research-progress/handoffs/RETURN_E06_guide.md) records the absence of a chosen native guide and cap inventory in the pinned construction.
+
+The independent E12 calculation also uses Brown, *Groupoids and Van Kampen's Theorem*, Proceedings of the London Mathematical Society (3) 17 (1967), 385–401, Theorem 3.4 on p. 392. In the two-open-set cover the intersection has two path components. Taking the same two representative basepoints throughout satisfies the path choices in (3.2) by identities. The resulting groupoid pushout retains the loop switching components. Passage checked 2 December 2026 in the author's reading copy. [E12 use](../research-progress/handoffs/RETURN_E12_exterior_replay.md) · [Theorem 3.4](https://groupoids.org.uk/pdffiles/brownvk.pdf#page=8) · [Publisher record](https://doi.org/10.1112/plms/s3-17.3.385)
+
+```bibtex
+@article{Brown1967Groupoids,
+  author = {Brown, Ronald},
+  title = {Groupoids and Van Kampen's Theorem},
+  journal = {Proceedings of the London Mathematical Society},
+  series = {3},
+  volume = {17},
+  number = {3},
+  pages = {385--401},
+  year = {1967},
+  doi = {10.1112/plms/s3-17.3.385}
+}
+```

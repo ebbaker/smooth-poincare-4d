@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Area}{\operatorname{Area}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\im}{\operatorname{im}}
+% Relative PDF links below assume the standard root output/pdf/<branch>/ location.
+\newcommand{\ownerrecord}[2]{\href{../../../papers/investigations-2/#1}{#2}}
+\title{Relator area and Andrews--Curtis moves\\in handle presentations}
+\author{Draft prepared for Edward B. Baker III\\{\small with OpenAI Codex assistance}}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A balanced presentation remembers an ordered tuple of normally generating words even when its quotient group is trivial. We study the cost of transforming that tuple, charging one unit each time one relator is multiplied by another. With some relators held fixed, the exact cost of changing a single remaining word is the least annular area over its two orientations. Cutting an arbitrary path into such blocks gives a variational formula for its product count. Projecting lifted edge chains onto cosets of the surviving word removes the unknown conjugator and gives integral lower bounds. On an explicit family of balanced presentations of the trivial group this bound and a factorization agree at \(2|k|\) for the prescribed block. We then study terminal quotients and changes of the marking on a partial filling. For a class of ascending rank-two groups a subgroup join theorem reduces every finite-lag comparison to an automorphism of the initial free group. The smooth application and the outstanding existence problem are stated for the original signed Miller--Schupp sphere.
+\end{abstract}
+
+\section{The algebraic question}
+A five-dimensional handlebody built with one 0-handle, \(n\) 1-handles and \(n\) 2-handles has two natural algebraic descriptions. Reading the attaching circles produces an ordered tuple in a free group. Taking its normal closure and passing to the quotient produces the fundamental group. The second operation can discard precisely the information needed to compare the handles one by one. In particular, two balanced presentations of the trivial group have identical quotients before a single slide is found.
+
+Fix a free basis \(X\) of \(F=F(X)\). An elementary Andrews--Curtis move on a tuple in \(F^n\) inverts one component, conjugates it by a basis letter or its inverse, or replaces \(r_i\) by \(r_i r_j\) for \(i\ne j\). Words are freely reduced. We can realize a signed right product by inverting the multiplier and restoring its orientation. Conjugation by a whole word is a finite sequence of letter conjugations. We use \emph{product count} for the number of multiplications, giving basing and orientation changes cost zero. A declared relabeling can be tracked by the original slot labels. The version allowing a simultaneous free-basis change at cost zero will be specified separately. Fixed rank is used throughout the algebraic comparisons. In the stable problem one may add and later remove a generator together with a relator setting it to the identity. This changes the graph in which a path is sought. For the historical formulation and the distinction between ordinary and stable moves see Andrews--Curtis \cite{AndrewsCurtis1965} and Shehper et al.\ \cite[\S\S2, 9.1]{ShehperEtAl2025AC}.
+
+For a closed smooth homotopy four-sphere with one 0-handle and one 4-handle, let \(h_i\) count its index-\(i\) handles. Then
+\[
+ 2=\chi(M)=1-h_1+h_2-h_3+1,
+ \qquad h_2-h_1=h_3 .
+\]
+The presentation read directly from the 1- and 2-handles therefore has one excess relator per 3-handle. Stable Andrews--Curtis moves preserve this difference: a stabilization adds one generator and one relator. A geometric cancelling \(2/3\)-pair adds one 2-handle and a 3-handle attached along a sphere meeting its belt once. The presentation records the new relator and forgets the attaching sphere that witnesses its cancellation. Even the standard \(S^4\) acquires this surplus after introducing a single such pair into the decomposition with only a 0-handle and a 4-handle. Gompf's standardization of the diagram used for our endpoint exploits precisely a cancelling \(2/3\)-pair \cite[Fig.~9 and \S10]{GompfScharlemannThompson2010}. Our algebraic route starts instead with a specified five-dimensional presentation filling and takes its outward boundary \cite[\S4.1]{GayKirby2007LefschetzType}. Extending this route to all smooth homotopy four-spheres would require a theorem about which spheres admit such fillings. A related equivalence has a precise domain: Weak Generalized Property R is equivalent to smooth Poincar\'e for homotopy four-spheres admitting a decomposition without 1-handles \cite[Proposition~9.2]{GompfScharlemannThompson2010}. The geometric moves in that statement allow both kinds of cancelling pair.
+
+On the same closed manifold one may reverse the Morse function. Every handle of index \(i\) becomes a dual handle of index \(4-i\). Thus the direct presentation has \(h_1\) generators and \(h_2\) relations, while its dual has \(h_3\) generators and \(h_2\) relations. Their respective excesses are \(h_3\) and \(h_1\). Choosing the better direction reduces this particular surplus to \(\min(h_1,h_3)\) without changing the smooth manifold. In particular a decomposition without 1-handles has a dual decomposition without 3-handles. Its balanced tuple still forgets the knotting and framings of the 2-handle attaching link in the three-dimensional level. Further geometric moves can change both counts. For a cobordism with prescribed incoming and outgoing data, dualization also exchanges its ends, so using the dual description requires transport back to the specified ends.
+
+There are three mathematical questions. First, what does one know about a piece of a path on which the same slot changes repeatedly? Second, what survives when successive blocks use different slots or different markings? Third, which conclusions about the original smooth manifold follow from a complete path? The first question has an exact answer in terms of a classical filling invariant. The next two require compatibility of the actual intermediate words and of the actual geometric data. The fixed-slot formula, its sharp family, and the final topological implication below have different quantifiers.
+
+\input{area}
+\begin{corollary}[First distances when either relator may change]\label{acp:chains:ordered}
+For the family in Theorem~\ref{acp:chains:family}, keep the ordered endpoints in the fixed generator basis, allow independent inversions and rebasings, and allow multiplication of either slot. The least product count is zero, two and four for \( |k|=0,1,2\), respectively. For \(|k|\ge2\) it is an even integer between \(4\) and \(2|k|\). In particular the only possibilities at \(|k|=3\) are four and six.
+\end{corollary}
+\begin{proof}
+The initial and final exponent matrices agree and are invertible modulo two. Every product acts on their rows by one of the two elementary transvections in \(\mathrm{GL}_2(\mathbb F_2)\). Each acts as a transposition of the three nonzero column vectors. Conjugations and inversions act trivially on exponent rows modulo two. Thus a return to the initial matrix uses an even number of products. Two products updating different slots give different transpositions whose product is nonidentity. If both update the partner, Theorem~\ref{acp:chains:family} gives the exact required cost. If both update \(H\), the partner stays in the signed conjugacy class of \(x\), which cannot equal that of \(V_k\) for \(k\ne0\), since that would give zero held cost. The same excludes zero products for \(k\ne0\). The explicit held path supplies the upper bound. A free change of terminal basis or of slot labels changes the exponent comparison and requires a separate argument.
+\end{proof}
+\input{terminal}
+
+\section{Changing the marking on a partial presentation}\label{acp:mark}
+Suppose two actual paths from opposite ends yield \((H,U)\) and \((H,V)\) in the chosen basis. Section~\ref{acp:area} gives the complete answer while that marking is fixed. Permitting a free-basis change that returns \(H\) to its signed conjugacy class allows one to minimize the same cost over
+\[
+ \{\phi\in\Aut(F):\phi(H)\sim H^{\pm1}\},
+\]
+acting on \(U\). Here \(\sim\) denotes conjugacy. Indeed, a simultaneous basis change commutes past an elementary word operation by applying the change to all its word parameters. Thus all such changes may be transported to one end. To restore the displayed \(H\) there, rebase and orient that slot. Automorphisms of the one-relator quotient \(Q_H=F/\langle\!\langle H\rangle\!\rangle\) can form a larger family. A geometric identification of the partial pieces must induce a quotient-group automorphism taking the remaining attaching circle to its partner up to conjugacy and reversal. Whether a particular quotient automorphism comes from the allowed free basis changes, lifts to a smooth map or preserves a given belt is additional information.
+
+\begin{proposition}\label{acp:count}
+Let \(Q\) be finitely generated and \(G\) finite. Let \(\mathcal S\subseteq\mathrm{Hom}(Q,G)\) be invariant under precomposition by every automorphism of \(Q\). Let \(e:G\to E\) be constant on conjugacy classes and on inversion. For every \(c\in E\), the number of \(\rho\in\mathcal S\) with \(e(\rho(u))=c\) is constant on the signed conjugacy classes of \(u\) modulo \(\Aut(Q)\).
+\end{proposition}
+\begin{proof}
+Precomposition by an automorphism has inverse precomposition by its inverse. This bijection accounts for all multiplicities. Conjugating or inverting the representative of \(u\) preserves \(e\). Finiteness follows because the images of a generating tuple determine a homomorphism.
+\end{proof}
+One may take all representations, or just the transitive permutation actions of a fixed degree, since precomposition preserves the image subgroup. A discrepancy therefore excludes every abstract change of marking. A single representation that distinguishes \(u\) and \(v\) tests their equality up to signed conjugacy in the prescribed marking. Agreement of a finite collection of counts supplies no conjugator or lifting map. We next give a circumstance in which the structure of the group decides more.
+
+\input{ascending}
+\input{realization}
+\input{specimen}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

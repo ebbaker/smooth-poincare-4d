@@ -1,0 +1,5 @@
+# B11. A comparison at the actual two-product middle
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+Use the two expressions for each *ordered middle slot* in the four-product trajectory. Compare the same source and same target bases across each whole equation. The native P1→P4 line now has only two unsigned update shapes after applying the all-basis source theorem. The older E31 alternating control has an explicit partial key and unstarted keys. Builder predicts a pair of based surface witnesses, while the challenger expects a concrete mismatch in at least one slot for each tested key. End the bounded frontier at the stated caps and record the exact remaining class. [CERT E44](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E44_NATIVE_CONTROL_MIDDLE_20261202.md)

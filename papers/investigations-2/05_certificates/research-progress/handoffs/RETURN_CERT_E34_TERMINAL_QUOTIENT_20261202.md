@@ -1,0 +1,11 @@
+# Return · CERT E34 terminal quotient
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. The frozen E request records an Astra/ultra lead and GPT-6.2 Sol/ultra execution. Actual runtime identifies Codex based on GPT-6, with the served variant and effort unavailable. Inputs are checkout `cf64966eb4d2a835fc98a1dacf6ff0387a61a717` and the signed-bridge B06 freeze. [Request](REQUEST_CERT_E34_TERMINAL_QUOTIENT_20261202.md)
+
+All 1,024 frozen terminal comparisons are excluded, including all E32/E33 finite-image survivors among the same P4 tags. The zero surviving tags cover every signed order at both exact targets and all 64 signed schedules at depth three. Each of the four canonical terminal held words accounts for 256 exclusions. Both prefix trees have levels `1,4,16,64`. No cap was reached. The largest expanded word has 762 symbols and the largest reduced transformed word has 484. The corresponding P4 maxima are 373 and 217. Eight positive route controls and four negative fingerprint controls passed. [Derivation and checks](../../notes/E34_TERMINAL_QUOTIENT_20261202.md) · [Driver](../../numerics/e34_terminal_quotient.py) · [Exact rows and controls](../../numerics/e34_terminal_quotient_receipt.json)
+
+P4 holding W3 uses the actual E31 step-34 rotation for slot 0 (NSV E07/E10) and the rotation to native `YxxyXXX` for slot 1 (NSV E04/E05). The latter gives cyclic stable-letter length five in the exact quotient against target length three in all tagged bases. The braid projection \(x=a^{-1}b,y=ba^2\) gives \(xy=a\) and \(xyx=yxy=b\) in \(C_3*C_2\). The other projections kill their held words and generate the stated factors.
+
+P4 tag `97`, with schedule `0+,1-,0+`, original target order, and inversion mask `1`, lifts by `(Y,x)`. Its terminal test compares `yyyXYYx` with `yyyyXYYYx` in the quotient by `XYxxY`. Their signed cyclic classes project to \((ab)^3(a^2b)^2\) and \((ab)^4(a^2b)^3\), of distinct syllable lengths 10 and 14.
+
+The frozen comparison excludes exactly three products, with arbitrary common rank-two basis changes and unbounded individual conjugating words. The separate E35 packet is the independent replay. Repeated middle updates and four alternating blocks need a new argument. Smooth recognition and original marking transport remain open.

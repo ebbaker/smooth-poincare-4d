@@ -1,0 +1,5 @@
+# B18. A finite covering action on the one remaining actual quotient
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+Seven fixed mounted middle pairs have already separated in determinant-one representations. On E40 local tag 81 the required partners simplify in Q_H to a seven-letter and a nine-letter word. Builder predicts equality of cycle type for the available finite actions; challenger predicts a finite covering action distinguishes the classes, possibly even after forgetting the marked partial group. No repeat of the same trace search or increase in its prime cap. [Exact permutation action and limits](../../../../../05_certificates/research-progress/handoffs/REQUEST_CERT_E57_RESIDUAL_PERMUTATIONS_20261202.md)

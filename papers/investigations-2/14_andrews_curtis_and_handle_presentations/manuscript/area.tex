@@ -1,0 +1,79 @@
+\section{The exact cost with the other relators fixed}\label{acp:area}
+Write \({}^{a}w=awa^{-1}\). Fix words \(\mathcal H=(h_1,\ldots,h_s)\) and set \(Q=F/\langle\!\langle\mathcal H\rangle\!\rangle\). Define \(\Area_{\mathcal H}(w)\) as the least length of an expression of \(w\) as an ordered product of conjugates of the \(h_i^{\pm1}\) in \(F\). The empty product has area zero and the minimum of the empty set is infinity. Inversion and conjugation in \(F\) preserve area. This is the classical disk area for \(\langle X\mid\mathcal H\rangle\); minimizing the area of a conjugacy identity over its conjugators gives annular area \cite[\S\S2.2--2.3]{GillisRiley2026FillingInvariants}. The following proof also specifies how to recover the individual elementary moves.
+
+\begin{theorem}[Cost of changing one relator]\label{acp:area:held}
+Start at \((\mathcal H,U)\) and end at \((\mathcal H,V)\) in the same free basis and the same ordered slots. Only the last slot may be multiplied, and its multiplier must be one of the held slots. All slots may be independently conjugated or inverted at zero product cost. The least product count is
+\begin{equation}\label{acp:area:minimum}
+ d_{\mathcal H}(U,V)=
+ \min_{\epsilon=\pm1,\ a\in F}\Area_{\mathcal H}\!\big(U^{-1}\,{}^a(V^\epsilon)\big).
+\end{equation}
+It is finite precisely when the two images in \(Q\) are conjugate up to inversion.
+\end{theorem}
+\begin{proof}
+An identity \(U^{-1}\,{}^a(V^\epsilon)=p_1\cdots p_k\) with each \(p_j={}^{b_j}h_{i_j}^{\delta_j}\) gives a path. Temporarily conjugate and orient the indicated held slot to \(p_j\), multiply the live word on the right, and restore the held slot. After the last factor rebase and orient the live word to obtain \(V\). Reversing each operation in reverse order gives an inverse path. The inverse of a right product uses a signed multiplier, obtained by temporarily inverting that same held slot.
+
+Conversely, after \(k\) products the current live word has the form \({}^b(U p_1\cdots p_k)^\sigma\), with \(\sigma=\pm1\) and each \(p_j\) a signed conjugate of a held relator. To read this notation, conjugate the whole parenthesized signed word by \(b\). A free reorientation or rebasing preserves the assertion. For a product, pull the multiplier inside the current conjugation. In positive orientation it appends one factor. In negative orientation, writing \(W=U p_1\cdots p_k\), one has \(W^{-1}q=(q^{-1}W)^{-1}=(W\,{}^{W^{-1}}q^{-1})^{-1}\). Thus the induction also appends a single signed conjugate in that case. At the endpoint this gives an expression counted in \eqref{acp:area:minimum}. Finiteness is equivalent to membership in the normal closure for at least one \(a,\epsilon\), exactly the stated quotient condition.
+\end{proof}
+
+\begin{corollary}[Distance by successive fixed-slot blocks]\label{acp:area:blocks}
+Take ordered tuples of independent signed conjugacy classes of words in a fixed free basis. Join two distinct tuples agreeing off slot \(i\) when the quantity in \eqref{acp:area:minimum}, with all other slots held, is finite. Give the edge that weight. The shortest weighted path between two tuples is their elementary product count. If simultaneous free-basis changes and relabelings are allowed at zero cost, take the infimum of the fixed-basis distance over their action on one endpoint.
+\end{corollary}
+\begin{proof}
+Compress each run of multiplications in a single slot of an elementary path to one edge; its weight is at most the number removed. Conversely, expand every finite-weight edge by a minimizing factorization. At a shared vertex the two lifts can be made identical by independent signed conjugations of the slots. Thus the expanded paths concatenate. A simultaneous basis change or permutation transports every move and its inverse, preserving the number of products, so those changes can be collected at one endpoint.
+\end{proof}
+The vertices over which the minimum ranges form an infinite set. The formula gives a constructive proof when the intermediate tuples and their factorizations are exhibited. It leaves open how to choose the intermediate tuples for a given pair of endpoints.
+
+\section{A lower bound from lifted edge chains}\label{acp:chains}
+Let \(\rho:F\twoheadrightarrow G\) kill every \(h_i\). For a word \(w\), follow its path starting at the identity in the Cayley graph of \(G\) with edges indexed by the chosen basis \(X\). Write \(D(w)\in\mathbb Z[G]^X\) for the integral chain of traversed oriented edges. In coordinate \(x\), a step from \(g\) to \(g\rho(x)\) contributes \(g\), and the reversed step contributes \(-g\). Cancellation of inverse neighbors leaves the chain unchanged. Concatenation and reversal give
+\[
+ D(vw)=D(v)+\rho(v)D(w),\qquad D(w^{-1})=-\rho(w)^{-1}D(w).
+\]
+These identities are the edge-chain form of free differentiation. The following projection makes them independent of the unknown word lifting an endpoint conjugator.
+
+Put \(u=\rho(U)\), \(v=\rho(V)\), and let \(\pi_u\) take a group element \(g\) to its orbit \(\langle u\rangle g\) under left multiplication. Apply this map coordinatewise. Thus \(\pi_u((1-u)c)=0\) for every chain \(c\). For a sign \(\epsilon\) and \(b\in G\) with \(bv^\epsilon b^{-1}=u\), define
+\[
+ \Delta(b,\epsilon)=\pi_u\!\left(bD(V^\epsilon)-D(U)\right).
+\]
+Give the abelian group of projected chains the extended length \(\nu(z)\) equal to the least number of signed elements \(\pi_u(gD(h_i))\) whose sum is \(z\); allow infinity if no sum exists.
+
+\begin{proposition}\label{acp:chains:lower}
+For an arbitrary quotient \(\rho\) as above,
+\[
+ d_{\mathcal H}(U,V)\ \ge\ 
+ \min_{\epsilon,b:\,bv^\epsilon b^{-1}=u}\nu(\Delta(b,\epsilon)).
+\]
+In particular a real linear functional \(\lambda\) with
+\(\lvert\lambda(\pi_u(gD(h_i)))\rvert\le1\) for all \(i,g\) gives the lower bound obtained by replacing \(\nu(\Delta)\) by \(\lvert\lambda(\Delta)\rvert\). For finite \(G\) there are finitely many tests on the functional.
+\end{proposition}
+\begin{proof}
+For any \(a\in F\) with \(\rho(a)=b\) and \(bv^\epsilon b^{-1}=u\), concatenation gives
+\[
+ uD(U^{-1}\,{}^a V^\epsilon)=-D(U)+(1-u)D(a)+bD(V^\epsilon).
+\]
+The projection kills the middle term and identifies the left side with the projected chain of the difference word. A conjugate \({}^g h_i^{\pm1}\) has chain \(\pm\rho(g)D(h_i)\). Its image under \(\rho\) is the identity, so the chain of a product of such factors is the sum of their individual chains with no extra prefix translation. Theorem~\ref{acp:area:held} and the triangle inequality give both claims. 
+\end{proof}
+Equality of projected chains records only an abelianized edge relation. It does not produce the ordering and whiskers of a word factorization. The two bounds agree when a specific sequence attains a dual lower bound, as the following family shows.
+
+\begin{theorem}[Unbounded relative distance among trivial presentations]\label{acp:chains:family}
+In \(F(x,y)\) set
+\[
+ H=xyxy^{-1}x^{-1}y^{-1},\qquad U=x,\qquad
+ V_k=x(HyH^{-1}y^{-1})^k,\quad k\in\mathbb Z.
+\]
+The balanced presentations \((H,U)\) and \((H,V_k)\) present the trivial group, have identical integral exponent matrices, and in the prescribed basis satisfy
+\[
+ d_H(U,V_k)=2|k|.
+\]
+\end{theorem}
+\begin{proof}
+In \(Q_H\) the partners both equal \(x\). Setting \(x=1\) in the braid relation \(xyx=yxy\) gives \(y=y^2\), so killing either partner gives the trivial group. The exponent rows are \((1,-1)\) and \((1,0)\) on both sides. Since \(HyH^{-1}y^{-1}=H\,{}^yH^{-1}\), the displayed formula for \(V_k\) gives the upper bound in positive endpoint orientation for every integer \(k\), reversing factors and signs when \(k<0\).
+
+For the lower bound use the quotient of \(Q_H\) onto \(S_3\) given by \(x\mapsto s=(12),\ y\mapsto t=(23)\). The braid relation holds, and \(u=v=s=s^{-1}\). Every admissible \(b\) for either sign therefore belongs to \(C_{S_3}(s)=\langle s\rangle\). Left multiplication by any such \(b\) vanishes as a choice on passing to the three orbits
+\[
+ A=\langle s\rangle,\qquad B=\langle s\rangle t,\qquad C=\langle s\rangle ts .
+\]
+Use the linear functional extracting the coefficient at \(C\) in the \(y\) coordinate. The three \(y\)-steps of \(H\) give \(D_y(H)=s-ts-1\). Right multiplication by \(s\) fixes \(A\) and interchanges \(B,C\); right multiplication by \(ts\) sends \(A,C,B\) cyclically in that order. Consequently \(\lambda(\pi_u(gD(H)))\) is \(-1,+1,-1\), respectively, when \(g\) belongs to \(A,B,C\). This checks the unit bound on every translate.
+
+The word \(w=HyH^{-1}y^{-1}\) maps to the identity and has chain \(D(H)-tD(H)\). Its projected functional value is \(-1-1=-2\). The initial \(x\) contributes no \(y\)-edge and does not change the coset projection. Thus \(V_k\) has value \(-2k\), and its inverse has value \(2k\). Every admissible comparison in Proposition~\ref{acp:chains:lower} costs at least \(2|k|\). This proves equality. In the original free group the negative endpoint orientation cannot furnish an area factorization: the exponent of \(U^{-1}{}^a(V_k^{-1})\) is \((-2,0)\), outside the span of \((1,-1)\). Its appearance in the smaller \(S_3\) test is harmless, since that test gives the same lower bound.
+\end{proof}
+This family gives prescribed pairs with an explicit realization at every even relative distance. The exponent matrices and the entire partner class in \(Q_H\) are constant in \(k\). The cost detected here is the cost of a homotopy between representatives when \(H\) is held. Paths allowed to multiply the \(H\)-slot have additional intermediate presentations and require their own lower bound.

@@ -1,0 +1,7 @@
+# CERT E33 · Bounded three-product comparison
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected lead gpt-6.2-astra/ultra; actual runtime identifies Codex/GPT-6, served lead variant/effort/tier unreported. Bounded executors configured gpt-6.2-sol/ultra. Source checkout cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the preceding signed-bridge returns.
+
+Independently reconstruct same frozen finite quotient test for 64 signed patterns × eight terminal order/inversions × two representations and same caps. Use independent class arithmetic and basis construction, ideally reverse search as extra check but compare same capped classes. Own numerics/e33_three_product_replay.py and reviews/E33_THREE_PRODUCT_REPLAY_20261202.md in CERT only; no indexes. Check assumptions including signed-product normal form, matrix direction, inverse replay of a representative basis and a positive/altered control on a small known path. Start independent implementation before seeing E32. Coordinate final comparison once E32 receipt exists; if counts disagree identify first tagged comparison. No expanded graph or new batch.
+
+[Original owner request with literal inputs and graph](../../../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/research-progress/handoffs/TO_CERT_SIGNED_LEDGERS_AND_IMPORTS_20261202.md) · [Rival predictions](../../../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/brainstorm/notes/B05_THREE_PRODUCTS_20261202.md).

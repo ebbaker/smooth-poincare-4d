@@ -1,0 +1,161 @@
+% SP4-ACP-D01, 2 December 2026 (America/New_York).
+% Drafted for Edward B. Baker III with OpenAI Codex assistance.
+% Codex/GPT-6 runtime; actual serving variant and effort unavailable.
+% Inputs: cf64966eb4d2a835fc98a1dacf6ff0387a61a717 plus the dated
+% SPB B06/B07/E13/E15 and CERT E34/E42/E44 working-tree records.
+\section{The terminal quotient}
+\label{acp:term}
+
+Write $F=F(x,y)$, with $X=x^{-1}$ and $Y=y^{-1}$ in literal strings.
+Words multiply from left to right, and inversion reverses the order and
+inverts each letter. Write $[u]$ for the conjugacy class of $u$ in the
+group under discussion. In a normalized update with updated slot $i$,
+other slot $j$, and sign $e\in\{1,-1\}$, the new class in slot $i$ is
+\[
+  [r_i h r_j^e h^{-1}],\qquad h\in F,
+\]
+and slot $j$ retains $[r_j]$. The labels of the two source slots are
+tracked through relator permutations.
+
+\begin{lemma}[Normalization and basis alignment]
+\label{acp:term:alignment}
+With inversions, individual conjugations, relator exchanges and common
+basis changes allowed between products, a rank-two chain with $d$ products
+is represented by one of $4^d$ normalized signed schedules, one common
+substitution on the source and one of eight signed ordered targets.
+For unimodular source and target exponent-row matrices, each such
+schedule and signed ordered target determines a common substitution up
+to simultaneous inner conjugation.
+\end{lemma}
+
+\begin{proof}
+Rebasing either word changes the relative conjugator $h$. If the updated
+slot is inverted, carry its orientation forward by inverting the result.
+The word $(r_i^{-1}h r_j^e h^{-1})^{-1}$ is conjugate to
+$r_i h r_j^{-e}h^{-1}$. An inversion of the other slot also reverses the
+multiplier sign. Moving a left factor to the right by conjugation gives
+the same normalized update. Two choices of updated label and two
+multiplier signs remain at each step. At the end, the two orders and the
+two independent signs give the eight terminal variants. Common
+automorphisms commute with these operations when applied to every word,
+including the conjugators, so their composite can be applied at the source.
+
+Let $R$ be the source exponent-row matrix after the formal signed row
+additions for the schedule and $S$ the signed ordered target exponent-row
+matrix. Take the exponent rows of the images of $x,y$ as the rows of the
+substitution matrix $M$. Then $RM=S$, hence $M=R^{-1}S$ is unimodular.
+Integral row operations lift to Nielsen basis changes. The kernel of
+the action of $\operatorname{Aut}(F)$ on $F_{\mathrm{ab}}$ is
+$\operatorname{Inn}(F)$ in rank two, so all lifts of $M$ yield the same
+oriented source conjugacy classes
+\cite[Introduction and \S3]{KasselReutenauer2007}.
+\end{proof}
+
+\begin{theorem}[Backward terminal recursion]
+\label{acp:term:recursion}
+Fix a nonempty normalized schedule, its aligned source and its signed
+ordered target. Let $T$ be the target word in the last updated slot and
+$W$ the other target word. Work in $Q_W=F/\langle\!\langle W\rangle\!\rangle$,
+or in any group receiving a homomorphism from $Q_W$. Use $t$ for the
+image of $T$. Initialize a list $(+1)$ in the slot of $T$ and an empty
+list in the slot of $W$. Reverse the schedule. On reversing an update
+$(i,j,e)$, leave $L_j$ fixed and append to $L_i$ the list $L_j$ for
+$e=-1$, or the reversed and sign-negated list $L_j$ for $e=+1$.
+If a chain exists, the image of each aligned source word is a product
+of conjugates of $t$ with precisely the signs and order in its final
+list. The empty list requires the identity.
+\end{theorem}
+
+\begin{proof}
+In the quotient the two initial lists represent $t$ and $1$.
+Given based representatives for one update, $r_i'=r_i h r_j^e h^{-1}$
+implies $r_i=r_i' h r_j^{-e}h^{-1}$. Replacing representatives only
+conjugates the whole expression or changes the relative conjugator.
+Inverting a product of conjugates reverses the factors and negates
+their signs. Conjugating a product conjugates each factor by the same
+outer word. Permitting independent conjugators for the appended factors
+therefore contains every word from an actual reverse step. Induction
+over the reversed schedule gives both asserted memberships.
+\end{proof}
+
+\begin{corollary}[Blocks and four products]
+\label{acp:term:blocks}
+A block is a maximal run of updates of one slot. With one or two blocks,
+the original aligned word of the last updated slot must have class $[t]$
+in $Q_W$. With three blocks $i,j,i$ and a singleton middle update of sign
+$e$, the original aligned word of slot $j$ must have class $[t^{-e}]$.
+These cases cover every nonempty schedule of at most three products.
+With exactly four products, at least one original slot has a list of
+length at most two.
+\end{corollary}
+
+\begin{proof}
+The final block appends empty lists in reverse. With at most two blocks,
+the earlier block, if present, leaves the last updated slot alone. With
+three blocks the reverse middle update appends $(-e)$ to the empty list
+in slot $j$, and the initial block of slot $i$ leaves it there. In
+particular the required signed comparison is with the original middle
+slot, for arbitrary positive lengths of the two outer blocks.
+
+The first reverse update leaves the list lengths unchanged. For each
+later update one length is replaced by the sum of the two. In sorted
+order, a pair $(a,b)$ with $a\le b$ can grow at most to $(b,a+b)$
+coordinatewise in one step. Three such steps from $(0,1)$ give the
+successive bounds $(1,1),(1,2),(2,3)$.
+\end{proof}
+
+\begin{proposition}[Finite two-factor test in a projected free product]
+\label{acp:term:tree}
+Let $G=C_m*C_n$ for finite $m,n\ge2$. For hyperbolic $p,q$ in its
+Bass--Serre tree, membership of $w$ in the product of the two oriented
+conjugacy classes $[p][q]$ is decidable by finitely many period-edge
+alignments and normal-form conjugacy checks.
+\end{proposition}
+
+\begin{proof}
+Use cyclically reduced representatives. Free-product normal form gives
+three conjugacy tests. The identity has empty form, one-syllable words
+must agree in the same cyclic factor, and hyperbolic words must have the
+same cyclic syllable sequence up to rotation
+\cite{LyndonSchupp1977Combinatorial}. Let $E$ be the edge between the
+standard factor vertices. Each edge is $gE$
+for a unique $g\in G$. For cyclically reduced hyperbolic $u$, the edges
+on its axis are $u^k U E$, where $k\in\mathbb Z$ and $U$ ranges over the
+proper syllable prefixes of $u$, including the empty prefix. Indeed,
+successive prefixes trace the reduced edge path from $E$ to $uE$,
+which repeats geodesically by cyclic reduction.
+
+Suppose $w=p'q'$ for conjugates $p'$ and $q'$ of the prescribed factors.
+If their axes meet, choose one edge on each axis at a shared vertex
+and translate the first edge to $E$. The second edge has the form $sE$
+with $s$ in one of the two finite vertex groups. Thus, up to common
+conjugation, the factors are $P^{-1}pP$ and $sD^{-1}qDs^{-1}$ for
+proper prefixes $P$ of $p$ and $D$ of $q$. Test the cyclic conjugacy of
+their product to $w$ for all such placements.
+
+If the axes are disjoint, let $a,b$ be their nearest vertices on the
+axes of $p',q'$ respectively. The path from $b$ through $a,p'a,p'b$
+to $wb$ is geodesic. The joining segment $[a,b]$ leaves both axes
+immediately, as do its translates at their respective endpoints. This
+also prevents backtracking when the $w$-translates of the path are
+concatenated. This is the disjoint-axes product geometry
+\cite[Proposition~3.5 and Appendix~A]{Conder2020DiscreteFreeTwoGenerated}.
+Consequently $w$ is hyperbolic and its axis contains an edge of the
+axis of $p'$. If $p'=hph^{-1}$, this edge has the two expressions
+$w^k U E$ and $hp^\ell P E$. Freeness on edges gives
+$w^{-k}hp^\ell=UP^{-1}$. Conjugating the product by $w^{-k}$ therefore
+makes the first factor $gpg^{-1}$ for $g=UP^{-1}$, where $U$ is a
+proper prefix of $w$ and $P$ one of $p$.
+Test whether $(gpg^{-1})^{-1}w$ is conjugate to $q$ for each such pair.
+Both searches certify membership whenever a test succeeds, since their
+products give actual conjugates of the prescribed oriented factors.
+\end{proof}
+
+A compatible projection is specified by images of $x,y$ that kill $W$.
+Lists of length zero or one use identity and conjugacy tests. For length two,
+Proposition~\ref{acp:term:tree} applies when the two projected factors
+are hyperbolic. Failure of one required equation in such an image
+excludes the aligned schedule, with arbitrary conjugators and no word
+height bound. A pass certifies that equation in the tested group.
+Reconstructing a chain requires lifting to $F$, restoring the shared
+conjugators and realizing both live slots along the same sequence.
