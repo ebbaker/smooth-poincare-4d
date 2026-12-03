@@ -110,6 +110,21 @@ theorem abs_tameInvariant_cartesianCoefficient_le_traceDensity
     (mul_le_mul_of_nonneg_right (norm_flatCartesianWedgeForm_le (complement k))
       (tameHermitianTraceDensity_pos J hJ hpos F hF).le)
 
+/-- Each increasing Cartesian coefficient of the anti-invariant projection is
+controlled in the physical coordinates by its intrinsic norm and volume density. -/
+theorem abs_tameAntiInvariant_cartesianCoefficient_le
+    (J : PoleModel →L[ℝ] PoleModel) (F : PoleTwoForm)
+    (hJ : ∀ v, J (J v) = -v) (hpos : HasPositivePairedBasis J) (k : Fin 6) :
+    |flatCoordinateFormEquiv (tameAntiInvariantPart J F) k| ≤
+      24 * Real.sqrt (tameAntiInvariantNormSq J F) * tameMetricVolumeDensity J e := by
+  rw [← abs_wedge_complementaryForm]
+  have h := abs_tameAntiInvariant_wedge_le J F (complementaryForm k) hJ hpos
+  have hd := tameMetricVolumeDensity_cart_pos J hJ hpos
+  exact h.trans (mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_right
+    (by have hD : ‖complementaryForm k‖ ≤ 2 := norm_flatCartesianWedgeForm_le _
+        linarith only [hD] : 12*‖complementaryForm k‖ ≤ 24)
+    (Real.sqrt_nonneg _)) hd.le)
+
 /-- The trace mass and finite unhalved square give integrable actual curvature
 coefficients for the original punctured primitive. The trace is measured
 against Cartesian volume by its physical density. -/

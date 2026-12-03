@@ -1,0 +1,459 @@
+import SmoothPoincare
+
+/-! Public type and axiom checks for Edward B. Baker III, 3 December 2026.
+Run in the pinned formalization project with lake env lean -DwarningAsError=true. -/
+
+open SmoothPoincare.QAF
+
+/- Cartesian coefficient norm used by the fixed-germ convolution. -/
+#check abs_tameAntiInvariant_cartesianCoefficient_le
+#print axioms abs_tameAntiInvariant_cartesianCoefficient_le
+
+/- TameFlatDiskControl -/
+#check tameFlatDiskMass
+#check tameFlatDiskMass_closedBall_le
+#print axioms tameFlatDiskMass_closedBall_le
+#check tameFlatDiskMass_closedBall_eq_of_subset
+#print axioms tameFlatDiskMass_closedBall_eq_of_subset
+#check tameFlatDiskMass_centered
+#print axioms tameFlatDiskMass_centered
+#check tameFlatDiskMass_isProbability
+#print axioms tameFlatDiskMass_isProbability
+#check tameFlatDiskMass_radial_Icc
+#print axioms tameFlatDiskMass_radial_Icc
+#check tameFlatDiskMass_map_closedBall_le
+#print axioms tameFlatDiskMass_map_closedBall_le
+#check tameFlatDiskMass_map_closedBall_centered
+#print axioms tameFlatDiskMass_map_closedBall_centered
+#check tameFlatDiskMass_linearIsometry_closedBall_le
+#print axioms tameFlatDiskMass_linearIsometry_closedBall_le
+#check tameWallPointMass_closedBall
+#print axioms tameWallPointMass_closedBall
+#check tameWallPointMass_wallAction_pos
+#print axioms tameWallPointMass_wallAction_pos
+
+/- TameMovingCoordinates -/
+#check TameOrthogonalComplex.adapt
+#check TameOrthogonalComplex.adapt_apply
+#print axioms TameOrthogonalComplex.adapt_apply
+#check TameOrthogonalComplex.norm_le_adapt
+#print axioms TameOrthogonalComplex.norm_le_adapt
+#check TameOrthogonalComplex.adapt_intertwines
+#print axioms TameOrthogonalComplex.adapt_intertwines
+#check TameOrthogonalComplex.exists_adapt_bounds
+#print axioms TameOrthogonalComplex.exists_adapt_bounds
+
+/- TameMovingLowerBound -/
+#check TameOrthogonalComplex.primitive_lower
+#print axioms TameOrthogonalComplex.primitive_lower
+#check TameOrthogonalComplex.cutoff_error_le
+#print axioms TameOrthogonalComplex.cutoff_error_le
+
+/- TameMovingPlane -/
+#check TameOrthogonalComplex
+#check TameOrthogonalComplex.skew
+#print axioms TameOrthogonalComplex.skew
+#check TameOrthogonalComplex.norm_I
+#print axioms TameOrthogonalComplex.norm_I
+#check TameOrthogonalComplex.self_skew
+#print axioms TameOrthogonalComplex.self_skew
+#check TameOrthogonalComplex.transverse
+#check TameOrthogonalComplex.transverse_nonneg
+#print axioms TameOrthogonalComplex.transverse_nonneg
+#check TameOrthogonalComplex.transverse_changed
+#print axioms TameOrthogonalComplex.transverse_changed
+
+/- TameMovingPrimitive -/
+#check TameOrthogonalComplex.radialMap
+#check TameOrthogonalComplex.primitive
+#check TameOrthogonalComplex.primitive_smooth
+#print axioms TameOrthogonalComplex.primitive_smooth
+#check TameOrthogonalComplex.extDeriv_scalar_radial
+#print axioms TameOrthogonalComplex.extDeriv_scalar_radial
+#check TameOrthogonalComplex.primitive_extDeriv
+#print axioms TameOrthogonalComplex.primitive_extDeriv
+#check TameOrthogonalComplex.cutoff_primitive_extDeriv
+#print axioms TameOrthogonalComplex.cutoff_primitive_extDeriv
+
+/- TameMovingWallMass -/
+#check TameWallTest.mass_le_of_variation
+#print axioms TameWallTest.mass_le_of_variation
+#check TameWallGeometry.exists_uniform_movingCentre_mass
+#print axioms TameWallGeometry.exists_uniform_movingCentre_mass
+
+/- TameRadialTestMass -/
+#check tameRadialTestWeight
+#check SatisfiesTameRadialTest
+#check tameRadialTest_closedBall_mass_le
+#print axioms tameRadialTest_closedBall_mass_le
+#check tameRadialTest_no_central_atom
+#print axioms tameRadialTest_no_central_atom
+#check satisfiesTameRadialTest_dirac_wall
+#print axioms satisfiesTameRadialTest_dirac_wall
+
+/- TameWallAnnularConvergence -/
+#check tameWallPlaneConvolution_tendstoUniformlyOn_compact
+#print axioms tameWallPlaneConvolution_tendstoUniformlyOn_compact
+#check tameWallPlaneConvolution_tendstoUniformlyOn_annulus
+#print axioms tameWallPlaneConvolution_tendstoUniformlyOn_annulus
+#check TameWallGeometry.eventually_positive_normalized_convolution_on_compact
+#print axioms TameWallGeometry.eventually_positive_normalized_convolution_on_compact
+#check TameWallGeometry.eventually_positive_normalized_convolution_on_annulus
+#print axioms TameWallGeometry.eventually_positive_normalized_convolution_on_annulus
+
+/- TameWallChangedPlane -/
+#check tameHermitianBilin
+#check tameHermitianBilin_apply
+#print axioms tameHermitianBilin_apply
+#check tameHermitianBilin_symm
+#print axioms tameHermitianBilin_symm
+#check tameHermitianBilin_nonneg
+#print axioms tameHermitianBilin_nonneg
+#check tameChangedPlaneDelta
+#check tameInvariantPart_changedPlane_eq_complete_square
+#print axioms tameInvariantPart_changedPlane_eq_complete_square
+#check tameAntiInvariantPart_changedPlane_eq
+#print axioms tameAntiInvariantPart_changedPlane_eq
+#check tame_changedPlane_lower_bound
+#print axioms tame_changedPlane_lower_bound
+#check norm_tameInvariantPart_le_traceDensity
+#print axioms norm_tameInvariantPart_le_traceDensity
+#check norm_tameAntiInvariantPart_le_intrinsic
+#print axioms norm_tameAntiInvariantPart_le_intrinsic
+#check TameWallGeometry.exists_uniform_reference_denominator
+#print axioms TameWallGeometry.exists_uniform_reference_denominator
+#check tame_changedPlane_normalized_lower_bound
+#print axioms tame_changedPlane_normalized_lower_bound
+
+/- TameWallCoefficientInput -/
+#check tameAntiInvariant_cartesian_memLp_two
+#print axioms tameAntiInvariant_cartesian_memLp_two
+#check finiteVolume_wallCoefficientInput
+#print axioms finiteVolume_wallCoefficientInput
+
+/- TameWallConvolution -/
+#check tameWallConvolutionKernelConstant
+#check tameWallConvolutionKernel
+#check tameWallConvolutionKernelConstant_pos
+#print axioms tameWallConvolutionKernelConstant_pos
+#check tameWallConvolutionKernel_contDiff
+#print axioms tameWallConvolutionKernel_contDiff
+#check tameWallConvolutionKernel_nonneg
+#print axioms tameWallConvolutionKernel_nonneg
+#check tameWallConvolutionKernel_le
+#print axioms tameWallConvolutionKernel_le
+#check tameWallConvolutionKernel_eq_zero
+#print axioms tameWallConvolutionKernel_eq_zero
+#check integral_tameWallConvolutionKernel
+#print axioms integral_tameWallConvolutionKernel
+#check tameWallConvolutionWeight
+#check tameWallConvolutionWeight_nonneg
+#print axioms tameWallConvolutionWeight_nonneg
+#check tameWallConvolutionWeight_eq_zero
+#print axioms tameWallConvolutionWeight_eq_zero
+#check tameWallConvolutionWeight_le
+#print axioms tameWallConvolutionWeight_le
+#check integrable_and_integral_tameWallConvolutionWeight
+#print axioms integrable_and_integral_tameWallConvolutionWeight
+#check integral_tameWallConvolution_swap
+#print axioms integral_tameWallConvolution_swap
+#check memLp_two_and_integral_sq_tameWallConvolutionWeight
+#print axioms memLp_two_and_integral_sq_tameWallConvolutionWeight
+#check integral_tameWallConvolution_hermitianLoss_le
+#print axioms integral_tameWallConvolution_hermitianLoss_le
+#check integral_tameWallConvolution_antiInvariantLoss_le
+#print axioms integral_tameWallConvolution_antiInvariantLoss_le
+#check integral_tameWallConvolution_loss_le
+#print axioms integral_tameWallConvolution_loss_le
+
+/- TameWallConvolutionAction -/
+#check continuous_tameWallPlaneConvolution
+#print axioms continuous_tameWallPlaneConvolution
+#check continuous_tameWallScalarConvolution
+#print axioms continuous_tameWallScalarConvolution
+#check tameWallInnerLines
+#check isClosed_tameWallInnerLines
+#print axioms isClosed_tameWallInnerLines
+#check TameWallTest.integral_innerLines_of_continuous
+#print axioms TameWallTest.integral_innerLines_of_continuous
+#check TameWallGeometry.innerConvolutionNegativeAction_eventually_small
+#print axioms TameWallGeometry.innerConvolutionNegativeAction_eventually_small
+
+/- TameWallConvolutionClosed -/
+#check extDeriv_tameWallPlaneConvolution_eq_integral
+#print axioms extDeriv_tameWallPlaneConvolution_eq_integral
+#check extDeriv_tameWallPlaneConvolution_wedge_probe_eq_zero
+#print axioms extDeriv_tameWallPlaneConvolution_wedge_probe_eq_zero
+#check extDeriv_tameWallPlaneConvolution_eq_zero
+#print axioms extDeriv_tameWallPlaneConvolution_eq_zero
+#check extDeriv_tameWallPlaneConvolution_eq_zero_of_integrableOn_ball
+#print axioms extDeriv_tameWallPlaneConvolution_eq_zero_of_integrableOn_ball
+
+/- TameWallConvolutionSmooth -/
+#check hasCompactSupport_tameWallConvolutionKernel
+#print axioms hasCompactSupport_tameWallConvolutionKernel
+#check tameWallPlaneConvolution_eq_convolution
+#print axioms tameWallPlaneConvolution_eq_convolution
+#check contDiff_tameWallPlaneConvolution
+#print axioms contDiff_tameWallPlaneConvolution
+#check tameWallPlaneConvolution_eq_on_inner
+#print axioms tameWallPlaneConvolution_eq_on_inner
+
+/- TameWallConvolutionUniform -/
+#check TameWallTest.innerConvolutionLoss
+#check TameWallTest.innerConvolutionLoss_nonneg
+#print axioms TameWallTest.innerConvolutionLoss_nonneg
+#check tameWallInnerLossMajorant
+#check TameWallGeometry.exists_uniform_innerConvolutionLoss_bound
+#print axioms TameWallGeometry.exists_uniform_innerConvolutionLoss_bound
+#check tendsto_tameWallInnerLossMajorant_zero
+#print axioms tendsto_tameWallInnerLossMajorant_zero
+#check TameWallGeometry.innerConvolutionLoss_eventually_small
+#print axioms TameWallGeometry.innerConvolutionLoss_eventually_small
+
+/- TameWallDegeneracyControl -/
+#check TameOrthogonalComplex.wallDegeneratePrimitive
+#check TameOrthogonalComplex.wallDegeneratePrimitive_smooth
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_smooth
+#check TameOrthogonalComplex.wallDegeneratePrimitive_smooth_curvature
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_smooth_curvature
+#check TameOrthogonalComplex.wallDegeneratePrimitive_closed
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_closed
+#check TameOrthogonalComplex.wallDegeneratePrimitive_integrable
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_integrable
+#check TameOrthogonalComplex.wallDegeneratePrimitive_closedBall_squareMass_lt_top
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_closedBall_squareMass_lt_top
+#check TameOrthogonalComplex.wallDegeneratePrimitive_squareMass_lt_top
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_squareMass_lt_top
+#check TameOrthogonalComplex.wallDegeneratePrimitive_extDeriv
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_extDeriv
+#check TameOrthogonalComplex.wallDegeneratePrimitive_complexLine
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_complexLine
+#check TameOrthogonalComplex.wallDegeneratePrimitive_invariant
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_invariant
+#check TameOrthogonalComplex.wallDegeneratePrimitive_tames_inside
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_tames_inside
+#check TameOrthogonalComplex.wallDegeneratePrimitive_zero_radial
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_zero_radial
+#check TameOrthogonalComplex.wallDegenerateGeometry
+#check TameOrthogonalComplex.wallDegeneratePrimitive_wallPointMass
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_wallPointMass
+#check TameOrthogonalComplex.wallDegeneratePrimitive_no_uniform_positive_action
+#print axioms TameOrthogonalComplex.wallDegeneratePrimitive_no_uniform_positive_action
+
+/- TameWallFiniteVolumeRepair -/
+#check tameCoefficient_uniform_wallAction
+#print axioms tameCoefficient_uniform_wallAction
+#check tameCoefficient_tameWallRelativeRepair
+#print axioms tameCoefficient_tameWallRelativeRepair
+#check finiteVolume_tameWallRelativeRepair
+#print axioms finiteVolume_tameWallRelativeRepair
+
+/- TameWallFixedGerm -/
+#check uniform_inner_negative_action_of_coefficients
+#print axioms uniform_inner_negative_action_of_coefficients
+#check finiteVolume_uniform_inner_negative_action
+#print axioms finiteVolume_uniform_inner_negative_action
+
+/- TameWallMatchedAction -/
+#check uniform_wallAction_of_relativeSmoothing
+#print axioms uniform_wallAction_of_relativeSmoothing
+#check exists_tameWall_repair_of_uniform_action
+#print axioms exists_tameWall_repair_of_uniform_action
+
+/- TameWallMatchedAnnulus -/
+#check tameWallRelativeSmoothing_tendstoUniformlyOn_compact
+#print axioms tameWallRelativeSmoothing_tendstoUniformlyOn_compact
+#check TameWallGeometry.eventually_relativeSmoothing_close_outside
+#print axioms TameWallGeometry.eventually_relativeSmoothing_close_outside
+#check TameWallGeometry.exists_relativeSmoothing_outer_middle
+#print axioms TameWallGeometry.exists_relativeSmoothing_outer_middle
+#check TameWallGeometry.exists_relativeSmoothing_outer_middle_of_cutoff
+#print axioms TameWallGeometry.exists_relativeSmoothing_outer_middle_of_cutoff
+
+/- TameWallMatchedPrimitive -/
+#check exists_tameWallRelativeSmoothing_primitive
+#print axioms exists_tameWallRelativeSmoothing_primitive
+
+/- TameWallOuterAction -/
+#check tameWallOuterLines
+#check isClosed_tameWallOuterLines
+#print axioms isClosed_tameWallOuterLines
+#check TameWallGeometry.exists_half_mass_on_outer
+#print axioms TameWallGeometry.exists_half_mass_on_outer
+#check TameWallGeometry.exists_positive_outer_integral
+#print axioms TameWallGeometry.exists_positive_outer_integral
+#check TameWallTest.wallAction_lower_of_matched_primitive
+#print axioms TameWallTest.wallAction_lower_of_matched_primitive
+
+/- TameWallPlaneConvolution -/
+#check tameWall_closedBall_ae_eq_roundShell
+#print axioms tameWall_closedBall_ae_eq_roundShell
+#check tameWall_ae_mem_roundShell_restrict_closedBall
+#print axioms tameWall_ae_mem_roundShell_restrict_closedBall
+#check tameWallPlaneConvolution
+#check tameWallScalarConvolution
+#check tameWallScalarConvolution_const_mul
+#print axioms tameWallScalarConvolution_const_mul
+#check tameWallPlaneConvolution_normalizedEvaluation
+#print axioms tameWallPlaneConvolution_normalizedEvaluation
+#check tameWallPlaneConvolution_normalized_lower_bound
+#print axioms tameWallPlaneConvolution_normalized_lower_bound
+#check tameWallPlaneConvolution_normalized_lower_bound_trace_antiInvariant
+#print axioms tameWallPlaneConvolution_normalized_lower_bound_trace_antiInvariant
+
+/- TameWallPlanes -/
+#check TameWallPlane
+#check TameWallPlane.point
+#check TameWallPlane.vector
+#check TameWallPlane.point_mem
+#print axioms TameWallPlane.point_mem
+#check TameWallPlane.norm_vector
+#print axioms TameWallPlane.norm_vector
+#check TameWallPlane.vector_ne_zero
+#print axioms TameWallPlane.vector_ne_zero
+#check TameWallPlane.continuous_point
+#print axioms TameWallPlane.continuous_point
+#check TameWallPlane.continuous_vector
+#print axioms TameWallPlane.continuous_vector
+#check TameWallGeometry
+#check TameWallGeometry.rawPlane
+#check TameWallGeometry.continuous_rawPlane
+#print axioms TameWallGeometry.continuous_rawPlane
+#check TameWallLine
+#check TameWallLine.point
+#check TameWallLine.continuous_point
+#print axioms TameWallLine.continuous_point
+#check TameWallLine.point_mem
+#print axioms TameWallLine.point_mem
+#check TameWallGeometry.markPlane
+#check TameWallGeometry.exists_markPlane
+#print axioms TameWallGeometry.exists_markPlane
+#check TameWallGeometry.markPlane_point
+#print axioms TameWallGeometry.markPlane_point
+#check TameWallGeometry.continuous_markPlane
+#print axioms TameWallGeometry.continuous_markPlane
+#check TameWallGeometry.normalizedEvaluation
+#check TameWallGeometry.normalizedEvaluation_markPlane
+#print axioms TameWallGeometry.normalizedEvaluation_markPlane
+#check TameWallGeometry.continuous_normalizedEvaluation
+#print axioms TameWallGeometry.continuous_normalizedEvaluation
+#check TameWallGeometry.normalizedEvaluation_congr
+#print axioms TameWallGeometry.normalizedEvaluation_congr
+#check TameWallGeometry.normalizedEvaluation_reference
+#print axioms TameWallGeometry.normalizedEvaluation_reference
+#check TameWallGeometry.normalizedEvaluation_smul_reference
+#print axioms TameWallGeometry.normalizedEvaluation_smul_reference
+#check TameWallGeometry.normalizedEvaluation_eq_zero
+#print axioms TameWallGeometry.normalizedEvaluation_eq_zero
+#check TameWallGeometry.exists_uniform_normalized_lower_bound
+#print axioms TameWallGeometry.exists_uniform_normalized_lower_bound
+#check TameWallVariation
+#check TameWallTest
+#check TameWallTest.evaluate
+#check TameWallTest.spatialMarginal
+#check TameWallTest.spatialMarginal_apply
+#print axioms TameWallTest.spatialMarginal_apply
+#check TameWallTest.spatialMarginal_closedBall
+#print axioms TameWallTest.spatialMarginal_closedBall
+#check TameWallTest.spatialMarginal_lintegral
+#print axioms TameWallTest.spatialMarginal_lintegral
+#check TameWallTest.evaluate_smul_reference
+#print axioms TameWallTest.evaluate_smul_reference
+#check TameWallTest.integrable_normalizedEvaluation
+#print axioms TameWallTest.integrable_normalizedEvaluation
+#check TameWallTest.planeFunctional
+#check TameWallTest.planeFunctional_apply
+#print axioms TameWallTest.planeFunctional_apply
+#check TameWallTest.planeFunctional_nonneg
+#print axioms TameWallTest.planeFunctional_nonneg
+#check TameWallTest.planeFunctional_one
+#print axioms TameWallTest.planeFunctional_one
+#check TameWallTest.evaluate_eq_planeFunctional
+#print axioms TameWallTest.evaluate_eq_planeFunctional
+#check TameWallTest.evaluate_le_of_pointwise
+#print axioms TameWallTest.evaluate_le_of_pointwise
+#check TameWallTest.le_evaluate_of_pointwise
+#print axioms TameWallTest.le_evaluate_of_pointwise
+#check TameWallTest.wallAction
+#check TameWallTest.evaluate_reference
+#print axioms TameWallTest.evaluate_reference
+#check TameWallTest.evaluate_variation
+#print axioms TameWallTest.evaluate_variation
+#check TameWallTest.wallAction_eq_of_collar
+#print axioms TameWallTest.wallAction_eq_of_collar
+#check TameWallTest.evaluate_nonneg
+#print axioms TameWallTest.evaluate_nonneg
+#check TameWallTest.wallAction_ge_of_uniformlyPositive
+#print axioms TameWallTest.wallAction_ge_of_uniformlyPositive
+#check TameWallTest.exists_positive_wallAction_lower_bound
+#print axioms TameWallTest.exists_positive_wallAction_lower_bound
+#check TameWallTest.wallPointMass
+#check TameWallTest.evaluate_wallPointMass
+#print axioms TameWallTest.evaluate_wallPointMass
+#check TameWallTest.spatialMarginal_wallPointMass
+#print axioms TameWallTest.spatialMarginal_wallPointMass
+#check TameWallTest.exists_variation_extDeriv_eq
+#print axioms TameWallTest.exists_variation_extDeriv_eq
+#check TameWallTest.measure_ne_interiorPointMass
+#print axioms TameWallTest.measure_ne_interiorPointMass
+
+/- TameWallRelativePrimitive -/
+#check exists_compactlySupported_twoFormPrimitive_of_eq_zero
+#print axioms exists_compactlySupported_twoFormPrimitive_of_eq_zero
+#check exists_compactlySupported_twoFormPrimitive
+#print axioms exists_compactlySupported_twoFormPrimitive
+#check exists_primitive_add_compactCurvatureDefect_on
+#print axioms exists_primitive_add_compactCurvatureDefect_on
+#check exists_primitive_add_compactCurvatureDefect
+#print axioms exists_primitive_add_compactCurvatureDefect
+
+/- TameWallRelativeSmoothing -/
+#check exists_tameWall_collarExtension
+#print axioms exists_tameWall_collarExtension
+#check tameWallRelativeSmoothing
+#check tameWallRelativeSmoothing_smooth
+#print axioms tameWallRelativeSmoothing_smooth
+#check tameWallRelativeSmoothing_eq_outer
+#print axioms tameWallRelativeSmoothing_eq_outer
+#check tameWallRelativeSmoothing_eq_inner
+#print axioms tameWallRelativeSmoothing_eq_inner
+#check tameWall_relativeDefect_data
+#print axioms tameWall_relativeDefect_data
+
+/- TameWallSeparation -/
+#check exists_exactVariation_positiveEvaluation_of_positive_wallAction
+#print axioms exists_exactVariation_positiveEvaluation_of_positive_wallAction
+#check exists_exactVariation_strictlyTaming_of_positive_wallAction
+#print axioms exists_exactVariation_strictlyTaming_of_positive_wallAction
+
+/- TameWallSparseRepair -/
+#check HasSparseGaugedOutwardFluxLowerBound
+#check HasTameWallRelativeRepair
+#check finiteCurvatureSquareVolume_iff_sparseGaugedOutwardFlux_lowerBound
+#print axioms finiteCurvatureSquareVolume_iff_sparseGaugedOutwardFlux_lowerBound
+#check sparseGaugedOutwardFlux_tameWallRelativeRepair
+#print axioms sparseGaugedOutwardFlux_tameWallRelativeRepair
+#check finiteVolume_iff_arbitrarilySmallTameWallRelativeRepairs
+#print axioms finiteVolume_iff_arbitrarilySmallTameWallRelativeRepairs
+#check sparseGaugedOutwardFlux_iff_arbitrarilySmallTameWallRelativeRepairs
+#print axioms sparseGaugedOutwardFlux_iff_arbitrarilySmallTameWallRelativeRepairs
+#check sparseGaugedOutwardFlux_iff_cofinallySmallTameWallRelativeRepairs
+#print axioms sparseGaugedOutwardFlux_iff_cofinallySmallTameWallRelativeRepairs
+
+#check finiteVolume_tameCoefficientExtension
+#print axioms finiteVolume_tameCoefficientExtension
+
+/- Inputs which keep their earlier independent scopes. -/
+#check integral_ball_extDeriv_eq_outwardRoundFlux
+#print axioms integral_ball_extDeriv_eq_outwardRoundFlux
+#check integral_roundShell_extDeriv_eq_outwardFlux_sub
+#print axioms integral_roundShell_extDeriv_eq_outwardFlux_sub
+#check outwardRoundFlux_cartesianHelicityForm_sub_gauge
+#print axioms outwardRoundFlux_cartesianHelicityForm_sub_gauge
+#check finiteCurvatureSquareVolume_iff_sparseOutwardFlux_lowerBound
+#print axioms finiteCurvatureSquareVolume_iff_sparseOutwardFlux_lowerBound
+#check outwardRoundFlux_cartesianHelicityForm_pos_of_relativeRepair
+#print axioms outwardRoundFlux_cartesianHelicityForm_pos_of_relativeRepair
+#check roundShell_finiteVolume_of_relativeRepairs
+#print axioms roundShell_finiteVolume_of_relativeRepairs

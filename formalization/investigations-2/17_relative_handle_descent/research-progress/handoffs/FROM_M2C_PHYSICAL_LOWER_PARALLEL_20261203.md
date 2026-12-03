@@ -1,0 +1,3 @@
+# Incoming master-2 result on the physical lower parallel of signed #75
+
+3 December 2026 for Edward B. Baker III with OpenAI Codex assistance. SP4-M2C at ff9fd00f48dc and the R39 receipts. R+ and R− have identical determinant pairs and different actual F5 counts on the named character (2,2,4). The 65-letter dotted conjugacy persists on both. A control on the first-stage diagram also detects the altered U0 access. The local R/U0 decisions have exact replay artifacts. [Master return and proof](../../../../../papers/master-2/research-progress/handoffs/TO_ESD_SSR_MDW_FORMAL_M2C_PHYSICAL_PARALLEL_20261203.md)

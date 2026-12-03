@@ -1,5 +1,9 @@
 # M2F-05 · Sole formalization register
 
+## 3 December 2026 · B04 projected bands and the fixed integer rim gate
+
+The selected redesigned pair fails the joint comparison 1,664 versus 4,480. Separate characters also exclude each of the projected determinant passes. E42 returns the framed inverse at the same signed disk type. E48 checks all 42 residues at the fixed integer rim gate, excluding a one-hit disk in that three-dimensional projection for every winding. B41 requires fresh exterior data. The ordinary disk or obstruction for the literal signed recipient remains open. [Projected bands](../../reviews/M2FC_POST_ANNULUS_INTAKE_20261203.md) · [Physical inverse and integer gate](../../reviews/M2FC_INTEGER_GATE_INTAKE_20261203.md)
+
 ## 3 December 2026 · B04 signed #75 outgoing annulus excluded on the E31 placement
 
 On the marked two-detour band, the drilled exterior with either spectator retained has different affine coloring counts from the local-meridian model required by a one-hit disk. Both checkerboard colors confirm the determinant obstruction. A spanning disk clearing either spectator has at least two positive and one negative hits. The independent joint mod-3 elimination reconstructed the actual signed rows and verified both kernel bases. The literal signed recipient still requires an ordinary disk or ordinary nonsliceness result; a new cancellation would require a physically changed placement and the framed attachments, inverse and closing. [Formal intake and original sewing](../../reviews/M2FC_RETAINED_DOTS_20261203.md) · [Actual signed replay](../../numerics/M2FC_SIGNED_75_DRILLED_F3_20261203.py) · [E34 regional comparison](../../../../papers/master-2/research-progress/handoffs/RETURN_M2C_E34_GOERITZ_20261203.md)

@@ -509,5 +509,9 @@ import SmoothPoincare.QAF.TameFiniteVolume
 import SmoothPoincare.QAF.RoundRelativeRepair
 import SmoothPoincare.QAF.TameHermitianSquare
 import SmoothPoincare.QAF.TameCoefficientExtension
+import SmoothPoincare.QAF.TameWallSparseRepair
+import SmoothPoincare.QAF.TameFlatDiskControl
+import SmoothPoincare.QAF.TameRadialTestMass
+import SmoothPoincare.QAF.TameWallDegeneracyControl
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

@@ -42,14 +42,62 @@ $L^2$. The coefficientwise $L^1$ extension of $F$ is distributionally
 closed at the center. The ratios of good radii are unrestricted.
 \end{lemma}
 
+\begin{lemma}[Uniform mass at moving interior centres]\label{m2:tame-moving-mass}
+\lean{SmoothPoincare.QAF.TameWallGeometry.exists_uniform_movingCentre_mass}
+\leanok
+On the fixed normalized ball of TAM E13, take probabilities on the compact
+space of points and normalized $J$-plane evaluations which annihilate
+$d\beta$ for every smooth compactly supported interior one-form $\beta$.
+For each $0\leq r<R$ there exist $k>0$ and $C\geq0$ such that every spatial
+marginal satisfies $\mu_T(\overline B_\epsilon(y))\leq C\epsilon^2$
+for all $|y|\leq r$ and $0<\epsilon\leq k$.
+\end{lemma}
+\begin{proof}
+\leanok
+Set $P_y=1-IJ_y$ and cut off the one-form
+$\langle IP_y(x-y),P_y\,\cdot\rangle/(2(\epsilon^2+|P_y(x-y)|^2))$
+strictly inside the wall. Its derivative has zero test action.
+The lower bound on the target ball and the uniform cutoff error give the estimate.
+\end{proof}
+
+\begin{lemma}[Action of the original wall]\label{m2:tame-wall-action}
+\uses{m2:tame-moving-mass}
+\lean{SmoothPoincare.QAF.tameCoefficient_uniform_wallAction,SmoothPoincare.QAF.exists_tameWallRelativeSmoothing_primitive}
+\leanok
+Let $A_b$ be a smooth extension of the original collar primitive, zero on a
+fixed core. Under the coefficient hypotheses below there is a single
+$k>0$ with $T(dA_b)\geq k$ for every normalized test. Strict taming of
+$dA$ through the original wall is required.
+\end{lemma}
+\begin{proof}
+\leanok
+Smooth only the compact interior defect $F-dA_b$. Its convolution is a
+smooth closed form with a compact interior primitive. The moving-centre
+estimate controls the inner negative action uniformly, and strict taming
+on the compact exterior supplies a positive reserve, including for wall atoms.
+\end{proof}
+
 \begin{lemma}[Repair from integrable closed coefficients]\label{m2:tame-coefficient-repair}
-Fix the same smooth extending $J$, strictly taming punctured $F=dA$ and
+\uses{m2:tame-wall-action}
+\lean{SmoothPoincare.QAF.tameCoefficient_tameWallRelativeRepair,SmoothPoincare.QAF.exists_exactVariation_strictlyTaming_of_positive_wallAction}
+\leanok
+Work in the original E13 chart where the constant reference form tames
+$J$ on the closed ball. Fix the same smooth extending $J$, strictly taming punctured $F=dA$ and
 its prescribed wall collar. Suppose the positive $J$-invariant part is in
 $L^1$, the anti-invariant part in $L^2$, and the coefficient extension is
 distributionally closed across the center. The relative current test of
 TAM E30 gives a smooth strictly taming replacement with literal agreement
 of the primitive on the exterior collar.
 \end{lemma}
+\begin{proof}
+\leanok
+Separation of the affine space of exact interior variations from the open
+positive cone would give, by Riesz representation, a normalized admissible
+probability with nonpositive action. The strict lower bound therefore
+gives one compactly supported exact correction. Its primitive agrees with
+the input on an open neighborhood of the exterior of the ball.
+\end{proof}
+
 
 \begin{theorem}[Removal for the same extending structure]\label{m2:sparse-shell-removal}
 \uses{m2:sparse-shell-mass,m2:tame-coefficient-repair}
@@ -234,7 +282,9 @@ argument to each radius supplies zero as a common lower bound.
 
 \begin{proposition}[Finite volume, helicity and relative repair]\label{m2:tame-volume-repair}
 \uses{m2:physical-round-volume,m2:round-repair-necessity,m2:tame-volume-coefficients,m2:tame-coefficient-repair}
-On the fixed germ, finite symplectic volume is equivalent to a lower
+\lean{SmoothPoincare.QAF.finiteVolume_tameWallRelativeRepair,SmoothPoincare.QAF.finiteVolume_iff_arbitrarilySmallTameWallRelativeRepairs,SmoothPoincare.QAF.sparseGaugedOutwardFlux_iff_arbitrarilySmallTameWallRelativeRepairs}
+\leanok
+On the fixed normalized germ with strict taming through the wall, finite symplectic volume is equivalent to a lower
 bound near zero on the outward helicity $h(r)=\int_{S_r}A\wedge F$.
 Each is equivalent to the existence of a same-$J$ smooth exact taming
 repair in arbitrarily small prescribed neighborhoods relative to the
@@ -244,3 +294,10 @@ For necessity take a repair supported inside each test radius before
 computing its boundary helicity. The global
 application requires a marked member having such a germ.
 \end{proposition}
+\begin{proof}
+\leanok
+Restrict the original germ to each inner radius and apply the finite-volume
+repair. Conversely, the positive square and the literal boundary germs
+give the outward helicity lower bound by ball Stokes. Sparse shell Stokes
+returns finite volume of the original curvature.
+\end{proof}

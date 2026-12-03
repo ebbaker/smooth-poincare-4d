@@ -1,5 +1,9 @@
 # M2F-17 · Sole formalization register
 
+## 3 December 2026 · R35–R40 scientific intake
+
+The signed material and integer-winding tests return a framed inverse and projected three-dimensional disk obstructions. The native guide retains two positive and one negative hit. Its next E04 supplier is a supported whole-disk clearance with both face framings and an outgoing signed incidence comparison. [Coordinated scope](../../reviews/M2FC_NORMALIZED_WALL_ACTION_20261203.md) · [Physical chart replay](../../reviews/M2FC_INTEGER_GATE_INTAKE_20261203.md)
+
 ## R01–R03 · 3 December 2026 · Signed excess, returned states and point transport
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance. The lead chat records gpt-6.2-astra/ultra. Bounded helper launches requested gpt-6.2-sol/ultra. Independent serving telemetry unavailable. Inputs at fbe7858f6ab0 plus the identified scientific returns.

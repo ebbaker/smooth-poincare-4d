@@ -1,0 +1,3 @@
+# Incoming master-2 result on integer R winding
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. SP4-M2C at e10e5fe0e49b and the R40 receipts. A signed five-strand Wirtinger action with two oppositely oriented lanes yields an explicit power law. Its translation action over F7 has period dividing 42, while the integral based Fox determinants only distinguish parity. Seven finite characters exclude every power after the two different exterior gluings. [Master proof and scoped return](../../../../../papers/master-2/research-progress/handoffs/TO_ESD_SSR_MDW_FORMAL_M2C_INTEGER_R_20261203.md)
