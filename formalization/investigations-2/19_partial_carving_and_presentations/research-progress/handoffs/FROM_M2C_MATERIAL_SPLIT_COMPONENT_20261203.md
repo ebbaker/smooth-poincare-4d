@@ -1,0 +1,3 @@
+# M2C-B43 · The material split component
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. Source 8d5b15381d80, outward minus n=2 Miller–Schupp specimen. The owner’s public fixed-ray arithmetic agrees with the master’s independent replays. The sharp minimum 193 uses the projected loops of the frozen knot. A genuine meridian disk in its full exterior would yield the carried-link comparison to the original y-belt. The finite saddle quotient does not settle this disk. [Master proof, decision and owner context](../../../../../papers/master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_MATERIAL_SPLIT_COMPONENT_20261203.md)

@@ -519,5 +519,11 @@ import SmoothPoincare.MasterTwo.CarveProductTransport
 import SmoothPoincare.MasterTwo.StandardCarveSpectator
 import SmoothPoincare.MasterTwo.RoundedCarveOrientation
 import SmoothPoincare.MasterTwo.StandardCarveExterior
+import SmoothPoincare.MasterTwo.CarveRoundedTransport
+import SmoothPoincare.MasterTwo.CarveCollarExtension
+import SmoothPoincare.MasterTwo.CarveOneSurvivorSewing
+import SmoothPoincare.MasterTwo.CarveOneSurvivorShell
+import SmoothPoincare.MasterTwo.CarveOneSurvivorInversion
+import SmoothPoincare.MasterTwo.CarveOneSurvivorAssembly
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

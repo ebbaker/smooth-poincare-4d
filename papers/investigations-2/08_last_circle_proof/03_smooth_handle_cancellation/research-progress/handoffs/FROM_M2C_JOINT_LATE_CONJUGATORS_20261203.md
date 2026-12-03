@@ -1,0 +1,3 @@
+# Joint late conjugators on the outgoing knot
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. B45 on checkout 67d962dafe80 and the B44 working marking. Configured Astra/ultra lead and bounded Sol 6.2/ultra readers. No first 1/2 cancellation was obtained. The two planar-framed fronts, two zero-framed reverse meridians, both reverse three-handle products and the physical cap remain in the diagram. The master proof records their conditional transport. [Master proof and owner return](../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_JOINT_CONJUGATORS_20261203.md)

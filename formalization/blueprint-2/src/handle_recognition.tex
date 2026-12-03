@@ -283,8 +283,112 @@ active patch. The sign follows from the flat level criterion. Injectivity
 of the flattening identifies every point of the upper graph with the lift.
 \end{proof}
 
+\begin{lemma}[Transport of the rounded exterior]\label{m2:carve-rounded-transport}
+\uses{m2:carve-product,m2:two-carve-order,m2:two-carve-collar}
+\lean{SmoothPoincare.MasterTwo.carvePlacedDiffeomorph, SmoothPoincare.MasterTwo.carveRoundedPieces_image, SmoothPoincare.MasterTwo.carveRoundedPieces_graph, SmoothPoincare.MasterTwo.carveImageDiffeomorph, SmoothPoincare.MasterTwo.carveImage_chartAt_apply, SmoothPoincare.MasterTwo.carveOrderedProductRims, SmoothPoincare.MasterTwo.carveProduct_normal_frame, SmoothPoincare.MasterTwo.carveRoundedDiffeomorph_values}
+\leanok
+Supply one ambient diffeomorphism $\phi$, the source rounded atlas, its
+two parametrized shells and the unchanged piece. In the target use the
+carried piece and charts $\phi e_i$. Cutting by the same sheared height
+inequalities in these charts gives exactly the image of the source exterior.
+The restriction and its inverse read the same ordered product parameters,
+including the proper cocore boundary and the normal rim. The differential
+transports the two normal frame vectors along a smooth normal slice.
+The image atlas gives a diffeomorphism. For separately supplied rounded
+atlases the same conclusion holds when both inclusions are smooth immersions.
+\end{lemma}
+\begin{proof}
+\leanok
+In slot $i$ use the point $(\theta,e^t u,t)$ with $|u|<2$ and
+$-1/8<t\le h(u)$. Direct images distribute over the union with the
+unchanged piece. On the graph take $t=h(u)$. Injectivity reads back the
+slot and each parameter. The image charts compose the original coordinate
+maps with the inverse restriction. For the other atlas criterion, factor
+both smooth maps through the immersion inclusions. Apply the chain rule to
+each normal slice and use $\phi^{-1}\phi=1$ for the inverse derivative.
+\end{proof}
+
+\begin{lemma}[Transport of the signed collar]\label{m2:carve-signed-transport}
+\uses{m2:carve-rounded-transport,m2:two-carve-collar}
+\lean{SmoothPoincare.MasterTwo.standardTwoCarveTransportedCollar_restrict, SmoothPoincare.MasterTwo.standardTwoCarveTransportedCollar_faces, SmoothPoincare.MasterTwo.standardTwoCarveTransportedCollar_flatten, SmoothPoincare.MasterTwo.carveCollarExtension_seam, SmoothPoincare.MasterTwo.carveCollarExtension_compact_iff, SmoothPoincare.MasterTwo.carveSignedChartChange_mark}
+\leanok
+The inward part of the marked spherical collar travels under the compact
+restriction, including both rounded faces at zero. In the auxiliary
+completion sewn along that inward lift, the compact map extends to a
+homeomorphism carrying every signed parameter in both directions. An
+embedded inward collar has a compact representative exactly for $s\ge0$.
+In matched smooth signed charts the comparison is a partial diffeomorphism.
+Whenever the ambient map is defined on a smooth realization of the signed
+patch, the carried collar there is the literal composite with $\phi$.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the explicit shell expansion in each chart. The compact map and the
+parameter identity on the auxiliary collar have the same value on every
+inward representative. They descend to the adjunction space, as do their
+inverses. On matched signed charts the map is $b\circ a^{-1}$, with
+inverse $a\circ b^{-1}$. The two original flattening orders give
+the same carried radial value for each original direction and parameter.
+\end{proof}
+
+\begin{lemma}[The attaching disk and the two spherical collars]\label{m2:one-survivor-shell}
+\lean{SmoothPoincare.MasterTwo.CarveOneSurvivorShell.image_hemisphere_ball, SmoothPoincare.MasterTwo.CarveOneSurvivorShell.hemisphere_rim, SmoothPoincare.MasterTwo.CarveOneSurvivorShell.shellProductHomeomorph, SmoothPoincare.MasterTwo.CarveOneSurvivorShell.outerCollarInv_outerCollar, SmoothPoincare.MasterTwo.CarveOneSurvivorShell.innerCollarInv_innerCollar, SmoothPoincare.MasterTwo.CarveOneSurvivorShell.radius_innerCollar_lt_outerCollar}
+\leanok
+In the centered four-dimensional shell of radii $1/2,1$, the map
+$u(\xi)=(2\xi,1-|\xi|^2)/(1+|\xi|^2)$ takes the closed unit three-ball
+onto the full upper outer hemisphere, with $u(\xi)=(\xi,0)$ at its rim.
+The two inward collars are $(1-s)u(\xi)$ and $(1/2+s)\theta$,
+where $|\theta|=1$. Their signed extensions for $|s|<1/8$ are disjoint,
+with smooth coordinate formulas and inverses on their indicated patches.
+\end{lemma}
+\begin{proof}
+\leanok
+The inverse angular coordinate is $x_h/(|x|+x_4)$ on the enlarged
+hemisphere. Radius recovers the two collar parameters with opposite
+signs. The unit direction and radius parametrize the entire shell.
+\end{proof}
+
+\begin{lemma}[A half-ball with an interior coordinate ball removed]\label{m2:one-survivor-exchange}
+\lean{SmoothPoincare.MasterTwo.OneSurvivor.blockHomeomorph, SmoothPoincare.MasterTwo.OneSurvivor.exchange_smooth, SmoothPoincare.MasterTwo.OneSurvivor.exchange_interiorBall, SmoothPoincare.MasterTwo.OneSurvivor.footInv_foot, SmoothPoincare.MasterTwo.OneSurvivor.markedRadialCollar}
+\leanok
+Put $e=(0,1)$, $q=|z|^2$, $d_\pm=|z\mp e|^2$ and
+$C(z)=(-2z_h,q-1)/d_+$. On the closed block
+$1\le q\le4,\ d_-\le16d_+$, this map and its inverse are ambient smooth.
+Its image is $\{w_4\ge0,\ |w|\le4,\ |w-5e/3|\ge4/3\}$.
+For every unit $u$ and $r>1$, the foot chart $V=4(-2z_h,q-1)/d_-$
+reads $V(C(ru))=(4/r)u$.
+\end{lemma}
+\begin{proof}
+\leanok
+The map is an involution away from $e$, which belongs to neither block.
+Use $|C(z)|^2=d_-/d_+$ and
+$|C(z)-5e/3|^2-16/9=4(4-q)/(3d_+)$.
+The denominators of the forward and inverse formulas are nonzero at
+every point where their smoothness is used.
+\end{proof}
+
+\begin{lemma}[Sewing the marked one-survivor blocks]\label{m2:one-survivor-sewing}
+\uses{m2:one-survivor-shell,m2:one-survivor-exchange}
+\lean{SmoothPoincare.MasterTwo.carveOneSurvivorSewing, SmoothPoincare.MasterTwo.carveOneSurvivorSewing_collars, SmoothPoincare.MasterTwo.OneSurvivor.assembledHomeomorph, SmoothPoincare.MasterTwo.OneSurvivor.assembledHomeomorph_exterior, SmoothPoincare.MasterTwo.OneSurvivor.assembledHomeomorph_attachingCollar}
+\leanok
+Sew the $|z|=2$ face to a given core and the entire attaching hemisphere
+to a given complementary piece. On the target the sphere marking is
+$C(z)$ and the disk marking is $4u(\xi)$. The resulting quotients
+are homeomorphic by $C$ on the block and the identity on both other
+pieces, in both directions. On the attaching collar $3\le r\le4$
+the inverse reads the specified foot parameter $4/r$.
+\end{lemma}
+\begin{proof}
+\leanok
+Both sphere and disk maps take values in the corresponding closed blocks.
+The exchange matches the marked maps. Descend it and the identity on
+the two unchanged pieces along the quotient relation, and do the same
+with the inverse. Sewing the two faces in either order also preserves
+the representatives of both families of collars.
+\end{proof}
+
 \begin{theorem}[The compact partial carving]\label{m2:partial-carve}
-\uses{m2:carve-product,m2:carve-counts,m2:two-carve-collar}
+\uses{m2:carve-product,m2:carve-counts,m2:carve-signed-transport,m2:one-survivor-sewing}
 Let $P$ be an oriented coordinate puncture of $M$. In a supplied
 abstract stabilized carving presentation, carve any subset of the
 transported ordered cocore products of split zero-framed Hopf pairs.

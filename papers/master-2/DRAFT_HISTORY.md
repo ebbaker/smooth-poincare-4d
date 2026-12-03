@@ -1,5 +1,13 @@
 # Draft history — second master
 
+## 3 December 2026 · Joint endpoint constraints on the physical knot
+
+B45 excludes the three original E70 triples and their simultaneous conjugates for arbitrary root changes in the alternating group of degree five. A marked move sequence reduces the exterior to 3,400 ideal tetrahedra. A physical meridian disk and the original-belt cancellation remain open. [Proof and controls](notes/M2C_JOINT_LATE_CONJUGATORS_20261203.md) · [Continuation](continuation-notes/M2C_AFTER_JOINT_LATE_CONJUGATORS_20261203.md)
+
+## 3 December 2026 · The full outgoing exterior of the material knot
+
+B44 identifies the two physical surgery slopes and positive knot meridian on the full exterior and saves the one-cusp triangulation. The auxiliary knot in the ordinary three-sphere is unknotted. All 21 closing orbits in the nonconstant two-change \(A_5\) census fail the \(y\) filling. The original-belt disk and the first cancellation remain open. [Proof and independent replays](notes/M2C_MARKED_OUTGOING_EXTERIOR_20261203.md) · [Continuation](continuation-notes/M2C_AFTER_MARKED_OUTGOING_EXTERIOR_20261203.md)
+
 ## 3 December 2026 · The 29 material split-handle slides
 
 B43 places the full signed ledger in the equatorial upper diagram and carries its four stationary 2-attachments, two reverse 3-handles and cap. The moved knot has sharp intersection count 193 over fixed-page product belts. Its full-exterior meridian normally generates a perfect kernel. The saddle quotient has no nonidentity meridian in the alternating group of degree five. Existence of a meridian disk in the full knot exterior remains open. [Proof and replays](notes/M2C_MATERIAL_SPLIT_COMPONENT_20261203.md) · [Dated continuation](continuation-notes/M2C_AFTER_MATERIAL_SPLIT_COMPONENT_20261203.md)

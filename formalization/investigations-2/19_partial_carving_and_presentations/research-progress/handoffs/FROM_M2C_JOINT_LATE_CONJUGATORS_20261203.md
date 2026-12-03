@@ -1,0 +1,3 @@
+# Joint late conjugators on the outgoing knot
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. B45 on checkout 67d962dafe80 and the B44 working marking. Configured Astra/ultra lead and bounded Sol 6.2/ultra readers. The ordered-page product fixes the terminal multiplier in the centerless palette. The 84, 96 and 67 surviving endpoint rows yield zero filled assignments. R12 independently reproduced the lead outputs. The master return specifies finite statements for the formal owner. [Master proof and owner return](../../../../../papers/master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_JOINT_CONJUGATORS_20261203.md)
