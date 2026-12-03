@@ -1,0 +1,41 @@
+\section{Eliminating temporary relators}\label{sec:algebra}
+
+Let \(F=F(X)\) have a fixed ordered free basis. A based presentation here means an ordered tuple of actual words in \(F\). We count a right multiplication of one live slot by another as one product. Individual inversions, conjugations by basis letters and free reductions have zero product cost. Write \({}^g w=gwg^{-1}\). A signed product \(R_i\leftarrow R_i\,{}^g R_j^\delta\) for \(i\ne j\) uses one product: orient and conjugate the donor, multiply, and undo the changes on the donor. At the end it is literally restored. A new slot initialized to \(1\) models one possible effect of the dual geometric move on its words. It has no permission to die geometrically until the cancellation condition has been checked.
+
+\begin{theorem}[Expansion using fixed donors]\label{thm:expansion}
+Suppose a temporary slot \(L\) begins and ends at the literal identity of \(F\). It may be inverted, conjugated, and right-multiplied by signed conjugates of fixed permanent donor slots. Each donor remains a recorded signed conjugate of its initial based word throughout. Any use of \(L\) on a permanent slot multiplies a \emph{different, nondonor} slot by a signed conjugate of \(L\). Other permanent updates are ordinary. Let \(p\) count products into \(L\), \(q\) its uses as multiplier, and \(P\) all permanent-to-permanent products. There is an ordinary path on the original ordered slots agreeing at every permanent checkpoint. Its product count is at most
+\[
+           P+\sum_{u=1}^{q}\min(p_{<u},p_{>u})
+              \ \le\ P+q\lfloor p/2\rfloor ,
+\]
+where \(p_{<u}\) and \(p_{>u}\) count the assembly products before and after use \(u\).
+\end{theorem}
+\begin{proof}
+Maintain a list of signed conjugates of the initial donor words whose ordered product equals \(L\) in \(F\). Append a factor for a multiplication. Inversion reverses the entire list and negates every exponent; conjugation left-multiplies the whisker of each factor. At use \(u\), this gives a list of length at most \(p_{<u}\). Running backwards from the literal terminal identity gives a second list for the same word of length at most \(p_{>u}\). Use the shorter one, reversing or conjugating it as the actual use requires.
+
+To expand a factor \({}^g H_j^\sigma\) at the current time, write the current donor as \(R_j={}^bH_j^\delta\) with \(\delta=\pm1\). Then it is the available factor \({}^{gb^{-1}}R_j^{\sigma\delta}\). Multiply the receiver by these factors in order, restoring each donor immediately. The equality holds as a based, freely reduced word. Induction gives every original permanent checkpoint. Reversing the expanded elementary moves in reverse order supplies the inverse ledger. No permutation or basis change occurs.
+\end{proof}
+
+The estimate is sharp. Start from \((x,y)\), assemble \(L=x^d\) from \(d\) copies of \(x\), use it \(q\) times on \(y\), and erase it by \(d\) opposite products. The ordinary expansion costs \(dq\) and ends at \((x,yx^{dq})\). With \(x\) held, its exponent contribution gives the lower bound \(dq\), even if the receiver is inverted or conjugated along the way. In fact letting either slot vary still costs at least \(dq\). We give the argument because it distinguishes a genuine saving in the larger move class from a saving due to a prescribed schedule.
+
+\begin{lemma}\label{lem:shear}
+For the ordered free basis \((x,y)\), the ordinary product distance from \((x,y)\) to \((x,yx^N)\) is \(\lvert N\rvert\) for every integer \(N\).
+\end{lemma}
+\begin{proof}
+Abelianize on exponent rows. Each product adds one row to the other. Slide the diagonal sign changes coming from inversions to the end of the matrix product. This changes signs of shears, and the final diagonal is \(\pm I\) by the determinant of the endpoint. In the projective action set \(S(z)=-1/z,\ R(z)=-1/(z+1)\). Here \(S^2=R^3=1\), \(SR\) is the upper unit shear, and its inverse and the two lower shears are obtained by inversion and conjugation by \(S\). Each thus contains just one \(R^{\pm1}\) syllable. These are reduced free-product syllables: \(S\) exchanges the negative and positive half-lines, and each of \(R,R^2\) carries the positive half-line into a proper subinterval of the negative half-line. Every alternating cyclically reduced word involving both letters can be cyclically arranged to send the negative half-line into a proper subinterval of itself, and the single syllables are nontrivial. Thus reduction introduces no extra relations and never increases the number of \(R\)-syllables. The \(N\)-fold endpoint shear has \(|N|\) such syllables, giving the lower bound. Multiplying \(y\) repeatedly by \(x^{\operatorname{sgn}(N)}\) attains it.
+\end{proof}
+
+For example, \(d=q=4\) gives twelve products with the temporary slot and sixteen ordinarily. This example compares based presentations and their specified moves. A realized 3-handle and its eventual cancellation must still be produced on a specified smooth filling before the count has that interpretation.
+
+There is also a sharp reason to keep track of the donors. Start with \((x,y,1)\); the order is donor, receiver, temporary slot. The following are signed products in distinct slots:
+\[
+\begin{aligned}
+ (x,y,1)&\longmapsto(x,y,x)\longmapsto(xy,y,x)
+             \longmapsto(xy,yx,x)\\
+        &\longmapsto(y,yx,x)\longmapsto(y,yx,y^{-1})
+             \longmapsto(y,yx,1).
+\end{aligned}
+\]
+For the fourth arrow left-multiply \(xy\) by \(x^{-1}\) from the last slot; this is one signed conjugate right product. Next right-multiply \(x\) by \((yx)^{-1}\), then multiply \(y^{-1}\) by \(y\). At the middle checkpoint \((xy,yx)\) the two permanent words are conjugate, and their normal closure has infinite cyclic quotient. Ordinary moves preserve the normal closure of the full permanent tuple, initially all of \(F(x,y)\). Hence no ordinary simulation retains this checkpoint. The endpoint alone is reachable: form \(yx\) in the second slot by a product; then replace \(x\) by \((yx)x^{-1}=y\) using inversion and a signed conjugate product from the second slot. This illustrates exactly where the checkpoint condition has content.
+
+A broader sufficient hypothesis allows several auxiliary slots. Order all slot labels, and require every multiplier to precede its receiver. Maintain for each auxiliary a product of signed conjugates of earlier \emph{current permanent} words. A multiplication into an auxiliary concatenates lists. For a permanent update \(R_j'=R_jM\), the word \(M\) is already available in earlier permanent factors. Execute the expansion and replace every old occurrence of \(R_j\) in stored lists by \(R_j'M^{-1}\), including its sign and conjugator. All resulting labels still precede the auxiliary that uses them. Inversions and rebasings change the lists by the corresponding inverse substitution. Induction eliminates the auxiliary slots at every permanent checkpoint. The cost is the sum of the lengths actually expanded at permanent updates; donor changes can lengthen those lists.

@@ -1,0 +1,9 @@
+# Relative handle moves and word lifts · SP4-ACM
+
+Can one local even 2/3 birth, framed slides, and one geometric death pairing an old handle with a born handle return the original signed minus Miller–Schupp trace to a single middle pair with at most seven intersections? The starting upper representative meets the old belt nine times. The child prepares marked candidates for the geometric owner, extracts word readings where the charts support them, and compares the geometric and ordinary Andrews–Curtis moves on their actual endpoints.
+
+[Overview](research-overview/OVERVIEW.md) · [Plan and first contest](research-plan/PLAN.md) · [Sole live register](research-progress/REGISTER.md) · [Sources](references/README.md) · [Activation prompt](continuation-notes/ACTIVATE_20261202.md) · [History](DRAFT_HISTORY.md)
+
+This is direction 3 of the [parent continuation](../continuation-notes/ACP_GROWTH_SIX_PRODUCTS_AND_NATIVE_MOVES_20261202.md). [GHM](../../15_geometric_handle_moves/research-progress/REGISTER.md) owns the canonical framed movie, [SHC](../../08_last_circle_proof/03_smooth_handle_cancellation/research-progress/REGISTER.md) the original fixed-cut cancellation, and [NSV](../../08_last_circle_proof/01_named_spheres_and_variants/research-progress/REGISTER.md) marked recognition. [ACP](../research-progress/REGISTER.md) owns the general product theory, [SPB](../../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/research-progress/REGISTER.md) the named based bridge and [CERT](../../05_certificates/README.md) its numerical certificates.
+
+2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Setup only. Research routing and available execution metadata are recorded in the [register](research-progress/REGISTER.md#r00--2-december-2026--setup).

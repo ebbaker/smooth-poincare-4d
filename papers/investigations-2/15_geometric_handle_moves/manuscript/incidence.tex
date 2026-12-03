@@ -1,0 +1,41 @@
+\section{How intersection points survive an exchange}
+
+We first examine a move that requires no stable isotopy theorem. Write \(P=A\cap B\) for the signed finite set on any rank-one input. From the split birth choose a product band, clear of the reference intersection disks, and slide \(B\) over a parallel of \(V\). Give \(C=B\#V\) the orientation for which \(U\cdot C=1\). The untouched upper \(V\) also meets \(U\) once. As signed point lists, with columns \(C,V\) and rows \(A,U\), the new display is
+\[
+        \begin{pmatrix}P&\varnothing\\ \{+\}&\{+\}\end{pmatrix}.
+\]
+The two singletons are distinct. The initial framed sum is a same-index handle slide \cite[\S4.1, Fig.~5]{DurstGeigesKegel2019HandleHomology}. To cancel \(U,C\), slide \(V\) over a negative parallel of \(C\) along \(U\). Its two opposed intersections on \(U\) disappear by the normal annulus construction. This imports a copy of \(-P\) onto the new upper sphere \(D\) against the old \(A\).
+
+\begin{proposition}[Separated mixed exchange]\label{prop:copy}
+There is a choice of these product bands for which the mixed cancellation is realized on the same cobordism and every point of \(P\) survives with reversed sign before reorientation. In particular the separated exchange preserves the geometric count, even if an arbitrary positive and negative original point are selected in advance.
+\end{proposition}
+\begin{proof}
+In the normal product of \(V\), place the unused \(V\), the copy in the negative donor, and the copy in \(C\) at successive normal parameters \(0,c,d\), with \(0<c<d\). Approach \(V_d\) from its higher-offset side and keep the rest of this band outside the small \(V\)-tube. This choice leaves the product between levels \(0,c\) free for the disk exchange. At the \(U\) point delete the small disk from each of the first two copies. Their complementary disks together with the joining annulus bound
+\((V\setminus\operatorname{int}D^2)\times[0,c]\), an embedded 3-ball clear of the last parallel and clear of \(U\). The band to the negative \(B\)-parallel can be a parallel of the original joining band. Absorb this 3-ball across its product band. The surviving sphere agrees up to this framed disk isotopy with a negative parallel of \(B\), carrying exactly \(-P\). All joins take place away from the old tagged disks. Order the handle for \(U\) immediately before the handle for \(C\), with the survivor above. Milnor's Theorem~5.4 cancels the adjacent pair at its unique transverse point. Undo the lower surgery in the \(U\) tube. The remaining \(A\) and the negative \(B\)-parallel are in its exterior, so their intersection list remains literal there. Equivalently one can first clear the other \(C\)-column encounters by the dual slides along \(C\), using parallels of \(U\) which miss \(D\). They add no \(D\)-points. These constructions take place between the given collars. Reversing the orientation of the survivor restores the original list of signs.
+\end{proof}
+
+To rule out repeated versions of the same mechanism we need to specify what it means to follow a point through a move. Let a balanced level have lower belts \(A_1,\ldots,A_s\) and upper attachments \(B_1,\ldots,B_s\). For each transverse point \(p\) record its geometric sign \(\epsilon(p)\) and assign it a second sign \(a(p)\). Define
+\[
+             M_{ij}=\sum_{p\in A_i\cap B_j}\epsilon(p)a(p).
+\]
+The second sign need not be supplied by a local coefficient system. It records how point copies are compared in a given sequence. In a simply connected ambient level a character of the ambient fundamental group could not distinguish the nine original points.
+
+Call a recorded sequence \emph{compatible} with these signs if it satisfies the following transport requirements. Under a disjoint parallel slide, all copied points receive their transported auxiliary sign times one common auxiliary sign for the donor copy. A simultaneous orientation change or relabeling acts on the whole row or column. An opposite geometric pair can be born or removed with equal auxiliary signs. A split birth adds an isolated geometric singleton of weight \(u=\pm1\). At a geometric singleton death, clearing is by parallel slides with the copied pivot carrying the same auxiliary sign as the point cleared; all other surviving point weights are transported unchanged through the local death. One must check these rules on the actual points to use them on a geometric sequence.
+
+\begin{theorem}[Determinant bound with a local error term]\label{thm:det}
+In a compatible sequence \(\lvert\det M\rvert\) is unchanged through all the indicated moves. Suppose the only exceptions are creations or deletions of a pair of opposite geometric signs and different auxiliary signs in cell \((i_e,j_e)\). If the final presentation has one pair and \(m\) geometric intersections, then
+\[
+  m\ \ge\ \lvert\det M_{\mathrm{initial}}\rvert
+      -2\sum_e\left|\cof_{i_e j_e}(M_{e})\right|,
+\]
+where \(M_e\) is the matrix just before the event. The inequality includes any number of compatible temporary pairs and mixed deaths.
+\end{theorem}
+\begin{proof}
+A copy slide adds a signed multiple of one column or row to another, and an equal-tag opposite pair has total weight zero. Adding the split singleton multiplies the determinant by a unit. Move a geometric singleton pivot to the bottom right and write \(M=\left(\begin{smallmatrix}P&b\\c&u\end{smallmatrix}\right)\). At a point \(p\) cleared using the pivot \(q\), use the donor with orientation multiplier \(-\epsilon(p)\epsilon(q)\) and auxiliary multiplier \(a(p)a(q)\). The pivot copy has the tag of \(p\) and the opposite geometric sign. Its other copies contribute coefficient \(-\epsilon(p)a(p)u^{-1}\) times their donor weights. Summing gives the matrix \(P-bu^{-1}c\) after clearing and removal. Its determinant times \(u\) equals \(\det M\), by elementary elimination. Any order swaps have absolute determinant one.
+
+At an exceptional event a single matrix entry changes by \(+2\) or \(-2\). The determinant is affine in that entry, with slope its complementary signed minor; the same cofactor applies before and after the event. The triangle inequality, followed by \(\lvert M_{\rm final}\rvert\le m\) for the last scalar matrix, proves the estimate.
+\end{proof}
+
+For an initial rank-one display assign \(a(p)=\epsilon(p)\). Then its weighted scalar is the full geometric count. Hence no compatible sequence returning to rank one can improve this count; equality is attained by the identity and by Proposition~\ref{prop:copy}. For the native nine points, reaching seven requires a sum of absolute cofactors at least one, and reaching a singleton requires at least four. These are necessary conditions on sequences admitting the stated accounting. There is no claim that a Whitney move obeys the transport rule for arbitrary initial tags.
+
+The cofactor cannot be replaced by one. Consider two split pairs with odd geometric counts \(k\) and \(3\), each of algebraic count \(+1\), all their auxiliary signs initially equal to their geometric signs. Such displays are available by adding disjoint local opposite pairs. The weighted matrix is \(\mathrm{diag}(k,3)\). Undo a local opposite-pair creation in the second block, leaving \(\mathrm{diag}(k,1)\), and cancel its singleton. One exceptional event has lowered the determinant magnitude by exactly \(2k\). This example also explains why the second sign is a restriction on transport and cannot by itself obstruct arbitrary smooth moves.

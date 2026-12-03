@@ -48,3 +48,17 @@ Author activation on checkout 25a39d80f080d30d889651fe044e2356d4992442. Lead sel
 The appointed formalization owner has the statements and their dependencies. The proof status is replayed in prose; Lean verification is pending. [Closing handoff](../continuation-notes/CLOSING_SIX_PRODUCTS_20261202.md) · [Public capture status](../chat-histories/README.md)
 
 **Delivery check.** The revised manuscript built to 16 pages; the PDF text contains the return lemma and the ten-product application, with all cross-references resolved in the text check. The repository hygiene scan reported 46 link errors outside ACP and zero in ACP. A separate check of the new branch files found no broken local file destinations or trailing whitespace. Edits were left uncommitted.
+
+## R04 · 2 December 2026 · Three child families set up
+
+For Edward B. Baker III with OpenAI Codex assistance, at checkout f2025325bd03323e2e1ec3e1657fd425061109bc and the working ACP proposal of 2 December. The selected lead was gpt-6.2-astra/ultra and bounded setup writers were configured gpt-6.2-sol/ultra. The runtime reports the GPT-6 Codex family; independently served variants and actual effort are unavailable. This is an organizational milestone. R00–R03 retain their proof and review provenance.
+
+| Parent question | Execution owner and sole child register |
+| --- | --- |
+| Growth of either-slot distance for the whole braid family | [SP4-ACG](../01_product_distance_growth/research-progress/REGISTER.md) |
+| ACP-B05, six versus eight at the fourth power; fixed tag-168 application of the R03 bounds | [SP4-ACS](../02_six_product_paths/research-progress/REGISTER.md) owns B05 as ACS-B01 and returns the named comparison to SPB. |
+| Geometric freedom on the native trace and the induced ordinary AC comparison | [SP4-ACM](../03_relative_handle_moves_and_word_lifts/research-progress/REGISTER.md) develops the marked comparison and word lifts with GHM as owner of the framed movie, SHC of the original cancellation and NSV of marked recognition. |
+
+The child registers are authoritative for these delegated questions. Parent E04 retains its requirement for an actual smooth input. [Activation notes and navigation](../README.md#child-investigations)
+
+**Setup checks.** Verified the three directory layouts, one live register and one dedicated activation prompt per child, the local file and heading links in all 51 child documents, and the growth source’s shared bibliographic entry. The repository-wide hygiene scan reported 46 link errors outside these setup files. The [parent partial capture](../chat-histories/UNREGISTERED_PARTIAL_B02_20261202.md) contains the available setup exchange.

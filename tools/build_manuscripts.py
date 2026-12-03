@@ -93,6 +93,9 @@ MANUSCRIPTS = {
     '14_andrews_curtis_and_handle_presentations': (
         'investigations-2', 'relator_area_and_handle_presentations.tex'
     ),
+    '15_geometric_handle_moves': (
+        'investigations-2', 'temporary_pairs_and_marked_cancellation.tex'
+    ),
     '06_invariants_and_candidates': (
         'investigations-2', 'smooth_sphere_invariant_comparisons.tex'
     ),

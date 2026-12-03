@@ -13,3 +13,25 @@
 > The four-product schedules reduce to one slot order. I found a shorter way to test it. The changed first word must be one product from \(H\) and \(x\) at the start, and one product from \(H\) and \(V\) at the end. Those two facts appear to give a path from \(x\) to \(V\) with \(H\) held in at most two products, contradicting the known held distance of six. I’ll have that implication replayed with all signs and conjugators free.
 
 > The independent replay confirms six. The same proof also applies to the eight previously recorded SPB middle pairs. I’m checking their slot labels and arm lengths because the resulting lower bound would apply only to routes that pass through those exact pairs.
+
+**Follow-up user message, selected public text**
+
+> What additional research would you propose. Can you provide a continuation for those research directions?
+
+**Assistant, visible commentary**
+
+> I’ll check the latest ACP register and the neighboring geometric work, then write a continuation that identifies which questions could change the result for the original sphere.
+
+The local recorder and supported app reader again lacked the exact history source. This follow-up remains a partial capture.
+
+**Child setup, selected public text**
+
+> Please create three child investigations within `14_andrews_curtis_and_handle_presentations`. Follow INVESTIGATION_SETUP_WORKFLOW
+
+**Assistant, visible commentary**
+
+> I’ll set up one ACP child for each proposed direction and check the geometric sibling’s current scope so the third child has a distinct question to own.
+
+> The parent now routes the family-wide growth question and the exact six-product problem to separate children. The third child starts from the nine-intersection trace and owns the comparison with ordered AC words. GHM retains the framed handle movie, and SHC retains the original cancellation question.
+
+The recorder found no exact local history for this thread and the supported app reader returned MCP -32000. These selected messages belong to the existing unregistered partial record.

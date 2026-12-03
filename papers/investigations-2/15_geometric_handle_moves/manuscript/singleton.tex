@@ -1,0 +1,27 @@
+\subsection{When the stabilization can be removed}
+
+The numerical condition \(\rho=1\) has a geometric interpretation. Let \(Y\) now be simply connected. All groups below use the same protected collar and oriented target convention as Corollary~\ref{cor:orbit}.
+
+\begin{theorem}[Singleton criterion]\label{thm:singleton}
+For a fixed even birth and an eligible target the following are equivalent.
+\begin{enumerate}
+\item The transfer of Theorem~\ref{thm:transfer} has minimum \(\rho=1\).
+\item Some endpoint \(f\in G_Cf_0\) preserves the new belt \(U\) setwise.
+\item For some \(f\in G_Cf_0\), the spheres \(f(U)\) and \(U\) are ambiently isotopic in the complement of the target and the protected collar.
+\end{enumerate}
+Such an endpoint descends upon surgery on \(U\) to an oriented diffeomorphism of the original level carrying the old upper sphere \(B\) to \(C\).
+\end{theorem}
+\begin{proof}
+At a singleton endpoint put \(D=f(V)\). Both \(U\) and \(f(U)\) miss \(C\) and meet the same embedded square-zero sphere \(D\) once. The exterior of \(C\) in \(Y^+\), with the protected ball deleted, is simply connected. Indeed, deleting the ball preserves the ambient fundamental group; a meridian normally generates the group of the sphere exterior by transversality to \(C\) of bounding disks, and the punctured dual \(A\) kills this meridian. The inclusion of the exterior into the ball complement induces an injection on \(H_2\): excision and the Thom isomorphism give the preceding relative \(H_3\) as \(H_1(C)=0\). Deleting the ball also preserves \(H_2\). Since \(f\) acts as the identity on \(H_2(Y^+)\), the two spheres represent the same class in the exterior. Hurewicz makes them homotopic there. Gabai's sphere theorem \cite[Thm.~1.2]{Gabai2020LightBulb} applied with the common dual \(D\) gives an ambient isotopy in this exterior carrying \(f(U)\) to \(U\). Small neighborhoods of the target and collar can be kept outside the compact track. This proves the third statement. Postcomposing \(f\) by the endpoint of this last isotopy gives the second. If \(f(U)=U\), applying \(f^{-1}\) to \(U\cap f(V)\) gives the original single point. This proves the first statement.
+
+For descent, shrink the oriented normal tube of \(U\), off \(B,C\), and straighten the germ of the endpoint to \((p,z)\mapsto(h(p),Q(p)z)\). The normal gauge is homotopic to the identity since \(\pi_2(SO(2))=0\). The orientation-preserving reparametrization \(h\) of \(S^2\) is isotopic to the identity \cite{Smale1959DiskDiffeomorphisms}. Extending these germ adjustments from a smaller tube makes the corrected seam map the identity, so it extends over the same \(S^1\times D^3\) that undoes the lower surgery. Corrections near \(U\) can be made on the target side away from \(C\), and the source tube misses \(B\). The descended diffeomorphism takes \(B\) to \(C\); its inverse uses the inverse seam map.
+\end{proof}
+
+The existence quantifier in the third condition matters. An arbitrary \(f_0\) may differ from a successful one by an element of \(G_C\) with no isotopy fixing \(C\). There is also a distinction between preserving \(U\) at the endpoint and preserving \(U\) all along the path. In the latter case surgery extends the \emph{path} by using the continuously transported tube and core coordinates; equivalently, straighten the tube action by pathwise isotopy extension starting at the identity. One obtains an isotopy of the old upper attachment on the original punctured cut. Conversely an original isotopy can be arranged off the small birth ball by Lemma~\ref{lem:ball} in the protected exterior and extended by the identity over the new summand. Thus the fixed-cut question asks for a path in the belt stabilizer. The endpoint condition of Theorem~\ref{thm:singleton} suffices for a product presentation of the original trace.
+
+\begin{corollary}[A strict limitation of stable isotopy]\label{cor:control}
+There are simply connected smooth four-levels with ordinary homologous square-zero spheres, having geometric duals individually, for which this transfer has \(\rho\ge3\).
+\end{corollary}
+\begin{proof}
+Use the square-zero case of Auckly--Kim--Melvin--Ruberman--Schwartz \cite[\S2, Corollary and Example 1]{AucklyEtAl2017SingleStabilization}. Their \(n=0\) factor spheres \(S_i,S_j\) in a common \(X\#(\sphereprod)\) become isotopic after one further even stabilization. Each has its transported fiber dual. Framed sphere surgery on \(S_i\) recovers \(X_i\), and surgery on \(S_j\) recovers \(X_j\); these smooth manifolds are pairwise nondiffeomorphic in the cited example. Take \(B=S_i,\ C=S_j\) and \(A\) a fiber dual of \(C\). The lower and upper surgeries determine a relative trace if one is desired. A belt-preserving endpoint would descend by Theorem~\ref{thm:singleton} to a diffeomorphism identifying the two spheres and hence their surgeries. This contradicts the stated smooth distinction. Oddness then gives the bound. The level in this control is not the native Miller--Schupp level.
+\end{proof}

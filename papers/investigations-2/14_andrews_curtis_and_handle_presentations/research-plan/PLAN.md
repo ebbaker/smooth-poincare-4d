@@ -30,3 +30,7 @@ B tasks require a choice of mechanism or quantifier; E tasks specify an object, 
 ## After the six-product result
 
 The [sole register](../research-progress/REGISTER.md) owns current status. E05 reconstructed the two-change identity with arbitrary signs and basings, and B03/E06 applied it to the eight specified mounted pairs. B05 is the next family question on a future activation. For \(k=4\), decide six versus eight in the same marked graph. Freeze the six-product candidate and competing exclusion before execution. A saving must use at least three multiplications in the returning slot. Include the alternating schedule in the new analysis. Route any numerical graph through CERT with caps. E04 requires a received full native ledger or relative smooth map. [Closing handoff](../continuation-notes/CLOSING_SIX_PRODUCTS_20261202.md)
+
+The [family-growth and native-move continuation](../continuation-notes/ACP_GROWTH_SIX_PRODUCTS_AND_NATIVE_MOVES_20261202.md) adds a proposed counting-quasimorphism test across all powers, a six-product comparison on native tag 168 and the handoff to the geometric sibling. The new directions await activation.
+
+The [three child investigations](../README.md#child-investigations) now own those research programs. Parent task ACP-B05 continues as SP4-ACS-B01. Use the child’s own activation note and sole register for execution. The parent integrates independently checked returns.

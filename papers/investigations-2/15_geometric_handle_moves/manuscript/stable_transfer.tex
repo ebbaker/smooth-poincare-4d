@@ -1,0 +1,61 @@
+\section{A stabilization as a relative handle move}
+
+Choose a ball in \(Y\) disjoint from the given spheres and the protected collar. A five-dimensional 2-handle on a standard unknot in this ball, with disk framing, changes the four-level by surgery on a circle. In \(S^4=\partial(D^2\times D^3)\), this surgery replaces \(S^1\times D^3\) by a second \(D^2\times S^2\). The two copies glued by the product framing give \(S^2\times S^2\). Removing a ball away from the construction gives the corresponding identification relative to the boundary of the original ball. A product 3-handle cancels the new 2-handle. In the resulting middle level
+\[
+       Y^+=Y\#(\sphereprod)
+\]
+denote the new belt by \(U\) and its upper partner by \(V\). They are the two standard factor spheres, with self-intersection zero and one positive mutual intersection. All old spheres are in the other summand. This birth is a product modification of the trace, with the original parametrizations at its two ends.
+
+\begin{lemma}[Keeping a coordinate ball]\label{lem:ball}
+Let two compact embedded surfaces in a connected smooth four-manifold be disjoint from a closed coordinate ball and an extending collar. If the surfaces are smoothly isotopic, an isotopy between them can be supported off the ball and a smaller prescribed closed collar contained in that exterior neighborhood. The same holds for oriented framed 2-spheres with matching oriented endpoint framings up to homotopy.
+\end{lemma}
+\begin{proof}
+Work with an enlarged closed ball containing the protected ball and the stipulated collar in its interior and missing both endpoint surfaces. The projection of the smooth isotopy track into the four-manifold has measure zero, since its domain is three-dimensional. Its compact image therefore misses an open ball. The complement of the two endpoint surfaces is path connected by general position. Shrink the enlarged ball in its chart, carry it along a path in this complement, and fit it into the ball outside the track by an ambient isotopy supported away from both endpoint surfaces. Pulling the original surface isotopy back by this last diffeomorphism fixes its endpoints and avoids the enlarged ball. Isotopy extension along the resulting compact track gives an ambient isotopy fixed near the protected set. Two oriented normal framings of a given 2-sphere differ by a map to \(\mathrm{GL}^+(2,\mathbb R)\simeq S^1\), which is null-homotopic. Shrinking the tube and applying a fiberwise adjustment realizes this homotopy on the disk germs. The handle parameter can be transported; any further prescribed comparison of parameters must be specified.
+\end{proof}
+
+\begin{lemma}[Clearing one column]\label{lem:clear}
+Let \(A,U\) be disjoint framed belts in a smooth four-level. Let \(C,D\) be disjoint framed upper attaching spheres. Suppose \(C\) meets \(A\) transversely at a single positive point and misses \(U\). By sliding the upper handle \(D\) over \(C\) along \(A\), one can clear \(D\) from \(A\) while retaining the signed list \(D\cap U\). After ordering the old lower handle last among the lower handles, and \(C\) first among the upper handles, cancelling \(A,C\) leaves exactly that list on the remaining pair.
+\end{lemma}
+\begin{proof}
+For each point \(p\in D\cap A\), take a small normal translate of \(C\) with orientation opposite to the sign of \(p\). Its point on \(A\) has the opposite sign. Connect these points along an embedded arc on \(A\) avoiding the other intersection disks. Excise the two transverse disks and insert the circle bundle of small positive normal radius along the arc. This is the framed slide of the upper attachment over a parallel of \(C\). The strip is clear of \(U\) by disjointness of \(U,A\); the copy of \(C\) also misses \(U\). Choose the strips sequentially, or with disjoint arcs and parallel disks. Small product tubes about the upper handles keep the altered attachment disjoint from \(C\). This is the local tubing used, for example, by Gabai--Naylor--Schwartz \cite[steps 4--7 of the proof of Thm.~4.3]{GabaiNaylorSchwartz2025DoublesGluck}. All supports can miss the protected ball when the indicated sheets do.
+
+Now only the single \(A,C\) intersection remains in their row and column. Undoing the lower surgery at \(A\) changes a neighborhood of that belt, leaving the disjoint \(U\) and cleared attachment with their original intersections in the common exterior. Milnor's cancellation identifies the resulting upper and lower boundaries across a product. Shrink the supports about \(A\cup C\) to miss the remaining attaching and belt germs. The reverse identification reinstates the cancelling pair and undoes the slides in reverse order.
+\end{proof}
+
+\begin{theorem}[Cancellation of the old pair after stabilization]\label{thm:transfer}
+On the original cut let \(C\) be an embedded framed sphere meeting \(A\) transversely once positively. Suppose \(B\) is isotopic as an oriented sphere to \(C\) in \(Y^+\). Choose a relative ambient extension \(f\), based at the identity, with \(f(B)=C\). Carry the \emph{whole upper attaching system} by the isotopy and keep the lower system as the reference system. There exists a presentation of the same relative trace obtained by the above birth, upper isotopy, slides and cancellation of the old lower and old upper handles. It has precisely one surviving pair. For this construction its signed intersection list is the list of
+\[
+                    U\cap f(V)
+\]
+on the stabilized level. In particular its signed sum is \(+1\). The prescribed end collars and protected ball are retained.
+\end{theorem}
+\begin{proof}
+Use Lemma~\ref{lem:ball} if the given stable isotopy does not already avoid the ball. Since the initial upper spheres \(B,V\) are disjoint, \(C\) and \(D=f(V)\) are disjoint as embedded framed attachments. Arrange transversality of \(D\) to \(A,U\) away from \(C\) by a small isotopy supported off \(C\). The fixed sphere \(C\) misses \(U\) since these spheres are in different summands. With rows \(A,U\), let \(P=A\cap B,\ J=A\cap D,\ R=U\cap D\) denote signed point sets. A plus denotes a positive singleton. The full change is
+\[
+ \underbrace{\begin{pmatrix}P&\varnothing\\\varnothing&+\end{pmatrix}}_{B,V}
+ \ \longrightarrow\
+ \underbrace{\begin{pmatrix}+&J\\\varnothing&R\end{pmatrix}}_{C,D}
+ \ \longrightarrow\
+ \underbrace{\begin{pmatrix}+&\varnothing\\\varnothing&R\end{pmatrix}}_{C,D'}
+ \ \longrightarrow\ (R).
+\]
+Lemma~\ref{lem:clear} gives the second arrow and the adjacent cancellation gives the third. The reverse sequence reattaches the old pair, reverses the upper slides, pulls the upper system back by \(f^{-1}\), and removes the original local birth. These moves lie inside the given product collars. Finally \(f\) acts trivially on homology, so \(U\cdot f(V)=U\cdot V=1\).
+\end{proof}
+
+There is a precise way to vary the extension in this theorem. Work in \(G=\Diff_0(Y^+\,\mathrm{rel}\,K)\), using ambient isotopies fixed near the protected ball and collar \(K\). Let \(G_C\) consist of its elements preserving the oriented target \(C\) at the endpoint. Use the subgroup preserving the prescribed framed germ if that has also been fixed. Fix one eligible \(f_0\). Endpoint maps sending \(B\) to that target form the coset \(G_C f_0=f_0G_B\), where \(G_B\) is the corresponding source stabilizer. Both descriptions follow by composing with \(f_0^{-1}\) on the appropriate side. The subgroup need not be the identity component of the diffeomorphism group of the complement. An isotopy in the full manifold is permitted to move \(C\) at intermediate times.
+\begin{corollary}\label{cor:orbit}
+The least residual count attained by this construction, over transverse choices of its stable endpoint, is
+\[
+  \rho=\min_{g\in G_C}\geom{U}{g f_0(V)}
+      =\min_{g\in G_C}\geom{g^{-1}(U)}{f_0(V)} .
+\]
+Only transverse representatives enter either minimum. The number is a positive odd integer independent of \(f_0\). If \(\rho=1\), this construction cancels both pairs and gives a product between the original end levels. If \(\rho\le7\), it gives a rank-one presentation with at most seven intersections.
+\end{corollary}
+\begin{proof}
+The exact count is Theorem~\ref{thm:transfer}. Applying \(g^{-1}\) preserves each transverse point. Transversality can be achieved in the target complement since \(U,D\) miss \(C\), and the resulting nonempty set of positive odd integers has a least element. The singleton conclusion is another application of geometric cancellation.
+\end{proof}
+There is a symmetry of this minimum considered as a quantity \(\rho(B,C)\) on the stabilized level. Choose the standard factors of the birth summand through the same basepoint. Factor exchange is orientation preserving and interchanges \(U,V\). It can be chosen to fix the connected-sum collar: at a diagonal point off both factors its derivative is identity on the diagonal plane and a half-turn on the normal plane. In exponential product coordinates compose with a cutoff half-turn in that plane to obtain the identity on a small ball. Carry the summing ball to this ball in the complement of the factors if necessary. Extend the resulting diffeomorphism \(\tau\) by identity on the old summand. Then
+\[
+       f\ \longmapsto\ \tau f^{-1}\tau^{-1}
+\]
+is a bijection of eligible endpoints for \(B\to C\) with those for \(C\to B\). The local signs are preserved by the oriented factor exchange and by interchanging the order of two oriented surfaces of even dimension. Thus the signed lists correspond and \(\rho(B,C)=\rho(C,B)\), using the correspondingly exchanged endpoint conventions. This symmetry can be used to work from the more accessible surface. The two lower and upper handle roles in a particular five-dimensional trace stay fixed. The minimum concerns this class of target isotopies and cleared transfers. Minimization over all handle presentations would require an additional comparison theorem.

@@ -1,3 +1,7 @@
 # SP4-GHM milestones
 
 - 2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Set up the series-level comparison of temporary handle pairs with ordinary presentation moves. The opening decision uses a native cancellation and a published framed-link example. The new one-pair experiment awaits activation. [Placement](brainstorm/notes/PLACEMENT_AND_FIRST_CONTEST_20261202.md) · [R00 and provenance](research-progress/REGISTER.md)
+
+- 2 December 2026 · R01. The separated native mixed exchange returns all nine points. A weighted determinant with a complementary-minor error gives a sharp bound for the stated class. Opposite orders of clearing the old columns give independent tagged comparisons. [R01](research-progress/REGISTER.md#r01--2-december-2026--the-separated-exchange-and-its-cost)
+- 2 December 2026 · R02. A temporary-relator expansion preserves every permanent checkpoint with fixed donors. The rank-two shear gives a strict 12-versus-16 product comparison. The published reverse-lap control retains a separate marking obligation. [R02](research-progress/REGISTER.md#r02--2-december-2026--what-the-word-reading-can-retain)
+- 2 December 2026 · R03. The native old pair can cancel after one even birth. The [initial draft](manuscript/README.md) proves the exact remaining count and the singleton criterion. The independent readings and outstanding threshold are in [R03](research-progress/REGISTER.md#r03--2-december-2026--cancel-the-original-pair-after-an-even-birth).

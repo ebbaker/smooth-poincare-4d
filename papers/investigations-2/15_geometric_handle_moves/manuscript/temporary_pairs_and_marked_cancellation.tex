@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\geom}[2]{\left|#1\mathbin{\cap}#2\right|}
+\newcommand{\Diff}{\operatorname{Diff}}
+\newcommand{\stab}{\operatorname{Stab}}
+\newcommand{\cof}{\operatorname{cof}}
+\newcommand{\NN}{\langle\!\langle}
+\newcommand{\NNend}{\rangle\!\rangle}
+\newcommand{\sphereprod}{S^2\!\times S^2}
+\title{Temporary handle pairs and marked cancellation\\in dimension five}
+\author{Edward B. Baker III}
+\date{Research draft, 2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A relative handle presentation with one 2-handle and one 3-handle is governed by two embedded spheres in a four-dimensional middle level. We show how an isotopy after one stabilization can cancel the original handles in the original five-dimensional trace. The remaining geometric incidence is exactly the intersection of the new belt with the transported new attaching sphere. Varying the stable isotopy gives an optimization problem on the stabilizer of the target sphere. On the signed minus Miller--Schupp trace the construction applies, while its minimum is unknown. A direct exchange using separated slides carries every original intersection to the survivor. A determinant bound explains this persistence for an entire class of moves with recorded point transport. We also give a sharp simulation bound for temporary relators assembled and erased using fixed donors. The geometric and algebraic statements have different endpoint hypotheses.
+\end{abstract}
+
+\section{The freedom to change a handle presentation}
+
+Let \(W^5\) be a compact oriented smooth cobordism with specified product collars. Suppose that its relative presentation has one 2-handle followed by one 3-handle. In their common level \(Y^4\), let \(A\) be the belt sphere of the first and \(B\) the attaching sphere of the second. Both are embedded framed 2-spheres. Orient them so that \(A\cdot B=1\). At transverse position the number of intersections is \(1+2e\), where \(e\) is the number of negative points. Cancellation in the displayed position requires \(e=0\). A single transverse intersection permits the adjacent critical points to be removed by Milnor's first cancellation theorem \cite[\S5, Thm.~5.4]{Milnor1965HCobordism}.
+
+We ask what happens if the middle level itself can change. Introduce a local cancelling pair in a ball, allow the original handles to slide past the new ones, and change the order in which handles disappear. All of these operations can take place between the original end collars. An identification of a later middle level with the original one, carrying specified surfaces and their parametrized neighborhoods, is a further condition. It is especially important to keep the \emph{other} new handle in view when using a stabilization theorem about a single embedded surface.
+
+The main result, Theorem~\ref{thm:transfer}, tracks that handle. On the signed minus Miller--Schupp example it permits the old lower and old upper handle to cancel after a single even birth. One auxiliary pair then presents the original cobordism. Its count is the number of transverse intersections of the stationary new belt with the transported new attaching sphere. Algebraic intersection fixes its parity. The smooth embedding of the two spheres determines its magnitude. In particular, cancelling the old handles does not determine whether the cobordism is a product.
+
+There is a related loss of information in passing to words. A closed smooth homotopy four-sphere with one 0-handle and one 4-handle has \(h_2-h_1=h_3\) by Euler characteristic. Its direct presentation has \(h_1\) generators and \(h_2\) relators. Ordinary Andrews--Curtis moves preserve both counts, and stabilization by a generator and its defining relator preserves their difference \cite{AndrewsCurtis1965}. A direct geometric 2/3 birth changes the difference by one. The extra relator is initially trivial, with a 3-handle witnessing the geometric cancellation. A later algebraic dependence among relators does not supply that 3-handle. Section~\ref{sec:algebra} identifies a class of temporary uses which can nevertheless be expanded on the original ordered slots.
+
+\paragraph{Conventions and inputs.}
+The cobordism category throughout is oriented and smooth. The protected set in a middle level is a parametrized coordinate ball with a collar. End identifications and their inverses are part of a relative handle sequence. Sphere framings are oriented normal disk products. Reversals of orientation are recorded. Intersections are transverse, after small perturbations relative to protected data. We use \(X\#(\sphereprod)\) with the connected sum taken in a ball disjoint from the indicated surfaces. The smooth handle cancellation (SHC) investigation supplies the native input summarized in Section~\ref{sec:native}; its prior proofs and their independent readings are identified there. This draft was prepared for the author with OpenAI Codex assistance. Selected research routing was Astra/ultra with bounded Sol/ultra readers. The lead runtime identifies the GPT-6 family; the served variant and effort were unavailable. The companion register records the individual readings. The new proofs have undergone mathematical replay and await formal verification.
+
+\input{stable_transfer}
+\input{singleton}
+\input{incidence}
+\input{temporary_relators}
+\input{native_and_questions}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

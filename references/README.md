@@ -286,6 +286,8 @@ SPB E21 checked the publisher versions on 2 December 2026, America/New_York (3 D
 
 ### Five-dimensional handles and the coordinate puncture
 
+The [SP4-GHM initial manuscript receipt](../papers/investigations-2/15_geometric_handle_moves/references/README.md#initial-research-and-the-stabilized-level) records the checked arXiv:1708.03208v1 of Auckly, Kim, Melvin, Ruberman and Schwartz, §2 theorem, corollary and Example 1, with key `AucklyEtAl2017SingleStabilization`. The same receipt records the use of Durst, Geiges and Kegel, §4.1 and Figure 5, for the framed sum in the mixed exchange, key `DurstGeigesKegel2019HandleHomology`. The native surface transfer applies the ordinary-class theorem and retains the full upper system. The square-zero counterfamily tests a different implication. Inspection date 2 December 2026, America/New_York.
+
 The [geometric handle move receipt](../papers/investigations-2/15_geometric_handle_moves/references/README.md) extends the reading of `GompfScharlemannThompson2010` to the hypotheses and framed lap of Proposition 10.1, Figures 16–18, and the restricted recognition statement of Proposition 9.2 (2 December 2026, America/New_York). The four-dimensional surgery-side Hopf pair and the direct five-dimensional thickening have different attaching data.
 
 | Bibliography key | Inspection and use |
@@ -440,6 +442,10 @@ The revisions below are the project inputs inspected for the manuscript. The Bib
 | `Baker2026MarkedPoleAtlas`, **e50de55e90f5**. [Compact atlas for the frozen marked pole](../papers/investigations-2/01_chiral_transfer_and_pole_forms/notes/E07_MARKED_ATLAS.md), 28 November 2026. | Original attaching maps, outward orientation, Cartesian cap centers, signed collars and marked pole, §§1–5. [Independent atlas replay](../papers/investigations-2/01_chiral_transfer_and_pole_forms/reviews/E07_ATLAS_REPLAY.md) |
 | `Baker2026QuaternionicAnnulus`, **d8684a754be7**. [Filling a quaternionic annulus from the distant sphere](../papers/investigations-2/08_last_circle_proof/brainstorm/notes/FUETER_FILL_FROM_THE_DISTANT_SPHERE_20261201.md), 1 December 2026. | Proposed marked quaternionic integral, transport comparison and normalizing examples. The note is a working brainstorm. |
 | `Baker2026SignedSurfaceWitnesses`, **fedf8ce66c72**. [Embedded surfaces as witnesses for exotic homotopy four-spheres](../papers/investigations-2/09_embedded_surface_disproof/manuscript/embedded_surfaces_and_exotic_spheres.tex), revised 1 December 2026. | Signed embedded-surface comparison as a separate route. The existing BibTeX entry and its evidence scope are retained. |
+
+## Counting quasimorphisms in free groups
+
+2 December 2026, New York. Calegari, *scl*, MSJ Memoirs 20 (2009), provides the counting conventions for the [ACP growth investigation](../papers/investigations-2/14_andrews_curtis_and_handle_presentations/01_product_distance_growth/references/README.md). Checked in the author-hosted text: Lemma 2.21 gives homogenization on a group, §2.2.3 gives conjugacy invariance, Definition 2.25 distinguishes total and disjoint counts in a free group with a fixed basis, and Corollary 2.59 controls the homogenized defect. The concrete slope on the ACP word is a child research question. BibTeX key `Calegari2009Scl`. [Author’s edition](https://math.uchicago.edu/~dannyc/books/scl/scl.html) · [Text, §§2.2–2.3](https://math.uchicago.edu/~dannyc/books/scl/scl.pdf#page=27)
 
 ## Reflections and double cobordisms
 
