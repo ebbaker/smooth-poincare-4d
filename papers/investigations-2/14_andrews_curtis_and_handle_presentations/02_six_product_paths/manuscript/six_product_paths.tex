@@ -1,0 +1,306 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\scl}{\operatorname{scl}}
+\newcommand{\word}[1]{\texttt{#1}}
+% Paths are relative to the standard root output/pdf/<parent>/<child>/ location.
+\newcommand{\localrecord}[2]{\href{../../../../papers/investigations-2/14_andrews_curtis_and_handle_presentations/02_six_product_paths/#1}{#2}}
+\newcommand{\parentrecord}[2]{\href{../../../../papers/investigations-2/14_andrews_curtis_and_handle_presentations/#1}{#2}}
+\title{Six Andrews--Curtis Products and Oriented Surface Obstructions}
+\author{Draft prepared for Edward B. Baker III\\{\small with OpenAI Codex assistance}}
+\date{3 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+With an ordered free basis fixed, charge one unit for each multiplication of a relator by a signed conjugate of the other live relator. For \(H=xyxy^{-1}x^{-1}y^{-1}\), the distance from \((H,x)\) to \((H,x[H,y]^4)\) is eight. Integral weights on the six product relations give an oriented surface of genus at most two for any potential mixed six-product path. An exact inverse-letter cut computation rules out that surface. For the distinct fitted handle-presentation input labelled 168, the known lower bound is ten products through two specified arms. Exact signed schedule and surface exclusions reduce attainment to 22 simultaneous free-word systems with unrestricted conjugators. A quotient and a bounded midpoint computation describe two limits of this reduction. Attainment for the unrestricted systems is open.
+\end{abstract}
+
+\section{Ordered moves and the signed row calculation}\label{sec:rows}
+
+Let \(F=F(x,y)\) and write \(C_g(w)=gwg^{-1}\). Ordinary conjugacy retains the orientation of a word. The coordinates \(A,B\) remain ordered. Each product replaces a current coordinate \(r\) by \(r C_g(s^e)\) for \(e\in\{1,-1\}\), where \(s\) is the other live coordinate. Inversion and independent conjugation cost zero. Words are freely reduced at every stage. These are the inversion, multiplication and conjugation operations of Andrews--Curtis \cite[\S1, pp.~192--193]{AndrewsCurtis1965} with this cost and these fixed labels. The graph has fixed rank and basis.
+
+The zero-cost operations can be pushed to the end of any prescribed product itinerary. A conjugation of either input is absorbed into the relative conjugator and the updated output basing. An inversion of the multiplier is absorbed into \(e\). For an inverted updated input, \(r^{-1}b\) is conjugate to \((rb^{-1})^{-1}\) for every signed conjugate \(b\) of the multiplier. Repeating these identities gives literal updates with the unaffected coordinate carried forward and two independent terminal signed conjugacies. After undoing the terminal rebasing and inversion, the inverse path uses the same relative conjugators in reverse order with opposite signs.
+
+Consider based endpoints \((H,U)\), \((H,V)\) whose exponent matrices agree and are unimodular. Let \(R\) be the common matrix, whose rows are in order \(A,B\). A move in \(A\) or \(B\) adds \(e\) times the other row to the updated row, with matrix
+\[
+A_e=\begin{pmatrix}1&e\\0&1\end{pmatrix},\qquad
+B_e=\begin{pmatrix}1&0\\e&1\end{pmatrix}.
+\]
+The chronological labels and signs \(L_j,e_j\) must satisfy
+\begin{equation}\label{eq:rows}
+ L_{m,e_m}\cdots L_{1,e_1}R=\operatorname{diag}(\alpha,\beta)R ,
+ \qquad \alpha,\beta\in\{1,-1\}.
+\end{equation}
+Here \((\alpha,\beta)\) is the terminal orientation mask. Invertibility of \(R\) and determinant one force \(\alpha=\beta\). Modulo two, the two unsigned row additions act as transpositions of the three nonzero vectors in \(\mathbb F_2^2\). The endpoint requires the identity permutation, so \(m\) is even.
+
+\begin{lemma}[Two products in the returning slot]\label{lem:two}
+If a path from \((H,U)\) to \((H,V)\) uses exactly two products in \(A\), with \(r\) products before the first and \(s\) after the second, there is a path holding the signed class of \(H\) with cost at most \(r+2+s\).
+\end{lemma}
+\begin{proof}
+Let \(P,Q\) be the partner classes at the first and last \(A\)-products and let \(K\) be the common intervening \(A\) class. The first update writes a representative of the signed class of \(K\) as \(hp\) for representatives of the signed classes of \(H\) and \(P\). Since \(ph\) is conjugate to \(hp\), this gives one held product from \(P\) to \(K\). Reading the last \(A\)-product backwards gives one held product from \(Q\) to \(K\). Read the latter in reverse and concatenate with the outside products, which already hold the signed class of \(H\). This construction uses the same intervening class from both ends.
+\end{proof}
+
+Suppose every held comparison costs more than six, and the partner classes at the endpoints differ even after inversion. For both comparisons below these hypotheses will be checked directly. For \(m=6\), start at \(I\), apply each of the four possible row additions at each prefix, and test equality to the four terminal diagonals at every leaf. This gives 4,096 signatures, 16,384 signature/mask tests and 260 passes. The numbers are as follows.
+\[
+\begin{array}{c|r r|r}
+\text{number of } A\text{ products}&++&--&\text{after word filters}\\\hline
+0&20&0&0\\
+2&96&6&0\\
+3&12&4&16\\
+4&96&6&66\\
+6&20&0&0\\\hline
+&244&16&82
+\end{array}
+\]
+There are no passes for one or five \(A\)-products. Zero \(A\)-products is a held comparison, and six leave the partner class fixed. Lemma~\ref{lem:two} excludes two. If all four \(A\)-products are consecutive, both partner products occur outside the block with \(A\) held at the signed class of \(H\), and the partner class does not change through the block. This excludes the three orders \(\word{AAAABB},\word{BAAAAB},\word{BBAAAA}\), each with 12 passes. The residual orders are \(\word{AAABBA},\word{AABAAB},\word{AABBAA},\word{ABAABA},\word{ABABAB},\word{ABBAAA},\word{BAABAA},\word{BABABA}\). Full signed assignments are specified by \eqref{eq:rows} and this list. For reproducibility the row and sign counts use \localrecord{numerics/e01_rows.py}{the exact integer enumeration}. The short-path restriction also follows directly modulo two. At length two the labels agree. At length four, equal-label pairs act as the identity and the mixed pairs \(AB,BA\) act as inverse three-cycles. The possible orders are \(\word{AAAA},\word{AABB},\word{ABBA},\word{BAAB},\word{BBAA},\word{BBBB}\). Every one gives a held comparison no more expensive than the given path by the lemma or by inspecting the single-label cases.
+
+\section{An integral surface test}\label{sec:surface}
+
+Let the rose be the two-circle graph with oriented edges \(x,y\). For a normalized product \(r'=rC_g(s^e)\), the based loops \(r',C_g(s^e)^{-1},r^{-1}\) multiply to the identity in that cyclic order. This gives a map of an oriented pair of pants to the rose. Give its boundary the formal expression \(r'-r-e s\), with one symbol per initial or newly created coordinate. The same symbol is used at all occurrences of a live value.
+
+\begin{lemma}[Weights and oriented cuffs]\label{lem:weights}
+For any row-passing mixed itinerary, let the final coefficients be \((p,q\beta)\). In reverse chronological order, take \(w_j\) to be the current coefficient of the updated coordinate and add \(e_j w_j\) to the coefficient of the unchanged coordinate. The coefficient of the old updated value is \(w_j\). Then
+\[
+ \sum_j w_j(r'_j-r_j-e_js_j)=pA_m+q\beta B_m-\alpha p A_0-qB_0 .
+\]
+If the itinerary is realizable and \(p,q\) are integers with \(q\ge1\), there is an oriented mapped surface with \(q\) individual \(V\) boundaries and \(q\) individual \(U^{-1}\) boundaries and cost \(-\chi\) at most \(\sum_j|w_j|\). One can also keep all occurrences of the initial and terminal symbols as exposed boundary circles, for any integers \(p,q\), and compute the genus of each connected component from its pants and exposed cuffs.
+\end{lemma}
+\begin{proof}
+Replace each new symbol recursively by the corresponding old symbol plus \(e_j\) times its multiplier. The resulting source coefficients are \((\alpha p,q)\) by \eqref{eq:rows}, proving the formal equality. Take \(|w_j|\) copies of the \(j\)th pair of pants with orientation determined by \(\operatorname{sgn}(w_j)\). Pair opposite cuffs of each interior symbol by annuli carrying the free homotopies. At the endpoints substitute \(A_m\sim H^\alpha\), \(B_m\sim V^\beta\), where \(\sim\) denotes ordinary conjugacy. To glue the endpoint cuffs, pair opposite \(H\) cuffs and cancel opposite occurrences of each formal partner endpoint separately. This leaves the stated partner circles. All remaining closed components have nonpositive Euler characteristic and can be dropped. In the exposed version, only opposite interior-symbol cuffs are paired. Every permissible bijection defines a mapped surface for the same word solution because the cuff identifications are made in its domain. A component of \(k\) pants and \(b\) exposed cuffs has \(-\chi=k\) and genus \((2+k-b)/2\).
+\end{proof}
+
+Put \(w_j(t)=w_j\) at \((p,q)=(t,1)\) and \(C(t)=\sum_j|w_j(t)|\). For rational \(t\), clear denominators with \(q\) and \(p=qt\), giving cost at most \(qC(t)\). For \(t\in\mathbb Z\), \(C(t)\) is even because the sum of all formal cuff coefficients is even at the endpoints, while each oriented pants contributes its weight modulo two. To minimize \(C\) over \(\mathbb Q\), use zero and the affine breakpoints. For integer minima, also take the floors and ceilings of all rational breakpoints. These tests suffice since the function is affine between successive breakpoints and grows in both tails unless it is constant. For each signed row match from \eqref{eq:rows}, the recurrence and the two minima tests yield the following counts.
+\[
+\begin{array}{rr|rr}
+\text{rational min.}&\text{integer min.}&\text{all row passes}&\text{82 retained}\\\hline
+0&0&20&0\\
+2&2&84&36\\
+2&4&4&4\\
+3&4&8&8\\
+4&4&124&34\\
+6&6&20&0
+\end{array}
+\]
+The 20 cost-six passes are exactly the all-\(B\) orders and the 20 cost-zero passes are the all-\(A\) orders. The twelve cases with different minima have unique rational minimizers at \(\pm1/2\) and integer minimum \(C(0)=4\). The exact calculation and its reconstruction are in \localrecord{numerics/e06_pants_weights.py}{the affine weight program} and \localrecord{reviews/E04B_FOURTH_POWER_20261202.md}{the independent signed replay}.
+
+\begin{lemma}[Connected cut recurrence]\label{lem:cut}
+Existence of a connected compact oriented surface of genus at most \(g\) over the rose with a prescribed finite multiset of oriented degree-one boundaries is decided by the following cuts. Normalize each boundary to its least cyclic rotation after cyclic reduction, and erase trivial necklaces by capping. Retain multiplicity and orientation.
+\begin{enumerate}
+\item The empty multiset is accepted and a nonzero total exponent row is rejected. At genus zero, one nontrivial boundary is rejected and two are accepted exactly when they are inverse necklaces.
+\item Choose one occurrence \(a\) and try each occurrence of \(a^{-1}\). On different circles \(av,a^{-1}w\), join the remainders \(vw\) to replace the two boundaries without changing genus.
+\item On one circle \(ava^{-1}w\), replace it by \(v,w\) and try a connected child at genus budget \(g-1\) if \(g>0\). Also try two connected children, one with \(v\) and one with \(w\), distributing the other circles in all ways and the genus budget as \(h,g-h\) for \(0\le h\le g\).
+\end{enumerate}
+For a separating alternative both children must be accepted. A nonterminal state is accepted precisely when some alternative succeeds.
+\end{lemma}
+\begin{proof}
+Within an edge, the preimage of a regular interior point can be made a properly embedded one-manifold with prescribed boundary crossings. The arc through the chosen occurrence terminates at an inverse crossing by the boundary orientations. Cutting along that arc removes the two matched letters and raises the Euler characteristic by one. Endpoints on different circles give a connected cut, since the rest of either circle connects the two sides of the cut. With both endpoints on one circle, the Euler characteristic and the new boundaries give the indicated genus change in the connected case, or total genus in the separated case. A genus budget allows stabilization by an interior handle mapped to a point if needed. Reversing the cut uses a mapped band and homotopies along boundary collars. Capping a trivial necklace reverses by puncturing a disk mapped to a point. Every cut decreases total length by at least two. Thus testing the mates of one chosen occurrence is exhaustive and terminates. This uses the inverse-letter construction of \href{https://marc-culler.info/static/home/papers/QuadraticWords.pdf}{Culler, \S\S1.4--1.7 and Theorem 2.1} for a rose, with all genus and component transitions here proved for multiple boundaries.
+\end{proof}
+
+A second cut test uses a disconnected Euler-cost budget \(D\), omitting closed components and keeping only nontrivial necklaces at each call. A split or a nontrivial join decreases \(D\) by one. If a join is trivial, the two original necklaces form an inverse pair. It is enough to delete that pair at zero cost, since cutting and capping the resulting trivial circle yields the remaining boundaries without increasing cost, and a separate annulus reverses the deletion. For a same-circle mate both complementary arcs are nonempty reduced words by cyclic reduction of the parent. With empty input accept, and at \(D=0\) require an assembly of inverse annuli. The cut and inverse band arguments above establish both directions for this version as well. The two exact implementations are \localrecord{numerics/e07_surfaces.py}{the Euler-cost recursion} and \localrecord{numerics/e08_connected_surfaces.cpp}{the connected-genus solver}.
+
+\section{The fourth-power distance}\label{sec:braid}
+
+\begin{theorem}\label{thm:braid}
+In the ordered rank-two product metric, set
+\[
+ H=xyxy^{-1}x^{-1}y^{-1},\qquad W=[H,y]=HyH^{-1}y^{-1}.
+\]
+The distance from \((H,x)\) to \((H,xW^4)\) is eight.
+\end{theorem}
+\begin{proof}
+The exponent rows in logical order are \((1,-1),(1,0)\). Consider first a held path, and define \(\rho:F\to S_3\) by \(x\mapsto p=(12)\), \(y\mapsto q=(23)\) with composition right to left. This kills \(H\). Write \(D_y(w)\in\mathbb Z[S_3]\) for the projected \(y\)-edge chain. Each \(y\) counts at its starting prefix image and each \(y^{-1}\) counts negatively at its ending prefix image. Thus \(D_y(ab)=D_y(a)+\rho(a)D_y(b)\), and adjacent inverse cancellation leaves the chain invariant. The functional \(\lambda\) sums the coefficients on the orbit \(\langle p\rangle qp\) under left multiplication by \(p\). The chain \(D_y(H)=p-qp-1\) has values \(-1,1,-1\) after translation by the representatives \(1,q,qp\) of the three left-multiplication orbits. Every signed conjugate of \(H\) therefore has absolute \(\lambda\)-value one. These chains add when such factors are multiplied because their images under \(\rho\) are trivial.
+
+Write \(V=xW^4\). If the held partner ends at a conjugate \(C_a(V^\beta)\), \(\beta=+1\) because held products preserve the \(x\)-exponent of the partner. The product of the multipliers is \(x^{-1}C_a(V)\) and maps to \(1\), so \(\rho(a)\) commutes with \(p\). Its centralizer is \(\{1,p\}\). Expanding the chain and using \(p\)-invariance gives
+\[
+\lambda D_y(x^{-1}C_a(V))=\lambda D_y(V).
+\]
+Indeed the contribution of \(D_y(a)\) is acted on by \(p^{-1}-1\) and the contribution of \(D_y(V)\) by \(p^{-1}\rho(a)\). Since \(D_y(W)=(1-q)D_y(H)\) and \(\rho(W)=1\), the value is \(4(-1-1)=-8\). Every held comparison costs at least eight. This is the projected-chain calculation of the \parentrecord{reviews/E03_SIX_PRODUCTS_REPLAY_20261202.md}{parent held-distance proof} at \(k=4\).
+
+By parity and the short-path restriction of Section~\ref{sec:rows}, only cost six can improve the bound. The mixed six-product passes all have an integer \(t\) of cost at most four, even before the extra word filters. Their surface from Lemma~\ref{lem:weights} has boundaries \(V,x^{-1}\) with opposite nonzero exponent rows. The two circles must lie on one component, because each component's boundary is null homologous in the rose. That component has genus at most two. The exact input to the connected cut test is the following two oriented necklaces, where upper case denotes inverse.
+\begin{center}
+\word{X},\quad \word{XYXYxxyxYXyxyXYXYxyxYXyxyXYXYxyxYXyxyXYXYxyxYXyxy}.
+\end{center}
+The disconnected cost test exhausted the budget-four input with negative answer, using 10,699 cumulative memo misses and 12,037 band matches through costs zero, two and four. The independent connected recurrence also rejected genus two, exhausting 4,955 memo misses and 27,165 candidate, partition or admissible genus-split visits. Both runs use complete normalized keys and exact letter matches. The single-label \(A\) path preserves the partner class, whose cyclic length changes from 1 to 49, and the single-label \(B\) path is held. The complete cut computations are recorded in \localrecord{notes/E07_ENDPOINT_SURFACES_20261202.md}{the Euler-cost proof} and \localrecord{reviews/E04B_FOURTH_POWER_20261202.md}{the independent connected replay}.
+
+For the upper bound, keep \(H\) literal and, for \(j=0,1,2,3\), append \(H\) and \(yH^{-1}y^{-1}\) to \(xW^j\). The outcome is \(xW^{j+1}\). The reverse uses \(yHy^{-1},H^{-1}\) at each decreasing \(j\) and returns the original based pair. The forward endpoint has identity terminal conjugators and positive orientations.
+\end{proof}
+
+There is also a rational obstruction to the cost-two rows. For a rational weight \(t\) with denominator \(d\), attach \(d\) pants with cuffs \(W^4,U,V^{-1}\) to the meeting partner cuffs of Lemma~\ref{lem:weights}, where \(U=x\). The remaining boundaries map around \(W\) with total positive degree \(4d\) and cost at most \(d(C(t)+1)\). These components have no disks or spheres after dropping closed components. Chen's \href{https://arxiv.org/pdf/1611.07936}{surface formula, Lemma 2.1, and free-group gap, Corollary B} apply because \(W\) is a nontrivial commutator in \(F\). They give
+\[
+ 2\ \le\ 4\scl(W)\ \le\ \frac{1+C(t)}{2},
+ \qquad C(t)\ge3 .
+\]
+This excludes the 40 rational cost-two cases among the 82 retained rows. The integral cut proof above covers all mixed orders and signs directly.
+
+\section{The two fitted arms at native tag 168}\label{sec:native}
+
+In this section \(H,U,V\) denote the literal tag-168 input in the fitted generators. In native zero-based slot order \(0,1\) the middle comparison is \((U,H)\to(V,H)\). Logical order \(A,B\) means \(1,0\). The source substitution sends \(x\mapsto y\), \(y\mapsto xy^{-3}\) and has inverse \(x\mapsto yx^3\), \(y\mapsto x\). Direct substitution in both orders gives \(x,y\). The target fit preserves both slots and signs. The basis change belongs to the fixed source arm before the middle comparison.
+
+In uppercase inverse notation the based input is
+\[
+\begin{array}{c l rr}
+ &\text{word}&\text{based length}&\text{cyclic length}\\\hline
+H&\word{yyyXYYYxYYxYYYxYXYxyyyXyyXyyyxYYYYXyyyxYYY}&42&26\\
+U&\word{xYYYxYYYxYXyxYYYXyxyXyyyXyyyXYxYYYxyXyyyXyyyX}&45&21\\
+V&\word{XyyyxYXYYYxyyyyXYYYxYYxYYYXyxyXyyyXyyXyyyxYYY}&45&45
+\end{array}
+\]
+The E47 receipt is pinned by SHA-256
+\begin{center}
+\word{969b46b6d7ede64764dff8640c78a951aa507e37a22fc38aeae0a405f13490c6}.
+\end{center}
+The source is obtained from \(P_1=(\word{XyyxYYY},\word{YxxyXXX})\). Write \((a,b)\) for its substitution by the fitted basis map and \(b_0=C_{g_0}(b)\). The two products from \((a,b_0)\) use labels \(0+,1-\) and give
+\[
+ U=aC_r(b_0),\qquad H=b_0 C_s(U^{-1}).
+\]
+From \(P_4=(c,d)=(\word{XyyyxYYYY},\word{XYxxY})\), set \(d_0=C_{h_0}(d)\) and use labels \(1+,0-\) to give
+\[
+ H=d_0 C_{y^{-1}}(c),\qquad V=cH^{-1}.
+\]
+Here the four longer factor whiskers are fixed by
+\[
+\begin{array}{c l}
+g_0&\word{yyyXYYYxyyyyXYYxyyyXYYxYYY}\\
+r&\word{xYYYxYYYxYXyyyXyxYYYxYYYxYXyxYYYXyyxYYYXyyxYYYXyyxYYYYXyyyxYYY}\\
+s&\word{yyyXYYYxyyyyXYYYxYYYxyXyyyXyyyX}\\
+h_0&\word{yyyXYYYxYYxYYYxY}.
+\end{array}
+\]
+The terminal arm in the comparison is the reverse of the two products from \(P_4\) and the free rebasing of \(d\). Both forward and inverse arm ledgers were checked against all 486 saved elementary states, including the single-letter conjugations and the source substitution and its inverse. The pinned words, product relations and exact elementary replay are in \localrecord{notes/E02_NATIVE_INTAKE_20261202.md}{the native arm record}.
+
+In logical order, the common exponent rows are \((1,-3),(-1,2)\), with determinant \(-1\). There is no held middle of any length. In \(\mathrm{SL}_2(\mathbb F_{11})\) take
+\[
+ \rho(x)=\begin{pmatrix}0&10\\1&2\end{pmatrix},\qquad
+ \rho(y)=\begin{pmatrix}1&0\\8&1\end{pmatrix}.
+\]
+On the literal words this gives
+\[
+ \rho(H)=I,\qquad
+ \rho(U)=\begin{pmatrix}9&5\\3&3\end{pmatrix},\qquad
+ \rho(V)=\begin{pmatrix}10&9\\1&1\end{pmatrix}.
+\]
+The map factors through the quotient killing \(H\). Holding its signed class leaves the image of the partner unchanged up to conjugacy and inversion. Both preserve trace here, while the endpoint traces are 1 and 0. Together with Section~\ref{sec:rows} this proves that any middle needs at least six products, hence at least ten through the given arms, and that a six-product candidate must be among the 82 residual signed rows.
+
+The prescribed alternating row \(A_+B_-A_+B_-A_+B_-\) with terminal mask \(--\) has the right integral endpoint. Taking conjugators \(1,y,1,y,1,y\) gives cyclic lengths \((516,841)\) at native tag~168 compared with required \((26,45)\). The same choice in the fourth-power comparison gives \((44,71)\) compared with \((6,49)\). Each failure concerns that one conjugator tuple. The exact free reductions are in the \localrecord{notes/E03A_FIXED_BRAID_20261202.md}{fourth-power ledger} and \localrecord{notes/E03B_NATIVE_TRIAL_20261202.md}{native ledger}.
+
+Allowing \(A\) to change eliminates the force of the held trace comparison. The full paired matrix test in \(\mathrm{SL}_2(\mathbb F_{11})\) takes all oriented conjugacy classes of \(a g b^e g^{-1}\) with \(g\) in the matrix group at each step, retaining the unchanged coordinate. The group has 1,320 elements and 15 conjugacy classes. Iterating the oriented class transitions over both coordinates admits every one of the 82 residual signed rows at the specified signed endpoints. The two generators reach the full matrix group. This supplies reachable pairs in the image while the two free-word endpoints retain their simultaneous equations. The \localrecord{notes/E05_NATIVE_QUOTIENT_20261202.md}{matrix computation} includes a based matrix witness for the alternating negative-mask row and its inverse, verified in the quotient.
+
+\section{Native surface exclusions}\label{sec:nativesurfaces}
+
+The exact tests of Lemma~\ref{lem:cut} on the native input give the following connected genera. Here powers on boundary \emph{multisets} mean repeated degree-one circles.
+\[
+\begin{array}{l r l r}
+\text{oriented boundary multiset}&g\text{ bound}&\text{verdict}&\text{memo misses}\\\hline
+V,U^{-1}&1&\text{no}&136\\
+V,U^{-1}&2&\text{yes}&1{,}110\\
+(V,U^{-1})^{2}&1&\text{no}&63{,}995\\
+(V,U^{-1})^{2}&2&\text{yes}&8{,}284{,}176\\
+V,U^{-1},H,H^{-1}&1&\text{yes}&10{,}927
+\end{array}
+\]
+These tests used every inverse mate for each rejected state, exact keys and all separating cut alternatives permitted by the exponent sums. The positive roots yielded explicit cut trees, replayed by the \localrecord{numerics/e08_connected_surfaces.py}{Python runner} for the connected solver. The corresponding cut sequences are in \localrecord{notes/E08_CONNECTED_CUTS_20261202.md}{the connected surface record}.
+
+The shared nonzero row of \(U,V\) puts both boundaries on one component in the one-copy test. Its genus minimum two excludes the 36 rows admitting integral cost two. A double at cost four can have only one boundary-bearing component, since each such component must have equal numbers of \(V\) and \(U^{-1}\), and two one-copy components would cost at least eight. Four circles at cost four have genus at most one. The negative genus-one double test excludes four further \word{ABAABA} with mask \(++\) strings, namely \(\word{+++---}\), \(\word{++-+--}\), \(\word{--+-++}\), \(\word{---+++}\). They have rational minimum two at \(t=\pm1/2\) and hence use two copies. The eight cost-three rational minima likewise give doubles, now at cost six and genus at most two. That necessary test succeeds. This leaves 42 signed rows, 32 with \(++\) and ten with \(--\).
+
+\subsection{Exposing the common cuff}
+
+A four-pants assembly on the single partner pair must use all four pants in its genus-two component. If an \(H\)-cuff occurs in that assembly, its glued seam cannot separate. A separated component would have one seam of row \(\pm(1,-3)\) and some of the outer cuffs of rows \(\pm(-1,2)\), whose sum must vanish. Cutting along this seam leaves a connected genus-one surface with \(V,U^{-1},H,H^{-1}\). This test is positive. To enumerate the integer cost-four incidences, each pants contains at most one of the two formal \(H\) endpoint symbols, so \(C(t)\ge2|t|\). A nonzero equality would use only pants containing an endpoint \(H\) symbol. Each retained order begins or ends in \(A\), and has at least three \(A\)-updates. At a beginning \(A\)-pants the new interior \(A\)-symbol must then balance on a pants between the first and second \(A\) updates or on the second, none of which carries an endpoint \(H\) symbol. The same argument at an ending \(A\)-pants uses its old interior symbol. This gives strict inequality at \(t\ne0\), so \(t=-1,0,1\) exhaust the integer choices at cost at most four. Before the four double exclusions, 44 of 46 candidates with integer minimum four have an endpoint \(H\)-cuff choice. The remaining two are the negative-mask \(\word{ABAABA}\) strings. The full incidence enumeration is in \localrecord{notes/E09_NATIVE_CUFF_INCIDENCE_20261202.md}{the cuff calculation}.
+
+For each of these two strings, write its signs as \((e,-e,e,e,-e,e)\). With \(K=A_1,M=A_3,J=A_4,L=B_2,T=B_5=B_6,R=A_6\), the four nonzero weighted pants boundaries at \(t=0\) are
+\[
+ L-U+eK,\qquad eM-eK-L,\qquad eJ-eM-L,\qquad -T+L-eJ.
+\]
+Glue the cancelling \(K,J,M,L\) cuffs. Cutting the \(K,J\) seams leaves the middle two pants joined by the \(M\) seam, while the two outside pants each remain attached by an \(L\) seam for either allowed \(L\)-pairing. Thus the opened surface is connected, with \(\chi=-4\) and six boundary components, so it is planar. The step-1 and step-6 pants have boundaries \(K-H-eU\) and \(R-J-eT\). Attach their two opposite orientations to the \(K,K^{-1}\) and \(J,J^{-1}\) cuffs respectively. Each attachment replaces a cuff by two without changing genus or connectedness. The terminal mask gives \(R\sim H^{-1}, T\sim V^{-1}\), so the ten boundaries are
+\[
+ V,U^{-1},H,H^{-1},U,U^{-1},H,H^{-1},V,V^{-1}.
+\]
+This exact planar test reached its 296 MiB memo-key arena cap before completing any of 44 root mates. Both rows remain. The \localrecord{notes/E10_TWO_CUFFS_20261202.md}{two-seam record} gives the complete incidence calculation and stopping point.
+
+\subsection{Pairing only intermediate cuffs}
+
+For the 42 candidates after the one-copy and double exclusions, keep each endpoint occurrence exposed. Evaluate the weights at \(t=-1,0,1\), retaining the cases of cost at most four. Pair equal and opposite cuffs for each of the four interior symbols in every possible way. For each resulting connected component, compute its genus from its number of pants and the number of exposed cuffs. This tests 126 row/weight pairs, retains 74 and exhausts 100 admissible pairings. There are four component types up to simultaneous orientation reversal. The previously tested \(V,U^{-1}\) at genus two and \(V,U^{-1},H,H^{-1}\) at genus one pass. For the other two planar types,
+\[
+\begin{array}{c l r r}
+\text{order}&\text{oriented boundary multiset}&\text{memo misses}&\text{root mates}\\\hline
+\word{AABAAB}&H,U,U,H^{-1},U^{-1},V^{-1}&71{,}947&24/24\\
+\word{BAABAA}&H,U,V,H^{-1},V^{-1},V^{-1}&438{,}154&30/30
+\end{array}
+\]
+the complete cut answers are both negative. The first boundary is forced by all ten rows of the first order and the second by all ten rows of the second order. They remove 20 rows. The \localrecord{notes/E11_EXPOSED_COMPONENTS_20261202.md}{component enumeration} and \localrecord{notes/E11B_NATIVE_PLANAR_EXCLUSIONS_20261202.md}{planar replay} give the generating assignments and exact test. An independent C++ implementation recovered both memo-miss counts and exhaustions \localrecord{reviews/E04C_NATIVE_RESIDUAL_20261202.md}{in the residual review}.
+
+The coefficient rule of Lemma~\ref{lem:weights} also permits tested primitive pairs
+\[
+ (1,0),\,(-2,1),\,(-1,1),\,(0,1),\,(1,1),\,(2,1),\,(-1,2),\,(1,2).
+\]
+For \(w_j(t)=a_jt+b_j\), use \(p a_j+q b_j\) and retain all exposed endpoint occurrences even if their signed total is zero. The same pairing computation at cost one through eight on the 22 remaining rows gives 698 complete pairings and 826 component occurrences. Sixteen ten-cuff occurrences exceed the packet's topology bound of eight cuffs. Of the 19 distinct retained components up to global orientation reversal, 15 admit either connected sums of annuli or positive surfaces from the table above with added inverse-pair annuli. These interior connected sums preserve the sum of the genera, and any extra genus can be added by handles mapped to a point. The four new roots were attempted in these scopes.
+\[
+\begin{array}{r l r}
+g&\text{oriented boundary multiset}&\text{root mates completed}\\\hline
+0&H,H,U,U,H^{-1},H^{-1},U^{-1},V^{-1}&2/31\\
+0&H,H,U,U,H^{-1},H^{-1},V^{-1},V^{-1}&1/34\\
+1&H,H,U,U,H^{-1},H^{-1},V^{-1},V^{-1}&0/34\\
+0&H,H,U,V,H^{-1},H^{-1},V^{-1},V^{-1}&0/37
+\end{array}
+\]
+All reached the fixed memo-key storage cap and remain undecided under this calculation. A negative answer at the genus-one root with both partner pairs doubled would eliminate its four negative-mask member rows and the four positive-mask rows at its genus-zero counterpart. The exact primitive weights, member rows and stopping counts are in \localrecord{notes/E12_COMPONENTS_20261202.md}{the primitive inventory} and \localrecord{notes/E12B_EIGHT_CUFF_RETURNS_20261202.md}{the capped runs}.
+
+\section{The remaining simultaneous equations}\label{sec:residual}
+
+\begin{theorem}\label{thm:native}
+A six-product middle for the exact tag-168 inputs of Section~\ref{sec:native} exists if and only if at least one of the following 22 signed systems has a solution. A solution gives a ten-product comparison through the two verified arms. If every system is inconsistent, all comparisons through those same arms have cost at least twelve.
+\end{theorem}
+
+An oriented triple \((R,S;T)\) with sign \(e_j\) requires
+\[
+ T\sim R C_{g_j}(S^{e_j})\qquad \text{for some }g_j\in F .
+\]
+Each row below supplies every sign sequence for the listed order and mask. Signs and labels read chronologically.
+\[
+\begin{array}{l c l}
+\text{order}&(\alpha,\beta)&\text{product signs}\\\hline
+\word{ABAABA}&++&\word{-+-+-+},\ \word{-++--+},\ \word{+--++-},\ \word{+-+-+-}\\
+\word{ABAABA}&--&\word{-+--+-},\ \word{+-++-+}\\
+\word{ABABAB},\,\word{BABABA}&++&
+  \word{--+--+},\ \word{-+--+-},\ \word{-++-++},\
+  \word{+--+--},\ \word{+-++-+},\ \word{++-++-}\\
+\word{ABABAB},\,\word{BABABA}&--&\word{-+-+-+},\ \word{+-+-+-}
+\end{array}
+\]
+In each system the repeated variables \(K,L,M,N\) denote shared oriented classes. Put \(D=H^\alpha\), \(E=V^\beta\). The six triples in each order are
+\[
+\begin{array}{l ccc}
+ &1&2&3\\\hline
+\word{ABAABA}&(H,U;K)&(U,K;L)&(K,L;M)\\
+\word{ABABAB}&(H,U;K)&(U,K;L)&(K,L;M)\\
+\word{BABABA}&(U,H;K)&(H,K;L)&(K,L;M)\\[4pt]
+ &4&5&6\\\hline
+\word{ABAABA}&(M,L;N)&(L,N;E)&(N,E;D)\\
+\word{ABABAB}&(L,M;N)&(M,N;D)&(N,D;E)\\
+\word{BABABA}&(L,M;N)&(M,N;E)&(N,E;D).
+\end{array}
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:native}]
+Every six-product path normalizes to a signed path, and the preceding exclusions leave exactly the displayed schedules. Reading its four internal and two terminal values gives the oriented classes and equations of the listed system. For sufficiency, suppose a particular oriented edge uses representatives \(R,S\) and conjugator \(g\). If the actual based updated and multiplier words are \(C_a(R),C_b(S)\), take the relative conjugator \(agb^{-1}\). The result is \(C_a(R C_g(S^e))\), in the required class, and the unaffected word is carried literally. Starting from \((H,U)\), induction realizes all six edges with one based pair at every stage. Terminal conjugations followed by the prescribed inversions give \((H,V)\) literally. Undoing those free operations and using the reverse products gives the exact based inverse. Concatenating the two fixed arms gives the cost \(2+6+2=10\). Conversely, a comparison through those arms at cost below twelve must have middle cost six, by the lower bound and parity in Section~\ref{sec:rows}.
+\end{proof}
+
+The six-triple condition is an equivalence over unrestricted elements of \(F\). Individual positive surface tests represent specified sets of exposed cuffs and do not give simultaneous assignments to every intermediate class. The 22-row incidence and the oriented-to-based argument were independently reconstructed in the \localrecord{reviews/E04C_NATIVE_RESIDUAL_20261202.md}{residual review}.
+
+Equivalently, intersect the ordered oriented pairs reached after the first three steps with those reached by reversing the last three from \((H^\alpha,V^\beta)\) with signs negated. Both half-ledgers at a common midpoint lift by the representative-change identity in the proof. The bounded test uses the 17 words of length at most two and the four longer factor whiskers \(g_0,r,s,h_0\) and their inverses. It uses this 25-word alphabet in the direction in which each half is built. Free and cyclic reduction and least cyclic rotation give the canonical representative in each slot. Deduplication at a depth preserves every successor under the same canonical alphabet. Reading a reverse-built half forwards uses the corresponding recomputed basings.
+
+All 44 halves completed. The distinct pair counts per half were \(1,25,625\) through depth two, giving 16,276 raw visits per half before depth-three deduplication. Summed over the 22 rows, there were 343,650 forward and 343,624 reverse depth-three pairs. Every midpoint intersection was empty, with 716,144 raw visits in total. The \localrecord{notes/E13_NATIVE_MIDPOINT_20261202.md}{midpoint record} gives per-row counts and the inverse lift. Attainment at ten products through the fixed arms remains open with unrestricted conjugators. Smooth cancellation would further require realization with the attaching and marking data of the cut.
+
+\section*{Sources and verification scope}
+
+The draft integrates the 2--3 December 2026 SP4-ACS \localrecord{research-progress/REGISTER.md}{register}, E01--E13 derivations and independent E04 reviews. Editorial baseline \texttt{39b1738b7057}. Packet baseline \texttt{fd274ac32958}. The original research configuration selected Astra/ultra for the lead and Sol/ultra for bounded execution. This editorial task was bounded execution in Codex. Served variant, effort and tier are unavailable.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

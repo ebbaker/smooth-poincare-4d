@@ -29,7 +29,9 @@ The stabilized construction also supplies an individual dual to the residual upp
 \input{anchored_disk_intersections}
 \input{sweep_and_parent_exterior}
 \input{returning_belt_and_dual}
+\input{old_forward_counts}
 \input{secondary_cap_sections}
+\input{concentrated_cap_returns}
 
 \subsection{Changing which original column is cleared}
 
@@ -51,13 +53,58 @@ If both columns are cleared \emph{before} the lower 1-handles are removed, the t
 
 Gompf--Scharlemann--Thompson \cite[\S10, Prop.~10.1 and Figs.~16--18]{GompfScharlemannThompson2010} supply a useful independent control on the geometric mechanism. In their surgered three-manifold a torus is swept out by circles. A starting circle bounds a disk meeting a nearby fiber algebraically once, and the stipulated generic encounters with the link occur in transverse annuli. A dotted circle is stationary during the sweep. The auxiliary framed component has one twist relative to the annulus, so a slide over it compensates the crossing at that annulus. In Figure 18 one may start at the meridian of the negative bracketed component. There the mobile handle has framing \(+2\) in the surgered background, one twist above the annular framing. Two passages through the capping disks slide this handle over the small black component, and at the two annuli the long black component slides over the mobile one. Reversing the lap changes the displayed twist boxes from \((+3,-3)\) to \((+2,-2)\) at \(k=1\). At the end a parallel subtraction makes the auxiliary component a zero-framed meridian. Strands still crossing the dotted spanning disk must slide off before the Hopf pair can die. The proposition gives a handle-slide equivalence of the indicated framed links. A chosen parametrization of every tube and an identification with a different cobordism require additional data.
 
-The dotted circle and its zero-framed meridian constitute a four-dimensional \(1/2\) pair in the surgery-link picture. A split zero-framed unknot there represents a \(2/3\) pair. On turning the same four-dimensional description upside down the two indices are exchanged. Taking its product with an interval keeps the indices. In particular, the original Gompf \(K_{3,1}\) model in Figure 9, left, realizes the endpoint \(xyx=yxy,\ x^3=y^4\). Its standardness is reported in GST \S8 from Gompf \cite{Gompf1991Killing}; Gay--Kirby \cite[\S4.1, Lem.~4.7]{GayKirby2007LefschetzType} identify its unmarked five-dimensional thickening with the rounded product \(K_{3,1}\times I\cong D^5\). Recognizing the Miller--Schupp filling by this route would require identifying that original filling with this exact endpoint. GST Proposition~9.2 concerns closed homotopy four-spheres admitting a decomposition without 1-handles. Neither this restricted equivalence nor the rank-two word ledger alone supplies the needed marked geometry.
+The dotted circle and its zero-framed meridian constitute a four-dimensional \(1/2\) pair in the surgery-link picture. A split zero-framed unknot there represents a \(2/3\) pair. On turning the same four-dimensional description upside down the two indices are exchanged. Taking its product with an interval keeps the indices. In particular, the original Gompf \(K_{3,1}\) model in Figure 9, left, realizes the endpoint \(xyx=yxy,\ x^3=y^4\). Its standardness is reported in GST \S8 from Gompf \cite{Gompf1991Killing}, and Gay--Kirby \cite[\S4.1, Lem.~4.7]{GayKirby2007LefschetzType} identify its unmarked five-dimensional thickening with the rounded product \(K_{3,1}\times I\cong D^5\). A marked comparison by this presentation route would require a geometric map to that exact endpoint. GST Proposition~9.2 concerns closed homotopy four-spheres admitting a decomposition without 1-handles. The rank-two word ledger and the restricted GST equivalence leave the native chart comparison open.
 
 \paragraph{Source of the native figures.}
 The companion records are in the repository's second series, investigation 08/03, \emph{Smooth handle cancellation}, dated 2 December 2026. E14 (\path{notes/E14_COLUMN.md}) identifies the positive cancelled pair with its original subscripts. E16 (\path{notes/E16_SECOND_COLUMN.md}) reads the two annuli in the full lower exterior. E17 (\path{notes/E17_FINAL_DUAL.md}) identifies the peripheral group. E19 constructs the target, E23 (\path{notes/E23_UPPER.md}) constructs the upper representative, and E24 (\path{research-progress/handoffs/RETURN_E24_LAST_REVIEW.md}) reconstructs the two spelling directions and the fixed-cut equivalence. The present investigation 15 contains the independent mixed-exchange and tagged-reversal checks (E08--E09) and two independent readings of the stable transfer and descent (E07, E10).
 
 \section{Outstanding questions}
 
-The first open numerical threshold is geometric: does the native endpoint coset contain an \(f\) for which \(\geom{U}{f(V)}\le7\)? Even an explicit nonminimal bound for a particular stable isotopy would constrain the next experiment. A singleton can instead be sought by proving that for one endpoint the two new belts \(U,f(U)\) are isotopic in the exterior of \(C_3\). A simultaneous square-zero dual there would meet the hypotheses in Theorem~\ref{thm:singleton}. The non-singleton control in Corollary~\ref{cor:control} explains why ordinary homology and simple connectivity cannot alone force this outcome. The simply connected end assumption also has genuine content: the Poincar\'e spin retains its binary icosahedral group and the Higman homology sphere its infinite fundamental group after puncture. Both admit a local handle birth; neither admits the global native contraction of all generating loops.
+The first open numerical threshold asks whether the native endpoint
+set contains an \(f\) for which \(\geom{U}{f(V)}\le7\).
+Proposition~\ref{prop:old-forward-count} supplies the bound
+\(1+\ell m\) for a specified old preparation; the required small
+product has yet to be realized. The known three-point
+pseudo-isotopy and two-birth ambient presentation use different
+endpoint categories. The three-point mixed death in the
+Andrews--Curtis investigation removes the born lower and old
+upper. A singleton can also be sought by comparing \(U,f(U)\)
+in the exterior of \(C_3\), where a common square-zero transverse
+sphere would meet the hypotheses of Theorem~\ref{thm:singleton}.
+The example in Corollary~\ref{cor:control} shows that ordinary
+homology and simple connectivity alone are insufficient.
+The Poincar\'e spin and Higman homology sphere retain their
+binary icosahedral and infinite Higman end groups after puncture,
+respectively, so a relative product cannot identify either end
+with the standard end.
 
-A successful product of the original trace identifies its two closed oriented ends. Gluing the original bottom 5-ball back via its prescribed parametrization identifies the filling as a smooth ball, using the product with its given incoming collar. An oriented closed diffeomorphism alone can be adjusted to one specified coordinate puncture and extending collar as in SHC E09 \cite{Palais1960Extending}. To identify both original ordered framed belts and their parametrized neighborhoods, the seam and closing maps, the original metric, pole and residue, one must transport each of these data. If a different cobordism recognizes the closed sphere, the original five-dimensional filling still needs its own identification. The fixed-cut SHC criterion remains a framed isotopy \(B\sim C_3\) with the auxiliary \(T\)-intersections free, or an extension supplying the original signed cancellation. The results here apply to one specimen and to the explicitly quantified classes in the theorems. The existence of such simplifications on all smooth homotopy four-spheres remains open.
+On the reciprocal Whitney guides, a strict improvement using the
+four-section secondaries requires fewer than \(n\) retained-core
+hits after framing, where \(n\) is the original number of donors.
+The cap-return tests in Section~\ref{sec:cap-returns} constrain
+particular routes. They leave open an embedded framed span using
+the actual removed donor caps with the specified walls and seams
+held, and other pairings may have different boundary words.
+
+A product of the original trace identifies its two closed oriented
+ends. Gluing back the bottom five-ball by its given collar identifies
+the original filling as a smooth disk. Smooth standardness of the
+closed boundary obtained by any route also identifies this actual
+filling as a smooth disk by Milnor \cite[\S9, Prop.~C(1)]{Milnor1965HCobordism}:
+it is compact, simply connected, and has the integral homology
+of a point. Straightening the actual interior ball in the disk
+gives a product of its complement with the compatible incoming
+chart and an induced outgoing identification, as in the
+double-cobordism investigation. A specified outgoing map and
+identification on the original level, ordered framed belts, seam
+or closing map need their own comparison. A closed oriented
+identification can be adjusted to one specified coordinate
+puncture and extending collar as in SHC E09
+\cite{Palais1960Extending}. Any asserted identification of the
+original metric, pole or residue also requires transport of those
+data. The fixed-cut SHC criterion remains a framed isotopy
+\(B\sim C_3\) with the auxiliary \(T\)-intersections free, or an
+extension supplying the original signed cancellation. The results
+here apply to one specimen and to the explicitly quantified
+classes in the theorems. The existence of such simplifications
+on all smooth homotopy four-spheres remains open.

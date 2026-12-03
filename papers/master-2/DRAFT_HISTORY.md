@@ -1,5 +1,13 @@
 # Draft history — second master
 
+## 3 December 2026 · Series-wide research coordination
+
+Prepared for Edward B. Baker III with OpenAI Codex assistance at checkout `39b1738b7057` and its working manuscripts. The [second overview](research-overview/02_OVERVIEW.md) and [plan](research-plan/02_PLAN.md) give one lead a universal handle-descent target, the signed #75 counterexample test, and an independent puncture-filling route. The [SP4-M2C progress file](research-progress/02_PROGRESS.md) records the opening contest and the conditions for changing direction. The [continuation note](continuation-notes/02_COORDINATED_SPC4_20261203.md) contains the activation prompt. Two non-author setup readings checked the marked path test, signed knot and task ownership. The milestone is research setup. Underlying scientific results retain their owner evidence levels.
+
+## 3 December 2026 · Original-cut intersections, partial carves and reflections
+
+For Edward B. Baker III, with OpenAI Codex assistance at `39b1738b7057`. Sections 8–9 integrate the achieved three-point smooth representative, the conditional old-level count, the partial-exterior equivalence, the reflected-chamber test and the framed gluing criterion. The [coverage review](reviews/HANDLE_MANUSCRIPTS_AND_SPC4_20261203.md) links the ten branch manuscripts and distinguishes native, stabilized and universal conclusions. The source proofs and independent readings are recorded in their respective families. Exact serving variant and realized effort for integration unavailable.
+
 ## 2 December 2026 · Recognition after one even handle stabilization
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance, from checkout `66ee92445bdd`. Section 8 of the [master manuscript](manuscript/self_dual_pole_forms_and_smooth_poincare.tex) integrates the exact signed survivor, the endpoint criterion for a singleton, and the bounds for point transport and temporary relators. The new section connects a product cobordism to the existing zero-circle minimum and cites the [investigation 15 manuscript](../investigations-2/15_geometric_handle_moves/manuscript/README.md) for the signed minus Miller–Schupp trace. Its native minimum remains unknown. The companion records independent mathematical replays and the pending formalization request. The selected lead was gpt-6.2-astra/ultra; a separate editorial reader was launched as gpt-6.2-sol/ultra. The served model variants and efforts were unavailable.

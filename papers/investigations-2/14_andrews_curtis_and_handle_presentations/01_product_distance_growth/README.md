@@ -10,6 +10,7 @@ SP4-ACG asks how the minimum number of Andrews–Curtis products from \((H,x)\) 
 | [Plan](research-plan/PLAN.md) | Competing predictions, first bounded packets and completion criteria |
 | [SP4-ACG register](research-progress/REGISTER.md) | Sole live status for this family |
 | [Sources](references/README.md) | Passage-level source uses and inherited proof records |
+| [Manuscript](manuscript/README.md) | Standalone proofs and the remaining restoration equations |
 | [Closing note](continuation-notes/CLOSING_20261202.md) | Current results, remaining endpoint equations and continuation |
 | [Draft history](DRAFT_HISTORY.md) | Dated milestones |
 

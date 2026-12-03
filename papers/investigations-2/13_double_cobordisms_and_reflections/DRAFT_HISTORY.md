@@ -56,3 +56,7 @@
 - R44/B46. The integral commutator detects the signed waist intersection of every first-cut transverse loop. [Formula](notes/E117_ALL_TRANSVERSE_PATHS_AT_THE_DUPLICATE_WAIST.md)
 - R45/B47. The meridian in each individual angular sphere exterior excludes a disk meeting that sphere once. [Proof](notes/E119_BOUNDARY_DISKS_AND_THE_ANGULAR_SPHERES.md)
 - R46/B48. The specified common-root sum of the two row-one spheres has the same peripheral obstruction in its own group. [Proof](notes/E123_THE_JOINED_ROW_ONE_SPHERE.md)
+
+## 3 December 2026
+
+- Integrated R01–R46 into the [first research manuscript](manuscript/double_cobordisms_and_reflections.tex) for Edward B. Baker III with OpenAI Codex assistance. The draft develops the whole-trace equivalence, restricted Morse maxima, framed disk comparison and Dax calculation, then applies the peripheral criterion on the attained frontier. Editorial input HEAD `39b1738b7057`; selected Sol/ultra, exact serving details unavailable. The local `latexmk` build succeeded in a fresh temporary output directory. The [register](research-progress/REGISTER.md) retains the scientific and replay status.

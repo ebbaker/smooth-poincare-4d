@@ -1,8 +1,10 @@
 # Manuscript
 
-[Self-dual forms with a pole and the smooth four-dimensional Poincaré conjecture](self_dual_pole_forms_and_smooth_poincare.tex) is the working draft for Edward B. Baker III, revised 2 December 2026. Build it with `python3 tools/build_manuscripts.py master-2`.
+[Self-dual forms with a pole and the smooth four-dimensional Poincaré conjecture](self_dual_pole_forms_and_smooth_poincare.tex) is the working draft for Edward B. Baker III, revised 3 December 2026. Build it with `python3 tools/build_manuscripts.py master-2`.
 
-Section 8 proves the exact residual-intersection formula for cancellation after one even stabilization and the criterion for the remaining pair to cancel. It gives two bounds on recorded moves and cites the [geometric handle manuscript, Section 5](../../investigations-2/15_geometric_handle_moves/manuscript/native_and_questions.tex) for the signed minus Miller–Schupp construction. The threshold for recognition on that trace remains open. [Companion manuscript](../../investigations-2/15_geometric_handle_moves/manuscript/README.md)
+[Read the master PDF](../../../output/pdf/master-2/self_dual_pole_forms_and_smooth_poincare.pdf) · [3 December research assessment and all ten branch manuscripts](../reviews/HANDLE_MANUSCRIPTS_AND_SPC4_20261203.md)
+
+Section 8 derives the sharp original three-intersection result on the signed trace, the residual-intersection formula after one stabilizing birth, and a bound from a prepared immersed dual. Its original-cut isotopy, reciprocal pseudo-isotopy and eligible one-birth endpoint have distinct hypotheses. Section 9 proves which stabilized closed smooth type a partial carve detects and characterizes equivariant recognition of the reflected chamber. It gives the corresponding partial-handle and framing tests. The smooth singleton and the single-exterior recognition remain open. [New sections and proofs](carves_and_relative_cancellation.tex) · [Geometric handle manuscript](../../investigations-2/15_geometric_handle_moves/manuscript/README.md)
 
 The text constructs the pole space, proves marked-end recognition, and derives the minimum transverse zero count over conformal classes. It then proves an exact residual identity and a signed nonvanishing test. The chamber calculation and primitive period establish the hypotheses of the local density criterion for a collar at the last twisted circle. The Fourier profile is a supporting appendix.
 

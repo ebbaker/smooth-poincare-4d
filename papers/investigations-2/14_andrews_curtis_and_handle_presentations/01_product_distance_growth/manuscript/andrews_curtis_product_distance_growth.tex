@@ -1,0 +1,811 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\DeclareMathOperator{\ab}{ab}
+\newcommand{\cx}[2]{{}^{#1}\!#2}
+\newcommand{\ex}{\operatorname{exp}_x}
+\newcommand{\ey}{\operatorname{exp}_y}
+
+\title{Product distance for an ordered braid-relator family}
+\author{Edward B. Baker III}
+\date{3 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In the fixed ordered rank-two Andrews--Curtis graph, let \(H=xyxy^{-1}x^{-1}y^{-1}\),
+\(W=[H,y]\), and \(V_k=xW^k\). A signed counting quasimorphism implies that
+the product distance from \((H,x)\) to \((H,V_k)\) diverges at least
+logarithmically in both signs. The returning exponent rows sharpen the
+bound by transporting each error through the shorter of a forward suffix
+and an inverse prefix. A reversible word construction reaches
+\((y,V_k)\) at logarithmic cost. The asymptotic order of the original
+distance equals that of the remaining restoration from \((y,V_k)\) to
+\((H,V_k)\). Paths with at most three changes of the returning slot
+require linear cost. For a four-change schedule we give a reversible
+word realization of the first padded block on two quadratic
+subsequences. The later simultaneous conjugacy equations and the
+unrestricted asymptotic order remain open.
+\end{abstract}
+
+\paragraph{Draft record.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance for a
+bounded editorial integration of SP4-ACG R01--R09. Input checkout
+\texttt{39b1738b}. The original derivations and non-author prose replays
+retain their dated input versions in the branch register. GPT-6 Codex
+family is identified. Independently served variant, effort and tier for
+this draft are unavailable. The project claims herein have prose
+derivations and replay at the scopes recorded in the register. Lean
+verification is a separate pending handoff. The graph is purely
+algebraic. A word path for a smooth marked handlebody requires an
+additional geometric realization argument.
+
+\section{Graph and bounds}
+
+Let \(F=F(x,y)\), with fixed ordered basis \((x,y)\). Write
+\([g,h]=ghg^{-1}h^{-1}\) and \(\cx{g}{h}=ghg^{-1}\). Vertices are ordered
+pairs of signed conjugacy classes of relators normally generating \(F\).
+One charged operation multiplies one slot on the right by the other.
+Independent inversions and arbitrary individual conjugations are free,
+so a product can use any signed conjugate of the donor. The donor may
+then be restored. These operations are from Andrews and Curtis
+\cite[\S1]{AndrewsCurtis}. The cost and fixed order are conventions here.
+Interchange, changes of generator basis and stabilization are outside
+the graph. Either slot may receive a product and intermediate words and
+conjugators have unrestricted length.
+
+Put \(X=x^{-1}\), \(Y=y^{-1}\), \(P=xyxYX=\cx{xy}{x}\), and
+\[
+ H=PY,\qquad W=[H,y]=[P,y],\qquad V_k=xW^k\quad (k\in\mathbb Z).
+\]
+Use \(S=(H,x)\), \(T_k=(H,V_k)\), \(I_k=(y,V_k)\), \(d(k)=\operatorname{dist}(S,T_k)\),
+and \(r(k)=\operatorname{dist}(I_k,T_k)\). When \(x=1\), \(H=y^{-1}\), so \(S\)
+normally generates \(F\). Appending \(H,\cx{y}{H^{-1}}\) to the second
+slot increases \(k\) by one, and appending their inverses in reverse
+order decreases it by one. Each step costs two and restores \(H\)
+literally. This gives \(d(k)\le 2|k|\). The companion held-slot area
+result gives equality for paths holding \(H\), with signed conjugacy
+allowed in both slots \cite[relator-area section]{ACP}. In the full
+graph the exact controls are \(d(k)=2|k|\) for \(|k|\le3\) and \(d(4)=8\)
+\cite[returning-slot result]{ACP}\cite[fourth-power case]{ACS}.
+
+\subsection{The signed count}
+
+\begin{lemma}\label{lem:count}
+There is a homogeneous quasimorphism \(\phi:F\to\mathbb R\) with
+\(\phi(x)=\phi(y)=\phi(H)=0\), \(\phi(W)=1\), and defect \(2\le D\le4\).
+Its exact endpoint value is
+\[
+ f(k):=\phi(V_k)=
+ \begin{cases}
+ k,& k\ge0,\\
+ -\max(-k-2,0),& k<0.
+ \end{cases}
+\]
+\end{lemma}
+
+\begin{proof}
+The freely reduced spellings, displayed in the alphabet \(x,y,X,Y\), are
+\[
+ w=\mathtt{xyxYXyxyXYXY},\qquad u=w^{-1}=\mathtt{yxyxYXYxyXYX}.
+\]
+Let \(c_v(g)\) be the maximum number of disjoint occurrences of the
+reduced word \(v\) in the freely reduced spelling of \(g\).
+For \(h=c_w-c_u\), Calegari's little counting result gives \(D(h)\le2\)
+because the pattern is nonempty, reduced and of the form \(PyP^{-1}Y\).
+The homogenization \(\phi(g)=\lim_{n\to\infty}h(g^n)/n\) exists, is
+conjugacy invariant, and has defect at most \(2D(h)\)
+\cite[Def.~2.25, Prop.~2.30, Lem.~2.21, \S2.2.3 and Cor.~2.59]{Calegari}.
+Here \(D(h)=\sup_{a,b}|h(ab)-h(a)-h(b)|\).
+
+In the positive periodic spelling the possible starts of \(w\) are
+at positions \(1,3,7\), with four-letter prefixes
+\(\mathtt{xyxY},\mathtt{xYXy},\mathtt{xyXY}\). Only position \(1\)
+matches. The candidates for \(u\) are \(2,6,8\), with prefixes
+\(\mathtt{yxYX},\mathtt{yxyX},\mathtt{yXYX}\), each different from
+\(\mathtt{yxyx}\). Inversion gives the reverse comparison in the
+negative periodic spelling. Thus \(h(W^n)=n\) for \(n\ge1\).
+The powers of \(x,y\) contain neither pattern. For powers of \(H\),
+the first and third positions in its six-letter period are possible
+starts for \(w\) and fail at pattern positions six and two respectively.
+The only candidate for \(u\) starts at position two and fails at
+pattern position three. Thus no homomorphism subtraction is needed to
+bring both source values to zero.
+
+For \(k>0\), powers of \(xw^k\) are reduced. An occurrence containing an
+inserted \(x\) contains \(\mathtt{xx}\) or ends in \(x\), both impossible
+for the two patterns. The surviving copies are the aligned positive
+ones, giving \(f(k)=k\). For \(j>0\), cyclically strip \(\mathtt{xyx}\)
+and its inverse \(\mathtt{XYX}\) from \(xu^j\). The resulting core
+begins and ends in \(y\), with length \(12j-5\). The new junction
+contains \(\mathtt{yy}\), so every copy lies within a single trimmed
+period. The two trimmed ends remove the first and last aligned copies,
+leaving \(\max(j-2,0)\) copies of \(u\) per period. This proves the
+negative formula. The defect at \((x,W^{-2})\) is two, by the same
+formula and homogeneity.
+\end{proof}
+
+\begin{theorem}\label{thm:row}
+For every integer \(k\), \(d(k)\) is even and
+\[
+ |f(k)|\le 2D\bigl(F_{d(k)/2+2}-1\bigr),\qquad
+ |k|\le D\bigl(2F_{d(k)/2+2}-1\bigr),\qquad
+ |k|\le 2^{d(k)}D ,
+\]
+where \(F_0=0,F_1=1,F_{n+2}=F_{n+1}+F_n\).
+In particular \(d(k)\) diverges as \(|k|\to\infty\).
+\end{theorem}
+
+\begin{proof}
+The maximum of the absolute values of \(\phi\) on the two slots,
+starting at zero, obeys \(M_{t+1}\le 2M_t+D\). Indeed each product
+has value within \(D\) of the sum of the two factor values, with
+conjugation preserving values and inversion negating them. Thus
+\(M_m\le(2^m-1)D\) after \(m\) products. The defect estimate on
+\(xW^k\) gives \(|f(k)-k|\le D\), proving the last inequality.
+
+For the sharper estimate, choose oriented representatives along
+the path. If the factors in product \(t\) have signs \(\alpha,\beta\)
+relative to the current receiver \(i\) and donor \(j\), orient the
+new receiver by the \(\alpha\)-power of the product. Let \(R_t\) be
+the matrix of oriented abelianized rows and \(v_t\) the column of
+quasimorphism values. Then
+\[
+ R_t=S_tR_{t-1},\qquad v_t=S_tv_{t-1}+\delta_t e_i,\qquad
+ S_t=I+\alpha\beta E_{ij},\qquad |\delta_t|\le D.
+\]
+Here \(E_{ij}\) is the matrix unit. The initial rows
+\((1,-1),(1,0)\) are independent and the terminal rows are equal to
+them up to independent signs. Hence \(P_m=S_m\cdots S_1=\pm I\),
+using determinant one. Modulo two each elementary matrix transposes
+two of the three nonzero vectors, so \(m=2s\) is even.
+
+The coefficient vector of the error at time \(t\) is
+\(S_m\cdots S_{t+1}e_i=P_mP_{t-1}^{-1}e_i\), since \(S_t^{-1}e_i=e_i\).
+Starting at a unit vector, after \(a\) signed additions the absolute
+coordinates sorted in decreasing order are bounded by
+\((F_{a+1},F_a)\): the updated coordinate is bounded by the sum of
+the previous two bounds and the unchanged one by the previous larger
+bound. Applying this both to the suffix of length \(m-t\) and to
+the inverse prefix of length \(t-1\) bounds each coordinate by
+\(F_{1+\min(m-t,t-1)}\). The sum for \(m=2s\) is \(2(F_{s+2}-1)\).
+The source column vanishes and the terminal partner has absolute
+value \(|f(k)|\). This proves the two Fibonacci inequalities.
+\end{proof}
+
+The inverse-prefix coefficient bound can grow exponentially even for
+closed rows. Let \(U=\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)\),
+\(L=\left(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\right)\), \(C=LU\).
+Follow \(n\) cycles \(U,L\), then undo them in reverse order. The one
+error at the last forward \(L\) has coefficient
+\[
+ C^{-n}e_B=(-F_{2n},F_{2n-1})^T .
+\]
+This follows by multiplying the Fibonacci matrix
+\(C^n=\left(\begin{smallmatrix}F_{2n-1}&F_{2n}\\F_{2n}&F_{2n+1}\end{smallmatrix}\right)\).
+The first coordinate shows that a single nonzero formal error in this
+example cannot give a terminal value zero on \(H\).
+
+\section{Reversible construction of the literal partner}
+
+\begin{proposition}\label{prop:digits}
+Suppose \((a,b)\) normally generates \(F\) and \(Q=[a,b]\).
+For any \(p,q,k\in\mathbb Z\) there is a path
+\[
+ (aQ^p,bQ^q)\longrightarrow (aQ^p,bQ^{q+k})
+\]
+of cost at most \(C(k)\), with a reverse path of the same cost. Here
+\[
+ C(0)=0,\qquad C(k)=\min(2|k|,8n+2),\qquad
+ n=\min\{j\ge1:F_{2j+2}\ge |k|+1\}\quad(k\ne0).
+\]
+Both endpoints and the reversals are based word identities.
+\end{proposition}
+
+\begin{proof}
+The decorated pair normally generates because in its quotient
+\(a,b\) are powers of \(Q\), hence commute, giving \(Q=1\) and
+\(a=b=1\). The carrier moves \((a,b)\mapsto(ab,b)\) and
+\((a,b)\mapsto(a,ba)\) preserve \(Q\) literally. For either move
+write \(R=cQ^j\) for the receiver and \(D_0=dQ^\ell\) for the donor.
+Put \(\sigma=1\) for the first-slot move and \(\sigma=-1\) for the
+second-slot move, so \(dc=Q^{-\sigma}cd\).
+The product by \(\cx{Q^{-j}}{D_0}\), with the donor restored
+afterwards, gives \(cdQ^{j+\ell}\).
+For a second choice, rebase the receiver to
+\(X_0=Q^{-\ell}RQ^\ell\) and multiply on the right by \(D_0\).
+Conjugation by \(D_0\) yields \(D_0 X_0=dcQ^{j+\ell}\).
+Conjugation by \(Q^\sigma\) gives \(cdQ^{j+\ell-\sigma}\).
+Each recipe costs one product. Its inverse reverses the free
+rebasings and uses the inverse of that same multiplier.
+
+Thus the exponent column \(z=(p,q)^T\) transforms by \(Uz\) or
+\(Uz-e_A\) for a first-slot move, and \(Lz\) or \(Lz+e_B\) for a
+second-slot move. Follow \(n\) cycles \(U,L\) with arbitrary choice
+of digits on the outward arm and undo the linear edges using zero
+digits. The carriers return literally. An outward digit \(\gamma_t\)
+contributes \(P_t^{-1}\gamma_t\) to the translation, where \(P_t\)
+is the product of row matrices through that edge. From the matrix
+formula above the available nonzero contributions, in order, are
+\((-F_i,F_{i-1})^T\), \(1\le i\le 2n\).
+The subset sums of \(F_1,\ldots,F_m\) fill
+\([0,F_{m+2}-1]\cap\mathbb Z\). Inductively the previous interval
+ends at \(F_{m+1}-1\), and its translate by \(F_m\) starts before
+or at the next integer. Choose digits giving a translation \(T_v\)
+with \(v_1=-|k|\), at cost \(4n\).
+
+Chronologically apply \(T_{-v},L^{-1},T_v,L\), the two standalone
+shears using zero digits. The second excursion is applied on the
+new carriers, where the same commutator and transition identities
+hold. The overall exponent change is \((L-I)v=(0,-|k|)^T\)
+and the final shear restores the original carriers. Use the reverse
+for positive \(k\). Each excursion or its reverse costs \(4n\).
+Alternatively a digit-one \(L\) followed by a digit-zero \(L^{-1}\)
+adds one to the second exponent at cost two. Its inverse subtracts
+one. This yields the stated minimum of the two construction costs.
+\end{proof}
+
+\begin{theorem}\label{thm:opening}
+\(\operatorname{dist}(S,I_k)\le C(k)+3\), and this distance has order
+\(\log(1+|k|)\) at infinity in either sign. Moreover
+\[
+ |d(k)-r(k)|\le C(k)+3,\qquad
+ r(k)\ge \log_2\!\left(1+|f(k)|/D\right).
+\]
+In particular \(d(k)=\Theta(r(k))\) as \(|k|\to\infty\).
+\end{theorem}
+
+\begin{proof}
+A left product by a signed conjugate \(J\) of the donor costs one.
+With \(J\) as temporary donor, right-multiply the receiver, conjugate
+the receiver by \(J\), and restore the donor. Rebase \(x\) to \(P\),
+left-multiply \(H=PY\) by \(P^{-1}\), and invert the first slot to
+obtain \((y,P)\). Since \([y,P]=W^{-1}\), Proposition~\ref{prop:digits}
+reaches \((y,PW^k)\). Left-multiply this partner successively by
+\(J_2=\cx{x}{y^{-1}}\) and \(J_1=\cx{x^2}{y}\). The identity
+\(J_1J_2=x^2yx^{-1}y^{-1}x^{-1}=xP^{-1}\) gives \(I_k\). Each
+product reverses with the inverse multiplier, and the reverse of
+the first stage restores \(H\) and \(x\) literally.
+
+The maximum-value recurrence of Theorem~\ref{thm:row} applies to
+the path from \(S\) to \(I_k\) because this endpoint still has
+second value \(f(k)\). Fibonacci growth gives \(C(k)=O(\log(1+|k|))\),
+so the opening has matching order. The triangle inequalities give
+the comparison. For the exit use
+\(\psi_k=\phi-f(k)\ex\). This has the same defect, vanishes on
+\(y,V_k\), and takes value \(-f(k)\) on \(H\). The same maximum
+recurrence gives the lower bound on \(r(k)\), which proves the
+order comparison.
+\end{proof}
+
+\section{Frequency and restoration}
+
+\begin{proposition}\label{prop:freq}
+For a path of \(m\) products from \(S\) to \(T_k\), or from \(I_k\)
+to \(T_k\), if a specified slot receives \(t\) products, then
+\[
+ 1+|f(k)|/D\le
+ 2^t\left(\frac{m+1}{t+1}\right)^{t+1}.
+\]
+If \(t\le t_0\) uniformly in a family of such paths, then
+\(m=\Omega((1+|k|)^{1/(t_0+1)})\). A logarithmic-cost family must
+use logarithmically many products in each slot.
+\end{proposition}
+
+\begin{proof}
+Use \(\eta=\phi\) for the original path and \(\eta=\psi_k\) for the
+exit. Each coordinate \(1+|\eta|/D\) is initially one, and at a
+product the updated coordinate is bounded above by the sum of the
+two old coordinates. The \(t\) products in the specified slot
+separate \(t+1\) runs in the other slot, of lengths \(\ell_j\)
+summing to \(m-t\). Each single separator can double the maximum.
+Within a run of length \(\ell_j\) the donor is fixed in signed
+class, so the maximum grows by a factor at most \(1+\ell_j\).
+The arithmetic--geometric mean inequality bounds the resulting
+\(2^t\prod_j(1+\ell_j)\) by the displayed expression. For a fixed
+cap use the weaker bound \(2^{t_0}(m+1)^{t_0+1}\). If
+\(m=O(\log(1+|k|))\) but \(t/\log(1+|k|)\) tends to zero along a
+subsequence, the logarithm of the upper expression divided by
+\(\log(1+|k|)\) tends to zero by \(s\log(1/s)\to0\). The corresponding
+ratio for the lower expression tends to one.
+\end{proof}
+
+For \(s(i,j)=\operatorname{dist}(T_i,T_j)\), use the homogeneous
+quasimorphism \(\phi-f(i)(\ex+\ey)\), which vanishes on the two
+source words and has value \(f(j)-f(i)\) on \(V_j\). The maximum
+recurrence and the held-\(H\) path give
+\[
+ \log_2(1+|f(j)-f(i)|/D)\le s(i,j)\le 2|j-i|.
+\]
+At \(j=2i\) the witness gap equals \(i\) for \(i>0\) or \(i\le-2\).
+Exact doubling therefore has unbounded cost. A path required to
+visit the literal tuples at exponents \(1,2,4,\ldots,2^n\) in order
+costs \(\Omega(n^2)\), by
+summing the lower bounds between consecutive specified visits.
+The same estimate holds on the negative dyadic sequence from \(-2\).
+
+\begin{proposition}\label{prop:three}
+On an \(m\)-product path from \(S\) to \(T_k\), call the slot of \(H\)
+the returning slot. On a path from \(I_k\) to \(T_k\), use the slot
+of \(V_k\) instead. If the returning slot receives at most three
+products, then \(|f(k)|\le Dm\). Every sublinear-cost family on an
+unbounded sequence of exponents must therefore change its returning
+slot at least four times eventually.
+\end{proposition}
+
+\begin{proof}
+With no products in that slot, its quasimorphism value is zero and
+each charged product changes the other value in absolute magnitude
+by at most \(D\). One returning-slot change is impossible because
+it introduces a nonzero coefficient of the other starting row.
+With two such changes, the path can be converted to a held path
+with at most \(m\) products \cite[returning-slot lemma]{ACP}. To see
+the conversion, at the first change the new returning word is the
+product of temporary representatives \(b,a\) of the returning and
+other slots. From \(a\), a product with \(b\) held gives \(ab\),
+conjugate to \(ba\). Reading the last change backward gives the
+same conversion at the other end. These two one-product edges
+meet because the intervening signed class in the returning slot
+stays fixed. Concatenate with the original other-slot products
+before the first and after the last changes.
+
+For three changes use labels \(A\) for the other slot and \(B\)
+for the returning slot in the calculation. Let \(u,v\) be their
+ordered source rows and write the chronological signed row schedule
+\[
+ U^\alpha,\ L^p,\ U^b,\ L^q,\ U^c,\ L^r,\ U^\delta,\qquad
+ p,q,r\in\{-1,1\}.
+\]
+Here powers of \(U\) record net exponents in runs of actual lengths
+\(\ell_0,\ldots,\ell_3\). The second row ends at \(\tau v\),
+\(\tau=\pm1\). Put \(M=1+pb\) and \(N=p+qM\). After the second
+\(L\) the \(u\)-coefficients are \(M,N\). By determinant one and
+the terminal \(B\)-row, \(M+cN=\tau\), \(N=-r\tau\). In particular
+\(N=\pm1\), \(M\) is even with \(|M|\le2\), and \(|b|,|c|\le3\).
+The exponent \(c\) is odd, so \(\ell_2\ge1\).
+
+Use \(\eta=\phi\) or \(\psi_k\) as before. The source values and the
+terminal \(B\)-value vanish. Let \(E_i\) sum the scalar errors of
+\(U\)-run \(i\), and \(d_1,d_2,d_3\) be the \(L\)-errors. Then
+\(|E_i|\le D\ell_i\), \(|d_i|\le D\), and the second value before the
+last \(L\) equals \(NE_0+(1+qb)d_1+qE_1+d_2\). The last \(L^r\)
+forces the first value there to be \(-r\) times this expression
+plus \(-r d_3\). The final run adds only \(E_3\). Because
+\(1+qb=p(N-q)\), the first terminal value in absolute magnitude
+is at most \(D(\ell_0+\ell_1+\ell_3+4)\le Dm\), using \(\ell_2\ge1\).
+\end{proof}
+
+\section{Four changes of the long partner}\label{sec:four}
+
+For the exit \(I_k\to T_k\), use the row basis
+\(u=\ab(y), v=\ab(V_k)\) and the value witness \(\psi_k\).
+The chronological schedule is
+\[
+ L,\ U^{-2},\ L,\ U^N,\ L,\ U^{-2},\ L,\ U^{-N-5},
+ \qquad N\ge1.
+\]
+It ends with rows \((u-v,v)\), the first of which is \(\ab(H^{-1})\). In each net \(-2\) block put \(N\) cancelling sign pairs in addition
+to its two negative products. With the two other \(U\)-blocks
+monotone the cost is \(6N+13\). Denote the four \(L\)-errors by
+\(d_1,\ldots,d_4\), and the four \(U\)-block error sums by
+\(E_1,\ldots,E_4\). The row and error calculation can be done with
+the same update rule. If \(B_i=B_{i-1}+A_{i-1}+d_i\) and
+\(A_i=A_{i-1}+z_iB_i+E_i\), where
+\(z=(-2,N,-2,-N-5)\), the zero source values require
+\[
+\begin{aligned}
+ 0&=-E_1+E_3+d_1-d_2-d_3+d_4,\\
+ f(k)&=2E_1-E_2-(N+4)E_3+E_4
+        -d_1+3d_2+(N+3)d_3-(N+5)d_4 .
+\end{aligned}                                                    \tag{4.1}\label{eq:sums}
+\]
+For the row calculation the same updates have zero errors and
+start at \((u,v)\).
+
+\paragraph{Formal errors.}
+In the relaxed scalar recurrence one can put a signed unit error
+on the first edge of each padding pair in the two long blocks,
+and zero elsewhere. Choosing the same sign in both blocks gives
+\(E_1=E_3=\pm N\) with terminal value \((\mp N(N+2),0)\).
+The two signs match the required values for
+\(k=N(N+2)\) and \(k=-N(N+2)-2\). This is a quadratic value at
+linear cost in the scalar recurrence. Actual mutually inverse
+word operations have cancelling signed errors. To obtain an upper
+bound on \(r(k)\) requires realizing both target classes by the
+same word path.
+
+\paragraph{Exact word equations.}
+Write \(a_0=y,b_0=V_k\), let \(\sim\) denote ordinary conjugacy in
+\(F\), and let \(e_{ij}\in\{-1,1\}\) be the ordered signs in
+the \(i\)-th first-slot block. The simultaneous equations are
+\[
+ b_i\sim b_{i-1}\cx{t_i}{a_{i-1}},\qquad
+ a_i\sim a_{i-1}\prod_j\cx{s_{ij}}{(b_i^{e_{ij}})}
+ \quad(1\le i\le4),\qquad
+ b_4\sim V_k,\quad a_4\sim H^{-1}.
+                                                               \tag{4.2}\label{eq:words}
+\]
+The signs match the row schedule and all basings range over \(F\).
+For a signed normalized product, free rebasing puts its positive
+receiver first. If the raw receiver was inverted, invert the
+product and then cyclically conjugate to put the receiver first.
+This gives the orientation convention for \(S_t\). Each
+remaining donor conjugation is then absorbed into its multiplier
+and the donor restored. Intermediate receiver rebasings can be
+absorbed into later conjugators in the same run. Conversely the
+displayed products realize any solution of \eqref{eq:words}, and
+reversal uses the inverse multipliers in reverse order along with
+the reversed free operations.
+
+\begin{proposition}\label{prop:internal}
+For \(k\ne0\), the signed class of \(H\) does not meet
+\(J_k=\langle y,V_k\rangle\). Every exit schedule whose intermediate
+basings and products are internal to \(J_k\) fails, even allowing
+ambient free operations at the end.
+\end{proposition}
+
+\begin{proof}
+For \(k>0\) replace the subgroup generator \(V_k\) by \(V_ky\).
+Its reduced spelling has length \(12k\) and has enclosing
+\(x,X\). Removing these leaves a cyclically reduced word \(B\)
+of length \(12k-2\), starting in \(x\) and ending in \(Y\).
+For \(k=-j<0\) use \(V_{-j}\) directly. As in Lemma~\ref{lem:count},
+its enclosing stem is \(xyx\) and its inverse, with core \(B\)
+of length \(12j-5\) starting and ending in \(y\).
+In both cases attach a \(y\)-loop at the basepoint, the stem at
+that point, and the \(B\)-cycle at the other end of the stem.
+This graph reads \(J_k\) and is folded: the outgoing labels at
+the two junction vertices are respectively \((y,Y,x)\) and
+\((X,x,y)\) or \((X,y,Y)\). All other vertices are on reduced
+degree-two paths. In a folded graph, cancelling adjacent inverse
+labels cancels a backtrack. Cyclically reducing a loop therefore
+gives an immersed circuit. If it uses any edge of the long cycle,
+it must traverse the whole cycle before leaving it. Classes
+meeting \(J_k\) therefore either are powers of \(y\) up to
+conjugation or have cyclic length at least \(|B|\ge7\).
+\(H^{\pm1}\) has cyclic length six and nonzero \(x\)-exponent.
+Internal products stay in \(J_k\), proving the path statement.
+\end{proof}
+
+\subsection{Two first-block tests}
+
+First, for fixed donor \(b\) and word \(s\), consider \(R\) pairs
+of signed multipliers \(\cx{s^i}{b},\cx{s^{i+1}}{(b^{-1})}\),
+ordered by \(i=0,\ldots,R-1\). The entire multiplier telescopes
+to \([b,s^R]\). A homogeneous quasimorphism has absolute value at
+most its defect on a commutator, since the two factors
+\(bs^Rb^{-1},s^{-R}\) have opposite values. After taking one more
+product defect with the starting receiver, the net run error is
+bounded by \(2D\), also for any uninterrupted subrun of translated pairs.
+
+For repeated identical pairs, take \(b=V_ky\) and \(s=W^N\) on the
+positive subsequence \(k=N(N+2)\), \(N\ge2\). The multiplier of
+\(R\) pairs \(b,\cx{s}{(b^{-1})}\) is \([b,s]^R\). The commutator
+is conjugate to the cyclically reduced word
+\[
+ T=w^{k-1}(PyyP^{-1}Y)w^{N-1}u_{\mathrm{tail}}\,
+     u^{k-1}X u^{N-1}u_{\mathrm{head}},
+\]
+where \(u_{\mathrm{tail}}\) drops the first letter of \(u\) and
+\(u_{\mathrm{head}}\) the last. Indeed \(w^kyw^N\) cancels the last
+\(Y\) of \(w^k\) against \(y\), then cancels \(P^{-1}P\) across
+the next junction. In the remaining word \(Y\) cancels the first
+\(y\) of \(u^k\), then the exterior \(x,X\) cancel cyclically.
+The two patterns have no proper self-overlap. The only internal
+starts of \(w\) are at positions three and seven, whose prefixes
+fail at positions two and three respectively, and inversion
+handles \(u\). Opposite patterns cannot overlap because the
+overlap would equate a nonempty reduced suffix to its own inverse.
+Each period in \(T\) has \(k+N-2\) aligned copies of each sign.
+The gaps between them have lengths \(13,11,1,11\) or zero. The
+two length-twelve windows in the length-thirteen gap contain
+\(\mathtt{yy}\), giving no additional copies. Homogenization gives
+\(\phi([b,s])=\psi_k([b,s])=0\). A run of identical pairs therefore
+has aggregate error at most \(D\).
+
+The two extra negative products can separate the first block
+into at most three runs if inserted between whole pairs. Thus
+\(|E_1|\le hD\) with \(h=8\) for the translates and \(h=5\) for
+constant repetition. For the literal first \(L\), \(d_1=-1\),
+since the cyclic core of \(V_ky\) contains \(k-1\) copies of \(w\)
+and a gap of length ten. Eliminating \(E_3\) from \eqref{eq:sums}
+gives
+\[
+ f(k)=-(N+2)E_1+(N+3)d_1-(N+1)d_2-E_2-d_3-d_4+E_4.
+\]
+Using \(|E_2|\le ND\), \(|E_4|\le(N+5)D\) gives
+\(\big|k+(N+2)E_1+(N+3)\big|\le(3N+8)D\). In particular
+\[
+ N+1+\frac{1}{N+2}\le (h+3)D+\frac{2D}{N+2}
+\]
+is necessary for the target. With \(D\le4\) this fails at
+\(N\ge32\) for repetition and \(N\ge44\) for translates. These
+exclusions allow arbitrary later basings within the sign lists.
+
+\subsection{An actual signed first block}
+
+\begin{proposition}\label{prop:prefix}
+For \(N\ge1\), on each subsequence \(k=N(N+2)\) and
+\(k=-N(N+2)-2\), there is a reversible \(2N+3\)-product prefix
+through the first \(L,U^{-2}\) blocks. It realizes
+\(E_1=-N+O(D)\) in the positive case and \(E_1=N+O(D)\) in the
+negative case, with error at most \(2D\).
+\end{proposition}
+
+\begin{proof}
+Write \(w=x\beta\) and take \(s=\beta Y^{12}\). If a cyclically
+reduced spelling \(b'\) starts in \(Y\) and ends in \(x\), put
+\(M=[b',s]\). The word \(b's(b')^{-1}s^{-1}\) is cyclically
+reduced. At \(b'|s\) the last \(x\) and initial \(\beta\) give
+one \(w\), which excludes other crossings there by non-overlap.
+The joins \((b')^{-1}|s^{-1}\) and \(s^{-1}|b'\) contain
+\(\mathtt{yy}\) and \(\mathtt{YY}\), so neither pattern crosses
+them. At \(s|(b')^{-1}\), a crossing using at least two letters
+of \(s\) contains \(\mathtt{YY}\), and using just one starts
+in \(Y\). A window crossing two joins across a short donor
+factor meets a double-letter join. Internal counts cancel
+in inverse factor pairs, and therefore \(\phi(M)=1\).
+
+The first \(L\) gives \(b=V_ky\) literally. Its cyclic spelling
+contains \(\mathtt{xY}\) for either sign of \(k\). For \(k>0\)
+the letter pair occurs in \(P\) inside the core described in
+Proposition~\ref{prop:internal}. For \(k<0\) the spelling
+\(xu^{|k|}y\) is cyclically reduced and contains \(\mathtt{xY}\)
+in \(u\). Cut the cyclic spelling just after this \(x\) and choose
+the resulting conjugate \(b'\). The multiplier pairs
+\(b',\cx{s}{((b')^{-1})}\) and
+\(\cx{s}{b'},(b')^{-1}\) append \(M\) and \(M^{-1}\), respectively.
+Both have signs \(+,-\), with the literal donor \(b\) restored
+after each product. Starting at \(y\), repeat the second pair
+\(N\) times in the positive case or the first pair \(N\) times
+in the negative case, then append \(b^{-1}\) twice. This gives
+\((yM^{-N}b^{-2},b)\) or \((yM^Nb^{-2},b)\), respectively, at
+the stated cost from \(I_k\). The reverse uses \(b,b\), then the
+inverse multipliers in reverse order, then the right product
+by the restored \(y^{-1}\) in the partner. It returns literally
+to \(I_k\). Since \(\psi_k(M)=\phi(M)=1\) and \(\psi_k(y)=0\),
+two product defect estimates give the asserted bounds on
+\(E_1=\psi_k(yM^{\mp N}b^{-2})+2\psi_k(b)\).
+\end{proof}
+
+The first equation of \eqref{eq:sums} requires the second padded
+block to match the first actual error within \(4D\). Both block
+errors must come from the shared words in \eqref{eq:words}. The
+prefix above fixes \(a_1,b_1\). The remaining requirement is to
+construct compatible \(b_2,a_2,b_3,a_3,b_4,a_4\) with the two
+terminal conjugacy equations. An \(O(N)\) solution would yield
+sublinear compression on the corresponding subsequence by
+Theorem~\ref{thm:opening}. The current upper bound for the
+original endpoints remains \(2|k|\).
+
+\appendix
+\section{Other restricted exit constructions}
+
+\subsection{A literal turnaround}
+
+Consider \(n\ge1\) bare cycles \(U,L\), one arbitrary conjugation
+of one slot at the turnaround, and the bare reverse cycles
+\(L^{-1},U^{-1}\). Suppose the first slot is literally \(H\)
+after the reverse. The second slot must then be literally \(x\).
+Indeed the outgoing values are positive words in the two input
+letters with a positive number of occurrences of the second
+letter. This follows from the recursion on the two formal words
+\((A_j,B_j)\mapsto(A_jB_j,B_jA_jB_j)\) starting at \((A,B)\).
+If the second slot after reversal is \(v\), the unchanged
+turnaround coordinate equates the same such word evaluated at
+\((H,x)\) and \((H,v)\).
+
+For any positive word \(R(A,B)\) with \(s>0\) occurrences of \(B\),
+substitution \(b\mapsto R(a,b)\) is injective at fixed \(a\in F\).
+Use the homomorphism \(x\mapsto1+S,\ y\mapsto1+T\) into the units
+of \(\mathbb Z\langle\!\langle S,T\rangle\!\rangle\). Its injectivity
+follows by taking the alternating monomial of degree equal to the
+number of syllables in any nonempty reduced word, alternating
+the variables of its successive syllables. The coefficient is
+the product of the nonzero syllable exponents, since each
+syllable must contribute exactly one letter. If \(b,b'\) have
+different images, let \(\Delta\) be the first nonzero homogeneous
+term in their difference. Replacing the \(B\)-factors serially
+changes the term in that degree by \(s\Delta\), since all other
+factors have constant term one. This proves injectivity and
+gives \(v=x\). For \(k>0\) the cyclic length of \(V_k\) is
+\(12k+1\), while for \(k<0\) it is \(12|k|-5\).
+Thus no terminal signed conjugation of \(x\) reaches \(V_k\)
+for \(k\ne0\). If an independent final rebasing is allowed to
+produce \(H\), the two evaluations used here may have different
+first letters.
+
+\subsection{Exact commutator pairs and reversing the entry}
+
+\begin{proposition}\label{prop:frames}
+Every literal solution of \([a,b]=W\) generates
+\(K=\langle P,y\rangle\). For \(k\ne0\), the signed conjugacy
+class of \(V_k\) does not meet \(K\).
+\end{proposition}
+
+\begin{proof}
+The nontrivial commutator \(W\) has minimal orientable genus one.
+Culler's tightening theorem and the disk-and-band argument for
+noncancelling genus-one substitutions give a tight pairing for
+every solution, coalesced to one of the two Wicks forms
+\(ABA^{-1}B^{-1}\), \(ABCA^{-1}B^{-1}C^{-1}\).
+For two minimal solutions with the same pairing, the proof of
+his Theorem~4.1 identifies them by a boundary-word stabilizer
+and an ambient inner automorphism
+\cite[Thms.~1.4, 1.7 and 3.1, \S3.2 and proof of Thm.~4.1]{Culler}.
+Thus it suffices to check the pairings and their based subgroups.
+
+Number the twelve positions in \(w\) starting at zero. In either
+Wicks form the paired inverse block starts six positions after
+the start of the first block. For \(j=0,\ldots,5\), the allowed
+lengths by comparison with the first letter of that inverse block,
+and the lengths surviving the full comparison, are
+\[
+\begin{array}{c|rrrrrr}
+j&0&1&2&3&4&5\\ \hline
+\text{final-letter candidates}&5&3&1,5&3,5&3&1,3\\
+\text{full comparisons}&5&3&1&5&3&1
+\end{array}
+\]
+Adding the surviving lengths modulo six gives the three two-cycles
+\((0\,5),(1\,4),(2\,3)\). Their lengths sum to six in each cycle,
+so all are square cuts and no three-block cut is possible.
+Transport a rotated pair by the prefix up to the rotation.
+For starts \(0,1,9\), representatives of the cycles, the pairs
+before transport are
+\[
+ (P,y),\quad (yxY,Xyx),\quad
+ ((xy)^{-1}Y(xy),x).
+\]
+The prefixes are \(1,x,Py(xy)X\). Conjugation by these prefixes
+gives \((P,y)\), \((P,y)\) and
+\((\cx{h}{Y},\cx{h}{P})\) with \(h=PyP^{-1}\). All generate \(K\).
+Moving the square cut by one block changes the pair to
+\((b,a^{-1})\) and appends \(a\) to the transporter, preserving
+the based subgroup. Going around the full word multiplies the
+transporter by a power of \(W\), which is in that subgroup.
+Finally an ambient conjugator comparing two based solutions
+centralizes \(W\). Its axis stabilizer in the free group is
+\(\langle W\rangle\), because the cyclic spelling has no proper
+period of length \(1,2,3,4\) or \(6\). Indeed different letters
+occur at offsets \(1,3,4\) from position zero, offset \(2\)
+from position one and offset \(6\) from position two. Thus the
+conjugator preserves \(K\).
+
+The folded graph for \(K\) has a \(y\)-loop at vertex \(0\),
+stem \(0\xrightarrow{x}1\xrightarrow{y}2\) and an \(x\)-loop
+at vertex \(2\). If \(k>0\) the cyclic word \(V_k\) has an
+\(x\) immediately before a block \(W\), whose initial \(xy\)
+can be read only from vertex \(0\), which has no entering \(x\)-edge.
+For \(k<0\), its cyclic core starts with \(\mathtt{yxY}\) and
+ends in \(y\). The two \(y\)'s at the cyclic junction force
+the start to be vertex \(0\), where the following \(\mathtt{xY}\)
+cannot be read. Reversing a circuit reads its inverse, so these
+two arguments also exclude the negative orientation of each class.
+\end{proof}
+
+In the quotient by \(H\) one has \(P=y\). The further quotient
+to \(S_3\), with \(x\mapsto s=(12)\) and \(y\mapsto t=(23)\),
+shows that \(x\) lies outside the image of \(K\). At the level
+of based words there is a one-product entry \((H,x)\to(H,y)\).
+Rebase \(x\) to \(P\), append \(H^{-1}\), then conjugate the
+partner by \(H^{-1}\), giving \(H^{-1}P=y\). Reversing that
+recipe on \((H,yW^q)\) gives
+\((H,x((xy)^{-1}W(xy))^q)\). The word after \(x\) has a changed
+axis. In the \(S_3\) edge-chain lower bound \cite[edge-chain
+section]{ACP}, project the \(y\)-edge chain to left
+\(\langle s\rangle\)-orbits and read the coefficient at
+\(\langle s\rangle ts\). The chain \(s-ts-1\) of \(H\) has
+translates with projected coefficients \(-1,+1,-1\).
+The chain of \(W\) is \(2s-2ts-1+t\), with coefficient \(-2\).
+That of \((xy)^{-1}W(xy)\) is its left translate by \(ts\),
+namely \(2t-2st-ts+sts\), with coefficient zero. Since both axes
+map to the identity, their powers scale the respective chains.
+Both partners map to \(s\), and every endpoint conjugator in
+the quotient centralizes \(s\), preserving the projected
+coefficient. A held-\(H\) product can change the comparison by
+at most one, so correction to \(V_k\) costs at least \(2|k|\)
+for any \(q\). This rules out a cheap held correction for this
+particular reversal. The construction in Theorem~\ref{thm:opening}
+uses a different exit and produces the prescribed partner.
+
+\subsection{Fixed symbolic lists of products}
+
+In \(G=\langle x,y,T\mid[T,W]=1\rangle\), send \(x,y,T\) to
+\(s,t,s\) in \(S_3\). Then \(P\mapsto t\) and \(H,W,xT\mapsto1\).
+No sequence of allowed products and free moves takes either
+\((H,x)\) or \((y,xT)\) to \((H,xT)\) in \(G\), because
+the normal closures of their images differ. Within \(K\), the
+homomorphism \(P,y\mapsto 1\) in \(\mathbb Z/2\) survives on
+at least one member of any pair \(a,b\) with unimodular rows in
+these generators. Their decorated images in \(S_3\) for the
+pair \((aT^p,bT^q)\) therefore cannot both vanish, since
+\(\langle t\rangle\cap\langle s\rangle=\{1\}\). The restriction
+to single decorations matters. Both
+\((PT)^3P^{-2}\) and \((yT)^3y^{-2}\) vanish in this quotient,
+although setting \(T=1\) gives the pair \(P,y\).
+
+For \(xW^jT^d\), \(j\in\mathbb Z\), \(d\ge1\), work in
+\((S_3)^d\rtimes C_d\), with \(C_d\) cyclically permuting the
+coordinates. Send \(x,y\) to diagonal \(s,t\), and send \(T\)
+to \(u=((s,1,\ldots,1),\sigma)\) with \(\sigma\) the cyclic
+shift. Then \(u^d\) is diagonal \(s\). A diagonal power of
+\(u\) must have exponent divisible by \(d\), so
+\(\langle u\rangle\cap\langle\operatorname{diag}(t)\rangle
+=\{1\}\). The images of \(H,W,xW^jT^d\) vanish and those of
+\(x,y\) survive. The same normal-closure and single-decoration
+tests apply, with \(u^{-1}\) for the power \(T^{-d}\).
+
+These quotients exclude a fixed finite move list with every
+conjugator and final rebasing given by a fixed word in \(x,y,T\),
+even if it is only claimed after specialization \(T=W^\ell\)
+for unbounded \(|\ell|\). To prove this, first reduce a fixed
+word using \([T,W]=1\) until it is in \(F\) or of the form
+\[
+ g_0T^{e_1}g_1\cdots T^{e_s}g_s,\qquad
+ e_i\ne0,\qquad g_i\notin\langle W\rangle\quad(0<i<s).
+\]
+The cyclically reduced primitive \(W\) has axis in the Cayley
+tree with stabilizer \(\langle W\rangle\). A reflection would
+have square fixing vertices, contrary to the free action and
+torsion-freeness. A shorter translation would give a proper
+root. Distinct translates of the axis share at most eleven
+edges because a common directed segment of length twelve
+identifies the two periodic sequences, and hence the axes,
+using uniqueness of outgoing labels.
+
+After specialization the runs at each \(g_i\) lie along different
+translates, since their relative shift includes \(g_i\) outside
+the stabilizer. They lose at most \(|g_i|+11\) letters per
+incident end across that junction, including cancellation of
+the connector. Reserve \(|g_i|+12\) letters at each such end and
+\(|g_0|+1,|g_s|+1\) at the external ends. For sufficiently large
+\(|\ell|\) the reserved portions are disjoint and each has a
+surviving segment after its local reduction. Their reduced
+concatenation with the untouched run interiors is reduced and
+nonempty. A fixed word vanishing for unbounded \(|\ell|\) must
+therefore reduce to the identity already in \(G\). Apply this
+observation to the two discrepancies between output and target
+of the fixed list. Their vanishing would give a symbolic path
+excluded by the quotient. The same argument works for a finite
+family of such lists and for \(k=j\pm d\ell\). It leaves open
+lists whose length or word formulas grow with \(|k|\).
+
+\begin{thebibliography}{9}
+\bibitem{AndrewsCurtis}
+J.~J. Andrews and M.~L. Curtis.
+\newblock Free groups and handlebodies.
+\newblock \emph{Proc. Amer. Math. Soc.} 16 (1965), 192--195.
+\newblock \href{https://doi.org/10.1090/S0002-9939-1965-0173241-8}{Journal record}.
+
+\bibitem{Calegari}
+D.~Calegari.
+\newblock \emph{scl}. MSJ Memoirs 20, Mathematical Society of Japan, 2009.
+\newblock \href{https://math.uchicago.edu/~dannyc/books/scl/scl.pdf}{Author's edition}.
+
+\bibitem{Culler}
+M.~Culler.
+\newblock Using surfaces to solve equations in free groups.
+\newblock \emph{Topology} 20 (1981), 133--145.
+\newblock \href{https://marc-culler.info/static/home/papers/QuadraticWords.pdf}{Author's scan}.
+
+\bibitem{ACP}
+E.~B. Baker III.
+\newblock \emph{Relator area and Andrews--Curtis moves in handle presentations}.
+\newblock SP4-ACP project manuscript and R01--R03 evidence, December 2026.
+
+\bibitem{ACS}
+E.~B. Baker III.
+\newblock \emph{Six Andrews--Curtis Products and Oriented Surface Obstructions}.
+\newblock SP4-ACS project manuscript and fourth-power handoff, December 2026.
+\end{thebibliography}
+
+\end{document}
+

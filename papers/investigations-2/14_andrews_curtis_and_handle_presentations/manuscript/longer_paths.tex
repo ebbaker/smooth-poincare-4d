@@ -1,0 +1,114 @@
+\subsection{The fourth power and growth in the same graph}
+\label{acp:longer}
+
+Write \(W=[H,y]\), \(V_k=xW^k\), and let \(d(k)\) be the
+distance of Corollary~\ref{acp:chains:ordered} with either slot free to
+change. All words are in the fixed basis \((x,y)\), with the displayed
+slot order and arbitrary signed conjugations. The two companion
+manuscripts give the detailed proofs, exact word inputs and replay
+records. We record how their estimates enter this comparison.
+
+\begin{proposition}[Positive fourth power]\label{acp:positive-four}
+The distance \(d(4)\) equals eight.
+\end{proposition}
+\begin{proof}
+Theorem~\ref{acp:chains:family} gives a held path of length eight.
+Corollary~\ref{acp:chains:ordered} leaves six as the only shorter
+possibility. Each product \(r'=r a s^e a^{-1}\) gives an oriented
+pair of pants in the rose with signed boundary \(r'-r-e s\).
+To test six products, normalize the signs at each step and let
+\(\operatorname{diag}(\alpha,\beta)\) be the terminal sign matrix.
+Starting from coefficients \((t,\beta)\) on the two terminal slots,
+carry them backwards by the product equations. At a step in slot
+\(i\) with sign \(e\), use its current coefficient \(w\) as the
+weight on its pants and add \(ew\) to the other coefficient. The
+initial coefficients are \((\alpha t,1)\). Oppositely oriented copies
+of each intermediate cuff glue by annuli. The two signed copies of
+the returning slot cancel in the same way, leaving \(V_4,x^{-1}\)
+as degree-one boundaries.
+
+The integral row test and the held-path reductions leave 82 signed
+cases. In each retained case one of \(t=-1,0,1\) makes the sum of
+absolute pants weights at most four. Since \([V_4]=[x]\ne 0\) in the
+abelianization, both boundary circles belong to the same component.
+Discarding closed components gives a connected surface of genus at
+most two. The exact cut recursion on oriented reduced cyclic words
+excludes this surface. It cuts the preimage arc incident to a chosen
+letter to each possible inverse letter in turn, lowering the Euler
+budget by one, with inverse annulus pairs available at cost zero.
+The independent replay exhausts the same obstruction with the
+connected cut test. The finite checks are on signed rows and actual
+boundary words, so the conclusion is uniform in the lengths of the
+six conjugators.
+\ownerrecord{14_andrews_curtis_and_handle_presentations/02_six_product_paths/notes/E07_ENDPOINT_SURFACES_20261202.md}{Derivation and exact checks}
+and
+\ownerrecord{14_andrews_curtis_and_handle_presentations/02_six_product_paths/reviews/E04B_FOURTH_POWER_20261202.md}{independent replay}.
+\end{proof}
+
+\paragraph{A lower bound with both slots movable.}
+Let \(\phi\) be the homogenization of the signed disjoint-occurrence
+count for the freely reduced word \(W\). The disjoint-count defect
+bound of two and the homogenization bound give \(D(\phi)\le 4\)
+\cite[Definition~2.25, Proposition~2.30 and Corollary~2.59]{Calegari2009Scl}.
+The literal cyclic readings give \(\phi(H)=\phi(x)=\phi(y)=0\),
+\(\phi(W)=1\), and
+\[
+ f(k):=\phi(V_k)=
+ \begin{cases}
+ k & k\ge 0,\\
+ -\max(-k-2,0) & k<0.
+ \end{cases}
+\]
+Free moves preserve the absolute values of \(\phi\). The largest
+absolute value \(M\) on the two slots satisfies \(M'\leq 2M+D(\phi)\)
+at each charged product. Starting from zero and using
+\(\lvert f(k)-k\rvert\le D(\phi)\) gives
+\(2^{d(k)}D(\phi)\geq |k|\). The signed row additions along a path
+of length \(2r\) multiply to \(\pm I\) because the endpoint rows
+agree and the source has independent rows. Each scalar error in the
+quasimorphism recurrence is therefore propagated equivalently by
+the suffix or by the inverse prefix of the row operations, up to
+the terminal sign. The shorter of these two lengths bounds each
+coefficient by Fibonacci growth. Summing gives
+\[
+  |f(k)|\leq 2D(\phi)(F_{d(k)/2+2}-1),
+  \qquad F_0=0,\quad F_1=1,\quad F_{j+2}=F_{j+1}+F_j.
+\]
+Both estimates concern the original endpoints for all integer \(k\).
+\ownerrecord{14_andrews_curtis_and_handle_presentations/01_product_distance_growth/notes/E01_COUNT.md}{Literal count}
+and
+\ownerrecord{14_andrews_curtis_and_handle_presentations/01_product_distance_growth/notes/E02_RETURN.md}{error transport}.
+
+\paragraph{The remaining first-slot return.}
+There is a reversible path of cost \(O(\log(1+|k|))\) for \(k\ne 0\)
+from \((H,x)\) to the ordered pair \((y,V_k)\) with its prescribed
+second word. Write \(P=(xy)x(xy)^{-1}\), so \(H=Py^{-1}\) and
+\([y,P]=W^{-1}\). One scored product opens the pair to \((y,P)\).
+The commutator-power construction translates the second word to
+\(PW^k\) while returning the first to \(y\). Two left products by
+conjugates of \(y^{\pm1}\) then send \(P W^k\) to \(xW^k\).
+If \(r(k)\) is the full-graph distance from \((y,V_k)\) to
+\((H,V_k)\), the two triangle inequalities give
+\(\lvert d(k)-r(k)\rvert=O(\log(1+|k|))\) as \(|k|\to\infty\).
+The quasimorphism \(\phi-f(k)\operatorname{exp}_x\) is zero on the
+exit's starting words and takes value \(-f(k)\) on its terminal
+first word. The maximum recurrence gives
+\(r(k)\geq\log_2(1+|f(k)|/D(\phi))\), so \(d(k)\) and \(r(k)\)
+have the same asymptotic order.
+\ownerrecord{14_andrews_curtis_and_handle_presentations/01_product_distance_growth/notes/B05_LITERAL_PARTNER.md}{Based construction and inverse}.
+
+For paths with at most three products in the returning slot, the
+quasimorphism and signed rows give \(|f(k)|\leq D(\phi)m\), where
+\(m\) is the path's product count. The statement applies to the
+original path with first slot returning and to the remaining exit
+with second slot returning. In a logarithmic cost family each slot
+must be changed at least on the order of \(\log |k|\) times. An
+explicit first block of a four-change exit realizes one required
+large error on two quadratic subsequences. The second error and
+both literal terminal conditions remain coupled. Accordingly the
+proved upper bound for the original endpoints remains \(2|k|\),
+and both a matching logarithmic upper bound and a strict sublinear
+path remain open.
+\ownerrecord{14_andrews_curtis_and_handle_presentations/01_product_distance_growth/reviews/E14_CHANGE_COUNTS.md}{Restricted paths}
+and the
+\ownerrecord{14_andrews_curtis_and_handle_presentations/01_product_distance_growth/manuscript/andrews_curtis_product_distance_growth.tex}{growth manuscript}.

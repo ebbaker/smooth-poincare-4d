@@ -7,3 +7,5 @@ This child owns the geometric clearance test on the original signed Miller–Sch
 [Overview](research-overview/OVERVIEW.md) · [Research plan](research-plan/PLAN.md) · [Sole SP4-IWP register](research-progress/REGISTER.md) · [References](references/README.md)
 
 Activated on 2 December 2026 for Edward B. Baker III with OpenAI Codex assistance. The first investigation gives a framed product-chart move and a test for a cap-compatible replacement disk in a specified support-deleted exterior. The actual inherited guide and the class of its outer longitude remain to be identified. [Derivation](notes/B01_B02_WHITNEY_BALL_20261202.md) · [Assessed closing and reopening conditions](continuation-notes/CLOSING_20261202.md) · [Original activation prompt](continuation-notes/ACTIVATION_20261202.md) · [Parent investigation](../README.md)
+
+[Read the working manuscript and its proof sources](manuscript/README.md).

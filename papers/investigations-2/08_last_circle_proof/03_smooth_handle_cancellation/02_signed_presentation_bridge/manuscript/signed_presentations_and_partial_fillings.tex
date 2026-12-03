@@ -1,0 +1,265 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.07in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\setlength{\emergencystretch}{2em}
+\title{Signed relator paths and the extension of partial five-dimensional fillings}
+\author{Drafted for Edward B. Baker III}
+\date{Working draft, 3 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We examine a proposed identification of the outward boundary of the minus
+\(n=2\) Miller--Schupp filling by an ordered path to the third Akbulut--Kirby
+presentation. Two verified fragments have incompatible ends. We derive the
+terminal quotient and surface tests used to bound their separation, and
+show how identifying a single based relator identifies a partial smooth
+filling. For eight particular splittings the partial identification exists
+but every extension matching the remaining attaching circle is obstructed.
+\end{abstract}
+
+\section{Which path would recognize the sphere?}
+Use the oriented five-dimensional zero/one/two-handle thickening, with
+two ordered and framed attachments. In \(F(x,y)\) let capitals denote
+inverse letters. The relevant ordered pairs are
+\[
+\begin{array}{l@{\qquad}ll}
+ &\text{first}&\text{second}\\ \hline
+ P_6\ \text{(coordinate source)}&\mathtt{XyyxYYY}&\mathtt{XyxxYXX}\\
+ \text{reported final-}y\text{ source}&\mathtt{XyyxYYY}&\mathtt{XXXYxxy}\\
+ P_1&\mathtt{XyyxYYY}&\mathtt{YxxyXXX}\\
+ E\ \text{(end of the prefix)}&\mathtt{XXXXXyxxxYxYXYXYxyy}&\mathtt{XXXYxxy}\\
+ P_3&\mathtt{XyyyxYYYY}&\mathtt{Xyxxy}\\
+ P_4\ \text{(start of the suffix)}&\mathtt{XyyyxYYYY}&\mathtt{XYxxY}\\
+ \mathrm{AK}(3)&\mathtt{xyxYXY}&\mathtt{xxxYYYY}
+\end{array}
+\]
+The common basis change \(y\mapsto y^{-1}\), inversion of the first slot,
+and cyclic rebasing take \(P_6\) to \(P_1\); rotating the second slot
+takes the reported source to \(P_1\). The 66 elementary moves from
+\(P_1\) end at \(E\), while the 47 elementary moves to \(\mathrm{AK}(3)\)
+start at \(P_4\). The first inversion of that suffix already gives
+different reduced words on these two inputs. Shehper and coauthors
+report the final-\(y\) connection in \S3.3
+\cite{ShehperEtAl2025AC}; Carreras's witnesses in Theorems 1, 3 and 4
+connect their respective inputs, and Corollary 5 assumes both additional
+\(n=2\) connections \cite{Carreras2026Length14}. The full signed path
+remains unverified.
+
+A complete path would give an oriented diffeomorphism of the unmarked
+fillings. A signed product uses a handle slide over a framed parallel of
+the other current circle along a band realizing its conjugator.
+Conjugation changes its basing and Nielsen generators act on the one-handles.
+Oriented circle homotopies can be made isotopies in the four-boundary by
+general position; the two rank-three framing parities can be independently
+adjusted since the exponent rows form a basis modulo two. This is the
+five-dimensional realization in Gay and Kirby \cite[\S4.1, Lem.~4.7]{GayKirby2007LefschetzType}.
+At the stated target the second relation is \(x^3=y^4\). Swapping generators
+and inverting relators in the \(n=3,k=1\) diagram of Gompf, Scharlemann
+and Thompson gives these relations; the pictured four-dimensional handlebody
+is a ball, hence its rounded interval product a five-ball
+\cite[\S\S7--8, Fig.~9 left]{GompfScharlemannThompson2010}. Restriction would recognize
+the original closed boundary. Aligning one enlarged coordinate ball would
+also recognize its marked puncture \cite[Thm.~B, Cor.~1]{Palais1960Extending}. Aligning the interior five-ball with a
+concentric ball would identify the actual carved trace with a cylinder over
+the induced end maps. A prescribed pair of belt products or a framed
+isotopy in the original middle level demands its own comparison.
+
+\section{Short paths and shared middle relators}
+Count each product with a conjugate of the other current slot, of either
+sign, as one. Independent inversion and rebasing are free. For the following
+lower bound common changes of free basis and declared slot permutations
+are also allowed. Project to \(Q_W=F/\langle\!\langle W\rangle\!\rangle\),
+where \(W\) is the final held slot and \(T\) the final changed one.
+Undo the updates, replacing a multiplier by the appropriate reversed
+and inverted normal-factor list. The first reverse product uses the empty
+list. Starting from lengths \((1,0)\), at most three further additions
+leave one source length at most two: after the first effective entry into
+the empty slot the list is \((1,1)\), and two additions can give at most
+\((3,2)\) when both entries grow. Thus an oriented product of at most
+two conjugates of \(T^{\pm1}\) must give at least one projected source
+relator. The signs and order are inherited from the updates.
+
+For the AK braid quotient take \(x=a^{-1}b,y=ba^{-1}\) in \(C_3*C_2\);
+for the AK power quotient take \(x=a,y=b\) in \(C_3*C_4\). In both
+images the two-factor tests are finite. For intersecting axes, the position of an incident
+edge on each axis is periodic; comparing adjacent edges adds only the
+finite vertex group choices. For disjoint axes the bridge between them
+and its translates exhibit a period edge of a factor on the axis of the
+product. Matching the two period edges leaves an explicit signed conjugacy
+test for the residual factor. This gives a finite exclusion on the exact
+quotient words despite unrestricted lengths of the original conjugators.
+At the control targets a second test takes place before projection. For
+an alternating schedule with source \(a,b\), target \(c,d\), and signed
+updates \(\alpha,\beta,\gamma,\delta\), a common pair of oriented
+classes \(h,k\) must satisfy
+\[
+ h\in[a][b^\alpha],\quad k\in[b][h^\beta],\quad
+ c\in[h][k^\gamma],\quad d\in[k][c^\delta],
+\]
+where brackets denote conjugacy classes and products denote sets.
+Writing \(\mathcal P\) for products of oriented conjugacy classes,
+the resulting necessary tests include
+\[
+\begin{aligned}
+k&\in\mathcal P(b,a^\beta,b^{\alpha\beta})
+                \cap\mathcal P(d,c^{-\delta}),\\
+h&\in\mathcal P(a,b^\alpha)
+                \cap\mathcal P(c,d^{-\gamma},c^{\delta\gamma}).
+\end{aligned}
+\]
+Indeed adjacent conjugacy classes commute as sets by the Hurwitz identity.
+Equating the two products gives a sphere equation with five boundary circles. Cutting an oriented cancellation arc between
+inverse boundary letters reduces the equation to shorter boundaries.
+A solution of both separate surface tests would still have to give
+compatible middle classes.
+
+\begin{proposition}
+From \(P_1\) or \(E\) to any of \(P_3,P_4,\mathrm{AK}(3)\), every path
+in this enlarged ordinary rank-two graph needs at least five products.
+\end{proposition}
+\begin{proof}
+On a first product the adapted cyclic stable-letter minima for like and
+opposite signs are \(6,8\) at \(P_1\) and \(10,12\) at \(E\). Where length
+agrees with a terminal slot, its cyclic turns distinguish the words (SPB
+R02--R03). No first product acquires any terminal relator. For at most
+three products the last-held quotient test excludes the signed matches,
+including the alternating pattern. At \(P_1\) the same held-slot test
+excludes one or two update blocks of arbitrary length and arbitrary outer
+blocks on either side of a single middle update. At \(E\) the 1,024
+three-product decisions use the specified three updates. For four, the block test on
+the symmetric input leaves just \(ijji\) and \(ijij\); swapping the basis
+and slots together interchanges the two choices of \(i\). The oriented
+two-factor tests exclude all 256 remaining native fits to AK and all
+2,048 fits from \(E\). To \(P_4\) the native midpoint tests exclude all
+256 fits; on \(E\) the 1,536 quotient cases and the two families of 256
+middle cases are exhausted. In the doubled-middle family one fit passes
+a surface test but fails the signed terminal factor comparison. The
+invertible normalization of the controls gives the same bound at \(P_3\).
+These finite inputs are the independently reconstructed exact decisions
+of CERT E35--E50 and SPB R07--R08; the manuscript index links the
+derivations and replay receipts. The bound transfers under the displayed
+source normalizations.
+\end{proof}
+
+\section{Attaching one handle and testing the next}
+Suppose two paths from the two ends give literal pairs \((h,u),(h,v)\)
+in one marked free basis. Matching the oriented first attaching circles
+and their rank-three normal products identifies the partial five-manifolds.
+A framing adjustment exists because the primitive exponent row of \(h\)
+detects a one-handle twist. In the partial boundary the group is
+\(Q_h=F/\langle\!\langle h\rangle\!\rangle\), by circle surgery or by
+the dual handle decomposition. The necessary condition to carry the
+remaining attaching circle across an arbitrary partial diffeomorphism is
+\[
+            \alpha([u]_\pm)=[v]_\pm\quad
+                      \text{for some }\alpha\in\operatorname{Aut}(Q_h).
+\]
+A signed conjugacy for the actual common group identification suffices for
+a circle isotopy there. A second framing parity can be corrected by a twist
+character zero on \(h\) and one on the partner, by unimodularity. This gives
+an unmarked gluing when those hypotheses hold.
+
+For a finite group \(G\) and a conjugacy- and inversion-invariant statistic
+\(s\), the multiset of \(s(\rho(u))\) over \emph{all}
+\(\rho:Q_h\to G\) is invariant under changes of the group identification.
+Indeed precomposition by \(\alpha\) permutes the whole finite set.
+A single separating representation only excludes the fixed identification.
+The three original splits carry tags 168, 219 and 182. The five prefix
+splits are local 34 and 81 and global 876, 972 and 1567. The full trace
+distributions separate six of these. Permutation cycle type separates
+local 81. In the latter, type \((2,5)\)
+occurs 5,544 and 504 times among the same 30,240 homomorphisms to \(S_7\). These exact
+finite comparisons implement the obstruction just derived.
+
+On native 182, the recorded field spectra through prime 17 and permutation
+spectra through degree seven agree. Cyclic reduction gives the relation
+\(\mathtt{xyXyyyyXyxYXYxYYY}\). Put \(t=x,\ q=y,\ p=t^{-1}qt\).
+The partial group is strictly ascending on \(D=F(p,q)\), with monomorphism
+\(f(p)=q,\ f(q)=q^3[p,q]q^{-3}\). Its image is
+\(\langle q,pqp^{-1}\rangle\), free of rank two and proper by
+\(p\)-exponent. Abelianization is \(\Z\) on \(t\). Its kernel is a
+strictly increasing union of conjugates of \(D\), and the time map is
+characteristic up to sign. Under an alleged time reversal write
+\(\alpha(t^{-1})=ct\) with \(c\) in the kernel. A common finite stage
+contains both \(c\) and the images of the two carrier generators. Positive conjugation
+by the resulting positive-time element preserves a sufficiently large
+such stage, although the images must generate the whole union under
+iteration. Thus all automorphisms preserve time. Both actual partners have
+height \(-1\), forcing the positive sign in a possible orbit match.
+
+The two actual partner inverses act on a common shifted carrier by inner
+twists \(A,B\) of \(f\). An orbit match gives a direct-limit isomorphism
+intertwining the actions; shifting it and its inverse sufficiently far
+into the carriers gives maps \(P,R:D\to D\) and \(L\ge0\) with
+\[
+ PA=BP,\qquad RB=AR,\qquad RP=A^L,\qquad PR=B^L.
+\]
+Conversely these equations induce inverse maps after shifting on the
+limits. To reduce \(L>0\), put \(J=P(D)\vee B(D)\).
+The intersection contains \(B^L(D)\), hence is nonabelian. Kent's rank-two
+join inequality gives \(\operatorname{rk}J=2\)
+\cite[Thm.~3]{Kent2009IntersectionsJoins}. In a cover of the rose
+containing \(\langle q,pqp^{-1}\rangle\) the two ends of the based
+\(p\)-edge each have a \(q\)-loop. If the ends coincide the group is \(D\);
+otherwise this graph already has full rank two, so an extension of its
+edge to a maximal tree adds no more generators. Undoing the inner twist,
+\(J=D\) or \(J=B(D)\). In the former case forward invariance of \(P(D)\)
+and iteration give \(D=P(D)\vee B^L(D)=P(D)\). In the latter write
+\(P=BP'\) and use injectivity of \(A,B\) to obtain the same equations
+at lag \(L-1\). Thus every match requires an intertwining automorphism
+of the finite carrier.
+
+On abelianization the centralizer of the matrix of \(f\) gives the lifts
+\(p\mapsto p^\eta q^j,\ q\mapsto q^\eta\), \(\eta=\pm1\), up to inner
+automorphism. Comparing both generator images with a common conjugator
+first forces \(j=0\) or \(j=\eta\). Testing the second cyclic core rules
+out three of these four possibilities (B22, independently read in
+E19--E21). With \(A=\operatorname{Ad}_{c_s}f,\ B=\operatorname{Ad}_{c_r}f\)
+and \(P=\operatorname{Ad}_z\), the remaining intertwiner requires
+\(zc_s=c_rf(z)\): the centralizer of the nonabelian image of \(f\) is
+trivial. This conjugates the actual partner inverses in the partial group.
+Their determinant-one traces over \(\mathbb F_5\) are 4 and 1, also
+unchanged by inversion. This excludes the last split with its common
+belt allowed to move.
+
+\section{Extent of the obstruction}
+Each of the eight splits admits an identification after the first handle.
+For each, no diffeomorphism of the partial pieces matches the remaining
+attaching circles. A comparison of the completed fillings may change the
+intermediate decomposition. The returning-slot lemma of the companion
+Andrews--Curtis study strengthens the cost bound \emph{on these fits}:
+when the common slot changes just twice, the endpoint partner admits a
+held-slot path costing at most two plus the number of outside partner
+updates. All eight quotient mismatches exclude such a path. The ordered
+mod-two rows require even total cost, and the four-update comparison
+excludes shorter returns. A middle bridge costs at least six, hence at
+least ten including the two fixed two-product arms. For native 168
+attaining ten is equivalent to one of 22 simultaneous oriented word
+systems (ACS B02); their unrestricted common midpoints remain open.
+These estimates apply with the specified arms, whereas the five-product
+bound concerns the named endpoints without them. An exact word bridge
+would recognize this one sphere. Even its geometric realization by a
+different decomposition would leave the framed isotopy \(B\simeq C_3\) on the
+original cut to be exhibited with \(A\) held and \(T\)-crossings free.
+
+\paragraph{Provenance.}
+Written for Edward B. Baker III with OpenAI Codex assistance at editorial
+checkout \texttt{39b1738b7057}. The branch evidence is SPB R01--R11,
+the linked CERT exact word and action certificates, ACP R03 and ACS B02.
+The source recovery concerns Shehper v2 and the specific Carreras version
+identified in the reference receipt. These are working project proofs
+and scoped finite certificates. Exact serving variant and realized
+integration effort unavailable.
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

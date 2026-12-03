@@ -1,0 +1,625 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\vpi}{\pi_1}
+\newcommand{\ncl}[1]{\langle\!\langle #1\rangle\!\rangle}
+\title{Reflected double cobordisms and marked restoration in dimension five}
+\author{Edward B. Baker III\\Research draft prepared with OpenAI Codex assistance}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Every smooth homotopy four-sphere occurs as the fixed set of a smooth
+reflection of the standard five-sphere. The ordinary punctured double is a
+product. An equivariant product is equivalent to recognizing the actual
+five-dimensional chamber as a disk. We give a boundary Morse argument that
+turns marked normal meridians into a lower bound on restricted maxima, and
+an isotopy argument that uses the closed double curves of a framed immersed
+three-ball to evaluate the Dax obstruction for its two embedded faces. On
+the signed minus Miller--Schupp \(n=2\) filling, an explicit band construction
+attains the correct drilled fundamental group. On a variant with a duplicate
+returning tunnel it restores one actual tunnel. Every prescribed next rim
+meets all 46 repaired belts, and a peripheral group argument excludes each
+specified angular sphere and one specified sum as a once-dual. A further
+restoration on that frontier and recognition by this reflected construction
+remain open.
+\end{abstract}
+\noindent\small
+This draft integrates SP4-DCR R01--R46, their recorded non-author replays,
+and finite certificates. The signed attaching charts and opening arguments
+use \texttt{094e9818e098}; the native band and restoration records use
+\texttt{cf64966eb4d2}. Editorial input HEAD \texttt{39b1738b7057}.
+Editorial work was assigned Codex Sol/ultra; exact serving details are
+unavailable. Replayed results retain their project status. The collaborator
+checks share the marked inputs. Section~\ref{sec:sources} identifies the
+proof records and primary imports.
+\normalsize
+
+\section{The fixed cobordism and its chamber}\label{sec:chamber}
+Let \(M\) be a closed connected oriented smooth integral homology
+four-sphere. Kervaire's Theorem~3, p.~70, gives a compact contractible smooth
+\(C^5\) with \(\partial C=M\), with boundary orientation induced by \(C\).
+Round the product \(V=C\times[-1,1]\) at the corners using the same smooth
+product profile in reflected collars. The involution \(T(y,t)=(y,-t)\)
+restricts on \(S=\partial V\) to \(\tau\). It exchanges the two chambers,
+which are diffeomorphic to \(C\), and fixes their common boundary \(M\).
+The total space \(V\) is contractible. Van Kampen on the doubled chambers
+with connected collar overlap gives \(\vpi S=1\). Milnor's \S9,
+Proposition~A applies in dimension six, giving \(V\cong D^6\) and
+\(S\cong S^5\) as smooth manifolds.
+
+Choose a closed reflection-equivariant coordinate ball \(B\subset\operatorname{int}V\)
+centered on \(t=0\), with its chart extending slightly beyond \(B\). Its
+fixed disk is \(D=B\cap C\). The actual punctured traces are
+\[
+ X=V\setminus\operatorname{int}B,\qquad
+ W=X^T=C\setminus\operatorname{int}D,\qquad
+ \partial W=(-\partial D)\sqcup M.
+\]
+The incoming involution is the linear reflection \(r\) in the last
+coordinate of \(\partial B\cong S^5\). For either puncture of a contractible
+\(n\)-manifold \(A\), with puncture disk \(D^n\) and exterior \(J\),
+excision gives \(H_*(J,\partial D^n;\Z)=H_*(A,D^n;\Z)=0\).
+Poincar\'e--Lefschetz duality gives \(H_*(J,\partial A;\Z)=0\).
+Van Kampen gives \(\vpi J=1\) for the dimensions here. The incoming inclusions
+and the two ambient inclusions are homotopy equivalences by Whitehead's
+theorem. The outgoing fixed inclusion is a homotopy equivalence when
+\(M\) is simply connected. Milnor's \S9, Theorem~9.1 then gives the ordinary
+product for \(X\) in dimension six, while \(W\) has dimension five.
+
+The Poincar\'e-spin control has binary icosahedral fundamental group. The
+other control has the infinite Higman group, from Kervaire's
+balanced-presentation construction in dimension four. On both controls
+\(X\) still has its ordinary smooth product and \(C\) is contractible.
+The fixed outer inclusion kills the nontrivial fundamental group. This
+excludes a product of the fixed trace and a conjugacy of the closed
+reflection to \(r\) on both controls.
+
+\begin{theorem}[Whole punctured trace]\label{thm:equivalence}
+For the stated double and ordinary symmetric product rounding, the
+following assertions are equivalent.
+\begin{enumerate}
+\item \(M\) is smoothly standard.
+\item The actual \(C\) is a smooth five-disk.
+\item The closed \(\tau\) is smoothly conjugate to \(r\).
+\item The actual \((X,T)\) is equivariantly a product with its two ends in
+their given order, the compatible incoming chart and an induced outgoing
+identification.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+The five-dimensional disk assertion from standardness of \(M\) uses Milnor's
+\S9, Proposition~C(1). Its hypotheses include the smooth standard boundary,
+simple connectivity and integral homology of a point. To construct the
+whole trace from a disk chamber, first make the chamber diffeomorphism a
+product in the given collar over its boundary map, using a flow of inward
+collar fields. Its product with the identity identifies the rounded
+\(V\) equivariantly with a rounded solid cylinder. For ordinary graph
+roundings over the difference of the inward corner coordinates,
+interpolate the graphs in the sum coordinate before using a monotone
+profile. The latter rounded cylinder is strictly star shaped from its
+center since on each rounded corner the outward conormal is a nonzero
+nonnegative combination of the two face conormals. Let its radial boundary
+be \(L(\omega)\omega\) with \(L>0\) smooth and \(r\)-invariant. For
+\(0<b<\min L\) and a smooth increasing cutoff \(\eta\), zero near zero and
+one near one, use the radius \(s[b+\eta(s)(L(\omega)-b)]\) on each ray.
+It is strictly increasing, linear near zero and equivariant. Inverting
+this map supplies an equivariant chart of \(V\) by a round disk.
+
+In that disk the image of the actual puncture chart is an equivariant
+embedding \(e\) of a slightly enlarged disk. Shrink by \(e(sz)\) to a
+small radius \(\delta\). With \(p=e(0)\), continue by
+\(p+\delta(e(uz)-p)/u\) from \(u=\delta\) to zero, using the smooth limit
+\(p+\delta De(0)z\). Translate the center in the fixed plane, then deform
+the positive factor of the polar decomposition of \(De(0)\) to the
+identity. Both polar factors commute with the reflection. All stages stay
+in the disk for sufficiently small \(\delta\). Extend the moving velocity
+using the enlarged embeddings and an interior cutoff. Averaging this
+field preserves its given velocity on the moving image and makes its flow
+equivariant. A final orthogonal coordinate change aligns the compatible
+incoming chart. We obtain a concentric shell; its radius supplies the
+product. Invariant collar fields allow one to match the specified end
+collar germs over the resulting end maps. The product restricts to a
+closed conjugacy, whose fixed set gives \(M\cong S^4\). If necessary,
+a reflection in a fixed coordinate corrects the orientation of this
+four-sphere diffeomorphism.
+\end{proof}
+
+Thus the product assertion for every homotopy four-sphere recasts smooth
+Poincar\'e. A given outgoing map, a transported handle pair, or a clearance
+condition for a marked isotopy requires its own comparison.
+
+\paragraph{Two height criteria.}
+An invariant submersion on \(X\) constant with distinct values at the two
+ends gives an equivariant product by the normalized gradient of an
+invariant metric, by the collared form of Milnor's \S3, Theorem~3.4. At a
+fixed point an invariant differential vanishes on the reversing normal
+line. For \(F=(h+h\circ T)/2\) its tangential part is \(d(h|_W)\).
+The free condition is \(dh_p+(DT_p)^*dh_{T(p)}\ne0\). On the standard
+cylinder a compactly supported rotation by \(\theta\) in the plane of the
+height coordinate \(a\) and reflecting coordinate \(b\), with \(\theta\) a
+function of squared radius and equal to \(\pi/2\) near the center, pulls
+back the ordinary height to \(1/2+a\cos\theta-b\sin\theta\). Its average
+\(1/2+a\cos\theta\) is constant near the center on both strata, despite
+keeping the original end germs.
+
+A positive chamber height with regular physical zero collar, whose only
+critical point is one nondegenerate maximum, extends to an odd height on
+the closed double if its germ is the physical signed depth. Near the
+maximum the Morse ball gives a standard \(S^4\); regular level transport
+carries it to the seam. A constant-direction projection in a chosen
+ambient chart fails to supply such a height in the R01 half-turn control.
+Every direction fails even for this action conjugate to the standard
+reflection. The transported standard height passes on that same control.
+The equivariant \(h\)-cobordism theorem attributed to L\"uck has only a
+secondary passage check in the branch. The reported fixed-end dimension
+and gap conditions already fail on the linear incoming end, where the
+fixed-end dimension is four and the codimension is one.
+
+\begin{lemma}[Fixed embedded disk]\label{lem:fixed}
+A smooth involution preserving a smoothly embedded disk setwise and fixing
+its boundary pointwise fixes the entire disk. For a smooth disk with
+corners, a pointwise fixed open smooth boundary arc suffices.
+\end{lemma}
+\begin{proof}
+Average a metric on the disk under the restricted involution. At a fixed
+boundary point the induced isometry is the identity on the boundary
+tangent and preserves the inward unit normal. The inward normal geodesics
+from the boundary arc therefore form a fixed collar. An isometry fixing
+an open set propagates both its value and its derivative through normal
+coordinate balls along paths in the connected interior.
+\end{proof}
+
+For a Whitney or compression disk on prescribed fixed sheet arcs, this
+places an invariant embedded disk in the fixed set. In the product
+\(Y^4\times I_t\) it lies in the original four-level. In
+\(Y^4\times I_\ell\times I_t\) it lies in \(t=0\), and return to
+\(\ell=0\) remains a level-descent problem. For an immersed disk with
+finitely many transverse double points one can choose an extra height
+positive on their preimages, with distinct values at each pair and zero
+on the marked collar. Its graph is an embedding on one side, with its
+reflection on the other. The graphs share the held collar. A reflected
+smooth double with seam chart \((\theta,t)\mapsto(d(\theta,t^2),t)\)
+changes the original inward compression germ. On the signed fixed trace
+the received mixed fingers lift by product, preserve the common torus's
+two single intersections and retain the inherited nine-lower/one-auxiliary
+count. The separate \((1,3)\) target and the embedded relatively framed
+longitude disk with the required clearance remain separate obligations.
+
+\section{Meridians from boundary Morse theory}\label{sec:morse}
+\begin{theorem}[Restricted maxima and ordinary generation]\label{thm:morse}
+Let \(C^5\) carry a smooth positive interior height \(f\), regularly zero on
+its boundary, with a single nondegenerate interior maximum. Let a finite
+family of disjoint, framed proper three-disks avoid the maximum; take
+product normal tubes at the boundary. Assume \(f\) restricted to each
+disk is Morse in its interior and has positive inward rim derivative.
+For any chosen subfamily, the corresponding drilled exterior group is
+ordinarily generated by one conjugate of a peripheral meridian per
+restricted local maximum on its removed disks.
+\end{theorem}
+\begin{proof}
+Use \(h=-f\) and remove sufficiently small normal tubes of radius \(R\).
+Near a critical point \(p\) of a disk restriction of \(h\), with index
+\(j\), write \(h_R(\theta,w)=h(Re_\theta,w)\) on the cut, where
+\(e_\theta=(\cos\theta,\sin\theta)\). Invertibility of the vertical
+Hessian gives a unique smooth periodic branch
+\(w_R(\theta)=p+O(R)\) of vertical critical points. Away from these
+charts the vertical derivative stays nonzero for small \(R\), using the
+regular inward derivative at the rim. Since \(dh\) is nonzero at \(p\),
+its normal part \(v=d_\zeta h(0,p)\) is nonzero. Uniformly in \(C^2\),
+\[
+ h_R(\theta,w_R(\theta))=h(0,p)+R\,v(e_\theta)+O(R^2).
+\]
+There are exactly two angular critical points, with opposite signs of the
+normal derivative towards the exterior. The Schur complement adds the
+angular index to \(j\). In the linear-inward normal model for boundary
+Morse theory the angular minimum contributes no absolute cell; the angular
+maximum contributes one of index \(j+1\). These are the absolute half-handle
+effects in Borodzik--N\'emethi--Ranicki, \S2. The zero boundary collar can
+be traversed by an increasing field tangent to the cuts, since the
+height is regular there. A common small radius avoids the sole ambient
+minimum, and tied boundary events in disjoint charts can be handled in
+one step or separated by small local constants.
+
+The sublevel starts as a ball, and all contributing cells have positive
+index. For \(j=0\), the angular graph loop lies in the preceding connected
+sublevel except for an arc through the single new one-handle, crossing it
+once. The graph is freely homotopic in the native cut to the normal meridian.
+An access path in the preceding sublevel bases it. Higher index events
+only impose relations on the group or leave it unchanged. This proves
+ordinary subgroup generation with the resulting whiskers.
+\end{proof}
+
+\paragraph{The signed pair.}
+In the signed minus Miller--Schupp \(n=2\) five-dimensional filling, the
+joint exterior \(U\) retracts to the original two-petal graph, with
+\(\vpi U=F(x,y)\) and the two signed meridians
+\(r_1=x^{-1}y^2xy^{-3}\), \(r_2=x^{-1}yx^2y^{-1}x^{-2}\).
+Keeping only the second handle imposes \(yx^2y^{-1}=x^3\), and keeping
+only the first imposes \(x^{-1}y^2x=y^3\). The affine actions on \(\R\)
+given by \((x(s),y(s))=(s+1,3s/2)\) and \((2s/3,s+1)\), respectively,
+have noncommuting images and satisfy the indicated relations. Thus
+each one-cut group is nonabelian, and the remaining drilled cocore
+needs at least two maxima. The transitive action of
+\(x=(1\,2)(3\,4\,5)\), \(y=(0\,3\,1)(2\,5)\) on six points takes the
+actual signed relators to single transpositions, as checked in E13 and
+E18. Any conjugate or inverse has the same cycle type. The edge graph of
+a generating family of these transpositions must be connected, requiring
+at least five. Thus \(b_1,b_2\ge2\) and \(b_1+b_2\ge5\) for the original
+marked pair under Theorem~\ref{thm:morse}'s hypotheses. This bounds the
+critical points of the restrictions. In particular two maxima on each
+cocore, as in the two-peak profiles studied in E12--E18, cannot extend to
+such a height. The bounded whisker search excludes five generators only
+for the tested length cutoff of two. The original contraction disks
+instead yield an ordinary generating family of 19 and four meridians;
+its based fold and placement in a relative five-ball give
+\(5\le\mu\le23\) for the original exterior. Attainment of \(\mu=5\)
+remains unknown.
+
+\section{Filled bands and the drilled remainder}\label{sec:bands}
+Fix the 23 rooted rows on the two native cuts. A returning band changes
+the transverse three-dimensional piece while the exterior receives
+left and right half-handles. The left event of index \(k\) detaches a
+horizontal \((k-1)\)-handle, and the right event attaches a horizontal
+\(k\)-handle; this is Borodzik--N\'emethi--Ranicki, Corollary~2-23.
+For a physical band, the complementary cap events and the scalar must
+also agree along the true round rims. E33 constructs the first merger by
+joining separate carrier footprints with a zero-angle framed membrane. It
+checks the regular linear normal term in the common cut charts and the
+cap/exterior jets. The first attachment is primitive after a change of
+absolute exterior basis, allowing a smooth absolute cancellation. Every
+canceling belt has an incidence with a selected longitude in the held
+marking. The subsequent merger construction uses collared preparations;
+it does not depend on a sequence of absolute cancellations. The seventh
+canonical cuff and the stipulated bounded replacements illustrate where
+that alternative fails. The actual 18 and three mergers give one
+transverse ball on each cut.
+
+\paragraph{Recognition at a filled regular level.}
+The filled entry is a five-ball made from the relative base ball and the
+23 terminal cap balls. The filled scalar has one minimum up to the entry
+and no critical points across the matched band. Its compact closed
+regular levels meet through the glued jets, so normalized gradient flow
+extends the five-ball by an outer collar. For an attained ball of this kind,
+scalar extension without further critical points, with the actual physical
+odd germ at \(\partial C\), is equivalent to the actual filled remainder
+being a collar over its induced end map. A collar gives \(\partial C\cong
+S^4\). Conversely if \(\partial C\cong S^4\), Milnor's Proposition~C(1)
+gives \(C\cong D^5\); apply interior disk isotopy by shrinking and
+linearizing the actual small-ball chart as in Theorem~\ref{thm:equivalence}
+to obtain a collar of its complement. On that collar the incoming time
+germ and the prescribed physical outer depth have strictly positive oriented
+time derivatives. Interpolate their time speeds positively to the
+interior and choose the outer endpoint value to accommodate the two germs.
+This gives the same partial scalar and the desired odd collar, with no
+additional critical point.
+
+There is a separate sufficient comparison at the two-ball transverse
+footprint. Assume its actual terminal drilled neighborhood \(N\) admits
+an oriented smooth decomposition with one zero-handle and two one-handles.
+The full drilled base \(U\) also has that decomposition. Inclusion takes
+the old meridians onto \(F(x,y)\), so \(\vpi N\longrightarrow\vpi U\)
+is an isomorphism by the Hopficity of finite-rank free groups. Realize
+that basis change by a handlebody diffeomorphism, extending the Nielsen
+moves on a three-dimensional handlebody over its rounded product with
+\(D^2\). In the four-boundary the corresponding ordered longitude cores
+are then freely homotopic and can be matched simultaneously by isotopy
+since the same-time two-point coincidence condition has dimension three against
+ambient dimension four. The rank-three tube frames have one parity each
+in \(\pi_1SO(3)=\Z/2\). Rotation around each one-handle axis realizes either
+stable framing character on the free abelianization mod two. The two
+actual longitude classes are \((0,-1)\) and \((-1,0)\), so these twists
+correct their parities independently. Relative tube isotopy and collar
+straightening then match the two disk bundles including their gluing
+parametrizations. Attaching the two \(D^2\times D^3\) cap blocks identifies
+\(C\) with the attained filled five-ball. This argument uses the actual
+smooth genus-two decomposition and the two transverse balls; it gives
+recognition with induced maps. See E60 for the tube comparison and the
+point of use of McCullough--Wanderley's handlebody realization.
+
+\paragraph{Repairing the actual group.}
+Write \(G=\vpi N\) after the canonical mergers, \(m:G\to F(x,y)\) for
+inclusion and \(s\) for the marked section. For the two anchor rows
+\(r_i\) define \(a_i=g_{r_i}s(m(g_{r_i}))^{-1}\), where \(g_j\) are the
+23 based longitude generators. The 21 forest relations transport each
+row \(g_j\) to its family's anchored row by a section word \(V_j\). Its
+based discrepancy is \(V_ja_iV_j^{-1}\). Consequently \(\ker m\) is
+normally generated by the two \(a_i\). The canonical forest does give
+an abelianization isomorphism, while its drilled projection has a
+nontrivial kernel detected by an affine action. The tested local transport
+changes and the tested one-anchor quotient retain a defect.
+
+For each of the 23 rows and each of the two anchors, the E68 preparation
+uses a return with both feet in the same transverse ball. In the
+five-dimensional remainder one can make their finitely many preparatory
+disks disjoint with fixed foot collars, by relative transversality. The
+actual right cuff has word \([g_j,a_i]\), using the convention
+\([g,a]=gag^{-1}a^{-1}\). All 46 cuffs centralize the kernel generators.
+In the new group the section splits the central kernel as a direct factor;
+abelianization stays unchanged because the cuffs are commutators. The
+kernel is therefore trivial and the actual inclusion \(\vpi N\to\vpi U\)
+is an isomorphism. There are 38 and eight transverse tunnels. The left
+blocks add absolute collars and each right block adds one ordinary
+two-cell. Since \(H_2\) before the returns is zero and all cuff classes
+vanish in \(H_1\), the pair sequence gives \(H_2(N;\Z)=\Z^{46}\).
+As \(U\) retracts to the original graph, \(H_3(U,N;\Z)=\Z^{46}\).
+The filled sublevel is again a five-ball. The group isomorphism on this
+positive-genus footprint leaves the absolute handle criterion above open.
+
+\section{From a proper immersed comparison to an embedded body}\label{sec:dax}
+A proposed inverse band has a prescribed through-tunnel rim on the
+horizontal four-level \(L\). It requires a framed horizontal disk on
+this rim, a comparing three-ball to the actual transverse cap disk in
+the drilled remainder \(Q\), and the matching right attaching sphere.
+At the attained 46-return exit, the fixed-angle cap rim and the easy
+horizontal belt disk have different marked boundary loops. The true rim
+is null in \(L\) by the horizontal handle trace and the inclusion maps
+to the ambient free group. Relative degree-two homotopy supplies a
+spherical correction and signed local kinks supply a framed immersion.
+A framed immersed body extending the two collared faces follows from
+relative immersion theory in dimension \(3\) into \(5\), as in E77.
+A smooth half-handle requires an embedded body.
+
+\paragraph{First embedded face, retaining the comparison.}
+In a different choice keep the 46 returns and add a fresh duplicate to
+the first anchor. With the original belt removed, the duplicate relation
+remains. The actual angular annulus joining two parallel belt disks
+constructs an embedded framed sphere \(S\) geometrically dual to the
+collared horizontal disk. It also gives a split \(\Z[\Gamma]\)-summand in
+\(\pi_2Q\), where \(\Gamma=\vpi Q=F(x,y)\). Join the horizontal immersion
+to the oppositely oriented actual cap disk, rounding to a sphere \(K_0\)
+in the four-boundary. It is framed and null in \(Q\). In the induced
+cover of the boundary, each lift of \(K_0\) and each translate of its
+push-off bounds in the cover of \(Q\). Their pairwise intersections
+vanish by the relative/absolute intersection pairing. Every double point
+of sign \(\epsilon_p\) contributes the labels \(g_p,g_p^{-1}\);
+there is no normal Euler term. Hence
+\[
+  \sum_p\epsilon_p(g_p+g_p^{-1})=0\quad\text{in }\Z[\Gamma].
+\]
+The signed total at each unordered inversion pair is zero, including the
+identity by its coefficient of two. For each double point choose the
+Norman tube's retained sheet to put its label consistently on one side of
+that pair. The tubes use disjoint framed parallels of \(S\), keeping
+\(S\) itself as a dual. The based change of the relative disk class is
+\(\sum_p\epsilon_p g_p[S]=0\), because the signed coefficient is zero for
+each chosen representative. The disk now embeds with the original rim
+frame, and the new rounded comparison sphere \(K\) still bounds a
+proper immersed body with embedded face collars. This uses the actual
+framed dual, the fixed corner frames and the based comparison, as in
+E87 and E91.
+
+\begin{proposition}[Closed double curves and the two-disk Dax count]\label{prop:dax}
+Suppose a proper self-transverse immersion of a three-ball into an
+oriented five-manifold has a cleared embedded collar and two embedded
+disk faces. Suppose an auxiliary slab at a framed boundary dual produces
+an immersed lens between two neat two-disks in an oriented
+five-manifold \(A\), with common fixed rim and with all double preimages
+away from the face and rim modifications. Assume the lens admits its
+collar-fixed disk slicing and \(\vpi A\) has no nonidentity element of
+order two. Then this movie has zero unaugmented Dax count and the two
+neat disks are isotopic relative to the common boundary collar.
+\end{proposition}
+\begin{proof}
+With no triple points by general position, interior ordered double
+preimages form a compact oriented one-manifold. Their group label,
+computed by paths in the simply connected lens, is constant around each
+circle. Swapping its two sheets inverts the label. A circle preserved
+by swapping can have only the identity label by the group hypothesis.
+
+Let \(s\) be the slice parameter on the core. On an ordered double circle,
+the equal-time events are the transverse zeros of \(s(p)-s(q)\). The
+kernel orientation of \((v,w)\mapsto dF_p(v)-dF_q(w)\) fixes a sign
+convention. Appending \(ds_p-ds_q\) to that surjection gives the signed
+intersection determinant of the track in time times target. It agrees
+with the zero sign on the oriented circle up to a single convention.
+The algebraic number of zeros of a real function on an oriented circle
+is zero. Use one circle from each swapped pair with nonidentity label;
+the Dax relation \(g+g^{-1}=0\) permits either ordering, and identity
+labels are absent from the unaugmented count. Thus the count vanishes
+before passing to the quotient by the base disk's spherical ambiguity.
+The movie provides the required homotopy. Kosanovi\'{c}--Teichner,
+Theorem~C applies with \(d=5,\ell=2\), both dimension inequalities at
+equality, giving isotopy rel boundary in the degree-zero pointed set.
+\end{proof}
+
+\paragraph{Marked application of the disk-isotopy criterion.}
+In the 47-return choice attach the auxiliary three-handle along the
+actual \(S\). At its unique crossing with \(K\), carry the normal disk
+along a radial slab to the co-core. Its interior lies in the new handle
+and the old body stays on the old side. In the resulting immersed lens
+\(0\le z\le 1-|x|^2\), take the interior slice parameter
+\(z/(1-|x|^2)\). Fix the rim stripe in the embedded chart, push the
+lower face to its neat germ, and perturb the core time slightly with
+fixed boundary collars. The double curves remain compact in the core,
+so Proposition~\ref{prop:dax} applies. The relative universal-cover
+three-cell is \(\Z[\Gamma]\) by relative Hurewicz and its boundary maps
+to \([S]\), injectively by the split summand. Thus any spherical Dax
+ambiguity already comes from a class in the old \(Q\), evaluated using
+the actual base disk in the auxiliary manifold. The closed-curve
+calculation evaluates the actual movie independent of that ambiguity.
+
+The unbased nonempty criterion of Kosanovi\'{c}--Teichner, p.~800, now
+returns an embedded three-ball in the unsurgered \(Q\). To keep the
+physical hemisphere, compare the actual one-sided section to the
+prescribed section over the auxiliary co-core. Their relative degree
+multiplies \([S]\) in ordinary \(H_2(Q)\). Both resulting spheres bound
+maps in \(Q\), so the degree is zero by the nonzero primitive class of
+\(S\). Isotope the graphs rel collar and restore the corner. The
+oriented two-frame extends because \(\pi_2SO(2)=0\). This returns the
+embedded body with its actual transverse and horizontal faces.
+
+The left-3/right-3 scalar then restores the chosen old tunnel, with the
+actual right attaching sphere of coefficient \(\pm1\) on that return and
+zero on the other 46. The absorbed return changes the transverse genera
+from 39 and eight to 38 and eight. Puncturing the original dual at its
+intersection with the removed horizontal disk gives a disk on the
+meridian of that disk, so the left deletion preserves the horizontal
+fundamental group; the right-3 leaves it unchanged. All four inclusion
+maps for \(U=N_*\cup_{L_*}Q_*\) induce the recorded free group, and
+\(H_3(U,N_*;\Z)=\Z^{46}\). The duplicate survives. This is the attained
+exit of the 47-return history. The earlier 46-return exit has the same
+counts and a different embedded frontier. The old dual was punctured
+and the next rim again has framed immersed preparation. A clean second
+restoration lowering the count to 45 remains open.
+
+\section{Peripheral constraints on the attained exit}\label{sec:peripheral}
+\paragraph{The repaired belts.}
+The left-3 disk can meet the old retained belts. The punctured dual
+provides disjoint framed parallels for repair at each actual hit. Tubing
+through its parallels retains each signed based transport, although the
+existence proof does not locate the hits or count their multiplicities.
+The right-3 carries the repaired cuffs. In the common plumbing exterior
+one must distinguish filling the old sphere meridian from filling the
+old physical rim. On the native angular square, perforated at its two cap
+points, the gap generator \(t\) centralizes the angular longitude \(h\).
+In the developed product comparison the physical rim is \(t\) and the
+sphere meridian is \(ta^{-1}\), with \(a\) the native through-rim.
+The slope \(t=1\) for the actual restoration returns the 45-cuff group
+\(P_j\) after deletion of retained belt \(j\). The different slope
+\(ta^{-1}=1\) restores the angular cuff relation. This is the actual
+plumbing calculation of E107--E111 and accounts for the based
+interface maps as well as the absolute group.
+
+In each \(P_j\) an exact binary affine witness detects the missing
+commutator and both anchor words. The representation uses the free
+projection as linear part. For each translated petal take a coordinate,
+impose linear relator vectors and transport dependencies across the
+partial generator edges until the partial actions become isomorphisms
+of their subspaces. Pair complementary bases to complete the two
+linear automorphisms and evaluate all the original words directly.
+The duplicate has a separate integral affine witness with a primitive
+translation for its missing cuff. The prior first disk clears the
+original belt and must therefore hit each of the 46 retained belts;
+otherwise its first anchor would vanish in the corresponding paired
+omission. On the new exit, the actual regular-angle access of every
+prescribed rim is in the common outside of the plumbing and gives its
+anchor in every single-omission group. Hence any immersed horizontal
+disk on any one of the 46 prescribed rims must hit each of the 46
+repaired belts. The \(46^2\) lower bounds concern those rims and disks,
+including possible self-intersections of the disks.
+
+There is also an all-loop relation in the fixed-angle first cut. Let
+\(\mu\) be the duplicate waist, signed to have intersection one with
+its positive through-loop, and let \(h\) be the angular longitude.
+The integral representation takes any fixed-angle loop \(\beta\) to a
+translation \(v(\beta)\), since its free projection in the transverse
+ball is trivial. The translation of \([h,\beta]\) equals
+\((T(h)-I)v(\beta)\), where \(T(h)\) is the linear action. The cut-open
+surface sweeps angularly away from the omitted cuff, so its homology
+lies in the kernel of this additive map. That subsurface is connected
+and its homology maps onto the kernel of intersection with the
+nonseparating waist. Evaluating at the positive through-loop gives
+\[
+ \operatorname{trans}(\rho([h,\beta]))=(\beta\cdot\mu)D,
+\]
+with \(D\) the primitive nonzero integral vector of E113. This tests
+arbitrary transverse paths, including those through other tunnels.
+Zero algebraic intersection leaves this detector zero. The first
+changed cap band, a zero-twist band between opposite row-1 and row-3
+caps, has a separate nontrivial word in the repaired omission group.
+
+\begin{proposition}[Peripheral criterion for a once-dual]\label{prop:axis}
+Let a framed interior sphere in a four-manifold with two product
+boundary components \(S^1\times\Sigma_i\) have exterior group
+\(G=\langle P,t\mid [h,t]=1\rangle\) and meridian \(z=ta^{-1}\) for
+\(h,a\in P\). Suppose the two physical angular longitude classes can
+be conjugated into \(P\), one equals \(h\) up to conjugacy, and under
+a homomorphism from \(G\) to an abelian group the two classes form
+independent basis elements. If \([h,a]\ne1\) in \(P\), no proper
+immersed disk with boundary on either component meets the sphere in
+exactly one transverse preimage.
+\end{proposition}
+\begin{proof}
+The HNN tree has vertices the left cosets of \(P\) and edges the left
+cosets of \(\langle h\rangle\); the basic edge \(e\) runs from \(P\)
+to \(tP\). The two edge inclusions are the same embedded subgroup.
+Because \(zP=tP\), the edges \(z^ne\) concatenate to a line, with
+vertices distinguished by stable-letter exponents. This is the axis
+of \(z\). If a conjugate \(k\) of an angular generator commuted with
+\(z\), it would preserve its axis. It fixes a vertex of the tree,
+being conjugate into \(P\), so it fixes the projection of that vertex
+to the axis. An isometry of a line commuting with a nonzero translation
+and fixing a point is the identity. Thus \(k\) fixes both \(e\) and
+\(ze\), giving \(k=h^r=zh^sz^{-1}\). In the abelian target the other
+angular class is independent of \([h]\), while for the own positive
+unit \(r=s=1\). The negative unit gives \(r=s=-1\). The latter cases
+force \(z\) to commute with \(h\), hence \([h,a]=1\) in the embedded
+base subgroup, a contradiction.
+
+The boundary of a disk in the stated class commutes with its angular
+longitude because it lies in the boundary product. Puncturing the
+parameter disk at the one transverse preimage gives an annulus in the
+sphere exterior, conjugating the rim to \(z^{\pm1}\). This supplies the
+excluded angular conjugate even when the disk has self-intersections
+away from the sphere.
+\end{proof}
+
+\paragraph{Angular spheres and a specified sum.}
+For each of the 46 repaired belts, frame two parallel caps and join
+with the long waist annulus. The resulting sphere is primitive in the
+ordinary remainder group in the duplicate case. Its exterior has the
+group in Proposition~\ref{prop:axis} with \(P=P_j\) and
+\(z=ta^{-1}\). Replacing the core by the two caps gives meridians
+\(ta^{-1}\) and \(hah^{-1}t^{-1}\) with the actual rooted paths, and
+the long annulus identifies them with opposite orientations
+transported along \(h\). The ambient abelianization contains both
+angular classes as a basis, and the omitted cuff is \([h,a]\ne1\).
+The proposition applies to arbitrary rims on either physical cut, even
+with extra intersections with the repaired belt.
+
+For two specified row-one angular spheres use the shallow untwisted
+angle-zero guide with the common root and both accesses on the
+minus-foot side. In the simultaneous omission group \(P_{44}\) the
+two long annuli give \([h,t_1]=[h,t_2]=1\). The tube identifies their
+oriented meridians \(t_1a_1^{-1}=t_2a_2^{-1}\), with the same based
+transport. Eliminating \(t_2\) yields
+\[
+ B=P_{44}/\ncl{[h,a_1^{-1}a_2]},\qquad
+ G=\langle B,t\mid [h,t]=1\rangle,\qquad z=ta_1^{-1}.
+\]
+Here the two omitted cuffs become equal. The independent affine
+calculation of E122 gives their common value as a nonzero translation.
+The same axis criterion excludes this particular sum. A different
+relative guide, reversed input orientation, or a connection between
+physical cuts changes the relation. General embedded duals and direct
+embedded three-bodies are still open. None of these preparations
+certifies compact clearance of the specified puncture or a native
+fixed-level move.
+
+\section{Proof records and primary passages}\label{sec:sources}
+\begin{itemize}
+\item The end maps and orientation are in E01 and E06, with the whole
+annulus in E21 and E22. The imports are \href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kervsmoo.pdf#page=5}{Kervaire, Theorem~3},
+and \href{https://webhomes.maths.ed.ac.uk/~v1ranick/surgery/hcobord.pdf#page=112}{Milnor, \S9, Theorem~9.1 and Propositions~A and C(1)}.
+E02, E03 and E05 give the height and theorem controls. E27 and E28 treat
+the actual compression and the fixed-boundary lemma.
+\item E10, E17 and E18 give the general marked cocore proof and replay;
+E13 gives the permutations, and E23--E26 the based generators and
+placement. See \href{https://msp.org/agt/2016/16-2/agt-v16-n2-p11-p.pdf}{Borodzik--N\'emethi--Ranicki, \S2 and Corollary~2-23}
+for the absolute and horizontal half-handle effects. E33 and E34 check
+the registered band in the actual collars. E44 and E45 give the filled
+remainder comparison. E51, E60 and E68--E70 give the finite band sequence,
+framed recognition premise, and group repair.
+\item E74, E77, E87, E91, E95 and E97 give the preparation and isotopy;
+E92 and E98--E100 replay the signed balance, Dax and actual inverse band.
+The source uses are \href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hirsch.pdf#page=25}{Hirsch, Theorem~5.7}
+for the framed relative immersion,
+\href{https://www.maths.gla.ac.uk/~mpowell/s00029-025-01069-y.pdf#page=8}{Powell--Ray--Teichner, \S1.3}
+for the local push-off formula,
+\href{https://people.mpim-bonn.mpg.de/teichner/Math/ewExternalFiles/Spheres-with-duals-in-4D-DMJ-TO-RESUBMIT-feb-1-2021-rob.pdf}{Schneiderman--Teichner, \S\S2.E and 3.B}
+for the geometric Norman operation, and
+\href{https://ems.press/content/serial-article-files/48905}{Kosanovi\'{c}--Teichner, p.~800, Theorem~C and \S4}
+for the nonempty criterion and the unaugmented disk-isotopy obstruction.
+\item E101--E107 and E110--E118 check the attained frontier, based repairs,
+all omissions and the waist. E119/E120 and E121--E124 give the individual
+and joined sphere exteriors. For the HNN tree the checked primary passage
+is \href{https://webusers.imj-prg.fr/~pierre.fima/Documents/HTGroupsActingOnTrees.pdf#page=13}{Fima--Le Ma\^itre--Moon--Stalder, \S2.5}.
+\end{itemize}
+\end{document}

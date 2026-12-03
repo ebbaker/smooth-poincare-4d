@@ -32,17 +32,68 @@ the held word is the identity and the two partners have traces \(4\) and \(1\). 
 
 For the eight mounted pairs there is also a lower bound on leaving and returning to the common relator. In the fitted ordered basis let \(A\) denote the common slot of each pair. The partners have equal exponent rows, independent modulo two of the row of \(H\), and they are distinct up to signed conjugacy in \(Q_H\). Thus their held distance is infinite by Theorem~\ref{acp:area:held}. With zero or one product in \(A\), every product in the partner would use a signed conjugate of \(H\); with two, Lemma~\ref{acp:two-returns} would construct a finite held path. Consequently every joining path has at least three products in \(A\). Proposition~\ref{acp:four-returns} gives at least six products in total for the join. Keeping both recorded two-product arms in full, a concatenation in that marking therefore costs at least ten. These bounds concern the three native and five E31 middle pairs individually. The \ownerrecord{14_andrews_curtis_and_handle_presentations/research-progress/handoffs/TO_SPB_EIGHT_MOUNT_COST_20261202.md}{mount-by-mount comparison} identifies the common slot and both exponent rows for each pair.
 
+\subsection{The tag-168 middle comparison}
+At native tag 168 the common relator is in zero-based slot 1. The
+source fit is \((x,y)\mapsto(y,xy^{-3})\), and the target retains
+its original order and signs. From their respective ends the two
+recorded arms have schedules \(0+,1-\) and \(1+,0-\). In logical
+order \((A,B)=(1,0)\), the exponent rows of the common word and
+the two partners are \((1,-3)\) and \((-1,2)\), respectively.
+The original held quotient distinguishes the partner traces by
+\(1\) and \(0\) over \(\mathbb F_{11}\).
+
+The six-product comparison in this fitted marking has exactly 22
+remaining candidate systems. Beginning with the 82 cases admitted
+by the row and held tests, the oriented surface tests exclude 36
+using degree-one connected genus-one surfaces, four using
+degree-two connected genus-one surfaces, and twenty using exposed
+six-boundary planar tests. This gives six signed cases of
+\(ABAABA\), eight of \(ABABAB\), and eight of \(BABABA\).
+For each case all six products and both terminal conjugacies must
+hold on the same intermediate words. Thus a solution gives an
+ordered based ledger and its inverse. The bounded midpoint search
+excludes the tested 25-conjugator alphabet on the two three-step
+halves. The unrestricted systems remain open. On the fixed arms
+a solution attains ten products including the arms. If every system
+is inconsistent, parity raises that lower bound to twelve on these
+same arms.
+\ownerrecord{14_andrews_curtis_and_handle_presentations/02_six_product_paths/manuscript/six_product_paths.tex}{Six-product manuscript},
+\ownerrecord{14_andrews_curtis_and_handle_presentations/02_six_product_paths/notes/B02_NATIVE_SIMULTANEOUS_EQUATIONS_20261202.md}{literal systems}, and
+\ownerrecord{14_andrews_curtis_and_handle_presentations/02_six_product_paths/reviews/E04C_NATIVE_RESIDUAL_20261202.md}{independent replay}.
+
 \section*{Outstanding questions}
 \addcontentsline{toc}{section}{Outstanding questions}
 \paragraph{Can changing the first relator shorten a longer path?}
-Corollary~\ref{acp:chains:ordered} settles the threefold commutator in either orientation. For \(k=4\), six and eight are the possible costs in the fixed ordered basis. Lemma~\ref{acp:two-returns} excludes every saving along a path that multiplies the returning slot exactly twice. Six products also admit the alternating order \(ABABAB\) modulo two. Determining whether any six-product order realizes the two actual words requires further information about the successive relators. The graph with free simultaneous basis changes has its own endpoint minimization.
+Corollary~\ref{acp:chains:ordered} settles the third power in both
+signs, and Proposition~\ref{acp:positive-four} settles the positive
+fourth power. The longer question in this fixed graph is the growth
+of the first-slot return \(r(k)\) of Section~\ref{acp:longer}.
+The graph with free simultaneous basis changes has its own
+endpoint minimization.
 
 \paragraph{When does a projected lower bound give a construction?}
 The edge-chain bound forgets the order of factors and their individual whiskers. For a given positive comparison, one can ask whether a minimizing chain has a lift to an annular diagram with precisely those faces and both prescribed boundary words. A chain together with its signed ordered factorization would give an elementary ledger. A discrepancy at the word level identifies what the projection lost.
 
 \paragraph{Which geometric input is still needed?}
-For the native sphere a useful next input is an authenticated final-\(y\) move stream or a changed two-word intermediate presentation outside the eight mounted comparisons. Positive data must reach the exact endpoint under inverse replay. The full ordered belts, neighborhoods, closing maps and the native cut require the separate maps of Section~\ref{acp:geom:section}. Passing from one specimen to a theorem for every smooth homotopy four-sphere would first require a suitable smooth presentation model for each sphere and a justified recognition argument on that model. No such coverage is assumed in the algebra above.
+For the native sphere a useful next input is an authenticated
+final-\(y\) move stream, a solution of a tag-168 system, or a
+different intermediate presentation with both words fitted.
+Positive data must reach the exact endpoint under inverse replay.
+The full ordered belts, neighborhoods, closing maps and the native
+cut require the separate maps of Section~\ref{acp:geom:section}.
+Passing from one specimen to a theorem for every smooth homotopy
+four-sphere would first require a suitable smooth presentation model
+for each sphere and a justified recognition argument on that model.
 
 \medskip\noindent\textit{Provenance.} Draft of 2 December 2026 for Edward B. Baker III. The exact example in Theorem~\ref{acp:chains:family} is derived in this draft. The specimen inputs and their independent checks belong to SP4-SPB R08--R11, CERT E06, E23--E24, E31--E64, NSV's signed quotient comparisons, and the SHC fixed-cut investigation. Checkout \texttt{cf64966} with the dated working-tree returns. The selected lead was Astra/ultra and the bounded assistants were configured as Sol/ultra. The served variants and reasoning effort were unavailable. The companion source index and register give the inspection level and proof status. No Lean verification is claimed here.
 
 The continuation at checkout \texttt{25a39d80} supplies Lemma~\ref{acp:two-returns}, Proposition~\ref{acp:four-returns}, the sharp \(|k|=3\) distance and their application to the eight fixed mounts. The \ownerrecord{14_andrews_curtis_and_handle_presentations/reviews/E03_SIX_PRODUCTS_REPLAY_20261202.md}{E03 replay} and \ownerrecord{14_andrews_curtis_and_handle_presentations/reviews/E05_OUTER_EDGE_AND_TWO_RETURNS_20261202.md}{E05 signed replay} cover the algebra. The surface search in the supporting record reached its cap; the proof uses the exact outer word identities.
+
+The 3 December 2026 revision integrates the replayed ACG growth and
+exit estimates, ACS fourth-power result and tag-168 reduction, and
+the ACM marked-trace comparison. Its input is checkout
+\texttt{39b1738b} with the respective child registers and dated
+proof records. The editorial request selected GPT-6.2 Sol at ultra
+effort. The runtime identifies GPT-6 Codex. Independently served
+variant, reasoning effort and tier are unavailable. This integration
+preserves the cited project and finite-check statuses.

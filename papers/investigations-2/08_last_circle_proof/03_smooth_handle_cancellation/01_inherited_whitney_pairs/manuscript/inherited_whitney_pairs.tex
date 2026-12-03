@@ -1,0 +1,168 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.07in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\setlength{\emergencystretch}{2em}
+\title{Whitney moves on an inherited pair and the exterior of a compression disk}
+\author{Drafted for Edward B. Baker III}
+\date{Working draft, 3 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An inverse finger move on a transported parallel has two independent requirements:
+the translated Whitney disk must carry the prescribed framing, and its entire
+motion must miss the disk reserved for a later compression. We compute both
+exterior groups obtained by restoring the local tangle to a common outside.
+For a fixed radial truncation this gives a necessary and sufficient test
+for replacing the reserved disk by a framed immersion clear of the motion
+and the stationary cap. We explain where this test enters the last handle
+pair of the signed minus Miller--Schupp trace.
+\end{abstract}
+
+\section{The parallel and its inverse}
+Work in an oriented smooth four-dimensional middle level of a five-dimensional
+trace, with compact supports disjoint from the prescribed puncture and end
+collars. In the native example the old lower belt is \(A=Z'_1\), the upper
+attaching sphere is \(B=B'_y\), and \(T=T_y\) is auxiliary. The framed target
+\(C=C_3\) meets \(A\) once positively and \(T\) in two positive points
+and one negative point. The parent construction fingers \(B\) to \(B_1\)
+and gives a common transverse torus \(F\) for \(B_1,C\). An immersed disk
+\(D\) on a longitude of \(F\) has a fixed radial annulus, relative normal
+framing, and a single positive point on a rim torus \(L\). The proposed cap
+\(P\) for a fiber of \(L\) is a punctured parallel of \(B_1\) joined by an
+annulus. Clearing \(P\) must preserve the rim point and the seams of both annuli.
+
+In coordinates \((x,y,u,v)\) the original finger has moving sheet
+\((x,1-x^2,u,0)\) and stationary sheet \((x,0,0,v)\). On an adapted
+parallel \(v=a>0\) the lens between \(y=0\) and \(y=1-x^2\), \(u=0\),
+has opposite corners at \(x=\pm1\). Its Whitney section \(\partial_u\)
+extends over the lens. A strip can thus move across it, thickened by less
+than \(a/3\) in \(v\), clear of the original moving sheet. For an explicit
+collared movie reflect and translate the ordinate. In the moving sheet use
+\[
+ y_t=1-(1-t)\rho(u)\beta(x),\qquad \beta(x)=(2-x^2)\theta(x).
+\]
+Take \(\rho=1\) near zero and zero near the outer edge, and \(\theta=1\)
+through \(|x|\le1.1\), decreasing smoothly to zero by \(|x|=1.4\).
+On the stationary sheet the two roots coalesce at \(t=1/2\). The endpoint
+is the split two-disk tangle. The movie is fixed on the boundary and moves
+only the parallel relative to the stationary sheet. This is the framed
+inverse in the local model of Powell and Ray, \href{https://people.math.ethz.ch/~dkosanovic/24-FS/DET-book.pdf}{\S11.2}
+and \href{https://people.math.ethz.ch/~dkosanovic/24-FS/DET-book-chapter-15.pdf}{\S15.1}
+of \emph{The Disc Embedding Theorem}.
+If a sheet of \(D\) meets the interior of the original lens transversely,
+then \((u,v)\) restrict to coordinates on it there. Consequently each
+sufficiently small translated lens still meets that sheet. The relative
+framing of the lens alone gives no clearance from \(D\).
+
+\section{The two groups at a fixed cut}
+Suppose the native placement admits a closed rounded product ball \(K\) about the full collared movie.
+Its only sheet traces are the indicated proper strips of \(C,P\).
+It misses \(B_1,F,L\), both annulus seams, the radial germ and the protected
+charts. If the cap is omitted, both the boundary complement of the single
+unknotted \(C\)-disk and its complement in \(K\) have group \(\Z\) on the
+same meridian. Van Kampen shows that deleting \(K\) preserves the group of
+the three-sheet exterior of \(B_1,C,F\). In the one-disk product chart the
+portion of \(D\) in the ball is compact and separated from the \(C\)-disk.
+A radial outward flow, cut off near that disk and beyond the exterior
+collar, pushes this portion out of \(K\), preserving its self-intersections,
+normal framing and radial germ. The stationary part of \(P\) in the outer
+collar can still meet the transported disk.
+
+Now cut off the entire rim at a common radius within the fixed radial
+annulus. The outgoing circle \(\ell\) lies on an exposed smooth face and has
+a specified short outward continuation. Remove the closed support \(K\)
+and the whole stationary outside of the cap, as well as the protected sheets
+and charts. Write \(O\) for the resulting exterior, \(H=\pi_1(O)\) in
+the component and basing of \(\ell\). Restore the interior of \(K\) with
+the cap deleted in its fingered state to obtain \(Y_+\), or in its split
+state to obtain \(Y_-\).
+
+\begin{theorem}
+Let \(w\in H\) be the image of the commutator of the two seam meridians
+with the basings of the mixed finger. Then the outside inclusions give
+\[
+ \pi_1(Y_-)\cong H,\qquad
+ \pi_1(Y_+)\cong H/\langle\!\langle w\rangle\!\rangle .
+\]
+In the spin exterior of the native construction, with the old proper disk
+and fixed spin boundary frame, there exists a proper framed immersed
+replacement off \(K\) and the entire outside cap, with the original annulus
+and its rim intersection, precisely when \([\ell]=1\) in \(H\).
+\end{theorem}
+\begin{proof}
+The seam is the exterior of a split unlink. Its group is free on two
+meridians. The split disk exterior gives exactly this free group by cutting
+along the separating three-ball. The ordinary mixed finger in the other
+ball imposes commutation of the based meridians, by the finger complement
+calculation of Powell and Ray, \S15.1. Taking the two pushouts proves
+the assertions about the outside maps, even when the seam does not
+inject into the outside; the image of the commutator can already vanish in \(H\).
+The old disk therefore proves only that
+\([\ell]\in\langle\!\langle w\rangle\!\rangle\). In the isolated model
+the commutator is nontrivial in the free seam group, so a collar replacement
+of every disk map would already fail there.
+
+A replacement truncated at the prescribed face fills \(\ell\) in \(O\).
+Conversely use a nullhomotopy after the prescribed outward continuation,
+push its remaining body into the interior, and apply relative general
+position. This gives a proper immersion with ordinary double points and
+the required germ. The common boundary spin frame and the tangent boundary
+turn fix the relative normal Euler parity to that of the old framed disk.
+Interior kinks change the relative Euler number by two with either sign.
+Correct it to zero and reattach the literal annulus. The whole rim was
+excluded at the cut, so its single incidence survives.
+\end{proof}
+
+\section{From a clean cap to cancellation}
+Suppose the original transverse \(B,C\) have \(r\) points of each sign.
+Their algebraic intersection vanishes since \([B]=[C]\) and \(C^2=0\).
+Each of \(n\) mixed fingers adds one of each sign. The parallel inherits
+all \(2(r+n)\) points and the joining annulus adds none. A supported
+successful inverse subtracts one of each sign. Even removing all \(n\)
+inherited pairs would leave the \(2r\) old points.
+
+If \(P\) can be made embedded and clear with the extending conormal and
+its full compression support off the protected objects, compressing \(L\)
+turns a torus into an embedded square-zero sphere meeting \(D\) once.
+The compression preserves its homology class and misses the unique
+incidence. At a double point of sign \(\epsilon\) of \(D\), tubing one
+branch into a parallel of the dual oriented to meet \(D\) with sign
+\(-\epsilon\) removes the point.
+The relative push-off square changes by \(-2\epsilon\) and the signed double
+count by \(-\epsilon\), so the relative normal Euler number remains zero.
+The normalized disk compresses \(F\) to an embedded common transverse
+sphere for \(B_1,C\). They are homotopic in the protected simply connected
+level. Gabai's Theorem 1.2 \cite{Gabai2020LightBulb} gives their smooth isotopy, and the oriented
+normal products match since \(\pi_2(SO(2))=0\). The single positive
+\(A,C\) point now cancels the adjacent handles by Milnor's Theorem 5.4 \cite{Milnor1965HCobordism}.
+A punctured Poincar\'e spin and a punctured Higman-group homology sphere
+retain their respective nontrivial groups, so such a product to the
+standard end cannot hold on either control.
+
+For the native input the ordered factor spellings, embedded first guide,
+transition to the prescribed parallel and exterior word for \(\ell\)
+are still missing. The three intersections of \(C\) with \(T\) give no
+inventory of \(B\cap C\). No native inherited pair has yet been removed
+by this construction.
+
+\paragraph{Sources and evidence.}
+This exposition uses the SHC common-torus construction at
+\texttt{094e9818e098} and IWP R01--R04, including the E05, E09 and E12
+readings at editorial checkout \texttt{39b1738b7057}. The accompanying
+source index identifies the checked passages in Powell and Ray, Gabai,
+Milnor, and Kasprowski, Powell, Ray and Teichner on relative normal Euler
+number. Written with OpenAI Codex assistance. The exact serving variant
+and realized effort for the integration were unavailable.
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

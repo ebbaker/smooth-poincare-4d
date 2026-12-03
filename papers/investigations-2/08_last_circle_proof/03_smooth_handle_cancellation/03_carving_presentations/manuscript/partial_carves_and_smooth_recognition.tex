@@ -1,0 +1,223 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.07in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\setlength{\emergencystretch}{2em}
+\title{Partial carves, boundary duals, and recognition of a punctured homotopy four-sphere}
+\author{Drafted for Edward B. Baker III}
+\date{Working draft, 3 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the split Hopf-pair construction of an abstract carving presentation
+we determine which closed smooth type a partial exterior detects. With one
+pair, recognizing either singly carved exterior suffices to recognize the
+original coordinate puncture. We identify the corresponding disk products
+on a signed Miller--Schupp trace, distinguish the two capped knot exteriors
+by their peripheral groups, and locate the missing comparison between the
+upper and lower carvings.
+\end{abstract}
+
+\section{Capping a partial exterior}
+Let \(M\) be a closed oriented smooth homotopy four-sphere, and let \(P\)
+be the complement of the interior of an oriented coordinate four-ball
+with extending collar. Write \(H=S^2\times S^2\),
+\(F_u=\#^u H\), \(F_0=S^4\). In Gabai's abstract presentation one attaches
+\(k\) split, zero-framed Hopf pairs to \(P\). A diffeomorphism of the
+stabilized punctures transports the ordered cocore disk products to the
+standard presentation space. Carving these very products recovers \(P\)
+\cite[Def.~13.11, Rmk.~13.12, Thm.~13.13]{Gabai2024PseudoIsotopies}.
+The existence theorem allows the carved handles to cross the attached ones.
+An ambient diagram in the standard four-sphere requires further placement
+data, as in Gabai's Definition 9.1.
+
+\begin{theorem}
+Carve any subcollection of the transported products. Let \(u\) count intact
+pairs and \(v\) pairs with one surviving handle. Denote the resulting compact
+exterior by \(E\), and the corresponding canonical exterior on the standard
+input by \(E_0\). In the oriented smooth category
+\[
+             E\cong E_0\quad\Longleftrightarrow\quad M\#F_u\cong F_u .
+\]
+In particular \(u=0,v=1\) detects the original smooth type by comparing
+a single compact exterior with \(S^2\times D^2\).
+\end{theorem}
+\begin{proof}
+Pull back by the transporting diffeomorphism. In a handle
+\(D^2_z\times D^2_w\), carving a product of \(\{0\}\times D^2_w\)
+leaves an annulus times \(D^2_w\), which is a collar of the attaching
+solid torus. Flatten it there, retaining the other handle's product.
+An intact pair adds a punctured \(H\): the two factor spheres have the
+zero-framed Hopf plumbing and its complement in \(H\) is a bidisk.
+A lone zero-framed unknot adds \(S^2\times D^2\) by boundary sum.
+A completely undone pair only changes a collar. Put
+\(Z=M\#F_u\). For \(v>0\) the result is the interior connected sum
+\(Z\# X_v\), where \(X_v=\natural^v(S^2\times D^2)\).
+For \(v=0\) it is a coordinate puncture of \(Z\).
+
+Cap \(X_v\) by \(C_v=\natural^v(S^1\times D^3)\). The canonical
+cap gives \(S^4\). Every transported gluing gives the same closed
+type by Laudenbach and Po\'enaru's Theorem A
+\cite{LaudenbachPoenaru1972Handlebodies}. The connected-sum ball can
+be taken off the gluing, so \(E\cong E_0\) identifies \(Z\) with \(F_u\).
+For \(v=0\), take a boundary sum on both sides with a fresh \(X_1\) in
+matched boundary three-balls and apply the preceding argument. Conversely
+an oriented closed diffeomorphism identifies the punctures after aligning
+slightly enlarged coordinate balls by Palais's disk theorem
+\cite[Thm.~B]{Palais1960Extending}. Extend over each of the identical
+local summands. The same adjustment at \(u=0\) restores the originally
+prescribed puncture collar.
+\end{proof}
+
+A useful sufficient input at \(u=0,v=1\) is a four-dimensional diagram
+for the \emph{entire} \(E\) with a standard zero-handle and just one
+two-handle. The boundary \(S^1\times S^2\) forces its knot framing to be
+zero by first homology. Property R makes the attaching knot an unknot
+\cite[Cor.~8.3]{Gabai1987FoliationsIII}, hence \(E\cong S^2\times D^2\).
+If an intact pair survives, the theorem detects the correspondingly
+stabilized closed type. On the one-stably standard example below this
+comparison already holds for every \(u\ge1\).
+
+\section{The second disk in an identified first exterior}
+In the one-pair case let \(X=P\natural(S^2\times D^2)\). On its boundary
+the belt knot \(k=\{p\}\times S^1\) has the geometric boundary dual
+\(G=S^2\times\{q\}\). Let \(U\) be the surviving cocore with its
+parametrized boundary and oriented framing. The disk classification of
+Kosanovi\'c and Teichner (\href{https://arxiv.org/abs/2209.12015}{Theorems
+1.5 and 1.14}) applies to neat smooth embedded disks in this \(X\).
+Here \(\pi_1X=1\), \(\pi_2X=\Z[G]\), and hence the quotient of \(\pi_2X\)
+by the dual vanishes. The nonidentity group-ring terms in the disk
+classification vanish too. Its remaining integer is \(e_U/2\), where
+\(e_U\) is the relative Euler number against the boundary framing of \(U\).
+The generator changes \(e_U\) by two. Thus two such disks inducing the
+same oriented framing are isotopic relative to the parametrized boundary.
+The isotopy extends over the reglued first product by collar straightening.
+A further prescribed interior collar requires control of the support.
+The result presupposes an identified first exterior.
+
+For comparison, on the punctured spin of the Poincar\'e sphere the
+binary icosahedral group has one nonidentity involution, and the neat
+disk Dax target here is \(\Z/2\). The universal cover contributes rank
+238 to the quotient by the boundary dual: its closed Euler characteristic
+is \(120\cdot2\), and it is simply connected. The neck spheres generate
+the degree-three homology after the boundary summands are attached.
+Their translated Dax images \(g+g^{-1}\) vanish in the involution
+quotient (Kosanovi\'c and Teichner, Thm.~3.17, Lem.~3.22 and
+Cor.~4.14). For the Higman presentation thickening the group \(J\)
+is torsion free and the neat Dax target vanishes, whereas the dual
+quotient contains \(H^2(J;\Z[J])\ne0\) by duality in the contractible
+universal cover of the thickening. Vanishing would split off the
+finite free top chain module of its two-dimensional aspherical
+presentation complex and force the nontrivial perfect group \(J\)
+to be free. The two controls identify different uses of simple connectivity.
+
+\section{The two plumbings on the signed trace}
+In the named one-stabilization presentation, the middle level is
+\(Y=S^2\times S^2\). The actual lower pair is the belt \(A\) with its geometric dual \(C_3\).
+The upper pair is the carried attachment \(B\) with its geometric dual \(T\).
+Both have one positive transverse intersection. Use the actual inverse-surgery
+framings on \(A,B\). Take the upper crossing ball off \(A\), the lower
+ball off \(T\), and both off the protected collars.
+For either transverse ordered pair \(S,R\) of square-zero spheres take
+a crossing ball adapted to the two oriented normal products. The clipped
+spheres are framed proper disks. On the outward face of the punctured
+level the boundary link has linking number \(-1\) with both framings zero:
+reversing the ball boundary reverses linking, and reversing both circles
+leaves it unchanged. In the opposite gluing direction the attaching link
+is the positive zero-framed Hopf pair.
+
+Inverse surgery on \(S\) replaces its tube by \(S^1\times D^3\).
+Inside the plumbing the part of the \(R\)-tube left over is a bidisk.
+Its gluing to \(S^1\times D^3\) along \(S^1\) times a disk face is
+the product one/two cancellation, giving a smooth ball after rounding.
+Consequently the joint upper and lower carves are the actual punctures of
+\(M\) and \(S^4\), respectively. The local surgery ball supplies its own end collar; aligning
+its enlarged chart with the prescribed end chart restores the marked puncture.
+The single upper exterior obtained by
+carving the disk from \(B\) is diffeomorphic to \(Y-\operatorname{int}\nu B\):
+restoring the crossing ball with the \(B\)-tube removed attaches a
+collar of a disk face in each meridional slice. It follows that
+recognizing this particular exterior suffices by the first theorem.
+
+In the exterior drilled along \(A,T\), the marked meridians are
+\[
+ Q=\langle x,y\mid yx^2y^{-1}=x^3\rangle,\qquad
+ m=x^{-1}y^2xy^{-3},\qquad y.
+\]
+The nine-hit upper sphere has five positive and four negative \(A\)-points,
+and one positive \(T\)-point. Keep the upper cap germ with its one \(T\)-point
+and no \(A\)-point. A replacement disjoint from the punctured spectator
+with just one \(A\)-point would, on recapping, produce a meridional
+annulus identifying \(m\) and \(y\) up to sign and conjugacy. Their
+cyclic stable-letter lengths are five and one, so this move fails. The
+three-point construction for \(C_3\) allows three \(T\)-points in order
+to keep just one \(A\)-point. Subsequently the reciprocal three-factor
+spelling in the relative handle manuscript produced \(B_3\) with three
+\(A\)-points and one \(T\)-point. The nine-hit representative below
+remains the one defining the chosen planar surface. The two cut-and-cap identifications still
+require a common placement, including the full spectator and the original
+collar, before a band in one diagram defines a slide in the other.
+
+\section{The surface left by the nine intersections}
+In the upper plumbing the old \(A\) has nine transverse normal disks.
+The complement \(L\) of these disks in \(A\) is a connected planar
+surface with nine boundary components in the upper puncture \(P_R\).
+Its boundary is the zero-framed unlink. Drill both the nine \(A\)-fibers
+and a smaller interior tube of \(T\). In the base let \(F_0\) be a disk
+with the nine small disks removed and \(J\) an annular collar on its outer
+boundary, left by the \(T\)-drill. The plumbing exterior is
+\[
+ ((F_0\cup J)\times D_y)\ \cup_{J\times D_y}\ (J\times S^2_y).
+\]
+The map from the overlap to the second piece is an isomorphism on
+fundamental groups. On the seam the \(y\)-circle of \(F_0\times S^1_y\)
+is killed by the complementary disk wing, leaving the same nine
+based meridians of \(F_0\). Thus the map from the unlink exterior in
+the seam to the drilled plumbing induces an isomorphism. Gluing this
+piece back when computing the drilled \(A,T\) exterior and applying
+van Kampen gives \(\pi_1(P_R-\nu L)=Q\).
+A collar push of a connected orientable planar spanning surface can be
+put at one minimum and eight saddles. Its exterior, relative to the
+simply connected inner core, acquires one generator and eight relations.
+The meridian has infinite order by the relative normal-disk Thom
+isomorphism: the core carries the original two-cycles off the surface.
+Its group is therefore \(\Z\). This excludes a boundary push for \(L\).
+On the two controls such a push has group \(G*\Z\) for the original
+end group \(G\); noncyclicity alone would decide nothing there.
+
+Cap the nine seam circles with disjoint trivial disks in the replacement
+ball. Its drilled group again receives the seam \(F_9\) isomorphically.
+The upper capped knot has group \(Q\) with meridian \(m\); lower surgery
+on \(A\) gives \(T\subset S^4\) with group \(Q\) and meridian \(y\).
+The length distinction survives arbitrary changes of group identification.
+Indeed for every automorphism \(\alpha\) the powers \(\alpha(x)^2\)
+and \(\alpha(x)^3\) are conjugate, forcing \(\alpha(x)\) to have zero
+translation length on the Bass--Serre tree. Applying the same fact to
+\(\alpha^{-1}\) preserves all elliptic subgroups. At a vertex the two
+edge orbits have incomparable stabilizers \(2\Z\) and \(3\Z\).
+The original cocompact tree is strongly slide-free and the pulled-back
+tree reduced. Forester's rigidity theorem
+(\href{https://doi.org/10.2140/gt.2002.6.219}{Cor.~1.3}) identifies the unit-edge
+trees equivariantly. A homeomorphism of the compact knot exteriors
+must send the meridian to a conjugate up to inversion, which preserves
+length. Hence the two exteriors are not homeomorphic. This distinguishes
+the embedded knots. The comparison leaves the smooth type of the ambient upper sphere open.
+
+\paragraph{Sources and evidence.}
+The accompanying source index identifies the primary passages and the
+register records independent readings E03, E07, E09, E11 and E13.
+The native embeddings use SHC E14, E17, E23--E24. This draft integrates
+CRV R01--R04 at \texttt{39b1738b7057} with OpenAI Codex assistance.
+The exact serving variant and realized integration effort were unavailable.
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

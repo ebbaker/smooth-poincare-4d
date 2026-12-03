@@ -161,3 +161,7 @@ The [reading draft and source guide](../manuscript/README.md) develop the assess
 ## Child ownership, 2 December 2026
 
 The inherited Whitney-pair, signed presentation and carving questions now have dedicated registers. [SP4-IWP](../01_inherited_whitney_pairs/research-progress/REGISTER.md) · [SP4-SPB](../02_signed_presentation_bridge/research-progress/REGISTER.md) · [SP4-CRV](../03_carving_presentations/research-progress/REGISTER.md). The assessed parent records E01–E32 keep their original identities. Return a supported move on the named trace to B14, an endpoint comparison to the named-sphere owner, or a class or universal simplification criterion to B05, according to the evidence. Each child’s register owns its future packets. [Navigation and activation prompts](../README.md#child-investigations)
+
+## 3 December 2026 · Manuscript integration
+
+The [parent manuscript](../manuscript/README.md) incorporates ACM’s attained three-point upper with its single positive auxiliary intersection. The [three companion manuscripts](../manuscript/README.md#companion-manuscripts) develop the results in the child registers. The original framed upper isotopy and universal cancellation remain open. This editorial entry preserves the earlier E22 nine-term certificate and its original hypotheses.

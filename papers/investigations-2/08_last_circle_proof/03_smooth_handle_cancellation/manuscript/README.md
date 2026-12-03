@@ -2,7 +2,7 @@
 
 [Read the manuscript (PDF)](../../../../../output/pdf/08_last_circle_proof/03_smooth_handle_cancellation/smooth_handle_cancellation.pdf) · [Edit the main LaTeX source](smooth_handle_cancellation.tex)
 
-Working draft for Edward B. Baker III, 2 December 2026. Sections 1–2 introduce signed versus geometric intersection, the universal filling criterion, and relative recognition on a parametrized puncture. Sections 3–5 derive the named cancellation, the two meridian bounds, and the remaining compression problem. Figure 1 shows the prescribed disk collar. Section 6 derives the parallel integrability criterion. The appendix collects the local framing calculation, the two group controls, and the finite search bounds.
+Working draft for Edward B. Baker III, revised 3 December 2026. Sections 1–2 introduce signed versus geometric intersection, the universal filling criterion, and relative recognition on a parametrized puncture. Sections 3–5 derive the named cancellation, the two meridian bounds, and the remaining compression problem. Figure 1 shows the prescribed disk collar. Section 6 derives the parallel integrability criterion. The appendix collects the local framing calculation, the two group controls, and the finite search bounds.
 
 ## Derivations and sources
 
@@ -19,16 +19,14 @@ The [parent investigation](../../README.md), [certificate construction](../../..
 
 The source baseline is `116de6f9c81dbc47cefe2097cef5842a14e3ef58` plus the subsequent [SHC register](../research-progress/REGISTER.md) through E32. Its pre-manuscript SHA-256 is `b1af908c34ec3eef8f36bafcda165d23f5698dae96a2eba3bc6a0f7e391d4868`. The series records working proofs, independent readings and requests for formalization in that register.
 
+## Companion manuscripts
+
+On the original level the sharp reciprocal spelling now gives an upper attachment with three belt intersections and one positive auxiliary intersection. Both constrained three-point minima are attained. Allowing the auxiliary count to change leaves the smooth singleton open. [Relative handle proof](../../../14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/manuscript/README.md)
+
+- [Inherited Whitney pairs and the disk exterior](../01_inherited_whitney_pairs/manuscript/README.md)
+- [Signed relator paths and partial fillings](../02_signed_presentation_bridge/manuscript/README.md)
+- [Partial carves and smooth recognition](../03_carving_presentations/manuscript/README.md)
+
 ## Build the reading copy
 
-From this manuscript directory with TeX Live and `latexmk` installed, run
-
-```sh
-repo=$(git rev-parse --show-toplevel)
-build_dir=$(mktemp -d)
-pdf_dir="$repo/output/pdf/08_last_circle_proof/03_smooth_handle_cancellation"
-export BIBINPUTS="$repo/references:$repo/papers/investigations-2/reviews:$PWD:"
-latexmk -pdf -halt-on-error -interaction=nonstopmode -outdir="$build_dir" smooth_handle_cancellation.tex &&
-  mkdir -p "$pdf_dir" &&
-  cp "$build_dir/smooth_handle_cancellation.pdf" "$pdf_dir/"
-```
+From the repository root, run `python3 tools/build_manuscripts.py 08_last_circle_proof/03_smooth_handle_cancellation`.

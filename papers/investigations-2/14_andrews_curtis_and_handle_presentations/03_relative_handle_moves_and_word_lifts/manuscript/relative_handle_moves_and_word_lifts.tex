@@ -1,0 +1,1031 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ad}[2]{{}^{#1}\!#2}
+\newcommand{\Area}{\operatorname{Area}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\norm}[1]{\lVert #1\rVert_1}
+\newcommand{\src}[1]{\textnormal{(sources #1)}}
+\DeclareMathOperator{\lk}{lk}
+\title{Relative Handle Moves and Word Lifts\\on the Signed Minus Miller--Schupp Trace}
+\author{Drafted for Edward B.\ Baker III}
+\date{3 December 2026\\Working manuscript with OpenAI Codex assistance}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+On the original oriented five-dimensional trace of the signed minus \(n=2\)
+Miller--Schupp specimen, the two-sheet exterior has group \(BS(2,3)\).
+The positive \(T\)-meridian has exact length three in conjugates of the
+\(A\)-meridian and its inverse. The length is realized by a smooth framed
+upper sphere on the original cut. A split birth, two upper slides and a
+mixed death return a single pair with belt signs \(+,-,+\), one positive
+point on \(T\), and identity maps in the carried end collars. A relative
+disk-embedding argument gives a locally flat Whitney move to a singleton.
+For a smooth move, explicitly placed donor-only secondaries remove the
+designated primary double points at the expense of twice their unsigned
+retained-core count. We compute scoped obstructions to clearing this count,
+including the exact cost of a straight framing box, based meridian tests
+for auxiliary corner spheres, and a height grading for the old diagnostic
+cap. The smooth minimum with \(T\)-crossings free remains one or three.
+\end{abstract}
+
+\section{The marked trace and its two word charts}
+The input is the original punctured, smooth oriented relative trace
+\(W\colon S^4\to M\) after cancellation of the isolated lower and upper
+pair \(Z'_2,B_x\). Its middle four-level before deletion of the protected
+ball is \(Y=S^2\times S^2\). Write \(A=Z'_1\) for the actual lower belt,
+\(B=B'_y\) for the original framed upper attachment, and \(T=T_y\) for
+the auxiliary sphere. All three have square zero,
+\(A\cap T=\varnothing\), \([A]=[T]\), and \(A\cdot B=T\cdot B=+1\).
+The initial nine \(A\)-feet are
+\[
+ 49^+,48^-,35^-,34^+,20^-,19^+,6^+,5^-,1^+ .
+\]
+There is one positive \(T\)-foot. The marked puncture and ordered end
+collars are held. Choices of bands and local products below may be made
+jointly within their stated placements. An external specification of a
+seam, attaching tube or closing chart requires an identification with that
+placement. The native handle and peripheral charts are recorded in
+\src{\ref{src:shc}, \ref{src:words}}.
+
+In the original lower \(0/1\) boundary the marked group is \(F(x,y)\), and
+the native old words are
+\[
+ r_1=x^{-1}y^2xy^{-3}=m,\qquad
+ r_2=x^{-1}yx^2y^{-1}x^{-2}.
+\]
+In the full lower comparison one also has the auxiliary attachments.
+After the lower slides their words are a conjugate of \(r_2^{-1}\) and
+the literal \(y\), respectively. Restoring the \(T_x\)-cap kills the
+first auxiliary word, and inserting the \(S^1\times D^3\) cradle at
+\(Z'_2\) preserves the seam generator. This gives the drilled middle group
+\[
+ Q=\langle x,y\mid yx^2y^{-1}=x^3\rangle,\qquad
+ (\mu_A,\mu_T)=(m,y)
+\]
+with the compatible basings of the native chart. Filling an oriented
+\(D^2\times S^2\) cap kills its rim. Reversing surgery at \(T\) while
+holding the \(A\)-drill preserves \(Q\) and gives reverse core \(y\).
+We use \(\ad{u}{v}=uvu^{-1}\), \(h(x)=0,\ h(y)=1\), and write
+\(\ell_a(g)\) for the least number of conjugates of \(a^{\pm1}\) with
+product \(g\). When a disk is transverse to a drilled sheet, puncturing
+at the hits gives such a product with the signed meridians and the actual
+whiskers. Conversely a product gives a disk map assembled from rim caps
+and whiskered strips. Embedded and framed realizations require the
+geometric constructions below.
+
+\section{Three intersections and the mixed return}
+
+\begin{theorem}\label{thm:return}
+On the original protected cut, the minimum of
+\(\#(A\pitchfork B')\) over framed representatives \(B'\) of the original
+upper class meeting \(T\) transversely once is three. There is a split even
+\(2/3\) birth, an old-side preparation, two upper slides and a mixed
+\(2/3\) death. The surviving upper is the born handle, after
+reorientation, with three points \(+,-,+\) on \(A\) and one positive
+point on \(T\). The relative handle numbers are \((1,1),(2,2),(1,1)\)
+and the presentation comparison gives identity maps in the carried
+ordered end collars.
+\end{theorem}
+
+\begin{proof}
+In the original \(Q\)-reading the factors at transitions \(6,5\) have
+product
+\[
+ D=\ad{y^{-1}x^{-9}}{m^{-1}}\ad{y^{-1}}{m}=x^3 .
+\]
+Indeed \(m^{-1}x^9m=y^3x^4y^{-3}=yx^9y^{-1}\), hence
+\(D=y^{-1}x^{-9}yx^9=x^3\). Next
+\[
+ \ad{y^3}{D^{-1}}m^{-1}=y^3x^{-4}y^{-2}x
+ =yx^{-8}=x^{24}yx^{-24}.
+\]
+It follows, with \(b=(x^{-24}y^2,x^{-24}y^2x^{-9},x^{-24})\), that
+\begin{equation}\label{eq:triple}
+ y=\ad{b_1}{m^{-1}}\ad{b_2}{m}\ad{b_3}{m^{-1}},
+ \qquad
+ y^{-1}=\ad{b_3}{m}\ad{b_2}{m^{-1}}\ad{b_1}{m}.
+\end{equation}
+Height makes every spelling of \(y\) in conjugates of \(m^{\pm1}\) odd.
+In the \(BS(2,3)\) presentation the two opposite cyclic stable-letter
+turns of \(m\) have intervening \(x\)-exponents \(1,-1\) and permit
+neither divisibility pinch. Thus its cyclic stable-letter length is five,
+while \(y\) has length one. Length is invariant under conjugation and
+inversion \cite[Definition 2.5 and Remark 2.6]{Clay}. This proves
+\(\ell_m(y)=3\). Puncturing any once-\(T\)-transverse upper and reading
+the \(T\)-rim in \(Q\) gives the geometric lower bound.
+
+For realization, in the reverse surgery chart use three signed normal
+\(A\)-disks and thin disjoint bands with the conjugators in
+\eqref{eq:triple}. The boundary of the banded disk is freely homotopic
+to the reverse core in the protected \(A\)-exterior. Relative general
+position gives an isotopy of these circles in dimension four. The
+space of pairs of distinct source points at one time has dimension three,
+so a generic homotopy avoids the diagonal. Truncate in the actual
+\(S^1\times D^3\) product and cap by a graph in \(D^2\times S^2\).
+The direction loop extends over a disk since \(\pi_1(S^2)=0\).
+Positive \(T\)-orientation gives the reversed factor signs on \(A\).
+If the resulting square is \(2j\), oriented resolution with \(|j|\)
+appropriately signed parallels of \(T\) corrects it and preserves the
+two incidence counts. A square-zero representative with \(T\)-degree
+one has class \([B]\) in the hyperbolic basis \([T],[B]\). The protected
+level is simply connected, so the two spheres are homotopic. The actual
+\(T\) is their common square-zero transverse sphere. Their germs can
+be matched there and Gabai's relative light bulb theorem applies to the
+homotopic spheres in this simply connected smooth four-manifold
+\cite[Theorem 1.2]{Gabai}. Isotopy extension acts on the attaching
+embedding away from the protected collar. The oriented normal framing
+transports, with uniqueness up to homotopy since \([S^2,SO(2)]=0\).
+Denote the result by \(B_3\).
+
+Choose the split birth \((U,V)\) off the compact old-side preparation
+track. This track has dimension at most three in the old four-level.
+Then prepare \(B_3\) and slide it over \(V_d\), a parallel at positive
+offset \(d\), to obtain \(C=B_3\#V_d\). Interchange the upper levels and
+slide \(V\) over \(-C^*\), using the compatible parallel at offset
+\(0<c<d\). The two \(U\)-disks at offsets \(0,c\) on the surviving
+upper have opposite orientations. The high-side first band and its
+parallel leave the ball
+\((V-\operatorname{int}D_U)\times[0,c]\) clear in the split product, with
+the product continuation along the parallel band. The annulus
+\(\partial D_U\times[0,c]\) and its disk exchange replace the born
+upper's split part by the old-side \(-B_3^*\). This is the separated
+placement of \src{\ref{src:exchange}}. The pair \(U,C\) has one positive
+geometric trajectory. The surviving attaching tube is in the disjoint
+old-side product, so the adjacent cancellation transports it back to
+the original \(A\) cut \cite[Section 5, Theorem 5.4]{Milnor}. Reorient
+the surviving born upper. Before reorientation its signs are
+\(-,+,-\) on \(A\) and negative on \(T\).
+
+Normalize the product vector field by its level derivative to identify
+the survivor tube in its disk coordinates. Its reverse flow gives the
+inverse. The upper isotopy is carried by its cylinder on the old side
+and the inverse comparison on the upper gluing, leaving the two
+external maps as the identities in those coordinates. The inverse
+presentation comparison reinserts the mixed pair, reverses the slab
+flow, exchange, second slide, interchange and first slide, undoes the
+preparation and removes the split birth. These comparisons use the
+carried tube and gluing.
+\end{proof}
+
+The original separated control copies all nine points. In the nine-factor
+reading \(f_{49}f_{48}=y^{-2}x^2y^2\neq1\). Deleting that pair changes
+the remaining product to \(\ad{y^{-2}x^4}{y}\). A simultaneous rebase of
+the seven remaining whiskers restores \(y\). The realization can keep
+the seven retained crossing disk germs and remove the two selected
+points at its endpoint. For this relative version, the disk germs can be
+placed first. After aligning parameters, their motion gives a loop of
+ordered small disks in the simply connected protected \(T\)-exterior.
+The ordered centers have simply connected configuration space
+(diagonals have codimension four), and the oriented two-frame fiber
+\(V_{4,2}\) is simply connected. Contraction and compact ambient
+extension make the retained germs stationary. This allows transient
+crossings with the fixed belt. The attempted single-finger donor change
+preserves the nine \(A\)-points and leaves a relative cap comparison to
+prove. These two placements use different geometric preparations
+\src{\ref{src:words}, \ref{src:exchange}}.
+
+\paragraph{Exterior readings at the slide checkpoints.}
+The old inclusion gives \(Q\) in the split \(A,T,U\)-exterior because
+the drilled split piece is simply connected. The \(U\)-meridian
+bounds off its belt. Put \(F_j=\ad{b_j}{m^{\epsilon_j}}\) for the three
+factors and \(p=yF_3^{-1}F_2^{-1}F_1^{-1}\) for the positive upper
+boundary circuit. Keeping individual punctures even when their words
+are trivial, the slide states in old/born order are
+\[
+ (p,u_0),\qquad (pu_d,u_0),\qquad
+ (pu_d,u_0u_c^{-1}p_*^{-1}),\qquad (p_*).
+\]
+Here \(u_0,u_c,u_d\) denote the whiskered \(U\)-holes, and the star is
+the transported parallel. The last line incorporates disk exchange,
+death and reorientation. Before preparation the old circuit has nine
+factors. An ordinary rank-two endpoint comparison requires both ordered
+relator tuples in a common marked free group. This data is missing.
+For instance the free diagnostic \(x(z)=z+1,\ y(z)=2z\) sends the
+three-factor product in \eqref{eq:triple} to \(2z-18\) and \(y\) to \(2z\).
+This excludes this literal equality in \(F(x,y)\). A checkpoint expansion
+also needs temporary-slot words and the carried basis identifications.
+All of these free readings are additional inputs to the split birth
+\src{\ref{src:words}}.
+
+\section{The two Whitney guides and a locally flat singleton}
+With \(B=B_3\), take the actual framed stars joining either positive foot
+\(i=1,3\) to negative foot \(2\). Close the pushed-off \(B\)-arc by the
+specified \(A\)-return, with winding \(j\in\Z\) in its normal circle.
+The common seam section gives the two end comparisons \(b_i,b_2\),
+so the based guide is \(b_i^{-1}b_2m^j\) in the chosen order.
+\[
+ w_1(j)=x^{-9}m^j,\qquad w_3(j)=y^2x^{-9}m^j.
+\]
+The zero-winding words are \(\ad{x^{18}}{y}y^{-1}\) and
+\(y\ad{x^{27}}{y}\), with signed \(T\)-counts \(+,-\) and \(+,+\),
+respectively. The alternate at \(j=2\) also has a two-factor
+opposite-sign spelling. For a disk whose interior avoids \(A\) and
+may hit \(B\), the minimum number of \(T\)-piercings over all windings is
+two for either guide. Height allows zero only at \(j=0,2\), respectively.
+The two resulting words are nonidentity by the affine action
+\(x(z)=z+1,\ y(z)=3z/2\). Height allows one piercing only at
+\(j=-1,1\) on the first and \(j=1,3\) on the alternate.
+Their cyclic stable-letter lengths are \(5,5,3,13\), with pairs in that
+order. These exclude conjugacy to \(y^{\pm1}\) \src{\ref{src:guides}}.
+
+For the two-factor placements, band the signed \(T\)-normal disks to a
+seed anchored to the \(A\)-seam. Its free edge can be carried to the
+\(B\)-arc by a relative arc isotopy off \(A,T\), fixing the designated
+piercings. Isotopy extension follows by extending the ambient velocity
+on the moving compact arcs \cite[Section 8.1]{Hirsch}. Use boundary
+twists on the \(B\)-arc to attain the Whitney frame, recording each new
+\(B\)-hit. This proves existence with an achieved germ. The final
+unsigned count \(n\) of interior \(B\)-hits includes the free-edge sweep,
+collar completion and framing corrections. For each such hit choose
+a separate close parallel donor of \(T\), joined by a meridional
+annulus along \(B\) to its unique \(B\)-foot. The normal-product tubing
+removes all \(B\)-hits and leaves a framed immersed primary with exactly
+\(2n\) self-intersections in the separated placement
+\cite[Sections 2.2.1 and 2.2.3]{Singh}.
+Each donor has the two old physical \(T\)-chart intersections with
+the retained primary, with opposite signs on the first guide.
+A pairing constrained to the retained sheets must pass a removed donor
+cap or its rounding margin. A disk avoiding the restored donor would
+cancel its two signed rims in the \(A\)-and-donor exterior and kill
+the nontrivial \(x^{-9}\) boundary there \src{\ref{src:guides}}.
+
+\begin{proposition}\label{prop:top}
+The achieved first guide has a relative locally flat framed Whitney disk
+with interior clear of \(A,B_3\) and \(T\) free. The associated topological
+strip move leaves the unused positive foot on the actual \(A\) as a
+singleton and keeps the protected chart and the carried external end maps.
+The alternate achieved even germ has the same locally flat conclusion.
+\end{proposition}
+\begin{proof}
+Let \(N\) be the rounded plumbing neighborhood of \(A\cup B_3\), and
+let \(X\) be its protected exterior, including the puncture boundary.
+The complement of \(A\) is simply connected because filling \(T\) kills
+\(y\) and then \(x^2=x^3\) kills \(x\). Drilling \(B_3\) adds a normal
+meridian normally generating the kernel of filling. The punctured
+\(T\) caps that meridian. Hence \(\pi_1 X=1\). The spine of \(N\) is
+two spheres attached at three feet. Its second homology maps
+isomorphically onto \(H_2(Y)\). Its first homology is the cycle group
+of the graph joining its two vertices by three edges.
+The pair sequence, excision and duality give
+\(H_2(X,\partial X)\cong H_1(N)\cong\Z^2\), with perfect pairing
+against \(H_2(X)\cong\Z^2\). The absolute form vanishes since these
+classes map to zero in \(H_2(Y)\). The truncated rim of guide \(i\)
+gives the primitive relative cycle \(e_i-e_2\) up to orientation.
+Hurewicz supplies an algebraically dual sphere, with vanishing
+self-pairing and reduced Wall invariant in this simply connected
+exterior \src{\ref{src:guides}}.
+
+Use the framed tubed immersion with its proper boundary and the
+algebraic dual in Powell--Ray--Teichner's Theorem A
+\cite{PowellRayTeichner}. The group is good and the theorem gives a
+locally flat embedding with the same boundary framing. Shorten the
+exterior before applying the theorem to retain the prescribed smooth
+collar, then join it back. In the locally flat framed product, push the
+upper strip across the disk, fixing its unused germ. The inverse push
+restores the paired signs, and the compactly supported ambient
+topological comparison extends across the ordered end gluings by its
+collar cylinder and inverse. This gives the topological strip move.
+\end{proof}
+
+\section{Smooth secondaries and the retained core}\label{sec:secondaries}
+
+\subsection{Cap passages and the incidence ledger}
+Let \(D\) be one of the framed embedded seeds with \(n\) actual
+interior \(B_3\)-hits and let \(K\) be the retained old disk after
+removing those \(n\) small cap disks. A donor's two intersections
+with \(K\) are in the old \(T\)-charts, away from either cap removed
+in forming its meridional tube. Use the constant-angle donor return.
+In the exterior of \(A\) and the chosen restored donor, the direct
+secondary words, first at zero winding and alternate at winding two,
+are
+\[
+ \eta_1=x^{-18}=\ad{x^{36}}{y}y^{-1},\qquad
+ \eta_3=x^{-14}yx y^{-2}x^{-2}
+   =\ad{x^{31}}{y}\ad{x^2}{y^{-1}}\ad{x^2}{y^{-1}} .
+\]
+The first is nonzero of height zero, so has length two. The second
+is of height \(-1\) and cyclic stable length three, so has length
+three. The zero-winding alternate has alike signs on each donor.
+A transverse secondary avoiding the retained donor can hit its
+restored surface only in the deleted cap. If a preimage component
+in the full solid tube returns to the same end, its two opposite
+meridians cancel in the mapped factorization by an inward cap
+parallel and its carried basing. If the full sidewall is clear, the
+uncancelled punctures must exit the other end. This gives the same
+lower bound at the deleted old-core cap. The bound counts mapped
+factors. Smooth cancellation of intersections requires a geometric move
+\src{\ref{src:donors}}.
+
+In the simultaneous product placement choose all tube axes in a
+disk in \(B_3\) joining the donor cluster to the old hits, off the
+held corners. Constant nonzero normal offsets over that axis disk
+give disjoint sections which cross the deleted disks at both ends
+of every tube, away from the axes and rounded sidewalls. Drilling
+physical \(T\) and the \(n\) parallel donors gives
+\[
+  G=Q*_{\langle y=Y\rangle}F(v_1,\dots,v_n,u),\qquad
+  Y=Vu,\quad V=v_1\cdots v_n ,
+\]
+where \(u\) is the positive physical meridian and \(v_i\) the
+positive donor meridians in their actual fiber order. A spare
+punctured parallel caps the \(B_3\)-meridian, so drilling the rest
+of \(B_3\) preserves this group. Use disjoint narrow conjugator bands
+and the literal donor return, then carry the free arcs rel their
+end germs in the allowed exterior. Relative general position and
+compactly supported arc isotopy extension work simultaneously for
+a finite family. The achieved extension is allowed to cross \(K\).
+Two opposite sections realize \(\eta_1\) and three with signs
+\(+,-,-\) realize \(\eta_3\). In the direct choices each section
+also crosses physical \(T\).
+
+For the first guide a twice-negative annular twist of the secondary
+core arcs gives a different placement. In the common negative-root
+basing let \(L=x^{-9}\). The pruned outer primary rim is
+\(\ad{x^{18}}{Y}Y^{-1}=L\). The twist circle encloses the full
+positive cluster and the negative physical point and leaves the
+negative donors outside. Its word is
+\(c=\ad{x^{18}}{Y}u^{-1}=LV\).
+The two short fiber paths cancel against the same fixed donor-side
+return, so the new secondary word is
+\begin{equation}\label{eq:donor}
+ L^2c^{-2}=\ad{L^2}{V^{-1}}\ad{L}{V^{-1}} .
+\end{equation}
+Two negative sections over the donor-only region realize the
+two factors, and each has one negative hit per donor and no physical
+\(T\)-hit. Filling all drills except a given donor shows the signed
+count \(-2\) there, proving sharpness for this boundary.
+When the deleted primary \(B_3\)-hit has sign \(\epsilon_j\), the
+two cap sums in the original oriented sheets are
+\(-2\epsilon_j\) on the restored core disk and \(+2\epsilon_j\)
+on the restored donor disk. These are excised disks, so their
+hits are distinct from the ordinary \(K\)-hits.
+The direct and twisted constructions include core-side framing
+corrections in the count on \(K\) \src{\ref{src:donors}}.
+
+Write \(k_i\) for the final unsigned number of ordinary transverse
+hits on \(K\) of secondary \(i\), including framing corrections.
+A supported secondary Whitney move changes the donor branch
+and keeps \(K\) fixed. Each of the \(2n\) designated self-points is
+removed. Each remote \(K\)-hit contributes two primary self-points,
+and each secondary \(T\)-hit contributes two primary physical
+\(T\)-points, by the two push-offs of the Whitney strip
+\cite[Section 2.2 and Figure 1]{Singh}. The original two physical
+points survive. With \(n\) secondaries the resulting primary has
+\[
+\begin{array}{lcc}
+\toprule
+\text{placement} & \text{physical }T\text{-points} & \text{self-points}\\
+\midrule
+\text{first, direct} & 2+4n & 2\sum_i k_i\\
+\text{alternate at winding two, direct} & 2+6n & 2\sum_i k_i\\
+\text{first, donor-only} & 2 & 2\sum_i k_i\\
+\bottomrule
+\end{array}
+\]
+The last row would give a smooth framed guide for the fixed original
+pair if one constructs a choice with all \(k_i=0\).
+
+\subsection{Fixed-site tests}
+If \(b\) core hits are localized in a product patch on \(K\), each
+hits a separate vertical strand. In the patch ball the core
+boundary has projection degree one around each strand. This
+bound persists in the whole local plumbing joining the actual
+strands on their secondaries. More precisely, let \(r\) occupied
+secondary disks be neighborhoods of embedded trees joining the
+selected germs, and take these disks and the core patch proper
+in their joint plumbing with the given boundaries. The plumbing
+has the homotopy type of the graph with one core vertex, \(r\)
+secondary vertices and \(b\) edges. At one lift of the core patch
+in its universal-cover tree there are \(b\) different neighboring
+secondary lifts, and each signed intersection is \(\pm1\).
+Relative replacements with the same collars are homotopic rel
+boundary because \(\pi_2\) of the plumbing vanishes. The compact
+lifted comparison preserves each pairing between proper sheets,
+including under replacements on both sides, considered one at
+a time. The minimum in this support is exactly \(b\).
+For an opposite pair on one disk the joining loop is a generator
+of the two-edge cycle. The two lifted intersections persist under
+relative replacement inside this plumbing. Any use of a larger room must
+check inclusion of that actual loop and the proper boundary
+conditions \src{\ref{src:core}}.
+
+For the twisted first guide, the unsealed punctured \(K\) has full
+image in \(G\). The negative fan gives the free factor, and the
+outer rim gives \(L\). Its conjugate by \(y^{-1}\) is \(x^{-6}\).
+Together they generate \(x^3\), which conjugates to \(x^2\) and hence gives
+\(x\). With both full core cap disks and a core joining strip held,
+the accessible circuit lies in an annulus punctured at the old
+\(B_3\)-feet, whose meridians die. Its based image is contained
+in a transported \(\langle L\rangle\). On a secondary with both
+whole plates held, the rim loops are the transported factors
+of \eqref{eq:donor}, of abelian vector \((-1,\ldots,-1,0)\), with
+physical \(T\) last. Their images die upon filling the donors.
+
+For opposite specified contacts, take a loop \(g\) from
+reference paths on the two sheets. Changing the paths gives the
+double coset \(H_K g H_S\) of actual site-based surface images.
+For an intact-drill null comparison, \(g\) must have physical
+coordinate zero and all donor coordinates equal. On filling
+donors, the projected word must lie in the relevant site-based
+cyclic subgroup, a stronger test than height zero. For example,
+\(x\notin\langle x^{-9}\rangle\) although \(h(x)=0\). The same-signed
+points on a restored deleted cap compare by \(L\) under the
+matched rim paths. The sought pair requires opposite signs on the
+retained core \src{\ref{src:core}}.
+
+\subsection{Framing boxes and transported bodies}
+\begin{proposition}\label{prop:box}
+In the straight boundary-arc box of a secondary with all collared
+faces and its attaching germ fixed, replace the initially clean
+radial strip by an embedded oriented strip. If the relative Euler
+number changes by \(2d\), the signed intersections with the two
+oriented core halves change by \((d,-d)\). The minimum number of
+new transverse core hits is \(2|d|\), attained in the box.
+\end{proposition}
+\begin{proof}
+After drilling the attaching arc, the shell is
+\(I\times[\varepsilon,R]\times S^2\). Subtracting the original strip
+from its collared replacement gives the compact class \(d[S^2]\).
+The two radial half sheets pair with this generator by \(+1,-1\).
+Subtract the push-off homotopies with the same normal section on
+all common collars, so the difference of push-offs has the same
+class. In the change of relative self-intersection both cross terms
+are \(d\), and the compact square of \([S^2]\) vanishes. Thus every
+change of relative Euler number is \(2d\). Resolve the appropriate
+\(|d|\) disjoint signed linking spheres into the radial strip to
+attain the two half-sheet counts. For existing hits the argument
+gives the signed changes on each half. An immersed replacement has a
+separate self-intersection term and is outside the embedded formula
+\src{\ref{src:frame}}.
+\end{proof}
+
+For a two-unit correction on an exposed first-guide joining lane,
+the actual positive-cap route between its opposite sites reads
+\(x^{18}yx^{-18}=Ly\) after filling donors. The aligned elementary
+negative-cap comparison reads \(y\). More generally their joined
+test with the fixed short secondary return has height one:
+the two planar winding numbers on \(K\) differ by one because
+a sealed cap-to-cap connector crosses the closing chord once.
+Changes of admissible paths are height zero. If a second untouched
+cap-to-cap connector misses that chord, the exits are in different
+components of the accessible core. In \(r\) equal-sense boxes on a
+common lane the two signs have grades \(H,H+1\), with opposite
+signs needing the same grade to pair with physical \(T\) held.
+In this fixed-site test, clearing the box contacts needs at least
+\(2r\) compensating sites of the prescribed signs and grades.
+The optimal globally reselected body may use different boxes or
+none \src{\ref{src:frame}}.
+
+For an actual material isotopy of the secondary, its inverse
+image of \(K\) in disk times time is an oriented one-manifold,
+including lateral and trim encounters. A terminal-to-terminal
+interval can supply an opposite pair and a route on each sheet
+if its material paths and comparison rectangle lie in the
+required room. A narrow ribbon about a transverse interior
+spine event generally supplies only lateral ends. In local
+normal coordinates \(h(t,s,r)\) at time \(t\), spine coordinate
+\(s\) and ribbon width \(r\), invertibility of \(D_{(t,s)}h\)
+writes the trace as \((t(r),s(r),r)\) with opposite ends at the two
+lateral edges. An off-core terminal spine permits an off-core
+narrow terminal ribbon. Fitting the actual terminal contour
+and one-sided joining collar is an additional condition
+\src{\ref{src:late}}.
+
+This distinction gives a quantitative terminal test. Let \(X_0\)
+be a common moving room in the exterior of all held pieces except
+the proper trimmed \(K_X=K\cap X_0\). Set
+\(\Gamma=\pi_1(X_0-K_X)\), \(N_0=\ker(\Gamma\to\pi_1(X_0))\).
+Let \(\widetilde w\) be the actual target offset word closed by the
+same donor seam as the seed, and \(\widetilde P_1,\widetilde P_2\)
+the two actual oriented plate rims conjugated by the chosen
+band lifts. When those projected paths are fixed and their lifted
+routes may vary by \(n_i\in N_0\), puncturing the terminal pair of
+pants at \(k\) transverse \(K_X\)-hits gives
+\[
+ k\ \ge\
+ \min_{n_1,n_2}
+ \ell_{K_X}\!\left(\widetilde w
+     \bigl(\ad{n_1}{\widetilde P_1}\ad{n_2}{\widetilde P_2}\bigr)^{-1}
+     \right).
+\]
+Here length counts conjugates of the actual core meridians,
+and the minimum uses only permissible routes in the room.
+The kernel is normally generated by accessible core meridians,
+by puncturing a transverse homotopy off the trim edges.
+Writing \(M_0=N_0/[N_0,N_0]\) and \(A_i\) for conjugation by
+\(\widetilde P_i\), abelianization gives the necessary class in
+\(M_0/((1-A_1)M_0+A_1(1-A_2)M_0)\), since these two terms
+are exactly the changes of the collective rim word.
+
+If the minimum vanishes and the chosen room contains the
+actual offset and its one-sided joining product, thin bands
+on the indicated lifts give the relative arc comparison in
+\(X_0-K_X\). Extension realizes a clean embedded endpoint with the
+fixed short collar. Puncturing a clean endpoint in this assembly
+in the two plates gives the converse equality. To use it as a
+Whitney disk, one still needs the degree of the boundary section
+in the transported normal trivialization to be zero. A fixed
+even defect \(e\) corrected only using initially clean straight
+boxes adds at least \(|e|\) core hits by Proposition~\ref{prop:box}.
+The native packet provides equality after allowing the core, with
+the lifted word, actual terminal strip and Euler degree still
+unmeasured \src{\ref{src:late}}.
+
+\section{Auxiliary corner spheres and the signed meridian test}
+
+Compress the Clifford torus at the paired positive \(A/B_3\) corner
+using a punctured close parallel of \(T\) with a product tube along
+\(B_3\). Equivalently, join two oppositely oriented parallel spheres
+along a cap cord on \(B_3\). The result \(S_i\) is a smooth embedded
+square-zero sphere in the two-sheet exterior, of algebraic
+intersection \(+1\) with the oriented guide disk. In the separated
+placement the corner supplies one point and the two punctured cap
+copies supply two each. A proper disk that hits \(S_i\) once must
+have boundary conjugate to its signed meridian \(s\) in the drilled
+exterior. Conversely such a conjugacy gives an annulus map to the
+rim and a transverse disk map meeting the sphere once. The point
+of the test is to obtain an actual transverse sphere for a smooth
+disk construction by meridional tubing \src{\ref{src:guides}}.
+
+The cutting hypersurface is \(T\times[-1,1]\) with a three-dimensional
+one-handle along the cord. Removing it from the drilled \(A\)-exterior
+leaves the marked \(Q\)-piece after removing a codimension-three
+arc. Drilling \(B_3\) preserves the group by the spare parallel.
+With the outward meridian convention write the glued group as
+\(\langle Q,s\mid s^{-1}as=d\rangle\), where \(a=m\) and \(d\)
+is the outside edge word in its radial cap basing. In these
+placements the edge maps inject. For a one-letter cyclic
+normal form \(s w\), conjugacy to \(s\) holds exactly when
+\(w=d^q a^{-q}\) for some integer \(q\). In the tree, both axes
+contain the base vertex and translate a unit distance. Translate
+a conjugator by a power of \(s\) so that it lies in the base
+stabilizer. Reduction of the conjugacy equation then gives the
+cyclic edge subgroup and the stated condition. In the other
+direction \(a^q s a^{-q}=s d^q a^{-q}\)
+\cite[Theorem 3]{Dyer}. The stable-letter exponent \(+1\)
+excludes \(s^{-1}\).
+
+\subsection{Two pure twists}
+Fix the cap endpoints, short radial sectors and the selected
+positive foot alone on its side. For one transverse guide crossing,
+cutting the foot-to-foot arc leaves two disjoint seams from the cap
+to the paired-foot cuff of a pair of pants. The labeled sides
+determine the seam pattern. Cutting along both seams gives a disk
+and an annulus, so matching the seams extends across the pieces.
+The boundary-relative pants group is generated by the three cuff
+twists \cite[Section 3.6.4]{FarbMargalit}. The unused-foot twist is
+disjoint from the seams. It follows that the cord differs by a
+paired-foot twist of exponent \(k\) and a cap twist. The cap
+twist alters the open approach, but its endpoint turns cancel in
+the based edge words. This is a surface comparison for the stated
+standard separated product.
+
+Let \(v_1=x^{-9}\), \(v_3=y^2x^{-9}\), and \(P_i=v_i a^{-1}v_i^{-1}\).
+The cap meridians in radial basings are
+\(c_1=y^{-1}x^{-8}y^2\), \(c_3=yx^{-8}\).
+The literal paired rims are \(\Delta_1=P_1a\), \(\Delta_3=aP_3\).
+Set \(c_{i,k}=\Delta_i^{-k}c_i\Delta_i^k\). The outside edges are
+\(d_1=ac_{1,k}\), \(d_3=c_{3,k}a\), and the sole complementary
+interval gives \(w=v_i a^j\). Height gives \(q=h(v_i)-j\).
+In the affine action the outside shifts are
+\((54k-83)/36\), \((83k-324)/32\). Comparing the shifts of
+\(v_i a^{h(v_i)}\) and \(d_i^q\) gives
+\[
+ -j=\frac{324}{83-54k},\qquad
+ 2-j=\frac{498}{324-83k}.
+\]
+The first denominator is coprime to six, so divisibility of \(324\)
+would require \(\pm1\), impossible modulo 54. The second is coprime
+to \(83\), so it would divide \(6\), inconsistent with its residue
+\(-8\bmod83\). Hence every transverse immersed filling in either
+fixed-sector class has at least three \(S_i\)-points. In the adjacent
+placement the immersed upper bound five holds by retaining the
+original corner-and-cap count under the separate donor tubing.
+This leaves a minimum of three or five for that placement
+\src{\ref{src:cords}}.
+
+For the pure twist around the two positive feet, its actual pushed-off
+guide crosses \(2|k|+1\) times. The ordered cut intervals and pinch
+reductions in the native stations give an integer necessary for
+meridian conjugacy equal to
+\[
+ 3+\frac{75}{98(9/4)^k-15}
+     \quad\hbox{or}\quad
+ 2-\frac{75}{15+147(9/4)^k}
+\]
+on the first or alternate star \src{\ref{src:cords}}.
+For \(k\ge0\) the ratios lie strictly between consecutive integers.
+For \(k=-r<0\), put \(p=4^r,q=9^r\). The reduced tests have
+denominators \(98p-15q\) and \(5q+49p\), with numerators
+\(75q\) and \(25q\) for the respective fractions added to 3 and subtracted from 2.
+Both denominators are coprime to \(3,5\) and the second exceeds one.
+The first would have to be \(\pm1\), so it would be \(1\bmod8\)
+and therefore equal to \(1\). Modulo seven this forces
+\(-2^r=1\bmod7\), impossible. Thus all return windings are excluded
+for this second family in its own displaced cut.
+
+\subsection{A composed three-station family}
+The inverse-outward two-positive twist once, followed by a
+paired-foot twist \(\ell\), gives a guide with outward, inward
+and outward crossings in that order. Let \(\mathsf a,\mathsf P,
+\mathsf U,\mathsf c\) be the selected positive foot, negative foot,
+unused positive foot and cap loops on the four-holed surface
+before exterior evaluations. The two-positive rim \(\mathsf S\)
+is \(\mathsf U\mathsf a\) on the first star and
+\(\mathsf a\mathsf U\) on the alternate. The paired rim
+\(\mathsf M\) is \(\mathsf P\mathsf a\) and
+\(\mathsf a\mathsf P\), respectively. The surface relation is
+\(\mathsf U\mathsf M\mathsf c=1\) and
+\(\mathsf c\mathsf M\mathsf U=1\), respectively.
+The second twist fixes the guide and replaces
+\(\mathsf U\) by \(\widehat{\mathsf U}=
+\mathsf M^{-\ell}\mathsf U\mathsf M^\ell\).
+The cap approach acquires the multiplier
+\(\widehat{\mathsf S}^{-1}\mathsf M^{-\ell}\), with the inverse
+multiplier on return. This determines the outside meridian by
+the conjugation of the original cap circuit.
+
+Write \(q=1\) on the first star and \(q=\widehat U\) on the
+alternate for the exterior images. The first intervening
+sector surrounds the unused foot on the alternate and no foot
+on the first. The middle sector surrounds the selected foot.
+Transporting the two face copies of each approach through the
+radial crossing product gives the three rooted intervals
+\(q,\ a,\ a^{-1}q^{-1}v_i a^j\). Thus the complete word reduces by
+the middle pinch as follows:
+\[
+ s q s^{-1}a s a^{-1}q^{-1}v_i a^j
+       =s K_i v_i a^j,\qquad K_i=q d_i a^{-1}q^{-1}.
+\]
+Height makes the singleton equation
+\(K_i v_i a^{H_i}=d_i^{H_i-j}\), with \(H_1=1,H_3=3\).
+Exterior evaluation includes the negative sign on the negative
+foot. The affine shifts for \(d_i\) and the left hand word are
+\[
+\begin{array}{c|cc}
+ & d_i & K_i v_i a^{H_i}\\
+\hline
+ i=1 & (54\ell-137)/24 & (54\ell-461)/24\\
+ i=3 & (581\ell-2766)/128 & (498\ell-4932)/128 .
+\end{array}
+\]
+The first denominator of their ratio would divide 324. It is
+coprime to six and excludes \(\pm1\) modulo 54. For the second,
+with numerator \(N\) and denominator \(D\) after cancelling 128,
+\(7N-6D=-216\cdot83\) and \(\gcd(D,83)=1\). Thus \(D\)
+would divide \(216\). Its residue \(139\bmod581\) precludes
+this. Every transverse immersed filling has at least three
+auxiliary-sphere intersections, by the signed sum \(+1\)
+\src{\ref{src:late}}.
+
+The alternate gives a new class even allowing cap twists:
+complete the cord by its fixed cap-boundary interval in the
+surface. Modulo the selected foot \(A_0\), the conjugator of
+its completed foot loop is \(U_0P_0^\ell\) in the free group on
+the negative and unused foot loops \(P_0,U_0\). This quotient is
+valid because the centralizer of \(A_0\) consists of its powers.
+The two pure families have quotients
+\((P_0U_0)^\eta U_0^p\) and \((P_0U_0)^\eta P_0^p\).
+Abelianization forces \((\eta,p)=(\ell,1-\ell)\) and
+\((1,\ell-1)\), respectively, but these reduced words begin
+with \(P_0\) or \(U_0^{-1}\) when \(\ell\ne0\). These
+alternate classes are distinct and require three surface
+crossings in the fixed sector, since a one-crossing class
+would be in the paired-foot family and the crossing number is
+odd. On the first star the completed conjugator is
+\(C M_0^{\ell-1}A_0\), with \(C=U_0M_0\) the inverse cap
+circuit. It is the older paired exponent \(\ell-1\) and one
+cap turn, up to surface isotopy rel the fixed end germs.
+That isotopy can change the three station boxes. None of the
+meridian tests excludes a smooth Whitney disk intersecting its
+auxiliary sphere more than once \src{\ref{src:late}}.
+
+\section{The old cap as a diagnostic for the secondary word}
+
+\subsection{The physical cut and its height polynomial}
+The actual inverse surgery leaves an embedded sphere \(T_x\)
+off \(A,T\) in the original middle level. With the donors filled,
+drilling \(T_x\) recovers marked \(F(x,y)\). Deletion of the original
+attaching circles preserves \(\pi_1\), and the inserted
+\(S^1\times D^3\) at \(Z'_2\) has the same \(\pi_1\) as the seam.
+Write \(\mathcal R=yx^2y^{-1}x^{-3}=x r_2 x^{-1}\).
+The trimmed \(B_x\) annulus compares the positive old rim with
+the inverse positive \(T_x\) rim, based using its actual spanning
+path. Restoring the graph disk in the \(T_x\)-cap and adjoining
+the radial annulus at \(Z'_2\) gives a smooth embedded disk \(P_2\)
+on the old reverse attaching circle. With the positive old
+boundary orientation it hits physical \(T_x\) once negatively and
+misses \(A,T\) and the then-carried \(B'_y\).
+In a separate reference basing the meridian is conjugate to
+\(\mathcal R^{-1}\) by the annulus comparison path to that rim. Placement of this
+carrier and its side strips in the actual \(B_3\)-normal room is
+a further geometric test \src{\ref{src:late}}.
+
+For the first twice-twisted secondary after filling donors, choose
+compatible physical cap references and write \(a=q^{-1}p\),
+where \(p,q\) are the positive and negative root comparisons.
+Then \(a\) is a lift of \(x^{18}\) to \(F(x,y)\).
+The pruned direct circuit is \(a^{-1}\) and its inserted contour
+is \([a,y]^{-2}\) with \([a,y]=aya^{-1}y^{-1}\).
+The actual negative-root boundary is therefore
+\begin{equation}\label{eq:diagnostic}
+ w=a^{-1}[a,y]^{-2}=a^{-1}\tau(a)a^{-1}\tau(a)a^{-1},
+ \qquad \tau(a)=yay^{-1}.
+\end{equation}
+This uses the common normal fiber path at both ends of the
+constant-angle donor return. A frozen choice of paths fixes the
+lift \(a\).
+
+Let \(N=\ker(h:F(x,y)\to\Z)\).
+In the height cover of the bouquet, contract the line of
+\(y\)-edges to identify a free basis \(x_j=y^jxy^{-j}\) of \(N\).
+The abelianization \(\lambda:N\to\Z[t,t^{-1}]\) sends \(x_j\)
+to \(t^j\). Conjugation by an element \(g\) of height \(j\)
+multiplies \(\lambda\) by \(t^j\). Set \(A(t)=\lambda(a)\).
+The affine map of \(a\) is translation by \(A(3/2)=18\).
+Equation~\eqref{eq:diagnostic} gives
+\(\lambda(w)=(2t-3)A(t)\), while
+\(\lambda(\mathcal R)=2t-3\).
+For the positive physical \(T_x\) convention, puncturing a
+transverse filling with interior off \(A,T\) therefore gives
+\begin{equation}\label{eq:height}
+ \sum_i\varepsilon_i t^{h(g_i)}=-A(t).
+\end{equation}
+Here \(g_i\) includes the rim comparison and \(\varepsilon_i\)
+is the physical sign. This follows by cancelling the nonzero
+factor \(2t-3\). A common rebase translates the heights together.
+The unsigned cost is at least \(\norm{A}\), and its excess over
+\(\norm{A}\) is twice the number of opposite signs cancelled in
+the same grades. Every such filling hits \(T_x\).
+This grading concerns diagnostic cap hits, distinct from
+contacts of the secondary with \(K\).
+
+\subsection{Sharp algebraic costs and their realization scope}
+Write \(\Area_{\mathcal R}(w)\) for length in free-group
+conjugates of \(\mathcal R^{\pm1}\). The literal lifts
+\(a=x^{18}\) and \(a=x_2^8\) have exact costs \(18\) and \(8\).
+For the former, rewrite \(yx^{-18}y^{-1}\) to \(x^{-27}\)
+in nine cells in each of two inverse contour blocks.
+Equivalently, before filling donors use \(Y\) in place of \(y\)
+and put \(p_0=Yx^{-2}Y^{-1},q_0=x^{-3}\).
+With \(c_j=x^{18}q_0^j p_0^{9-j}V\) the consecutive ratios
+\(c_{j-1}c_j^{-1}\) are
+\(\ad{x^{18}q_0^j}{\mathcal R^{-1}}\) in the split marking.
+Compare the two inverse blocks successively. Their eighteen
+positive formal rims use the actual inverse physical rim via
+the restored carrier comparison. Equation~\eqref{eq:height}
+gives eighteen negative points at a common height for this lift.
+For the second, write \(X_j=Y^jxY^{-j}\) in the split free group,
+and put \(\ell_0=X_2^{-4}, H=X_2^{-8}, p_2=X_3^2,q_2=X_2^3\).
+A jointly selected split lift gives
+\[
+ H V^{-1}p_2^4 H V^{-1}p_2^4 H
+    \ \longrightarrow\ \ad{\ell_0^2}{V^{-1}}\ad{\ell_0}{V^{-1}}.
+\]
+Replace four copies of \(p_2\) by \(q_2\) in each block.
+Each change has positive rim \(Y^2\mathcal R Y^{-2}\) before
+prefix conjugation. All eight prefixes have net height two,
+so all eight physical sections are negative in this lift.
+Filling donors recovers the lower bound \(\norm{8t^2}=8\)
+and proves equality for this split word defect.
+The \(18\)-cell comparison is attained by a disk map with its
+specified lifted boundary in the coarse physical exterior.
+The \(8\)-cell comparison gives a banded construction in a
+jointly chosen split room containing an accessible \(T_x\)
+patch and the target collar. In either case the native terminal
+\(K\)-hit count and the preframing degree remain separate
+measurements \src{\ref{src:late}}.
+
+\begin{proposition}\label{prop:laurent}
+Among finite integral Laurent polynomials \(A(3/2)=18\), the
+unique minimum of \(\norm{A}\) is four, at
+\[
+ A_*=-t^2+t^4+2t^5 .
+\]
+Four is also the minimum number of \(x^{\pm1}\)-letters in
+a literal lift of \(x^{18}\) to \(F(x,y)\).
+For any such shortest lift the boundary
+\eqref{eq:diagnostic} has \(\Area_{\mathcal R}(w)\ge8\).
+Over all literal lifts the established bounds are
+\(4\le\min_a\Area_{\mathcal R}(w)\le8\).
+\end{proposition}
+
+\begin{proof}
+Let \(b=3/2\). A lowest coefficient at negative degree \(-k\)
+is divisible by \(3\), by reducing \(t^kA\) at \(b\) modulo
+\(3\) in \(\Z[1/2]\). Moving \(3ct^{-k}\) to \(2ct^{1-k}\)
+strictly decreases the norm and preserves the value. Thus a
+minimum has no negative support. For a polynomial at integral
+value, the constant coefficient equals that value mod \(3\),
+and the highest coefficient at positive degree is even after
+clearing denominators and reducing mod \(2\).
+In budget four these rules force the constant to vanish at
+values \(18\), then \(12\), leaving value \(8\) after dividing
+twice by \(t\). Its constant is \(-4,-1\), or \(2\).
+The first would consume the budget, and the last forces one
+even term \(2t^d\) requiring \(b^d=3\).
+For constant \(-1\), dividing the remainder by \(t\) gives
+value \(6\) with budget three, so its constant vanishes.
+Dividing again gives value \(4\) with budget three. Constant
+\(-2\) leaves too few letters for an even top coefficient.
+Constant \(1\) leaves just \(2t\). This derives \(A_*\), which
+has an actual four-letter lift \(a_*=x_2^{-1}x_4x_5^2\).
+Indeed \(x_{j+1}^2=x_j^3\) in \(Q\) gives
+\(x_5^2=x_4^3\), \(x_4^4=x_3^6=x_2^9\) and
+\(x_2^8=x^{18}\).
+
+For the canonical lift, a four-cell expression can use only
+heights \(2,4,5\). In \(N\) put
+\(\mathcal R_j=x_{j+1}^2x_j^{-3}\).
+Map
+\((x_2,x_3,x_4,x_5,x_6)\) to
+\((s^2,s^3,z^4,z^6,z^9)\) in \(F(s,z)\) and unused generators
+to \(1\). The eligible relators die while \(w\) maps to the
+nontrivial reduced word
+\(z^{-16}s^{-1}z^8s^{-1}z^8s^2\).
+Six cells permit one extra opposite pair at one height \(j\).
+If \(j\ne3\), the same test kills that relator too, by scaling
+the \(s\)-exponents by three and using \(x_1=s^4\) for \(j=1\),
+or doubling the \(z\)-exponents and using \(x_7=z^{27}\) for
+\(j=6\). All more remote relators already die.
+
+If \(j=3\), the added relator maps to \(r=Zs^{-9}\) with
+\(Z=z^8\). The kernel of the \(z\)-exponent mod eight is
+free on \(Z,z^is z^{-i}\) for \(0\le i<8\).
+Fold these eight loops to \(s\) and keep \(Z\). A conjugate
+of \(r\) in the original free group becomes a conjugate of
+\(r\) in \(F(s,Z)\). In the free basis \(s,r\), replace
+\(Z\) by \(rs^9\) in \(Z^{-2}s^{-1}Zs^{-1}Zs^2\).
+The \(r\)-coefficients by \(s\)-height are \(-1\) at
+\(-9,-18\) and \(+1\) at \(-19,-11\). This requires at
+least four conjugates of \(r^{\pm1}\). The putative extra pair
+adds only two.
+
+For any shortest lift the height-basis letter multiset is
+\(\{U,B,C,C\}=\{x_2^{-1},x_4,x_5,x_5\}\).
+Britton reduction in \(Q\) excludes internal \(U\) and the
+\(CBC\) order of the three other letters. In fact after shifting
+by \(y^{-2}\), \(U=x^{-1}\) has the unpinchable
+\(y^{-1}x^{-1}y\) turn when internal, and
+\(CBC=y^3xy^{-1}xyxy^{-3}\) has no pinch.
+The remaining orders have \(U\) first or last and \(BCC\) or
+\(CCB\) at the other end. The two first-\(U\) orders have the
+same fold above. For the last-\(U\) orders the image is
+\(s^2 Zs^{-1}Zs^{-1}Z^{-2}\), with \(r\)-coefficients \(+1\)
+at \(2,10\) and \(-1\) at \(9,0\). They have the same obstruction.
+Parity of the number of cells follows from the grading,
+so excluding four and six proves the claim for these lifts
+\src{\ref{src:late}}.
+\end{proof}
+
+\section{Related native and reciprocal comparisons}
+
+A native corner trade can be placed for a selectable movable
+\(K/W_1\)-contact in the compatible one-donor E25 room.
+A fresh compressed corner sphere meets the retained core once
+near the chosen corner and twice near each physical \(T\)-station.
+Normal tubing to it removes the chosen contact and corner point
+and adds four sites in the retained core, preserving the
+boundary frame. Orient one cap copy as \(T\) and the other
+oppositely. The signs are \((\eta,-\eta)\) at the positive station
+and \((-\eta,\eta)\) at the negative station. Same-station pairs
+read the conjugacy class of \(m^{\pm1}\) by the inward bypass and
+fail the physical height test. The two opposite pairs on
+individual cap copies have a different literal comparison in
+matched side lanes. The offset product identifies the cap return
+with the donor return, and the sideways core strip compares it
+to the rooted twisted core. The resulting word is
+\(L^2(LV)^{-2}\), null after filling the donor and of vector
+\((-2,0)\) with the donor drilled. Thus the paired sites pass
+the two coarse necessary projections for changing the routes
+as in Section~\ref{sec:secondaries}. The nonzero donor coordinate
+obstructs a disk for the literal loop in the intact drilled room. Membership in the needed double coset still
+uses the route through the sum tube to the plate rims and the
+accessible core component. Removing both new pairs with no excess
+would change \(k_1\) to \(k_1-1\), since the exhibited trade
+first takes it to \(k_1+3\). A reduction requires simultaneous
+sealed support and framed fillings, which remain open
+\src{\ref{src:late}}.
+
+There is also a literal descent test for a reciprocal balanced
+sphere in a once-stabilized level. This sphere has \(b\) points
+of each sign on the split \(V\), where \(b=\max(r_+,r_-)\)
+for the initial imbalance counts \(r_+,r_-\). It has one point on
+\(U\) and the specified positive old incidences with the carried old
+representative and \(C_3\). After surgery on \(V\), fix its
+punctured exterior surface. In the \(S^1\times D^3\) filling,
+each oriented proper component must have as many positive
+as negative boundary fibers by \(H_1(S^1\times D^3)\).
+For \(b>0\), if the filling has \(c\) components and total genus
+\(h\), then \(c\le b\) and the glued genus is \(2b-c+h\ge b\).
+Annuli \(S^1\) times disjoint proper arcs between opposite fibers
+attain equality. At \(b=0\) the exterior sphere remains a sphere.
+Surgery on \(U\) leaves a single boundary fiber and admits
+no oriented filling in that product. These are exact statements
+with the punctured exterior and literal surgery held. They
+supply a genus-\(b\) old surface with the carried incidences.
+A fixed-cut comparison to the original \(B_3\) or an exterior
+isotopy preserving the specified \(C_3\) requires more than the
+product filling \src{\ref{src:late}}.
+
+For smooth recognition the remaining problem is a positive
+singleton on the original \(A\) with its protected framed
+comparison, or a separate marked pivot with all needed maps.
+With \(T\) free, the algebraic \(A\)-intersection is \(+1\)
+and Theorem~\ref{thm:return} supplies three, so the smooth
+minimum belongs to \(\{1,3\}\). The fixed comparison sphere \(C_3\) has one positive point on
+\(A\) and signs \(+,+,-\) on \(T\). A smooth singleton with the
+carried fixed-cut comparison would allow cancellation of the remaining
+critical pair. Proposition~\ref{prop:top} gives the original-cut singleton
+in the topological category. The reciprocal
+\((C_3,T)\) fixed-level comparison and the old--old one-birth
+minimum depend on their own geometric transports. A common
+free survivor chart, an ordinary Andrews--Curtis endpoint path,
+and a smooth product or end recognition remain unresolved here.
+
+\section*{Evidence and versions}
+This editorial E integration uses checkout \texttt{39b1738b7057},
+the ACM register through R11 and later working packets
+E43--E48 and E51--E52. The source index records the full version
+identifiers. The bounded editorial launch selected GPT-6.2 Sol/ultra.
+The independently served variant,
+actual effort and tier are unavailable. Earlier research and
+replay configurations retain their own metadata. The derivations
+and chart receipts share the indicated native geometry. External
+specialist review and formalization are pending.
+
+\begin{enumerate}
+\item\label{src:shc} SHC E14, E17, E22--E24, original lower
+cancellation, reverse seam, signed word factors, framed realization
+and marked \(C_3\) criterion.
+\item\label{src:words} ACM E01--E04 and E08, literal factor and
+movie readings. ACM three-intersection note and E06--E07,
+three-point proof and retained disk germs.
+\item\label{src:exchange} GHM E02 and E08, separated mixed
+exchange and supported band clearance. ACM E05--E06, altered
+tagged control and short-spelling replay.
+\item\label{src:guides} ACM native-guide note, E09--E14,
+guide and sphere basings, smooth tubes and locally flat import.
+\item\label{src:donors} ACM cap-passage note, E15, E18--E22,
+E25--E26, restored rims, simultaneous sections and donor-only
+secondary disks.
+\item\label{src:core} ACM E27--E31 and E36, relative disk
+plumbing, allowed path images and material transport sites.
+\item\label{src:frame} ACM retained-core framing note, E34
+and E41--E42, site paths, relative Euler change and sharp cost.
+\item\label{src:cords} ACM one-crossing cord note and E16--E17,
+E23--E24, E32, E35, E37--E40, both pure twist families and
+their separate marked cuts.
+\item\label{src:late} ACM E43--E48, E51--E52, restored cap,
+terminal band criterion, balanced and native trade, composed
+cord, height grading, Laurent minimum and split cell replay.
+\end{enumerate}
+
+\begin{thebibliography}{9}
+\bibitem{Clay}
+M. Clay, M. Forester and J. Louwsma,
+\href{https://math.ou.edu/~forester/papers/sclbs.pdf}{Stable
+commutator length in Baumslag--Solitar groups and quasimorphisms
+for tree actions}, \emph{Trans. Amer. Math. Soc.} 368 (2016),
+4751--4785.
+
+\bibitem{Gabai}
+D. Gabai, \href{https://doi.org/10.1090/jams/920}{The
+4-dimensional light bulb theorem}, \emph{J. Amer. Math. Soc.}
+33 (2020), 609--652.
+
+\bibitem{Milnor}
+J. Milnor, \emph{Lectures on the \(h\)-Cobordism Theorem},
+Princeton University Press, 1965. Section 5, Theorem 5.4.
+
+\bibitem{Hirsch}
+M. W. Hirsch, \emph{Differential Topology}, Graduate Texts in
+Mathematics 33, Springer, 1976. Section 8.1.
+
+\bibitem{Singh}
+O. Singh, \href{https://arxiv.org/abs/2111.15658}{Pseudo-isotopies
+and diffeomorphisms of \(4\)-manifolds}, arXiv:2111.15658,
+Section 2.2.
+
+\bibitem{PowellRayTeichner}
+M. Powell, A. Ray and P. Teichner,
+\href{https://doi.org/10.1007/s00029-025-01069-y}{The
+4-dimensional disc embedding theorem and dual spheres},
+\emph{Selecta Math. (N.S.)} 31 (2025), 80. Theorem A.
+
+\bibitem{Dyer}
+J. L. Dyer, \href{https://doi.org/10.1017/S1446788700020917}{Separating
+conjugates in amalgamated free products and HNN extensions},
+\emph{J. Austral. Math. Soc. Ser. A} 29 (1980), 35--51.
+
+\bibitem{FarbMargalit}
+B. Farb and D. Margalit, \emph{A Primer on Mapping Class Groups},
+Princeton University Press, 2012. Sections 1.2.7 and 3.6.4.
+\end{thebibliography}
+\end{document}

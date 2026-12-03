@@ -1,9 +1,10 @@
 # Self-dual forms with a pole and the smooth four-dimensional Poincaré conjecture
 
-The second master asks one question. Does every smooth homotopy four-sphere $M$ carry a conformal class $c$ and a point $p$ for which some pole form, a closed $c$-self-dual two-form on $M\setminus p$ with a pole of order four at $p$, has no zeros? With two independently replayed project theorems, existence of the pole forms on every class and recognition of $S^4$ from a zero-free one, an affirmative answer is equivalent to smooth Poincaré. The equivalence is a reformulation of the conjecture. The question is open.
+The pole-form manuscript asks whether every smooth homotopy four-sphere $M$ carries a conformal class $c$ and a point $p$ for which some pole form, a closed $c$-self-dual two-form on $M\setminus p$ with a pole of order four at $p$, has no zeros. With two independently replayed project theorems, existence of the pole forms on every class and recognition of $S^4$ from a zero-free one, an affirmative answer is equivalent to smooth Poincaré. The equivalence is a reformulation of the conjecture. The question is open.
 
 | Start here | What it supplies |
 | --- | --- |
+| [02 · Coordinate the SPC4 search](research-progress/02_PROGRESS.md) · [overview](research-overview/02_OVERVIEW.md) · [plan](research-plan/02_PLAN.md) · [continuation prompt](continuation-notes/02_COORDINATED_SPC4_20261203.md) | Start here to run investigations-2 from one research lead. SP4-M2C selects the next proof or counterexample test, records competing predictions, and redirects work as evidence arrives. |
 | [Research overview](research-overview/OVERVIEW.md) | The frame, the fixed setting and conventions shared by the second series, what is inherited with its evidence level, the route and its three gates. |
 | [Research plan](research-plan/PLAN.md) | The integration and gate tasks of the family `SP4-M2`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-M2` and its active gate decisions. The table below links the second-series registers. |

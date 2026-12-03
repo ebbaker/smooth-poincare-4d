@@ -9,3 +9,5 @@ Setup leadership was configured as `gpt-6.2-astra` at ultra effort, with bounded
 - **2 December 2026 · R03.** Recorded the residual signed inventory and checked the conditional chain from a clean cap to a literal single \(A\)-point and native cancellation. [Trace audit](research-progress/handoffs/RETURN_E09_chain.md)
 
 - **2 December 2026 · R04.** Independent readers replayed the chart and both exterior maps. Corrected the prime on \(B'_y\) and recorded the common radial truncation. Requested the native attachment and formal statements, and closed the unchanged mechanisms with the native removal open. [Assessed closing](continuation-notes/CLOSING_20261202.md)
+
+- **3 December 2026 · Manuscript.** Prepared the first [standalone draft](manuscript/inherited_whitney_pairs.tex) for Edward B. Baker III from the records at `39b1738b7057` with OpenAI Codex assistance. The split and crossed finger tangles induce different maps from the common exterior. A fixed radial cut turns cap-compatible immersed replacement into a based nullity criterion. The geometric reduction still requires the native guide, the outside longitude and the full cap clearance.

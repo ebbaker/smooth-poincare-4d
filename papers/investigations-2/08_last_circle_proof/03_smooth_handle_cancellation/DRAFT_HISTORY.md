@@ -43,3 +43,5 @@
 - **2 December 2026 · First reading draft.** Integrated the universal recognition criterion and the signed Miller–Schupp construction through E32, including the common torus, the prescribed compression collar and the parallel compactifying-conformal-class criterion. [Manuscript and source guide](manuscript/README.md)
 
 - **2 December 2026 · Child setup.** Prepared three research programs for Edward B. Baker III under the parent’s [child investigation index](README.md#child-investigations). Each has a separate question, sole register and dated activation prompt. The scoped check found the full setup structure in all three children and resolved their local navigation links.
+
+- **3 December 2026 · Three-point representative and companion manuscripts.** The [parent paper](manuscript/README.md) derives the sharp reciprocal length three from ACM, gives its signed geometric representative, and compares the inherited Whitney disk, partial carving and signed presentation routes. The three child manuscripts give their full derivations. Working input `39b1738b7057`, OpenAI Codex assistance for Edward B. Baker III.
