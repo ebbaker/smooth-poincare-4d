@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · Every winding at the fixed R gate is obstructed
+
+The signed five-strand action gives drilled determinant 16 for every integer winding and deletion determinant 8 or 72 by parity. Seven affine characters over F7 distinguish every class modulo 42 from the marked local-meridian group. A direct replay on 42 stacked diagrams verifies the finite certificate. The fixed family is retired with the original marked disk and sewing preserved. [Proof](notes/M2C_INTEGER_R_WINDING_20261203.md) · [Decision](research-progress/02_PROGRESS.md#decision-after-the-integer-r-winding-test) · [Continuation](continuation-notes/M2C_AFTER_INTEGER_R_WINDING_20261203.md)
+
 ## 3 December 2026 · The physical lower-parallel whiskers on signed #75
 
 Both R windings give a drilled determinant of 16 and deletion determinant of 72. Two signed U0 placements also fail. These four projected obstructions leave no pair for joint assembly. Twenty-four affine comparisons distinguish the R signs and identify a U0 winding where both named characters agree with the local model. The signed inverse and original disk sewing replay. [Proof](notes/M2C_PHYSICAL_LOWER_PARALLEL_20261203.md) · [Decision](research-progress/02_PROGRESS.md#decision-after-winding-the-physical-lower-parallel) · [Continuation](continuation-notes/M2C_AFTER_PHYSICAL_LOWER_PARALLEL_20261203.md)
