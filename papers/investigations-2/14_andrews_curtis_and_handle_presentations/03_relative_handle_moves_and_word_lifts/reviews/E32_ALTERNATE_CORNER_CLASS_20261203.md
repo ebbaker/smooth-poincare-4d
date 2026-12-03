@@ -1,0 +1,68 @@
+# ACM E32 · A mixed-sign twist of the first native corner cord
+
+3 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. The bounded E32 launch specified GPT-6.2 Sol and ultra effort. Independent serving variant, effective effort and tier were unavailable. Starting checkout `ca6f0cb2c713ae3720c8c4272a6b0d7b8e0ae1c7`. The test uses one cord on the first native star in the oriented smooth four-dimensional middle level, with the existing cap product, Whitney collar, foot germs, unused foot, protected ball and both end maps held. The allowed \(A\)-return winding is \(j\in\mathbb Z\), supported off the corner cut.
+
+**Result.** One inverse full twist about a disk enclosing the chosen positive foot and the negative foot changes the corner cord relative to the actual cap endpoints. The result differs from every power of the old two-positive-foot twist on the first cord. The guide still crosses the cut once. The new auxiliary sphere excludes a geometric singleton for every \(A\)-return winding.
+
+## The disk and the marked cord
+
+Use \(B=B_3\), the first guide \(\alpha_1:p_1\to p_2\), and the E16 adjacent cord \(E\), completed through the normal interval at the physical point \(t=B\cap T\). The positive planar order about the band tree is \(3,2,1,t\). Take \(W_{12}\) to be a smooth disk neighborhood of the two foot disks at \(p_1,p_2\) and the connecting guide segment along their spokes. Keep \(p_3\) and the \(t\) product outside it. Choose its cap-facing rim in the sector from the \(p_1\) spoke toward \(t\). In that sector make the two parallel old stem sides radial through a thin annulus on \(\partial W_{12}\). Put the entire \(B\)-guide segment, its small transverse push-off and its one near-foot station inside the inner rim. The guide uses the side of the stem opposite the cap approach. In the E16 ribbon of the star the adjacent \(p_1,p_2\) spokes and foot disks form a disk and the old cap stem leaves that disk through its cap-facing sector. [E09, physical guide](E09_NATIVE_GUIDE_WORDS_20261202.md#physical-basing-corner-orientation-and-winding) · [E16, adjacent stem](E16_BASED_CORNER_WINDINGS_20261203.md#the-adjacent-stem-and-the-two-cap-basings)
+
+Use the inverse of the positive twist in E17. More explicitly, in the annulus use \((\theta,r)\mapsto(\theta-2\pi f(r),r)\), with \(\theta\) increasing positively, \(r\) increasing outward and \(f\) running from zero to one, constant near both rims and increasing in between. Apply this diffeomorphism to \(E\) alone. The two stem sides turn together. The resulting simple proper cord has the same two endpoints and germs on the \(t\)-cap boundary and the same circuit at the positive foot. The support misses the whole guide, so the sole transverse intersection stays in the old station chart. This is a smooth choice in the given thin charts. [E17, annulus convention](E17_TWISTED_NATIVE_CORD_20261203.md#the-planar-cut-and-its-marking) · [Farb–Margalit, §3.1.1](https://pagine.dm.unipi.it/~a019210/Farb%20Magalit_Primer%20on%20Teichmuller%20theory.pdf#page=77)
+
+To distinguish cord classes, truncate \(B\) at the **existing** \(t\)-cap. This leaves a disk with three labeled deleted feet and a specified boundary with the two unchanged cord germs. Close each proper cord by the same boundary segment of that cap and base it on this segment. Write \(e_i\) for the positive foot classes in \(H_1\) of the disk with its three feet deleted, independent over \(\mathbb Z\). The old based loop goes once around \(p_1\) by a stem, so it is conjugate to a primitive free generator. An outward turn of a twist annulus winds the stem about the two enclosed feet. With the loop based on the cap side, the inward stem acquires the reverse turn. The two legs use parallel approach paths in the cap sector, so the factors inserted on the two legs are mutual inverses when both are based at the cap. Thus the new word is a conjugate of the old based loop by a word with homology class \(e_1+e_2\). The old two-positive disk twist powers have corresponding conjugators of homology class \(k(e_1+e_3)\), with the same convention for inverse twisting of the cord. Equality of the based cord loops would force the difference of the two conjugators to centralize the old loop. The centralizer of a conjugate of a free generator is its cyclic group, as seen by reducing any word commuting with that generator. Its homology lies in \(\mathbb Z e_1\). Modulo \(e_1\), the two conjugator classes are \(e_2\) and \(k e_3\), so equality is impossible. An isotopy with the endpoints fixed would give exactly that equality. The same annular test proves that the applied disk map differs from all powers of the two-positive disk map.
+
+If one forgets the cap and the disk germs and keeps only three marked points on the sphere, the pure point mapping class group is trivial. In that point-marked category the twist circle bounds a once-marked disk on its other side. This isotopy can be supported in the \(p_3,t\) side apart from a thin subannulus and can fix the guide between \(p_1,p_2\). It is allowed to move through the cap region. The actual cord has endpoints and a completion there, and the homology test applies in its relative category. The construction uses the native \(B\cap T\) product supplied by E16, without an additional marked point. [Farb–Margalit, §2.2.2, Proposition 2.3](https://pagine.dm.unipi.it/~a019210/Farb%20Magalit_Primer%20on%20Teichmuller%20theory.pdf#page=62)
+
+## Based intervals before reduction
+
+Use the original \(Q=\langle x,y\mid yx^2y^{-1}=x^3\rangle\) marking, \(a=m=x^{-1}y^2xy^{-3}\), \(v=x^{-9}\), \(b_1=x^{-24}y^2\), \(b_2=b_1v\), and \(b_3=x^{-24}\). Let \(L_i=b_i a^{\epsilon_i}b_i^{-1}\) with \(\epsilon=(1,-1,1)\) and \(L_t=y\), so at the tree root \(L_3L_2L_1L_t=1\). Use the E16 radial reference at the unchanged first station. There the negative-foot circuit reads \(P=b_1^{-1}L_2b_1=v a^{-1}v^{-1}\) and the old accessed cap meridian is \(c=b_1^{-1}L_tb_1=y^{-1}x^{-8}y^2\). Positive circuits here follow the orientation of \(B\). Their signs as meridians of \(A\) are the foot signs.
+
+Close the outward cap approach at the inner rim by taking the positive boundary of \(W_{12}\) and returning along the same approach. At the cap-facing exit the counterclockwise circuit, with cyclic cut at \(t\), visits \(p_2\) and then \(p_1\) inside \(W_{12}\). Cutting the ribbon along both interior spokes gives this order, since the \(p_3\) branch is outside the disk and the first remaining branch after the exit is \(2\), followed by \(1\). In the unchanged radial basing this gives \(\Delta=b_1^{-1}L_2L_1b_1=P a\). Let \(\rho_1\) denote the original root-to-station spoke and \(\rho_t\) the actual old cap approach. The old station-to-cap path is the specified sector rounding of \(\rho_1^{-1}\rho_t\). In the punctured \(B\), the twist prepends the inverse once-around path based along the cap approach to this path. The physical images of the old push-offs are consequently read as \(a\) on the inside and
+\[
+ c'=\Delta^{-1}c\Delta,\qquad d=a c'
+\]
+on the outside, with \(c'\) the accessed positive cap meridian. The order \(a c'\) comes from the first E16 corner circuit, where the foot circuit precedes the cap circuit as read from the station. This transports the actual path *on the surface* before evaluating it in \(Q\). [E16, edge basings](E16_BASED_CORNER_WINDINGS_20261203.md#the-adjacent-stem-and-the-two-cap-basings) · [E17, transported cap access](E17_TWISTED_NATIVE_CORD_20261203.md#the-transported-edge-generators)
+
+Use the old \(T\times[-1,1]\) slab and a three-dimensional handle over the new cord, with transverse disks in the normal bundle of \(B\) and the same two attaching charts on opposite ends of the slab. Round its boundary to an embedded square-zero sphere \(S\) past the proper guide collar. The twist fixes the product at \(t\) and the near-foot station. The only guide crossing of this cut is at that station. The guide portion on \(B\) stays inside the inner rim, and the return on \(A\) is supported in its separate seam. Small normal products give clearance of the other protected charts as in E14. The coorientation out of the one-foot region makes the crossing positive. The complementary cut is connected. Shrinking the slab identifies its group by inclusion with the native \(A,T\)-exterior group \(Q\), since drilling the remaining proper arc of codimension three leaves paths and two-dimensional homotopies unchanged up to general position. A punctured spare \(T\)-parallel outside the slab and its two attachments kills the \(B\)-meridian when restoring \(B\) in the cut. This uses the same separated parallel from E16–E17, with the changed stem away from the cap product. [E14, smooth placement](E14_CORNER_SPHERE_AND_MERIDIAN_20261202.md#construction-and-intersections) · [Native cut model](../notes/NATIVE_WHITNEY_GUIDES_AND_CORNER_SPHERES_20261202.md#testing-a-smooth-transverse-sphere-at-the-positive-corner)
+
+Fix \(z^-,z^+\) on the two faces at the single station. Write \(e:z^-\to z^+\) for the actual outward crossing and \(u:z^+\to z^-\) for the small return detour in the cut at this station. They agree with the E16 radial reference. The signed meridian is \(s=e u\). The only complementary interval \(f_j:z^+\to z^-\) runs down the rest of the held \(B\)-guide, rounds the negative corner, returns on \(A\) by the E09 constant-angle return with \(j\) turns, and joins the incoming station along the first corner chart. Close it by \(u^{-1}\) on the left. In the \(A,T\)-exterior the two routes \(e\) and \(u^{-1}\) agree rel endpoints through the small normal disk. Thus the *literal* cut factor \(u^{-1} f_j\) reads \(v a^j\) in the E09 radial basing, independently of the change in cap path. These are the crossing, detour and all guide intervals before gluing. If \(d^+\) is the outside face loop based at \(z^+\), its common based word is \(d=u^{-1}d^+u\). Handle transport gives \(a e=e d^+\). It follows that
+\[
+ G=\langle Q,s\mid s^{-1}a s=d\rangle,\qquad
+ \gamma(j)=s v a^j.
+\]
+There is one positive stable letter and no pinch. [E16, signed crossing](E16_BASED_CORNER_WINDINGS_20261203.md#the-positive-crossing-and-normal-form) · [E24, the common face marking](E24_TWIST_POWER_REPLAY_20261203.md#station-paths-and-the-cut-word)
+
+## Exact meridian test
+
+The height \(h(x)=0, h(y)=1\) gives \(h(a)=-1, h(v)=h(\Delta)=h(d)=0\). The inside word has infinite order by height. For the outside word use the affine action \(x(z)=z+1, y(z)=3z/2\) of \(Q\), with \(fg(z)=f(g(z))\). It gives
+\[
+ a(z)=\tfrac23 z+\tfrac54,\quad
+ P(z)=\tfrac32 z+\tfrac{21}8,\quad
+ \Delta(z)=z+\tfrac92,\quad
+ c(z)=\tfrac32 z-\tfrac{16}3,
+ \quad c'(z)=\tfrac32 z-\tfrac{37}{12},
+ \quad d(z)=z-\tfrac{29}{36}.
+\]
+In particular the outside edge injects. The affine composition and the final quotient were also recomputed with exact rational arithmetic.
+
+The added stable-letter exponent excludes conjugacy of \(\gamma(j)\) to \(s^{-1}\). The length-one test in the marked HNN extension gives \(s w\sim s\) if and only if \(w=d^n a^{-n}\) for some integer \(n\). Indeed the axes of \(s\) and \(s w\) both contain the base vertex. Multiply an axis-matching conjugator by a power of \(s\) to make it fix that vertex and hence belong to \(Q\). In \(q^{-1} s q=s w\), the normal form then forces \(q^{-1}=a^n\) and gives the equation and its converse. With \(w=v a^j\), height forces \(n=-j\). The exact test is \(x^{-9}=d^{-j}\). Applying the affine action would require \(-j=324/29\), which is impossible for any integer \(j\). [E16, length-one argument](E16_BASED_CORNER_WINDINGS_20261203.md#all-integer-windings) · [Collins’ criterion as stated in Dyer, Theorem 3, p. 39](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7CF2492EB403BF3ADA2CCF362967F988/S1446788700020917a.pdf/separating_conjugates_in_amalgamated_free_products_and_hnn_extensions.pdf#page=5)
+
+Puncturing a proper transverse immersed singleton disk would give a free homotopy from \(\gamma(j)\) to its signed meridian in the drilled exterior. The exact test rules it out. The cooriented crossing gives algebraic intersection \(+1\), so every proper transverse immersed filling with this boundary and the specified collar has at least three intersections with this sphere. A smooth Whitney disk with several intersections with this sphere remains open. The donor tests concern secondary boundaries. E23–E24 give the repeated-station affine formulas for the two-positive-foot disk. [E11, the native tube geometry](E11_DUAL_TUBE_REPLAY_20261202.md) · [E15, restored cap test](E15_RESTORED_CAP_PASSAGE_20261203.md) · [Donor-cap and old twist scope](../notes/SMOOTH_DONOR_CAP_PASSAGES_AND_TWISTED_CORDS_20261203.md)
+
+## Input versions
+
+SHA-256 prefixes of the working sources read for this test.
+
+| Input | SHA-256 prefix |
+| --- | --- |
+| [E09](E09_NATIVE_GUIDE_WORDS_20261202.md) | `59dd561eec03b424` |
+| [E11](E11_DUAL_TUBE_REPLAY_20261202.md) | `9bc623320ee8e994` |
+| [E14](E14_CORNER_SPHERE_AND_MERIDIAN_20261202.md) | `9fe7c8e33694c0bb` |
+| [E15](E15_RESTORED_CAP_PASSAGE_20261203.md) | `ba4fbec18243a07e` |
+| [E16](E16_BASED_CORNER_WINDINGS_20261203.md) | `66e10f40bc0e856e` |
+| [E17](E17_TWISTED_NATIVE_CORD_20261203.md) | `d6e264fedd5575a8` |
+| [E23](E23_TWIST_POWER_AFFINE_20261203.md) | `db0859b7a3a90907` |
+| [E24](E24_TWIST_POWER_REPLAY_20261203.md) | `90a81c5033239312` |
+| [Native cut construction](../notes/NATIVE_WHITNEY_GUIDES_AND_CORNER_SPHERES_20261202.md) | `d1e904352d883e6f` |
+| [Donor-cap proof](../notes/SMOOTH_DONOR_CAP_PASSAGES_AND_TWISTED_CORDS_20261203.md) | `5b856d7768c005a4` |

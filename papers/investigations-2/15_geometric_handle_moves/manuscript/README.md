@@ -11,3 +11,5 @@ The [plumbing minimum](plumbing_minimum.tex) identifies the seven-point threshol
 The [relative braid and horizontal disk](relative_plumbing_loop.tex) compute the residual loop on a single born core, its midpoint and the full pants count. The [framed sweep and drilled parent](sweep_and_parent_exterior.tex) give a zero-terminal-twist extension, the direct immersed replacement and restrictions on the actual secondary moves.
 
 Build from the repository root with `python3 tools/build_manuscripts.py 15_geometric_handle_moves`. Source versions, checking scope and actual model metadata are in the [reference receipt](../references/README.md) and [sole register](../research-progress/REGISTER.md).
+
+The [returning-belt proof](returning_belt_and_dual.tex) gives the two forward counts and constructs a transverse sphere with a balanced list on the held factor. The [four-section construction](secondary_cap_sections.tex) attains the signed cap lower bound with disjoint framed secondary disks and identifies the remaining parent intersections.
