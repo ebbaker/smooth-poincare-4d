@@ -1,5 +1,13 @@
 # Draft history — second master
 
+## 3 December 2026 · The fourth-station filling detects every primitive knot slope
+
+Two full colorings of the signed unit filling have joint image \(A_5^2\) and kernel \(3\mathbb Z^2\) on the marked knot torus. A restored pair gives the same kernel at every even index. With the opposite-unit owner return the meridian survives in 26 of 30 integer twist classes. Counts remain \((1,2,5,2,0)\). [B49 proof](notes/M2C_STATION_FOUR_TWIST_20261203.md) · [Dated continuation](continuation-notes/M2C_AFTER_STATION_FOUR_TWIST_20261203.md)
+
+## 3 December 2026 · A witness for every station-one twist
+
+The signed unit filling of the untied first slide band has a fresh meridian-detecting coloring passing 16,285 physical relations. Its restored representation kills both drilling slopes, excluding an old-belt singleton after every integer twist or admissible oriented rail replacement in the station-one ball. The same representation survives simultaneous twists at the first three early slices. The four-dimensional diagram retains its two 1-handles. [Master proof](notes/M2C_STATION_ONE_TWIST_20261203.md) · [Station-four continuation](continuation-notes/M2C_AFTER_STATION_ONE_TWIST_20261203.md)
+
 ## 3 December 2026 · The station-one figure-eight band
 
 A zero-framed figure-eight in the first slide band gives a second attaching knot with compact exterior of relative simplicial volume at least two greater. Both original meridian witnesses pull back through all 16,303 filled relations. Two further coloring orbits give at least 240 additional homomorphisms to the alternating group of degree five. The old-belt singleton is again impossible. The diagrams have the same four-dimensional handle counts and their native cap travels by the corresponding slide trace. [B47 master proof](notes/M2C_FIGURE_EIGHT_BAND_20261203.md) · [Continuation](continuation-notes/M2C_AFTER_FIGURE_EIGHT_BAND_20261203.md)

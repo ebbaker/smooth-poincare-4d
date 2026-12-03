@@ -1,0 +1,3 @@
+# Station-one twist and the old belt
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex. B48 from checkout 2bf2fe8f26d5, selected Astra/ultra lead and bounded Sol 6.2/ultra readers. A single exterior representation rules out a meridian disk and a singleton on the original y-belt for every admissible band replacement in this ball. All four other tubes, the two parametrized three-products and the native cap travel by the slide trace. No cancellation has occurred. [Master result and evidence](../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_STATION_ONE_TWIST_20261203.md)

@@ -1,0 +1,3 @@
+# Station-one twist and the old belt
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex. B48 from checkout 2bf2fe8f26d5, selected Astra/ultra lead and bounded Sol 6.2/ultra readers. The same signed relator spelling and zero integer frame have a third tested placement. The successful old based triple has no coloring on the (1,1) twist. A different triple still detects the new knot meridian. Its unmarked group comparison and the four-dimensional bridge remain open. [Master result and evidence](../../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_STATION_ONE_TWIST_20261203.md)
