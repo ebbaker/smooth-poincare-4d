@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · The physical lower-parallel whiskers on signed #75
+
+Both R windings give a drilled determinant of 16 and deletion determinant of 72. Two signed U0 placements also fail. These four projected obstructions leave no pair for joint assembly. Twenty-four affine comparisons distinguish the R signs and identify a U0 winding where both named characters agree with the local model. The signed inverse and original disk sewing replay. [Proof](notes/M2C_PHYSICAL_LOWER_PARALLEL_20261203.md) · [Decision](research-progress/02_PROGRESS.md#decision-after-winding-the-physical-lower-parallel) · [Continuation](continuation-notes/M2C_AFTER_PHYSICAL_LOWER_PARALLEL_20261203.md)
+
 ## 3 December 2026 · The two redesigned #75 projections pass separately
 
 M2C froze both rails and surveyed the R projection first. Eleven R choices and one U0 choice pass the ordinary local-meridian determinant, yet none of the eleven assemblies passes the joint test. The selected joint chart gives 1,664 against 4,480. Stronger character tests exclude each separately matching projection. The relative disk products extend these exclusions to 61,750 marked choices. [Derivation](notes/M2C_PROJECTED_BAND_REDESIGNS_20261203.md) · [Adjudication](research-progress/02_PROGRESS.md#decision-after-redesigning-both-projected-bands) · [Continuation note](continuation-notes/M2C_AFTER_PROJECTED_BAND_REDESIGNS_20261203.md)

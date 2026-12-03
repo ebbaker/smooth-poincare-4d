@@ -1,0 +1,31 @@
+# M2C E42 · Material replay of the physical lower-parallel windings
+
+3 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance on checkout `ff9fd00f48dc` and the two released freezes. The bounded E42 request selected GPT‑6.2 Sol/ultra. Independent serving-variant and effort telemetry were unavailable. The setting is the oriented smooth regular three-sphere of positive signed #75, with the printed component directions in order $U_0,U_1,R,K,\gamma_u,\gamma_\ell$. The archived exterior identification retains its ordinary-precision provenance. [Request](REQUEST_M2C_E42_E44_PHYSICAL_PARALLEL_20261203.md) · [Replay receipt](../../numerics/m2c_rim/physical_material.json)
+
+## The two physical edges
+
+The new meridian uses `145.3→142.0` on the physical auxiliary zero parallel in slot 3. Closing the lower copy at `143.2→144.1` reads `144.1, 145.1, 142.0, 143.0` in positive traversal. The E139 copy map sends the stationary crossing labels 138, 140, 141, 139 to 142, 143, 144, 145 with the printed slots preserved. The corresponding edge of the held, zero-framed lower attachment is `139.3→138.0` in slot 5. Its independent stationary foot is `140.2→141.1`. The same E31 and E38 faces meet the auxiliary edge. One also contains the stationary dart `139.3`. Use a sufficiently small normal tube of the auxiliary arc to keep the stationary arc and its framed product outside the winding box. [E139 signed copy](../../../investigations-2/09_embedded_surface_disproof/reviews/E139_SURVIVOR_REPLAY.md#signed-splice-on-the-original-chart) · [E144 marks and framed inverse](../../../investigations-2/09_embedded_surface_disproof/reviews/E144_MARKED_GATE.md#inverse-and-survivor-obligation)
+
+## Lifted paths, widths and cap signs
+
+I reconstructed the opened faces and their four stubs, followed each portal on the old directed edge, and checked the four rational contacts, convex face incidences, paired walks, and two cap pockets against each released six-slot rotation. The rail pairings are $3\leftrightarrow0$ and $1\leftrightarrow2$. The physical winding is an additional whisker gate after the inherited letters and before the terminal spectator cap. Each signed gate has one low and one high mouth. The unwound control keeps the same projected path and both mouths above the auxiliary copy. The returning walks are reverse traversals of the paired lanes. The original cap signs are $+U_0$ and $-R$ on the forward rail and reverse on the other rail. [E31 source collars](RETURN_M2C_E31_OUTGOING_CHART_20261203.md) · [R freeze](../../numerics/m2c_rim/physical_R_freeze.json) · [U0 freeze](../../numerics/m2c_rim/physical_U0_freeze.json)
+
+| Carrier | Crossings / faces per case | Copy window | Positive underpass and position | Negative underpass and position |
+| --- | ---: | --- | --- | --- |
+| $R$ | 2,276 / 2,278 | $[5/8,3/4]$ | 1821 at $43/60$ | 1817 at $79/120$ |
+| $U_0$ | 1,980 / 1,982 | $[1/4,3/8]$ | 493 at $41/120$ | 489 at $17/60$ |
+
+The inherited lowered $R$ portal at 1518–1521 spans $[37/45,8/9]$ on `112.1→146.1`, still $1/45$ beyond the nearest first-stage footprint. The lowered $U_0$ portals span $[1/5,4/5]$ on `133.0→107.1` and $[9/13,12/13]$ on `99.2→12.0`, both in the first station. Later ordinary contacts pass above the earlier guide. The ordinary portals miss the new copy window and the protected mark, seam, rail and foot intervals. The meridional windows are strictly separated on each directed axis. Use thin strips along the embedded guides, ordered by step at the high projected intersections and interpolated through each common four-lane low box. The cap and meridional pockets use their own normal neighborhoods. This gives separated width for the two stations in each frozen carrier, including clearance from the stationary companions. The physical-copy winding runs out and back on the whisker, while the bridge's single axis piercing remains at its terminal spectator cap. The comparison uses each individually wound carrier. [E38 width construction](RETURN_M2C_E38_PROJECTED_MATERIAL_20261203.md#boxes-and-bridge-supports)
+
+## Marks, inverse and signed sewing
+
+All six cases carry the same 21 original names, including all seven signed disk points, four seam joins and 26 inherited rail pieces. Disk-1 retains source coordinate $2/3$ and daughter coordinate $79/154$ on `1766.3→35.0` in the $R$ chart and `1670.3→35.0` in the $U_0$ chart. The outgoing germs after `17.0` on $U_1$ and `10.0` on $K$ stay fixed. The complete read of $K$ from `70.0` is the inherited 65-letter $PuP^{-1}$ in the three-dot exterior, and the stationary lower still reads $L$ from `141.1`. The signed linking and self-writhe rows also agree with positive E142. [E38 marked basis](RETURN_M2C_E38_PROJECTED_MATERIAL_20261203.md#dotted-word-inverse-and-sewing)
+
+The framed inverse cuts the entire joining strip, closes the original trefoil at `51.1→70.0`, and closes the detached parallel at `143.2→144.1` with the stationary lower held. Removing copy labels 142–145 then restores exactly the raw 128-crossing signed chart. Each slide has coefficient $3+0+2\operatorname{lk}(m,\gamma_\ell)=+3$. Both stationary coefficients are zero. The archived oriented sewing $S^3_0(J)\to S^3_0(K_{\rm seed})$ uses the ordered $Y$-filling slopes $((0,1),(1,0))$. Its trefoil basis is $((1,0),(-3,1))$, and it sends the literal recipient meridian and longitude to $(0,-1)$ and $(1,0)$. I replayed the three terminal maps and inverses, cusp order and peripheral generators, and all four move legs of lengths 62, 42, 37 and 41. Restoring the marked raw diagram therefore restores the original physical sewing dual $-m$ with coefficient $+3$, the signed proper disk of $J$ and its outward coordinate collar. [Kirby, Operation 2](https://math.berkeley.edu/~kirby/papers/Kirby%20-%20A%20calculus%20for%20framed%20links%20in%20S%5E3%20-%20MR0467753.pdf#page=2) · [Original signed sewing](../../../investigations-2/09_embedded_surface_disproof/03_marked_disk_witnesses/research-progress/handoffs/TO_ESD_MARKED_SEWING_20261202.md) · [Manolescu–Piccirillo v3, Lemma 3.3](https://arxiv.org/pdf/2102.04391v3#page=8)
+
+From the repository root, run with Python providing SnapPy 3.1.1.
+
+```sh
+python -B papers/master-2/numerics/m2c_rim/physical_material.py |
+  cmp - papers/master-2/numerics/m2c_rim/physical_material.json
+```
