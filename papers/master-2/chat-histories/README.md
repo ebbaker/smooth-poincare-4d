@@ -7,3 +7,5 @@ Tool-managed public conversation records for sessions that work only in this bra
 The [29 November Gate 3 and B08 partial record](UNREGISTERED_PARTIAL_GATE3_B08_20261129.md) is a distinct unregistered conversation with unavailable exact local source and app reader.
 
 The [exterior-period and native-peak session](UNREGISTERED_PARTIAL_EXTERIOR_AND_NATIVE_PEAKS_20261129.md) has its own verified environment thread ID, with a partial public record pending access to the exact source.
+
+The [double cobordism discussion](UNREGISTERED_PARTIAL_DOUBLE_COBORDISM_20261202.md) has a partial public record pending access to the exact source.

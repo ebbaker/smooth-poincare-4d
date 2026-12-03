@@ -39,3 +39,5 @@
 - **2 December 2026 · E24.** Received the independent upper-isotopy proof, the nine signed crossings, and the checked final-pair impasse. [Register](research-progress/REGISTER.md#activated-rounds-2-december-2026)
 
 - **2 December 2026 · B04 adjudication.** Closed the components at scoped replay, refutation, reduction or named external input after the independent final reading. Requested formalization, supplied owner handoffs and recorded the precise common-dual or isotopy test for reopening. [Component dispositions](research-progress/REGISTER.md#component-dispositions) · [Dated closing](continuation-notes/CLOSING_20261202.md)
+
+- **2 December 2026 · First reading draft.** Integrated the universal recognition criterion and the signed Miller–Schupp construction through E32, including the common torus, the prescribed compression collar and the parallel compactifying-conformal-class criterion. [Manuscript and source guide](manuscript/README.md)

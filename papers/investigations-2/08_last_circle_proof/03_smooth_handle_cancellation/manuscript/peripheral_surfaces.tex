@@ -1,0 +1,212 @@
+\section{Peripheral words and framed spheres}\label{sec:peripheral}
+
+Work in the residual level $Y_1\cong S^2\times S^2$ of
+Proposition~\ref{prop:native-peripheral}, outside the protected puncture and
+collars. The belt $A$ and the auxiliary sphere $T$ are disjoint, with
+$[A]=[T]$. Both pair positively once algebraically with the square-zero
+attachment $B$, and $B$ meets $T$ transversely at exactly one point.
+The meridians of $A,T$ in the drilled group $Q$ are $m,y$ up to conjugacy.
+
+\subsection{The two meridian lengths}
+
+For $g,v\in Q$, let $\ell_g(v)$ be the least number of conjugates of
+$g^{\pm1}$ whose product is $v$, with value $\infty$ if no expression
+exists. A sphere transverse to $A,T$ with one point on $A$ and $k$ on $T$
+gives $\ell_y(m)\le k$. Remove the intersection disks in the domain and
+read the boundary relation of the resulting punctured sphere in the drilled
+complement. The boundary at the singleton reads a conjugate of $m$ or
+$m^{-1}$, and each remaining boundary reads a signed conjugate of $y$.
+Conjugating or inverting the entire expression does not change its length.
+Interchanging the spheres gives $\ell_m(y)\le k$ for one point on $T$
+and $k$ on $A$.
+
+The height $x\mapsto 0$, $y\mapsto 1$ takes $m$ to $-1$, so both lengths
+are odd when finite. In the presentation $ta^3t^{-1}=a^2$ with $a=x$ and
+$t=y^{-1}$, the meridian $m=a^{-1}t^{-2}at^3$ is cyclically reduced.
+The two opposite-sign turns carry the base exponents $1$ and $-1$,
+which fail the respective divisibility conditions by $2$ and $3$.
+Its minimal cyclic stable-letter length is five, and the length of
+$y=t^{-1}$ is one. Thus neither meridian is conjugate to either sign
+of the other. Each spelling length is at least three, and even a transverse
+sphere map with one point on each of the two held spheres is excluded~\cite[Def.~2.5 and Rem.~2.6]{ClayForesterLouwsma2016BaumslagSolitar}.
+
+The based identity for the lower-belt singleton is
+\begin{equation}\label{eq:peripheral-three-factor}
+ m=(x^{-1}yx)\bigl((x^2yx)y^{-1}(x^2yx)^{-1}\bigr)(x^{-3}y^{-1}x^3).
+\end{equation}
+Free expansion gives $x^{-1}yx^3yx y^{-1}x^{-1}y^{-1}x^{-5}y^{-1}x^3$.
+Use $x^3y=yx^2$, then $y^{-1}x^3=x^2y^{-1}$ and twice
+$y^{-1}x^{-3}=x^{-2}y^{-1}$. The result is $x^{-1}y^2xy^{-3}=m$.
+The signs are $(+,-,-)$ and $\ell_y(m)=3$~\cite[E20--E21]{SHCRecord}.
+
+For the reciprocal direction, use the original based relators
+$r_1=m$ and $r_2=x^{-1}yx^2y^{-1}x^{-2}$. The free-group involution
+$\sigma(x)=y^{-1}$, $\sigma(y)=x^{-1}$ satisfies
+\[
+ \sigma(r_1)=x^{-2}r_2^{-1}x^2,\qquad
+ \sigma(r_2)=y^{-2}r_1^{-1}y^2.
+\]
+The original contraction $w_0=x,\ldots,w_n=1$ has fifty $r_1$-cells
+and nine $r_2$-cells. Its ordered transition words $w_iw_{i+1}^{-1}$
+telescope to $x$, with one signed conjugate of a relator for each cell.
+Apply $\sigma$ and impose $r_2=1$. The fifty first-relator terms
+disappear. Invert and reverse the nine surviving terms to spell $y$
+in conjugates of $m^{\pm1}$. The transition indices and signs in product
+order are $49^-,48^+,35^+,34^-,20^+,19^-,6^-,5^+,1^-$.
+The \href{https://github.com/ebbaker/smooth-poincare-4d/blob/116de6f9c81dbc47cefe2097cef5842a14e3ef58/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/research-progress/handoffs/RETURN_E22_RECIPROCAL.md#the-nine-factor-certificate}{signed E22 ledger}
+gives each conjugator and verifies the product by Britton reduction.
+This yields $\ell_m(y)\in\{3,5,7,9\}$. The finite short-conjugator
+searches leave the unrestricted minimum within this set~\cite[Two based disks]{MasterSigned}\cite[E22 and E24]{SHCRecord}.
+
+\subsection{From a word to a framed sphere}
+
+To realize either expression, write $G$ for the sphere that is to have
+a singleton and $H$ for the other sphere. Replace the framed neighborhood
+$D^2\times S^2$ of $G$ by $S^1\times D^3$. The group with $H$ drilled
+remains $Q$, since the inclusion of the seam into the inserted product
+induces an isomorphism on fundamental groups. In this surgered level the
+core circle $K=S^1\times\{0\}$ reads the meridian of $G$ with its
+positive orientation. Thus the chosen spelling of that meridian is a
+product of signed meridians of $H$~\cite[E17, E19 and E23]{SHCRecord}.
+
+Take one signed normal fiber disk of $H$ for each term, with distinct
+centers. Transport the positive meridian along the product tube boundary
+and prepend the named conjugating paths to the resulting whiskers.
+Join the first disk to the others by bands
+whose core paths follow the inverse of the first whisker and then the
+appropriate whisker, with short arcs to the attaching intervals. Choose
+these intervals in factor order. Relative general position in the
+protected exterior of $H$ makes the cores embedded and disjoint
+from one another and from the disk interiors
+($1+1<4$ and $1+2<4$). The prescribed end directions extend along each
+core in its trivial normal three-plane bundle, so thin oriented strips
+give disjoint bands. The band tree gives an embedded disk whose boundary
+reads the ordered word. Only the chosen fibers meet $H$.
+
+The disk boundary and the parametrized $K$ are freely homotopic as
+interior circles off $H$ and the protected regions. Perturb a smooth
+homotopy relative to its endpoint embeddings. A vanishing circle
+derivative and a collision of distinct circle parameters at one time have
+expected dimensions $2-4$ and $3-4$, respectively. The perturbed family
+is an isotopy. Its compact track admits an ambient extension supported
+in the same open exterior, which carries the disk boundary to $K$ and
+preserves every signed crossing with $H$. This step uses circles in the
+interior, before imposing a collar in the surgery chart~\cite[E19 and E21]{SHCRecord}.
+
+In the given $S^1\times D^3$ coordinates the inward tangent of the disk
+has a nonzero normal component to $K$. Write its collar as
+$z=r p(\theta,r)$, with $r=|z|$ and $p$ valued in $S^2$. Make $p$
+radially constant near zero by a cutoff in its radial argument.
+The parameters $(\theta,r)$ still recover the collar embedding.
+Truncate at a radius so small that the rest of the disk misses the tube.
+Extend the seam loop $p(\theta,0)$ to a smooth $g:D^2\to S^2$, constant
+radially near the boundary and constant near the center, using
+$\pi_1(S^2)=0$. The graph $(w,g(w))$ in the reversing $D^2\times S^2$ cap
+matches the collar and crosses $G=\{0\}\times S^2$ once. A radial
+reparametrization using the original angular and sphere coordinates
+identifies the smaller surgery with the held surgery. The oriented disk
+boundary reads the positive meridian of $G$, so the cap closes it with
+negative incidence on $G$. Reverse the resulting sphere $S$ to make
+its $G$ crossing positive. This also reverses the disk signs on $H$~\cite[E19, E21 and E24]{SHCRecord}.
+
+Write $[S]\cdot[S]=2j$ in the even hyperbolic form.
+Resolve the graph's single intersection with each of $|j|$ disjoint
+parallel copies of $G$ in the cap, oriented by $-\operatorname{sgn}(j)$.
+Resolve in balls away from $G,H$ and the protected regions, using the
+local annuli $zw=\varepsilon$ and $z\overline w=\varepsilon$ for the
+two crossing signs, oriented by their $z$-projection. Each resolution
+joins a sphere to $S$, preserving genus zero. The new class is
+$[S]-j[G]$ and its square is
+$2j-2j=0$. The normal Euler number gives a trivial oriented normal
+bundle, and $[S^2,SO(2)]=0$ gives uniqueness of its framing up to homotopy.
+The counts on the actual reference spheres are unchanged~\cite[E21 and E24]{SHCRecord}.
+
+\subsection{Isotopy of the actual attachment}
+
+With $G=A$, \eqref{eq:peripheral-three-factor} gives the framed sphere
+$C_3$. The punctured-sphere inequality proves that its three crossings
+on $T$ are minimal under the $A$-singleton constraint. With $G=T$, any
+spelling of $y$ gives a framed sphere $B^{\ast}$ with one positive
+point on $T$. The signed counts below use the nine-factor expression
+for $B^{\ast}$.
+
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Sphere & On $A$ (positive, negative) & On $T$ (positive, negative) \\
+\midrule
+$C_3$ & $(1,0)$ & $(2,1)$ \\
+$B^{\ast}$ from nine factors & $(5,4)$ & $(1,0)$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the hyperbolic basis $[A],[B]$, the pairing $A\cdot C_3=1$ gives
+$[C_3]=u[A]+[B]$. Its square is $2u=0$, so $[C_3]=[B]$.
+In the same basis, $[T]=[A]$ and $T\cdot B^{\ast}=1$ give
+$[B^{\ast}]=v[A]+[B]$ with square $2v=0$, hence $[B^{\ast}]=[B]$.
+Hurewicz gives homotopies to $B$ in the protected exterior, which
+remains simply connected with the same $H_2$.
+
+The actual $T$ is a common square-zero geometric dual for $B,B^{\ast}$.
+Choose the cap graph's central point at $B\cap T$ and match their local
+disk germs there, away from $A$. Gabai's theorem gives a smooth isotopy
+in the puncture exterior fixing a neighborhood of $T$. Extend the compact
+sphere track with support away from the protected collars and transport
+the sphere parameters and the actual attaching framing with the handle.
+Match any chosen oriented framing at the endpoint by the homotopy of
+trivializations above. The reference belt $A$ is used in its
+original position when counting intersections with the moved attachment.
+Consequently the minimum of $\#(A\cap B')$ over framed-isotopic
+representatives $B'$ transverse to $A,T$ with exactly one point on $T$ is
+$\ell_m(y)$. The punctured-sphere argument gives the lower bound, and
+the construction applied to a shortest spelling gives equality~\cite[Thm.~1.2]{Gabai2020LightBulb}\cite[E23--E24]{SHCRecord}.
+
+\begin{proposition}\label{prop:peripheral-isotopy}
+The final pair on this trace cancels by isotopy of its upper attachment
+with the lower belt held precisely when $B$ is framed isotopic to the
+fixed $C_3$ in the protected exterior, allowing the intersections with
+$T$ to vary.
+\end{proposition}
+\begin{proof}
+A framed isotopy to $C_3$ produces the single transverse point required
+by the smooth handle cancellation theorem~\cite[Thm.~5.4]{Milnor1965HCobordism}.
+Conversely, let $B'$ be a successful position with one point on $A$.
+The square and the pairing with $A$ give $[B']=[C_3]$ in the hyperbolic
+basis $[A],[C_3]$, hence homotopy in the simply connected exterior.
+The actual $A$ is a common square-zero geometric dual for $B',C_3$.
+Match the local germs at $A$, apply Gabai with this dual and transport
+the framing along the supported isotopy. Concatenating with the original
+isotopy gives the required framed isotopy~\cite[Thm.~1.2]{Gabai2020LightBulb}.
+\end{proof}
+
+For the pair $B,C_3$ itself, $T$ is an individual dual of $B$ and $A$
+an individual dual of $C_3$. The peripheral calculation excludes a
+representative with both singleton conditions in this placement. A
+common geometric dual for $B,C_3$ or a direct isotopy between them
+would resolve the framed attaching question~\cite[E24]{SHCRecord}.
+
+The same criterion can be expressed as an isotopy from $T$ to $A$ in
+the protected exterior. An ambient isotopy taking $T$ to $A$ carries
+$B$ to a position with a single $A$ point. Conversely, an ambient
+isotopy with endpoint $f$ taking $B$ to $C_3$ makes $f^{-1}(A)$ and
+$T$ homologous spheres with common geometric dual $B$. Apply Gabai
+to those two spheres and follow with the isotopy to $f$ to take $T$
+to $A$. This comparison uses $f^{-1}(A),T$ as its two inputs~\cite[Thm.~1.2]{Gabai2020LightBulb}\cite[E24]{SHCRecord}.
+
+Write $X$ for the simply connected protected exterior in $Y_1$. Since
+$B,C_3$ are homotopic in $X$ and $T$ is a square-zero geometric dual of
+$B$ there, Miller's theorem gives a smooth embedded concordance
+$S^2\times I$ in $X\times I$~\cite[Thm.~1.3]{Miller2019ConcordanceLightBulb}.
+Both $X-B$ and $X-C_3$ are simply connected. The
+meridian normally generates the complement group of either sphere, and its
+punctured individual dual is a disk killing that meridian. The common
+class of the two spheres is ordinary because it pairs oddly with the
+square-zero class $[A]$. Auckly, Kim, Melvin, Ruberman and Schwartz
+therefore give a smooth isotopy in $X\#(S^2\times S^2)$, summing away
+from both spheres~\cite[\S 2]{AucklyKimMelvinRubermanSchwartz2017SingleStabilization}.
+This adds a summand to the middle level. The stable
+end diffeomorphism $M\#(S^2\times S^2)\cong S^2\times S^2$ of
+Theorem~\ref{thm:native-trade} comes from the original trace.
+Proposition~\ref{prop:peripheral-isotopy} still requires an isotopy
+in $X$ itself.

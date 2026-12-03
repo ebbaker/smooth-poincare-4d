@@ -1,0 +1,178 @@
+\section{From a filling to a cancellation criterion}\label{sec:criterion}
+
+\subsection{The two inclusions}
+A cobordism here is a compact oriented smooth five-manifold \(W\) with
+boundary \((-M_0)\sqcup M_1\) and product collars on both ends. A collar
+records a smooth identification of a neighborhood of \(M_j\) with
+\(M_j\times[0,\varepsilon)\), with the parameter increasing inward.
+Holding a collar fixed means preserving that identification pointwise. The
+cobordism is an
+\(h\)-cobordism if the two inclusions \(M_j\hookrightarrow W\) are homotopy
+equivalences. For an integral homology four-sphere, Kervaire's
+Theorem~3 provides a smooth contractible five-manifold \(V\) bounding it
+\cite[Theorem 3, p.~70]{Kervaire1969HomologySpheres}. Orient \(V\) so its
+boundary is the given oriented \(M\), and delete the interior of a smooth
+coordinate five-ball. The result is \(W\) with \(M_0=S^4\) and \(M_1=M\).
+
+\begin{lemma}\label{lem:ends}
+The inner inclusion \(S^4\longrightarrow W\) is a homotopy equivalence.
+The outer inclusion \(M\longrightarrow W\) is an integral homology
+equivalence, and it is a homotopy equivalence exactly when \(\pi_1(M)=1\).
+\end{lemma}
+\begin{proof}
+Gluing the ball back attaches a simply connected space along a simply
+connected collar, so \(\pi_1(W)=\pi_1(V)=1\). Excision identifies
+\(H_*(V,W;\mathbb Z)\) with \(H_*(D^5,S^4;\mathbb Z)\). The connecting
+homomorphism takes the relative fundamental class to the class of the
+inner sphere, up to the boundary orientation. Contractibility of \(V\)
+and the pair exact sequence give the claimed isomorphism on homology
+from \(S^4\). The homological form of Whitehead's theorem for simply
+connected CW complexes upgrades this to a homotopy equivalence.
+Poincar\'e--Lefschetz duality for the boundary decomposition now gives
+\[
+ H_i(W,M;\mathbb Z)\cong H^{5-i}(W,S^4;\mathbb Z)=0 .
+\]
+The same Whitehead argument applies at \(M\) if it is simply connected.
+Conversely, an equivalence to \(W\) forces that condition \cite[\S\S3.3, 4.1]{Hatcher2002AlgebraicTopology}.
+\end{proof}
+
+\subsection{What the middle level sees}
+An index \(j\) handle in dimension five is \(D^j\times D^{5-j}\),
+attached along \(S^{j-1}\times D^{5-j}\). Its \emph{attaching sphere}
+is \(S^{j-1}\times\{0\}\) on the earlier level. Its \emph{belt sphere}
+is \(\{0\}\times S^{4-j}\) in the new boundary.
+In particular, the belt of a 2-handle and the attaching sphere of a
+3-handle are both 2-spheres with specified normal disk bundles.
+Read the 2-handles from the lower boundary and the 3-handles backwards
+from the upper boundary to place all these spheres on the same level \(Y\).
+
+For a simply connected five-dimensional \(h\)-cobordism between simply
+connected four-manifolds one can take a relative presentation with just
+2- and 3-handles and algebraically normalize the intersection matrix
+\cite[\S2, Definition 2.3]{Schwartz2020CobordismComplexity}.
+To see the algebra, the relative cellular complex then has only two
+terms. The map from degree three to degree two counts the signed
+intersections of the attaching spheres \(B_j\) with the belts \(A_i\).
+Acyclicity makes it an integral isomorphism. Changes of order, orientation
+and handle slides realize basis changes, giving \(k\) handles of each index
+with \(A_i\cdot B_j=\delta_{ij}\). Spheres within each family are disjoint.
+The normal product of each sphere gives self-intersection zero.
+The level \(Y\) is simply connected. Removing tubes about circles from
+the lower end preserves its fundamental group by transversality of paths
+and homotopies. Gluing in the simply connected \(D^2\times S^2\)
+pieces then introduces no generators by van Kampen.
+
+For transverse spheres write \(n_{ij}^\pm\) for the counts of positive and
+negative points, using the orientation of \(TY\) and the ordered oriented
+planes \(TA_i,TB_j\). The unsigned count is \(g_{ij}=n_{ij}^++n_{ij}^-\).
+In a normalized presentation \(\mathcal H\) the \emph{geometric excess} is
+\begin{equation}\label{eq:excess}
+ e(\mathcal H)=\sum_{i,j}g_{ij}-k
+       =2\sum_{i,j}n^-_{ij}.
+\end{equation}
+The equality follows by summing \(n^+_{ij}-n^-_{ij}=\delta_{ij}\).
+For example, a single handle pair with two positive points and one
+negative point has \(e=2\). Its signed matrix is already \((1)\).
+In general, \(e=0\) requires precisely one positive diagonal point
+per handle pair and no other points. Milnor's first cancellation theorem
+then cancels each 2-handle with its paired 3-handle. Its hypothesis is a
+single transverse geometric intersection on a common level
+\cite[\S5, Theorem 5.4]{Milnor1965HCobordism}. Product neighborhoods keep
+the attaching and belt data of the other pairs clear. The modifications
+can be supported away from the end collars.
+
+\begin{proposition}[The universal quantifier]\label{prop:universal}
+For a closed oriented smooth homotopy four-sphere \(M\), an oriented
+diffeomorphism \(M\cong S^4\) exists if and only if some smooth contractible
+filling of \(M\), punctured at an interior coordinate five-ball, has a
+normalized finite relative presentation with \(e=0\).
+\end{proposition}
+\begin{proof}
+At zero excess the successive cancellations leave a product relative to
+the collars, which identifies the ends. Conversely use the given
+diffeomorphism to identify \(M\) with the boundary of the standard
+five-ball. Removing a smaller concentric ball gives a product with the
+empty presentation, for which \(k=e=0\).
+\end{proof}
+
+What would let a reader verify a proposed simplification? Each handle
+has a framed attaching map. For each slide or isotopy the data must
+identify the moving attachment, its supporting neighborhood and the
+other attaching regions it avoids. At each cancellation one can then
+check a transverse singleton in that actual presentation. Equation
+\eqref{eq:excess} measures what the signed matrix alone leaves to check.
+
+Thus a construction for arbitrary \(M\) must find a successful filling and
+presentation. Lemma~\ref{lem:ends} only starts this process. Even a procedure
+that decreases \eqref{eq:excess} in some diagrams still needs a reason why
+the next move exists on the diagrams it reaches.
+
+\subsection{The marked puncture}
+There are two different balls in this discussion. The five-ball removed
+from \(V\) makes the incoming end \(S^4\). A parametrized four-ball in the
+\emph{outgoing} end \(M\) specifies a puncture and the coordinates in which
+a relative recognition is to hold.
+
+\begin{proposition}[Coordinate-ball-relative recognition]\label{prop:puncture}
+Let \(b,c\) be oriented coordinate embeddings of a closed four-ball into
+\(M,S^4\), each extending across its prescribed collar. Then \(M\cong S^4\)
+as oriented smooth manifolds if and only if the punctured complements
+are diffeomorphic by a map that agrees with \(c\, b^{-1}\) in those
+collar coordinates.
+\end{proposition}
+\begin{proof}
+Given a closed oriented diffeomorphism \(f\), consider the two parametrized
+embeddings \(fb\) and \(c\) on a slightly enlarged ball. They have the same
+orientation in the connected target. The extension theorem of Palais
+carries one to the other by a target diffeomorphism isotopic to the
+identity \cite[Theorem B and Corollary 1]{Palais1960Extending}.
+One way to see the role of the parameters is to shrink the two balls in
+their charts, join the centres and their oriented frames, then expand
+in the second chart. Isotopy extension on the enlarged ball realizes
+this adjustment by an ambient isotopy. Its endpoint \(H\) satisfies
+\(Hfb=c\) on the ball and collar, so \(Hf\) restricts to the desired
+relative map. In the opposite direction glue the prescribed coordinate
+map on the removed ball to the relative diffeomorphism.
+\end{proof}
+
+This proposition starts from an identification of the closed manifold.
+Tracking an ordered set of attaching circles, framings and belt spheres
+during the simplification is additional geometric work. The named
+construction keeps the marked end collars and explicitly allows changes
+of intermediate belt representatives.
+
+\subsection{A first test for moving two sheets apart}
+When opposite-sign points are joined by an arc on each sheet, their union
+is a \emph{Whitney circle}. A smooth Whitney move needs an embedded disk
+bounded by those arcs. Its interior must miss both incident sheets and
+every other sheet held fixed. The normal section specified along its
+boundary by the two sheets must extend over the disk as a nowhere-zero
+section. The last condition is the relative Whitney framing.
+In dimension four, two-dimensional disks can meet each other or the
+other sheets in isolated points, so contracting the circle in \(Y\)
+does little by itself to guarantee these conditions.
+Appendix~\ref{sec:checks} computes the relative framing in one chart.
+
+There is a useful homological limit to an obstruction search here. Let
+\(K\) be any union of the original normalized belts and attaching spheres.
+For compact transverse \(K\) in the closed simply connected \(Y\), duality
+and Mayer--Vietoris give
+\[
+ H_2(Y,Y\setminus K;\mathbb Z)\cong H^2(K;\mathbb Z)
+          \cong\bigoplus_{\text{selected sheets}}\mathbb Z .
+\]
+A sphere added to the union meets the previous sheets in finitely many
+points, which contribute no second cohomology. The map from \(H_2(Y)\)
+records the signed intersections with the selected sheets. Each sheet's
+opposite partner represents a preimage of its coordinate vector.
+Surjectivity and \(H_1(Y)=0\) imply \(H_1(Y\setminus K)=0\)
+\cite[\S3.3]{Hatcher2002AlgebraicTopology}.
+Drilling just the lower belts is even simpler. The complement retracts,
+up to collars, to the lower end with its attaching-circle tubes removed.
+Loops and their homotopies can avoid circles in a four-manifold by
+transversality, so this complement has the fundamental group of the
+lower end. Neither argument constructs a clean framed Whitney disk in
+the complement of a mixed set of sheets. Later we delete \emph{homologous}
+spheres in a different configuration. The intersection map there has
+smaller image and the exterior has a surviving meridian.
+

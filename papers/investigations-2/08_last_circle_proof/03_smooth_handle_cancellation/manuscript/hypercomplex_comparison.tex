@@ -1,0 +1,113 @@
+\section{A parallel criterion on the punctured sphere}\label{sec:complex}
+
+The handle method uses orientations, embeddings and normal bundles.
+The same marked smooth input permits a different question about its
+four-dimensional puncture. We give the criterion from the companion
+integrability study \cite{PunctureTriple} because it makes particularly
+clear the distance from a structure on one handle to recognition of the
+whole manifold.
+
+A positive hypercomplex triple on \(M\setminus\{p\}\) consists of smooth
+integrable complex structures \(I,J,K\) with \(I^2=J^2=K^2=-1\) and
+\(IJ=K=-JI\). Positivity means that \((v,Iv,Jv,Kv)\) gives the
+specified orientation of \(M\) for every nonzero \(v\).
+A quaternionic line has a unique compatible positive definite metric up
+to scale. Indeed a quaternionic Hermitian metric makes that basis
+orthogonal with equal lengths. Thus a triple on a real four-manifold
+determines a conformal class \(c\). Integrability is a differential
+condition on the three fields. It gives a torsion-free connection
+preserving all three \cite[\S2]{Joyce1991HypercomplexQuotient}.
+
+\begin{proposition}[The compactifying conformal class]\label{prop:hypercomplex}
+For a closed oriented smooth homotopy four-sphere \(M\) and a chosen point
+\(p\), oriented smooth recognition is equivalent to existence of a positive
+hypercomplex triple on \(M\setminus\{p\}\) whose class \(c\) is the
+restriction of the conformal class of a smooth positive definite metric
+\(\bar g\) on the original \(M\).
+\end{proposition}
+\begin{proof}
+With the orientation just chosen, the hyper-Hermitian four-dimensional
+curvature identity gives \(W^+_c=0\) \cite[\S1]{Dunajski1999TwistedPhoton}.
+The vanishing is conformally invariant and extends to \(p\) by smoothness of
+\(\bar g\). The intersection form of \(M\) has signature zero. In the
+Hilbert--Schmidt norm on the Weyl curvature operators on self-dual and
+anti-self-dual two-forms, the signature formula reads
+\[
+  0=12\pi^2\sigma(M)=
+  \int_M \bigl(\lVert W^+_{\bar g}\rVert^2-
+                \lVert W^-_{\bar g}\rVert^2\bigr)\,dV_{\bar g}.
+\]
+The squared full tensor norm used by Gover and Gursky is four times the
+squared operator norm in this formula \cite[p.~294]{GoverGursky2024}.
+Consequently \(W^-_{\bar g}=0\) as well. The resulting locally conformally flat
+structure develops to \(S^4\) on the simply connected \(M\)
+\cite[\S1]{SchoenYau1988Conformal}. Its developing map is a local
+diffeomorphism. Compactness makes it a covering of all of \(S^4\), and
+simple connectivity of the target gives a diffeomorphism. The orientation
+can be matched by a round reflection if necessary. Conversely,
+stereographic coordinates with pole at the prescribed point give the
+standard sphere its constant quaternionic triple on the puncture.
+Its Euclidean conformal class contains the round metric. Transport both
+structures by the given oriented diffeomorphism.
+\end{proof}
+
+The end hypothesis concerns the conformal class in the original smooth
+chart at \(p\). The individual endomorphisms are required on
+\(M\setminus\{p\}\). This formulation lets us test the \emph{first cap} of the
+named example by an ordinary change of coordinates.
+
+Write \((a,b)=(r\cos\theta,r\sin\theta)\) on the cap disk and
+\(v=(u,v_2,\sqrt{1-u^2-v_2^2})\) near the north pole of its sphere.
+The signed framing gives the transition to exterior coordinates
+\[
+ (a,b,u,v_2)\longmapsto
+ \bigl(c^X(t)+\varepsilon ru,\ c^Y(t)+\varepsilon rv_2,\
+       \phi_1+\varepsilon r\sqrt{1-u^2-v_2^2},\ \theta\bigr),
+ \quad t=\theta/(2\pi),\quad \varepsilon=1/16 .
+\]
+Here \(c\) is the periodic planar attaching path of the first cap and
+\(\phi_1=\pi/3\). At \(a=1,b=u=v_2=0\) the planar path has
+\(c'(0)=0\). Fix the Euclidean chart metric on the cap and the
+metric \(dX^2+dY^2+d\phi^2+d\theta^2\) in the unwrapped exterior
+coordinates. In these metrics
+the four differential columns are
+\(\varepsilon e_\phi,e_\theta,\varepsilon e_X,\varepsilon e_Y\).
+Their different lengths rule out an intertwiner of the two constant
+flat quaternionic triples, since such an intertwiner preserves their
+compatible conformal classes. The sign of the determinant is positive.
+These are the native chart scales and the specific flat structures chosen
+in them \cite{CertNative,SHCRecord}.
+
+There is also an obstruction around the whole loop. Continuing the last
+coordinate on its universal cover through \(t\mapsto t+1\) translates
+\(\theta\) by \(2\pi\) and fixes the other three exterior coordinates.
+This is nonidentity conformal holonomy. The longitude bounds the
+meridional cap disk together with a short annulus. Any locally
+conformally flat extension retaining that entire exterior germ would
+assign identity holonomy to this contractible loop, an impossibility
+\cite[\S1]{SchoenYau1988Conformal}.
+
+Changing the exterior conformal germ gives a positive construction. On the
+whole cap and its continued collar \(r\leq9/8\), the map
+\[
+       (a,b,v)\longmapsto ((3+a)v,b)\in\mathbb R^3\times\mathbb R
+\]
+has smooth inverse
+\(({\bf x},y)\mapsto (|{\bf x}|-3,y,{\bf x}/|{\bf x}|)\).
+In an oriented orthonormal sphere frame its Jacobian is \((3+a)^2>0\).
+The continued cap coordinates on the exterior are recovered by subtracting
+the attaching path in the preceding transition and dividing the result
+in the first three normal coordinates by \(\varepsilon\).
+Thus this one map covers the seam, including the entire longitude and all
+sphere directions. Pulling back the constant left quaternionic triple
+gives an integrable triple and the metric
+\[
+       da^2+db^2+(3+a)^2g_{S^2}.
+\]
+It is defined through the far boundary of the chosen cap collar. An
+extension over the rest of the puncture satisfying
+Proposition~\ref{prop:hypercomplex} remains a separate existence problem
+\cite{PunctureTriple,SHCRecord}. No part of this argument places a
+hypercomplex structure on the five-dimensional cobordism or its handle
+levels.
+

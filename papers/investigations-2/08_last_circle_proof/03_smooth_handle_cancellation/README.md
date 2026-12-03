@@ -1,5 +1,7 @@
 # Smooth handle cancellation
 
+[Read the draft manuscript (PDF)](../../../../output/pdf/08_last_circle_proof/03_smooth_handle_cancellation/smooth_handle_cancellation.pdf) · [Editable source and guide to the derivations](manuscript/README.md)
+
 2 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance, GPT-6 family. Exact serving variant, reasoning effort and tier are unavailable. Setup baseline `a01ba9d4aada`.
 
 Can simple connectivity be converted into an explicit smooth handle simplification that recognizes an arbitrary smooth homotopy four-sphere? The universal starting object is Kervaire's punctured contractible five-dimensional filling. This is an independent proof route housed under [investigation 08](../README.md). The last-circle and pole-form arguments supply no hypotheses for this route.

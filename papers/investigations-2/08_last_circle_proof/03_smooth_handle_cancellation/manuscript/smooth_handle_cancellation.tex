@@ -1,0 +1,198 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.02in,top=0.92in,bottom=0.93in,headheight=15pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newpxtext,newpxmath}
+\usepackage{microtype,booktabs,array,xcolor,graphicx,tikz,fancyhdr,enumitem}
+\usepackage{xurl}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{ink}{HTML}{173A49}
+\definecolor{accent}{HTML}{12655F}
+\definecolor{light}{HTML}{EAF3F0}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=accent,
+  pdfauthor={Drafted for Edward B. Baker III},
+  pdftitle={Smooth handle cancellation on homotopy four-spheres}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Smooth handle cancellation}
+\fancyhead[R]{\small\color{ink}\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection}{}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setcounter{tocdepth}{1}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks[1]
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\scshape Research manuscript \quad$\cdot$\quad Working draft}\par
+\vspace{1.1em}
+{\LARGE\bfseries\color{ink} Smooth handle cancellation\\[3pt]
+on homotopy four-spheres\par}
+\vspace{0.6em}
+{\large The signed Miller--Schupp filling and its last handle pair\par}
+\vspace{0.9em}
+Drafted for Edward B. Baker III\\[2pt]
+2 December 2026
+\end{center}
+\begin{abstract}
+A contractible five-manifold bounded by a smooth homotopy four-sphere becomes an
+\(h\)-cobordism when an interior ball is removed. Its handles encode a
+smooth recognition problem in a four-dimensional middle level. The signed
+intersection matrix there can be the identity even when every proposed
+cancellation has extra intersections. We derive the geometric criterion and
+apply it to the original signed minus \(n=2\) Miller--Schupp filling. A change
+of handle presentation on that filling yields one genuine cancellation and
+leaves one pair. In particular, the oriented boundary becomes standard
+after one stabilization by \(S^2\times S^2\). The meridians of the
+remaining lower belt and an auxiliary sphere bound the geometric
+intersection counts while the auxiliary sphere is kept as a dual.
+Releasing that condition leads to a common
+embedded transverse torus and a framed immersed transverse sphere.
+The missing step in this construction is a smooth embedded compression disk
+with a prescribed boundary collar. A parallel criterion using an integrable
+hypercomplex structure concerns the full punctured four-sphere. Both
+unstabilized recognition of the named sphere and the universal existence
+question remain open.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+\section{The recognition problem}\label{sec:overview}
+Given a closed oriented smooth manifold \(M\) homotopy equivalent to \(S^4\),
+can one exhibit an orientation-preserving diffeomorphism \(M\to S^4\)?
+Such an \(M\) is called a \emph{homotopy four-sphere}. A homotopy
+equivalence identifies its algebraic topology with that of the sphere.
+A diffeomorphism must identify their smooth coordinate charts as well.
+One geometric way to construct such a map is to build a five-dimensional
+cobordism from \(S^4\) to \(M\) and cancel its handles. With no handles left,
+following the interval coordinate of the resulting product identifies its
+ends. The dimension that governs cancellation is four. At a regular level
+between two successive handles one has to move embedded surfaces past one
+another, and in four dimensions two surfaces generically meet in points.
+
+The difference between a signed sum and a geometric count is visible with
+just three points. Intersections of signs \(+,+,-\) have signed sum one.
+A handle cancels geometrically at one transverse point. To pass from three
+points to one, the two points of opposite sign must be joined by a move
+whose support and framing are compatible with the rest of the diagram.
+The existence of that move is the central question of this manuscript.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+\draw[very thick,ink,-{Stealth[length=2.3mm]}] (0,0)--(11.1,0);
+\foreach \x in {0.45,5.5,10.4} \draw[thick,ink] (\x,-.12)--(\x,.12);
+\node[above=5pt] at (.45,0) {$S^4$};
+\node[above=5pt] at (5.5,0) {$Y^4$};
+\node[above=5pt] at (10.4,0) {$M$};
+\node[below=7pt] at (2.9,0) {attach 2-handles};
+\node[below=7pt] at (8,0) {attach 3-handles};
+\node[below=26pt,align=center,text=accent] at (5.5,0)
+{In \(Y\), the lower belts and upper attaching spheres meet.};
+\end{tikzpicture}
+\end{center}
+The two ends and the middle level play different roles. In the example
+below the last middle level is diffeomorphic to \(S^2\times S^2\).
+Its two factor spheres have square zero and meet each other in one
+positive point. In this basis the intersection form pairs
+\((a,b)\) with \((c,d)\) by \(ad+bc\), the \emph{hyperbolic form}.
+Stabilizing a four-manifold means taking its connected sum with such
+a product, by removing a ball on each side and gluing their boundary spheres.
+The unknown smooth type belongs to the outgoing end \(M\). What the
+abstract product \(S^2\times S^2\) does not record is the relative
+placement of the two particular spheres in it.
+
+The general criterion is derived in Section~\ref{sec:criterion}.
+Sections~\ref{sec:native}--\ref{sec:peripheral} use the actual framed
+presentation of one named sphere. Section~\ref{sec:joint} returns to the
+two embedded spheres together and determines how far their common torus
+can be compressed. Section~\ref{sec:complex} gives an independent geometric
+recognition criterion, and Appendix~\ref{sec:checks} collects controls
+for the signs, framings and global hypotheses.
+
+An embedded sphere is a \emph{geometric dual} to a surface here when
+it has trivial normal bundle and meets that surface transversely once.
+A \emph{common} dual meets each of two specified surfaces in this way.
+Controlling the two incidences on the very same sphere will matter in
+Sections~\ref{sec:peripheral} and~\ref{sec:joint}.
+
+The group computations below have a geometric interpretation. A
+\emph{meridian} of an oriented surface is the boundary of a small
+oriented disk crossing the surface once. Remove such disks from a
+spanning surface and each crossing becomes a boundary circle in the
+complement. A path to the basepoint turns that circle into a group
+element. Changing the path conjugates the element. This is why
+products of conjugate meridians can bound the number of crossings.
+
+The parent investigation studies a different construction using the final
+zero circle of a self-dual form \cite{Baker2026LastTwistedZeroCircle}.
+The handle argument starts with a filling and assumes no such form.
+The marked presentation and based contractions come respectively from the
+certificate investigation and the second master study
+\cite{CertNative,MasterSigned}. Named recognition through a different
+presentation is discussed in the companion study \cite{NamedVariant}.
+All project results here are working mathematical arguments. Those designated
+as replayed in the research record have had a separate reconstruction on the
+stated inputs. A proof in Lean remains outstanding \cite{SHCRecord}.
+
+\input{recognition}
+\input{native_trace}
+\input{peripheral_surfaces}
+\input{common_torus}
+\input{hypercomplex_comparison}
+
+\section{What remains for recognition}\label{sec:open}
+For the signed sphere, the described five-dimensional cobordism has a single
+pair left. An isotopy of its actual framed attaching sphere \(B\) to the
+specified \(C_3\), in the complement of the marked puncture with its collar,
+is equivalent to cancellation by moving that attachment. The intervening
+surfaces may cross the auxiliary sphere \(T\). One sufficient geometric
+input is the embedded disk on the longitude of Section~\ref{sec:joint}.
+Its radial annulus specifies how it meets the common torus \(F\). Its
+interior must avoid \(F,B_1,C_3\) and the protected neighborhoods,
+and the torus conormal must extend over it with relative Euler number
+zero. A different isotopy could solve the same problem without this disk.
+
+A diffeomorphism obtained on a different cobordism would also recognize
+the named sphere and, by Proposition~\ref{prop:puncture}, its given
+coordinate puncture. It would leave a separate question about simplifying
+the particular diagram on the original filling. In the universal question
+\(M\) is given, and a successful
+filling and presentation must be supplied for it. The named construction
+uses embedded geometric duals created by its two-generator presentation.
+Kervaire supplies the starting filling for every \(M\). Extending the handle
+argument requires a way of producing or replacing the needed duals as the
+smooth type varies.
+
+\appendix
+\input{supporting_geometry}
+
+\paragraph{Provenance.}
+Prepared with OpenAI Codex assistance for Edward B. Baker III.
+The lead was configured as \texttt{gpt-6.2-astra} with ultra reasoning effort,
+with bounded \texttt{gpt-6.2-sol} contributors at ultra. Backend serving
+and tier were unavailable. The named inputs use repository revision
+\texttt{116de6f9c81d} and the subsequent 2 December SHC record through E32
+(register digest \texttt{b1af908c34ec}). Exact finite word checks support
+the cited identities. No numerical search is used to infer a global
+nonexistence result.
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begingroup\small
+\bibliographystyle{unsrturl}
+\bibliography{references,NEW_ROUTE_SOURCES_20261202,shc_sources}
+\endgroup
+\end{document}
+

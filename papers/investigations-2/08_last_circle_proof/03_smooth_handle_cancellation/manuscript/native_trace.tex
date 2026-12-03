@@ -1,0 +1,302 @@
+\section{The signed minus Miller--Schupp trace}\label{sec:native}
+
+\subsection{The original caps and their meridians}
+
+Let \(U\) be the rounded product \(P\times D^3\), where \(P\) is the
+planar disk of radius \(4\) with the two disks of radius \(1/4\) centered at
+\((-1,0)\) and \((1,0)\) removed. Cutting \(P\) along the two upper strips
+of half-width \(1/8\) from the holes to the outer boundary exhibits
+the two \(1\)-handles of \(U\). Positive travel through either strip
+is from right to left. The positive planar generator loops, with
+\(v\in\mathbb R/\mathbb Z\), are
+\[
+ L_x(v)=(-1+\cos 2\pi v,\sin 2\pi v),\qquad
+ L_y(v)=(1-\cos 2\pi v,-\sin 2\pi v).
+\]
+The fixed paths \(c_i(v)\) in \(P\) traverse the letters of the two words
+\begin{equation}\label{eq:native-relators}
+ r_1=x^{-1}y^2xy^{-3},\qquad r_2=x^{-1}yx^2y^{-1}x^{-2}
+\end{equation}
+in seven equal parameter slots, using the flat endpoint parametrizations
+of the original construction. With \(p(\phi,\theta)\) the unit sphere
+point at colatitude \(\phi\) and longitude \(\theta\), the two attaching
+maps on \(S^1\times D^3\) are
+\[
+ \Phi_i(v,u_1,u_2,u_3)=
+ \bigl(c_i(v)+(u_1,u_2)/16,\,
+        p(\phi_i+u_3/16,2\pi v)\bigr),
+ \qquad (\phi_1,\phi_2)=(\pi/3,2\pi/3).
+\]
+The separated latitude bands and the longitude \(2\pi v\) distinguish
+the attaching strands even at repeated planar points. The \(u\)
+coordinates give the chosen framing. The seam of the free face
+\(C_i=D^2\times S^2\) uses the restriction of this same map to
+\(S^1\times S^2\)~\cite{CertNative}.
+
+Write \(V\) for \(U\) with both \(2\)-handles attached and \(M=\partial V\)
+with its outward orientation. The relators are the minus \(n=2\) choice
+of Shehper et al.~\cite[\S 3.3]{ShehperEtAl2025AC}. The exponent matrix
+is unimodular, and \(x^{-1}y^2x=y^3\) is the coprime power-conjugation
+relation in Miller--Schupp's theorem on perfect two-generator groups~\cite[Theorem 1]{MillerSchupp1999TrivialGroup}. Thus \(V\) is simply
+connected. Its handle chain complex is acyclic in positive degrees,
+so \(V\) is contractible. The boundary has the integral homology of
+\(S^4\) by duality and is simply connected by the cap presentation
+below. Removing an interior coordinate ball in the \(0\)-handle gives
+the trace \(W\) with boundary \(M\sqcup(-S^4)\). Excision and duality
+give homology equivalences at both ends. Van Kampen gives
+\(\pi_1(W)=1\), so both inclusions are homotopy equivalences.
+We use the specified coordinate ball and pole on the marked boundary
+from the native construction and keep their neighborhoods and the two
+end collars outside the move supports~\cite{CertNative,MasterSigned,SHCRecord}.
+
+Let \(Z_i=\{0\}\times S^2\) be the belt in \(C_i\). Orient its normal
+disk \(D^2\times\{p\}\) so that the boundary follows increasing \(v\),
+and orient \(Z_i\) compatibly with the level. Removing the interiors
+of the caps gives the exterior \(E\). Its group is \(F(x,y)\), since
+loops and homotopies of loops in \(\partial U\) can avoid the
+attaching cores of codimension three. Filling a cap imposes its
+positive meridian \(r_i\). In excision coordinates for \(H_2(M,E;\mathbb Z)\)
+given by the oriented normal disks, the boundary map to \(H_1(E;\mathbb Z)\)
+has columns \((0,-1)\) and \((-1,0)\). The coordinates of any transverse
+spanning disk map \(D\) are its signed preimage counts on \(Z_1,Z_2\).
+For a boundary in \(E\) with exponent vector \((p,q)\) this gives
+\begin{equation}\label{eq:native-disk-intersections}
+ (D\cdot Z_1,D\cdot Z_2)=(-q,-p).
+\end{equation}
+
+\begin{proposition}\label{prop:native-obstruction}
+Fix the original cap placements and their exterior \(E\).
+For each original belt \(Z_i\), any smooth disk map in \(M\) transverse
+to \(Z_i\) whose boundary lies in \(E\) and represents a primitive class
+of \(\pi_1(E)=F(x,y)\) has at least two preimages of \(Z_i\). At
+stable-letter height of absolute value one in the corresponding one-belt
+exterior it has at least three.
+\end{proposition}
+
+\begin{proof}
+Drilling \(Z_i\) means removing its product neighborhood, or equivalently
+retracting \(C_i-Z_i\) to the seam. With the other cap filled, the
+result is the group \(\langle a,t\mid ta^3t^{-1}=a^2\rangle\) in either
+of the following markings. The last column is the positive meridian
+up to conjugacy.
+\[
+\begin{array}{@{}cccc@{}}
+ \text{drilled belt} & \text{relation imposed} & (a,t) & \text{meridian}\\[2pt]
+ Z_1 & yx^2y^{-1}=x^3 & (x,y^{-1}) & a^{-1}t^{-2}at^3\\
+ Z_2 & x^{-1}y^2x=y^3 & (y,x) & at^2a^{-1}t^{-3}
+\end{array}
+\]
+The height \(h\) is the exponent sum in \(t\). For each meridian the
+height has absolute value one and the cyclic stable-letter length is
+five. Indeed the base exponents between consecutive opposite turns,
+including the cyclic join, are \(-1\) at \(t\,a^k\,t^{-1}\) and \(1\)
+at \(t^{-1}a^k t\). A reduction requires \(3\mid k\) and \(2\mid k\),
+respectively~\cite[Definition 2.5 and Remark 2.6]{ClayForesterLouwsma2016BaumslagSolitar}.
+These lengths are invariant under conjugacy and inversion.
+
+A singleton would leave an annulus in the drilled complement after
+excising its one small preimage disk. Its two boundary curves would
+identify the given loop and a signed meridian up to conjugacy.
+Matching heights would force \(|h|=1\). A primitive free word, meaning
+a member of some free basis, with exponent vector \((k,h)\) and
+\(|h|=1\) is conjugate to \(a^k t^h\) by the rank-two classification
+of primitive words~\cite[Corollary 3.3(b)]{KasselReutenauer2007}.
+Its cyclic length in the drilled group is one. This excludes the
+annulus. Zero preimages are excluded by height when \(h\ne0\). At
+height zero primitivity gives a conjugate of \(a^{\pm1}\), which is
+nontrivial by the affine action \(a(z)=z+1,\ t(z)=2z/3\) on \(\mathbb Q\).
+By~\eqref{eq:native-disk-intersections}, the count is at least \(|h|\)
+and has its parity. All these arguments allow crossings
+of the other belt~\cite{SHCRecord}.
+\end{proof}
+
+The original \(x\)-disk therefore needs at least three intersections with
+\(Z_2\) and two with \(Z_1\), with the roles reversed for the \(y\)-disk.
+Each zero entry in the signed disk counts requires an opposite-sign pair,
+and each \(-1\) entry requires such a pair in addition to a net negative point.
+Closing a disk in \(M\) adds a separate restriction. Since \(H_2(M)=0\),
+any closed surface has algebraic intersection zero with either original
+belt. For example a closing patch for the \(x\)-disk must contribute
+\(+1\) on \(Z_2\).
+
+\subsection{The trade and the first geometric cancellation}
+
+\begin{theorem}\label{thm:native-trade}
+The marked trace \(W\) admits a relative presentation with a single
+\(2\)-handle and a single \(3\)-handle. Its middle level is
+\(S^2\times S^2\), and there is an oriented diffeomorphism
+\(M\mathbin{\#}(S^2\times S^2)\cong S^2\times S^2\).
+\end{theorem}
+
+\begin{proof}
+Use the translated planar loops \(L_j+(0,1/2)\) at the constant
+sphere heights \(p(\pi/6,3\pi/7)\) for \(x\) and \(p(5\pi/6,\pi/7)\)
+for \(y\). These circles \(K_j\) lie outside both native attaching
+tubes and the protected balls. A path from the common basepoint to a
+point on each \(K_j\) lets us read it as a based loop. The sweeps with
+these paths identify the loops with the original \(x,y\) in \(E\).
+A based contraction is a homotopy of such a loop to the constant loop
+that keeps the basepoint fixed. The original word reductions supply
+these contractions in \(M\)~\cite{MasterSigned,SHCRecord}. The
+translated upper arcs each go once through their own \(1\)-handle,
+and their lower arcs lie below the strips.
+
+In \(M\) minus the protected balls the two circles are nullhomotopic.
+Homotope the parametrized union to two small circles bounding disjoint
+coordinate disks there. Relative general position makes this an
+isotopy of the union. A same-time collision has expected dimension
+\(1+1+1-4<0\), and a vanishing circle derivative has expected dimension
+\(1+1-4<0\). Extend the isotopy and pull the disks back to obtain disjoint
+embedded spanning disks \(D_x,D_y\), made transverse to \(Z_1,Z_2\)~\cite[\S 4.1]{GayKirby2007LefschetzType}.
+
+Attach an auxiliary \(2\)-handle at each \(K_j\) with its disk
+framing. In the normal \(3\)-disk of \(K_j\) use the inward disk ray
+and the two normal coordinates of \(D_j\). At the new upper level
+\(Y\), truncate \(D_j\) and close it with \(D^2\times\{p_j\}\)
+in the new cap, where \(p_j\in S^2\) is the inward ray. The disk
+framing extends across this parallel core and gives a framed upper
+sphere \(R_j\), oriented by the original disk. Denote the auxiliary
+belt by \(T_j\) and orient its normal disk so its meridian reads \(j\).
+Set \(B_j=-R_j\). The boundary of the closing patch reverses the
+boundary of the truncated disk, so \(T_j\cdot B_j=+1\) at their
+single point. The opposite auxiliary belt misses \(B_j\).
+Thus each upper \(3\)-handle gives a local product with its auxiliary
+\(2\)-handle. The product is supported over a rounded disk neighborhood
+in the outgoing collar. The four attaching tubes are disjoint in
+\(\partial U\), so reordering the lower attachments gives the same
+common level \(Y\) by the identity on the shared tube exterior and
+each of the four caps. This identification preserves the cap
+coordinates and seam maps. Take the auxiliary \(2\)-handles first
+and cancel them with the original \(1\)-handles, below the old
+attachments~\cite[Theorem 5.4]{Milnor1965HCobordism}. This leaves a
+relative \(2/3\) presentation of \(W\) with two handles of each index
+and carries all four marked cap patches in \(Y\).
+In the row order \(Z_1,Z_2\) and column order \(B_x,B_y\), the signed
+matrix has diagonal zero and off-diagonal \(+1\). The disk bounds
+give at least ten crossings and hence excess at least eight in this
+original trade~\cite{SHCRecord}.
+
+Return to the full lower diagram with both \(1\)-handles and all four
+\(2\)-handles. On \(B_x\) reserve one positive \(Z_2\)-point and pair
+the other old-belt points by opposite sign on each belt. For each
+point of sign \(s\) tube its belt into an oriented parallel \(-sT_x\)
+along an arc on \(B_x\) to the parallel's unique crossing. Choose the
+arcs away from the other crossings and the protected regions. In a
+product normal chart along an arc, delete the two end disks and
+insert the side annulus of the normal disk bundle, with the framing
+extending by the product band. Opposite signs give oriented gluing.
+The tube runs off \(B_x\) and eliminates the indicated crossing.
+Every opposite-sign pair treated this way removes two crossings.
+Read upside down these are framed \(3\)-handle slides of the old
+belts over \(T_x\). In the lower direction it is the auxiliary
+\(x\)-handle that slides over the old handles. The old attaching words
+and the \(y\)-circle stay in place~\cite[\S 3.3 and proof of Theorem 4.3, Steps 6--7]{GabaiNaylorSchwartz2025Gluck}.
+
+Call the changed old belts \(Z'_1,Z'_2\), and write \(w_x\) for the
+changed lower word. Drilling all four belts recovers the attaching
+tube exterior with group \(F(x,y)\) and with meridians given by the
+current lower words. Now \(B_x\) meets only \(Z'_2,T_x\), once each
+positively. Excising the two preimage disks gives an annulus and
+identifies the two meridians up to conjugacy and inversion. For each
+old relator the slide coefficients sum to zero in abelianization,
+so \([w_x]=[x]=-[r_2]\). Consequently \(w_x\) is conjugate to
+\(r_2^{-1}\). Cancel the unchanged \(y\)-handle first. In the lower
+group \(\langle x\rangle\) the image of \(w_x\) is \(x\), so a
+four-dimensional circle isotopy realizes a single passage for its
+transported framing, and the \(x\)-handle cancels. These deletions
+change the presentation below \(Y\) and carry its marked spheres.
+
+Next slide \(B_y\) over parallels of \(B_x\), along \(Z'_2\), to
+remove its \(Z'_2\)-crossings using the one point on \(B_x\).
+The new sphere \(B'_y\) keeps its intersections with \(Z'_1\) and
+its single positive point on \(T_y\). Now \(Z'_2\) meets \(B_x\) in
+one positive transverse point, and the pair is isolated from the
+remaining old belt and upper sphere. Order their handles adjacent
+and cancel them by the single-point criterion~\cite[Theorem 5.4]{Milnor1965HCobordism}. The cancellation has the
+original end identifications. It uses finite choices of bands after
+choosing the spanning disks by existence, and leaves the one pair on
+the same punctured filling~\cite{SHCRecord}.
+
+Call the remaining level \(Y_1\). Viewed from either end it is a
+circle surgery on that end, reversing the \(3\)-handle to a
+\(2\)-handle when viewed from \(M\). The end is simply connected,
+so the attaching circle is isotopic into a coordinate ball. The
+local surgery replaces one face in \(\partial(D^2\times D^3)\) by
+a second \(D^2\times S^2\). The framing gives the clutching class in
+\(\pi_1(SO(3))\) for the resulting \(S^2\)-bundle over \(S^2\),
+which becomes a connected summand. The level inherits a spin
+structure from the contractible \(V\), so the summand is the trivial
+bundle on both sides. This identifies \(Y_1\) with the two oriented stabilizations
+in the assertion~\cite[\S 2]{Schwartz2020CobordismComplexity}.
+\end{proof}
+
+Clearing both columns before either lower cancellation gives a different
+outcome. Tubes over \(T_y\) guided by \(B_y\) can avoid \(B_x,T_x\).
+The first annulus retains \(w_x\) conjugate to \(r_2^{-1}\), and the
+second gives \(w_y\) conjugate to \(r_1^{-1}\). The original words
+\(r_1,r_2\) stay in place. All four words are nonprimitive in \(F(x,y)\).
+Indeed a primitive with the exponent vector of either original relator
+is conjugate to the corresponding signed generator. Its cyclic
+stable-letter length in the quotient by the other original relator
+would be one. The tested original word has length five in that quotient.
+Conjugation and inversion preserve primitivity, giving the same conclusion for
+\(w_x,w_y\). A circle passing once through a single \(1\)-handle and
+missing the others represents a primitive. Thus no one of these four
+attachments can cancel first by circle isotopy or a common free-basis
+change. Further slides changing the lower words remain a separate
+possibility~\cite{SHCRecord}.
+
+\subsection{The two marked meridians on the residual level}
+
+\begin{proposition}\label{prop:native-peripheral}
+In \(Y_1\), let \(A=Z'_1\), \(T=T_y\) and \(B=B'_y\) be the carried
+spheres. The disjoint pair \(A,T\) has drilled group
+\[
+ Q=\langle x,y\mid yx^2y^{-1}=x^3\rangle.
+\]
+Its positive meridians are \(m=r_1\) and \(y\), respectively, up
+to conjugacy. In this simultaneous placement there is no transverse
+sphere map with exactly one preimage on each of \(A,T\).
+\end{proposition}
+
+\begin{proof}
+In the four-cap diagram drill the three belts \(Z'_1,Z'_2,T_y\),
+leaving the \(T_x\)-cap filled. Its meridian imposes \(w_x\), so the
+group is the quotient by \(r_2\). Passing to the level before the
+cancelled \(2\)-handle replaces the drilled \(Z'_2\)-cap by
+\(S^1\times D^3\). Its seam \(S^1\times S^2\) maps isomorphically
+on fundamental groups, so this leaves the group and the two held
+meridians intact. They still read \(r_1,y\), the words fixed by the
+lower slides. The spheres \(A,T,B\) are disjoint from the local
+replacement~\cite{SHCRecord}.
+
+Put \(a=x,\ t=y^{-1}\) in \(Q\). Then \(m=a^{-1}t^{-2}at^3\)
+has cyclic length five by the computation above, while \(y=t^{-1}\)
+has length one. Puncturing the hypothesized sphere map would give
+an annulus identifying these meridians up to conjugacy and sign.
+\end{proof}
+
+Filling either one of the two drilled caps kills its meridian.
+For \(y\), the quotient is trivial by the relation \(r_2\).
+For \(m\), it is trivial by the original two-relator presentation.
+Thus both single-sphere exteriors are simply connected.
+
+Both \(A,T\) are square-zero spheres and both pair to \(+1\) with
+\(B\). The orthogonal complement of the primitive square-zero
+class of \(A\) in the hyperbolic form of \(Y_1\) is its own span.
+Disjointness and the pairing with \(B\) give \([T]=[A]\). The actual
+\(B\) meets \(T\) once and \(A\) at least three times. Any replacement
+meeting \(A\) once and transverse to the held \(T\) must meet \(T\)
+an odd number of times, at least three by
+Proposition~\ref{prop:native-peripheral}. Undoing surgery at \(A\)
+while still drilling \(T\) gives the lower \(S^4\) with \(T\) carried
+to a \(2\)-knot of exterior group \(Q\), by the same seam argument.
+The affine action above has noncommuting images, so inverse surgery
+on this carried \(T\) still has a nonabelian group, again by the seam
+calculation, and cannot restore the standard one-\(1\)-handle level.
+The marked obstruction excludes the common transverse sphere of
+Gabai's light bulb theorem for the simultaneous pair \(A,T\)~\cite[Theorem 1.2]{Gabai2020LightBulb}. An individual
+isotopy taking \(A\) to \(T\), allowed to move through the other
+reference sphere, would carry the actual dual \(B\) back to the
+necessary singleton with \(A\). Such an isotopy would have to respect
+the protected collars to yield the final relative cancellation~\cite{SHCRecord}.
