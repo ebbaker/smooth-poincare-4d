@@ -1,0 +1,3 @@
+# M2C-B42 · The outward minus two upper exterior
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. Checkout b707ea99dfa8. The explicit equatorial thickening of the two native framed curves gives an oriented double model for the named closed input. Aligning the actual upper replacement ball yields a diagram of its whole B exterior and the induced cap gluing. The chart into the standard sphere and simultaneous transport of the additional markings remain open. [Master proof and owner return](../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_UPPER_EXTERIOR_20261203.md)

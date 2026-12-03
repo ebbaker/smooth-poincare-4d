@@ -1,0 +1,3 @@
+# M2C-B42 · The outward minus two upper exterior
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. Checkout b707ea99dfa8. The native upper exterior admits an oriented comparison to the punctured explicit identity double with one split handle. It carries the surgery cap by composition on the boundary. The free-group slide ledger and the separate smooth interior-extension question are recorded at the master, alongside the owner's written collapse and independent Lean word replay. [Master proof and owner return](../../../../../papers/master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_UPPER_EXTERIOR_20261203.md)

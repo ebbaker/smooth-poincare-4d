@@ -1,0 +1,3 @@
+# M2C-B42 · The outward minus two upper exterior
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. Checkout b707ea99dfa8. Both actual E06 framed charts move to the equator after a small specified translation of the second strand. The resulting double presents the entire upper single exterior with the split handle. The ordered three-plus-twenty-six conjugate factors reduce to y and the corresponding single geometric belt crossing remains open. [Master proof and owner return](../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_UPPER_EXTERIOR_20261203.md)

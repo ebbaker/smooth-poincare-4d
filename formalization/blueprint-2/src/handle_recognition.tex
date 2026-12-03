@@ -153,7 +153,93 @@ $BS(2,3)$ and its geometric realization on the original protected cut.
 The smooth singleton with the $T$-constraint released remains open.
 \end{proposition}
 
+\begin{lemma}[The relative interior of a cocore product]\label{m2:carve-product}
+\lean{SmoothPoincare.MasterTwo.interior_cocoreProduct, SmoothPoincare.MasterTwo.interior_image_cocoreProduct, SmoothPoincare.MasterTwo.mem_cocoreCarveCarrier_on_product, SmoothPoincare.MasterTwo.cocoreCarveHomeomorph, SmoothPoincare.MasterTwo.cocoreCarveHomeomorph_values}
+\leanok
+In an enlarged bidisk with normal coordinate $z$ and cocore coordinate $w$,
+let $0<r<1$. The interior of $|z|\leq r$ in the bidisk is $|z|<r$,
+including at $|w|=1$. This also gives its ambient interior under a
+continuous injective chart whose restriction to $|z|<1$ is open.
+For disjoint labelled charts a point in chart $i$ survives exactly when
+$i$ is uncarved or $r\leq |z|$. A given ambient homeomorphism restricts
+to the exteriors before rounding, with its original forward and inverse
+values at every retained point.
+\end{lemma}
+\begin{proof}
+\leanok
+The smaller closed normal disk lies inside the open unit disk, so its
+relative interior is its ordinary open disk. Pull back by the open first
+projection. Injectivity and openness on the enlarged chart give the
+ambient formula. Test membership in each removed image and restrict the
+ambient map to the two corresponding subsets.
+\end{proof}
+
+\begin{lemma}[Counts for a labelled partial carve]\label{m2:carve-counts}
+\lean{SmoothPoincare.MasterTwo.partialCarve_pairPartition, SmoothPoincare.MasterTwo.partialCarve_pairCounts, SmoothPoincare.MasterTwo.partialCarve_survivorCount, SmoothPoincare.MasterTwo.partialCarve_swapSide_survivors, SmoothPoincare.MasterTwo.partialCarve_swapSinglePair}
+\leanok
+For every subset of the two labelled slots of each of $k$ pairs,
+the intact, single and fully carved pairs partition the index set.
+Their sizes satisfy $u+v+w=k$. There are $2u+v$ surviving slots.
+Exchanging the removed slot in a single pair preserves all three sets
+of pair indices and exchanges its surviving label.
+\end{lemma}
+\begin{proof}
+\leanok
+Separate the four membership patterns on each labelled pair and sum
+their contributions to the survivor count. A swap interchanges the two
+single patterns at its chosen index and fixes the other indices.
+\end{proof}
+
+\begin{lemma}[The rounded inverse attachment in the standard chart]\label{m2:rounded-carve-chart}
+\lean{SmoothPoincare.MasterTwo.regularizedPositivePart_crv, SmoothPoincare.MasterTwo.standardInverseCarveChart, SmoothPoincare.MasterTwo.RoundedCarveProfile.shellFlatten_angle_det_pos, SmoothPoincare.MasterTwo.standardInverseCarve_center_faces, SmoothPoincare.MasterTwo.standardInverseCarveBallValue_collar}
+\leanok
+Use the first canonical cocore in the ordered, positive, zero-framed Hopf pair.
+Take the two normalized smoothings at $1/32$ and $1/64$, and put
+$u=e^{-t}w$. The inverse of $\tau\mapsto\tau+\chi(\tau)h(u)$ is smooth
+jointly in $u,t$. In a local angular coordinate the flattening is a smooth
+four-dimensional diffeomorphism with positive determinant. It carries
+$t\le h(u)$ to $\tau\le0$ and the graph to the boundary. At $u=0$ the
+old level $t=0$ goes strictly inside and the new level $t=1/2$ goes to zero.
+For $|s|<1/64$ the transported collar has $u=e^s w_x$ and $t=h(u)-s$.
+Its physical ball value is $(1-s)A_1(\theta,w_x)$ on the first patch.
+\end{lemma}
+\begin{proof}
+\leanok
+The smooth, normalized, even kernel has first moment zero. Its convolution
+with the positive part is smooth, convex, and equal to the positive part
+outside the smoothing interval. The resulting height is constant near the
+origin. Each fiber map is onto and has derivative at least one. The joint
+derivative is triangular with invertible diagonal, so the inverse function
+theorem makes the unique inverse smooth. Compose with the two exponential
+shears. The Jacobian stays nonzero and equals one on the deep collar.
+Substitution of $\tau=-s$ in the upper plateau gives the collar formula.
+\end{proof}
+
+\begin{lemma}[The unchanged spectator in the standard chart]\label{m2:rounded-carve-spectator}
+\uses{m2:rounded-carve-chart}
+\lean{SmoothPoincare.MasterTwo.roundedCarveSectors_disjoint, SmoothPoincare.MasterTwo.standardRoundedCarve_shell_bounds, SmoothPoincare.MasterTwo.RoundedCarveProfile.shellHomeomorph_on_seam, SmoothPoincare.MasterTwo.RoundedCarveProfile.adjoinRoundedShell_rest, SmoothPoincare.MasterTwo.standardCarveDirectionLevelFlatten_second, SmoothPoincare.MasterTwo.standardCarveFlattenWithSpectator_handle}
+\leanok
+On the bounded shell $|u|<2$ and $-1/8<t\le h(u)$ one has $|e^tu|<4$.
+The maps fix the overlap $t<-1/16$ or $|u|>e^{1/32}$ pointwise.
+The two enlarged attaching charts and their positive radial extensions lie
+in disjoint angular sectors. The explicit direction and level formula fixes
+a neighborhood of each point of $A_2$ and descends with the identity on
+the entire second bidisk along its actual attaching face at level zero.
+Gluing the bounded shell to an unchanged piece
+by the same seam gives a homeomorphism of the two adjunction spaces that
+carries every point of the unchanged piece in both directions.
+\end{lemma}
+\begin{proof}
+\leanok
+The two fixed regions use the zero plateau of $\chi$ and the zero region
+of $h$. The shears undo each other there. For the first attachment
+$|p_2|<1/2<|p_1|$ on the unit sphere. The second interchanges the two
+coordinates. Use the identity on the complementary piece and the restricted
+shell map on the other piece. Their seam values agree.
+\end{proof}
+
 \begin{theorem}[The compact partial carving]\label{m2:partial-carve}
+\uses{m2:carve-product,m2:carve-counts,m2:rounded-carve-spectator}
 Let $P$ be an oriented coordinate puncture of $M$. In a supplied
 abstract stabilized carving presentation, carve any subset of the
 transported ordered cocore products of split zero-framed Hopf pairs.

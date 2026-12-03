@@ -514,5 +514,9 @@ import SmoothPoincare.QAF.SparseShellMass
 import SmoothPoincare.QAF.TameFlatDiskControl
 import SmoothPoincare.QAF.TameRadialTestMass
 import SmoothPoincare.QAF.TameWallDegeneracyControl
+import SmoothPoincare.MasterTwo.PartialCarving
+import SmoothPoincare.MasterTwo.CarveProductTransport
+import SmoothPoincare.MasterTwo.StandardCarveSpectator
+import SmoothPoincare.MasterTwo.RoundedCarveOrientation
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

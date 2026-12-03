@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · The whole upper single exterior on the outward minus two sphere
+
+B42 identifies the native upper exterior, with its actual cap seam, as the punctured identity double of an explicit equatorial handlebody with one split 2-handle. The complete handle counts are (1,2,5,2,0). The two one-moving-front choices exclude first cancellations in the forward and reverse readings of the split diagram. Moving the split handle attains the word \`y\` with three first-relator and 26 second-relator slides. Its geometric belt passage and the sparse diagram are open. [Master derivation](notes/M2C_NATIVE_UPPER_EXTERIOR_20261203.md) · [Manuscript](manuscript/carves_and_relative_cancellation.tex) · [Continuation](continuation-notes/M2C_AFTER_NATIVE_UPPER_EXTERIOR_20261203.md)
+
 ## 3 December 2026 · Manuscript integration through the second rim access
 
 Sections 1, 8 and 10 now derive the fixed-germ volume criterion, the upper-disk and reciprocal piercing counts, and the all-integer obstruction on both frozen accesses. The exact minimum numbers of marked affine characters over the field of seven elements are seven and two, respectively. The comparison covers ten commits since the prior master integration and reconciles the embedded-surface, obstruction, recognition and puncture-removal manuscripts. [Commit and manuscript audit](reviews/M2C_MANUSCRIPT_INTEGRATION_20261203.md) · [Reading guide](manuscript/README.md)

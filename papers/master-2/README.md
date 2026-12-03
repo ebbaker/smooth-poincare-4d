@@ -4,7 +4,7 @@ The pole-form manuscript asks whether every smooth homotopy four-sphere $M$ carr
 
 | Start here | What it supplies |
 | --- | --- |
-| [02 · Coordinate the SPC4 search](research-progress/02_PROGRESS.md) · [overview](research-overview/02_OVERVIEW.md) · [plan](research-plan/02_PLAN.md) · [continuation prompt](continuation-notes/M2C_AFTER_SECOND_R_ACCESS_20261203.md) | Start here to run investigations-2 from one research lead. SP4-M2C selects the next proof or counterexample test, records competing predictions, and redirects work as evidence arrives. |
+| [02 · Coordinate the SPC4 search](research-progress/02_PROGRESS.md) · [overview](research-overview/02_OVERVIEW.md) · [plan](research-plan/02_PLAN.md) · [continuation prompt](continuation-notes/M2C_AFTER_NATIVE_UPPER_EXTERIOR_20261203.md) | Start here to run investigations-2 from one research lead. SP4-M2C selects the next proof or counterexample test, records competing predictions, and redirects work as evidence arrives. |
 | [Research overview](research-overview/OVERVIEW.md) | The frame, the fixed setting and conventions shared by the second series, what is inherited with its evidence level, the route and its three gates. |
 | [Research plan](research-plan/PLAN.md) | The integration and gate tasks of the family `SP4-M2`, their routing and stop rules. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-M2` and its active gate decisions. The table below links the second-series registers. |
