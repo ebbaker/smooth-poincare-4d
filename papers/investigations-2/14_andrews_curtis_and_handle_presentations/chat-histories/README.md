@@ -1,3 +1,5 @@
 # Public research conversations
 
 Dedicated future SP4-ACP research conversations belong here after source, thread and title verification. This setup arose in the existing signed-bridge conversation. Its runtime thread ID supplied no exact local rollout, and the supported app did not return a verified title. Shared setup is referenced at root, with no new canonical registration or duplication of the SPB archive. [Recorder workflow](../../../../tools/CHAT_HISTORY.md) · [SPB provenance](../../08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/chat-histories/README.md) · [Selected setup messages, unregistered](../../../../chat-histories/UNREGISTERED_PARTIAL_ACP_SETUP_20261202.md)
+
+The dedicated B02 activation had no exact local rollout or app-supplied title. The supported history reader returned MCP -32000. [Selected public text of B02, unregistered](UNREGISTERED_PARTIAL_B02_20261202.md). The canonical recorder can refresh this thread after an authentic source is available.

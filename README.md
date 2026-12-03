@@ -30,6 +30,7 @@ The [master manuscript and research program](papers/master/README.md) study fixe
 | `investigations-2` | [09 — A disproof through embedded surfaces](papers/investigations-2/09_embedded_surface_disproof/README.md) | Construct a smooth disk or a signed genus comparison that distinguishes a closed homotopy sphere. |
 | `investigations-2` | [13 — Double cobordisms and reflections](papers/investigations-2/13_double_cobordisms_and_reflections/README.md) | Recognize a fixed four-sphere through the reflection of a six-dimensional filling. [Full second-series index](papers/investigations-2/README.md) |
 | `investigations-2` | [14 — Andrews–Curtis moves and handle presentations](papers/investigations-2/14_andrews_curtis_and_handle_presentations/README.md) | Relator area, signed move sequences and their realization on smooth five-dimensional handlebodies. |
+| `investigations-2` | [15 — Geometric handle moves](papers/investigations-2/15_geometric_handle_moves/README.md) | Temporary cancelling pairs, changes of the middle cut and their effect on a marked smooth handle presentation. |
 | `initial-investigations` | [01 — Generalized isothermal coordinates](papers/initial-investigations/01_generalized_isothermal_coordinates/README.md) | Earlier coordinate and reconstruction study |
 | `initial-investigations` | [02 — Chiral descent and double copy](papers/initial-investigations/02_chiral_descent_and_double_copy/README.md) | Earlier descent and double-copy study |
 

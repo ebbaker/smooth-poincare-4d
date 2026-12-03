@@ -17,3 +17,19 @@ The new investigation is number 14. The manuscript now has a question that goes 
 **Assistant, public commentary**
 
 The independent check confirmed the \(2|k|\) formula. It also gives a precise first question when either relator may change: in the fixed ordered basis, the distances are exactly \(2\) and \(4\) for \(k=1,2\), and the distance for \(k=3\) is either \(4\) or \(6\). I’ve made that the first contest in the research plan.
+
+## Later shared setup conversation about investigation 15
+
+Selected public text visible on the same thread, 2 December 2026 (America/New_York). Exact local source unavailable. The app metadata reader returned error -32000. This addition retains the unregistered, partial status of the record.
+
+**User**
+
+Thinking about this more, do you think any of the geometric work we've done could help us increase this freedom, or relax some of the constraints on these moves? That could be a very good way of framing this problem. Perhaps it should be an additional sibling investigation?
+
+**Assistant, public commentary**
+
+I’ll compare the handle-cancellation, carving, double-cobordism and Andrews–Curtis work to see which geometric moves genuinely enlarge the search, and whether the question has a distinct home in series 2.
+
+**Assistant, public commentary**
+
+The original Miller–Schupp trace already gives a reason to pursue this. SHC used auxiliary handles and slides to cancel one genuine pair while preserving the ends. I’ll set up a sibling that asks whether a second such move can improve the surviving pair, with a published handle move as an independent control.

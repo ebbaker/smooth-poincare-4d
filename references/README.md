@@ -286,6 +286,8 @@ SPB E21 checked the publisher versions on 2 December 2026, America/New_York (3 D
 
 ### Five-dimensional handles and the coordinate puncture
 
+The [geometric handle move receipt](../papers/investigations-2/15_geometric_handle_moves/references/README.md) extends the reading of `GompfScharlemannThompson2010` to the hypotheses and framed lap of Proposition 10.1, Figures 16–18, and the restricted recognition statement of Proposition 9.2 (2 December 2026, America/New_York). The four-dimensional surgery-side Hopf pair and the direct five-dimensional thickening have different attaching data.
+
 | Bibliography key | Inspection and use |
 | --- | --- |
 | `Gompf1991Killing` | The publisher metadata for *Topology* 30(1) (1991), 97–115 were checked. The DOI, publisher PDF and public academic indexes yielded no readable original scan here. The author's later reproduced Figure 1 and explicit statements below supply the exact endpoint import in [E02](../papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/reviews/E02_AK_THICKENING_20261202.md). The 1991 proof itself was not replayed. [Publisher](https://doi.org/10.1016/0040-9383%2891%2990036-4) |

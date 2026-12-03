@@ -23,7 +23,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A balanced presentation remembers an ordered tuple of normally generating words even when its quotient group is trivial. We study the cost of transforming that tuple, charging one unit each time one relator is multiplied by another. With some relators held fixed, the exact cost of changing a single remaining word is the least annular area over its two orientations. Cutting an arbitrary path into such blocks gives a variational formula for its product count. Projecting lifted edge chains onto cosets of the surviving word removes the unknown conjugator and gives integral lower bounds. On an explicit family of balanced presentations of the trivial group this bound and a factorization agree at \(2|k|\) for the prescribed block. We then study terminal quotients and changes of the marking on a partial filling. For a class of ascending rank-two groups a subgroup join theorem reduces every finite-lag comparison to an automorphism of the initial free group. The smooth application and the outstanding existence problem are stated for the original signed Miller--Schupp sphere.
+A balanced presentation remembers an ordered tuple of normally generating words even when its quotient group is trivial. We study the cost of transforming that tuple, charging one unit each time one relator is multiplied by another. With some relators held fixed, the exact cost of changing a single remaining word is the least annular area over its two orientations. Cutting an arbitrary path into such blocks gives a variational formula for its product count. Projecting lifted edge chains onto cosets of the surviving word removes the unknown conjugator and gives integral lower bounds. On an explicit family of balanced presentations of the trivial group this bound and a factorization agree at \(2|k|\) for the prescribed block. When either of two relators may change, restoring the first after two multiplications gives a short path with that relator held. This yields exact distances through \(|k|=3\), including a six-product minimum with unrestricted conjugators. We then study terminal quotients and changes of the marking on a partial filling. For a class of ascending rank-two groups a subgroup join theorem reduces every finite-lag comparison to an automorphism of the initial free group. The smooth application and the outstanding existence problem are stated for the original signed Miller--Schupp sphere.
 \end{abstract}
 
 \section{The algebraic question}
@@ -43,11 +43,37 @@ On the same closed manifold one may reverse the Morse function. Every handle of 
 There are three mathematical questions. First, what does one know about a piece of a path on which the same slot changes repeatedly? Second, what survives when successive blocks use different slots or different markings? Third, which conclusions about the original smooth manifold follow from a complete path? The first question has an exact answer in terms of a classical filling invariant. The next two require compatibility of the actual intermediate words and of the actual geometric data. The fixed-slot formula, its sharp family, and the final topological implication below have different quantifiers.
 
 \input{area}
+\subsection{Restoring a relator after two products}
+
+For a word \(w\), let \([w]_{\pm}\) be the union of the conjugacy classes of \(w\) and \(w^{-1}\). A held path may freely choose any representative of each such class. Let \(A\) label the slot that starts and ends at \(H\), and \(B\) the partner.
+
+\begin{lemma}[Two changes to the returning slot]\label{acp:two-returns}
+Consider a path from \((H,U)\) to \((H,V)\) that multiplies slot \(A\) exactly twice. Suppose \(r\) products precede the first of these and \(t\) products follow the second. Then \(d_H(U,V)\le r+2+t\), independently of the number of intervening products.
+\end{lemma}
+\begin{proof}
+Suppose \(h\in[H]_{\pm}\), \(u\in[P]_{\pm}\), and \(k=hu\).
+Starting with partner \(u\), a held product by \(h\) gives \(uh=h^{-1}kh\).
+Thus \(d_H(P,k)\le1\). The held step is reversible by right multiplication by \(h^{-1}\) after restoring the representatives.
+
+Let \(P,Q\) be the partner words at the two updates of \(A\). The first update forms a representative of the intermediate class \([K]_{\pm}\) from representatives of \(H,P\). Read the second update backwards. If \(kq=h'\) with \(k\in[K]_{\pm},q\in[Q]_{\pm},h'\in[H]_{\pm}\), then \(k=h'q^{-1}\). The same argument gives \(d_H(Q,K)\le1\). No intervening product changes slot \(A\), so the two held paths meet at the same signed class of \(K\); an individual rebasing and orientation choice joins their literal representatives. The outside products are already held paths from \(U\) to \(P\) and from \(Q\) to \(V\). Concatenation proves the bound.
+\end{proof}
+
+\begin{proposition}[Four products with fixed ordered endpoints]\label{acp:four-returns}
+Suppose the exponent rows of \(H,U\) are independent modulo two and \(V\) has the same exponent row as \(U\) modulo two. Work in the fixed generator basis with ordered endpoints. Every path of length at most four products from \((H,U)\) to \((H,V)\) gives a held-\(H\) path of at most the same length. All product counts between these endpoints are even.
+\end{proposition}
+\begin{proof}
+On the two-dimensional row coefficient space the elementary row additions are distinct transpositions in \(\mathrm{GL}_2(\mathbb F_2)\) acting on its three nonzero vectors. Row independence and equality of the terminal matrix force their product to be the identity. All inversions disappear modulo two and conjugations leave the rows fixed. The sign of the permutation gives even length. At length two the updated labels agree. At length four, split the word of labels into two pairs. Two equal labels give the identity, while \(AB\) and \(BA\) give the two inverse three-cycles. Thus the possible orders are
+\[
+ AAAA,\quad AABB,\quad ABBA,\quad BAAB,\quad BBAA,\quad BBBB.
+\]
+If every update is in \(A\), the partner stays in the same signed class. If every update is in \(B\), the path is already held. In each mixed order there are exactly two \(A\) updates. Lemma~\ref{acp:two-returns} gives a held path of length at most four, and at most two for \(ABBA\). At length zero free moves already identify the partner classes.
+\end{proof}
+
 \begin{corollary}[First distances when either relator may change]\label{acp:chains:ordered}
-For the family in Theorem~\ref{acp:chains:family}, keep the ordered endpoints in the fixed generator basis, allow independent inversions and rebasings, and allow multiplication of either slot. The least product count is zero, two and four for \( |k|=0,1,2\), respectively. For \(|k|\ge2\) it is an even integer between \(4\) and \(2|k|\). In particular the only possibilities at \(|k|=3\) are four and six.
+For the family in Theorem~\ref{acp:chains:family}, the least product count in the fixed ordered basis is \(2|k|\) for \(|k|\le3\). For \(|k|\ge3\) it is an even integer between \(6\) and \(2|k|\).
 \end{corollary}
 \begin{proof}
-The initial and final exponent matrices agree and are invertible modulo two. Every product acts on their rows by one of the two elementary transvections in \(\mathrm{GL}_2(\mathbb F_2)\). Each acts as a transposition of the three nonzero column vectors. Conjugations and inversions act trivially on exponent rows modulo two. Thus a return to the initial matrix uses an even number of products. Two products updating different slots give different transpositions whose product is nonidentity. If both update the partner, Theorem~\ref{acp:chains:family} gives the exact required cost. If both update \(H\), the partner stays in the signed conjugacy class of \(x\), which cannot equal that of \(V_k\) for \(k\ne0\), since that would give zero held cost. The same excludes zero products for \(k\ne0\). The explicit held path supplies the upper bound. A free change of terminal basis or of slot labels changes the exponent comparison and requires a separate argument.
+The rows \((1,-1),(1,0)\) have determinant one for both endpoints. A path of length at most four must therefore cost at least \(d_H(x,V_k)=2|k|\) by Proposition~\ref{acp:four-returns}. For \(|k|\ge3\) the next possible length is six. The explicit \(2|k|\)-product factorization in Theorem~\ref{acp:chains:family} gives equality through \(|k|=3\).
 \end{proof}
 \input{terminal}
 
