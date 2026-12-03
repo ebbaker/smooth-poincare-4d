@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · The 29 material split-handle slides
+
+B43 places the full signed ledger in the equatorial upper diagram and carries its four stationary 2-attachments, two reverse 3-handles and cap. The moved knot has sharp intersection count 193 over fixed-page product belts. Its full-exterior meridian normally generates a perfect kernel. The saddle quotient has no nonidentity meridian in the alternating group of degree five. Existence of a meridian disk in the full knot exterior remains open. [Proof and replays](notes/M2C_MATERIAL_SPLIT_COMPONENT_20261203.md) · [Dated continuation](continuation-notes/M2C_AFTER_MATERIAL_SPLIT_COMPONENT_20261203.md)
+
 ## 3 December 2026 · The whole upper single exterior on the outward minus two sphere
 
 B42 identifies the native upper exterior, with its actual cap seam, as the punctured identity double of an explicit equatorial handlebody with one split 2-handle. The complete handle counts are (1,2,5,2,0). The two one-moving-front choices exclude first cancellations in the forward and reverse readings of the split diagram. Moving the split handle attains the word \`y\` with three first-relator and 26 second-relator slides. Its geometric belt passage and the sparse diagram are open. [Master derivation](notes/M2C_NATIVE_UPPER_EXTERIOR_20261203.md) · [Manuscript](manuscript/carves_and_relative_cancellation.tex) · [Continuation](continuation-notes/M2C_AFTER_NATIVE_UPPER_EXTERIOR_20261203.md)

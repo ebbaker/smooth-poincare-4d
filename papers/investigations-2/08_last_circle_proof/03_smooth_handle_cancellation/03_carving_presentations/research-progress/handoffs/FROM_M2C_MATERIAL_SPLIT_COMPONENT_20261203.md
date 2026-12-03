@@ -1,0 +1,3 @@
+# M2C-B43 · The material split component
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. Source 8d5b15381d80, outward minus n=2 Miller–Schupp specimen. The upper single-exterior test now includes the actual 29-slide knot and all other handles. A disk in this knot exterior would supply a carried-link isotopy to the old y-belt. The two reverse 3-handles and original cap gluing travel with any further cancellation. [Master proof, decision and owner context](../../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_MATERIAL_SPLIT_COMPONENT_20261203.md)

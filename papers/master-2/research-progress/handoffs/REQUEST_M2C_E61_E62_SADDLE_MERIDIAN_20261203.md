@@ -1,0 +1,6 @@
+# B43 saddle quotient of the frozen material knot
+
+3 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Selected gpt-6.2-astra/ultra lead and bounded gpt-6.2-sol/ultra readers, checkout 8d5b15381d80. The geometry is the immutable [29-strip chart](../../numerics/m2c_b43_material.json) with SHA-256 prefix 124f44695686. The [pre-measurement predictions](../02_PROGRESS.md#r43--material-placement-of-the-29-split-handle-slides) specify the group and both fillings. The root generated the [crossings and finite search](../../numerics/m2c_b43_saddle.py) and [receipt](../../numerics/m2c_b43_saddle.json). These two readings were assigned after the geometry freeze and first calculation.
+
+* E61. Derive the two exterior maps at the saddles, the paths from the root to the 29 meridians, and the mixed-braid presentation including both actual fillings. Decide whether the claimed conclusions hold on this particular saddle quotient.
+* E62. Independently compute the ordered crossing events, closing conditions and preferred longitudes in the alternating group of degree five. Change the start of the closed braid and reverse the movie, carrying the labels, to check the conventions. Give counts per class representative. A failed target in this quotient leaves the actual knot group open.

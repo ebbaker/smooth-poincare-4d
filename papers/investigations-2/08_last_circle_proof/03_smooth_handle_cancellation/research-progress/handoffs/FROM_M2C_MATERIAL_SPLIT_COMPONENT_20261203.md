@@ -1,0 +1,3 @@
+# M2C-B43 · The material split component
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. Source 8d5b15381d80, outward minus n=2 Miller–Schupp specimen. The moved split attachment meets the drawn y-belt 97 times positively and 96 times negatively. Every transverse fixed-page product belt needs all 193 passages. The unsimplified whole diagram retains four other 2-handles, both reverse 3-handles and the transported cap seam. [Master proof, decision and owner context](../../../../../master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_MATERIAL_SPLIT_COMPONENT_20261203.md)
