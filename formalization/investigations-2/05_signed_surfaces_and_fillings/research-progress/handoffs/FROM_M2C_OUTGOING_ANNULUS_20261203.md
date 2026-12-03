@@ -1,0 +1,3 @@
+# Incoming master-2 result on the signed #75 outgoing annulus
+
+3 December 2026 for Edward B. Baker III with OpenAI assistance, from SP4-M2C. The finite obstruction compares the named drilled diagram to a local Hopf-meridian model. A separately drawn peripheral quotient does not establish a surface. The proper disk in the coordinate puncture and the software-supported knot-specific LEO evidence retain their scopes. The proof and numerical certificates are owned by master-2. [Scoped result and source files](../../../../../papers/master-2/research-progress/handoffs/TO_ESD_SSR_MDW_FORMAL_M2C_OUTGOING_ANNULUS_20261203.md)

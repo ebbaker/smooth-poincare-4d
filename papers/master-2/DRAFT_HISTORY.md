@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · Both spectator deletions obstruct the frozen outgoing annulus
+
+On a particular R26 high placement the 2,164-crossing rotation, exact marked dotted word, stationary attachments, original J disk and inverse were checked. Drilling U1 distinguishes the actual links from positive local meridians with U0 alone, R alone or both retained. Integral Fox relations and separate checkerboard calculations agree. This excludes a one-hit disk on that band even with either spectator alone. The complete diagram and the signed lower bounds are owned in master-2. [Proof](notes/M2C_OUTGOING_ANNULUS_20261203.md) · [Adjudication](research-progress/02_PROGRESS.md#decision-after-the-outgoing-annulus-test) · [Continuation](continuation-notes/M2C_AFTER_OUTGOING_ANNULUS_20261203.md)
+
 ## 3 December 2026 · The marked two-spectator slide on #75
 
 The T-released original guide remains at three native intersections. M2C constructed both archived rim-edge bands and proved that any U0-clear disk on either meets the slid curve at least three times positively and twice negatively. A different two-detour band attains exact positive meridian conjugacy in the full dotted unlink group and recovers the positive one-hit disk on deleting both spectator dots. The R-only saddle quotient satisfies the based meridian identity; the joint S4 test gave no separator. Two generic product identities typechecked with empty Lean axiom reports. A full outgoing annulus and closed recognition remain open. [Master proof](notes/M2C_RIM_SLIDES_AND_DOTTED_DISKS_20261203.md) · [Adjudication](research-progress/02_PROGRESS.md#decision-after-the-two-spectator-detours) · [Continuation](continuation-notes/M2C_AFTER_TWO_SPECTATOR_DETOURS_20261203.md)

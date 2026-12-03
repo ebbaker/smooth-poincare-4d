@@ -100,3 +100,7 @@ The handle derivations use Singh's local Whitney/Norman charts in §2.2 and the 
 ## M2C rim slides and the saddle quotient · 3 December 2026
 
 The [canonical free-group and saddle references](../../../references/README.md#cyclic-free-words-and-marked-band-saddles) support E22's minimum-length test and the local band relation in E26–E28. The two-dot count and the cyclic cut classification in the [master derivation](../notes/M2C_RIM_SLIDES_AND_DOTTED_DISKS_20261203.md) give their own elementary proofs. The signed #75 Kirby Operation 2 comparisons and the DLS v3 knot-specific kernel criterion retain the earlier source and software receipts.
+
+The outgoing-link comparison uses [Traldi, Theorem 15](https://arxiv.org/pdf/1701.04308v4#page=14) on connected checkerboard diagrams as recorded in the [shared source register](../../../references/README.md#fox-colorings-of-the-marked-outgoing-links). The centralizing extension and its signed-character test are derived directly for the marked annulus in the [master proof](../notes/M2C_OUTGOING_ANNULUS_20261203.md).
+
+The E34 reader also checked Gordon and Litherland, §§0–1 and 5 and Theorem 3, for the reduced checkerboard matrix and branched-cover interpretation. The existing bibliography entry is GordonLitherland1978LinkSignature. [Primary paper](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gordlith.pdf) · [E34 derivation](../research-progress/handoffs/RETURN_M2C_E34_GOERITZ_20261203.md)

@@ -90,8 +90,20 @@ MANUSCRIPTS = {
     '05_certificates': (
         'investigations-2', 'marked_prism_and_presentation_certificates.tex'
     ),
+    '13_double_cobordisms_and_reflections': (
+        'investigations-2', 'double_cobordisms_and_reflections.tex'
+    ),
     '14_andrews_curtis_and_handle_presentations': (
         'investigations-2', 'relator_area_and_handle_presentations.tex'
+    ),
+    '14_andrews_curtis_and_handle_presentations/01_product_distance_growth': (
+        'investigations-2', 'andrews_curtis_product_distance_growth.tex'
+    ),
+    '14_andrews_curtis_and_handle_presentations/02_six_product_paths': (
+        'investigations-2', 'six_product_paths.tex'
+    ),
+    '14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts': (
+        'investigations-2', 'relative_handle_moves_and_word_lifts.tex'
     ),
     '15_geometric_handle_moves': (
         'investigations-2', 'temporary_pairs_and_marked_cancellation.tex'
@@ -116,6 +128,18 @@ MANUSCRIPTS = {
     ),
     '08_last_circle_proof/02_quaternionic_annular_fillings': (
         'investigations-2', 'quaternionic_annular_fillings.tex'
+    ),
+    '08_last_circle_proof/03_smooth_handle_cancellation': (
+        'investigations-2', 'smooth_handle_cancellation.tex'
+    ),
+    '08_last_circle_proof/03_smooth_handle_cancellation/01_inherited_whitney_pairs': (
+        'investigations-2', 'inherited_whitney_pairs.tex'
+    ),
+    '08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge': (
+        'investigations-2', 'signed_presentations_and_partial_fillings.tex'
+    ),
+    '08_last_circle_proof/03_smooth_handle_cancellation/03_carving_presentations': (
+        'investigations-2', 'partial_carves_and_smooth_recognition.tex'
     ),
     '09_embedded_surface_disproof': (
         'investigations-2', 'embedded_surfaces_and_exotic_spheres.tex'
@@ -144,7 +168,8 @@ def main():
         parser.error('latexmk is required; install a TeX distribution first.')
     build_env = os.environ.copy()
     build_env['BIBINPUTS'] = os.pathsep.join(
-        (str(ROOT / 'references'), build_env.get('BIBINPUTS', ''))
+        (str(ROOT / 'references'), str(ROOT / 'papers/investigations-2/reviews'),
+         build_env.get('BIBINPUTS', ''))
     )
     for branch in selected:
         series, filename = MANUSCRIPTS[branch]

@@ -1,5 +1,9 @@
 # 14 · Tame puncture removal · formalization register
 
+## 3 December 2026 · E07 coefficient extension on the full prescribed ball
+
+**14-B04 / E07 completed for the R04 coefficient theorem.** The positive paired frame is constructed for the given \(J\). The Gram density identifies \(B\wedge B=|B|_g^2dV_g\). The favorable radial cutoff and one fixed outer flux bound the positive trace through all small radii. The original compact complement recovers integrability up to the prescribed wall. Compact exact test subtraction and punctured Stokes give the weak current identity on the full ball, including arbitrary central representatives. E06 now starts at the E13/E30 positive wall tests and uniform action. E05's independent scaled-gauge-to-energy hypothesis still needs E29's transition and absorption estimate. [Local calculation and exact implications](handoffs/RETURN_14_INTRINSIC_CUTOFF_20261203.md) · [Checks and controls](../../reviews/M2FC_FIXED_TAME_PUNCTURE_20261203.md) · [Continuation](../../continuation-notes/03_AFTER_FIXED_TAME_PUNCTURE_20261203.md)
+
 ## 3 December 2026 · Stokes for the fixed primitive and necessity of repair
 
 **14-E08.** Ball and shell Stokes now evaluate the actual outward coordinate trace. On one smooth punctured primitive A with nonnegative square, the unhalved mass is finite iff the helicity of A∧dA has a common lower bound, even at radii merely approaching zero. A positive-square repair agreeing in germ with A on a test sphere forces strictly positive flux there. Per-radius repairs imply finite original mass. The flat replay gives π²R⁴, and the point-modified primitive control checks the puncture quantifier. [Verified types and controls](../../reviews/M2FC_ROUND_STOKES_20261203.md) · [Repair return](handoffs/RETURN_14_RELATIVE_POSITIVITY_20261203.md) · [Actual measure and sparse lower bound](handoffs/RETURN_14_ROUND_HELICITY_VOLUME_20261203.md)

@@ -508,5 +508,6 @@ import SmoothPoincare.QAF.SignedHelicity
 import SmoothPoincare.QAF.TameFiniteVolume
 import SmoothPoincare.QAF.RoundRelativeRepair
 import SmoothPoincare.QAF.TameHermitianSquare
+import SmoothPoincare.QAF.TameCoefficientExtension
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

@@ -1,0 +1,3 @@
+# Incoming master-2 result on the signed #75 outgoing annulus
+
+3 December 2026 for Edward B. Baker III with OpenAI assistance, from SP4-M2C. The original 28-crossing J disk, the signed dual −m at +3 and its sewing survive the exact raw inverse. On the chosen outgoing diagram the separate one-hit annulus is excluded. The lower framed companion has algebraic intersection +1 with any prospective spanning disk. The proof and numerical certificates are owned by master-2. [Scoped result and source files](../../../../../master-2/research-progress/handoffs/TO_ESD_SSR_MDW_FORMAL_M2C_OUTGOING_ANNULUS_20261203.md)

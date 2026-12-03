@@ -1,0 +1,3 @@
+# Incoming master-2 result on the signed #75 outgoing annulus
+
+3 December 2026 for Edward B. Baker III with OpenAI assistance, from SP4-M2C. The 2,164-crossing placement satisfies the generic group identity but fails the actual one-hit disk test with either spectator held. The new signed disk lower bound on this diagram is (2,1). Original-guide controls and finite relative handle implications keep their previous scopes. The proof and numerical certificates are owned by master-2. [Scoped result and source files](../../../../../papers/master-2/research-progress/handoffs/TO_ESD_SSR_MDW_FORMAL_M2C_OUTGOING_ANNULUS_20261203.md)

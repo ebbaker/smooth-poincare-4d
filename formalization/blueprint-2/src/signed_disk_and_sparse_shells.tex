@@ -79,16 +79,71 @@ $\lambda_1\lambda_2-p(-p)+q^2$. The top alternating form transforms by
 the determinant.
 \end{proof}
 
-\begin{lemma}[Coefficients from finite symplectic volume]\label{m2:tame-volume-coefficients}
+\begin{lemma}[The anti-invariant norm for the given complex structure]\label{m2:tame-intrinsic-square}
 \uses{m2:tame-hermitian-square}
-On this fixed germ assume $\int_{B_R\setminus\{0\}}F\wedge F<\infty$.
-The positive Hermitian trace is integrable, the anti-invariant part
-is square integrable and the coefficient extension is distributionally
-closed. In the master R04 argument the inner cutoff term in the
-$dd^c_J|x|^2$ test has favorable sign. For closure subtract the
-differential of a compactly supported function matching the test
-one-form at zero before estimating its cutoff error.
+\lean{SmoothPoincare.QAF.exists_tameUnitaryBasis,SmoothPoincare.QAF.tameAntiInvariantPart_wedge_square_eq_norm_sq_mul_volume,SmoothPoincare.QAF.tameAntiInvariant_memLp_two_of_finiteVolume,SmoothPoincare.QAF.tameAntiInvariant_memLp_two_of_sparse_gauged_flux}
+\leanok
+Let $B=(F-J^*F)/2$, and give the complex-oriented chart the metric
+$g=(g_0+J^*g_0)/2$. For strictly taming $F$, the unhalved square satisfies
+$0\le B\wedge B=|B|_g^2\,dV_g\le F\wedge F$.
+Finite square volume gives $|B|_g\in L^2(dV_g)$ on the punctured ball.
+For $F=dA$ a common lower bound on outward helicity along radii approaching
+zero suffices, allowing a smooth scalar gauge on each test sphere's own
+neighborhood.
 \end{lemma}
+\begin{proof}
+\leanok
+Normalize two complex pairs for the averaged metric. In the resulting
+unitary frame the six squares of the increasing coefficients of $B$ sum to
+its wedge square. The Gram determinant transports this norm density to
+Cartesian volume. Strict taming gives a positive determinant for the
+invariant block in any paired basis. Integrate the resulting density
+inequality and apply round-shell Stokes and gauge invariance.
+\end{proof}
+
+\begin{lemma}[The radial cutoff at a fixed wall]\label{m2:tame-radial-cutoff}
+\uses{m2:cartesian-round-stokes,m2:tame-intrinsic-square}
+\lean{SmoothPoincare.QAF.tameRadialCutoff_wedge_eq_complexLine,SmoothPoincare.QAF.tameRadialCutoff_antiInvariant_wedge_eq_zero,SmoothPoincare.QAF.tameRadialConjugateForm_extDeriv_cutoff,SmoothPoincare.QAF.integral_roundShell_tameRadialCutoff_le_outwardFlux}
+\leanok
+Put $s=|x|^2$, $\eta=-ds\circ J$ and $D=d\eta$. For a smooth nondecreasing
+cutoff with $u(r^2)=0$ and $u(R^2)=1$, one has
+$\int_{r<|x|<R}u(s)F\wedge D\le\int_{S_R}F\wedge\eta$.
+The same $J$ and $F=dA$ occur on the shell and its wall.
+\end{lemma}
+\begin{proof}
+\leanok
+For any real covector $\alpha$, wedging with
+$\alpha\wedge(-\alpha\circ J)$ evaluates $F$ on a single complex line,
+with its area factor included. The evaluation is nonnegative and the
+anti-invariant part vanishes on that line. Apply the product rule to
+$u(s)\eta$ and round Stokes to $F\wedge u(s)\eta$. The inner trace
+vanishes and the outer trace uses the original field.
+\end{proof}
+
+\begin{lemma}[Coefficients from finite symplectic volume]\label{m2:tame-volume-coefficients}
+\uses{m2:tame-intrinsic-square,m2:tame-radial-cutoff}
+\lean{SmoothPoincare.QAF.integrableOn_tameHermitianTraceDensity_fixedWall,SmoothPoincare.QAF.finiteVolume_tameCoefficientExtension}
+\leanok
+On the fixed smooth tame germ take coordinates adapted to $J(0)$.
+Assume $\int_{B_R\setminus\{0\}}F\wedge F<\infty$.
+The positive Hermitian trace is integrable and $|B|_g$ is square
+integrable for the averaged metric. Every two-form $G$ agreeing with
+$F=dA$ on the punctured ball is integrable on the ball and satisfies
+$\int_{B_R} G\wedge d\alpha=0$ for every smooth one-form compactly
+supported inside the ball.
+\end{lemma}
+\begin{proof}
+\leanok
+At zero $dd^c_J|x|^2=4\omega_0$. On one smaller ball the Levi form has
+a uniform positive lower bound on complex lines. The fixed-wall cutoff
+inequality and the integrable mixed error $B\wedge dd^c_J|x|^2$ bound the
+positive trace through every inner radius. The remaining compact annulus
+uses the original smooth curvature. Complementary Cartesian test forms
+give integrable curvature coefficients. Subtract a compactly supported
+exact one-form agreeing with $\alpha$ at zero. Its difference from
+$\alpha$ vanishes to first order in the norm estimate, so the shrinking
+annular error tends to zero against $|F|$. The puncture has zero volume.
+\end{proof}
 
 \begin{lemma}[Volume budget on all round shells]\label{m2:round-shell-budget}
 \lean{SmoothPoincare.QAF.roundShell_finiteVolume_iff_lowerBound}

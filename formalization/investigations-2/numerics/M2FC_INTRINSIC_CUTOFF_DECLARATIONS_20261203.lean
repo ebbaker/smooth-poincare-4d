@@ -1,0 +1,232 @@
+import SmoothPoincare
+
+/-! Public type and axiom replay for Edward B. Baker III, 3 December 2026.
+Run from the pinned formalization directory using lake env lean -DwarningAsError=true. -/
+
+open SmoothPoincare.QAF
+
+/- TamePairedFrame -/
+#check HasPositivePairedBasis
+#check hasPositivePairedBasis_of_det
+#print axioms hasPositivePairedBasis_of_det
+#check eventually_hasPositivePairedBasis
+#print axioms eventually_hasPositivePairedBasis
+
+/- TameUnitaryFrame -/
+#check tameMetricBilin
+#check tameMetric
+#check tameMetric_eq
+#print axioms tameMetric_eq
+#check tameMetric_comm
+#print axioms tameMetric_comm
+#check tameMetric_pos
+#print axioms tameMetric_pos
+#check tameMetric_J
+#print axioms tameMetric_J
+#check exists_tameUnitaryBasis
+#print axioms exists_tameUnitaryBasis
+
+/- IntrinsicTameSquare -/
+#check tameInvariantPart
+#check tameAntiInvariantPart
+#check tameInvariantPart_apply
+#print axioms tameInvariantPart_apply
+#check tameAntiInvariantPart_apply
+#print axioms tameAntiInvariantPart_apply
+#check tameInvariantPart_add_antiInvariantPart
+#print axioms tameInvariantPart_add_antiInvariantPart
+#check tameInvariantPart_comp
+#print axioms tameInvariantPart_comp
+#check tameAntiInvariantPart_comp
+#print axioms tameAntiInvariantPart_comp
+#check tameInvariantPart_apply_pair
+#print axioms tameInvariantPart_apply_pair
+#check tameAntiInvariantPart_apply_pair
+#print axioms tameAntiInvariantPart_apply_pair
+#check tameInvariant_coordinates
+#print axioms tameInvariant_coordinates
+#check tameAntiInvariantPart_wedge_square
+#print axioms tameAntiInvariantPart_wedge_square
+#check tameAntiInvariantPart_wedge_square_eq_sum_sq
+#print axioms tameAntiInvariantPart_wedge_square_eq_sum_sq
+#check tame_wedge_square_change_basis
+#print axioms tame_wedge_square_change_basis
+#check tame_wedge_square_eq_invariant_add_antiInvariant
+#print axioms tame_wedge_square_eq_invariant_add_antiInvariant
+#check tameInvariantPart_wedge_square
+#print axioms tameInvariantPart_wedge_square
+#check tameInvariantPart_wedge_square_pos
+#print axioms tameInvariantPart_wedge_square_pos
+#check tameAntiInvariantPart_wedge_square_nonneg
+#print axioms tameAntiInvariantPart_wedge_square_nonneg
+#check tame_wedge_square_pos_and_antiInvariant_bound
+#print axioms tame_wedge_square_pos_and_antiInvariant_bound
+
+/- TameHermitianDensity -/
+#check tameMetricVolumeDensity
+#check tameMetricVolumeDensity_eq_det
+#print axioms tameMetricVolumeDensity_eq_det
+#check tameTwoFormBasisNormSq
+#check tameAntiInvariantPart_wedge_square_eq_norm_sq_mul_volume
+#print axioms tameAntiInvariantPart_wedge_square_eq_norm_sq_mul_volume
+#check tameMetricVolumeDensity_cart_pos
+#print axioms tameMetricVolumeDensity_cart_pos
+#check tameAntiInvariantNormSq
+#check tameAntiInvariantNormSq_eq_basis_norm_sq
+#print axioms tameAntiInvariantNormSq_eq_basis_norm_sq
+#check tameAntiInvariantNormSq_mul_volume
+#print axioms tameAntiInvariantNormSq_mul_volume
+
+/- TamePuncturedEnergy -/
+#check tamePuncturedVolume
+#check continuous_tameMetricVolumeDensity
+#print axioms continuous_tameMetricVolumeDensity
+#check tameAntiInvariant_memLp_two_of_finiteVolume
+#print axioms tameAntiInvariant_memLp_two_of_finiteVolume
+#check tameAntiInvariant_memLp_two_of_sparse_gauged_flux
+#print axioms tameAntiInvariant_memLp_two_of_sparse_gauged_flux
+
+/- TameRadialCutoff -/
+#check tameConjugateCovector
+#check tameRadialCutoffForm
+#check tameRadialCutoffForm_apply
+#print axioms tameRadialCutoffForm_apply
+#check tameRadialCutoffForm_complexLine
+#print axioms tameRadialCutoffForm_complexLine
+#check tameRadialCutoffForm_invariant
+#print axioms tameRadialCutoffForm_invariant
+#check tame_wedge_apply_basis
+#print axioms tame_wedge_apply_basis
+#check tameRadialCutoffVector
+#check tameRadialCutoff_wedge_eq_complexLine
+#print axioms tameRadialCutoff_wedge_eq_complexLine
+#check tameRadialCutoff_wedge_nonneg
+#print axioms tameRadialCutoff_wedge_nonneg
+#check tameRadialCutoff_antiInvariant_wedge_eq_zero
+#print axioms tameRadialCutoff_antiInvariant_wedge_eq_zero
+#check tameRadialCutoff_weighted_wedge_nonneg
+#print axioms tameRadialCutoff_weighted_wedge_nonneg
+#check tameRadialConjugateForm
+#check differentiableAt_tameRadialConjugateForm
+#print axioms differentiableAt_tameRadialConjugateForm
+#check tameRadialConjugateForm_extDeriv_cutoff
+#print axioms tameRadialConjugateForm_extDeriv_cutoff
+#check tameRadialCutoff_deriv_wedge_nonneg
+#print axioms tameRadialCutoff_deriv_wedge_nonneg
+#check tameRadialConjugateForm_cutoff_wedge_lowerBound
+#print axioms tameRadialConjugateForm_cutoff_wedge_lowerBound
+
+/- TameRadialLevi -/
+#check tameRadialLevi_center_apply
+#print axioms tameRadialLevi_center_apply
+#check tameRadialLevi_center_complexLine
+#print axioms tameRadialLevi_center_complexLine
+#check tameRadialLevi_exists_ball_complexLine_lowerBound
+#print axioms tameRadialLevi_exists_ball_complexLine_lowerBound
+
+/- TameCutoffStokes -/
+#check integral_roundShell_curvature_wedge_extDeriv_eq_outwardFlux
+#print axioms integral_roundShell_curvature_wedge_extDeriv_eq_outwardFlux
+#check contDiffOn_tameRadialConjugateForm
+#print axioms contDiffOn_tameRadialConjugateForm
+#check integral_roundShell_tameRadialCutoff_le_outwardFlux
+#print axioms integral_roundShell_tameRadialCutoff_le_outwardFlux
+
+/- TameHermitianTrace -/
+#check tameInvariantPart_trace_le_wedge
+#print axioms tameInvariantPart_trace_le_wedge
+#check tameFundamentalForm
+#check tameFundamentalForm_apply
+#print axioms tameFundamentalForm_apply
+#check tameHermitianTraceDensity
+#check continuous_tameHermitianTraceDensity
+#print axioms continuous_tameHermitianTraceDensity
+#check tameHermitianTraceDensity_eq_trace_mul_volume
+#print axioms tameHermitianTraceDensity_eq_trace_mul_volume
+#check tameHermitianTraceDensity_pos
+#print axioms tameHermitianTraceDensity_pos
+#check tameHermitianTraceDensity_le_wedge
+#print axioms tameHermitianTraceDensity_le_wedge
+#check tameComplexLine_metric_lowerBound
+#print axioms tameComplexLine_metric_lowerBound
+
+/- TameCutoffError -/
+#check abs_tameAntiInvariant_wedge_le
+#print axioms abs_tameAntiInvariant_wedge_le
+#check integrableOn_tameAntiInvariant_wedge
+#print axioms integrableOn_tameAntiInvariant_wedge
+
+/- TameTraceExhaustion -/
+#check integrableOn_roundShell_of_uniform_inner_integrals
+#print axioms integrableOn_roundShell_of_uniform_inner_integrals
+#check tameInnerCutoff
+#check tameInnerCutoff_contDiff
+#print axioms tameInnerCutoff_contDiff
+#check tameInnerCutoff_monotone
+#print axioms tameInnerCutoff_monotone
+#check tameInnerCutoff_nonneg
+#print axioms tameInnerCutoff_nonneg
+#check tameInnerCutoff_le_one
+#print axioms tameInnerCutoff_le_one
+#check tameInnerCutoff_eq_zero
+#print axioms tameInnerCutoff_eq_zero
+#check tameInnerCutoff_eq_one
+#print axioms tameInnerCutoff_eq_one
+
+/- TameTraceIntegral -/
+#check integrableOn_tameTrace_of_radial_wedge
+#print axioms integrableOn_tameTrace_of_radial_wedge
+#check integrableOn_tameHermitianTraceDensity_of_finiteVolume
+#print axioms integrableOn_tameHermitianTraceDensity_of_finiteVolume
+
+/- TameFixedWall -/
+#check integrableOn_tameHermitianTraceDensity_fixedWall
+#print axioms integrableOn_tameHermitianTraceDensity_fixedWall
+
+/- TamePointTest -/
+#check cartesianGaugeDifferential_eq_fderiv
+#print axioms cartesianGaugeDifferential_eq_fderiv
+#check exists_cartesianGaugeDifferential_eq_at_origin
+#print axioms exists_cartesianGaugeDifferential_eq_at_origin
+#check exists_tamePointTest_subtract_exact
+#print axioms exists_tamePointTest_subtract_exact
+#check exists_tamePointTest_innerCutoff
+#print axioms exists_tamePointTest_innerCutoff
+#check tamePointTest_annular_norm_product_le
+#print axioms tamePointTest_annular_norm_product_le
+#check tendsto_integral_tamePointTest_annularError
+#print axioms tendsto_integral_tamePointTest_annularError
+
+/- TameCoefficientMass -/
+#check abs_tameInvariant_wedge_le
+#print axioms abs_tameInvariant_wedge_le
+#check abs_tameInvariant_cartesianCoefficient_le_traceDensity
+#print axioms abs_tameInvariant_cartesianCoefficient_le_traceDensity
+#check integrableOn_tameCurvature_of_traceDensity_and_finiteVolume
+#print axioms integrableOn_tameCurvature_of_traceDensity_and_finiteVolume
+
+/- TamePunctureWeakClosure -/
+#check integral_roundShell_curvature_wedge_test_eq_zero
+#print axioms integral_roundShell_curvature_wedge_test_eq_zero
+#check roundShell_ae_eq_ball
+#print axioms roundShell_ae_eq_ball
+#check integral_ball_curvature_wedge_test_eq_zero
+#print axioms integral_ball_curvature_wedge_test_eq_zero
+
+/- TameCoefficientExtension -/
+#check finiteVolume_tameCoefficientExtension
+#print axioms finiteVolume_tameCoefficientExtension
+
+/- Inputs which keep their earlier independent scopes. -/
+#check integral_ball_extDeriv_eq_outwardRoundFlux
+#print axioms integral_ball_extDeriv_eq_outwardRoundFlux
+#check integral_roundShell_extDeriv_eq_outwardFlux_sub
+#print axioms integral_roundShell_extDeriv_eq_outwardFlux_sub
+#check outwardRoundFlux_cartesianHelicityForm_sub_gauge
+#print axioms outwardRoundFlux_cartesianHelicityForm_sub_gauge
+#check finiteCurvatureSquareVolume_iff_sparseOutwardFlux_lowerBound
+#print axioms finiteCurvatureSquareVolume_iff_sparseOutwardFlux_lowerBound
+#check outwardRoundFlux_cartesianHelicityForm_pos_of_relativeRepair
+#print axioms outwardRoundFlux_cartesianHelicityForm_pos_of_relativeRepair
+#check roundShell_finiteVolume_of_relativeRepairs
+#print axioms roundShell_finiteVolume_of_relativeRepairs
