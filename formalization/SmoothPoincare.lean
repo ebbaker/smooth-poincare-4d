@@ -518,5 +518,6 @@ import SmoothPoincare.MasterTwo.PartialCarving
 import SmoothPoincare.MasterTwo.CarveProductTransport
 import SmoothPoincare.MasterTwo.StandardCarveSpectator
 import SmoothPoincare.MasterTwo.RoundedCarveOrientation
+import SmoothPoincare.MasterTwo.StandardCarveExterior
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

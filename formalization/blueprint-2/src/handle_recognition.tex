@@ -238,8 +238,53 @@ coordinates. Use the identity on the complementary piece and the restricted
 shell map on the other piece. Their seam values agree.
 \end{proof}
 
+\begin{lemma}[Both inverse attachments on the standard pair]\label{m2:two-carve-order}
+\uses{m2:rounded-carve-chart,m2:rounded-carve-spectator}
+\lean{SmoothPoincare.MasterTwo.standardCarveFirstChart_coordinates, SmoothPoincare.MasterTwo.standardCarveSecondChart_coordinates, SmoothPoincare.MasterTwo.standardCarveFlattenOnDirectionLevel_commute, SmoothPoincare.MasterTwo.standardTwoCarveExterior_bijOn, SmoothPoincare.MasterTwo.standardTwoCarveExterior_ball_image, SmoothPoincare.MasterTwo.standardTwoCarveExterior_physical_eq_iff}
+\leanok
+Use the ordered positive zero-framed Hopf pair and the same unit direction
+$x=(x_1,x_2)$ and signed level $t$ for both maps. Write $H(x,t)=h(e^{-t}w)$
+in either enlarged attaching chart with normal coordinate $w$, and $H=0$
+on their complement. The two flattenings commute. Their composite carries
+$-1\le t\le H(x,t)$ bijectively to $S^3\times[-1,0]$ in polar coordinates.
+The physical image is the entire closed unit ball in $\mathbb C^2$.
+Two distinct exterior representatives have the same physical value precisely
+when both have level $-1$.
+\end{lemma}
+\begin{proof}
+\leanok
+The first chart recovers its phase from $x_1/|x_1|$ and normal coordinate
+from $8\overline{x_2}$. The second interchanges the factors. The chart
+inequalities persist under flattening, so the other map fixes its input
+and its output. On the flat ball the physical inverse on each chart stays
+in the enlarged disk. Fiber monotonicity gives both graph inequalities.
+The deep map fixes the center representatives. Positive radius determines
+the direction, and radial normalization reaches every point of the ball.
+\end{proof}
+
+\begin{lemma}[The entire recovered spherical collar]\label{m2:two-carve-collar}
+\uses{m2:two-carve-order}
+\lean{SmoothPoincare.MasterTwo.contDiffOn_standardCarveSphereCollarValue, SmoothPoincare.MasterTwo.standardCarveSphereCollarLift_flatten_reverse, SmoothPoincare.MasterTwo.standardCarveSphereCollarLift_physical, SmoothPoincare.MasterTwo.standardTwoCarveExterior_collar_iff, SmoothPoincare.MasterTwo.standardTwoCarve_boundary_lift_iff}
+\leanok
+For every unit $x$ and $|s|<1/64$, the rounded collar lifts the flat
+point with direction $x$ and level $-s$. Its ambient coordinate values
+are smooth on the signed unit-direction collar. Either carve order sends
+its physical value to $(1-s)x$. It belongs to the exterior precisely for
+$s\ge0$. Every point of the rounded boundary graph is the zero-parameter
+lift of its flattened direction.
+\end{lemma}
+\begin{proof}
+\leanok
+In either chart set $u=e^sw_x$, $t=h(u)-s$ and $w=e^tu$. This is the
+inverse shell map at $(w_x,-s)$. On the angular fringe the height vanishes,
+and the maps agree near the chart cutoffs with the original collar on the
+unit sphere. Use the corresponding smooth expressions there and in each
+active patch. The sign follows from the flat level criterion. Injectivity
+of the flattening identifies every point of the upper graph with the lift.
+\end{proof}
+
 \begin{theorem}[The compact partial carving]\label{m2:partial-carve}
-\uses{m2:carve-product,m2:carve-counts,m2:rounded-carve-spectator}
+\uses{m2:carve-product,m2:carve-counts,m2:two-carve-collar}
 Let $P$ be an oriented coordinate puncture of $M$. In a supplied
 abstract stabilized carving presentation, carve any subset of the
 transported ordered cocore products of split zero-framed Hopf pairs.

@@ -1,0 +1,35 @@
+# 19-E02 · Both canonical carves and the entire spherical collar
+
+3 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Formal 03 R10, owner 19 R03, opening checkout `8d5b15381d80`. The selected research lead is GPT-6.2 Astra/ultra. Bounded E replays requested GPT-6.2 Sol/ultra. Independent serving and realized effort telemetry is unavailable. The geometric input is CRV E01, SHA-256 `a93a16543c23149085080e17f1054ffe26f1817675912ebc4faa22919aab5f08`, with its ordered positive zero-framed Hopf pair in the complex-oriented ball and outward-first sphere. Both conjugated attaching charts, both cocore normal products and both roundings are fixed. [Frozen predictions](../REGISTER.md#r03--3-december-2026--two-inverse-attachments-and-the-recovered-sphere) · [Source formulas](../../../../../papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/03_carving_presentations/notes/E01_LOCAL.md) · [Independent reconstruction](../../../reviews/M2FC_TWO_CARVES_AND_MARKED_RETURNS_20261203.md)
+
+## Both maps on the same points
+
+Use \((x,t)\) with \(x\in\mathbb C^2\), \(|x_1|^2+|x_2|^2=1\), and real signed level \(t\). On \(|x_2|<1/2\) the first chart reads \(\theta=x_1/|x_1|\), \(w=8\overline{x_2}\). The second exchanges the two complex factors. These formulas invert the actual attachments on \(|w|<4\). Each physical flattening sends \((w,t)\) to \((e^\tau u,\tau)\), where \(u=e^{-t}w\) and \(\tau+\chi(\tau)h(u)=t\). Since \(\tau\le t\), it keeps \(|w|<4\). The other map fixes both its input and output. The common complement includes the two rims. Hence the two compositions agree for every unit direction and every signed level. [Coordinates, support and commutation](../../../../SmoothPoincare/MasterTwo/StandardCarveOrder.lean)
+
+For the inverse, recover the active chart from the image, apply the physical shell expansion and read its original phase and normal coordinate. This proves injectivity on the whole direction/level carrier. Every flat point with \(\tau\le0\) has a preimage. Where the height is positive, \(|u|<e^{1/32}<2\) and the expanded level is at most \(1/2\), so the expanded normal coordinate stays in the enlarged disk. Where the height is zero, the physical expansion is the identity. [Inverse and chart bounds](../../../../SmoothPoincare/MasterTwo/StandardCarveInverse.lean)
+
+## The rounded domain and its center
+
+The exterior domain in these representatives is \(-1\le t\le H(x,t)\), where \(H=h(e^{-t}w)\) on either active chart and \(H=0\) elsewhere. Including the shear in this height is essential because \(w\) is the physical normal coordinate. The strict fiber monotonicity and the fixed level \(-1\) give an equivalence with \(-1\le\tau\le0\) under the composite. The upper equality characterizes the graph. Its image in \(\mathbb C^2\) is exactly the ordinary closed Euclidean unit ball via \((x',\tau)\mapsto(1+\tau)x'\). Two distinct representatives have the same physical value precisely at the bottom level \(t=-1\). The entire region \(t\le-1/16\) is stationary, including an ordinary open ball about the center. [Bounded bijection, ball image and physical fibers](../../../../SmoothPoincare/MasterTwo/StandardCarveExterior.lean)
+
+## Every signed collar direction
+
+For every original unit \(x\) and \(|s|<1/64\) lift \((x,-s)\) on the flat side. In either chart write \(x=A_i(\theta,w_x)\). The lift is
+\[
+  u=e^s w_x,\qquad t=h(u)-s,\qquad w=e^t u .
+\]
+On the angular fringe the height vanishes and the lift has \(w=w_x,t=-s\). The actual sphere and signed parameter therefore have a smooth local ambient extension at every point, including both chart rims. Lean checks injectivity of the lift, smoothness on the whole signed unit-direction domain, and the two actual composite functions evaluated there. Both give exactly \((x,-s)\), hence the physical value \((1-s)x\). The lift belongs to the compact exterior exactly for \(s\ge0\). The negative side uses the auxiliary extension. Every point of the rounded boundary graph is the zero-parameter lift of its own flattened direction. [Full signed collar](../../../../SmoothPoincare/MasterTwo/StandardCarveSphereCollar.lean) · [Exhaustion of the boundary](../../../../SmoothPoincare/MasterTwo/StandardCarveExterior.lean)
+
+At the centers of **both** Hopf attachments, \(s=0\) gives \(t=1/2\). At \(x=(1/\sqrt2,1/\sqrt2)\) the same parameter gives \(t=0\). Both signs \(s=\pm1/128\), the common outside patch and every representative of the origin are exercised in the public audit. The independent smooth proof uses the shell diffeomorphisms with positive real four-dimensional Jacobians and glues across open stationary overlaps. The direction/level, set-bijection and smooth-on-a-set declarations specify the exact extent of the Lean result. The abstract smooth compact manifold with its transported cocores, rounding atlas and cap remains part of 19-E02/E03. [Controls through the public import](../../../numerics/M2FC_TWO_CARVES_PUBLIC_20261203.lean) · [Smooth atlas reconstruction](../../../reviews/M2FC_TWO_CARVES_AND_MARKED_RETURNS_20261203.md#the-smooth-inverse-both-orders-and-the-seams)
+
+## Verification and the next transport
+
+The pinned build completed 13,073 jobs with Lean v4.35.0-rc3, mathlib `c55e6e786f49` and DifferentialGeometry `788efe978944`. The 49 public type and axiom checks for this packet use only `propext`, `Classical.choice` and `Quot.sound`. A separate native ray audit reads the frozen B43 vertices and CERT donor slots. It verifies four declarations independently of the canonical pair. The earlier single-chart (48), partial-carve (32), E56 word (4) and arbitrary-gap (31) audits passed again. Run the following in `formalization/`. Both blueprint formats build, with lemmas 9.17 and 9.18 linked to their checked declarations. [Blueprint](../../../../blueprint-2/src/handle_recognition.tex) · [Package pins](../../../../lake-manifest.json)
+
+```sh
+lake build
+lake env lean -DwarningAsError=true investigations-2/numerics/M2FC_TWO_CARVES_PUBLIC_20261203.lean
+lake env lean -DwarningAsError=true investigations-2/numerics/M2FC_B43_PRODUCT_BELT_PUBLIC_20261203.lean
+```
+
+The next bounded E02 step starts with **one supplied smooth stabilized map** \(\phi:P_k\to B_k\). Use its literal images of the ordered enlarged product charts, the rounded faces and their markings. Restrict it and its inverse on the respective rounded carriers and prove their values on the complete transported collar. The target charts for this restriction are \(\phi e_i\), which may pass through attached handles. A further identification with a canonical standard pair needs its own comparison. For the eventual cap when \(v=0\), transport a parametrized enlarged boundary three-ball using the actual exterior map before adding \(S^2\times D^2\). [Gabai, Definition 13.11 and Theorem 13.13](https://arxiv.org/pdf/2212.02004v2#page=64) · [Partial exterior and cap argument](../../../../../papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/03_carving_presentations/notes/B03_PARTIAL_EXTERIOR.md)
