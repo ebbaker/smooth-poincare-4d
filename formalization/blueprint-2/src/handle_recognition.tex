@@ -1,0 +1,187 @@
+\section{Relative handles, partial exteriors and fixed chambers}
+
+These are the proposed targets of formal edition 03. A presentation records
+the oriented smooth cobordism, its two end collars, the actual middle level,
+the ordered framed spheres and any protected ball. A comparison of traces
+includes the map used to sew the outgoing piece. All diffeomorphisms used
+for closed recognition preserve orientation.
+
+\begin{lemma}[The two ends of a punctured filling]\label{m2:handle-coverage}
+Let a compact contractible smooth five-manifold bound an integral homology
+four-sphere $M$. Excise an interior coordinate five-ball. The resulting
+$W$ is simply connected, the inner sphere includes by a homotopy
+equivalence and the outer inclusion is an integral homology equivalence.
+The outer inclusion is a homotopy equivalence precisely when $\pi_1(M)=1$.
+For a homotopy four-sphere, Kervaire's filling and Schwartz's relative
+presentation give a finite system of $k$ two-handles and $k$ three-handles
+whose signed intersection matrix can be normalized to the identity.
+\end{lemma}
+
+\begin{lemma}[Excess on a normalized level]\label{m2:handle-excess}
+Suppose the positive and negative point counts in cell $(i,j)$ are
+$p_{ij},n_{ij}$ with $p_{ij}-n_{ij}=\delta_{ij}$ over the integers.
+Then $e=\sum_{ij}(p_{ij}+n_{ij})-k=2\sum_{ij}n_{ij}$, including $k=0$.
+At zero there is one positive point in every diagonal cell and no other
+points. For a geometric application each finite set counts the transverse
+intersections of the specified embedded spheres.
+\end{lemma}
+
+\begin{proposition}[Zero excess and closed recognition]\label{m2:zero-excess}
+\uses{m2:handle-excess}
+A closed oriented smooth homotopy four-sphere is standard if and only if
+some contractible filling, punctured at an interior coordinate five-ball,
+admits a normalized relative presentation at zero excess. The singletons
+give successive geometric cancellations with the other attaching regions
+clear. The converse uses the product with its empty presentation.
+\end{proposition}
+
+\begin{proposition}[Descent on returned presentations]\label{m2:handle-descent}
+\uses{m2:handle-excess,m2:zero-excess}
+For each input $M$, suppose a class of normalized presentations on the
+specified ends contains an initial member. Suppose each positive-excess
+member reached in that class admits a finite smooth sequence returning to
+the class with the same ends and strictly smaller total excess. Then
+$M$ admits a zero-excess presentation and is standard. Induct on the
+excess at the return, using the actual rank there. Finding such a class
+and supplying the moves for arbitrary $M$ are open.
+\end{proposition}
+
+\begin{lemma}[Counting a supported smooth move]\label{m2:relative-move}
+For two returned normalized diagrams, give sign- and cell-preserving
+identifications of all surviving points, and complete lists of the removed
+and added points. If $d,a$ are the two list lengths and $k,k'$ the ranks,
+then $e'-e=a-d+k-k'$. This tests a realized move once its framed support
+and both full diagrams have been identified. A count on a secondary disk
+requires a further geometric operation to change the original diagram.
+\end{lemma}
+
+\begin{proposition}[Tagged determinant bound]\label{m2:tagged-count}
+For a square system let $N_{ij}$ sum the products of geometric and
+auxiliary signs. For each slide require a common donor multiplier, for a
+split birth a unit summand, and for a singleton death matching tags on
+every copied pivot and cleared point. Preserve surviving tags. Permit
+exceptional opposite pairs of different tags in cells $(i_t,j_t)$. At a
+rank-one endpoint with $n$ points,
+$n\geq|\det N_0|-2\sum_t|\operatorname{cof}_{i_tj_t}(N_t)|$, where
+$N_t$ is taken immediately before the exception. The geometric application
+requires those point transports throughout the sequence.
+\end{proposition}
+
+\begin{theorem}[Transfer of an old handle pair]\label{m2:stable-transfer}
+In a one-pair relative five-dimensional trace let the old framed belt and
+upper sphere satisfy $A\cdot B=1$. Choose a framed $C$ meeting $A$ once
+positively, and a split even birth off the old spheres and protected
+ball, with born pair $(U,V)$. In $Y^+=Y\#(S^2\times S^2)$ take an
+ambient isotopy endpoint $f$ relative to the protected ball with
+$f(B)=C$ and $U$ transverse to $f(V)$. Cancelling the old pair in the
+same collared trace leaves the signed point list $U\cap f(V)$.
+\end{theorem}
+
+\begin{lemma}[Eligible endpoints and their counts]\label{m2:stable-counts}
+Given one endpoint $f_0$, the endpoints carrying $B$ to $C$ form
+$G_C f_0$ in the identity component relative to the ball, using the
+framed-germ stabilizer when prescribed. Among transverse representatives
+the attainable counts are $\rho+2j$ for integers $j\geq 0$. Here $\rho$
+is a positive odd attained minimum. The spectrum uses the geometric
+finger isotopies off the protected sets as well as the signed sum one.
+\end{lemma}
+
+\begin{corollary}[Singleton at the fixed birth]\label{m2:stable-singleton}
+\uses{m2:stable-transfer,m2:stable-counts}
+For simply connected $Y$, $\rho=1$ if and only if some eligible endpoint
+preserves $U$ setwise. Equivalently, some eligible $f$ admits an isotopy
+from $f(U)$ to $U$ in the exterior of $C$ and the protected ball.
+The light bulb step needs the common square-zero transverse sphere and
+the homotopy in that exterior. The two cancellations give a product.
+\end{corollary}
+
+\begin{proposition}[A bound on the prescribed old fiber]\label{m2:old-count}
+\uses{m2:stable-counts}
+Keep both old marked balls. Take $d$ whose stabilization has class
+$[s_C][s_B]^{-1}$ in the prescribed sewing. The eligible endpoints built
+from $d$ give the old counts $\#(C\cap d(T))$ and $\#(A\cap d(B))$
+as upper bounds. Suppose $F=d(B)$ meets $C$ in $m$ transverse points.
+In this same prepared geometry take an immersed sphere of class $[A]$
+off the balls meeting each of $F,C$ at a single positive regular point
+at distinct sites. Its only self-intersections are $r_+,r_-$ ordinary
+double points away from them. Then $\rho\leq1+2m\max(r_+,r_-)$.
+\end{proposition}
+
+\begin{proposition}[Three points on the original signed cut]\label{m2:native-three}
+On the signed minus $n=2$ Miller--Schupp trace after the first cancellation,
+the old upper attachment can be isotoped to have three $A$-points with
+signs $+,-,+$ and one positive $T$-point. Three is minimal with that
+$T$-constraint. The proof needs both the least three-factor spelling in
+$BS(2,3)$ and its geometric realization on the original protected cut.
+The smooth singleton with the $T$-constraint released remains open.
+\end{proposition}
+
+\begin{theorem}[The compact partial carving]\label{m2:partial-carve}
+Let $P$ be an oriented coordinate puncture of $M$. In a supplied
+abstract stabilized carving presentation, carve any subset of the
+transported ordered cocore products of split zero-framed Hopf pairs.
+If $u$ pairs are intact and $v$ have one handle left, their actual
+compact exterior $E$ and the standard counterpart $E_0$ satisfy
+$E\cong E_0$ if and only if $M\#F_u\cong F_u$, where
+$F_u=\#^u(S^2\times S^2)$ and $F_0=S^4$. For $v>0$ the cap extends the
+actual boundary map. For $v=0$ use matched boundary balls to add one
+$S^2\times D^2$ summand before capping.
+\end{theorem}
+
+\begin{corollary}[The singly carved exterior]\label{m2:single-exterior}
+\uses{m2:partial-carve}
+For one pair with one handle carved, an oriented identification of the
+entire exterior with $S^2\times D^2$ recognizes $M$. A standard
+zero-handle and a single two-handle for the entire exterior suffice because
+the boundary $S^1\times S^2$ forces framing zero by homology, and
+Property R identifies the attaching knot.
+\end{corollary}
+
+\begin{proposition}[Cost with one held relator]\label{m2:held-word}
+In a fixed free basis with ordered slots hold $h$ up to sign and
+conjugation. Charge a right product by a conjugated signed other slot
+one, and charge inversion and conjugation zero. The partner cost from
+$u$ to $v$ is $\min_{a,\,\epsilon=\pm1}
+\mathcal A_h(u^{-1}av^\epsilon a^{-1})$, with infinite area permitted.
+It is finite exactly for signed conjugacy of the images in the marked
+quotient. Comparing smooth partial boundaries also requires allowing
+their induced automorphism. A realization must identify the framed
+products and smooth ends.
+\end{proposition}
+
+\begin{proposition}[Eliminating a temporary relator]\label{m2:temporary-word}
+One temporary slot begins and ends at the identity. Only the permanently
+based donors, each of fixed signed conjugacy class, feed it. Its uses
+target permanent nondonors. With $p$ incoming products, $q$ uses and
+$P$ permanent products, an ordinary replay agrees at every permanent
+checkpoint at cost at most $P+\sum_u\min(p_{<u},p_{>u})
+\leq P+q\lfloor p/2\rfloor$. Inversion and conjugation are free.
+\end{proposition}
+
+\begin{lemma}[Restriction to the fixed disk]\label{m2:fixed-disk}
+A smooth involution preserving an embedded disk and fixing its boundary
+pointwise fixes the entire disk. The averaged disk metric gives an
+isometry fixing a collar and hence the connected disk. A restriction to a
+specified height level requires its own comparison.
+\end{lemma}
+
+\begin{proposition}[The equivariant product]\label{m2:fixed-product}
+Let a compact contractible smooth $C^5$ bound $M$. Symmetrically round
+$C\times[-1,1]$ in product collars, with reflection in the interval, and
+remove an extending equivariant interior coordinate six-ball centered on
+the fixed plane. Standardness of $M$ is equivalent both to an equivariant
+product on this punctured trace with compatible incoming chart and
+induced outgoing map, and to smooth conjugacy of the unmarked outer
+involution to the linear reflection. The ordinary product is available
+also on the two integral-homology examples with nontrivial end group.
+\end{proposition}
+
+\begin{proposition}[A terminal chamber on the signed filling]\label{m2:terminal-chamber}
+After the specified 21 mergers suppose both transverse caps are
+three-balls with the prescribed product faces, and the drilled terminal
+neighborhood has an absolute decomposition with one zero-handle and two
+one-handles. Compare the two longitude tubes and correct their normal
+framings using the two independent exponent rows modulo two. Extending
+across both $D^2\times D^3$ blocks identifies the original filling with a
+five-ball and recognizes its closed boundary.
+\end{proposition}

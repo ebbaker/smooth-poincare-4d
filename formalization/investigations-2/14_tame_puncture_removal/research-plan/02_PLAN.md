@@ -1,5 +1,29 @@
 # Proof plan for tame puncture removal
 
+## Removal on isolated shells
+
+3 December 2026. These tasks concern a smooth positive \(J\) extending over the same oriented four-ball, with \(J(0)\) standard in the chosen coordinates. For the one given strictly taming \(F=dA\), write \(F=H+B\) for the invariant and anti-invariant parts of this fixed structure. The earlier complex-chart and linear current tasks have their original scopes. [TAM `thm:sparse-gauges`](../../../../papers/investigations-2/10_tame_structures_and_punctures/manuscript/removal_of_a_puncture.tex) · [New blueprint](../../../blueprint-2/src/signed_disk_and_sparse_shells.tex) · [Current source versions](../../research-overview/03_OVERVIEW.md#source-versions)
+
+| Task | Source → blueprint | Proposed declaration and release check in `SmoothPoincare.QAF` |
+| --- | --- | --- |
+| QAF-F14-B03 | TAM §12, `thm:sparse-gauges` → `m2:sparse-shell-mass` | Freeze the fixed positive chart and metric, smooth gauges on each open dyadic shell, liminf at zero, and the cutoff-derivative support. Distinguish a sequence of approximate infimizers from a global gauge or an attained infimum. Keep the current fixed when comparing all radii. |
+| QAF-F14-E05 | §12, “Integration across the gaps” → `m2:sparse-shell-mass` | `SparseShellMass.lean`, `sparseGauge_closedL1Extension`. After B03, first bound the shell transition using the exact-gauge Stokes identity; absorb the \(B\)-term into the energy integrated all the way to the fixed wall. Prove finite \(\int F\wedge F\), \(B\in L^2\), \(\operatorname{tr}H\in L^1\), and distributional closure of the same extended coefficients. Allow unbounded ratios of successive radii. If only the finite-shell estimate is proved, record only that public type. |
+| QAF-F14-E06 | §12, TAM E30 and fixed wall → `m2:tame-coefficient-repair`, `m2:sparse-shell-removal` | `SparseShellRemoval.lean`, `exists_relativeTamingRepair_of_closedCoefficients`, then `exists_relativeTamingRepair_of_finiteGaugeLiminf` using E05. For the shared coefficient theorem, control the negative plane evaluation of smooth convolutions against every normalized test, use the uniform quadratic mass estimate and separation at the fixed wall, and recover the original \(A\) on its exterior collar. Compare the sharp model \(L=2,\ \Theta_T=1/R^2,\ D_T^0=4/R^2\); the limiting defect is assessed over all radii. |
+
+The marked application uses owner 10’s collar matching and the QAF-F gauge/recognition assembly on the original \(p\)-end. The master R04 proof obtains an integrable Hermitian trace and a distributionally closed extension from finite symplectic volume even when the scaled gauge diverges. E07/E08 map this written argument to a separate formal target. A supplied native core and both overlaps admit a new test on that member. [E28 sharp and gap control](../../../../papers/investigations-2/10_tame_structures_and_punctures/reviews/E28_GAP_GAUGE_CONTROL_20261202.md) · [E29 shell energy](../../../../papers/investigations-2/10_tame_structures_and_punctures/reviews/E29_SPARSE_SHELL_ENERGY_20261202.md) · [E30 fixed-structure removal](../../../../papers/investigations-2/10_tame_structures_and_punctures/reviews/E30_FINITE_ENERGY_ACTION_20261202.md)
+
+## Finite-volume packet from master R04
+
+For one smoothly extending positive \(J\), one strictly taming \(F=dA\) and the given wall, set \(h(r)=\int_{S_r}A\wedge F\) in the outward orientation. Work on a ball small enough for \(dd_J^c|x|^2\) to have uniformly positive invariant part. The proposed formalization shares E06’s coefficient-to-repair theorem. [R04 proof and version](../../../../papers/master-2/notes/M2C_FINITE_VOLUME_AT_A_TAME_PUNCTURE_20261203.md) · [Blueprint](../../../blueprint-2/src/signed_disk_and_sparse_shells.tex)
+
+| Task | Master R04 locus → blueprint | Proposed declaration and release test |
+| --- | --- | --- |
+| QAF-F14-B04 | Trace estimate and point derivative → `m2:tame-volume-coefficients` | Freeze \(F=H+B\) for one Hermitian metric, \(d^c_Js=-ds\circ J\), \(s=\lvert x\rvert^2\), and the distributional derivative on test one-forms. Specify the positive orientation and Stokes normalization without a factor \(1/2\). |
+| QAF-F14-E07 | R04, “The trace estimate” and “The point derivative” → `m2:tame-volume-coefficients` | `TameFiniteVolume.lean`, `closedCoefficients_of_finiteTameVolume`. Finite \(\int F\wedge F\) gives \(B\in L^2\). Prove the \(u'_\epsilon ds\wedge d^c_Js\) term is nonnegative on \(H\) and pairs to zero with \(B\); obtain \(\operatorname{tr}H\in L^1\). For each test \(\alpha\) subtract \(df\) with \(df(0)=\alpha(0)\) and check the annular error tends to zero. |
+| QAF-F14-E08 | R04, “Local statement” → `m2:tame-volume-repair` | `TameFiniteVolume.lean`, `finiteVolume_iff_relativeRepairs`. Use shell Stokes to equate finite volume and a lower bound for \(h\), then E07 and E06’s shared coefficient theorem to repair. Conversely for each radius choose a repair supported strictly inside it; Stokes on that ball yields \(h(r)>0\). Test the outward sign, arbitrary small support, and equality to the supplied primitive outside. |
+
+## Original complex-chart proof sequence
+
 2 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving variant and effort unavailable. [Master-2 source versions](../../research-overview/02_OVERVIEW.md#the-second-puncture-in-master-2) · [Blueprint](../../../blueprint-2/src/second_puncture.tex)
 
 Prospective declarations use `SmoothPoincare.QAF`. Module paths below are relative to `formalization/SmoothPoincare/QAF/`. Work on actual smooth alternating forms in the chart. Use the exterior derivative from [RealCurvature](../../../SmoothPoincare/QAF/RealCurvature.lean) and the existing [relative filling interface](../../../SmoothPoincare/QAF/FillingApplication.lean).

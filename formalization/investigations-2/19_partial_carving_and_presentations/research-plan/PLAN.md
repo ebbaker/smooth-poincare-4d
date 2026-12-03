@@ -1,0 +1,19 @@
+# Proof plan for partial carving and marked presentations
+
+Proposed declarations use `SmoothPoincare.MasterTwo`. Module names below are relative to `formalization/SmoothPoincare/MasterTwo/`. Each row gives the public type to freeze and its release or failure test.
+
+| Task | Source → blueprint | Proposed output and check |
+| --- | --- | --- |
+| M2F-19-B01 | `thm:m2-partial-carve` → `m2:partial-carve` | Type one stabilized diffeomorphism, the ordered products it carries, a finite subset carved and the transported collars. Use 17’s oriented puncture and end comparison. Distinguish intact, single and fully carved pairs before any smooth cap theorem. |
+| M2F-19-E01 | Partial carve proof → `m2:partial-carve` | `PartialCarving.lean`, `partialCarve_pairCounts`. For every finite family and subset of its two labelled slots per pair, partition into the three cases. Count residual handles as \(2u+v\); exchanging the slot chosen in a single pair retains these counts. This first finite packet requires no assertion about an unconstructed exterior. |
+| M2F-19-E02 | `thm:m2-partial-carve` → `m2:partial-carve` | `PartialCarving.lean`, `partialExterior_iff_stabilizedStandard`. Given the transported products, identify the smooth interior sum, cap the actual boundary map via Laudenbach–Poénaru and prove the converse with matching enlarged balls. Check \(v=0\) and \(u=0\) independently. |
+| M2F-19-E03 | §9 one-pair consequence → `m2:single-exterior` | `PartialCarving.lean`, `standard_of_singleCarvedExterior`. At \(u=0,v=1\) cap a diffeomorphism of the full compact exterior. For the Property R specialization require one zero-handle and one two-handle for the whole exterior and boundary \(S^1\times S^2\); derive zero framing before applying Property R. |
+| M2F-19-B02 | Master §9 held first handle and §8 temporary relator → `m2:held-word`, `m2:temporary-word` | Freeze `FreeGroup`, ordered slots, signed conjugation and unit cost for right products by another live slot. Compare `Mathlib.GroupTheory.PresentedGroup`. Use an extended natural for infinite area. Specify the sign and conjugator of every donor occurrence at each checkpoint. |
+| M2F-19-E04 | §9 held-slot area → `m2:held-word` | `MarkedRelatorCosts.lean`, `heldPartnerCost_eq_minArea`. Prove both inequalities by reading a fixed-basis path and by constructing it from a minimal signed factorization. Include the infinite case and the distinction between fixed quotient marking and possible automorphisms from an unmarked boundary diffeomorphism. |
+| M2F-19-E05 | §8 and GHM `thm:expansion` → `m2:temporary-word` | `TemporaryRelatorReplay.lean`, `permanentReplay_costBound`. For the specified single temporary slot give a permanent path agreeing at every recorded checkpoint and bound cost by \(P+\sum_u\min(p_{<u},p_{>u})\le P+q\lfloor p/2\rfloor\). The moving-donor counterexample tests the precise donor hypothesis. |
+
+The compact exterior has priority. The word packets can proceed independently on their frozen algebraic inputs. Apply a full signed path to a sphere only after identifying the framed start and finish handlebodies and their end maps. [GHM fixed-donor theorem and counterexample](../../../../papers/investigations-2/15_geometric_handle_moves/manuscript/temporary_relators.tex)
+
+Use the [edition’s pins and acceptance checks](../../research-plan/03_PLAN.md#parent-tasks-and-acceptance). The child lead records the actual elaborated type, correct geometric inputs, public-import build, `#print axioms` and independent replay in the [sole register](../research-progress/REGISTER.md) before updating the blueprint.
+
+[Versioned master inputs](../../research-overview/03_OVERVIEW.md#source-versions) · [Blueprint statements](../../../blueprint-2/src/handle_recognition.tex) · 3 December 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance (GPT-6 family, exact serving variant and effort unavailable).

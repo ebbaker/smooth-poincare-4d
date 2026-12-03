@@ -1,5 +1,7 @@
 # Formal edition history
 
+**3 December 2026 · Edition 03 follows the coordinated master.** Four new formal owners cover normalized handle descent, one-birth transfer, compact partial exteriors and reflected chambers. Owner 05 takes signed sewing and negative stabilization. Owner 14 takes the sparse-shell and finite-volume puncture criteria. The new blueprint statements and proof packets await activation. [Overview](research-overview/03_OVERVIEW.md) · [Plan](research-plan/03_PLAN.md) · [Baseline and evidence](research-progress/03_REGISTER.md) · [Continuation](continuation-notes/03_COORDINATED_FORMALIZATION_20261203.md)
+
 **2 December 2026 · The two marked round units.** On the actual two-ball complement the degree-zero bar entry is \(1\) by KMOS Proposition 2.7. Lean checks the inner chart orientation, the stable count and its check projection. The next geometric input is the comparison with the independent inner cone. [Owner 02 handoff](02_zero_circles_and_enclosing_spheres/continuation-notes/E13_ROUND_UNIT_ENTRY_20261202.md)
 
 **2 December 2026 · Outer contact cycle at the first stable eigenline.** The canonical cone on the marked negative sphere has odd count at \(a_0\) for the stationary round data. Lean verifies the deduction from nonvanishing and \(Uc=0\) in the normalized sphere quotient, and the comparison after degree-zero continuation. [Owner 02 derivation and replay](02_zero_circles_and_enclosing_spheres/research-progress/handoffs/E13_OUTER_CONTACT_20261202.md)

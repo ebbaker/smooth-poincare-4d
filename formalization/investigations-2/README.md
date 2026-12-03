@@ -2,6 +2,19 @@
 
 The [second master manuscript](../../papers/master-2/manuscript/self_dual_pole_forms_and_smooth_poincare.tex) proves that a zero-free self-dual form with a prescribed pole recognizes the standard smooth four-sphere. Its existence on every smooth type remains open. This series formalizes the results leading to that distinction and the manuscript's quantitative tests on particular forms and currents.
 
+## 03 · Coordinated routes to SPC4
+
+Start here for the 3 December master priorities. The proof route begins with descent of total geometric handle excess. The independent disproof route tests the ordinary smooth sliceness of the signed #75 recipient. Relative removal at a second puncture is the analytical alternative. The 03 register owns cross-owner decisions. The existing formal registers below retain their own work. [Overview](research-overview/03_OVERVIEW.md) · [Plan](research-plan/03_PLAN.md) · [Progress](research-progress/03_REGISTER.md) · [Continuation](continuation-notes/03_COORDINATED_FORMALIZATION_20261203.md)
+
+| New formal investigation | First target |
+| --- | --- |
+| [17 · Relative handle presentations and descent](17_relative_handle_descent/README.md) | Signed excess in every cell of a normalized relative presentation, and descent on actual returns. |
+| [18 · Stabilized handle transfer](18_stabilized_handle_transfer/README.md) | Eligible one-birth endpoints, signed survivors and the old-fiber estimate on the same representative. |
+| [19 · Partial carving and marked presentations](19_partial_carving_and_presentations/README.md) | The compact exterior for any subset of Hopf cocores, and ordered word criteria for specified partial comparisons. |
+| [20 · Reflected doubles and fixed chambers](20_reflected_doubles_and_fixed_chambers/README.md) | Restriction of an equivariant product to the fixed locus and the signed terminal chamber test. |
+
+[05](05_signed_surfaces_and_fillings/research-plan/PLAN.md#signed-disk-witnesses) owns the #75 sewing and the separate directed negative-stabilization criterion. Owner 14 takes relative repair for the same smooth almost complex structure under a [sparse-shell bound](14_tame_puncture_removal/research-plan/02_PLAN.md#removal-on-isolated-shells) or a [finite-volume hypothesis](14_tame_puncture_removal/research-plan/02_PLAN.md#finite-volume-packet-from-master-r04).
+
 ## Pole forms and smooth recognition
 
 [Overview](research-overview/OVERVIEW.md) · [Plan](research-plan/PLAN.md) · [Register](research-progress/REGISTER.md)

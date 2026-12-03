@@ -1,6 +1,8 @@
 # Lean formalization
 
-[The current two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md) records the signed cylinder, compact-core localization and genuine first-cap complement reduction with the original E54 obligations. [Independent replay](investigations-2/reviews/CYLINDER_CORE_CORNER_REPLAY_20261201.md)
+**3 December 2026 · Master-2 formal edition 03.** Owners 17–20 take relative handle descent, stabilized endpoints, partial carving and reflected chambers. Owner 05 takes the signed #75 disk comparison. Owner 14 takes relative puncture repair from sparse-shell bounds or finite symplectic volume. [Overview](investigations-2/research-overview/03_OVERVIEW.md) · [Plan](investigations-2/research-plan/03_PLAN.md) · [Progress](investigations-2/research-progress/03_REGISTER.md) · [Continuation](investigations-2/continuation-notes/03_COORDINATED_FORMALIZATION_20261203.md)
+
+[The 1 December two-edition handoff](investigations-2/continuation-notes/WHOLE_FORMALIZATION_AFTER_CYLINDER_CORE_CORNER_20261201.md) records the signed cylinder, compact-core localization and genuine first-cap complement reduction with the original E54 obligations. [Independent replay](investigations-2/reviews/CYLINDER_CORE_CORNER_REPLAY_20261201.md)
 
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth
