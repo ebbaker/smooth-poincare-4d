@@ -21,3 +21,23 @@ Two independent readings confirmed the transfer argument. The draft now gives an
 **Assistant, public commentary**
 
 The 13-page manuscript now builds. Alongside the geometric result, it gives a sharp algebraic comparison: one ordered example takes 12 products with a temporary relator, while every ordinary rank-two path needs at least 16. The draft spells out which extra data would be needed to realize such a saving on the Miller–Schupp trace.
+
+## Master 2 manuscript integration
+
+Same thread, 2 December 2026, America/New_York. Selected public messages only. Exact local source and current turn identifier unavailable; the supported app reader again returned error -32000. This continues the same unregistered partial record.
+
+**User**
+
+This sounds very promising. Can you include the most generalizable results in manuscript-2, and reference the manuscript in this sub-investigation for the details about the Miller_Schupp example
+
+**Assistant, public commentary**
+
+I’ll read the second master manuscript and its current handle-cancellation section, then integrate the general results there. I’ll keep the Miller–Schupp construction in the investigation manuscript and cite it where the master uses it.
+
+**User**
+
+master-2*
+
+**Assistant, public commentary**
+
+I’m adding a new Section 8 to `papers/master-2`. It will state the cancellation and descent criteria in general form, then connect them to the master’s zero-circle theorem. The signed Miller–Schupp construction and its unresolved intersection count will point directly to the companion manuscript.

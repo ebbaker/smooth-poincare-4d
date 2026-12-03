@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 2 December 2026 · Recognition after one even handle stabilization
+
+Prepared for Edward B. Baker III with OpenAI Codex assistance, from checkout `66ee92445bdd`. Section 8 of the [master manuscript](manuscript/self_dual_pole_forms_and_smooth_poincare.tex) integrates the exact signed survivor, the endpoint criterion for a singleton, and the bounds for point transport and temporary relators. The new section connects a product cobordism to the existing zero-circle minimum and cites the [investigation 15 manuscript](../investigations-2/15_geometric_handle_moves/manuscript/README.md) for the signed minus Miller–Schupp trace. Its native minimum remains unknown. The companion records independent mathematical replays and the pending formalization request. The selected lead was gpt-6.2-astra/ultra; a separate editorial reader was launched as gpt-6.2-sol/ultra. The served model variants and efforts were unavailable.
+
 ## 2 December 2026 · Curvature tests on the signed residual disk
 
 For Edward B. Baker III with OpenAI Codex assistance. The fixed first hit forces inner volume concentration. A same-construction comparison separates both proposed cut tests from the measured volumes and based disks. Hopf arc propagation gives the explicit \(8/5\) sufficient derivative bound and a one-fibre circulation falsifier. The genuine residual coefficients remain unavailable. [Research and control checks](notes/SIGNED_N2_RESIDUAL_DISK_20261202.md) · [Dated continuation](continuation-notes/SIGNED_N2_RESIDUAL_DISK_20261202.md)

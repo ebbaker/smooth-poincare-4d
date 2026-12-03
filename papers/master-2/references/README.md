@@ -1,5 +1,7 @@
 # References — second master
 
+Section 8 cites Edward B. Baker III, *Temporary handle pairs and marked cancellation in dimension five*, working draft of 2 December 2026, as `Baker2026TemporaryHandlePairs`. Sections 2–4 supply the general arguments and Section 5 supplies the signed minus Miller–Schupp application. The companion source receipt identifies the inspected versions of the stable isotopy, common-dual and geometric cancellation theorems. [Companion manuscript](../../investigations-2/15_geometric_handle_moves/manuscript/README.md) · [Inspection record](../../investigations-2/15_geometric_handle_moves/references/README.md) · [Canonical catalog](../../../references/README.md#five-dimensional-handles-and-the-coordinate-puncture)
+
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. The canonical bibliography is [`references/references.bib`](../../../references/references.bib). The setup record for the sources in the table is the [receipt of 27 November](../../../references/claude/SOURCE_NOTES_FRAMEWORKS_AND_PRISM_20261127.md). It distinguishes inspected passages from memory at setup; B01 updates follow the table.
 
 | Source (bibliography key) | Used in the manuscript draft for | Inspection, and owner of the record |

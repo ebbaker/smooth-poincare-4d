@@ -286,6 +286,8 @@ SPB E21 checked the publisher versions on 2 December 2026, America/New_York (3 D
 
 ### Five-dimensional handles and the coordinate puncture
 
+`Baker2026TemporaryHandlePairs` is Edward B. Baker III's [working manuscript for investigation 15](../papers/investigations-2/15_geometric_handle_moves/manuscript/README.md), *Temporary handle pairs and marked cancellation in dimension five*, 2 December 2026. The [second master](../papers/master-2/manuscript/README.md) integrates Sections 2–4 on transfer, descent and move bounds and points to Section 5 for the signed minus Miller–Schupp example.
+
 The [SP4-GHM initial manuscript receipt](../papers/investigations-2/15_geometric_handle_moves/references/README.md#initial-research-and-the-stabilized-level) records the checked arXiv:1708.03208v1 of Auckly, Kim, Melvin, Ruberman and Schwartz, §2 theorem, corollary and Example 1, with key `AucklyEtAl2017SingleStabilization`. The same receipt records the use of Durst, Geiges and Kegel, §4.1 and Figure 5, for the framed sum in the mixed exchange, key `DurstGeigesKegel2019HandleHomology`. The native surface transfer applies the ordinary-class theorem and retains the full upper system. The square-zero counterfamily tests a different implication. Inspection date 2 December 2026, America/New_York.
 
 The [geometric handle move receipt](../papers/investigations-2/15_geometric_handle_moves/references/README.md) extends the reading of `GompfScharlemannThompson2010` to the hypotheses and framed lap of Proposition 10.1, Figures 16–18, and the restricted recognition statement of Proposition 9.2 (2 December 2026, America/New_York). The four-dimensional surgery-side Hopf pair and the direct five-dimensional thickening have different attaching data.

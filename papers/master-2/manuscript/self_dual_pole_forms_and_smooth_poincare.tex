@@ -11,7 +11,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \title{Self-dual forms with a pole and the smooth\\four-dimensional Poincar\'e conjecture}
 \author{Edward B. Baker III}
-\date{Working draft, 1 December 2026}
+\date{Working draft, 2 December 2026}
 
 \begin{document}
 \maketitle
@@ -68,6 +68,11 @@ a Seifert push-in to a genus-two surface admitting a specified marked
 surgery. A directed sequence of framed disk transfers gives a criterion
 for a knot to obstruct every standard negative stabilization of a
 homotopy sphere in whose puncture it bounds a disk.
+For a five-dimensional cobordism with one remaining handle pair, we
+also give an endpoint criterion for smooth recognition. After one even
+stabilization makes the upper attaching sphere isotopic to a cancelling
+target, the remaining intersections are exactly those of the new belt
+with the transported new attachment.
 \end{abstract}
 
 \section{The problem on a fixed smooth sphere}
@@ -2469,6 +2474,218 @@ framing constructs the ordinary surface; it supplies no identification
 with either marked surgery tube. Finding a placement that carries the
 signed collar and satisfies all the surgery hypotheses remains open.
 
+\section{Recognition by cancellation after one stabilization}\label{sec:handle-transfer}
+
+For a smooth homotopy four-sphere \(M\), Theorem~\ref{thm:last} gives
+\(m(M)=0\) as soon as a smooth identification of \(M\) with \(S^4\)
+is known. A cobordism from \(S^4\) to \(M\) offers a way to make this
+identification without first choosing a pole form. The following criterion
+applies when the cobordism has one remaining pair of handles. It explains
+precisely what must still be measured after a stabilization makes the
+old attaching sphere isotopic to its target.
+
+Let \(W^5\) be a compact oriented smooth cobordism with prescribed product end
+collars, presented relative to its incoming end by one 2-handle and one
+3-handle. In the connected intermediate four-manifold \(Y\), write \(A\)
+for the lower belt sphere and \(B\) for the upper attaching sphere.
+Use their oriented normal disk products, and suppose \(A\cdot B=1\).
+Fix a coordinate ball with collar \(K\) disjoint from these data.
+An even cancelling \(2/3\) pair born in another ball changes the middle
+level to \(Y^+=Y\#(S^2\times S^2)\). Indeed, surgery on the disk-framed
+unknot replaces \(S^1\times D^3\) by \(D^2\times S^2\); in the split
+local model the result is the double of \(D^2\times S^2\), with the
+connecting ball deleted. Denote the new belt and attaching sphere by
+\(U,V\). They are the two factor spheres, oriented so that \(U\cap V\)
+is one positive point.
+
+\begin{theorem}[Transfer of a remaining handle pair]\label{thm:m2-handle-transfer}
+Let \(C\subset Y\) be a framed sphere off \(K\) meeting \(A\)
+transversely once, positively. Take the birth ball disjoint from
+\(K,A,B,C\). Suppose \(B\) is smoothly isotopic to
+\(C\) as an oriented sphere in \(Y^+\). Let \(f\) be the endpoint of
+an ambient realization of this isotopy fixed near \(K\), with
+\(U\) transverse to \(f(V)\). There is a presentation of the same
+cobordism, preserving \(K\) and both end collars, in which the original handles
+cancel. The surviving two handles have exactly the signed intersection
+points \(U\cap f(V)\).
+\end{theorem}
+
+\begin{proof}
+The puncture can be retained when choosing the isotopy. Enlarge the
+protected ball slightly, still missing the endpoint spheres. The compact
+surface track projects from a three-dimensional domain into \(Y^+\),
+so it misses an open ball. The complement of the two endpoint surfaces
+is path connected. An ambient isotopy off both surfaces can shrink the
+enlarged ball and move it into that open ball. Pull back the surface
+track, then extend the resulting isotopy in the protected exterior.
+Oriented normal framings of a 2-sphere can be matched up to homotopy
+since \(\pi_2(SO(2))=0\).
+
+Carry the whole upper system to \((C,D)=(f(B),f(V))\), keeping the lower
+system \(A,U\) as reference. The surfaces \(C,D\) are disjoint, and
+\(C\) misses \(U\). Make \(D\) transverse to \(A\) by a small
+perturbation off \(U\cup C\) and \(K\), retaining the signed list on
+\(U\). At each point of \(A\cap D\), slide \(D\) over
+a parallel of \(C\) whose point on \(A\) has the opposite sign.
+Join the two points by an arc on \(A\) and replace their transverse
+disks with the annulus of normal circles along that arc. The slides
+can be performed successively off the other intersection disks.
+Both the annulus and the parallel miss \(U\), so this clears \(D\)
+from \(A\) while carrying every point of \(U\cap D\) with its sign
+\cite[proof of Theorem~4.3, steps 4--7]{GabaiNaylorSchwartz2025DoublesGluck}.
+Order the old lower handle last and the upper handle \(C\) first.
+Their one transverse intersection permits cancellation
+\cite[\S5, Theorem~5.4]{Milnor1965HCobordism}. The surviving spheres
+lie in the common exterior of the cancelling configuration, where the
+identification preserves the indicated list. Reinstating the pair and
+reversing the slides, isotopy and birth recovers the original trace.
+\end{proof}
+
+There is an endpoint criterion for this remaining count. Put
+\(G=\operatorname{Diff}_0(Y^+\mathbin{\mathrm{ rel }}K)\), with
+isotopies fixed near \(K\), and let \(G_C\) be the subgroup preserving
+the oriented target at the endpoint. Use its framed-germ stabilizer
+when that germ is prescribed. If one eligible endpoint \(f_0\) is
+known, the endpoints carrying \(B\) to \(C\) form the coset \(G_C f_0\).
+Define
+\begin{equation}\label{eq:m2-handle-minimum}
+   \rho(B,C)=\min_{f\in G_C f_0}\#\bigl(U\cap f(V)\bigr)
+\end{equation}
+using transverse representatives. This minimum is independent of
+\(f_0\). It is positive and odd because \(U\cdot f(V)=U\cdot V=1\);
+it is attained because the set of counts is nonempty. A finger isotopy
+in a small ball off \(C,K\) can create two opposite intersections at
+a time, so the attainable counts are exactly \(\rho(B,C)+2j\),
+\(j\ge0\). As a quantity on the stabilized level it is symmetric.
+Exchange the two factors of the birth summand by an oriented
+diffeomorphism \(\tau\) chosen to fix the connected-sum collar.
+Then \(f\mapsto\tau f^{-1}\tau^{-1}\) exchanges the old surface
+endpoints and preserves the transverse intersection count. The role
+of the old belt \(A\) in the trace is still the one specified above
+\cite[\S2]{Baker2026TemporaryHandlePairs}.
+
+\begin{corollary}[When the auxiliary pair cancels]\label{cor:m2-handle-singleton}
+Suppose \(Y\) is simply connected. For the fixed birth and target,
+\(\rho(B,C)=1\) if and only if some eligible endpoint preserves \(U\)
+setwise. Equivalently, for some eligible \(f\), the spheres \(f(U)\)
+and \(U\) are ambiently isotopic in the exterior of \(C\) and \(K\).
+In this case \(W\) is a product. If its ends are \(S^4\) and \(M\),
+then \(M\) is oriented diffeomorphic to \(S^4\) and \(m(M)=0\).
+\end{corollary}
+
+\begin{proof}
+At a singleton endpoint \(D=f(V)\) is a common transverse sphere for
+\(U\) and \(f(U)\). In the protected exterior of \(C\), a meridian
+normally generates the fundamental group, and the punctured dual \(A\)
+kills it. Thus this exterior is simply connected. Its \(H_2\) injects
+into the ambient \(H_2\) by excision and the Thom isomorphism, since
+the preceding relative \(H_3\) is \(H_1(C)=0\); removing the coordinate
+ball does not affect \(H_2\). The two belts have the same homology
+class because \(f\) is isotopic to the identity. They are therefore
+homotopic in this exterior by Hurewicz. Gabai's light bulb theorem,
+with common dual \(D\), gives the exterior isotopy
+\cite[Theorem~1.2]{Gabai2020LightBulb}. Postcompose \(f\) with its
+endpoint to obtain an eligible map preserving \(U\). Conversely, for
+such a map \(f^{-1}\) identifies \(U\cap f(V)\) with the original
+singleton \(U\cap V\). Theorem~\ref{thm:m2-handle-transfer} and a
+second geometric cancellation then give the product. Its end
+identification and Theorem~\ref{thm:last} give the last assertion.
+\end{proof}
+
+An endpoint preserving \(U\) descends to an oriented diffeomorphism
+of the old level carrying \(B\) to \(C\). On a smaller belt tube its
+oriented normal gauge is null-homotopic, and its oriented
+reparametrization of \(S^2\) is isotopic to the identity
+\cite{Smale1959DiskDiffeomorphisms}. The adjusted seam map extends
+over the \(S^1\times D^3\) that reverses the lower surgery. An isotopy
+on the original cut, relative to \(K\) with the same oriented framing
+conventions, asks for a path in the belt stabilizer. Surgery then
+extends the path. Conversely an original isotopy can be arranged off
+the birth ball. Closed
+recognition gives a choice attaining \(m(M)=0\); a conclusion for a
+specified metric, pole and leading coefficient requires their transport.
+
+Stable isotopy itself is available for homologous, same-genus oriented
+surfaces of ordinary class with simply connected individual complements
+in a simply connected smooth four-manifold
+\cite[\S2]{AucklyEtAl2017SingleStabilization}. In the present setting
+it therefore suffices that \(Y\) and \(Y\setminus B\) be simply
+connected and that \([B]=[C]\) as oriented classes. The punctured
+dual \(A\) kills the meridian of \(C\). Also \(A^2=0\) and
+\(A\cdot C=1\), so the common class is ordinary: a characteristic
+class would pair with \(A\) as \(A^2\) modulo two.
+In the square-zero case of the corollary and Example~1 of
+that paper, surgery on different spheres in the same level gives
+nondiffeomorphic four-manifolds. Each sphere has a geometric dual, and
+the spheres become isotopic after one even stabilization. Take two as
+\(B,C\), and take the given dual of \(C\) as \(A\). A
+belt-preserving endpoint would descend to a diffeomorphism identifying
+the original sphere surgeries. Hence these examples have \(\rho\ge3\).
+
+\paragraph{Two estimates for recorded moves.}
+A geometric count can also be bounded from the history of its individual
+points. In a square array of lower belts and upper attachments, give
+each intersection \(p\) of sign \(\epsilon_p\) a second sign \(a_p\)
+and put \(N_{ij}=\sum_{p\in A_i\cap B_j}\epsilon_p a_p\).
+Suppose a slide copies its donor with a common auxiliary sign multiplier,
+a split birth adds a unit summand, and at a singleton death every copied
+pivot has the tag of the point it clears. Require unchanged weights on
+all surviving points. Opposite geometric pairs created or deleted with
+equal tags contribute zero. If the only exceptions are opposite pairs
+with different tags, each in cell \((i_e,j_e)\), a final single pair
+with \(n\) points satisfies
+\[
+ n\ \ge\ |\det N_{\mathrm{initial}}|
+     -2\sum_e|\operatorname{cof}_{i_ej_e}(N_e)| ,
+\]
+where \(N_e\) is the matrix just before the event. Indeed slides are
+elementary row or column operations; removing a unit pivot takes its
+Schur complement and preserves the absolute determinant. An exceptional
+event changes one entry by \(\delta_e=\pm2\), hence changes
+\(\det N\) by \(\delta_e\operatorname{cof}_{i_ej_e}(N_e)\).
+At rank one the absolute value of the entry is
+bounded by the geometric count. The estimate applies when the stated
+point transport can be verified on the handle sequence
+\cite[\S3]{Baker2026TemporaryHandlePairs}.
+
+There is a complementary estimate for the ordered word presentation.
+Suppose one temporary relator starts and ends at the identity in a
+fixed free basis. It may be inverted, conjugated, or right-multiplied
+by signed conjugates of permanent donor relators whose signed conjugacy
+classes are individually fixed and whose basings are recorded. Each
+use of the temporary word multiplies a permanent nondonor slot by a
+signed conjugate of that word. Keep the permanent slots ordered and
+use ordinary moves on them. Count a right multiplication by a signed
+conjugate of a different live slot as one product. Individual inversion,
+conjugation and free reduction have zero product cost.
+If \(p\) products enter the temporary
+slot, \(q\) products use it, and \(P\) products occur between permanent
+slots, there is one ordinary Andrews--Curtis replay agreeing with the
+permanent tuple at every recorded stage. Its product cost is at most
+\[
+ P+\sum_{\text{uses }u}\min(p_{<u},p_{>u})
+ \ \le\ P+q\lfloor p/2\rfloor ,
+\]
+where \(p_{<u}\) and \(p_{>u}\) count the products into the temporary
+slot before and after \(u\).
+At each use, expand the donor factors forward from insertion or backward
+from deletion. The two lists represent the same based word. The shorter
+costs at most half of the \(p\) products, rounded down. Restore each
+donor's representative immediately after multiplying. This bound is
+sharp on rank-two shears. A smooth realization of such a word history
+also requires the geometric cancellation and its endpoint maps
+\cite[\S4]{Baker2026TemporaryHandlePairs}.
+
+For the original signed minus Miller--Schupp filling, the stable
+transfer cancels the old pair on the given trace. Whether
+\(\rho\le7\), improving the known nine-point presentation, remains open.
+So does \(\rho=1\), which would give recognition by this construction.
+The framed spheres, nine-point comparison and
+protected end data are worked out in
+\href{../15_geometric_handle_moves/temporary_pairs_and_marked_cancellation.pdf#section.5}{\emph{Temporary
+handle pairs and marked cancellation in dimension five}, Section~5}
+\cite[\S5]{Baker2026TemporaryHandlePairs}.
+
 \appendix
 \section{Supporting example: a definite pole triple on a compactly supported graph}\label{sec:graph}
 
@@ -2754,6 +2971,14 @@ whole-turn comparison have independent analytical replays on the fixed
 marked preparation. The full weighted inverse on a general marked
 puncture retains separate analytic and topological inputs in Lean.
 
+
+The 2 December 2026 revision of Section~\ref{sec:handle-transfer},
+prepared for Edward B. Baker III with OpenAI Codex assistance at
+\texttt{66ee92445bdd}, integrates the general statements of
+investigation~15. Its companion manuscript records the independent
+mathematical readings of the transfer, its descent and the move
+estimates \cite{Baker2026TemporaryHandlePairs}. These results await
+formal verification. The served lead variant and effort were unavailable.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

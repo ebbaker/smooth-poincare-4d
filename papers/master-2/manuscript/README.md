@@ -1,6 +1,8 @@
 # Manuscript
 
-[Self-dual forms with a pole and the smooth four-dimensional Poincaré conjecture](self_dual_pole_forms_and_smooth_poincare.tex) is the working draft for Edward B. Baker III, revised 1 December 2026. Build it with `python3 tools/build_manuscripts.py master-2`.
+[Self-dual forms with a pole and the smooth four-dimensional Poincaré conjecture](self_dual_pole_forms_and_smooth_poincare.tex) is the working draft for Edward B. Baker III, revised 2 December 2026. Build it with `python3 tools/build_manuscripts.py master-2`.
+
+Section 8 proves the exact residual-intersection formula for cancellation after one even stabilization and the criterion for the remaining pair to cancel. It gives two bounds on recorded moves and cites the [geometric handle manuscript, Section 5](../../investigations-2/15_geometric_handle_moves/manuscript/native_and_questions.tex) for the signed minus Miller–Schupp construction. The threshold for recognition on that trace remains open. [Companion manuscript](../../investigations-2/15_geometric_handle_moves/manuscript/README.md)
 
 The text constructs the pole space, proves marked-end recognition, and derives the minimum transverse zero count over conformal classes. It then proves an exact residual identity and a signed nonvanishing test. The chamber calculation and primitive period establish the hypotheses of the local density criterion for a collar at the last twisted circle. The Fourier profile is a supporting appendix.
 
@@ -12,7 +14,7 @@ The activated decision program identifies the planar carrier at a boundary direc
 
 The complete oriented link of the remainder on one regular tube boundary gives its excess energy. The manuscript derives the strict collar criterion, its finite geometric errors, and the obstruction to using the total pointed current without subtracting the carrier. [Shell proof](../notes/E32_COMPLETE_SHELL_ACTION.md) · [Finite-error proof](../notes/E34_SHELL_TRANSPORT_ERROR.md) · [Actual measurement still required](../reviews/DEC_ACTUAL_MEASUREMENT_INPUT_20261129.md)
 
-The final section derives a lower bound on common stabilization genus and applies it to the signed double-sum knot. The ordinary annulus construction attains the required branched-cover rank. The intersections and homology classes of the auxiliary cores constrain any placement of that surface in the original marked puncture. [Companion surface manuscript](../../investigations-2/09_embedded_surface_disproof/manuscript/embedded_surfaces_and_exotic_spheres.tex)
+Section 7 derives a lower bound on common stabilization genus and applies it to the signed double-sum knot. The ordinary annulus construction attains the required branched-cover rank. The intersections and homology classes of the auxiliary cores constrain any placement of that surface in the original marked puncture. [Companion surface manuscript](../../investigations-2/09_embedded_surface_disproof/manuscript/embedded_surfaces_and_exotic_spheres.tex)
 
 Section 3 derives the variational formula for least action, the criteria for positivity on a moving boundary, and the relative filling on a known four-ball. It computes the first-order size of a correction when finitely many nondegenerate periodic orbits realize quadratic transverse minima. Sections 5 and 6 explain how a contact collar confines the marked chamber current and what a strict exterior measurement determines about the selected remainder. Appendix B gives the prepared twisted-tube construction and the two outcomes of the rounded return comparison. [Companion derivations](../../investigations-2/08_last_circle_proof/manuscript/last_circle_and_smooth_recognition.tex)
 
