@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · The two redesigned #75 projections pass separately
+
+M2C froze both rails and surveyed the R projection first. Eleven R choices and one U0 choice pass the ordinary local-meridian determinant, yet none of the eleven assemblies passes the joint test. The selected joint chart gives 1,664 against 4,480. Stronger character tests exclude each separately matching projection. The relative disk products extend these exclusions to 61,750 marked choices. [Derivation](notes/M2C_PROJECTED_BAND_REDESIGNS_20261203.md) · [Adjudication](research-progress/02_PROGRESS.md#decision-after-redesigning-both-projected-bands) · [Continuation note](continuation-notes/M2C_AFTER_PROJECTED_BAND_REDESIGNS_20261203.md)
+
 ## 3 December 2026 · Both spectator deletions obstruct the frozen outgoing annulus
 
 On a particular R26 high placement the 2,164-crossing rotation, exact marked dotted word, stationary attachments, original J disk and inverse were checked. Drilling U1 distinguishes the actual links from positive local meridians with U0 alone, R alone or both retained. Integral Fox relations and separate checkerboard calculations agree. This excludes a one-hit disk on that band even with either spectator alone. The complete diagram and the signed lower bounds are owned in master-2. [Proof](notes/M2C_OUTGOING_ANNULUS_20261203.md) · [Adjudication](research-progress/02_PROGRESS.md#decision-after-the-outgoing-annulus-test) · [Continuation](continuation-notes/M2C_AFTER_OUTGOING_ANNULUS_20261203.md)
