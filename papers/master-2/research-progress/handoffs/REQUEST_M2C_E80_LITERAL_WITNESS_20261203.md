@@ -1,0 +1,3 @@
+# E80 revision 2 · Independent check of the detecting assignment
+
+3 December 2026, for Edward B. Baker III, selected Astra/ultra lead and Sol 6.2/ultra reader. The second fresh X seed in the [frozen order](REQUEST_M2C_E78_E80_ONE_TRIVIAL_HOLE_20261203.md) produced a full literal match. The lead invoked the frozen witness stop before E80 began a new Y orbit. Substitute a bounded check of that one 61-color assignment, a known unfilled control and a corrupted control. Read the unsimplified B44 exporter, both indexed surgery words and +32 with an independent tuple-permutation implementation. Determine the meridian order and actual image. Retain the E80 output ownership. The alternative Y slice stays frozen at its B45 coverage.

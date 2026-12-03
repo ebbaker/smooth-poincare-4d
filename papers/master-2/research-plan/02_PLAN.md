@@ -57,3 +57,7 @@ For Edward B. Baker III with OpenAI Codex assistance, configured Astra/ultra lea
 ## 3 December 2026 · After the unrestricted seed comparison
 
 B45 has completed E70's three prescribed triples. B46 can test all remaining \(A_5\) cases with exactly one trivial hole meridian, using the absolute endpoint constraint checked on the original station words. The geometric alternative starts from the 3,400-tetrahedron marked exterior and must carry its torus through any simplification or sphere splitting. Keep both physical slope tests and the original framed-link and cap requirements. [Decision](../research-progress/02_PROGRESS.md#decision-after-the-joint-late-conjugators) · [Dated continuation](../continuation-notes/M2C_AFTER_JOINT_LATE_CONJUGATORS_20261203.md)
+
+## 3 December 2026 · After detecting the marked meridian
+
+B46 excludes a singleton for the frozen 29-slide knot under ambient isotopy of the complete framed link. B47 should change the material attaching knot or supply an independent comparison of the whole native exterior. First test whether a meridian-preserving map of exterior groups pulls the B46 obstruction back to the proposed alteration. For a genuinely changed diagram record the actual bands, four spectator tubes, two reverse 3-products and cap seam before dispatch. The next algebraic and geometric readers depend on this new freeze. [Decision](../research-progress/02_PROGRESS.md#decision-after-detecting-the-physical-meridian) · [Dated continuation](../continuation-notes/M2C_AFTER_DETECTED_PHYSICAL_MERIDIAN_20261203.md)

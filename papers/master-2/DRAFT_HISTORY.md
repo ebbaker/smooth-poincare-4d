@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · A detected meridian excludes the old-belt cancellation
+
+Two inequivalent surjections of the marked exterior group onto the alternating group of degree five detect the positive knot meridian. This rules out a compression disk and an original-belt singleton on the frozen outward minus two 29-slide knot. A replayed reduction preserves the single cusp and its basis at 3,379 tetrahedra. The four-dimensional diagram still has (1,2,5,2,0) handles. [B46 proof and certificate](notes/M2C_DETECTED_PHYSICAL_MERIDIAN_20261203.md) · [Dated continuation](continuation-notes/M2C_AFTER_DETECTED_PHYSICAL_MERIDIAN_20261203.md)
+
 ## 3 December 2026 · Joint endpoint constraints on the physical knot
 
 B45 excludes the three original E70 triples and their simultaneous conjugates for arbitrary root changes in the alternating group of degree five. A marked move sequence reduces the exterior to 3,400 ideal tetrahedra. A physical meridian disk and the original-belt cancellation remain open. [Proof and controls](notes/M2C_JOINT_LATE_CONJUGATORS_20261203.md) · [Continuation](continuation-notes/M2C_AFTER_JOINT_LATE_CONJUGATORS_20261203.md)

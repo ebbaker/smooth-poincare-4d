@@ -1,0 +1,3 @@
+# The physical meridian obstructs the frozen belt cancellation
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex assistance. B46 on 28f3f69e6ee6, Astra/ultra lead and bounded Sol 6.2/ultra readers. The scientific proof supplies two inequivalent epimorphisms on the same endpoint row. The lead lift and its literal digest can be used in the owner’s B46 replay. The geometric application uses E63/E64 and the disc argument on the full torus. [Master proof, replay and owner return](../../../../../papers/master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_DETECTED_MERIDIAN_20261203.md)

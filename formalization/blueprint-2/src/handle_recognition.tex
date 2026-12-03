@@ -387,8 +387,71 @@ with the inverse. Sewing the two faces in either order also preserves
 the representatives of both families of collars.
 \end{proof}
 
+\begin{lemma}[The supported change from a hemisphere to a flat ball]\label{m2:one-survivor-ray}
+\uses{m2:one-survivor-sewing}
+\lean{SmoothPoincare.MasterTwo.OneSurvivor.flatDiskRayHomeomorph, SmoothPoincare.MasterTwo.OneSurvivor.ray_identity_of_radius, SmoothPoincare.MasterTwo.OneSurvivor.ray_smooth_off_rim, SmoothPoincare.MasterTwo.OneSurvivor.physicalRay_disk_readbacks, SmoothPoincare.MasterTwo.OneSurvivor.punctureRay_core_kept}
+\leanok
+For $1<L<4/3$ the ray comparison in the normalized half-space is a
+homeomorphism from the exterior of the open unit half-ball to the flat
+half-space. Both directions are smooth up to the wall away from the unit
+rim. They fix the region of radius at least $L$. In the two literal
+collars the inverse of the flattening sends a flat mark to $v$; its two
+physical values are $4v/|v|^2$ and $4v$. Both read back the common
+disk, through its rim, and the comparison preserves $C(2\theta)$.
+\end{lemma}
+\begin{proof}
+\leanok
+On a ray $((1+t)x,t)$ write $a$ for its first retained height.
+The new height increases with derivative at least one, sends $a$ to zero
+and equals $t$ before the ray reaches radius $L$. In both directions
+the displacement of the height is bounded by $a$, which tends to zero
+as $|x|$ increases to one. Use reciprocal inversion in the puncture foot
+and scaling on the other side. The radius of the normalized puncture
+foot on the interior sphere is at least $4/3$.
+\end{proof}
+
+\begin{lemma}[The derivative in the original corner coordinates]\label{m2:one-survivor-raw-rim}
+\uses{m2:one-survivor-ray}
+\lean{SmoothPoincare.MasterTwo.OneSurvivor.no_rawRim_height_derivative, SmoothPoincare.MasterTwo.OneSurvivor.flattenRay_height_not_differentiable_at_rim, SmoothPoincare.MasterTwo.OneSurvivor.restoreRay_height_not_differentiable_at_rim}
+\leanok
+At each unit rim direction $\xi$ the flattened height has no derivative
+within the retained half-space exterior in the unrounded coordinates.
+The restored height also has no derivative within the flat half-space there.
+\end{lemma}
+\begin{proof}
+\leanok
+The wall, the unmodified rim ray, and the attaching hemisphere give
+one-sided initial vectors $(\xi,0)$, $(\xi,1)$, and $(0,1)$ with
+respective height derivatives $0,1,0$. These values violate linearity.
+For the inverse, opposite velocities on the flat wall give height
+derivatives zero in the outward direction and one in the inward direction.
+\end{proof}
+
+\begin{lemma}[Detecting the positive marked generator]\label{m2:marked-positive-meridian}
+\lean{SmoothPoincare.MasterTwo.MarkedMeridianWitness.presentationHom, SmoothPoincare.MasterTwo.MarkedMeridianWitness.b46PositiveMeridian_order, SmoothPoincare.MasterTwo.MarkedMeridianWitness.b46_detectedPositiveMeridian}
+\leanok
+For a presentation on $16{,}281$ generators, suppose an $A_5$ assignment
+kills the supplied signed relators and sends the positive generator $g_{32}$
+to the permutation with one-line notation $01342$ on $0,1,2,3,4$.
+Then $g_{32}$ represents a nonidentity element of the presented group.
+\end{lemma}
+\begin{proof}
+\leanok
+The relators lie in the kernel of the free lift, so the assignment factors
+through the presented group. The image of $g_{32}$ is the three-cycle
+$(2\,3\,4)$, which has order three.
+\end{proof}
+
+In the dated B46 literal replay the kernel checks the assignment against
+all $16{,}283$ signed relators, including both hole longitudes, on the
+exported B44 presentation. The independent geometric identification sends
+$g_{32}$ to the positive meridian of the frozen knot. In the ambient
+refilling its longitude represents $y$, so a primitive slope bounding
+a disk in this exterior would have to be $\pm\mu$. The finite witness
+therefore obstructs a compression on the surviving marked torus.
+
 \begin{theorem}[The compact partial carving]\label{m2:partial-carve}
-\uses{m2:carve-product,m2:carve-counts,m2:carve-signed-transport,m2:one-survivor-sewing}
+\uses{m2:carve-product,m2:carve-counts,m2:carve-signed-transport,m2:one-survivor-sewing,m2:one-survivor-ray}
 Let $P$ be an oriented coordinate puncture of $M$. In a supplied
 abstract stabilized carving presentation, carve any subset of the
 transported ordered cocore products of split zero-framed Hopf pairs.
