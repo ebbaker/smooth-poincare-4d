@@ -40,3 +40,27 @@ Preserve the author's selected lead and effort. Astra/ultra is the recommendatio
 The lead records the first unproved implication, the best competing mechanism and opposed predictions before any new test. A calibration on \(S^5\) can reject a formula even on the standard action. The next round must then change an input to that formula, work on the signed filling, or derive a condition from data available on every filling. Repeating calibrations without changing the first missing implication has no bearing on smooth Poincaré. A favorable named calculation must still say how an arbitrary \(\Sigma\) supplies its inputs.
 
 Keep the scope of each helper assignment finite and put independent readers on disjoint outputs. Only the lead integrates the register and draft history. An activated session continues through useful ready work and can add new B and E rows with fresh IDs. It closes a component under the [series conventions](../../README.md#how-sessions-work-in-this-series), requests a Lean statement for a replayed project result through the formalization owners, and leaves a dated resumption or closing note.
+
+## Activated extension of the plan · 2 December 2026
+
+The [register](../research-progress/REGISTER.md) retains the dated predictions and evidence. The additional B rows choose geometric mechanisms; E rows are fixed tests and replays. The selected lead owns the B rows and the explicitly marked lead derivations. Other E returns used bounded Sol/ultra assignments.
+
+| B decision | E tasks and finite evidence | Decision that could reopen the route |
+| --- | --- | --- |
+| B05, descend the superlevels on both original cutting faces | E09, actual conjugacy classes at the boundary births, E11 non-author check | A different entire low-level comparison or additional tangency. |
+| B06, drill one native cocore at a time | E10, each marked exterior and its inward index-two requirement, E11 replay | A cut trace with the extra handles and their attaching data. |
+| B07, change the fiber critical points | E12, explicit two-peak trace and fixed-collar modification, E16 replay | A global extension whose exterior has the measured group. |
+| B08, test ordinary generation by the peak circles | E13, one transitive six-point action on the signed words, E18 independent evaluation | A different number or type of meridional generators. |
+| B09, compare actual basepoint paths before birth | E14 and E15, same profile at fixed radii, E16 replay | A changed exterior path, with a height bound keeping the whole path in the required superlevel. |
+| B10, apply the tube calculation to arbitrary Morse restrictions | E17, topology of both native cocores and the five-maxima bound, E18 replay | Five or more marked maxima with compatible full exterior paths, or a different fixed-level move. |
+| B11, test the first allowed distributions | E19/E20, exact ordinary subgroup folding for five conjugates with all whiskers of reduced length at most two | A verified longer actual whisker tuple, or geometric data from a different presentation. |
+| B12, fill the free part after recognizing the actual chamber | E21/E22, equivariant ball and induced-end annulus; E07 unmarked group test | A constructive means to recognize a chamber of unknown smooth type, or a truly discrepant unmarked invariant. |
+| B13, extract positive paths from the native contraction disks | E23/E24, one certificate of ordinary generation with the original E06 meridians and a separate reconstruction | A simultaneous realization of such paths at their required heights, with relative handle attachments and collars. |
+
+An algebraically generating tuple need not be carried by the preceding levels of a nonsingular ambient movie. A candidate realization should give a single regular level, the positions of the normal circles and joining paths there, and smooth bands through the next critical levels; track its attaching circles and the preserved exterior at the end. If this changes no native geometric data, give priority to a received framed move on the actual remaining pair or to a different filling with an independently known comparison to the same closed sphere.
+
+**B14, E25/E26.** Place the 19+4 signed meridian carriers on the original cuts and test the relative regular-neighborhood ball and added graph arcs. The return needs an actual simultaneous embedding, word comparison under both original attaching maps, independent reading and a precise statement of the frontier remaining to be filled. A later band with matching exterior relation and cap data has priority over another word enumeration.
+
+**B15, E27/E28.** The newer 08/03 B14 owner result supplied mixed fingers on the actual upper, a common torus and a framed immersed longitude disk. Compare a one-sided lift, the unchanged boundary collar, and a setwise invariant embedded disk fixing its boundary. A real further fixed move has priority over the planned later-band construction (now B16).
+
+At resumption B16 selects either a stronger actual compression move on this torus or the same-exterior later band described in the [dated continuation](../continuation-notes/RESUME_20261202.md). Further E packets start at E29.

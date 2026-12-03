@@ -157,3 +157,7 @@ The exact unrestricted upper-isotopy question for this trace remains \(B\simeq_{
 ## Manuscript, 2 December 2026
 
 The [reading draft and source guide](../manuscript/README.md) develop the assessed E01–E32 record for Edward B. Baker III. The draft separates the universal filling criterion, the one-pair reduction and one-stabilization for the original signed minus sphere, and the remaining embedded compression problem. The coordinate calculation and group controls are in the appendix. Separate readers checked the new exposition against the underlying derivations. The mathematical dispositions and formalization handoff are recorded above.
+
+## Child ownership, 2 December 2026
+
+The inherited Whitney-pair, signed presentation and carving questions now have dedicated registers. [SP4-IWP](../01_inherited_whitney_pairs/research-progress/REGISTER.md) · [SP4-SPB](../02_signed_presentation_bridge/research-progress/REGISTER.md) · [SP4-CRV](../03_carving_presentations/research-progress/REGISTER.md). The assessed parent records E01–E32 keep their original identities. Return a supported move on the named trace to B14, an endpoint comparison to the named-sphere owner, or a class or universal simplification criterion to B05, according to the evidence. Each child’s register owns its future packets. [Navigation and activation prompts](../README.md#child-investigations)

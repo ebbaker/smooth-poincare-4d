@@ -2,7 +2,7 @@
   {
     "title": "Activate SP4-SHC research",
     "create_time": 1796246294.762,
-    "update_time": 1796255352.043,
+    "update_time": 1796258578.348,
     "mapping": {
       "root": {
         "id": "root",
@@ -858,10 +858,248 @@
           "recipient": "all"
         },
         "parent": "msg_08ef702555212e1c016b10ae3d1c1487d2a0b419ca77521c1d",
+        "children": [
+          "01a2394d-f99f-7f10-9fb6-13dd4f90bf0a"
+        ]
+      },
+      "01a2394d-f99f-7f10-9fb6-13dd4f90bf0a": {
+        "id": "01a2394d-f99f-7f10-9fb6-13dd4f90bf0a",
+        "message": {
+          "id": "01a2394d-f99f-7f10-9fb6-13dd4f90bf0a",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796257741.218,
+          "update_time": 1796257741.218,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "What do you think are some of the most promising ways to continue past these difficulties?\n"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a2394d-f901-7bf1-96ea-278eaa1adaee",
+            "phase": null,
+            "created_at_utc": "2026-12-03T00:29:01.218Z",
+            "completed_at_utc": "2026-12-03T00:29:01.218Z",
+            "created_at_local": "2026-12-02T19:29:01.218-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_08ef702555212e1c016b10ae714d6087d2ac860fe61076028b",
+        "children": [
+          "msg_08ef702555212e1c016b10b7d0dc5087d2aca859c443250c75"
+        ]
+      },
+      "msg_08ef702555212e1c016b10b7d0dc5087d2aca859c443250c75": {
+        "id": "msg_08ef702555212e1c016b10b7d0dc5087d2aca859c443250c75",
+        "message": {
+          "id": "msg_08ef702555212e1c016b10b7d0dc5087d2aca859c443250c75",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796257744.903,
+          "update_time": 1796257746.134,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "I’ll check the exact disk and isotopy problems in the register against the relevant theorems, so I can say which next steps would actually change the situation."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a2394d-f901-7bf1-96ea-278eaa1adaee",
+            "phase": "commentary",
+            "created_at_utc": "2026-12-03T00:29:04.903Z",
+            "completed_at_utc": "2026-12-03T00:29:06.134Z",
+            "created_at_local": "2026-12-02T19:29:04.903-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "01a2394d-f99f-7f10-9fb6-13dd4f90bf0a",
+        "children": [
+          "msg_08ef702555212e1c016b10b855ec3887d2bceee540c86cb221"
+        ]
+      },
+      "msg_08ef702555212e1c016b10b855ec3887d2bceee540c86cb221": {
+        "id": "msg_08ef702555212e1c016b10b855ec3887d2bceee540c86cb221",
+        "message": {
+          "id": "msg_08ef702555212e1c016b10b855ec3887d2bceee540c86cb221",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796257877.969,
+          "update_time": 1796257907.521,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "I’d pursue two things in parallel. **For the original handle diagram, I’d try to remove one crossing pair whose geometric origin we know. For recognizing the named sphere, I’d recover the missing presentation equivalence.** The first has the best chance of teaching us how smooth cancellation works. The second has the clearest path to deciding this particular example.\n\n### 1. Use the history of one crossing pair\n\nThe construction already gives an embedded torus meeting each of the two target spheres once. Compressing that torus would give the common sphere needed for Gabai’s theorem. The proposed compression disk is immersed, but the investigation found a second way to remove its double points. That approach has a concrete sticking point: a candidate cap, made from a parallel copy of the upper attaching sphere \\(B_1\\), is pierced by \\(C_3\\). Some of those piercings occur in opposite-sign pairs created by deliberate finger moves. For such a pair, we know how it was created and where to look for the disk that reverses the move. [SHC register, E31–E32](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/research-progress/REGISTER.md:135) · [Gabai’s light bulb theorem](https://arxiv.org/abs/1705.09989)\n\nI would choose **one finger already used in the construction**. Keep \\(B_1\\) in place, take its parallel copy on the side facing the reversing disk, and try to remove the two \\(C_3\\)-piercings from that copy. The decisive check is whether the move has room while the immersed compression disk, its prescribed radial collar, and the marked puncture stay clear. This matters because the original finger helped make the longitude contractible. Its reversing disk and the chosen contraction may need the same space. A success removes two actual piercings. A failure that identifies where the two constructions interfere tells us how to choose the next finger guide. Clearing every piercing would give the last cancellation by the argument already in the register. [Compression criterion and remaining incidence](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/research-progress/REGISTER.md:147)\n\n### 2. Recover the missing \\(n=2\\) equivalence\n\nFor the named sphere, there is an unusually specific lead. The original signed presentation has a verified path to the symmetric presentation \\(P_1\\). Shehper and collaborators report that \\(P_1\\) is Andrews–Curtis equivalent to the Akbulut–Kirby presentation \\(\\mathrm{AK}(3)\\). Carreras supplies explicit certificates for neighboring cases and identifies this particular link as an outstanding certificate. I’d prioritize reconstructing the reported sequence, expanding it into elementary moves, and checking its two signed endpoints. [Shehper et al., §3.3](https://arxiv.org/html/2408.15332v2#S3.SS3) · [Carreras, Theorem 1 and Corollary 5](https://arxiv.org/html/2607.23611v1#S4)\n\nThe payoff is substantial. The five-dimensional thickening associated to \\(\\mathrm{AK}(3)\\) is already known to be a ball. A verified bridge would therefore recognize the named boundary as \\(S^4\\), and the coordinate-ball adjustment would give recognition with the prescribed puncture and collar. Whether the particular spheres \\(B\\) and \\(C_3\\) are framed isotopic on the original middle level would remain a separate geometric question. [Named endpoint analysis](/Users/ebbaker/Documents/smooth-poincare-4d/papers/master-2/brainstorm/notes/GATE3_REASSESSMENT_20261129.md:5) · [Gabai, Remark 13.5(ii)](https://arxiv.org/pdf/2212.02004v2#page=62)\n\n### 3. For the universal question, try a presentation available on every puncture\n\nGabai proves that every Poincaré four-ball has a presentation obtained by attaching 2-handles to a standard four-ball and then carving out neighborhoods of properly embedded disks. This gives a reason to study carving here: the starting description exists for every punctured homotopy sphere. In the named example, the one-stabilization result makes the first test especially small. One \\(S^2\\times S^2\\) summand gives one Hopf pair and two transported carving disks. I’d identify both disks in the same diagram and look for a framed slide that puts one into a cancelling position while keeping track of the other and the boundary collar. [Gabai, Theorem 13.13](https://arxiv.org/pdf/2212.02004v2#page=64) · [One-stabilization construction](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/notes/E14_COLUMN.md)\n\nWhat would make that last direction promising beyond this example is a **geometric condition one can recognize before making the move**, together with a proof that the move preserves enough structure to repeat it. A theorem for a stated class of carving disks would already say where the method works. The universal problem would then be to produce that condition on some presentation for each sphere. Of the three directions, this is the one I’d use to judge whether the named calculation is beginning to generalize."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a2394d-f901-7bf1-96ea-278eaa1adaee",
+            "phase": "final_answer",
+            "created_at_utc": "2026-12-03T00:31:17.969Z",
+            "completed_at_utc": "2026-12-03T00:31:47.521Z",
+            "created_at_local": "2026-12-02T19:31:17.969-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_08ef702555212e1c016b10b7d0dc5087d2aca859c443250c75",
+        "children": [
+          "01a23952-f926-7783-87a8-1364b853f921"
+        ]
+      },
+      "01a23952-f926-7783-87a8-1364b853f921": {
+        "id": "01a23952-f926-7783-87a8-1364b853f921",
+        "message": {
+          "id": "01a23952-f926-7783-87a8-1364b853f921",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796258068.775,
+          "update_time": 1796258068.775,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Can you make child investigations for each of these approaches? Follow the INVESTIGATION_SETUP_WORKFLOW.\n"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a23952-f8d6-7771-a3ee-c6f1ef34a7c0",
+            "phase": null,
+            "created_at_utc": "2026-12-03T00:34:28.775Z",
+            "completed_at_utc": "2026-12-03T00:34:28.775Z",
+            "created_at_local": "2026-12-02T19:34:28.775-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_08ef702555212e1c016b10b855ec3887d2bceee540c86cb221",
+        "children": [
+          "msg_08ef702555212e1c016b10b9175ee887d2838b38b05534111c"
+        ]
+      },
+      "msg_08ef702555212e1c016b10b9175ee887d2838b38b05534111c": {
+        "id": "msg_08ef702555212e1c016b10b9175ee887d2838b38b05534111c",
+        "message": {
+          "id": "msg_08ef702555212e1c016b10b9175ee887d2838b38b05534111c",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796258071.567,
+          "update_time": 1796258072.422,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "I’ll use the setup workflow to create three children under smooth handle cancellation. I’ll check the existing owners first, especially the certificate investigation, so each child has a distinct question and a usable handoff."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a23952-f8d6-7771-a3ee-c6f1ef34a7c0",
+            "phase": "commentary",
+            "created_at_utc": "2026-12-03T00:34:31.567Z",
+            "completed_at_utc": "2026-12-03T00:34:32.422Z",
+            "created_at_local": "2026-12-02T19:34:31.567-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "01a23952-f926-7783-87a8-1364b853f921",
+        "children": [
+          "msg_08ef702555212e1c016b10b9fb431c87d281f4907557364860"
+        ]
+      },
+      "msg_08ef702555212e1c016b10b9fb431c87d281f4907557364860": {
+        "id": "msg_08ef702555212e1c016b10b9fb431c87d281f4907557364860",
+        "message": {
+          "id": "msg_08ef702555212e1c016b10b9fb431c87d281f4907557364860",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796258299.298,
+          "update_time": 1796258300.843,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "The three children now have distinct scopes. The Whitney child starts with a crossing pair already present in the construction. The presentation child uses the existing certificate and named-sphere owners. The carving child starts with the two transported disks and keeps the question for arbitrary punctures explicit. I’m checking the plans and activation prompts against those boundaries."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a23952-f8d6-7771-a3ee-c6f1ef34a7c0",
+            "phase": "commentary",
+            "created_at_utc": "2026-12-03T00:38:19.298Z",
+            "completed_at_utc": "2026-12-03T00:38:20.843Z",
+            "created_at_local": "2026-12-02T19:38:19.298-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_08ef702555212e1c016b10b9175ee887d2838b38b05534111c",
+        "children": [
+          "msg_08ef702555212e1c016b10bb0a3efc87d298bedc774f4b3bf6"
+        ]
+      },
+      "msg_08ef702555212e1c016b10bb0a3efc87d298bedc774f4b3bf6": {
+        "id": "msg_08ef702555212e1c016b10bb0a3efc87d298bedc774f4b3bf6",
+        "message": {
+          "id": "msg_08ef702555212e1c016b10bb0a3efc87d298bedc774f4b3bf6",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796258570.359,
+          "update_time": 1796258578.348,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Created three child investigations under [Smooth Handle Cancellation](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/README.md:15). Each is ready to activate independently.\n\n| Investigation | First question |\n| --- | --- |\n| [Inherited Whitney pairs](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/01_inherited_whitney_pairs/README.md) | Can one existing opposite-sign pair be removed from the punctured parallel while preserving the compression disk, its collar, and the marked puncture? |\n| [Signed presentation bridge](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/02_signed_presentation_bridge/README.md) | Can the reported \\(n=2\\) equivalence to the AK(3) presentation be recovered as a replayable sequence of signed moves? This child coordinates with the existing certificate and named-sphere investigations. |\n| [Carving presentations](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-2/08_last_circle_proof/03_smooth_handle_cancellation/03_carving_presentations/README.md) | Can the two transported carving disks be simplified in one marked diagram, and which conditions on that move could apply to arbitrary punctured homotopy spheres? |\n\nEach child has an overview, a research plan, one live register, primary-source notes, and a dated activation prompt preserving the selected leadership and effort. Scientific work awaits activation.\n\nAll 245 local links across the three children resolved. The repository-wide hygiene check reported 46 link errors outside Smooth Handle Cancellation."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a23952-f8d6-7771-a3ee-c6f1ef34a7c0",
+            "phase": "final_answer",
+            "created_at_utc": "2026-12-03T00:42:50.359Z",
+            "completed_at_utc": "2026-12-03T00:42:58.348Z",
+            "created_at_local": "2026-12-02T19:42:50.359-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_08ef702555212e1c016b10b9fb431c87d281f4907557364860",
         "children": []
       }
     },
-    "current_node": "msg_08ef702555212e1c016b10ae714d6087d2ac860fe61076028b",
+    "current_node": "msg_08ef702555212e1c016b10bb0a3efc87d298bedc774f4b3bf6",
     "conversation_id": "01a2389f-50e8-77d0-acc5-2d1956d355da",
     "id": "01a2389f-50e8-77d0-acc5-2d1956d355da",
     "archive_metadata": {
@@ -876,7 +1114,7 @@
         "subagent messages",
         "binary and runtime state"
       ],
-      "source_public_message_records": 25,
+      "source_public_message_records": 32,
       "model_configurations": [],
       "turns": {
         "01a2389f-51d0-7e50-8edc-8edd0d3c31a0": {
@@ -903,6 +1141,16 @@
           "status": "completed",
           "started_at": 1796254450,
           "completed_at": 1796255352
+        },
+        "01a2394d-f901-7bf1-96ea-278eaa1adaee": {
+          "status": "completed",
+          "started_at": 1796257741,
+          "completed_at": 1796257907
+        },
+        "01a23952-f8d6-7771-a3ee-c6f1ef34a7c0": {
+          "status": "completed",
+          "started_at": 1796258068,
+          "completed_at": 1796258578
         }
       },
       "source_create_time": 1796246294.762,
@@ -910,8 +1158,8 @@
       "first_captured_at_utc": "2026-12-02T21:18:45.008Z",
       "first_captured_at_local": "2026-12-02T16:18:45.008-05:00",
       "history_number": 1,
-      "captured_at_utc": "2026-12-02T23:49:12.152Z",
-      "captured_at_local": "2026-12-02T18:49:12.152-05:00"
+      "captured_at_utc": "2026-12-03T00:42:58.650Z",
+      "captured_at_local": "2026-12-02T19:42:58.650-05:00"
     }
   }
 ]

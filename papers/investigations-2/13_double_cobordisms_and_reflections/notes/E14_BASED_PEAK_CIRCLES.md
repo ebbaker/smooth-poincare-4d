@@ -1,0 +1,35 @@
+# Two local generators can give the same based meridian
+
+2 December 2026, America/New_York, for Edward B. Baker III with OpenAI Codex assistance. Selected lead, exact serving details unavailable. [E14 freeze](../research-progress/handoffs/REQUEST_E14_20261202.md), [E15 radius comparison](../research-progress/REGISTER.md#r07--change-of-cut-on-the-same-proposed-function-prospective-2-december-2026). Native E06 at `094e9818e098` and the written [one-cut calculation](E10_SINGLE_CUT_EXTERIOR.md). The [E12 local construction](../research-progress/handoffs/RETURN_E12_20261202.md) supplied the suggestion to compare the joining paths. This is an obstruction to prescribed height data on the actual chamber, with original caps and markings.
+
+For either of the two original handles let the trial chamber height on its interior be
+\[
+ f=(2+\operatorname{Re}\zeta)g_k(w),\qquad
+ g_k=(1-|w|^2)(1+kw_1^2),\quad k>1.
+\]
+On the axis of the first fiber coordinate the two maxima are at \(w_1=\pm a\), where \(a^2=(k-1)/(2k)\). They have value \(M=(k+1)^2/(4k)\). At the origin the vertical index of \(-g_k\) is one and \(g_k=1\). The terms \(-(1+kw_1^2)(w_2^2+w_3^2)\) preclude off-axis critical points. On a fixed valid cut of radius \(R\) the inward derivative of \(-f\) into the exterior is \(-g_k\cos\theta\). For descending \(f\) the only events adding absolute cells are thus at angle π: two index-one events at \(L=(2-R)M\), and one index-two event at \(2-R<L\). At angle zero the three events preserve the homotopy type of the exterior superlevel, wherever their heights lie in the ordering. The cut meets the true boundary at zero with regular transverse slope. Actual attached corners may be modified away from this cut. Thin collar corrections must preserve the critical data, the high paths used below and the regular low transition. E12 gives the local odd-jet correction on the untouched cap away from the original attachment corner.
+
+**Based meridian obstruction.** If
+\[
+                     (2-R)M < 2+R ,
+\]
+no smooth one-maximum height on the chamber can agree with this trace and its inward signs. Use the original exterior of **one** block as in E10 and write \(U_{\lambda}=U_i\cap\{f\ge\lambda\}\). The assumed global maximum belongs to the exterior: at a largest cut value, the derivative of \(f\) into the exterior is positive, so the compact exterior has a larger interior maximum. Before the two index-one events, the exterior superlevel is a ball up to homotopy, including after any higher outward events. Choose \(\lambda_+>L\) close to \(L\) and below \(2+R\), and \(\lambda_-<L\) sufficiently close and above \(2-R\), avoiding other critical values. At angle zero choose a basepoint at one peak and the straight path \(p\) along the \(w_1\)-axis to the other. The minimum of \(g_k\) on that interval is one. The *entire* path lies in \(U_{\lambda_+}\).
+
+The two longitude loops \(\ell_\pm(\theta)=(Re^{i\theta},\pm a,0,0)\) have their sole minima along the loop at π, value \(L\). Outside a small interval about π both are in the preceding superlevel. Each missing arc crosses the corresponding attached one-cell once: the negative eigendirection of the Hessian of \(-f\) on the face there is the angular direction, with all three vertical directions positive. The local passage retracts to its face as in E10. Thus \(\ell_-\) and \(p\ell_+p^{-1}\) freely generate \(\pi_1(U_{\lambda_-})\) with their **actual displayed basepaths** (choose \(p\) from minus to plus). Indeed, contract the preceding simply connected superlevel to a vertex for this fundamental group calculation. Each of the two based loops then traverses just its respective new edge, with either choice of the edge orientation. No subsequent event can add a generator. Hence these same based elements generate \(\pi_1(U_i)\).
+
+In the *whole same cut* the cylinder
+\[
+  (\theta,s)\longmapsto (Re^{i\theta},(2s-1)a,0,0),\qquad 0\le s\le1 ,
+\]
+homotopes the two positively oriented longitude loops, with basepoint track precisely \(p\). Consequently the two generating elements in \(\pi_1(U_i)\) coincide, and this group must be cyclic. Both native groups in E10 are nonabelian. This is a contradiction independently for each original cut. It is stronger than counting the one- and two-cells. Free homotopy of the meridians alone would give only a conjugacy relation; the location of the entire basepoint track above birth makes the argument work.
+
+| Transverse coefficient and original cut | Peak, birth and highest joining level on the cut | Consequence |
+| --- | --- | --- |
+| \(k=2, R=1/2\) | \(M=9/8,\ L=27/16<5/2\) | Each cut obstructs the two-peak extension, even though the correct indices occur. |
+| \(k=6, R=1/2\) | \(M=49/24,\ L=49/16>5/2\) | The two peaks cannot be joined on this cut above birth. The exterior can still connect them. |
+| \(k=6, R=3/4\) | \(L=245/96<11/4\) | The same height on the same handle fails on this larger inner cut. No change of chamber or original attaching maps is involved. |
+| \(k=12,\ 0<R<1\) | \(M=169/48>3\), so \((2-R)M>2+R\) | No concentric raw cut has the high joining path. The full exterior attaching and based-path problem is open for this profile. |
+
+For any path in this cut between peak fibers the continuous coordinate \(w_1\) crosses zero. There \(g_k\le1\) and \(f\le2+R\), and the straight path at angle zero attains that bound as its minimum. The strict obstruction condition is equivalently \(R>2(M-1)/(M+1)\). Apply it only to a cut lying in the stipulated unchanged native chart or with the verified same positive-level data through its low rim. Equality gives no preceding regular level containing this full path. With coefficient twelve the failure of this particular cut path says nothing about which homotopy class an exterior high path realizes.
+
+**Whiskers for a revised trace.** Choose any path \(q\) joining the peaks in the simply connected preceding exterior superlevel. This path exists if the proposed global height exists. Both based peak loops, using \(q\), generate the one-cut group by the same argument. The cut cylinder identifies the two unbased longitude classes. The difference between \(q\) and \(p\) now matters: writing \(m=[\ell_-]\), \(d=[qp^{-1}]\), the group must be generated by \(m,dmd^{-1}\). A path that only joins their endpoints does not determine \(d\). On the simultaneous cut exterior the analogous four loops (two per cut) must generate \(F(x,y)\) after whiskering. Up to their independent basepaths they are the signed E06 conjugacy classes \(r_1,r_1,r_2,r_2\). The simultaneous higher superlevel is simply connected before the four index-one events and all other contributing cells have index two; the annular collars of the two removed blocks retract to the original base. These are necessary word tests. Neither test identifies the global geometry needed to realize its paths. The two group-control fixed ends preclude a one-maximum height outright. Their chambers have no stipulated E06 pair or these marked groups.
