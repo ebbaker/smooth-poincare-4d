@@ -1,0 +1,19 @@
+# 14-E05 · Original dyadic gauge and the transition to the wall
+
+Issued 3 December 2026 for Edward B. Baker III with OpenAI Codex assistance at checkout `54ac9cca2b03`. The selected lead is Astra/ultra. Three bounded E readers use the requested Sol 6.2/ultra routing. The lead owns integration, [owner 14 status](../02_REGISTER.md), the public import and the blueprint. Independent serving telemetry is unavailable.
+
+Use the positively oriented Cartesian four-ball of [TAM §12](../../../../../papers/investigations-2/10_tame_structures_and_punctures/manuscript/removal_of_a_puncture.tex), its [shell proof](../../../../../papers/investigations-2/10_tame_structures_and_punctures/reviews/E29_SPARSE_SHELL_ENERGY_20261202.md), the existing outward round Stokes and the original primitive. Write one module per reader in SmoothPoincare/QAF. Keep existing owners. No adjacent-shell ratio or global gauge is given.
+
+| Reader | Frozen deliverable |
+| --- | --- |
+| Gauge | In `TameDyadicGaugeNorm.lean`, define the actual scaled infimum of the Euclidean supremum of the norm of the original primitive minus a smooth scalar differential on the open shell. Use extended nonnegative reals for unbounded gauges. Extract smooth gauges with one uniform finite bound on cofinally small radii from a finite lower limit. |
+| Stokes | In `TameDyadicTransitionStokes.lean`, prove the actual weighted square equals the original outer helicity minus its cutoff transition. Prove invariance of the transition under a scalar gauge smooth only on the open shell. Use cutoff plateaus or compactly contained support and the existing round Stokes on actual forms. |
+| Energy | In `TameDyadicTransitionEnergy.lean`, estimate the transition on the original Euclidean shell by the invariant mass and half the weighted square integrated to the original wall, using the anti-invariant square domination, Young and four-dimensional scaling. Retain every unsupplied hypothesis in the public type. |
+
+Each reader checks the candidate with the pinned Lean toolchain, names the actual proved declarations and any first missing estimate, and returns at that boundary. The lead checks each public type and axiom list and compares against the sparse and sharp controls. Any change to the geometric germ or the gauge quantifiers returns to the lead.
+
+**Follow-on after the gauge return.** In `TameDyadicWallExhaustion.lean` the gauge reader owns the implication from uniformly bounded actual weighted energies on cofinally small shells to finite original square volume. Use the plateau beyond twice the chosen radius and the existing round-shell Stokes or measure exhaustion. Return this independent lemma before integration. The lead owns the localized trace-mass proof and the joined local theorem.
+
+**Marked intake check after the Stokes return.** The same bounded reader checks the existing master 02 and owner deposits for a returned B41 or later native move, and reconstructs the original and compressed signed-member test against both primitive overlaps, limiting helicity and the extending structure, using the master residual-disk evidence. Its sole output is the coordination review `reviews/M2FC_MARKED_SUPPLIERS_20261203.md` in the formal second series. The lead checks the old E47 and E48 numerical controls separately.
+
+**Assembly after the exhaustion return.** The gauge reader assembles the joined E05 implication in `SparseShellMass.lean` from the actual liminf, smooth localized trace test, Stokes, Young bound and exhaustion. The lead retains the trace proof and shared integration. Use the same smooth positive chart and original wall as the finite-volume theorem. Include the resulting closed-coefficient and same-wall repair implications with their original hypotheses. If an ingredient has yet to build, return the exact dependency.

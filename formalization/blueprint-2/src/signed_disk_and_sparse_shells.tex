@@ -30,10 +30,35 @@ A disk for $A$ in a homotopy-sphere puncture therefore distinguishes
 $\Sigma\# W_p$ from $W_p$ as oriented smooth manifolds for every $p$.
 \end{corollary}
 
+\begin{lemma}[Transition on a single good dyadic shell]\label{m2:dyadic-wall-transition}
+\uses{m2:cartesian-round-stokes}
+\lean{SmoothPoincare.QAF.exists_cofinal_smoothDyadicGauges_of_finite_liminf,SmoothPoincare.QAF.exists_uniform_dyadic_transition_trace_bound,SmoothPoincare.QAF.integral_puncturedBall_dyadicWeighted_eq_outwardFlux_sub_gaugeTransition,SmoothPoincare.QAF.abs_dyadicCutoffTransition_sub_gauge_le_traceMass_add_half_square}
+\leanok
+Let $A$ be the original primitive and $F=dA$ on $0<|x|\le R$, with
+one smooth positive extending $J$ tamed by $F$. On any good open shell
+$r<|x|<2r$ choose $P=A-dh$ with $\|P\|_\infty\le M/r$. For the fixed
+radial cutoff $\chi$, put $E_r=\int_{B_R^*}\chi^2 F\wedge F$. Then
+$E_r=h_A(R)-T_r$, where
+$T_r=2\int\chi\,d\chi\wedge P\wedge F$ and $|T_r|\le C+E_r/2$.
+The constant is uniform in small good radii and their chosen gauges.
+\end{lemma}
+\begin{proof}
+\leanok
+A test function supported strictly inside the good shell equals one on
+the transition. Integration by parts against the Hermitian fundamental
+form bounds the trace mass there by $Lr^2$, including the derivative
+of the fundamental form. Exact changes of gauge preserve the transition.
+The Hermitian square inequality and Young's inequality absorb the
+anti-invariant contribution into the weighted energy to the fixed wall.
+\end{proof}
+
 \begin{lemma}[A bound on separated good shells]\label{m2:sparse-shell-mass}
+\uses{m2:dyadic-wall-transition,m2:tame-volume-coefficients}
+\lean{SmoothPoincare.QAF.finiteCurvatureSquareVolume_of_finiteDyadicGaugeLiminf,SmoothPoincare.QAF.sparseGauge_closedL1Extension}
+\leanok
 Fix one smooth positive almost complex structure $J$ on an oriented
 coordinate four-ball and one punctured exact form $F=dA$ strictly
-taming it. Take $J(0)$ standard in the coordinates. On
+taming it through the original wall. Take $J(0)$ standard in the coordinates. On
 $U_r=\{r<|x|<2r\}$ put $g(r)=r\inf_h\|A-dh\|_\infty$ over all smooth
 real annular gauges. If $\liminf_{r\downarrow0}g(r)<\infty$, the
 symplectic volume through all intervening annuli is finite, the positive
@@ -41,6 +66,13 @@ Hermitian part has integrable trace and the anti-invariant part is in
 $L^2$. The coefficientwise $L^1$ extension of $F$ is distributionally
 closed at the center. The ratios of good radii are unrestricted.
 \end{lemma}
+\begin{proof}
+\leanok
+The outer plateau bounds the entire shell from $2r$ to $R$ by $E_r$.
+Arbitrarily small good radii give a common lower bound on the original
+outward helicity there. Shell Stokes gives finite volume. Apply the
+fixed-volume coefficient and weak closure theorem to this same curvature.
+\end{proof}
 
 \begin{lemma}[Uniform mass at moving interior centres]\label{m2:tame-moving-mass}
 \lean{SmoothPoincare.QAF.TameWallGeometry.exists_uniform_movingCentre_mass}
@@ -100,15 +132,26 @@ the input on an open neighborhood of the exterior of the ball.
 
 
 \begin{theorem}[Removal for the same extending structure]\label{m2:sparse-shell-removal}
-\uses{m2:sparse-shell-mass,m2:tame-coefficient-repair}
-Under those hypotheses every prescribed neighborhood of the center
-admits a repair by a smooth primitive whose derivative tames the same
+\uses{m2:sparse-shell-mass,m2:tame-volume-repair}
+\lean{SmoothPoincare.QAF.exists_relativeTamingRepair_of_finiteGaugeLiminf}
+\leanok
+Assume the fixed germ and the finite dyadic gauge lower limit of
+Lemma~\ref{m2:sparse-shell-mass}. Suppose the constant fundamental form
+of $J(0)$ tames $J$ on the original closed ball. That ball and every
+smaller concentric ball of positive radius
+admit a repair by a smooth primitive whose derivative tames the same
 $J$ and whose value agrees with $A$ on the exterior and an open collar.
 This is TAM Theorem 12.1, the almost complex alternative to the complex
 chart in the master's second-puncture criterion. A marked global
 application needs a single qualifying member, the original pole end
 and the supplied-filling recognition theorem.
 \end{theorem}
+\begin{proof}
+\leanok
+Apply finite-volume repair on the reference-normalized original closed ball,
+with strict taming through its wall. The smaller-radius implication allows
+its repair to depend on the prescribed radius.
+\end{proof}
 
 \begin{lemma}[The square in a supplied Hermitian frame]\label{m2:tame-hermitian-square}
 \lean{SmoothPoincare.QAF.tameHermitian_wedge_square,SmoothPoincare.QAF.tameHermitian_wedge_square_pos_and_antiInvariant_bound,SmoothPoincare.QAF.tameHermitian_wedge_square_change_basis}

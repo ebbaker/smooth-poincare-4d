@@ -1,0 +1,17 @@
+# 14-E05 · Finite dyadic gauge liminf gives relative repair
+
+3 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Recorded lead configuration GPT-6.2 Astra/ultra, bounded Sol 6.2/ultra readers. Opening checkout `54ac9cca2b03`. Pinned Lean 4.35.0-rc3, mathlib `c55e6e786f49`, DifferentialGeometry `788efe978944`. [Issued packet](REQUEST_14_E05_DYADIC_TRANSITION_20261203.md) · [Argument, inputs and controls](../../notes/E05_DYADIC_GAUGE_TO_FIXED_WALL_20261203.md)
+
+| Checked declaration in `SmoothPoincare.QAF` | Scope |
+| --- | --- |
+| `finiteCurvatureSquareVolume_of_finiteDyadicGaugeLiminf` | Smooth original $A$ through the punctured wall and smoothly extending, positive $J$ with strict taming through $R$. Finite right lower limit of the actual scaled open-shell gauge infimum implies finite unhalved square on the original punctured ball. |
+| `sparseGauge_closedL1Extension` | In centre-orthogonal coordinates this gives integrable trace density, square-integrable anti-invariant norm for Hermitian volume, and the full-ball weak test identity for every representative agreeing with $dA$ on the punctured ball. |
+| `exists_relativeTamingRepair_of_finiteGaugeLiminf` | In the fixed reference normalization this gives a relative repair for the original closed ball and for every smaller positive radius. Each resulting smooth curvature tames the same $J$. Its primitive equals $A$ on an open set containing the entire exterior of that radius. |
+
+The localized mass bound is derived for the supplied smooth scalar gauge. The anti-invariant estimate absorbs half the weighted square integrated to $R$. The outer plateau covers arbitrary gaps. All three implications above start at the gauge liminf. The wall density bound, trace estimate, transition inequality and approximate gauge choices are internal proof steps. [Joined declarations](../../../../SmoothPoincare/QAF/SparseShellMass.lean)
+
+**Verification.** From `formalization/`, `lake build` succeeded with 13,060 jobs. The public audit used `lake env lean -DwarningAsError=true investigations-2/numerics/M2FC_DYADIC_TRANSITION_DECLARATIONS_20261203.lean`. All 31 requested types and all 31 axiom lists elaborated through `import SmoothPoincare`. Each list contained exactly `propext`, `Classical.choice` and `Quot.sound`. The audit includes the local inputs and conclusions and the existing forward surface and signed point transports. The geometric receipts in the marked comparison retain their paper and computational status. [Runnable public audit](../../../numerics/M2FC_DYADIC_TRANSITION_DECLARATIONS_20261203.lean) · [Blueprint declarations and proofs](../../../../blueprint-2/src/signed_disk_and_sparse_shells.tex)
+
+The second-series PDF, HTML chapter and dependency graph have been rebuilt. Repository hygiene reproduced the 46 historical broken links recorded at the preceding checkpoint. The new and updated research records resolve their local file targets. [Previous hygiene baseline](../../../reviews/M2FC_NORMALIZED_WALL_ACTION_20261203.md#verification-and-first-missing-supplier)
+
+**First missing input for application.** Produce one globally marked member with the original pole, both literal overlaps and a smoothly extending positive structure taming its own finite-volume or sparse-helicity curvature through the wall at the actual missing core. For the selected compression, resolving the trace on the unmeasured disk is the next meaningful test. [Marked comparison](../../../reviews/M2FC_MARKED_SUPPLIERS_20261203.md)

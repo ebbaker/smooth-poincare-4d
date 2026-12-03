@@ -1,0 +1,84 @@
+import SmoothPoincare
+
+/-! Public types and kernel dependencies of the original dyadic-gauge packet.
+For Edward B. Baker III with OpenAI Codex assistance, 3 December 2026. -/
+
+open SmoothPoincare.QAF
+
+/- TameDyadicGaugeNorm -/
+#check dyadicGaugeSup
+#print axioms dyadicGaugeSup
+#check dyadicGaugeNorm
+#print axioms dyadicGaugeNorm
+#check exists_smoothDyadicGauge_of_lt
+#print axioms exists_smoothDyadicGauge_of_lt
+#check exists_cofinal_smoothDyadicGauges_of_liminf_lt
+#print axioms exists_cofinal_smoothDyadicGauges_of_liminf_lt
+#check exists_cofinal_smoothDyadicGauges_of_finite_liminf
+#print axioms exists_cofinal_smoothDyadicGauges_of_finite_liminf
+
+/- TameDyadicTransitionStokes -/
+#check dyadicRadialCutoff
+#print axioms dyadicRadialCutoff
+#check dyadicCutoffTransitionDensity
+#print axioms dyadicCutoffTransitionDensity
+#check dyadicCutoffTransition
+#print axioms dyadicCutoffTransition
+#check dyadicRadialCutoff_contDiff
+#print axioms dyadicRadialCutoff_contDiff
+#check dyadicRadialCutoff_differential_norm_le
+#print axioms dyadicRadialCutoff_differential_norm_le
+#check integral_roundShell_dyadicWeighted_eq_outwardFlux_sub_transition
+#print axioms integral_roundShell_dyadicWeighted_eq_outwardFlux_sub_transition
+#check cartesianGaugeDifferential_contDiffOn
+#print axioms cartesianGaugeDifferential_contDiffOn
+#check extDeriv_sub_cartesianGaugeDifferential
+#print axioms extDeriv_sub_cartesianGaugeDifferential
+#check dyadicCutoffTransition_sub_cartesianGaugeDifferential
+#print axioms dyadicCutoffTransition_sub_cartesianGaugeDifferential
+#check integral_puncturedBall_dyadicWeighted_eq_outwardFlux_sub_gaugeTransition
+#print axioms integral_puncturedBall_dyadicWeighted_eq_outwardFlux_sub_gaugeTransition
+
+/- TameDyadicTraceMass -/
+#check exists_uniform_dyadic_transition_trace_bound
+#print axioms exists_uniform_dyadic_transition_trace_bound
+
+/- TameDyadicTransitionEnergy -/
+#check abs_integral_dyadic_transition_le_traceMass_add_half_square
+#print axioms abs_integral_dyadic_transition_le_traceMass_add_half_square
+#check abs_dyadicCutoffTransition_sub_gauge_le_traceMass_add_half_square
+#print axioms abs_dyadicCutoffTransition_sub_gauge_le_traceMass_add_half_square
+
+/- TameDyadicWallExhaustion -/
+#check integral_roundShell_two_mul_le_dyadicWeightedIntegral
+#print axioms integral_roundShell_two_mul_le_dyadicWeightedIntegral
+#check finiteCurvatureSquareVolume_of_uniform_dyadicWeightedIntegrals
+#print axioms finiteCurvatureSquareVolume_of_uniform_dyadicWeightedIntegrals
+#check cartesianGaugeDifferential_dyadicCutoff_comp_norm_eq_zero_of_notMem_Icc
+#print axioms cartesianGaugeDifferential_dyadicCutoff_comp_norm_eq_zero_of_notMem_Icc
+
+/- SparseShellMass -/
+#check finiteCurvatureSquareVolume_of_finiteDyadicGaugeLiminf
+#print axioms finiteCurvatureSquareVolume_of_finiteDyadicGaugeLiminf
+#check sparseGauge_closedL1Extension
+#print axioms sparseGauge_closedL1Extension
+#check exists_relativeTamingRepair_of_finiteGaugeLiminf
+#print axioms exists_relativeTamingRepair_of_finiteGaugeLiminf
+
+#check HasTameWallRelativeRepair
+#print axioms HasTameWallRelativeRepair
+#check finiteCurvatureSquareVolume_iff_sparseGaugedOutwardFlux_lowerBound
+#print axioms finiteCurvatureSquareVolume_iff_sparseGaugedOutwardFlux_lowerBound
+#check finiteVolume_iff_arbitrarilySmallTameWallRelativeRepairs
+#print axioms finiteVolume_iff_arbitrarilySmallTameWallRelativeRepairs
+#check sparseGaugedOutwardFlux_iff_cofinallySmallTameWallRelativeRepairs
+#print axioms sparseGaugedOutwardFlux_iff_cofinallySmallTameWallRelativeRepairs
+#check finiteVolume_wallCoefficientInput
+#print axioms finiteVolume_wallCoefficientInput
+
+/- Marked comparisons available to owners 05 and 17. -/
+open SmoothPoincare.MasterTwo
+#check standardBallSurface_transport_of_radialClearance
+#print axioms standardBallSurface_transport_of_radialClearance
+#check excessChange_of_signedPointTransport
+#print axioms excessChange_of_signedPointTransport
