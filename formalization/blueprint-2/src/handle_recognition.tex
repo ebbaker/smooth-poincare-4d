@@ -1,6 +1,6 @@
 \section{Relative handles, partial exteriors and fixed chambers}
 
-These are the proposed targets of formal edition 03. A presentation records
+This chapter follows the handle targets of formal edition 03. A presentation records
 the oriented smooth cobordism, its two end collars, the actual middle level,
 the ordered framed spheres and any protected ball. A comparison of traces
 includes the map used to sew the outgoing piece. All diffeomorphisms used
@@ -18,13 +18,25 @@ whose signed intersection matrix can be normalized to the identity.
 \end{lemma}
 
 \begin{lemma}[Excess on a normalized level]\label{m2:handle-excess}
+\lean{SmoothPoincare.MasterTwo.total_eq_rank_add_twiceNeg, SmoothPoincare.MasterTwo.normalizedExcess_eq_twiceNeg, SmoothPoincare.MasterTwo.normalizedExcess_eq_zero_iff, SmoothPoincare.MasterTwo.normalizedExcess_eq_zero_iff_points}
+\leanok
 Suppose the positive and negative point counts in cell $(i,j)$ are
 $p_{ij},n_{ij}$ with $p_{ij}-n_{ij}=\delta_{ij}$ over the integers.
 Then $e=\sum_{ij}(p_{ij}+n_{ij})-k=2\sum_{ij}n_{ij}$, including $k=0$.
 At zero there is one positive point in every diagonal cell and no other
 points. For a geometric application each finite set counts the transverse
-intersections of the specified embedded spheres.
+intersections of the specified embedded spheres.  The input includes a
+bijection from the two signed index sets onto the entire intersection in
+each cell, with both signs tested at their images.
 \end{lemma}
+\begin{proof}
+\leanok
+Summing $p_{ij}=\delta_{ij}+n_{ij}$ gives the total before subtracting
+the rank.  Zero forces each negative count to vanish.  Transport the
+resulting diagonal singletons and empty cells through their bijections.
+Conversely a negative index would give a point of false sign at the unique
+positive diagonal point, or a point in an empty off-diagonal intersection.
+\end{proof}
 
 \begin{proposition}[Zero excess and closed recognition]\label{m2:zero-excess}
 \uses{m2:handle-excess}
@@ -35,8 +47,24 @@ give successive geometric cancellations with the other attaching regions
 clear. The converse uses the product with its empty presentation.
 \end{proposition}
 
+\begin{lemma}[Induction on the excess of a returned state]\label{m2:returned-excess-induction}
+\uses{m2:handle-excess}
+\lean{SmoothPoincare.MasterTwo.existsZeroExcess_of_returnDescent}
+\leanok
+Fix a state space, a normalized signed level at each state, a return
+relation and an initial state. If every reachable state of positive
+excess has a return of strictly smaller excess, some reachable state
+has zero excess. Each level supplies its own rank.
+\end{lemma}
+\begin{proof}
+\leanok
+Apply strong induction to the natural excess of a reachable state.
+At a positive value append the supplied edge to the path and invoke
+the induction hypothesis at the successor.
+\end{proof}
+
 \begin{proposition}[Descent on returned presentations]\label{m2:handle-descent}
-\uses{m2:handle-excess,m2:zero-excess}
+\uses{m2:returned-excess-induction,m2:zero-excess}
 For each input $M$, suppose a class of normalized presentations on the
 specified ends contains an initial member. Suppose each positive-excess
 member reached in that class admits a finite smooth sequence returning to
@@ -47,6 +75,8 @@ and supplying the moves for arbitrary $M$ are open.
 \end{proposition}
 
 \begin{lemma}[Counting a supported smooth move]\label{m2:relative-move}
+\lean{SmoothPoincare.MasterTwo.excessChange_of_signedPointTransport}
+\leanok
 For two returned normalized diagrams, give sign- and cell-preserving
 identifications of all surviving points, and complete lists of the removed
 and added points. If $d,a$ are the two list lengths and $k,k'$ the ranks,
@@ -54,6 +84,13 @@ then $e'-e=a-d+k-k'$. This tests a realized move once its framed support
 and both full diagrams have been identified. A count on a secondary disk
 requires a further geometric operation to change the original diagram.
 \end{lemma}
+\begin{proof}
+\leanok
+Identify the signed slots before the return with survivors plus removed
+points, and those after it with the same survivors plus added points.
+Each total is at least the corresponding rank by normalization.
+Subtract the two cardinal identities over the integers.
+\end{proof}
 
 \begin{proposition}[Tagged determinant bound]\label{m2:tagged-count}
 For a square system let $N_{ij}$ sum the products of geometric and

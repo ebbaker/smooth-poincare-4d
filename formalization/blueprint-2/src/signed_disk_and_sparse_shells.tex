@@ -62,7 +62,25 @@ application needs a single qualifying member, the original pole end
 and the supplied-filling recognition theorem.
 \end{theorem}
 
+\begin{lemma}[The square in a supplied Hermitian frame]\label{m2:tame-hermitian-square}
+\lean{SmoothPoincare.QAF.tameHermitian_wedge_square,SmoothPoincare.QAF.tameHermitian_wedge_square_pos_and_antiInvariant_bound,SmoothPoincare.QAF.tameHermitian_wedge_square_change_basis}
+\leanok
+Let $b$ be an ordered real basis. Suppose the $01,23,02,13,03,12$ entries
+of $F$ in $b$ are $\lambda_1,\lambda_2,p,-p,q,q$, respectively.
+Then $(F\wedge F)(b)=2\lambda_1\lambda_2+2(p^2+q^2)$.
+For positive $\lambda_1,\lambda_2$ this is positive and bounds
+$2(p^2+q^2)$ from above. In a second basis $c$ the coefficient is
+multiplied by the determinant of $c$ relative to $b$.
+\end{lemma}
+\begin{proof}
+\leanok
+The three terms of the four-dimensional Pfaffian give
+$\lambda_1\lambda_2-p(-p)+q^2$. The top alternating form transforms by
+the determinant.
+\end{proof}
+
 \begin{lemma}[Coefficients from finite symplectic volume]\label{m2:tame-volume-coefficients}
+\uses{m2:tame-hermitian-square}
 On this fixed germ assume $\int_{B_R\setminus\{0\}}F\wedge F<\infty$.
 The positive Hermitian trace is integrable, the anti-invariant part
 is square integrable and the coefficient extension is distributionally
@@ -72,8 +90,95 @@ differential of a compactly supported function matching the test
 one-form at zero before estimating its cutoff error.
 \end{lemma}
 
+\begin{lemma}[Volume budget on all round shells]\label{m2:round-shell-budget}
+\lean{SmoothPoincare.QAF.roundShell_finiteVolume_iff_lowerBound}
+\leanok
+In $\mathbb R^4$ fix $R>0$, a nonnegative measure $\mu$, and one real function $h$.
+Put $U(r,R)=\{x:r<|x|<R\}$. Suppose for every $0<r<R$ that
+$\mu(U(r,R))$ is the extended nonnegative real associated to $h(R)-h(r)$
+(the conversion truncates a negative real at zero). Then $\mu(U(0,R))$ is
+finite if and only if $h$ has a real lower bound on the entire interval $(0,R)$.
+The next shell calculation supplies this identity for the square measure and
+boundary primitive of a smooth exact form in the standard positive chart.
+\end{lemma}
+\begin{proof}
+\leanok
+Monotonicity bounds each shell mass from above by the punctured-ball mass.
+Conversely, the shells with inner radius $R/(n+2)$ increase to the whole
+punctured ball. The lower bound for $h$ bounds their masses, so continuity
+from below gives finite measure.
+\end{proof}
+
+\begin{lemma}[Outward Stokes in the positive round chart]\label{m2:cartesian-round-stokes}
+\lean{SmoothPoincare.QAF.integral_ball_extDeriv_eq_outwardRoundFlux,SmoothPoincare.QAF.integral_roundShell_extDeriv_eq_outwardFlux_sub}
+\leanok
+Let $\beta$ be a smooth three-form near the closed Euclidean four-ball or
+closed annulus under consideration. Put
+$c_i=(-1)^i\beta(e_0,\ldots,\widehat e_i,\ldots,e_3)$.
+Compute its outward integral $h_\beta(s)$ by integrating $c_i$ on the
+upper graph minus the lower graph over the projected three-ball and
+summing in $i$. On the ball the integral of $d\beta$ equals $h_\beta(R)$.
+On a shell $0<r<R$ it equals $h_\beta(R)-h_\beta(r)$.
+\end{lemma}
+\begin{proof}
+\leanok
+The coefficient of $d\beta$ is the sum of the four corresponding partial
+derivatives. Euclidean coordinate insertion preserves volume. Integration
+of each derivative along a chord gives the difference of its endpoint
+values. A smooth cutoff agreeing with one near the closed shell permits
+subtraction of the ball identities. The inner sphere has zero bulk measure.
+\end{proof}
+
+\begin{corollary}[Annular gauge invariance]\label{m2:round-helicity-gauge}
+\uses{m2:cartesian-round-stokes}
+\lean{SmoothPoincare.QAF.outwardRoundFlux_cartesianHelicityForm_sub_gauge}
+\leanok
+If $A$ and a real function $f$ are smooth on a neighborhood of the
+test sphere, the outward helicities of $A$ and $A-df$ agree there.
+\end{corollary}
+\begin{proof}
+\leanok
+Extend both fields smoothly from a neighborhood of the sphere to the ball.
+The two resulting curvatures agree since $d^2f=0$. Ball Stokes gives
+equal boundary integrals, which depend only on the original germs.
+\end{proof}
+
+\begin{proposition}[Finite square volume and outward helicity]\label{m2:physical-round-volume}
+\uses{m2:cartesian-round-stokes,m2:round-shell-budget}
+\lean{SmoothPoincare.QAF.finiteCurvatureSquareVolume_iff_outwardFlux_lowerBound,SmoothPoincare.QAF.finiteCurvatureSquareVolume_iff_sparseOutwardFlux_lowerBound}
+\leanok
+Fix $A$ smooth on a neighborhood of $0<|x|\leq R$, $R>0$, with nonnegative
+Cartesian square density for $F=dA$. Put $h(s)=h_{A\wedge F}(s)$.
+The unhalved square volume of $0<|x|<R$ is finite exactly when $h$ has
+a real lower bound on $0<s<R$. Equivalently, the same bound holds at
+radii arbitrarily close to zero.
+\end{proposition}
+\begin{proof}
+\leanok
+The identity $d(A\wedge dA)=dA\wedge dA$ and shell Stokes give the
+measure of each shell. Positivity makes $h$ nondecreasing, so a lower
+bound along the indicated radii bounds $h$ throughout the interval.
+\end{proof}
+
+\begin{corollary}[Positive flux forced by a relative repair]\label{m2:round-repair-necessity}
+\uses{m2:cartesian-round-stokes,m2:physical-round-volume}
+\lean{SmoothPoincare.QAF.outwardRoundFlux_cartesianHelicityForm_pos_of_relativeRepair,SmoothPoincare.QAF.roundShell_finiteVolume_of_relativeRepairs}
+\leanok
+A primitive smooth near the closed ball of positive radius $r$, with
+strictly positive square throughout the open ball and agreeing with $A$
+near every point of the sphere, forces $h(r)>0$. Under the punctured
+domain and square hypotheses above, one such repair for each inner radius
+implies finite square volume of the original field.
+\end{corollary}
+\begin{proof}
+\leanok
+The germs give identical helicity traces. The strictly positive
+continuous square has positive integral on the open ball. Applying this
+argument to each radius supplies zero as a common lower bound.
+\end{proof}
+
 \begin{proposition}[Finite volume, helicity and relative repair]\label{m2:tame-volume-repair}
-\uses{m2:tame-volume-coefficients,m2:tame-coefficient-repair}
+\uses{m2:physical-round-volume,m2:round-repair-necessity,m2:tame-volume-coefficients,m2:tame-coefficient-repair}
 On the fixed germ, finite symplectic volume is equivalent to a lower
 bound near zero on the outward helicity $h(r)=\int_{S_r}A\wedge F$.
 Each is equivalent to the existence of a same-$J$ smooth exact taming

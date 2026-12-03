@@ -294,6 +294,8 @@ import SmoothPoincare.Variational.BourBufferedCapCurvature
 import SmoothPoincare.Variational.BourBufferedCapEuler
 
 -- Master-2 opening milestone: local pole data and independently reviewed lemmas.
+import SmoothPoincare.MasterTwo.HandleDescent
+import SmoothPoincare.MasterTwo.HandlePointTransport
 import SmoothPoincare.MasterTwo.PoleData
 import SmoothPoincare.MasterTwo.PoleInversion
 import SmoothPoincare.MasterTwo.PoleExtension
@@ -503,5 +505,8 @@ import SmoothPoincare.QAF.PunctureCountableCW
 import SmoothPoincare.QAF.PuncturePointMap
 import SmoothPoincare.QAF.StandardPunctureCW
 import SmoothPoincare.QAF.SignedHelicity
+import SmoothPoincare.QAF.TameFiniteVolume
+import SmoothPoincare.QAF.RoundRelativeRepair
+import SmoothPoincare.QAF.TameHermitianSquare
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/
