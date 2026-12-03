@@ -1,5 +1,11 @@
 # Draft history — second master
 
+## 3 December 2026 · Coordinated research activation on signed handles and #75
+
+For Edward B. Baker III, configured gpt-6.2-astra/ultra lead and three bounded gpt-6.2-sol/ultra readers. The literal cross-cap exit fails with the full E45 seals. A placed corner site and a first-guide reciprocal count on the original trace identify the costs of the corresponding body changes. The signed #75 reduced comprehensive LEO pair was zero on both drawings, with unknot and positive-trefoil controls. The general handle argument constructs simultaneous upper-clear framed disks with an exact signed return matrix; interacting controls exhibit both a decrease and its failure. The master also cross-referenced the existing finite-volume criterion to TAM. The universal unsigned decrease and both closed recognition questions remain open. [Adjudication and evidence](research-progress/02_PROGRESS.md#adjudication-at-the-3-december-research-boundary) · [Continuation](continuation-notes/M2C_AFTER_SEALED_CAPS_AND_SIGNED_75_20261203.md)
+
+The pinned Lean kernel checked all four reciprocal group identities with no axiom dependencies. The geometric applications remain at paper-proof level. [Statements and build record](research-progress/handoffs/RETURN_M2C_E15_LEAN_WORDS_20261203.md)
+
 ## 3 December 2026 · Series-wide research coordination
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance at checkout `39b1738b7057` and its working manuscripts. The [second overview](research-overview/02_OVERVIEW.md) and [plan](research-plan/02_PLAN.md) give one lead a universal handle-descent target, the signed #75 counterexample test, and an independent puncture-filling route. The [SP4-M2C progress file](research-progress/02_PROGRESS.md) records the opening contest and the conditions for changing direction. The [continuation note](continuation-notes/02_COORDINATED_SPC4_20261203.md) contains the activation prompt. Two non-author setup readings checked the marked path test, signed knot and task ownership. The milestone is research setup. Underlying scientific results retain their owner evidence levels.
