@@ -1,0 +1,13 @@
+# RTD-E04 · Analytical returns and joined proof check
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Lead gpt-6.2-astra/ultra, three bounded readers configured as gpt-6.2-sol/ultra. Input 0e15cd5bfefc. [Frozen issue](14_ISSUE_RTD_E04_QUADRATIC_WEYL_20261204.md) · [Derivation](../../notes/01_RTD_B04_ZERO_TRANSVERSE_GAP_20261204.md) · [Parent register](../REGISTER.md)
+
+| Packet | Evidence returned to the lead |
+| --- | --- |
+| E04a | The fixed conformal comparison gives weights 4, 5 and 3 for the metric, spinor and residual squared norms. Antisymmetrizing the derivative of the quadratic row gives the factor −3. Its Clifford action vanishes on the positive spinor. The cutoff gives exactly the two scalar integrals in (5). |
+| E04b | The projected first covariant exterior derivative of a twistor residual is the Weyl spin action. Differentiating this identity on arbitrary pairs justifies (6) on the graph closure. A logarithmic cutoff removes the point-supported distribution. Rotation smoothing of the metric component permits application of signature to smooth tensors and passage back to distributions. |
+| E04c | Differentiating the compact radial test twice gives the precise round mass weight in (7). The flat four-index adjoint supplies a factor of magnitude two. This reader also recovered the coefficient in (5) and the positive fourth angular moment. The sign of (7) follows the curvature convention printed with it. |
+
+**E04d · final bounded reading.** Read the assembled derivation, SHA-256 90bead3c801e123ec1e4a435d834576b67191086fba11ae5395fd0e9caa6d707. At the operator, rulings on markings, graph domain, target and failure conditions in issue 14, check (1)–(7) as one implication to the zero infimum, including the change to the displayed flat curvature convention and the last damping estimate. Stop at the first material error or report that the implication holds at the stated scope. Return in chat only. The lead owns corrections and assessment. This is a second reading of written mathematics using shared scientific inputs.
+
+**E04d return.** A fourth gpt-6.2-sol/ultra reader checked the assembled proof against the issued hash. The curvature convention gives four contributions of +1/2 in (7). The reader recovered the quotient coefficient, verified the weak-curvature extension and smoothing, and obtained the stated damped energy bound. The integrated note makes the final rescaling to the graph-norm phase-space unit sphere explicit. All four checks used the same manuscripts and geometric conventions. They constitute a bounded replay of the analytical argument.

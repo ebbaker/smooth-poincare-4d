@@ -1,0 +1,13 @@
+# RTS-E03 · Bounded checks of the moving-zero energy
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Lead gpt-6.2-astra/ultra and bounded readers gpt-6.2-sol/ultra. Inputs at 0e15cd5bfefc with the working parent note identified in the [issue](07_ISSUE_RTS_E03_MOVING_ZERO_20261204.md). [Assembled derivation](../../notes/02_RTS_B02_MOVING_SIMPLE_ZERO_20261204.md) · [Child register](../REGISTER.md)
+
+| Return | Computation and bearing |
+| --- | --- |
+| E03a | Derived the frame-connection terms in the kinetic action and the spinor-sphere multiplier. The fixed round metric solves the metric equation along the damped twistor great circle. In the variation equation the derivative of the mixed kinetic coefficient cancels its damping term. The residual is the Hessian factor at every background time. |
+| E03b | Identified the great circle with spin pullback by the inverse rotation and tracked its zero exactly. Conjugation freezes the residual. The difference between physical and moving coordinate velocities restores the metric–spinor commutator in (7), with positive sign on the side behind the moving zero. |
+| E03c | Recovered the factor 1/64 in both limits of (9). A smooth packet with an envelope of width equal to the inverse square root of frequency freezes both coefficients at a single point with lower-order error. Trace-free displacement and zero spinor displacement and physical velocity meet all tangent conditions. |
+
+**E03d · bounded replay.** Read the assembled derivation SHA-256 a09df4208b08a8d6c7bdebb145af425f9e5762a6641e7a7f1af0cf6fc76fb4c1, with the domain, original marking, phase-space energy and failure condition of issue 07. Check the solve-through claim for (1) and the joined implication (2)–(9) to unbounded positive logarithmic derivative on admissible smooth jets. Test both normalization multipliers, rotation signs, coefficient constants and the finite-frequency diagonal choice. Return confirmation or the first material gap in chat only. The lead owns all edits. All checks share the original equation and input manuscripts.
+
+**Joined reading.** E03d checked the frozen SHA and confirmed (1)–(9). The reader recovered the zero base volume multiplier, the normal spinor acceleration and its variation, cancellation of the mixed kinetic coefficient with its Rayleigh term, the source and target shift signs, and the common packet factor. Choosing one sufficiently large finite frequency per center and then rescaling yields unit-energy jets with unbounded positive derivative. This is a written replay with shared geometric premises. The final typesetting writes the derivative defining the frame coefficient as a path derivative to display it cleanly in Markdown.

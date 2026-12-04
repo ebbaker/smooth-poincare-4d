@@ -1,0 +1,7 @@
+# RTS-B02 to RTD · An exact moving zero and the failed energy estimate
+
+4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex assistance. Lead gpt-6.2-astra/ultra, E checks gpt-6.2-sol/ultra. Input 0e15cd5bfefc and [continuation 03](../../continuation-notes/03_AFTER_THE_ROUND_GAP_TEST_20261204.md). [Child derivation](../../05_dirac_twistor_evolution/notes/02_RTS_B02_MOVING_SIMPLE_ZERO_20261204.md) · [Child register](../../05_dirac_twistor_evolution/research-progress/REGISTER.md)
+
+On the calibrated unit sphere, the metric stays round and the pure normalized twistor follows inverse spin pullback by a rotation through \(1-e^{-t}\) radians. Its original zero moves along the forward meridian. This solves the full constrained damped law for the chosen velocities and gives a smooth limiting twistor on this carrier.
+
+For once-spatially-commuted physical velocities and full residual, localized smooth shear jets behind the zero give \(\lim_{k\to\infty} E'_1(0)/E_1(0)=\cot(\epsilon/2)\) at angular distance \(\epsilon\). The shift in the rotating comparison returns the physical derivative of the shear weight. This rules out a uniform differential bound by this energy on smooth linearized jets. RTD-B04 separately answered the stationary spectral question in its closed kinetic space. Smooth well-posedness on a neighborhood, compactness for other global solutions, and construction on a previously unrecognized smooth type remain open. The atlas has no case change to record.

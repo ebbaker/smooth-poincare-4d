@@ -7,3 +7,5 @@
 - 4 December 2026, RTS-M1. Computed the full constrained metric and spinor acceleration at rest on the frozen round control. The first spatial symbol loses five additional metric directions on the nodal latitude. The [assessed milestone](reviews/01_CAUCHY_AND_RECOGNITION_20261204.md) identifies the local smooth Cauchy dependency and the separate native attainment hypotheses.
 
 - 4 December 2026, first manuscript. [The chiral twistor energy on homotopy four-spheres](manuscript/README.md) derives conformal stationarity at a spinor zero and conditional attainment from compact unit-time intervals. The round release is an exact supporting appendix. Smooth local existence and new-case attainment remain open.
+
+- 4 December 2026, RTS-B02/E03. Verified a moving round twistor solution of the original constrained law. The relative derivative of the once-commuted physical energy approaches \(\cot(\epsilon/2)\) on smooth packet jets at angular distance \(\epsilon\) behind the zero. [Derivation](notes/02_RTS_B02_MOVING_SIMPLE_ZERO_20261204.md) · [Parent return](../research-progress/handoffs/16_FROM_RTS_MOVING_SIMPLE_ZERO_20261204.md)

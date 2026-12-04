@@ -10,3 +10,5 @@ Freeze bounded execution requests and retain returns here. The lead alone integr
 | [RTD-E01d · flat symbol](04_ISSUE_RTD_E01d.md) | [07 · Flat quaternionic calculation](../../../../master-3/brainstorm/notes/07_FLAT_TRIPLE_SYMBOL_20261204.md) |
 
 [Parent synthesis issue, including the bounded proof reading](12_ISSUE_RTD_SYNTHESIS_20261204.md) · [Parent analytical return](13_RETURN_RTD_SYNTHESIS_20261204.md)
+
+[RTD-E04 · Quadratic Weyl test](14_ISSUE_RTD_E04_QUADRATIC_WEYL_20261204.md) · [Calculations and proof reading](15_RETURN_RTD_E04_QUADRATIC_WEYL_20261204.md)

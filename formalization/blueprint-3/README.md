@@ -2,6 +2,10 @@
 
 This blueprint follows the third master's spin-host correspondence, its marked filling calculus, and the four supporting investigations. The dependency graph opens with two verified results from the earlier series. The third-series checks cover the two marked equivalence relations, product weight controls, the full normal rotation, the bounding cap spin and transport over marked derivatives, the chosen circle exterior, its smooth closing and belt, spin selection on its actual seam, the based fundamental-group quotient and Euler increase, comparisons of aligned tubes and chosen returns, mod-two slope arithmetic, and energy localization. The smooth surgery correspondence remains open. The paper's replays and independently checked finite certificates retain their own evidence levels. The paper atlas owns case status. [Master manuscript](../../papers/master-3/manuscript/homotopy_four_spheres_by_cases.tex) · [Formalization overview](../investigations-3/research-overview/OVERVIEW.md) · [Inherited Lean results](../investigations-3/PRIOR_RESULTS.md) · [Case ledger](../../papers/investigations-3/01_case_atlas/notes/CASE_LEDGER.md)
 
+## Real-time dynamics (set 02)
+
+The [real-time dynamics chapter](src/real_time_dynamics.tex) specifies the marked orbit criterion, closed metric recognition, the coupled twistor rest and compact-window theorems, and the round spectral and moving-zero calculations. Its six equation owners appear in the [02 overview](../investigations-3/research-overview/02_OVERVIEW.md). The [02 plan](../investigations-3/research-plan/02_PLAN.md) and child plans map unverified nodes to manuscript passages, proposed declarations and the corresponding geometric prerequisites. [Formal progress](../investigations-3/research-progress/02_REGISTER.md) · [Scientific inputs](../../papers/investigations-3/06_real_time_dynamics/manuscript/README.md)
+
 ## Source map
 
 | Paper statement or packet | Blueprint labels | Formal owner |

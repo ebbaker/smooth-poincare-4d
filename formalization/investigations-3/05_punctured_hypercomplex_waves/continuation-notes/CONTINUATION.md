@@ -1,0 +1,10 @@
+# Start from the quaternionic symbol
+
+4 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. Working tree at `0e15cd5bfefc`. [Child manuscript](../../../../papers/investigations-3/06_real_time_dynamics/01_punctured_hypercomplex_waves/manuscript/the_linearized_nijenhuis_wave.tex) SHA-256 prefix `4026b4c1c306`. Read the [local overview](../research-overview/OVERVIEW.md), [plan](../research-plan/PLAN.md), [live register](../research-progress/REGISTER.md) and [paper handoff](../../../../papers/investigations-3/06_real_time_dynamics/01_punctured_hypercomplex_waves/research-progress/handoffs/05_TO_FORMALIZATION_FLAT_SYMBOL_AND_POLE_20261204.md). The setup leaves execution awaiting activation.
+
+| Packet | Route after activation | Output |
+| --- | --- | --- |
+| F3-RTH-B01 | Selected lead, default Astra/ultra, for the representation decision | Frozen symbol domain, codomain, basis, projection type and frame reuse. |
+| F3-RTH-E01 / E02 | Bounded Sol 6.2/ultra on frozen types. E01 needs B01, E02 is independent. | Operator and kernel identities / radial Taylor bound in separate modules. |
+
+> Activate F3-RTH-B01 in `formalization/investigations-3/05_punctured_hypercomplex_waves`. Read AGENTS.md, [AVOID.md](../../../../AVOID.md), the [formalization workflow](../../../FORMALIZATION_SETUP_WORKFLOW.md), the local overview, plan and register, and the flat symbol and pole handoff. Preserve the selected lead. Compare the source four-term real symbol at the covector dual to 1 with Mathlib's adjoint and projection conventions. Specify the sum Hilbert–Schmidt norm and the unordered two-form norm, identify any shared frame adapter, and return the exact Lean statement and imports or the first mismatch. Keep this decision to one tangent representation and two norms. Once types are frozen, bounded gpt-6.2-sol/ultra E helpers may work on distinct files. Integrate accepted returns in the local register and continue through ready work within the two formal targets.

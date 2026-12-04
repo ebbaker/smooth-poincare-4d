@@ -1,6 +1,6 @@
 # Real-time geometric evolution and smooth recognition of the four-sphere
 
-[Read the parent manuscript](../../../../output/pdf/06_real_time_dynamics/real_time_geometric_evolution.pdf) · [Editable LaTeX entry point](real_time_geometric_evolution.tex) · [Research continuation](../continuation-notes/02_AFTER_THE_SYNTHESIS_20261204.md)
+[Read the parent manuscript](../../../../output/pdf/06_real_time_dynamics/real_time_geometric_evolution.pdf) · [Editable LaTeX entry point](real_time_geometric_evolution.tex) · [Continuation at drafting](../continuation-notes/02_AFTER_THE_SYNTHESIS_20261204.md) · [Subsequent resolution of the round spectral question in §9](../notes/01_RTD_B04_ZERO_TRANSVERSE_GAP_20261204.md)
 
 Working draft for Edward B. Baker III, 4 December 2026. Sections 1–2 give the orbit criterion, the fixed-point and compact-interval reformulations, the obstruction to a single attracting round pair, and linear attraction to the stationary subspace. Sections 3–8 derive the results of the six children. Sections 9–10 give the outstanding challenges and compare what each equation delivers.
 

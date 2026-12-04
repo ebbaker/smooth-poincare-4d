@@ -1,8 +1,21 @@
 # Homotopy four-spheres by cases in Lean
 
-This series supports Edward B. Baker III’s [third master](../../papers/master-3/README.md) and its [four paper investigations](../../papers/investigations-3/README.md). Its central question is which descriptions of a homotopy four-sphere come with an orientation-preserving diffeomorphism to the standard sphere. A finite group computation, a marked smooth surgery and an induction over cases each require different evidence.
+This series supports Edward B. Baker III’s [third master](../../papers/master-3/README.md) and its [paper investigations](../../papers/investigations-3/README.md). Its central question is which descriptions of a homotopy four-sphere come with an orientation-preserving diffeomorphism to the standard sphere. A finite group computation, a marked smooth surgery and an induction over cases each require different evidence.
 
 [Research overview](research-overview/OVERVIEW.md) · [Proof plan](research-plan/PLAN.md) · [Master register](research-progress/REGISTER.md) · [Continuation](continuation-notes/CONTINUATION.md) · [Blueprint-3](../blueprint-3/README.md)
+
+## Real-time dynamics
+
+**Set 02** formalizes the [real-time dynamics investigation](../../papers/investigations-3/06_real_time_dynamics/README.md). The parent owns recognition on the original carrier and the linearized twistor dynamics. Its six children own the equation-specific targets.
+
+[02 overview](research-overview/02_OVERVIEW.md) · [02 plan](research-plan/02_PLAN.md) · [02 progress](research-progress/02_REGISTER.md) · [Start set 02](continuation-notes/02_REAL_TIME_DYNAMICS.md)
+
+- [05 · Punctured hypercomplex waves](05_punctured_hypercomplex_waves/README.md)
+- [06 · Two-puncture form flows](06_two_puncture_form_flows/README.md)
+- [07 · Inertial Weyl metrics](07_inertial_weyl_metrics/README.md)
+- [08 · Hyperbolic Yang–Mills](08_hyperbolic_yang_mills/README.md)
+- [09 · Dirac–twistor evolution](09_dirac_twistor_evolution/README.md)
+- [10 · Expanding Einstein metrics](10_expanding_einstein_metrics/README.md)
 
 ## Current milestone
 

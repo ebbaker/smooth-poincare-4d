@@ -1,5 +1,7 @@
 # Lean formalization
 
+**4 December 2026 · Series 3, set 02.** The [real-time dynamics overview](investigations-3/research-overview/02_OVERVIEW.md) maps the six equation families and the round-twistor results to Lean proof tasks. [Proof plan](investigations-3/research-plan/02_PLAN.md) · [Progress](investigations-3/research-progress/02_REGISTER.md)
+
 **4 December 2026 · Homotopy four-spheres by cases.** The third series covers spin surgery, the case atlas, fibred two-knots, census certificates and descent. All three series share this Lake package. [Investigations-3](investigations-3/README.md) · [Prior results and imports](investigations-3/PRIOR_RESULTS.md) · [Blueprint-3](blueprint-3/README.md)
 
 **3 December 2026 · Master-2 formal edition 04.** The new §11 cut on the odd order-17 prism has a signed paper realization. Its formalization begins with the embedded annulus and its two collared attaching maps. [Overview](investigations-2/research-overview/04_OVERVIEW.md) · [Plan](investigations-2/research-plan/04_PLAN.md) · [Progress](investigations-2/research-progress/04_REGISTER.md) · [Blueprint](blueprint-2/README.md)

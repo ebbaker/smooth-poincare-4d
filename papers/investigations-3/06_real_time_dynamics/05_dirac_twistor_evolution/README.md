@@ -9,3 +9,5 @@
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 [Round two-mode release](notes/01_ROUND_ACCELERATION_20261204.md) · [Cauchy and endpoint assessment](reviews/01_CAUCHY_AND_RECOGNITION_20261204.md) · [Continuation after RTS-M1](continuation-notes/01_AFTER_ROUND_RELEASE_20261204.md)
+
+[Moving simple zero and the failed commuted energy bound](notes/02_RTS_B02_MOVING_SIMPLE_ZERO_20261204.md) · [Continuation after RTS-E03](continuation-notes/02_AFTER_THE_MOVING_ZERO_TEST_20261204.md)
