@@ -1,5 +1,9 @@
 # Draft history — second master
 
+## 3 December 2026 · Every integer fourth twist excludes the original-belt singleton
+
+The seventh filling supplies two order-two drilling restrictions with opposite knot-longitude characters. They give knot-torus kernel \(3\mathbb Z^2\) on every odd index, complementing the restored even pair. Proposition 9.3 proves the all-integer obstruction on the outward minus index-two specimen. Twelve restrictions on the common drilled exterior give four surviving simple factors at seven. The native handle counts remain \((1,2,5,2,0)\). [B50 proof](notes/M2C_SEVENTH_FILLING_AND_ALL_FOURTH_TWISTS_20261203.md) · [Continuation](continuation-notes/M2C_AFTER_ALL_FOURTH_TWISTS_20261203.md)
+
 ## 3 December 2026 · The fourth-station filling detects every primitive knot slope
 
 Two full colorings of the signed unit filling have joint image \(A_5^2\) and kernel \(3\mathbb Z^2\) on the marked knot torus. A restored pair gives the same kernel at every even index. With the opposite-unit owner return the meridian survives in 26 of 30 integer twist classes. Counts remain \((1,2,5,2,0)\). [B49 proof](notes/M2C_STATION_FOUR_TWIST_20261203.md) · [Dated continuation](continuation-notes/M2C_AFTER_STATION_FOUR_TWIST_20261203.md)

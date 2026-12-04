@@ -1,5 +1,7 @@
 # Manuscript
 
+Proposition 9.3 proves that every integer twist of the fourth slide band on the untied outward minus index-two diagram has an \(A_5^2\) quotient with knot-torus kernel \(3\mathbb Z^2\). The \(+7\) filling supplies the complementary odd-index characters. The common twelve-factor certificate and the two native peripheral markings are recorded in the [B50 proof](../notes/M2C_SEVENTH_FILLING_AND_ALL_FOURTH_TWISTS_20261203.md).
+
 [Self-dual forms with a pole and the smooth four-dimensional Poincaré conjecture](self_dual_pole_forms_and_smooth_poincare.tex) is the working draft for Edward B. Baker III, revised 3 December 2026. Build it with `python3 tools/build_manuscripts.py master-2`.
 
 [Read the master PDF](../../../output/pdf/master-2/self_dual_pole_forms_and_smooth_poincare.pdf) · [3 December research assessment and all ten branch manuscripts](../reviews/HANDLE_MANUSCRIPTS_AND_SPC4_20261203.md)
