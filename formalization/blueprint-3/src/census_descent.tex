@@ -1,0 +1,54 @@
+\section{Census certificates and descent}
+
+\begin{proposition}[Sound replay of a census path]\label{m3:census-replay}
+Suppose each accepted elementary move between valid closed
+four-dimensional generalized triangulations comes with a PL homeomorphism
+of its realizations. A finite chain of accepted moves followed by a
+verified simplicial isomorphism to a fixed standard endpoint gives a PL
+homeomorphism to that endpoint. A smooth conclusion requires a
+PL-to-smooth comparison for the stated dimension and markings.
+The two-pentachoron pilot needs its actual input, legal moves and final
+isomorphism. Level coverage requires every identifier at that level.
+\end{proposition}
+
+\begin{lemma}[Inherited induction on handle excess]\label{m3:handle-induction}
+\lean{SmoothPoincare.MasterTwo.existsZeroExcess_of_returnDescent}
+\leanok
+Fix a state space, a signed incidence level at each state, a return
+relation and an initial state. If every reachable positive-excess state
+has a successor of strictly smaller excess, some reachable state has
+zero excess. Each level carries its own rank and full signed incidence data.
+\end{lemma}
+\begin{proof}
+\leanok
+Apply strong induction on the natural excess and append the supplied
+return to the path from the initial state.
+\end{proof}
+
+\begin{proposition}[Three sufficient endings]\label{m3:endings}
+\uses{m3:format}
+Let the format be exhaustive. Any of the following hypotheses implies
+that all smooth homotopy four-spheres are standard.
+\begin{enumerate}
+\item Finitely many recognized classes cover all descriptions.
+\item For some $N$, all descriptions of size at most $N$ are standard and
+every nonstandard sphere type has a description of size at most $N$.
+\item Every description outside a standard base admits a smaller
+description realizing the same smooth type.
+\end{enumerate}
+The last implication is strong induction on size. A supplier of a
+geometric step would have to explain how it excludes the spin of the
+Poincar\'e homology sphere and the Higman homology-sphere control.
+The handle-excess lemma gives one conditional precedent for this
+distinction between induction and construction of successors.
+\end{proposition}
+
+\begin{proposition}[Descent within spherical cases]\label{m3:spherical-descent}
+\uses{m3:fixed-type}
+Suppose every spherical case of free type admits an admissible reduction
+to a spherical case of strictly smaller group order, preserving the
+oriented smooth sphere. Then all spherical cases have standard closings.
+Induct on $|G|$ with fixed-type recognition as the terminal case. A
+general reducing knot and slope, and exhaustion of all sphere types by
+this format, each require further evidence.
+\end{proposition}

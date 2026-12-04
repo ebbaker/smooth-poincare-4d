@@ -1,5 +1,7 @@
 # Lean formalization
 
+**4 December 2026 · Homotopy four-spheres by cases.** The third series covers spin surgery, the case atlas, fibred two-knots, census certificates and descent. All three series share this Lake package. [Investigations-3](investigations-3/README.md) · [Prior results and imports](investigations-3/PRIOR_RESULTS.md) · [Blueprint-3](blueprint-3/README.md)
+
 **3 December 2026 · Master-2 formal edition 04.** The new §11 cut on the odd order-17 prism has a signed paper realization. Its formalization begins with the embedded annulus and its two collared attaching maps. [Overview](investigations-2/research-overview/04_OVERVIEW.md) · [Plan](investigations-2/research-plan/04_PLAN.md) · [Progress](investigations-2/research-progress/04_REGISTER.md) · [Blueprint](blueprint-2/README.md)
 
 **3 December 2026 · Master-2 formal edition 03.** Owners 17–20 take relative handle descent, stabilized endpoints, partial carving and reflected chambers. Owner 05 takes the signed #75 disk comparison. Owner 14 takes relative puncture repair from sparse-shell bounds or finite symplectic volume. [Overview](investigations-2/research-overview/03_OVERVIEW.md) · [Plan](investigations-2/research-plan/03_PLAN.md) · [Progress](investigations-2/research-progress/03_REGISTER.md) · [Continuation](investigations-2/continuation-notes/03_COORDINATED_FORMALIZATION_20261203.md)
@@ -9,7 +11,7 @@
 The [master-2 investigations](investigations-2/README.md) and their
 [Lean blueprint](blueprint-2/README.md) cover pole forms and smooth
 recognition, zero circles and enclosing spheres, signed estimates, marked
-currents, signed surface tests, and boundary action under deformation. Both series use the pinned Lake package. The [original blueprint](blueprint/README.md) follows the
+currents, signed surface tests, and boundary action under deformation. The [original blueprint](blueprint/README.md) follows the
 curvature and marked-cut program.
 
 The second series also has a dedicated quaternionic annular fillings project. Owners 07–11 handle the original marked reduction and local inputs. Owners 12–13 handle characteristic passage, fixed-trace comparison and cut transport. Owners 14–16 cover tame puncture removal, twistor sections and definite triples, and closed pole frames for Master-2 Theorems 1.5–1.6 and Proposition 1.7. [Project overview](investigations-2/research-overview/02_OVERVIEW.md) · [Numbered progress register](investigations-2/research-progress/02_REGISTER.md)

@@ -1,4 +1,5 @@
 import FirstOrderTwistor.SignedCollarDefect
+import SmoothPoincare.Master3.PriorResults
 import SmoothPoincare.Heights.MarkedSeparatorDegree
 import SmoothPoincare.Heights.MarkedNativeRecognition
 import SmoothPoincare.IntrinsicEntry.ThreeCuffNeumann

@@ -17,8 +17,10 @@ and the [research model workflow](../GPT_RESEARCH_MODEL_WORKFLOW.md).
    using the [reference workflow](../REFERENCE_WORKFLOW.md).
 2. Choose the series that owns the manuscript. Use
    [investigations](investigations/README.md) and its [blueprint](blueprint/README.md)
-   for the first master and [investigations-2](investigations-2/README.md)
-   and its [blueprint](blueprint-2/README.md) for the second. Number children
+   for the first master, [investigations-2](investigations-2/README.md)
+   and its [blueprint](blueprint-2/README.md) for the second, and
+   [investigations-3](investigations-3/README.md) and its
+   [blueprint](blueprint-3/README.md) for the third. Number children
    within that series. Give each shared prerequisite one task owner and link
    to it from dependent investigations.
 3. Create the following files. Keep Lean modules in the

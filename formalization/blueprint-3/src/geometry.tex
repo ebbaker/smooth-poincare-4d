@@ -1,0 +1,54 @@
+\section{Chiral energy and a pole form after surgery}
+
+\begin{lemma}[Inherited four-slot normalization]\label{m3:frame-energy}
+\lean{FirstOrderTwistor.frameTensorNormSq_eq_four_chiral}
+\leanok
+For the orthonormal four-slot tensor $T$ reconstructed from real
+$3\times3$ chiral blocks $A_+,A_-$ in the first series convention,
+\[
+  \sum_{a,b,c,d} T_{abcd}^2 =
+       4\big(\|A_+\|_{\mathrm{HS}}^2+\|A_-\|_{\mathrm{HS}}^2\big).
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+Use the half-sum and half-difference of the block matrices in the skew
+pair basis, and sum the squared entries over the four ordered slots.
+\end{proof}
+
+\begin{proposition}[Localization on a given closing]\label{m3:surgery-energy}
+\uses{m3:spin-host}
+Equip $S^3$ with sectional curvature one. The product metric on
+$S^3\times\mathbb R$ descends to the spherical host, with scalar
+curvature six and vanishing Weyl tensor. For a smooth Riemannian metric
+on the closing that agrees with this metric outside the surgery region
+$U'$, its self-dual Weyl energy satisfies
+\[
+  \int_{\Sigma}\lVert W^+\rVert_{\mathrm{HS}}^2\,dV
+  =\int_{U'}\lVert W^+\rVert_{\mathrm{HS}}^2\,dV .
+\]
+Existence of a supported positive-scalar-curvature surgery metric uses
+Gromov--Lawson, Theorem A. The manuscript's separate strict positivity
+claim requires a retained exterior carrying a loop of nontrivial conformal
+holonomy, as it does for the specified tube. Neither the identity nor the
+normalization supplies a bound below $8\pi^2$ on a new smooth type.
+\end{proposition}
+
+\begin{proposition}[Invariant pole form on the matched trivial-knot closing]
+\label{m3:invariant-pole}
+Fix E06's cutoff, its constant-frame trivial-knot gluing on the oriented
+smooth join $S^4\subset\mathbb R^3\oplus\mathbb C$, and the fixed pole
+$p_*=(1,0,0;0)$. Use E07's positive matched parameter $\delta_*$, chosen
+with H\"older exponent $1/2$ from the round inverse and perturbation bounds.
+In the oriented orthonormal normal coordinates of the return, take its
+unit invariant residue
+$\beta=(dy^1\wedge dy^2-dy^3\wedge dy^4)/\sqrt{2}\in\Lambda^-_{p_*}$.
+The paper constructs an $S^1$-invariant smooth closed
+$g_{\delta_*}$-self-dual form with this quartic pole. For every
+$q\in S^4\setminus\{p_*\}$ its norm in the \emph{round} metric is at least
+$1/32$. Thus its real zero set on this punctured sphere is empty.
+\end{proposition}
+This proposed Lean statement takes the matched metric, pole and residue
+from the E07 paper return. Its estimate uses the smooth compact correction
+to the round form and the same normalized end. Transferring it to a second
+closing requires fresh control of the metric, inverse and correction there.
