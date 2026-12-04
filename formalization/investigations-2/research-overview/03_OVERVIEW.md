@@ -1,5 +1,7 @@
 # 03 · Formalizing the routes to smooth four-sphere recognition
 
+For the later master §11 cut-changing pilot, use the [edition 04 overview](04_OVERVIEW.md). The [manuscript comparison](../reviews/MASTER2_SECTION11_INTAKE_20261203.md) locates the existing handle, disk and puncture results in the current text.
+
 Edition 03 follows the master’s first coordinated proof and counterexample contests. Its formal question is what data suffice to turn a relative handle move, an ordinary knot obstruction, or a repaired second puncture into a conclusion about the **closed smooth sphere**. The new family, **M2F-C**, owns the comparison of those implications. The unnumbered M2F and numbered QAF-F registers continue to own their proofs. [Proof plan](../research-plan/03_PLAN.md) · [Live progress](../research-progress/03_REGISTER.md) · [Continuation](../continuation-notes/03_COORDINATED_FORMALIZATION_20261203.md)
 
 Prepared for Edward B. Baker III, 3 December 2026 (America/New_York), with OpenAI Codex assistance. Runtime identified as GPT-6. Exact serving variant and realized reasoning effort unavailable.

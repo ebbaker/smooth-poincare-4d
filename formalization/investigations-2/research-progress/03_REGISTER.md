@@ -1,5 +1,7 @@
 # 03 · Coordinated formalization progress
 
+M2F-C owns the coordinated routes through R16 below. The [edition 04 register](04_REGISTER.md) owns formalization of the later SP4-M2CUT pilot and its standard-cable comparison.
+
 ## R16 · 3 December 2026 · The meridian survives every integer fourth-station twist
 
 **Native outcome.** On the outward minus index-two specimen, with the other B43 bands held, the actual station-four fillings at \(-2,-1,0,1,2\) each have an onto \(A_5\) representation with positive knot meridian a three-cycle and fourth drilling longitude of order five. The five drilled restrictions cover the corresponding residues modulo five. This excludes a meridian compression and old-belt singleton on every integer twist of this disk. Thirty consecutive full signed-movie readbacks passed 488,940 relators and recovered the native ambient longitude \(y\). The original handle counts are \((1,2,5,2,0)\). [Scientific review and five-residue proof](../reviews/M2FC_R16_PHYSICAL_STATION_FOUR_20261203.md) · [Literal receipts](../numerics/M2FC_R16_ALL_INDICES_20261203.json) · [Master handoff](../../../papers/master-2/research-progress/handoffs/FROM_M2FC_R16_ALL_FOURTH_TWISTS_20261203.md)

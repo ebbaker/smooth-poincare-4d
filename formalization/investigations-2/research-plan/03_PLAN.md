@@ -1,5 +1,7 @@
 # 03 · Proof plan for the coordinated master
 
+This plan records the coordinated routes from scientific set 02. The later scientific set 03 cut-changing pilot has its own [edition 04 proof plan](04_PLAN.md). For the latest Miller–Schupp allocation, see the [scientific set 02 decision](../../../papers/master-2/research-progress/02_PROGRESS.md#decision-after-the-second-series-review).
+
 Begin with the geometric excess and the signed-disk sewing interface. Both can be specified from current sources. Their missing inputs differ, so either can advance while the other awaits geometry. Use second-puncture removal as the independent analytical route. [Master allocation B01–B06](../../../papers/master-2/research-plan/02_PLAN.md) · [Versioned formal overview](../research-overview/03_OVERVIEW.md) · [Sole coordination register](../research-progress/03_REGISTER.md)
 
 Prepared for Edward B. Baker III with OpenAI Codex assistance on 3 December 2026. The designated lead owns representation choices, integration and the parent register. Selected routing is Astra/ultra for B and integration, with bounded Sol 6.2/ultra for frozen E tasks on activation. This setup used Codex in the GPT-6 family. Exact serving variant and realized effort are unavailable.
