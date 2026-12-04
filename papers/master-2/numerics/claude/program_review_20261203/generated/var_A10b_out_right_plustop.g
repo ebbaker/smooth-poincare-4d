@@ -1,0 +1,24 @@
+Read("lib.g");
+FG := FreeGroup("F0","F1","F2","L0","L1","L2","p0","p1","p2","p3","m0","m1","za0","za1");
+F0 := FG.1;;
+F1 := FG.2;;
+F2 := FG.3;;
+L0 := FG.4;;
+L1 := FG.5;;
+L2 := FG.6;;
+p0 := FG.7;;
+p1 := FG.8;;
+p2 := FG.9;;
+p3 := FG.10;;
+m0 := FG.11;;
+m1 := FG.12;;
+za0 := FG.13;;
+za1 := FG.14;;
+lamF := m0^-1*p0^-1*L2^-1;; lamL := za1^1*p1^-1*F2^-1;; lamZ := p3^1*L2^1;;
+common := [ F0^-1*m0^1*F2*m0^-1, F1^-1*p0^1*F0*p0^-1, F2^-1*L2^1*F1*L2^-1, L0^-1*p1^1*L2*p1^-1, L1^-1*F2^1*L0*F2^-1, L2^-1*za1^-1*L1*za1^1, p1^-1*L2^1*p0*L2^-1, p2^-1*F2^1*p1*F2^-1, p3^-1*za1^-1*p2*za1^1, m1^-1*F2^1*m0*F2^-1, za0^-1*L2^-1*za1*L2^1, za1^-1*p3^-1*za0*p3^1, p0^2, m0^2, F2^3*lamF^-2, (p0*p3)^2*(m1*p3)^-3 ];;
+for q in [2, -2] do for s in [-8, -6, -4, -2, 0, 2, 4, 6, 8] do
+  r := Concatenation(common, [ za0*lamZ^q, L1^(s-1)*lamL ]);;
+  ab := AbelianInvariants(FG/r);;
+  Print("A10b_out_right_plustop q=",q," s=",s," ab=",ab,"  ", Describe(FG, r, 60000), "\n");
+od; od;
+QUIT;

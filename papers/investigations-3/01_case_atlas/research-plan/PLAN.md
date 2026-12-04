@@ -1,0 +1,35 @@
+# Research plan — Case atlas
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`. The [overview](../research-overview/OVERVIEW.md) states the frame and the status of each setup statement. The [register](../research-progress/REGISTER.md) alone owns live status.
+
+**Routing.** B tasks are conceptual and go to the lead. E tasks have fixed inputs, method and completion test and go to bounded helpers, as in the [model workflow](../../../../GPT_RESEARCH_MODEL_WORKFLOW.md). A GPT lead uses Astra/ultra and Sol 6.2/ultra; in a Claude session Fable leads and Opus takes E packets. The lead selected by the author takes precedence, and the model and effort actually used are recorded in every return.
+
+**Evidence.** The [working rules](../../README.md#working-rules) of the series apply. Every statement in a return is labelled *import*, *project theorem* (*working*, *replayed*, or *established* when Lean proves it), *certificate* or *heuristic*, and every change of the status of a case goes to the atlas. No source was read beyond an abstract or a search excerpt at setup, so the reading tasks come first.
+
+**Self-play.** Proposer, challenger, lead and independent reader as in the [setup workflow](../../../../INVESTIGATION_SETUP_WORKFLOW.md#open-ended-research-and-self-play). Predictions are written in the register before a result is seen. Every round is closed under the bearing rule of the [series README](../../README.md#working-rules).
+
+## The opening contests
+
+**ATL-K1. Is there a finite split?** *Proposer.* The cases that have been resolved in an exhaustive format fall into finitely many classes, each with a mechanism, and the list of mechanisms stops growing as the level rises. At four pentachora two mechanisms suffice: simplification by Pachner moves, and a two-sphere whose exterior is recognized. *Challenger.* Simplification by moves is a search and not a structure, so it is not a class. The mechanisms needed will grow with the level, and a format that reaches everything has no structure of its own (entry 12 of the list of traps). The finite split, if it exists, is not visible at the levels that can be enumerated. *Test.* The mechanism table: for each resolved case of F1 through four pentachora, the mechanism that resolved it, from ATL-E01 and the returns of [03](../../03_census_spheres/README.md); then the same for whatever is resolved at six. *Outcomes.* A short stable list of structural mechanisms: state the split as a conjecture with its controls and pass it to [04](../../04_descent_and_bounds/README.md). A list that grows, or one made of searches: retire the proposal at the scope tested and keep the ledger as a record.
+
+**ATL-K2. Can the named spheres be placed in an exhaustive format?** *Proposer.* Each named sphere of the earlier series has a handle diagram or a triangulation of recorded size, so the ledger is one table and the levels say where the named cases sit. *Challenger.* Placing a case needs an explicit diffeomorphism to the described manifold, and the sizes will be far above anything enumerated, so the crosswalk is nominal. *Test.* ATL-E05 on two inputs: the order-17 prism pair and the minus Miller–Schupp sphere. *Outcomes.* Sizes recorded with their identifications: keep the crosswalk. No identification at reasonable cost: record the named spheres by class only.
+
+## Tasks
+
+| Task and routing | Readiness, input and reason for routing | Deliverable, finite scope, stopping test and escalation |
+| --- | --- | --- |
+| SP4-ATL-B01 · B, lead | Ready on activation. Conceptual: the definitions and the formats to carry. | Freeze the definitions of format, level, class, case and status, decide which formats the ledger carries, and write both predictions for ATL-K1 and ATL-K2 in the register. Issue E01 to E03. |
+| SP4-ATL-E01 · E, helper | Ready after B01. A reading: `BurkeBurtonSpreer2024Census` in its primary text and data. | The exact scope of the enumeration, the counts by level, which triangulations are homotopy spheres and how that was certified, the unresolved types at six pentachora with their identifiers, and where the data are published. Draft ledger entries for the import ledger of the certificate branch. Stop at the statements. |
+| SP4-ATL-E02 · E, helper | Ready after B01. A reading with fixed statements: A1 of the overview. | The exact statements with hypotheses and passages for: PL and smooth in dimension four; handle decompositions and the uniqueness of the upper handles; trisections and the classification in low genus; the cork theorem as it applies to a homotopy sphere; undecidability of triviality for finitely presented groups. Search the whole catalog before writing a record. Stop at the statements. |
+| SP4-ATL-E03 · E, helper | Ready after B01. An inventory with a fixed source: the second-series assessment and the owners' registers. | Every named homotopy sphere of the repository with its owner, the format of its description, its status in the owner's words and the evidence link. The lead enters the rows. Scope: the two series and the two masters. |
+| SP4-ATL-E04 · E, handoff | Ready after B01. | A request to the certificate branch and to Andrews–Curtis moves for the levels of F4: which ranks and lengths are fully settled, with sources, and the first unsettled level. |
+| SP4-ATL-E05 · E, helper | After E02 and E03. Two fixed inputs: the order-17 prism pair and the minus Miller–Schupp sphere. | For each, a handle diagram or triangulation with its size and the identification with the named sphere, or the step at which the attempt stops. Escalate to B02 if an identification needs a choice of mechanism. |
+| SP4-ATL-B02 · B, lead | After E01 and the first return of 03. Conceptual: the mechanism table and the decision of ATL-K1. | The table, the decision at the scope tested, and a handoff to 04 if a split is stated. |
+| SP4-ATL-E06 · E, handoff | Ready when B01 has frozen the definitions. | A request to the formalization program for statements of format, level and status and for the interface of a certificate checker, following the formalization setup workflow. |
+| SP4-ATL-B03 · B, lead | After ATL-K1 and ATL-K2. Conceptual: contest review. | Retain, revise, replace or retire each claim at the scope tested; apply the bearing rule; a `CLOSING` or `RESUME` note. |
+
+**Order.** B01 first. E01, E02, E03 and E04 in parallel. E05 after E02 and E03. B02 waits for 03.
+
+**Closing rule.** The atlas stays open while another branch of the series is active, because it holds the ledger. Its own contests close at B03. If no branch has changed the status of a case not known to be standard by the second contest review, the lead writes that in the register and asks the author whether the series continues.
+
+**Stop.** At an end state named in the [continuation note](../continuation-notes/CONTINUATION.md), or at an author decision. The rows above are the first horizon; the lead adds rows, continuing the numbering, and never reuses an identifier.

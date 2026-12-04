@@ -1,6 +1,6 @@
 # Continue the smooth Poincaré program
 
-Setup date: 2026-11-21; navigation updated 2026-11-29, America/New_York. Prepared for Edward Baker with OpenAI assistance; actual selected model/effort unavailable. This is a handoff snapshot; live task status belongs only to the owning registers.
+Setup date: 2026-11-21; navigation updated 2026-11-29, America/New_York. Prepared for Edward Baker with OpenAI assistance; actual selected model/effort unavailable. Third-series and third-master rows added 2026-12-04 by Claude (`claude-fable-5-2`) at the author's request; the third master leads the third series, whose branch prompts are reserved. This is a handoff snapshot; live task status belongs only to the owning registers.
 
 | Program | Destination | Next-session entry |
 | --- | --- | --- |
@@ -15,6 +15,11 @@ Setup date: 2026-11-21; navigation updated 2026-11-29, America/New_York. Prepare
 | Second series 07 | [Counterexample tests](papers/investigations-2/07_counterexample_tests/README.md) | [Parent and sibling prompts](papers/investigations-2/07_counterexample_tests/continuation-notes/COUNTEREXAMPLE_TESTS_20261129.md) · [Marked surgery activation](papers/investigations-2/07_counterexample_tests/05_weight_element_surgeries/continuation-notes/CONTINUATION_20261129.md) |
 | Second series 08 | [A proof through the last twisted circle](papers/investigations-2/08_last_circle_proof/README.md) | [Universal proof prompt](papers/investigations-2/08_last_circle_proof/continuation-notes/CONTINUATION.md) · [Named spheres and variants prompt](papers/investigations-2/08_last_circle_proof/01_named_spheres_and_variants/continuation-notes/CONTINUATION.md) |
 | Second series 09 | [A disproof through embedded surfaces](papers/investigations-2/09_embedded_surface_disproof/README.md) | [Constructive counterexample prompt](papers/investigations-2/09_embedded_surface_disproof/continuation-notes/CONTINUATION.md) |
+| Third master | [Homotopy four-spheres by cases](papers/master-3/README.md) | [Prompt](papers/master-3/continuation-notes/CONTINUATION.md) |
+| Third series 01 | [Case atlas](papers/investigations-3/01_case_atlas/README.md) | [Prompt](papers/investigations-3/01_case_atlas/continuation-notes/CONTINUATION.md) |
+| Third series 02 | [Fibred two-knot spheres](papers/investigations-3/02_fibred_two_knot_spheres/README.md) | [Prompt](papers/investigations-3/02_fibred_two_knot_spheres/continuation-notes/CONTINUATION.md) |
+| Third series 03 | [Census spheres](papers/investigations-3/03_census_spheres/README.md) | [Prompt](papers/investigations-3/03_census_spheres/continuation-notes/CONTINUATION.md) |
+| Third series 04 | [Descent and bounds](papers/investigations-3/04_descent_and_bounds/README.md) | [Prompt](papers/investigations-3/04_descent_and_bounds/continuation-notes/CONTINUATION.md) |
 | Intrinsic entry | [Positive subcritical entry](papers/investigations-1/07_positive_subcritical_entry/README.md) | [Select the first marked boundary](papers/investigations-1/07_positive_subcritical_entry/continuation-notes/CONTINUATION.md) |
 | Formalization | [Edition 06 proof plan](formalization/investigations/research-plan/06_PLAN.md) | [Continue after E51](formalization/investigations/continuation-notes/AFTER_E51_COUPLED_INTERIOR_AND_POINTED_SCALAR_20261126.md) |
 | Fixed-type attainment | [Bour investigation](papers/investigations-1/06_bour_flow_and_fixed_type_attainment/README.md) | [Attainment audit and post-attainment tests](papers/investigations-1/06_bour_flow_and_fixed_type_attainment/continuation-notes/CONTINUATION.md) |

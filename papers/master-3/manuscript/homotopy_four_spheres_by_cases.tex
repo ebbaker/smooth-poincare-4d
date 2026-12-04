@@ -1,0 +1,1678 @@
+% Provenance. First draft written on 4 December 2026 for Edward B. Baker III
+% by Claude (Anthropic, model claude-fable-5-2, Cowork session, reasoning
+% effort at the session's configured maximum), from the design note
+% papers/master-3/brainstorm/notes/claude/MASTER_3_DESIGN_AND_DERIVATIONS_20261204.md
+% at repository baseline 03d016df. Evidence scope: working proofs that have
+% not been replayed or formalized; imports are marked where they are used;
+% machine checks are supporting evidence only. Statements that failed while
+% the draft was written are recorded in
+% papers/master-3/research-progress/REGISTER.md.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{problem}{Problem}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\fs}{\mathfrak s}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\nc}[1]{\langle\!\langle #1\rangle\!\rangle}
+\title{Homotopy four-spheres by cases:\\hosts, slopes and circle actions}
+\author{Drafted for Edward B. Baker III}
+\date{Working draft, 4 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+A \emph{case} is a closed oriented four-manifold \(V\) with Euler
+characteristic zero, a spin structure on it, and a class of loops whose
+normal closure is the whole fundamental group. Spin surgery on the loop
+gives a smooth homotopy four-sphere. Every smooth homotopy four-sphere
+arises, the two spin structures of \(V\) give a sphere and its Gluck
+twist, and the smooth four-dimensional Poincar\'e conjecture says that
+every case gives \(S^4\). We organize the conjecture as a classification
+of cases. First we prove a calculus for changing the manifold \(V\)
+without changing the sphere: a circle surgery on a torus surgery does
+not depend on which of two slopes is filled first, the result depends
+only on a class modulo two, and in spin form the sphere is the unique
+spin filling of the exterior of a torus, so that every spin Dehn filling
+is again a host. Second, a case whose loop is an orbit of a circle
+action is standard, and a loop transverse to a fixed-point-free action
+yields a host over each admissible Dehn filling of the orbit orbifold.
+Third, we classify the cases whose host is the mapping torus of a
+spherical three-manifold: they are given by a finite subgroup of
+\(SO(4)\) with a normal generator, those of fixed type are standard, and
+the others form five explicit families, the first of which is the
+family of the prism manifolds with group \(Q_8\times C_n\). Finally the hosts of these cases are conformally
+flat with positive scalar curvature, so each sphere carries a positive
+Yamabe class whose chiral Weyl energy is carried by the surgery region.
+The conjecture remains open, and much of the calculus restates known
+results in one language.
+\end{abstract}
+
+\paragraph{Status of this draft.}
+Prepared on 4 December 2026 with Claude (Anthropic, model
+\texttt{claude-fable-5-2}) in one working session. Every statement
+proved here is a working result: none has been replayed by an
+independent reader or formalized. Statements taken from the literature
+are marked \emph{import}; the level at which each source was read is
+recorded in the repository's source receipt for this draft, and several
+were read only through summaries. Machine checks are supporting
+evidence and are collected in Appendix~\ref{sec:checks}.
+
+\section{Introduction}
+
+\subsection{The problem and the object}
+
+Let \(\Sigma\) be a closed, connected, oriented smooth four-manifold
+homotopy equivalent to \(S^4\). By Freedman's theorem \(\Sigma\) is
+homeomorphic to \(S^4\) \cite{Freedman1982}. The smooth Poincar\'e
+conjecture asks for a diffeomorphism.
+
+The two earlier manuscripts of this program approached the conjecture
+through a functional: the chiral Weyl energy of a conformal class
+\cite{Baker2026ChiralMaster} and the zeros of self-dual forms with a
+pole \cite{Baker2026SelfDualPoleMaster}. Each ends at an existence
+statement that is equivalent to the conjecture. In the course of that
+work every change in the known status of a named homotopy sphere came
+from topology, and each had the same form: the sphere was exhibited as
+the result of surgery on a circle in a four-manifold whose structure is
+understood. This paper takes that form as its object.
+
+A circle in a four-manifold is determined up to isotopy by its free
+homotopy class, and its normal bundle has two framings. If the manifold
+\(V\) has \(\chi(V)=0\) and the class normally generates
+\(\pi_1(V)\), the surgery is a homotopy sphere. Conversely, surgery on
+any embedded two-sphere in a homotopy sphere returns such a \(V\). We
+call \(V\) a \emph{host}. The question ``is \(\Sigma\) standard'' thus
+becomes a question about a triple: a host, a class in its fundamental
+group, and one binary choice. The binary choice is best expressed as a
+spin structure on the host (Lemma~\ref{lem:spin-framing}).
+
+\subsection{Results}
+
+\paragraph{Cases (Section~\ref{sec:hosts}).}
+Theorem~\ref{thm:correspondence} identifies pairs \((\Sigma,K)\), a
+homotopy sphere with an embedded two-sphere, with cases
+\((V,\fs,\gamma)\) up to diffeomorphism; changing \(\fs\) is the Gluck
+twist. This is Hillman's framework of knot manifolds and weight classes
+\cite[Chapter~14]{Hillman2002FourManifolds}, in spin form.
+
+\paragraph{Change of host (Section~\ref{sec:change}).}
+Let \(T\subset X\) be a torus with trivial normal bundle carrying a
+curve \(C\), and let \(L\) be the rank-two lattice of slopes on
+\(\partial\nu T\) lying over the class of \(C\). For a basis
+\(\{\kappa,\lambda\}\) of \(L\) let \(Z(\kappa,\lambda)\) be the result
+of the torus surgery in which \(\kappa\) bounds, followed by surgery on
+the core circle with push-off \(\lambda\). Then
+\(Z(\kappa,\lambda)\cong Z(\lambda,\kappa)\)
+(Theorem~\ref{thm:rotation}), and \(Z(\kappa,\lambda)\) depends only on
+the class \(\bar\kappa+\bar\lambda\) in \(L/2L\)
+(Theorem~\ref{thm:three}). So \((X,T,C)\) has exactly three fillings,
+two of which are the surgeries on \(C\). In spin form
+(Theorem~\ref{thm:spin-filling}): a spin structure on the exterior of
+\(T\) extends over exactly one of the three, and that filling is the
+spin surgery on the core of every torus surgery over which the spin
+structure extends. The Gluck twist is then a torus surgery
+(Corollary~\ref{cor:gluck}). These statements are known in other
+language: the first is the equivalence between round two-handles and
+integral logarithmic transforms \cite{BaykurSunukjian2013RoundHandles},
+the second is Montesinos's theorem on twins
+\cite{Montesinos1983TwinsI}, the last is Iwase's theorem
+\cite{Iwase1988DehnSurgery}. We prove them together, in an arbitrary
+ambient manifold, because the classification needs them as one tool.
+
+\paragraph{Circle actions (Section~\ref{sec:actions}).}
+If the loop of a case is an orbit of a smooth effective circle action
+on the host, the action extends over the surgery for both framings
+(Lemma~\ref{lem:equivariant}), and the classification of circle actions
+on simply connected four-manifolds makes the sphere standard
+(Theorem~\ref{thm:recognition}). If the action has no fixed point and
+the loop is transverse to the orbits, lying over a knot \(\ell\) in the
+orbit orbifold \(O\), then for every admissible slope \(\kappa\) the
+sphere is the spin surgery on a section of the circle manifold over the
+Dehn filling \(O(\ell;\kappa)\) (Theorem~\ref{thm:fillings}). This is
+the mechanism by which one of the two prism spheres of order seventeen
+was recognized in the program's calculations
+\cite{Baker2026MarkedCutCalculations}; Jab\l{}onowski's treatment of
+order seven \cite{Jablonowski2026Prism}, read here only in part, uses
+fillings of the same kind.
+
+\paragraph{Spherical cases (Section~\ref{sec:spherical}).}
+A host that is the mapping torus of a spherical three-manifold is
+given by a pair \((G,g)\): a finite subgroup \(G\subset SO(4)\) whose
+commutator subgroup acts freely on \(S^3\), and a normal generator
+\(g\). Writing elements of \(SO(4)\) as pairs of unit quaternions,
+\((l,r)\) has a fixed point exactly when \(\re l=\re r\). A case is of
+\emph{fixed type} if \(g\) acquires a fixed point after multiplication
+by a finite-order element on a circle subgroup of the centralizer of
+\(G\); such cases are standard (Theorem~\ref{thm:fixed}).
+Theorem~\ref{thm:classification} lists all spherical cases, granting
+Hillman's list of the possible commutator subgroups: the cases of free
+type are the prism family \(P_n\) and four further families \(T\),
+\(I_3\), \(I_5\), \(I_5'\). For these it is not known in general
+whether the spheres are standard.
+
+\paragraph{Geometry (Section~\ref{sec:geometry}).}
+The host of a spherical case is conformally flat with positive scalar
+curvature. Every such sphere therefore carries metrics of positive
+scalar curvature that are conformally flat outside a tube, its chiral
+Weyl energy is that of the surgery region, and this energy is strictly
+positive for every such metric (Proposition~\ref{prop:geometry}). This
+places the entry question of \cite{Baker2026ChiralMaster} on a finite
+list of explicit manifolds for each bound on \(\lvert G\rvert\).
+
+\subsection{What is not claimed}
+
+No case of unknown status is settled in this paper. The calculus of
+Section~\ref{sec:change} and the scheme of Section~\ref{sec:actions}
+are close to the literature, and the list of
+Theorem~\ref{thm:classification} refines one of Hillman; the paper of
+Plotnick and Suciu \cite{PlotnickSuciu1987}, which may contain the
+division into fixed and free type, was not read. What is offered is the
+organization: one object, the moves that preserve it, one recognition
+theorem, and for one class of hosts a complete list of what that
+theorem leaves over. Section~\ref{sec:status} states what would turn
+such a list into a proof.
+
+\subsection{Evidence labels}
+
+An \emph{import} is a published statement used here without proof. A
+\emph{working} result has a written proof in this draft that has not
+been replayed. A \emph{machine check} is an enumeration kept with its
+output. The last column records where a statement, or one close to it,
+is already in the literature or in the program's earlier work.
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}p{0.48\textwidth}@{}}
+\toprule
+Result & Label & Dependence and earlier statements\\
+\midrule
+\ref{thm:correspondence}, \ref{prop:mapping-tori} & working &
+ \cite{Gluck1962Embedding}; restates Hillman's knot manifolds and weight
+ classes \cite{Hillman2002FourManifolds}\\
+\ref{thm:rotation}, \ref{thm:three} & working & known:
+ \cite{BaykurSunukjian2013RoundHandles}, and
+ \cite{Montesinos1983TwinsI} for twins\\
+\ref{thm:spin-filling} & working & not located in the sources read\\
+\ref{cor:gluck} & working & known: \cite{Iwase1988DehnSurgery}\\
+\ref{thm:recognition}, \ref{thm:fixed} & working, on an import &
+ \cite{Fintushel1976Circle,Pao1978Nonlinear}\\
+\ref{thm:fillings}, \ref{lem:dihedral} & working & the mechanism of
+ \cite{Baker2026MarkedCutCalculations} and
+ \cite{Jablonowski2026Prism}\\
+\ref{prop:second-action} & working & from the program review of
+ 3~December 2026; one assertion corrected in drafting\\
+\ref{thm:classification} & working, on imports; machine check for small
+ parameters & \cite[Theorem~15.13]{Hillman2002FourManifolds};
+ \cite{PlotnickSuciu1987} not read\\
+\ref{prop:prism}, \ref{prop:twin} & working & the remark after
+ \ref{prop:twin} is unchecked\\
+\ref{prop:geometry} & working, on imports &
+ \cite{GromovLawson1980Surgery,Kuiper1949}\\
+\ref{prop:endings}, \ref{prop:descent} & formal & no content beyond the
+ form\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Cases, formats and the ways a classification can end}
+\label{sec:formats}
+
+\begin{definition}
+A \emph{format} is a set \(\mathcal D\) of finite descriptions with a
+map \(\rho\) from \(\mathcal D\) to diffeomorphism classes of smooth
+homotopy four-spheres and a size \(\lvert\cdot\rvert\colon\mathcal
+D\to\mathbb N\) whose fibres, the \emph{levels}, are finite. The format
+is \emph{exhaustive} if \(\rho\) is onto. A description \(d\) is
+\emph{standard} if \(\rho(d)=[S^4]\). A \emph{class} is a subset of
+\(\mathcal D\).
+\end{definition}
+
+Triangulations by number of pentachora and handle decompositions by
+number of handles are exhaustive formats. The spherical cases of
+Section~\ref{sec:spherical}, with size \(\lvert G\rvert\), are a format
+that is not exhaustive.
+
+\begin{proposition}\label{prop:endings}
+Let \((\mathcal D,\rho,\lvert\cdot\rvert)\) be an exhaustive format.
+Each of the following implies the smooth Poincar\'e conjecture.
+\begin{enumerate}
+\item[\textup{(a)}] \emph{Finite split.} \(\mathcal D\) is a finite
+union of classes, each consisting of standard descriptions.
+\item[\textup{(b)}] \emph{Bound.} There is \(N\) such that all
+descriptions of size at most \(N\) are standard, and every
+non-standard homotopy sphere has a description of size at most \(N\).
+\item[\textup{(c)}] \emph{Descent.} There are a set \(\mathcal B\) of
+standard descriptions and a map
+\(r\colon\mathcal D\setminus\mathcal B\to\mathcal D\) with
+\(\rho\circ r=\rho\) and \(\lvert r(d)\rvert<\lvert d\rvert\).
+\end{enumerate}
+Conversely the conjecture implies each of them, with the trivial
+choices \(\mathcal D\) itself, \(N=0\) and \(\mathcal B=\mathcal D\).
+\end{proposition}
+
+\begin{proof}
+(a) and (b) are immediate. For (c), induction on the size shows that
+every description is standard: iterating \(r\) from \(d\) strictly
+decreases the size, so the iteration reaches \(\mathcal B\), and
+\(\rho\) is constant along it.
+\end{proof}
+
+The proposition has no content beyond its form. It is recorded because
+it fixes what counts as progress: a change in the status of a
+description that was not known to be standard, or a statement of type
+(a), (b) or (c) proved without assuming the conjecture.
+
+\begin{remark}
+Any proof of (a), (b) or (c) must use simple connectivity. There are
+closed four-manifolds with the integral homology of \(S^4\) and
+nontrivial fundamental group, for example the spun Poincar\'e homology
+sphere, and constructions that do not see the fundamental group apply
+to them. In Section~\ref{sec:actions} the same example has a circle
+action, and simple connectivity enters through the imported
+classification alone.
+\end{remark}
+
+\section{Spin hosts}\label{sec:hosts}
+
+All manifolds are smooth, connected and oriented, and diffeomorphisms
+preserve orientation.
+
+\subsection{Framings and spin structures}
+
+Let \(C\subset V\) be an embedded circle in a four-manifold and \(N\) a
+closed tubular neighbourhood. A \emph{framing} of \(C\) is an isotopy
+class of diffeomorphisms \(\varphi\colon N\to S^1\times B^3\) carrying
+\(C\) to \(S^1\times0\). Since \(\pi_1SO(3)=\Z/2\) there are two; they
+differ by \(\hat\rho(\theta,x)=(\theta,R_\theta x)\), where \(R_\theta\)
+is the rotation of \(B^3\) through \(\theta\) about a fixed axis. The
+\emph{surgery} is
+\[
+ V(C,\varphi)=(V\setminus\operatorname{int}N)\cup_{\varphi}(D^2\times S^2),
+\]
+glued by \(\varphi|_{\partial N}\) and the identity of
+\(S^1\times S^2=\partial(D^2\times S^2)\). The sphere
+\(0\times S^2\) is its \emph{belt sphere}.
+
+We use the following standard facts. A spin structure exists on an
+oriented manifold exactly when \(w_2=0\), and the spin structures form
+a torsor under \(H^1(\,\cdot\,;\Z/2)\). A trivialization of the tangent
+bundle over a subset induces a spin structure there, and over a circle
+the two homotopy classes of trivializations of a trivial bundle of rank
+at least three induce the two spin structures.
+
+\begin{lemma}\label{lem:spin-framing}
+Let \(\fs\) be a spin structure on \(V\) and \(C\subset V\) a circle.
+There is exactly one framing \(\varphi(\fs,C)\) for which the
+restriction of \(\fs\) to \(V\setminus\operatorname{int}N\) extends
+over \(V(C,\varphi)\). For \(\alpha\in H^1(V;\Z/2)\),
+\(\varphi(\fs+\alpha,C)\) equals \(\varphi(\fs,C)\) if
+\(\alpha[C]=0\) and is the other framing if \(\alpha[C]=1\).
+\end{lemma}
+
+\begin{proof}
+\(S^1\times B^3\) has two spin structures, and restriction to
+\(S^1\times S^2\) is a bijection onto the two spin structures of the
+boundary. The manifold \(D^2\times S^2\) is simply connected and has
+one spin structure, so exactly one spin structure \(s_b\) of
+\(S^1\times B^3\) restricts to a structure that extends over
+\(D^2\times S^2\). The map \(\hat\rho\) changes the trivialization of
+the tangent bundle along the core by a loop in \(SO(3)\subset SO(4)\)
+that generates \(\pi_1SO(4)\), so \(\hat\rho^*\) exchanges the two spin
+structures. Hence exactly one of the two framings carries \(\fs|_N\) to
+\(s_b\), and for that framing, and only for it, \(\fs\) extends. Adding
+\(\alpha\) changes \(\fs|_N\) exactly when \(\alpha[C]\ne0\).
+\end{proof}
+
+\begin{lemma}\label{lem:isotopy}
+Homotopic embedded circles in a four-manifold are ambient isotopic.
+\end{lemma}
+
+\begin{proof}
+This is general position. A generic homotopy \(h_t\colon S^1\to V\)
+consists of embeddings: failure of injectivity at a pair of points is
+a condition of codimension four on the three parameters \((s,s',t)\),
+and failure to be an immersion is a condition of codimension four on
+\((s,t)\). An isotopy of embeddings of a compact manifold extends to an
+ambient isotopy.
+\end{proof}
+
+\subsection{Cases}
+
+\begin{definition}
+A \emph{host} is a closed four-manifold \(V\) with \(\chi(V)=0\) whose
+fundamental group is the normal closure of a single element. A
+\emph{weight class} is the conjugacy class \(\gamma\) of such an
+element; we do not distinguish \(\gamma\) from \(\gamma^{-1}\). A
+\emph{case} is a triple \((V,\fs,\gamma)\) with \(\fs\) a spin
+structure on \(V\). Its \emph{sphere} is
+\[
+ \Sigma(V,\fs,\gamma)=V\bigl(C,\varphi(\fs,C)\bigr),\qquad C\in\gamma .
+\]
+\end{definition}
+
+By Lemma~\ref{lem:isotopy} and the uniqueness of tubular
+neighbourhoods the sphere is well defined up to diffeomorphism,
+together with its belt sphere.
+
+\begin{theorem}\label{thm:correspondence}
+\begin{enumerate}
+\item[\textup{(i)}] Let \(V\) be a closed four-manifold with a spin
+structure \(\fs\) and \(\gamma\) a conjugacy class in \(\pi_1(V)\).
+The spin surgery on a circle in \(\gamma\) is a homotopy four-sphere
+if and only if \(\chi(V)=0\) and \(\gamma\) is a weight class. In that
+case \(H_*(V;\Z)\cong H_*(S^1\times S^3;\Z)\), \(V\) has exactly two
+spin structures, and they differ on \(\gamma\).
+\item[\textup{(ii)}] Let \(K\) be an embedded two-sphere in a homotopy
+four-sphere \(\Sigma\), with exterior \(X\). Then
+\(M(K)=X\cup(B^3\times S^1)\) is a host, the core circle represents a
+weight class \(\gamma_K\), and \(\Sigma=\Sigma(M(K),\fs_K,\gamma_K)\)
+for one spin structure \(\fs_K\), with belt sphere \(K\). The other
+spin structure gives the Gluck twist of \(\Sigma\) along \(K\).
+\item[\textup{(iii)}] These constructions are inverse to each other
+and induce a bijection between pairs \((\Sigma,K)\) up to
+diffeomorphism and cases up to diffeomorphisms of hosts that carry
+spin structure to spin structure and weight class to weight class.
+\end{enumerate}
+In particular every smooth homotopy four-sphere is the sphere of a
+case, and the smooth Poincar\'e conjecture is the statement that the
+sphere of every case is \(S^4\).
+\end{theorem}
+
+\begin{proof}
+(i) Removing a circle from a four-manifold does not change the
+fundamental group, and \(D^2\times S^2\) kills the class of the
+push-off of \(C\), so \(\pi_1\) of the surgery is
+\(\pi_1(V)/\nc{\gamma}\). Its Euler characteristic is \(\chi(V)+2\). A
+closed simply connected four-manifold with Euler characteristic two has
+\(b_2=0\), its second homology is free, so it is an integral homology
+sphere and, being simply connected, a homotopy sphere. Conversely a
+homotopy sphere is simply connected with \(\chi=2\). If \(\gamma\) is a
+weight class then \(H_1(V)\) is cyclic, generated by \(\gamma\); it is
+infinite because otherwise \(b_1=b_3=0\) and \(\chi(V)\ge2\). Then
+\(b_2=0\) and \(H_2(V)\cong H^2(V)\) is torsion free by the universal
+coefficient theorem, so \(H_2(V)=0\). Then \(H^2(V;\Z/2)=0\), so \(w_2(V)=0\), and
+\(H^1(V;\Z/2)=\Z/2\) is detected on \(\gamma\).
+
+(ii) The normal bundle of \(K\) is trivial because \(K\cdot K=0\).
+Hence \(\partial X=S^2\times S^1\), and \(M(K)\) does not depend on the
+gluing, since every diffeomorphism of \(S^2\times S^1\) extends over
+\(B^3\times S^1\) \cite{Gluck1962Embedding},
+\cite[\S14.1]{Hillman2002FourManifolds}. We have \(\chi(M(K))=2-2+0=0\)
+and \(\pi_1(M(K))=\pi_1(X)\), which is normally generated by a meridian
+of \(K\) because \(\pi_1(\Sigma)=1\). The meridian is the class of the
+core \(0\times S^1\). Surgery on the core, framed by the product
+structure, returns \(\Sigma\) with belt sphere \(K\); the other framing
+glues \(S^2\times D^2\) to \(X\) by \(\hat\rho|_{\partial}\), which is
+the Gluck twist. By Lemma~\ref{lem:spin-framing} the two framings
+correspond to the two spin structures of \(M(K)\).
+
+(iii) The compositions are the identity by construction. A
+diffeomorphism \(f\colon V\to V'\) of cases can be isotoped to carry a
+circle of \(\gamma\) with its tubular neighbourhood to one of
+\(\gamma'\); since \(f^*\fs'=\fs\) it carries the framing
+\(\varphi(\fs,C)\) to \(\varphi(\fs',C')\), so it extends over the
+surgeries and carries belt sphere to belt sphere. A diffeomorphism of
+pairs restricts to the exteriors, extends over \(B^3\times S^1\) as in
+(ii), carries the class of the core to the class of the core, and
+carries \(\fs_K\) to \(\fs_{K'}\) because these are the restrictions of
+the unique spin structures of the spheres.
+\end{proof}
+
+\begin{remark}
+For the trivial knot in \(\Sigma\) the host is
+\(\Sigma\#(S^1\times S^3)\). So the format of cases is exhaustive for a
+trivial reason, and the content of a classification lies in which hosts
+it admits.
+\end{remark}
+
+\begin{proposition}\label{prop:mapping-tori}
+Let \(M\) be a closed three-manifold, \(f\) a diffeomorphism of \(M\)
+and \(V_f\) its mapping torus, with \(\pi_1(V_f)=\pi_1(M)\rtimes\Z\).
+\begin{enumerate}
+\item[\textup{(i)}] Every class of \(\pi_1(V_f)\) of degree one over
+the base circle is represented by a section.
+\item[\textup{(ii)}] The class \(t\) of a section is a weight class if
+and only if the automorphism \(\theta\) of \(\pi_1(M)\) induced by
+conjugation by \(t\) is \emph{meridional}: the normal closure of the
+elements \(h^{-1}\theta(h)\) is \(\pi_1(M)\).
+\item[\textup{(iii)}] In that case the belt sphere of either surgery is
+a fibred two-knot with fibre \(M\) minus an open ball, and every
+fibred two-knot in a homotopy four-sphere arises in this way.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) In the infinite cyclic cover \(M\times\R\) a loop of degree one
+lifts to a path whose \(\R\)-coordinate increases by one; a homotopy
+of that coordinate relative to the ends makes it monotone, and the
+path then projects to a section. (ii) The quotient of
+\(\pi_1(M)\rtimes\langle t\rangle\) by the normal closure of \(t\) is
+the quotient of \(\pi_1(M)\) by the elements \(h^{-1}tht^{-1}\). (iii)
+Isotope \(f\) to fix a ball \(B\) about the point where the section
+meets the fibre, so that the section is \(\{x_0\}\times S^1\) with
+neighbourhood \(B\times S^1\). The exterior of the belt sphere is the
+mapping torus of \(f\) on \(M\setminus\operatorname{int}B\). The
+converse is Theorem~\ref{thm:correspondence}(ii) applied to the closed
+monodromy.
+\end{proof}
+
+\section{Change of host}\label{sec:change}
+
+\subsection{Set-up}
+
+Let \(T\subset X\) be an embedded torus with trivial normal bundle in a
+four-manifold. Fix a diffeomorphism
+\(\nu\colon D^2\times S^1\times S^1\to N_T\) onto a closed tubular
+neighbourhood, with coordinates \((z,u,v)\), and put
+\(X_0=X\setminus\operatorname{int}N_T\), so that \(\partial X_0\) is a
+three-torus with coordinates \((z,u,v)\), \(\lvert z\rvert=1\). Let
+\[
+ \mu=[S^1\times pt\times pt],\qquad a=[pt\times S^1\times pt],\qquad
+ f=[pt\times pt\times S^1]
+\]
+in \(H_1(\partial X_0)\), let \(L=\langle\mu,a\rangle\), and let
+\(C=\nu(0\times S^1\times1)\subset T\) be the \emph{marked curve}. The
+lattice \(L\) is the preimage of the subgroup generated by the class of
+\(C\) under \(H_1(\partial X_0)\to H_1(T)\), so it depends only on \(T\)
+and the class of \(C\).
+
+For a basis \((\kappa,\lambda)\) of \(L\), written
+\(\kappa=p\mu+qa\), \(\lambda=r\mu+sa\) with \(ps-qr=\pm1\), let
+\[
+ g_{\kappa,\lambda}\colon\partial(D^2\times S^1\times S^1)\to\partial X_0,
+ \qquad (z,u,v)\mapsto(z^pu^r,\ z^qu^s,\ v),
+\]
+and \(X_{\kappa,\lambda}=X_0\cup_{g_{\kappa,\lambda}}(D^2\times S^1\times S^1)\).
+In \(X_{\kappa,\lambda}\) the curve \(\partial D^2\) has class
+\(\kappa\) and the curve \(pt\times S^1\times pt\) has class
+\(\lambda\). For fixed \(\kappa\), changing \(\lambda\) to
+\(\pm\lambda+m\kappa\) changes the gluing by the map
+\((z,u,v)\mapsto(zu^m,u^{\pm1},v)\), which extends over the solid
+piece; so \(X_{\kappa,\lambda}\) is the \emph{torus surgery}
+\(X_T(\kappa)\), independent of \(\lambda\), and \(X_T(\mu)=X\). Let
+\[
+ \delta=0\times S^1\times1\subset X_{\kappa,\lambda}
+\]
+with the \emph{product framing}, given by the coordinates
+\((z,v)\) on its normal disks. We define
+\[
+ Z(\kappa,\lambda)=X_{\kappa,\lambda}(\delta,\text{product framing}).
+\]
+In \(X_{\mu,a}=X\) the curve \(\delta\) is \(C\), so \(Z(\mu,a)\) is
+the surgery on \(C\) with the framing induced by the chart. A second
+chart changes \(a\) by a multiple of \(\mu\) and \(f\) by an element
+of \(L\); the corresponding change of coordinates of the solid piece
+preserves \(\delta\) and its product framing, so \(Z(\kappa,\lambda)\)
+depends only on \(X\), \(T\), the class of \(C\) and the classes
+\(\kappa,\lambda\in L\).
+
+\subsection{Rotation}
+
+For a knot \(c\) in a three-manifold \(Y\) with a framing \(s\), let
+\(Y_s(c)\) be the Dehn surgery and \(\mathrm{Tr}_s(c)\) its trace,
+\(Y\times[0,1]\) with a two-handle attached along \(c\times1\).
+
+\begin{lemma}\label{lem:trace}
+The manifold obtained from \(Y\times[-1,1]\) by surgery on
+\(c\times0\) with framing \(s\oplus\partial_t\) is
+\[
+ \mathrm{Tr}_s(c)\ \cup_{Y_s(c)}\ \overline{\mathrm{Tr}_s(c)},
+\]
+the trace followed by its reverse. The reverse trace is the trace of
+the surgery on the dual knot \(c^*\subset Y_s(c)\), the core of the new
+solid torus, with the framing whose push-off is a meridian of \(c\).
+\end{lemma}
+
+\begin{proof}
+Write the neighbourhood of \(c\times0\) as
+\(S^1\times D^2\times[-\varepsilon,\varepsilon]\), the first two
+factors being the neighbourhood of \(c\) in \(Y\) trivialized by
+\(s\). Surgery replaces it by
+\(D^2\times\partial(D^2\times[-\varepsilon,\varepsilon])\). The part
+\(D^2\times(D^2\times\{-\varepsilon\})\) is a two-handle attached to
+\(Y\times[-1,-\varepsilon]\) along \(c\) with framing \(s\); the part
+\(D^2\times(D^2\times\{\varepsilon\})\) is a two-handle attached to
+\(Y\times[\varepsilon,1]\) from below; and
+\(D^2\times\partial D^2\times[-\varepsilon,\varepsilon]\), together
+with the complement of the neighbourhood, is the product
+\(Y_s(c)\times[-\varepsilon,\varepsilon]\). Turned upside down, the
+second handle is attached along \(0\times\partial D^2=c^*\) with
+neighbourhood \(D^2\times\partial D^2\), whose product push-off
+\(pt\times\partial D^2\) is a meridian of \(c\).
+\end{proof}
+
+\begin{theorem}[Rotation]\label{thm:rotation}
+For every basis \((\kappa,\lambda)\) of \(L\) there is a diffeomorphism
+\[
+ Z(\kappa,\lambda)\ \cong\ Z(\lambda,\kappa)
+\]
+that is the identity on \(X_0\).
+\end{theorem}
+
+\begin{proof}
+Let \(Y_\kappa\) be the solid torus \(D^2\times S^1\) glued to the
+two-torus with coordinates \((z,u)\) by
+\((z,u)\mapsto(z^pu^r,z^qu^s)\); its meridian is \(\kappa\) and its
+core has push-off \(\lambda\). Then
+\(X_{\kappa,\lambda}=X_0\cup(Y_\kappa\times S^1_v)\) and \(\delta\) is
+the core of \(Y_\kappa\) at \(v=1\), framed by \(\lambda\oplus\partial_v\).
+Surgery on the core of \(Y_\kappa\) with framing \(\lambda\) gives the
+solid torus \(Y_\lambda\) with meridian \(\lambda\), whose core is the
+dual knot and has push-off \(\kappa\). By Lemma~\ref{lem:trace},
+\(Z(\kappa,\lambda)\) is \(X_0\) together with the cyclic composition
+over \(S^1_v\)
+\[
+ Y_\kappa\times I\ \cup\ \mathrm{Tr}_{\kappa\to\lambda}\ \cup\
+ Y_\lambda\times I'\ \cup\ \mathrm{Tr}_{\lambda\to\kappa},
+\]
+where \(\mathrm{Tr}_{\kappa\to\lambda}\) is the trace from
+\(Y_\kappa\) to \(Y_\lambda\) and \(I'\) is a short arc about \(v=1\).
+All pieces are products with the two-torus near their boundary. The
+description of \(Z(\lambda,\kappa)\) is the same cyclic composition
+with the roles of the short and the long arc exchanged. The two
+levels at which the traces sit can be moved around the circle, which
+gives a diffeomorphism of the two total spaces that covers a
+diffeomorphism of \(S^1_v\) isotopic to the identity; composing with
+an isotopy in a collar makes it the identity on \(X_0\).
+\end{proof}
+
+\begin{remark}
+The trace of the surgery on \(\delta\subset X_T(\kappa)\), a
+five-dimensional two-handle, followed by the reversed trace of the
+surgery on the core circle of \(X_T(\lambda)\), a three-handle, is a
+five-dimensional round two-handle from \(X_T(\kappa)\) to
+\(X_T(\lambda)\), and \(Z(\kappa,\lambda)\) is its middle level.
+Theorem~\ref{thm:rotation} is thus the statement that a round
+two-handle attachment is an integral logarithmic transform
+\cite[Lemma~2]{BaykurSunukjian2013RoundHandles}, with the circle and
+the slopes named.
+\end{remark}
+
+\subsection{Three fillings}
+
+\begin{theorem}[Three fillings]\label{thm:three}
+\begin{enumerate}
+\item[\textup{(i)}] \(Z(\kappa,\lambda+m\kappa)\) is the surgery on
+\(\delta\subset X_{\kappa,\lambda}\) with the product framing turned
+\(m\) times. In particular
+\(Z(\kappa,\lambda+2\kappa)\cong Z(\kappa,\lambda)\) relative to
+\(X_0\).
+\item[\textup{(ii)}] \(Z(\kappa,\lambda)\) depends, up to
+diffeomorphism relative to \(X_0\), only on the class
+\(w=\bar\kappa+\bar\lambda\in L/2L\setminus\{0\}\). We write \(Z^w\).
+\item[\textup{(iii)}] The two surgeries on the marked curve
+\(C\subset X\) are \(Z^{\bar a+\bar\mu}\) and \(Z^{\bar a}\). For
+every primitive \(\kappa\in L\) with \(\bar\kappa\ne w\), \(Z^w\) is a
+surgery on the core circle \(\delta\) of the torus surgery
+\(X_T(\kappa)\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) The gluings \(g_{\kappa,\lambda+m\kappa}\) and
+\(g_{\kappa,\lambda}\) differ by \(\tau_m(z,u,v)=(zu^m,u,v)\), which
+extends over the solid piece, fixes \(\delta\) pointwise and turns its
+normal disks \(m\) times in the \(z\)-plane. Two turns are trivial in
+\(\pi_1SO(3)\).
+
+(ii) By (i) and Theorem~\ref{thm:rotation}, \(Z\) is unchanged by
+\((\kappa,\lambda)\mapsto(\kappa,\lambda+2\kappa)\), by
+\((\kappa,\lambda)\mapsto(\kappa+2\lambda,\lambda)\), by the exchange
+of \(\kappa\) and \(\lambda\), and by changes of sign, which only
+reflect a coordinate of the solid piece. It suffices to show that the
+first two moves and the sign changes generate all changes of basis
+congruent to the identity modulo two. Let
+\(A=\begin{psmallmatrix}\alpha&\beta\\ \gamma&\delta'\end{psmallmatrix}\)
+be such a matrix, so \(\alpha,\delta'\) are odd and \(\beta,\gamma\)
+even. The moves add even multiples of one column to the other. If
+\(\beta\ne0\) then \(\lvert\alpha\rvert\ne\lvert\beta\rvert\); if
+\(\lvert\beta\rvert>\lvert\alpha\rvert\), an even multiple of the
+first column brings \(\beta\) into the interval
+\((-\lvert\alpha\rvert,\lvert\alpha\rvert)\), strictly because
+\(\beta\) stays even, and if \(\lvert\alpha\rvert>\lvert\beta\rvert\)
+an even multiple of the second column brings \(\alpha\) into
+\((-\lvert\beta\rvert,\lvert\beta\rvert)\). The process ends with
+\(\beta=0\), hence \(\alpha,\delta'=\pm1\), and one more move removes
+\(\gamma\). Two bases with the same unordered pair of reductions are
+therefore related by the moves.
+
+(iii) \(Z(\mu,a)\) and \(Z(\mu,a+\mu)\) are the two surgeries on \(C\)
+by (i), and their classes are \(\bar\mu+\bar a\) and \(\bar a\). Given
+\(w\) and a primitive \(\kappa\) with \(\bar\kappa\ne w\), choose
+\(\lambda_0\) completing \(\kappa\) to a basis; one of
+\(\lambda_0,\lambda_0+\kappa\) reduces to \(w+\bar\kappa\), and then
+\(Z^w=Z(\kappa,\lambda)\).
+\end{proof}
+
+\begin{remark}
+The third filling \(Z^{\bar\mu}\) is not one of the two surgeries on
+\(C\); it is a surgery on the core circle of \(X_T(a)\). The closure of \(Z(\kappa,\lambda)\setminus X_0\) is a regular
+neighbourhood of two embedded spheres that meet transversally in two
+points, the belt spheres in the two descriptions of
+Theorem~\ref{thm:rotation}. For \(X=S^4\) such a pair is a twin in the
+sense of Montesinos, and (ii) corresponds to his theorem that the gluings
+of the neighbourhood of a twin to its exterior fall into three classes,
+governed by the matrices that are even in his sense
+\cite[Theorem~5.3]{Montesinos1983TwinsI}. His matrix conditions were
+read through a transcription and have not been compared with
+Theorem~\ref{thm:three} entry by entry.
+\end{remark}
+
+\subsection{The spin form}
+
+Give \(\partial X_0\) the translation-invariant framing of the
+three-torus together with the normal direction, and let \(s_{\rm Lie}\)
+be the induced spin structure near \(\partial X_0\). Every spin
+structure there is \(s_{\rm Lie}+\alpha\) for a unique
+\(\alpha\in H^1(\partial X_0;\Z/2)\). Linear gluings preserve
+\(s_{\rm Lie}\).
+
+\begin{theorem}[Spin filling]\label{thm:spin-filling}
+Let \(\sigma\) be a spin structure on \(X_0\), equal to
+\(s_{\rm Lie}+\alpha\) near the boundary.
+\begin{enumerate}
+\item[\textup{(i)}] For primitive \(\kappa\in L\), \(\sigma\) extends
+over the torus surgery \(X_T(\kappa)\) if and only if
+\(\alpha(\kappa)=1\). The extension \(\sigma_\kappa\) is unique.
+\item[\textup{(ii)}] Suppose \(\alpha(\kappa)=1\) and
+\((\kappa,\lambda)\) is a basis. The surgery \(Z(\kappa,\lambda)\) is
+the spin surgery on \(\delta\) with respect to \(\sigma_\kappa\) if
+and only if \(\alpha(\lambda)=1\).
+\item[\textup{(iii)}] Suppose \(\alpha\) is not zero on \(L\), and let
+\(w_\sigma\) be the nonzero class of \(L/2L\) on which \(\alpha\)
+vanishes. Then \(\sigma\) extends over \(Z^w\) if and only if
+\(w=w_\sigma\), and for every primitive \(\kappa\in L\) with
+\(\alpha(\kappa)=1\) the filling \(Z^{w_\sigma}\) is the spin surgery,
+with respect to \(\sigma_\kappa\), on the core circle \(\delta\) of
+\(X_T(\kappa)\). If \(\alpha\) vanishes on \(L\),
+then \(\sigma\) extends over none of the three fillings.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) Let \(P=D^2\times S^1\times S^1\) and let \(s_{\rm prod}\) be the
+spin structure of \(P\) induced by the frame
+\((E_1,E_2,\partial_u,\partial_v)\) with \((E_1,E_2)\) constant on
+\(D^2\). Along \(\partial P\) the invariant frame is
+\((\partial_\theta,\partial_u,\partial_v,\partial_r)\), and
+\((\partial_r,\partial_\theta)\) is \((E_1,E_2)\) turned through
+\(\theta\). The two frames therefore differ by a map
+\(\partial P\to SO(4)\) that is essential on \(\partial D^2\) and
+trivial on the two other circle factors:
+\(s_{\rm prod}|_{\partial P}=s_{\rm Lie}+\kappa^*\), where
+\(\kappa^*\) is one on \(\partial D^2\) and zero on the other two basis
+classes. The spin structures of \(P\) are \(s_{\rm prod}+\beta\) with
+\(\beta\in H^1(P;\Z/2)\), and these \(\beta\) restrict to the classes
+vanishing on \(\partial D^2\). After gluing by
+\(g_{\kappa,\lambda}\), the structures on \(\partial X_0\) that extend
+are thus exactly the \(s_{\rm Lie}+\alpha\) with \(\alpha(\kappa)=1\),
+and the extension is unique because \(H^1(P,\partial P;\Z/2)=0\).
+
+(ii) Surgery on a framed circle is spin exactly when the spin
+structure near the circle is \emph{not} the one induced by the tangent
+vector together with the framing. Indeed, in the notation of the proof
+of Lemma~\ref{lem:spin-framing}, the structure \(s_b\) is not the one
+induced by the product frame of \(S^1\times B^3\): along
+\(S^1\times pt\subset\partial(D^2\times S^2)\) that frame contains
+\((\partial_\theta,\partial_r)\), which turns once relative to a
+constant frame of \(D^2\). Along \(\delta\) the tangent vector and the
+product framing form the frame of \(s_{\rm prod}\). Write
+\(\sigma_\kappa=s_{\rm prod}+\beta\); the surgery is spin if and only
+if \(\beta[\delta]=1\). On the boundary
+\(\beta=\alpha+\kappa^*\), and \([\delta]\) is the class \(\lambda\),
+on which \(\kappa^*\) vanishes. So \(\beta[\delta]=\alpha(\lambda)\).
+
+(iii) If \(\alpha\ne0\) on \(L\), it equals one on exactly two of the
+three nonzero classes of \(L/2L\) and vanishes on their sum
+\(w_\sigma\). If \(\bar\kappa,\bar\lambda\) are those two classes,
+(i) and (ii) show that \(\sigma\) extends over
+\(Z(\kappa,\lambda)=Z^{w_\sigma}\) and identify it with the spin
+surgery; by Theorem~\ref{thm:three}(iii) every primitive \(\kappa\)
+with \(\alpha(\kappa)=1\) occurs. Conversely, if \(\sigma\) extends
+over \(Z(\kappa,\lambda)\) then it extends over a disk bounded by a
+curve of class \(\kappa\) in the part of the solid piece away from the
+surgery, and the computation in (i), which is local near such a disk,
+gives \(\alpha(\kappa)=1\). By Theorem~\ref{thm:rotation} the same
+holds for \(\lambda\). So \(w=\bar\kappa+\bar\lambda=w_\sigma\).
+\end{proof}
+
+In the situation of Section~\ref{sec:hosts}: if \(X=V\) is a host,
+\(\fs\) a spin structure and \(C\subset T\) a circle in the weight
+class, then \(\alpha(\mu)=1\) because \(\fs\) extends over \(V\), and
+the sphere \(\Sigma(V,\fs,\gamma)\) is \(Z^{w}\) with \(w\) the class
+of \(L/2L\) on which \(\alpha\) vanishes. Theorem~\ref{thm:spin-filling}
+then says that \emph{every torus surgery \(V_T(\kappa)\), \(\kappa\in
+L\) primitive with \(\bar\kappa\ne w\), is a host of the same sphere},
+with the core circle as its weight class.
+
+\begin{corollary}[The Gluck twist as a torus surgery]\label{cor:gluck}
+Let \(C\subset X\) be a circle and \(H\subset X\) an embedded solid
+torus meeting \(C\) transversally in one interior point. Let
+\(T'=\partial H\), let \(m'\) be the meridian of \(T'\) in \(X\), and
+let \(c'\) be the boundary of a meridian disk of \(H\), pushed into
+\(\partial\nu T'\) along \(H\). Then for either sign there is a
+diffeomorphism
+\[
+ \Phi\colon X_{T'}(m'\pm c')\to X,
+\]
+the identity outside a neighbourhood of \(H\), with \(\Phi(C)=C\),
+that carries each framing of \(C\) to the other. Consequently
+\[
+ X(C,\varphi+1)\ \cong\ X(C,\varphi)_{T'}(m'\pm c').
+\]
+In a homotopy sphere \(\Sigma\) with a two-sphere \(K\): the Gluck
+twist along \(K\) is the torus surgery with slope \(m'\pm c'\) on a
+torus \(T'\subset\Sigma\setminus K\) obtained from a parallel copy of
+\(K\) by adding a tube, \(c'\) being the belt circle of the tube.
+\end{corollary}
+
+\begin{proof}
+A neighbourhood of \(H\) is \(S^1\times B^3\) with
+\(B^3=D^2\times[-1,1]\), \(H=S^1\times D^2_r\times0\) and
+\(T'=S^1\times U\), where \(U=\partial D^2_r\times0\) is an unknot in
+\(B^3\). Then \(m'\) is the meridian of \(U\) and \(c'\) its longitude
+given by the disk, so \(X_{T'}(m'\pm c')\) is \(X\) with
+\(S^1\times B^3\) replaced by the product of \(S^1\) with the Dehn
+surgery on \(U\) of slope \(m'\pm c'\). Let \(\tau\) be the twist of
+\(B^3\setminus\nu U\) along the disk \(D^2_r\times0\): cut along the
+disk, turn once, reglue. It is the identity near \(\partial B^3\) and,
+for the direction of turning fixed by the sign, carries \(m'\pm c'\)
+to \(m'\). So \(\mathrm{id}\times\tau\) extends over the solid tori to
+\(\Phi\). Isotope \(C\) to meet the neighbourhood in
+\(\{\theta_0\}\times0\times[-1,1]\). The twist fixes this arc
+pointwise and turns its normal planes once as the arc crosses the
+disk, which is the generator of \(\pi_1SO(3)\). This gives \(\Phi\).
+The surgeries on \(T'\) and on \(C\) have disjoint supports, so
+\(X(C,\varphi)_{T'}(m'\pm c')=X_{T'}(m'\pm c')(C,\varphi)\cong
+X(C,\varphi+1)\). In \(\Sigma\) the solid torus \(H\) is punctured by
+the surgery on \(C\), and \(T'\) together with a parallel copy of the
+belt sphere bounds the punctured solid torus; so \(T'\) is that copy
+with a tube whose belt circle is \(c'\).
+\end{proof}
+
+\begin{remark}
+This is Iwase's theorem that a Gluck twist is a logarithmic transform
+of multiplicity one on a torus obtained from the sphere by a tube
+\cite{Iwase1988DehnSurgery}, as quoted in
+\cite[Theorem~1.9]{NaylorSchwartz2022GluckRollSpun}. When \(H\) is the
+product of a meridian disk of the slice with the circle factor in a
+chart of a torus through \(C\), so that \(T'=c'\times S^1_v\) with
+\(c'\) a curve of class \(\mu\) in the slice, the corollary is also a
+consequence of Theorem~\ref{thm:three}: in the solid torus \(Y_a\)
+with meridian \(a\) the curve \(c'\) is parallel to the core, the Dehn
+surgery on it with slope \(m'\pm c'\) gives the solid torus with
+meridian \(a\pm\mu\) and leaves the core with its push-off \(\mu\), so
+\(Z(a\pm\mu,\mu)=Z(a,\mu)_{T'}(m'\pm c')\), and the two sides have
+classes \(\bar a\) and \(\bar a+\bar\mu\) in \(L/2L\).
+\end{remark}
+
+\section{Circle actions}\label{sec:actions}
+
+Let \(S^1\) act smoothly and effectively on a closed four-manifold
+\(V\). By the slice theorem an orbit \(C\) with finite isotropy
+\(\Z_m\), \(m\ge1\), has an invariant neighbourhood
+\[
+ N=S^1\times_{\Z_m}B^3,\qquad(\theta\varepsilon^{-1},R(\varepsilon)y)\sim(\theta,y),
+ \quad\varepsilon=e^{2\pi i/m},
+\]
+where \(R(\varepsilon)\) is the rotation of \(B^3\) through
+\(2\pi k/m\) about an axis, with \(\gcd(k,m)=1\) because the action is
+effective and preserves orientation. The action is
+\(t\cdot[\theta,y]=[t\theta,y]\).
+
+\subsection{Invariant circles}
+
+\begin{lemma}\label{lem:equivariant}
+Let \(C\) be an orbit with finite isotropy. For both framings
+\(\varphi\) of \(C\), the action on \(V\setminus\operatorname{int}N\)
+extends to a smooth effective circle action on \(V(C,\varphi)\).
+\end{lemma}
+
+\begin{proof}
+Write \(S^2=\{(\zeta,h)\in\C\times\R:\lvert\zeta\rvert^2+h^2=1\}\) and
+let \(R\) rotate \(\zeta\). For an integer \(q\) with
+\(q\equiv k\pmod m\) the map
+\[
+ F_q\colon N\to S^1\times B^3,\qquad[\theta,y]\mapsto(\theta^m,\ \theta^q\cdot y)
+\]
+is well defined, because \((\theta\varepsilon^{-1})^q\varepsilon^k=\theta^q\),
+and it is a diffeomorphism carrying \(C\) to the core. It is
+equivariant for the action
+\(t\cdot(w,\zeta,h)=(t^mw,t^q\zeta,h)\), which extends to
+\(D^2\times S^2\) by the same formula and is effective since
+\(\gcd(m,q)=1\). The framings defined by \(F_q\) and \(F_{q+m}\)
+differ by \(\hat\rho\), since
+\(F_{q+m}F_q^{-1}(w,y)=(w,w\cdot y)\). So \(q=k\) and \(q=k+m\) give
+the two framings.
+\end{proof}
+
+\begin{theorem}[Recognition; uses an import]\label{thm:recognition}
+Let \((V,\fs,\gamma)\) be a case. If \(\gamma\) is the class of an
+orbit, as an embedded circle, of a smooth effective circle action on
+\(V\), then
+\(\Sigma(V,\fs,\gamma)\) is diffeomorphic to \(S^4\), for both spin
+structures \(\fs\).
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:isotopy} we may take the orbit as the circle of the
+surgery; it has finite isotropy because its class is not trivial. By
+Lemma~\ref{lem:equivariant} the sphere carries a smooth effective
+circle action. \emph{Import:} a closed simply connected smooth
+four-manifold with a smooth effective circle action is diffeomorphic to
+a connected sum of copies of \(S^4\), \(\pm\mathbb{CP}^2\) and
+\(S^2\times S^2\) \cite{Fintushel1976Circle,Pao1978Nonlinear},
+\cite[Theorem~3.2]{GalazGarciaSearle2014}; the statement rests on the
+three-dimensional Poincar\'e conjecture
+\cite{Perelman2002,Perelman2003Surgery,Perelman2003Extinction}. Since
+\(b_2=0\), the sphere is \(S^4\).
+\end{proof}
+
+\begin{remark}
+The hypothesis is a statement about a conjugacy class. For twist-spun
+knots and their branched generalizations it is the classical fact that
+the knot and its Gluck twist lie in \(S^4\)
+\cite{Zeeman1965Twisting,Gordon1976Knots,Pao1978Nonlinear,Fukuda2018Gluck}.
+On the
+control \(P\times S^1\), with \(P\) the Poincar\'e homology sphere, the
+circle factor is an orbit and \(\chi=0\), but its class is not a weight
+class; surgery gives the spun Poincar\'e sphere, a homology sphere with
+a circle action. Simple connectivity is used only in the import.
+\end{remark}
+
+\subsection{Transverse circles}
+
+Suppose now that the action has no fixed point. The orbit space
+\(O=V/S^1\) is a closed three-orbifold whose singular set is a link
+with cyclic local groups; let \(O^\circ\) be its regular part and
+\(\pi\colon V\to O\) the projection. Over \(O^\circ\) the action is
+free.
+
+\begin{lemma}\label{lem:generic}
+A generic embedded circle in \(V\) is a section over an embedded knot
+\(\ell\subset O^\circ\): it meets each orbit at most once and
+transversally to the orbits.
+\end{lemma}
+
+\begin{proof}
+Tangency to the orbit direction at a point of the circle is a
+condition of codimension three on one parameter. The exceptional
+orbits form a subset of dimension two, so meeting it is a condition of
+codimension two on one parameter. Two points of the circle on one
+orbit is a condition of codimension three on two parameters. A generic
+circle satisfies none of the three.
+\end{proof}
+
+Let \(C\) be a section over \(\ell\) and \(T=\pi^{-1}(\ell)\). The
+bundle is trivial over a tube about \(\ell\), which gives a chart
+\(D^2\times S^1\times S^1\) as in Section~\ref{sec:change} with \(C\)
+the marked curve and the third factor the orbits. The projection
+identifies \(L\) with \(H_1(\partial\nu\ell)\), \(\mu\) with the
+meridian of \(\ell\) and \(a\) with a longitude.
+
+\begin{theorem}[Hosts over the Dehn fillings]\label{thm:fillings}
+Let \((V,\fs,\gamma)\) be a case, let \(V\) carry a smooth effective
+circle action without fixed points, and let \(C\in\gamma\) be a
+section over a knot \(\ell\subset O^\circ\).
+\begin{enumerate}
+\item[\textup{(i)}] For every slope \(\kappa\) on \(\ell\), the torus
+surgery \(V_T(\kappa)\) carries a smooth effective circle action
+without fixed points that extends the action on the exterior and is
+free near the core torus. Its orbit orbifold is the Dehn filling
+\(O(\ell;\kappa)\), and the core circle \(\delta\) is a section over
+the core of the filling.
+\item[\textup{(ii)}] The spin structure \(\fs\) is one on \(\mu\) and
+on exactly one of \(a\), \(a+\mu\) in the sense of
+Theorem~\ref{thm:spin-filling}. For every slope \(\kappa\) with
+\(\alpha(\kappa)=1\),
+\[
+ \Sigma(V,\fs,\gamma)\ \cong\ \Sigma\bigl(V_T(\kappa),\fs_\kappa,[\delta]\bigr).
+\]
+\item[\textup{(iii)}] If for one such \(\kappa\) the class of
+\(\delta\) is the class of an orbit of a smooth effective circle
+action on \(V_T(\kappa)\), then \(\Sigma(V,\fs,\gamma)\cong S^4\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) The gluing \(g_{\kappa,\lambda}\) is the identity in the third
+coordinate, so rotation of the third factor of the solid piece extends
+the action freely, and the orbit space of the solid piece is
+\(D^2\times S^1\) glued to \(\partial\nu\ell\) with meridian
+\(\kappa\). (ii) is Theorem~\ref{thm:spin-filling} for
+\(\sigma=\fs|_{V_0}\), with \(\alpha(\mu)=1\) because \(\fs\) extends
+over \(V=V_T(\mu)\). (iii) follows from (ii) and
+Theorem~\ref{thm:recognition}.
+\end{proof}
+
+The admissible slopes \(p\,a+q\,\mu\) are those with \(p+q\) odd if
+\(\alpha(a)=1\), and those with \(q\) odd if \(\alpha(a)=0\). The two
+spin structures of \(V\) exchange the two rules.
+
+\begin{lemma}[Dihedral and cyclic terminals]\label{lem:dihedral}
+Let \(\Pi\) be a group with \(H_1(\Pi)\cong\Z\) and a central element
+\(h\).
+\begin{enumerate}
+\item[\textup{(i)}] If \(\Pi/\langle h\rangle\) is dihedral of order
+\(2p\) with \(p\) odd, then the commutator subgroup of \(\Pi\) is
+cyclic of order \(p\), \(\Pi\cong C_p\rtimes\Z\) with a generator
+acting by inversion, and all elements of degree one are conjugate.
+\item[\textup{(ii)}] If \(\Pi/\langle h\rangle\) is cyclic, then
+\(\Pi\cong\Z\).
+\end{enumerate}
+Consequently, if \(W\) is a host with a fixed-point-free circle action
+whose orbit orbifold has group \(D_{2p}\), \(p\) odd, and which has an
+exceptional orbit of order two, or whose orbit orbifold has group
+\(\Z_m\) and which has an exceptional orbit of order \(m\), then every
+case with host \(W\) is standard.
+\end{lemma}
+
+\begin{proof}
+(i) Since \(H_1(D_{2p})=C_2\) and \(H_1(\Pi)=\Z\), the image of \(h\)
+in \(H_1(\Pi)\) is twice a generator; in particular \(h\) has infinite
+order and \(\Pi'\cap\langle h\rangle=1\). So \(\Pi'\) maps
+isomorphically onto \(D_{2p}'=C_p\). An element \(t\) of degree one
+maps to a reflection, hence acts on \(C_p\) by inversion, and
+\(\Pi=C_p\rtimes\langle t\rangle\). For \(x,y\in C_p\),
+\(y(tx)y^{-1}=t\,x\,y^{-2}\), and squaring is onto \(C_p\).
+(ii) \(\Pi\) is generated by \(h\) and one further element, so it is
+abelian. For the consequence, let \(h\) be the class of a principal
+orbit, which is central, and \(e\) the class of the exceptional orbit;
+then \(e^2=h^{\pm1}\) in the first case and \(e^m=h^{\pm1}\) in the
+second, so \(e\) has degree \(\pm1\). By (i) or (ii) every weight class
+is the class of \(e\), and Theorem~\ref{thm:recognition} applies.
+\end{proof}
+
+The case \(p=3\) of (i) is the argument of the program's recognition of
+one prism sphere at order seventeen
+\cite{Baker2026MarkedCutCalculations}; Jab\l{}onowski states the
+dihedral case for odd \(p\) and uses the cyclic case at order seven
+\cite{Jablonowski2026Prism}.
+
+\begin{proposition}[A second action]\label{prop:second-action}
+In the situation of Theorem~\ref{thm:fillings}, let \(D'\subset\lvert
+O\rvert\) be an embedded disk whose boundary \(\beta'\) lies in
+\(O^\circ\) away from \(\ell\), which meets \(\ell\) transversally in
+one point and meets the singular set in at most one point,
+transversally, with local group of order \(b\) (put \(b=1\) if there
+is none). Then \(H=\pi^{-1}(D')\) is a solid torus meeting \(C\) once,
+and for either sign the manifold \(V'=V_{T'}(m'\pm c')\) of
+Corollary~\ref{cor:gluck}
+\begin{enumerate}
+\item[\textup{(i)}] carries a fixed-point-free circle action, equal to
+the given one outside \(\nu T'\) and free on the new piece, with orbit
+orbifold \(O'=O(\beta';\,m_{\beta'}\pm b\,\lambda_{D'})\), where
+\(\lambda_{D'}\) is the longitude induced by \(D'\); the \(b\)-fold
+twist along \(D'\) is a diffeomorphism of orbifolds \(O'\to O\), and it
+carries \(\ell\) to the knot \(\ell_b\) obtained from \(\ell\) by \(b\)
+full twists about the singular arc through \(D'\) (for \(b=1\), to
+\(\ell\) with its longitude changed by one);
+\item[\textup{(ii)}] is diffeomorphic to \(V\) by the diffeomorphism
+\(\Phi\) of Corollary~\ref{cor:gluck}, which is supported near \(H\),
+fixes \(C\) and turns its framing once.
+\end{enumerate}
+Hence \(V\) carries a second circle action, with orbit orbifold
+\(O'\), for which \(C\) is again a section over \(\ell\). For the spin
+structure \(\Phi^*\fs\) of \(V'\), which gives the same sphere as
+\(\fs\), the functional of Theorem~\ref{thm:spin-filling} in the
+unchanged chart around \(T\) is \(\alpha+a^*\), where \(a^*(a)=1\) and
+\(a^*(\mu)=0\). So a slope \(p\,a+q\,\mu\) with \(p\) odd is admissible
+for a given sphere over \(O'\) exactly when it is not admissible over
+\(O\), and a slope with \(p\) even is admissible over both or over
+neither.
+\end{proposition}
+
+\begin{proof}
+\(H\) is a fibred solid torus whose core is the orbit over
+\(D'\cap\operatorname{Sing}(O)\), of multiplicity \(b\). A meridian
+disk of \(H\) projects to \(D'\) with degree \(b\), so \(c'\) projects
+to \(b\,\lambda_{D'}\) and \(m'\pm c'\) to \(m_{\beta'}\pm b\lambda_{D'}\).
+In a basis \((m',c',e)\) of \(H_1(\partial\nu T')\), with \(e\) a
+longitude of \(H\), a principal orbit has class \(be+\beta c'\) with
+\(\gcd(b,\beta)=1\). The quotient of \(\Z^3\) by \(m'\pm c'\) and
+\(be+\beta c'\) is \(\Z\), so these two classes span a direct summand
+and the solid piece can be parametrized with \(\partial D^2\) going to
+\(m'\pm c'\) and the last factor to the orbits; this proves the first part of
+(i) as in Theorem~\ref{thm:fillings}(i). The \(b\)-fold twist of
+\(\lvert O\rvert\setminus\nu\beta'\) along \(D'\), centred at the
+singular point, preserves the singular set and, for the direction of
+turning fixed by the sign, carries \(m_{\beta'}\pm b\lambda_{D'}\) to
+\(m_{\beta'}\); so it extends over the filling to a diffeomorphism of
+orbifolds \(O'\to O\), and it twists \(\ell\), which crosses \(D'\)
+once, \(b\) times about the singular arc. (ii) is
+Corollary~\ref{cor:gluck}. For the last assertion, the torus \(T\) and
+its chart lie outside \(\nu T'\). The diffeomorphism \(\Phi\) is the
+identity near a meridian circle of \(T\) chosen away from \(H\), and it
+turns the framing of the push-off of \(C\) of class \(a\) once, as it
+does for \(C\). Hence \(\Phi^*\fs\) and \(\fs\) differ on \(a\) and
+agree on \(\mu\), and
+\(\alpha'(p\,a+q\,\mu)=\alpha(p\,a+q\,\mu)+p\).
+\end{proof}
+
+For \(b=1\) nothing is gained: the knot is the same and the change of
+\(\alpha\) is absorbed by the change of its longitude. For \(b=2\) the
+knot \(\ell_2\subset O\) is \(\ell\) twisted twice around the singular
+arc, in general a different knot with different fillings, and its
+fillings \(a+q\mu\), with the longitude carried along by the twist,
+serve the spin structure that the fillings of \(\ell\) with the same
+\(q\) do not. This is the step by which the
+candidate recognition of the second prism sphere at orders seventeen
+and eleven proceeds. The candidate is recorded in the repository's
+program review of 3~December 2026 and has not been replayed.
+
+\section{Spherical cases}\label{sec:spherical}
+
+\subsection{Isometries of the three-sphere}
+
+Let \(S^3\) be the unit quaternions. The map sending \((l,r)\in
+S^3\times S^3\) to \(x\mapsto lxr^{-1}\) is a surjection onto
+\(SO(4)\) with kernel \(\pm(1,1)\). We write elements of \(SO(4)\) as
+pairs. We use the groups \(Q_8=\{\pm1,\pm i,\pm j,\pm k\}\); the binary
+tetrahedral group \(T^*\) generated by \(Q_8\) and
+\(\omega=\tfrac12(1+i+j+k)\); the binary octahedral group
+\(O^*\supset T^*\), generated by \(T^*\) and \((1+i)/\sqrt2\); the
+binary icosahedral group \(I^*\); the cyclic groups
+\(C_m\subset S^1=\{e^{i\theta}\}\); and
+\(D^*_{4n}=C_{2n}\cup jC_{2n}\). For \(k\ge2\) let \(T^*_k\) be the
+group generated by \(Q_8\times1\) and \((\omega,e^{2\pi i/3^k})\), of
+order \(8\cdot3^k\), and let \(T^*_1=T^*\times1\).
+
+\begin{lemma}\label{lem:fixed}
+An element \((l,r)\ne\pm(1,1)\) has a fixed point on \(S^3\) if and
+only if \(\re l=\re r\). Its fixed set is then a great circle.
+\end{lemma}
+
+\begin{proof}
+\(lxr^{-1}=x\) means \(l=xrx^{-1}\), and two unit quaternions are
+conjugate exactly when their real parts agree. If \(\re l=\re r=\pm1\)
+then \((l,r)=\pm(1,1)\). Otherwise the solutions \(x\) form a coset of
+the centralizer of \(r\), a circle.
+\end{proof}
+
+\subsection{The cases}
+
+\begin{definition}
+A \emph{spherical case} is a pair \((G,g)\) in which \(G\subset
+SO(4)\) is a finite subgroup whose commutator subgroup \(K=[G,G]\)
+acts freely on \(S^3\), and \(g\in G\) satisfies \(\nc{g}=G\). Then
+\(G/K\) is cyclic of some order \(d\), generated by \(g\). Let
+\(\chi\colon G\to\R/\Z\) be the homomorphism with kernel \(K\) and
+\(\chi(g)=1/d\). The \emph{host} is
+\[
+ W(G,g)=(S^3\times\R)\big/\bigl\{(x,\theta)\sim(hx,\theta+\chi(h)+k)\bigr\},
+\]
+the quotient by the group \(\tilde G\) of pairs \((h,\tau)\),
+\(\tau\in\R\) reducing to \(\chi(h)\). It is the mapping torus of the
+isometry of \(S^3/K\) induced by \(g\), it carries the circle action by
+translation of \(\theta\), with orbit orbifold \(S^3/G\), and the class
+of \((g,1/d)\) is its \emph{weight class}.
+\end{definition}
+
+\(\tilde G\) acts freely because \(K=\ker\chi\) does. Every
+diffeomorphism of a spherical three-manifold is isotopic to an
+isometry \cite{BamlerKleiner2019Contractibility}, which may be taken of
+finite order because every component of a compact Lie group contains
+elements of finite order. So the hosts \(W(G,g)\) are, up to
+diffeomorphism, the mapping tori of spherical three-manifolds that are
+hosts, and as \(g\) runs through its coset of \(K\) the classes above
+are their weight classes of degree one
+(Proposition~\ref{prop:mapping-tori}(i)).
+
+\begin{proposition}\label{prop:weight}
+Let \(G\subset SO(4)\) be finite, \(K\) a normal subgroup acting
+freely with \(G/K\) cyclic generated by \(gK\), and form \(W\) and
+\(t=(g,1/d)\) as above. Then \(t\) is a weight element of
+\(\pi_1(W)=\tilde G\) if and only if \(\nc g=G\) and \(K=[G,G]\).
+\end{proposition}
+
+\begin{proof}
+\(\tilde G=K\rtimes\langle t\rangle\), and \(\tilde G\to G\) is onto
+with central kernel generated by \((1,1)\). If \(t\) is a weight
+element, its image \(g\) is one for \(G\), and
+\(H_1(\tilde G)=\Z\oplus K/[G,G]\) is generated by \(t\), so
+\(K=[G,G]\). Conversely, if \(\nc g=G\) then \(\tilde G=\nc t\cdot
+\langle(1,1)\rangle\), so \(\tilde G/\nc t\) is abelian, hence a
+quotient of \(H_1(\tilde G)/\langle t\rangle=K/[G,G]=1\).
+\end{proof}
+
+\begin{theorem}[Fixed type]\label{thm:fixed}
+Let \((G,g)\) be a spherical case. Suppose there is a closed
+one-parameter subgroup \(\{z_s\}\) of the centralizer of \(G\) in
+\(SO(4)\) and an element \(z=z_{s_0}\) of finite order such that
+\(gz\) has a fixed point on \(S^3\). Then the weight class of
+\(W(G,g)\) is the class of an orbit of a smooth effective circle
+action, and both spheres of the case are diffeomorphic to \(S^4\).
+\end{theorem}
+
+\begin{proof}
+The flow \(\Psi_\tau(x,\theta)=(z_{-ds_0\tau}\,x,\theta+\tau)\) on
+\(S^3\times\R\) commutes with \(\tilde G\) and descends to \(W\). It
+is periodic there, because \(\Psi_1\) acts on \(W\) as
+\(z_{s_0}^{-d}\) on the first factor and \(z_{s_0}\) has finite order;
+so it defines
+a smooth circle action, which we make effective by dividing by its
+kernel. Let \(x_0\) be fixed by \(gz_{s_0}\); then
+\(z_{-s_0}x_0=gx_0\), so
+\(\Psi_{1/d}(x_0,0)=(gx_0,1/d)=t\cdot(x_0,0)\). The orbit of the image
+of \((x_0,0)\) closes first at time \(1/d\), because points of the
+orbit of \((x_0,0)\) under \(\tilde G\) have \(\theta\in\tfrac1d\Z\),
+and it represents \(t\). Theorem~\ref{thm:recognition} applies.
+\end{proof}
+
+A spherical case is of \emph{fixed type} if it satisfies the
+hypothesis of Theorem~\ref{thm:fixed}, with \(z=1\) allowed, and of
+\emph{free type} otherwise. When the centralizer of \(G\) is finite,
+fixed type means that \(g\) itself has a fixed point.
+
+\subsection{Classification}
+
+\begin{theorem}[Spherical cases]\label{thm:classification}
+For the groups \(K\) and elements \(g=(l,r)\) of the following table,
+\(G=\langle K,g\rangle\) with \(g\) is a spherical case, the weight
+classes of degree one in the coset \(gK\) are as stated, and the type
+is as stated. Here \(n\) is odd, prime to \(3\) in the rows with
+\(T^*_k\) and prime to \(15\) in the rows with \(I^*\).
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\(K\) & \(g=(l,r)\) & classes in \(gK\), by \(\re l\) & type\\
+\midrule
+\(1\) & generator of cyclic \(G\) & one & fixed\\
+cyclic of order \(n\ge3\) & inverts \(K\) & one & fixed\\
+\(Q_8\times1\) & \((\omega,r)\) & \(\pm\tfrac12\) & fixed\\
+\(T^*\times1\) & \(l\in O^*\setminus T^*\) & \(0,\ \pm\tfrac1{\sqrt2}\) & fixed\\
+\(I^*\times1\) & \(l\in I^*\) noncentral & seven & fixed\\
+\(Q_8\times C_n\), \(n\ge3\) & \((\omega,j)\) & \(\pm\tfrac12\) & free \((P_n)\)\\
+\(T^*_k\cdot C_n\), \((k,n)\ne(1,1)\) & \((l,j)\), \(l\in O^*\setminus T^*\) &
+ \(0\); \(\pm\tfrac1{\sqrt2}\) & fixed; free \((T_{k,n})\)\\
+\(I^*\times C_n\), \(n\ge7\) & \((l,j)\), \(l\) noncentral &
+ \(0\); \(\pm\tfrac12\); \(\pm\cos\tfrac\pi5\); \(\pm\cos\tfrac{2\pi}5\) &
+ fixed; free \((I_3,I_5,I_5')\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the last three rows conjugation by \((1,i)\) normalizes \(G\) and
+exchanges the classes with \(\re l\) and \(-\re l\).
+
+\emph{Import.} Every spherical case is conjugate in \(O(4)\), up to
+replacing \(g\) by its inverse, to one in the table: by Hillman's list
+of the finite commutator subgroups of two-knot groups
+\cite[Theorem~15.13]{Hillman2002FourManifolds} and the classical
+classification of the finite groups acting freely and linearly on
+\(S^3\), the group \(K\) is one of those listed.
+\end{theorem}
+
+\begin{proof}
+\emph{The first five rows.} A finite cyclic \(G\) lies in a maximal
+torus, which centralizes it and contains \(g^{-1}\) on one of its
+circle subgroups. Let \(K\) be cyclic of odd order \(n\ge3\), generated
+by \(k=(e^{i\alpha},e^{i\beta})\) after conjugation. The order is odd
+because an automorphism of a cyclic group of even order has
+coinvariants. Since \(gkg^{-1}\in K\) and conjugation preserves real
+parts, \(g=(l,r)\) sends each of \(e^{i\alpha}\), \(e^{i\beta}\) to
+itself or to its inverse. For \(K=[G,G]\) the element \(g\) must act on
+\(K\) without coinvariants. If \(g\) fixed a component other than
+\(\pm1\), the projection of \(K\) to that component modulo \(\pm1\)
+would be a nontrivial quotient on which \(g\) acts trivially. So \(g\)
+inverts \(K\),
+\(l\in jS^1\) unless \(e^{i\alpha}=\pm1\), and \(r\in jS^1\) unless
+\(e^{i\beta}=\pm1\). If
+both lie in \(jS^1\) then \(\re l=\re r=0\) and \(g\) has a fixed
+point. If \(e^{i\alpha}=\pm1\), then \(r\in jS^1\), the left circle
+through \(l\) centralizes \(G\), and it contains an element \(l'\) of
+finite order with \(\re(ll')=0\); similarly in the other case. The
+coset \(gK\) is one \(K\)-class, since \(k'gk'^{-1}=gk'^{-2}\). For
+\(K=Q_8\times1\), \(T^*\times1\) and \(I^*\times1\) the right
+component \(r\) is any element of finite order, the circle of right
+multiplications through \(r\) centralizes \(G\), and it contains an
+element \(r'\) of finite order with \(\re(rr')=\re l\). The conditions
+on \(l\) are those for \(\nc g=G\) and \(K=[G,G]\), as in the
+remaining rows, and the classes in \(gK\) are the conjugacy classes of
+the left components.
+
+\emph{The prism row.} \(K=Q_8\times C_n\) acts freely by
+Lemma~\ref{lem:fixed}: the real parts on the left are \(0,\pm1\) and
+on the right \(\cos(2\pi m/n)\), which is \(\pm1\) only at the identity
+and never \(0\) since \(n\) is odd. The preimage of \(K\) in
+\(S^3\times S^3\) is \(Q_8\times C_{2n}\), with normalizer
+\(O^*\times(S^1\cup jS^1)\). An element \((l,r)\) of the normalizer
+makes \(K\) the commutator subgroup of \(\langle K,(l,r)\rangle\) only
+if it acts without coinvariants on \(K^{\rm ab}=(\Z/2)^2\times\Z/n\):
+on \((\Z/2)^2\) this forces \(l\) to have order three modulo \(Q_8\),
+that is \(l\in T^*\setminus Q_8\), and on \(\Z/n\) it forces
+\(r\in jS^1\), which acts by inversion. Conversely for such \((l,r)\)
+the quotient of \(K\) by the normal closure of the commutators with
+\(g\) is a perfect quotient of a solvable group, hence trivial, so
+\(K=[G,G]\), and \(G/\nc g\) is perfect and solvable, so \(\nc g=G\).
+Conjugation by \((1,e^{i\theta})\) centralizes \(K\) and moves \(r\)
+along \(jS^1\), so we may take \(r=j\); replacing \(g\) by its inverse
+we may take \(l\in\omega Q_8\). The coset \(\omega Q_8\) consists of
+the four conjugates of \(\omega\) under \(Q_8\), with real part
+\(\tfrac12\), and the four conjugates of \(-\omega\). On the right,
+\((1,c')\) conjugates \(jc\) to \(jc\,c'^{-2}\), and squaring is onto
+\(C_n\). So \(gK\) has exactly two \(K\)-conjugacy classes,
+represented by \((\omega,j)\) and \((-\omega,j)\), and
+\((1,i)(\omega,j)(1,i)^{-1}=(\omega,-j)=(-\omega,j)\) in \(SO(4)\).
+Every element of \(gK\) has \(\re l=\pm\tfrac12\) and \(\re r=0\), so
+it acts freely. The centralizer of \(G\) is finite, because the left
+projection of \(G\) is \(T^*\) and the right projection is
+\(D^*_{4n}\).
+
+\emph{The rows with \(T^*_k\).} For \(k=1\) the group is
+\(T^*\times C_n\), free as before. For \(k\ge2\), an element of
+\(T^*_k\cdot C_n\) is \((\omega^aq,\xi^ac)\) with \(\xi=e^{2\pi
+i/3^k}\), \(q\in Q_8\), \(c\in C_n\). Its right real part is
+\(\cos2\pi(an+b3^k)/(3^kn)\). This is never \(0\), it is \(\pm1\) only
+if \(3^k\mid a\) and \(c=1\), when the element is \((\pm q,1)\), and
+it is \(\pm\tfrac12\) only if \(c=1\) and \(3^{k-1}\mid a\), when
+\(\omega^a=\pm1\) and the left real part is \(0\) or \(\pm1\). So the
+group acts freely by Lemma~\ref{lem:fixed}. The same computation at
+\(k=1\) with the twisted generator \((\omega,e^{2\pi i/3})\) produces
+fixed points, which is why \(T^*_1\) is \(T^*\times1\). For \(k\ge2\)
+the left projection of the preimage of \(K\) is \(T^*\), the right
+projection is cyclic, and the two are matched through their quotients
+of order three; the normalizer is therefore
+\((T^*\times S^1)\cup((O^*\setminus T^*)\times jS^1)\). Elements of the
+first part act trivially on the quotient \(\Z/3^k\) of \(K^{\rm ab}\),
+so \(g\in(O^*\setminus T^*)\times jS^1\), which acts on
+\(K^{\rm ab}\) by inversion. For \(k=1\) the normalizer is
+\(O^*\times(S^1\cup jS^1)\), and the absence of coinvariants on
+\(K^{\rm ab}=\Z/3\times\Z/n\) gives the same conclusion. In both cases,
+as in the prism row, \(K=[G,G]\),
+\(\nc g=G\), and we may take \(r=j\). The coset \(gK\) has left
+components running over \(O^*\setminus T^*\) and right components in
+\(jC\) with \(C\) cyclic, so \(\re r=0\) throughout and an element of
+\(gK\) has a fixed point exactly when its left component has order
+four. The elements of \(O^*\setminus T^*\) with a given real part form
+one conjugacy class under \(T^*\), so for \(k=1\), where \(K\) is a
+product, the classes are separated by \(\re l\in\{0,\pm1/\sqrt2\}\).
+For \(k\ge2\) the real part still separates at least three classes,
+and there are exactly three by the standard count: the number of
+\(K\)-classes in the coset \(gK\) equals the number of conjugacy
+classes of \(K\) fixed by conjugation by \(g\), and these are the
+classes of \(1\), of \(-1\) and of the elements of order four, since
+\(g\) inverts the image of a class in \(K^{\rm ab}\), which has odd
+order. The centralizer is finite when \((k,n)\ne(1,1)\).
+
+\emph{The rows with \(I^*\).} \(I^*\times C_n\) acts freely because
+the real parts of \(I^*\) are \(0,\pm\tfrac12,\pm1,\pm\cos\tfrac\pi5,
+\pm\cos\tfrac{2\pi}5\), none of which is \(\cos(2\pi m/n)\) for
+\(n\) prime to \(30\) except at the identity. The normalizer of
+\(I^*\) in \(S^3\) is \(I^*\), and \(r\in jS^1\) as before. Since
+\(I^*\) is perfect, \(K=[G,G]\) holds, and \(\nc g=G\) holds exactly
+when \(l\) is not central, because the normal closure of the
+commutators of \(I^*\) with a noncentral element is \(I^*\). The
+\(K\)-classes of \(gK\) are given by the conjugacy classes of
+\(I^*\), which are separated by the real part, and the element has a
+fixed point exactly when \(\re l=0\).
+\end{proof}
+
+\begin{remark}
+The numbers of weight classes up to the normalizer are \(1\) for
+\(P_n\), \(2\) for the rows with \(T^*_k\) and \(4\) for the rows with
+\(I^*\), in agreement with the weight orbits counted by Hillman
+\cite[p.~305]{Hillman2002FourManifolds}. In the fixed rows the knots
+include two-twist spins of two-bridge, pretzel and Montesinos knots,
+when \(g\) is an involution fixing a circle, and twist spins and
+branched twist spins of torus knots
+\cite{Zeeman1965Twisting,Plotnick1984FiberedKnots,PlotnickSuciu1987};
+these identifications are taken from
+\cite[Chapter~15]{Hillman2002FourManifolds} and were not checked
+against the primary sources. The
+finite statements of the theorem were checked by enumeration for small
+parameters (Appendix~\ref{sec:checks}).
+\end{remark}
+
+\subsection{The prism family}
+
+\begin{proposition}\label{prop:prism}
+Let \(n\ge3\) be odd, \(K_n=Q_8\times C_n\), \(g=(\omega,j)\) and
+\(G_n=\langle K_n,g\rangle\).
+\begin{enumerate}
+\item[\textup{(i)}] \(G_n=(T^*\times D^*_{4n})/\pm(1,1)\), of order
+\(48n\), and \(G_n/K_n\) is cyclic of order six. Every element of the
+coset \(gK_n\) acts freely on \(S^3\). Up to diffeomorphisms of the
+host there is one weight class of degree one, so \(P_n\) consists of
+two cases, one for each spin structure.
+\item[\textup{(ii)}] If \(n\) is prime to three, the singular set of
+the orbit orbifold \(O_n=S^3/G_n\) is a single circle with local group
+of order two, and the underlying space \(\lvert O_n\rvert\) has
+fundamental group \(\Z/3\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) \(g^4=(-\omega,1)\) and \((-1,1)\in K_n\), so \((\omega,1)\in
+G_n\) and then \((1,j)\in G_n\); thus \(G_n\) is the full product. The
+rest is in the proof of Theorem~\ref{thm:classification}.
+
+(ii) By Lemma~\ref{lem:fixed} an element \((l,r)\) of \(G_n\) other
+than the identity has a fixed point only if \(\re l=\re r\in\{0,\pm
+\tfrac12\}\). The right real parts are \(\cos(\pi m/n)\) on
+\(C_{2n}\), which is never \(0\) and is \(\pm\tfrac12\) only if
+\(3\mid n\), and \(0\) on \(jC_{2n}\). So the elements with fixed
+points are the \(6n\) involutions \((l,r)\) with \(l\in\{\pm i,\pm
+j,\pm k\}\), \(r\in jC_{2n}\). They form one conjugacy class:
+\(T^*\) is transitive on \(\{\pm i,\pm j,\pm k\}\); conjugation by
+\(C_{2n}\) has the two orbits \(jC_n\) and \(-jC_n\) on \(jC_{2n}\);
+and \((l,r)=(-l,-r)\). No point is fixed by two of them, since their
+product would have right component in \(C_{2n}\). Hence the singular
+set is connected with local group of order two. The fundamental group
+of the underlying space is the quotient of \(G_n\) by the normal
+subgroup generated by the elements with fixed points. That subgroup
+contains \((i,j)(j,j)^{-1}=(-k,1)\), hence \(Q_8\times1\), and
+\((i,j)(i,jc)^{-1}=(1,c)\), hence \(1\times C_{2n}\); with \((i,j)\),
+which is \(g^3\) modulo \(K_n\), it is the subgroup of index three.
+\end{proof}
+
+By the elliptization theorem
+\cite{Perelman2002,Perelman2003Surgery,Perelman2003Extinction}
+\(\lvert O_n\rvert\) is a lens space with group of order three. In the program's calculations
+\cite{Baker2026MarkedCutCalculations} the section is taken over a
+closed geodesic \(\ell\), the image of the great circle
+\(p_0e^{j\theta}\) with \(\omega p_0=p_0e^{j\pi/3}\), which is a core
+of a Heegaard splitting of \(\lvert O_n\rvert\); the filling along the
+longitude \(a\) with underlying space \(S^3\) has orbifold group
+\(S_3\) at \(n=17\), and Lemma~\ref{lem:dihedral} then shows that the
+sphere for which the slope \(a\) is admissible is standard.
+
+\begin{proposition}[What a dihedral or cyclic filling means]\label{prop:twin}
+In the situation of Theorem~\ref{thm:fillings}, let \(\kappa\) be an
+admissible slope for which the filling \(O(\ell;\kappa)\) is a
+spherical orbifold \(S^3/G'\). Then \(V_T(\kappa)\) is the host
+\(W(G',g')\) of a spherical case, with the class of \(\delta\) as its
+weight class. Moreover:
+\begin{enumerate}
+\item[\textup{(i)}] If \(G'=D_{2p}\) with \(p\) odd, then
+\(V_T(\kappa)\) is the mapping torus of an involution with
+one-dimensional fixed set on the lens space \(S^3/C_p\), and the class
+of \(\delta\) is the class of the section through a fixed point.
+\item[\textup{(ii)}] If \(G'\) is cyclic, then \(V_T(\kappa)\cong
+S^3\times S^1\) and the class of \(\delta\) is the class of the circle
+factor.
+\end{enumerate}
+If \((\mu,\kappa)\) is a basis of \(L\), as for the slopes
+\(\pm a+q\mu\), the belt sphere \(K\) of \(C\) and the belt sphere \(S\)
+of \(\delta\) are embedded spheres in \(\Sigma(V,\fs,\gamma)\) meeting
+transversally in two points.
+\end{proposition}
+
+\begin{proof}
+The class \(h\) of a principal orbit is central and
+\(\pi_1(V_T(\kappa))/\langle h\rangle\) is the orbifold group \(G'\).
+On the corresponding covering of \(V_T(\kappa)\) with group \(G'\) the
+circle acts freely with orbit space \(S^3\), so the covering is
+\(S^3\times S^1\), and \(G'\) acts freely on it by bundle maps over its
+action on \(S^3\). Up to a change of trivialization such an action is
+\((x,\theta)\mapsto(hx,\theta+\chi'(h))\) for a character
+\(\chi'\colon G'\to\R/\Z\): the actions are classified by
+\(H^1(G';\mathrm{Map}(S^3,S^1))\), and since
+\(\mathrm{Map}(S^3,S^1)=\mathrm{Map}(S^3,\R)/\Z\) with
+\(\mathrm{Map}(S^3,\R)\) a real vector space, this group is
+\(H^2(G';\Z)=\mathrm{Hom}(G',\R/\Z)\), represented by constant
+cocycles. So \(V_T(\kappa)\) is the
+quotient of \(S^3\times\R\) by the pairs \((h,\tau)\) with \(\tau\)
+reducing to \(\chi'(h)\); the kernel \(K'\) of \(\chi'\) acts freely
+and \(G'/K'\) is cyclic of some order \(d\). By
+Theorem~\ref{thm:fillings} the manifold \(V_T(\kappa)\) is a host with
+weight class \([\delta]\). A weight class generates \(H_1\), so up to
+inversion \([\delta]\) is the class of \((g',1/d)\) with
+\(\chi'(g')=1/d\), and Proposition~\ref{prop:weight} gives
+\(K'=[G',G']\) and \(\nc{g'}=G'\).
+
+(i) Here \([G',G']=C_p\), \(d=2\) and \(g'\) is a reflection of
+\(D_{2p}\). It is an involution of \(SO(4)\) that is not central. An
+involution \((l,r)\) other than \(-1\) has \(l^2=r^2=-1\), so
+\(\re l=\re r=0\), and by Lemma~\ref{lem:fixed} it is the rotation
+through \(\pi\) about a great circle. By Lemma~\ref{lem:dihedral} the
+weight class is the class of the exceptional orbit of order two, the
+section through a fixed point. (ii) Here \(K'=1\), and the quotient is
+the mapping torus of an isometry of \(S^3\) isotopic to the identity.
+For the last statement, \(\alpha(\mu)=\alpha(\kappa)=1\), so by
+Theorem~\ref{thm:spin-filling} the sphere is
+\(Z^{\bar\mu+\bar\kappa}=Z(\mu,\kappa)=Z(\kappa,\mu)\), and the remark
+after Theorem~\ref{thm:three} applies.
+\end{proof}
+
+\begin{remark}
+In case (i) the sphere \(S\) is, by Zeeman's theorem
+\cite{Zeeman1965Twisting} and Theorem~\ref{thm:correspondence}, up to
+a Gluck twist the two-twist spin of the knot in \(S^3\) whose double branched cover is
+the lens space with the given involution, which is a two-bridge knot
+(from memory: Hodgson and Rubinstein); for \(G'=S_3\) it is the
+two-twist-spun trefoil. In case (ii) \(S\) is the trivial knot. So in
+each instance recognized so far, the prism knot forms a twin, in the
+sense of Montesinos, with a two-twist-spun two-bridge knot or with the
+trivial knot. This remark has not been checked against the sources.
+\end{remark}
+
+\section{Geometry of a spherical case, and the questions of the
+earlier programs}\label{sec:geometry}
+
+\begin{proposition}\label{prop:geometry}
+Let \((G,g)\) be a spherical case with host \(W\), let \(\fs\) be a
+spin structure and \(\Sigma\) the sphere of the case.
+\begin{enumerate}
+\item[\textup{(i)}] For each \(L>0\) the metric \(h_L\) on \(W\)
+induced from the product of the round \(S^3\) with \(\R\), the
+generator of the circle having length \(L\), is locally conformally
+flat with scalar curvature \(6\).
+\item[\textup{(ii)}] \emph{(Uses an import.)} For every circle \(C\) in
+the weight class and every neighbourhood \(U\) of \(C\), the sphere
+\(\Sigma\) carries a metric of positive scalar curvature that equals
+\(h_L\) outside \(U\). In particular \(\Sigma\) has a conformal class
+of positive Yamabe constant.
+\item[\textup{(iii)}] For such a metric the Weyl curvature vanishes
+outside the surgery region \(U'\subset\Sigma\), so
+\(\int_\Sigma\lvert W^+\rvert^2=\int_{U'}\lvert W^+\rvert^2\).
+\item[\textup{(iv)}] \emph{(Uses an import.)} This integral is
+strictly positive for every metric on \(\Sigma\) that equals \(h_L\)
+outside \(U\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) \(S^3\times\R\) is conformal to \(\R^4\setminus0\) by
+\((x,\tau)\mapsto e^\tau x\), and \(\tilde G\) acts by isometries.
+(ii) The surgery on a circle in a four-manifold has codimension three,
+and surgery in codimension at least three preserves positive scalar
+curvature by a construction supported near the surgery
+\cite{GromovLawson1980Surgery}. (iii) is (i). (iv) The signature of
+\(\Sigma\) is zero, so \(\int\lvert W^+\rvert^2=\int\lvert
+W^-\rvert^2\) by the signature formula. If the integral vanished, the
+metric would be locally conformally flat, and since \(\Sigma\) is
+simply connected its developing map would be a conformal
+diffeomorphism onto the round \(S^4\) \cite{Kuiper1949}. The
+restriction to \(\Sigma\setminus U'=W\setminus U\) would then be a
+conformal embedding of \((W\setminus U,h_L)\) into \(S^4\), so the
+conformal holonomy of \(h_L\) on \(W\setminus U\) would be trivial.
+But \(\pi_1(W\setminus U)=\pi_1(W)\), and the holonomy of the class of
+a principal orbit is the dilation by \(e^{L}\).
+\end{proof}
+
+Proposition~\ref{prop:geometry} places the two questions of the earlier
+manuscripts on explicit ground. Their statements, and their status
+there, are as follows: \cite{Baker2026ChiralMaster} asks whether every
+homotopy four-sphere has a positive Yamabe class of chiral Weyl energy
+below \(8\pi^2\) and whether such a sphere is standard, and both are
+open; \cite{Baker2026SelfDualPoleMaster} shows that a zero-free
+self-dual form with a pole of order four recognizes \(S^4\), and the
+existence of one on every homotopy sphere is open.
+
+\begin{problem}[Surgery energy]
+For a spherical case, \(L>0\) and a tubular neighbourhood \(U\) of a
+circle of the weight class, let \(e(L,U)\) be the infimum of
+\(\int_\Sigma\lvert W^+\rvert^2\) over the metrics of positive scalar
+curvature on \(\Sigma\) that equal \(h_L\) outside \(U\). By
+Proposition~\ref{prop:geometry}(iv) every competitor has positive
+energy; whether \(e(L,U)\) itself is positive is part of the problem.
+Estimate \(e(L,U)\) for a case of fixed type, where \(\Sigma=S^4\) and
+the infimum without the constraint is zero. Decide whether, for the
+prism case at \(n=17\), some \(L\) and \(U\) give a value below the
+threshold \(8\pi^2\) of \cite{Baker2026ChiralMaster}, in the
+normalization used there.
+\end{problem}
+
+For a case of fixed type the circle may be taken invariant under the
+circle action of Theorem~\ref{thm:fixed}, and the surgery of
+Lemma~\ref{lem:equivariant} is equivariant, so the problem has a
+symmetry reduction. For a case of free type no orbit is available and
+the tube is around a section over a knot in \(S^3/G\).
+
+\begin{problem}[Pole forms]
+On the sphere of a case of fixed type, with a conformal class as in
+Proposition~\ref{prop:geometry} that is invariant under the extended
+circle action, and a pole at a fixed point of that action, determine
+the zero set of the invariant members of the pole space. In the
+exterior of the tube the conformal structure is flat with holonomy,
+so closed self-dual forms there are closed self-dual forms on a domain
+of flat space that are equivariant under the holonomy.
+\end{problem}
+
+Neither problem is attempted here. They are stated because they pose
+the entry and pole questions on manifolds given by explicit data
+outside one tube: standard spheres for the cases of fixed type, where
+an answer can be checked, and spheres of unknown status for the cases
+of free type.
+
+\section{Status, reduction and descent}\label{sec:status}
+
+\subsection{Status of the spherical cases}
+
+By Theorems~\ref{thm:fixed} and~\ref{thm:classification}, every
+spherical case of fixed type is standard for both spin structures. For
+the free families the record known to this draft is the following.
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}p{0.7\textwidth}@{}}
+\toprule
+Case & Status and source\\
+\midrule
+\(P_7\) & Both spheres standard, through fillings with groups \(S_3\)
+and \(\Z/8\). Stated in \cite{Jablonowski2026Prism}, read at the level
+of the abstract and in part.\\
+\(P_{17}\), \(P_{11}\): the sphere for which \(a\) is admissible &
+Standard. At \(n=17\) through the filling with group \(S_3\): working
+proof with replays in \cite{Baker2026MarkedCutCalculations}; the
+diagram was not rederived here. At \(n=11\) the first master records a
+replayed transfer \cite{Baker2026ChiralMaster}; taken from the program
+review, not re-read for this draft.\\
+\(P_{17}\), \(P_{11}\): the other sphere & Candidate, through fillings
+with groups \(D_{22}\) and \(D_{18}\) after
+Proposition~\ref{prop:second-action}; recorded in the program review of
+3~December 2026. Not replayed.\\
+\(P_n\), \(n=3,5,11,13,19,21,27\) & A fibred knot in \(S^4\) for at
+least one sphere, by constructions of Kanenobu and Teragaito, as
+reported in \cite[p.~305]{Hillman2002FourManifolds}; see also
+\cite{Teragaito1989Twisting}. Not read.\\
+other \(P_n\); \(T_{k,n}\); \(I_3,I_5,I_5'\) & No recognition known to
+this draft. Hillman writes that it is not known whether all fibred
+knots with spherical fibre lie in the standard sphere
+\cite{Hillman2010SolvableTwoKnots}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The smallest free cases outside the prism family are \(T_{2,1}\)
+(\(\lvert G\rvert=144\)), \(T_{1,5}\) (\(240\)) and the three classes
+of \(I^*\times C_7\) (\(1680\)).
+
+\subsection{Reduction and descent}
+
+Say that a spherical case \((G,g,\fs)\) \emph{reduces} to
+\((G',g',\fs')\) if there are a knot \(\ell\subset(S^3/G)^\circ\) under
+a section in the weight class and an admissible slope \(\kappa\) such
+that \(O(\ell;\kappa)\) is the spherical orbifold \(S^3/G'\), the host
+\(V_T(\kappa)\) is \(W(G',g')\) and the core class is its weight class.
+By Theorem~\ref{thm:fillings} the two cases then have the same sphere.
+
+\begin{proposition}[Descent in the spherical format]\label{prop:descent}
+Suppose every spherical case of free type reduces to a spherical case
+of smaller order \(\lvert G'\rvert<\lvert G\rvert\). Then the sphere of
+every spherical case is diffeomorphic to \(S^4\).
+\end{proposition}
+
+\begin{proof}
+Induction on \(\lvert G\rvert\), with Theorem~\ref{thm:fixed} for the
+cases of fixed type; this is Proposition~\ref{prop:endings}(c).
+\end{proof}
+
+Every reduction recorded above lowers the order: from \(816\) to
+\(6\) at \(n=17\), and from \(336\) to \(6\) and to \(8\) at \(n=7\).
+Whether reductions exist in general is open. When the exterior
+of \(\ell\) in \(S^3/G\) is hyperbolic, all but finitely many of its
+fillings are hyperbolic \cite{Thurston1980GeometryTopology}, so each
+knot offers finitely many spherical fillings. On the other hand the
+knot \(\ell\) may be any knot in the regular part that represents the
+image of the weight class in the orbifold group
+(Lemma~\ref{lem:generic}), and Proposition~\ref{prop:second-action}
+relates the knots that serve the two spin structures. For each bound on the order the hypothesis of
+Proposition~\ref{prop:descent} concerns finitely many cases, and for
+each case a search over the knots of one explicit orbifold.
+
+\subsection{Problems}
+
+\begin{enumerate}
+\item Replay the candidate at orders seventeen and eleven, and
+determine for which odd \(n\) the longitude filling of the geodesic
+core has group \(S_3\).
+\item Find a reduction for one case of each of \(T\), \(I_3\), \(I_5\),
+\(I_5'\), or a reason why none exists. A family in which reduction is
+obstructed for a structural reason would be the most concrete
+candidate for an exotic sphere that this program has.
+\item Compute the surgery energy of Section~\ref{sec:geometry} on a
+case of fixed type and on \(P_{17}\).
+\item Extend the classification to hosts that are mapping tori of
+flat, nilpotent and solvable three-manifolds, where the weight orbits
+are known \cite{Hillman2002FourManifolds,Hillman2010SolvableTwoKnots}.
+The hosts of the Cappell--Shaneson spheres carry no circle action, and
+the moves there are of a different kind.
+\item Give certificates and formal statements for the finite parts of
+Theorem~\ref{thm:classification} and Lemma~\ref{lem:dihedral}.
+\end{enumerate}
+
+\paragraph{Limits.}
+The spherical class is a small part of the problem. A host is in
+general an arbitrary four-manifold with the homology of
+\(S^1\times S^3\) and a group of weight one, and no theorem bounds the
+complexity of the hosts of a homotopy sphere. Nothing in this paper
+bears on the existence of a host with structure for an arbitrary
+sphere.
+
+\appendix
+\section{Supporting checks}\label{sec:checks}
+
+The finite statements of Theorem~\ref{thm:classification} and
+Proposition~\ref{prop:prism}(i) were checked by enumerating the groups
+as pairs of quaternions in floating-point arithmetic, with elements
+identified at tolerance \(10^{-6}\). For \(P_n\) with
+\(n=3,5,\dots,17\) the enumeration returns \(\lvert G\rvert=48n\),
+\(\lvert K\rvert=8n\), \([G,G]=K\) acting freely, \(G/K\) of order six,
+\(\nc g=G\), and two classes in \(gK\), both free, and it
+confirms that \((1,i)\) normalizes \(G\). For \(T_{1,n}\) with \(n=5,7,11\), \(T_{2,1}\) and
+\(T_{2,5}\) it returns three classes in \(gK\), with real parts \(0\)
+(fixed) and \(\pm1/\sqrt2\) (free), and it confirms that the twisted
+embedding at \(k=1\) does not act freely. For \(I^*\times C_n\) with
+\(n=7,11\) it returns nine classes, of which the two with central
+\(l\) are not weight classes, one is fixed and six are free. The
+script and its output are in the repository under
+\texttt{papers/master-3/numerics/claude/spherical\_cases}. This is an
+exhaustive enumeration for the listed parameters and not a formal
+certificate. The group computations behind the candidate of
+Section~\ref{sec:status} are in the numerics of the program review of
+3~December 2026 and were not rerun.
+
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

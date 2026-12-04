@@ -1,0 +1,11 @@
+# Supporting computations — Third master
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted.
+
+The computations in this folder support the [manuscript](../manuscript/README.md). None of them is a step of a proof. Each folder keeps its script, the output of the run that is quoted, and a note that says what kind of check it is.
+
+| Folder | What is checked | Kind of check | Kept output |
+| --- | --- | --- | --- |
+| [claude/spherical_cases](claude/spherical_cases/README.md) | The finite statements of Theorem 6.4 and Proposition 6.5(i) of the manuscript for small parameters: orders, commutator subgroups, freeness, normal generators and the classes in the weight coset | Exhaustive enumeration of each group in floating-point arithmetic. A machine check of finite statements. It is not an independently checked certificate and not a proof for general parameters | [runs/spherical_cases.txt](claude/spherical_cases/runs/spherical_cases.txt) |
+
+Scripts use the Python standard library and are run with `python3 -B`. Numbers quoted in the manuscript and in the [register](../research-progress/REGISTER.md) are taken from the kept outputs. The group computations behind the candidate recognition at orders seventeen and eleven belong to the [program review of 3 December](../../master-2/reviews/claude/PROGRAM_REVIEW_20261203.md) and its [numerics](../../master-2/numerics/claude/program_review_20261203/README.md). They were not rerun for this draft.

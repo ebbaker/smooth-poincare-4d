@@ -1,0 +1,39 @@
+# Repository tools on this branch · SP4-FTK
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session, at repository baseline `03d016df`. Uncommitted. A setup note. Nothing in it was run, and it activates nothing.
+
+**Why this note exists.** On 4 December 2026 the author asked that the tools built in the other parts of the repository be used in the third series, because they give the best chance of a result that is not already in the literature. The [third master](../../../../../master-3/README.md) leads the work in one sequence. Section 5 of its [overview](../../../../../master-3/research-overview/OVERVIEW.md) has the matrix of tools and cases, and Stage B of its [plan](../../../../../master-3/research-plan/PLAN.md) has the tasks. This note says what that means for the family `SP4-FTK`, task by task.
+
+**Evidence level of the tools.** The first addendum of the [program review of 3 December](../../../../../master-2/reviews/claude/PROGRAM_REVIEW_20261203.md) found that every change in the status of an input of the earlier series came from topology, and that those changes share one form: surgery on a circle in an intermediate manifold whose structure is known. The two-stage equivariant surgery of the tube investigation is the tool behind the prism results (Repo, working proof with replays). The energy and pole tools have not recognized an input. The certificate practice and the formal edition check statements and do not find them.
+
+## Rules for the lead of this branch
+
+1. In FTK-B01 the lead records, for each E task, the tool it uses, or one sentence saying why none applies.
+2. A tool is run first on a case whose answer is known, the calibration named below, and its prediction is written in the register before the run.
+3. A tool is used under its owner's rules. Its result returns to the owner by handoff, and this branch does not write in the owner's register.
+4. A use counts only if it changes the status of a case, or shows with a recorded reason that the tool cannot act at this scope. Rewriting a case in the language of a tool is not a result (entry 5 of the [list of traps](../../../../../../AVOID.md)).
+
+## Tools with a definite use
+
+| Tool, and where it lives | What it needs from this branch | Task that uses it | Calibration | What would count as a result |
+| --- | --- | --- | --- | --- |
+| **Two-stage equivariant surgery and orbit presentations.** [E39](../../../../../investigations-1/08_cut_geometry_and_chirality/03_tubes_and_exteriors/notes/E39_PRISM_FILLINGS.md), [E70](../../../../../investigations-1/08_cut_geometry_and_chirality/03_tubes_and_exteriors/notes/E70_EQUIVARIANT_SURGERY.md), [E76](../../../../../investigations-1/08_cut_geometry_and_chirality/03_tubes_and_exteriors/reviews/E76_RECOGNITION_TRANSFER.md), Appendix A of the [program review](../../../../../master-2/reviews/claude/PROGRAM_REVIEW_20261203.md) | A diagram of the orbit orbifold with the knot under the section | FTK-E01, FTK-E02, FTK-E03; in the master, SP4-M3-E04, B02 and E05 | The sphere at order seventeen that E76 recognizes. A disk in the regular part must reproduce E76's framing rule (Proposition 5.6 of the [manuscript](../../../../../master-3/manuscript/README.md) with \(b=1\)) | A reduction of a free case to a case of fixed type; a statement for the prism family at all odd orders; the first reduction in the families T or I, for which no published treatment was found |
+| **The Wirtinger engine from coordinates and the group scripts.** [Numerics of the program review](../../../../../master-2/numerics/claude/program_review_20261203/README.md) | Coordinates in \(S^3\) of the fixed circles of \(G\) and of the knot, from the quaternion description of Section 6 of the manuscript: the singular set is the image of the circles \(\{x:lx=xr\}\) for the elements with equal real parts | FTK-E02, FTK-E05; SP4-M3-E05 | Recover the diagram of E70 and the group of order 816 at order seventeen from coordinates alone | Diagrams that are derived and not assumed for \(T_{2,1}\), \(T_{1,5}\) and \(I^*\times C_7\), with the orbifold groups of their fillings |
+| **The class table.** Theorem 6.4 of the manuscript and its [enumeration](../../../../../master-3/numerics/claude/spherical_cases/README.md) | Nothing | FTK-E05, which becomes a check of that table | The rows the enumeration covers | The table confirmed against Hillman's Section 15 and against Plotnick and Suciu, or its first wrong row |
+| **Annulus exchange, compressed-cut and PHI obstructions.** [Local transfer review](../../../../../master-2/reviews/M2CUT_LOCAL_TRANSFER_20261203.md) | A fixed torus in a host | FTK-B02; SP4-M3-E01 | The prism torus at order seventeen, where the family of slopes on a fixed regular torus is exhausted | Agreement with the three fillings of Theorem 4.3, which say what a fixed torus can do. A change of status must then come from a change of knot, as in Proposition 5.6 |
+| **Chiral Weyl energy.** [First master](../../../../../master/README.md), [entry](../../../../../investigations-1/07_positive_subcritical_entry/README.md), [attainment](../../../../../investigations-1/06_bour_flow_and_fixed_type_attainment/README.md) | The metric of Proposition 7.1: conformally flat with positive scalar curvature outside a tube | FTK-E06; SP4-M3-E06 | A case of fixed type, where the sphere is standard and the unconstrained infimum is zero | The energy of the surgery region for the prism sphere at order seventeen, compared with \(8\pi^2\) |
+| **Pole forms and zero circles.** [Second master](../../../../../master-2/README.md), [pole forms](../../../../../investigations-2/01_chiral_transfer_and_pole_forms/README.md), [zero circles](../../../../../investigations-2/02_zero_circles/README.md), [the last circle](../../../../../investigations-2/08_last_circle_proof/README.md) | A conformal class invariant under the extended circle action, and a fixed point | SP4-M3-E07 | A case of fixed type | The zero set of an invariant pole form. An invariant form vanishes on a union of orbits and fixed points, so the question is whether the last zero circle is an orbit |
+| **Certificates and the formal edition.** [Certificates](../../../../../investigations-2/05_certificates/README.md), [E03](../../../../../investigations-2/05_certificates/notes/E03_MARKED_SWEEP.md), [formal edition](../../../../../../formalization/investigations-2/README.md) | The finite statements: the groups of the fillings, the dihedral lemma, the table | FTK-E01, FTK-E03; SP4-M3-E03 | The group \(S_3\) at order seventeen | A hand derivation with a signed table for \(D_{22}\) and \(D_{18}\), and formal statements of Lemma 5.5 |
+
+## Not assessed at setup
+
+The lead decides in FTK-B01 whether these take a fibred exterior as input.
+
+- [Lines and broken fibrations](../../../../../investigations-2/03_lines_and_broken_fibrations/README.md) and [contact convexity and open books](../../../../../investigations-2/11_contact_convexity_and_open_books/README.md). A fibred two-knot gives the sphere an open book whose binding is the knot.
+- [Double cobordisms and reflections](../../../../../investigations-2/13_double_cobordisms_and_reflections/README.md). Setup observation, not replayed: the reflection of the circle coordinate descends to the host of a spherical case exactly when \(G/K\) has order at most two, which holds in the families T and I. Whether a sphere of those families is a reflected double is a question for that branch.
+
+## Do not apply
+
+Paths of Pachner moves belong to branch 03. The invariants filter is used only on a case recorded as resisting.
+
+Links were checked when this note was written. The descriptions of the tools are at the level of their READMEs and of the program review; the setup session did not reread their manuscripts.
