@@ -3,3 +3,7 @@
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 - 4 December 2026. Opened after the [parent's source comparison](../../../master-3/brainstorm/notes/06_DIRAC_TWISTOR_DYNAMICS_20261204.md). The [first decision and control](research-plan/PLAN.md) are reserved for a subsequent activation.
+
+- 4 December 2026, RTS-M1. Computed the full constrained metric and spinor acceleration at rest on the frozen round control. The first spatial symbol loses five additional metric directions on the nodal latitude. The [assessed milestone](reviews/01_CAUCHY_AND_RECOGNITION_20261204.md) identifies the local smooth Cauchy dependency and the separate native attainment hypotheses.
+
+- 4 December 2026, first manuscript. [The chiral twistor energy on homotopy four-spheres](manuscript/README.md) derives conformal stationarity at a spinor zero and conditional attainment from compact unit-time intervals. The round release is an exact supporting appendix. Smooth local existence and new-case attainment remain open.

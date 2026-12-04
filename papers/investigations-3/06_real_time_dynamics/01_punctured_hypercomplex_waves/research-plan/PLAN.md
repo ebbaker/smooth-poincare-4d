@@ -10,4 +10,6 @@
 
 **Predictions to check.** The flat quotient controls spatial derivatives at nonzero frequency. Damping can remove kinetic energy. A surviving zero frequency or flux through the moving annulus could still prevent convergence in an end norm strong enough for smooth compactification.
 
+**B02 follow-up, 4 December 2026.** SP4-RTH-E02 (E, Sol 6.2/ultra) tests the compactified conformal tensor on the same damped datum and the explicit PHI-E03 smooth attachment. The [issued replay](../research-progress/handoffs/02_ISSUE_RTH_E02_20261204.md) fixes the Fourier scaling, pole-jet test, output and stopping rule.
+
 **Tool and disposition.** Use the PHI smooth-compactification criterion and the flat ambient tensor calculation. Recheck the fixed-density covariance before assigning a pure gauge mode. Send the weighted-end test to PHI. Reconfirm the prediction before issuing the packet. A change of equation, boundary data, quotient or target returns to B01. Check any universal inference against the spun Poincaré and Higman homology spheres. Close a case only with a smooth recognition or an obstruction surviving the forgotten auxiliary choices. Record a computed control at its own scope.

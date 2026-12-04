@@ -1,3 +1,3 @@
 # Two-puncture form flows · Notes
 
-The numbered notes for this brainstorm belong in the master folder linked below. [Master-3 entry](../../../../../master-3/brainstorm/notes/README.md)
+[B01 marked Cauchy control](01_B01_MARKED_CAUCHY_CONTROL.md) records the branch decision and pre-test predictions. The [Master-3 brainstorm](../../../../../master-3/brainstorm/notes/README.md) owns the opening cross-equation comparison.

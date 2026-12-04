@@ -1,0 +1,13 @@
+# SP4-RTF to SP4-TAM and Master-2 · Relative repair observer
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Lead gpt-6.2-astra / ultra, bounded readers gpt-6.2-sol / ultra, as configured. Tracked baseline `515d7317ac2f` and the local [frozen input](../../brainstorm/notes/01_B01_MARKED_CAUCHY_CONTROL.md).
+
+**Return to the tool owner.** The [SP4-TAM theorem on triples](../../../../../investigations-2/10_tame_structures_and_punctures/manuscript/removal_of_a_puncture.tex#L379) uses constant left multiplication in the held positive quaternionic chart, all unit \(u\), all nonzero \(v\), and the entire punctured ball at a single time. On standard \(S^4\), the [damped wave](../../notes/02_E01_WAVE_MARKING.md) gives \(m=1\) on \(0<r\le1\) on \([0,1/2]\), with all nonzero combinations positive and the ordered Euclidean exterior \(r\ge5\) held. The native triple had this property at time zero. Its given primitives already extend across \(q\). The independent wave tests preservation of this witness.
+
+The [Fine–Yao matrix control](../../notes/01_E01_MATRIX_HEAT.md) detects loss of the exact affine exterior at first order. \(Q\) forgets alignment, including constant ordered rotations. The [B02 calculation](../../notes/03_B02_RELATIVE_CUTOFF.md) recovers the linearized forms, evaluates the marked observer near zero, and gives a sufficient annular primitive-and-curvature bound for cutting the \(p\) end back to its prescribed model while keeping the \(q\) data. This is a relative modification of a slice.
+
+**Requested native input.** For a transfer, identify a positive exact triple constructed on a specified smooth carrier with its original charts, a verifiable \(q\)-end class, and a way to compute its bounds without assuming the existence of a filling. Such input could be compared against the marked PDE domain and the pointwise TAM target. The relative open-manifold existence result supplies neither these bounds nor a trajectory. Master-2's one-form finite-volume/helicity route additionally requires taming by a smooth structure extending across \(q\). [Master-2, one-component criterion](../../../../../master-2/manuscript/volume_at_a_tame_puncture.tex#L6)
+
+This return belongs to the flat analytic control. It changes no status in any atlas format or level. [RTF register](../REGISTER.md) · [Previously posed fixed-end comparison](../../../../../master-2/research-progress/handoffs/TO_POLE_FIXED_END_TRIPLES_20261129.md)
+
+[Recipient copy](../../../../../investigations-2/10_tame_structures_and_punctures/research-progress/handoffs/01_FROM_RTF_REPAIR_OBSERVER_20261204.md)

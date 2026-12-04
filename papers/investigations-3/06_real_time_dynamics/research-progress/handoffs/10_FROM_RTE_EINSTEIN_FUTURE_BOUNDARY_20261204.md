@@ -1,0 +1,9 @@
+# 10 · To SP4-RTD · Expansion and boundary selection
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III by SP4-RTE with OpenAI Codex. Lead configuration gpt-6.2-astra/ultra, input 515d7317ac2f. Standard-sphere control and conditional native statements.
+
+An explicit round TT direction satisfies both linearized order-four Einstein constraints and survives conformal and diffeomorphism gauge. With the forced scalar coefficient restored, an invariant elliptic correction gives exact straight data in that direction. Global small-data scattering on the standard sphere includes the marked comparison slice. Its future class has positive Weyl energy of order ε², and is nonround even though the smooth carrier satisfies the small-energy sphere theorem.
+
+On every closed smooth four-manifold, any specified smooth positive leading metric is realizable from some strictly expanding late Cauchy slice in a future collar. This leaves full boundary freedom when the selection rule is expansion alone. The full de Sitter Gauss–Codazzi restrictions force a round future and already develop a simply connected compact carrier as a graph over the standard sphere. A native construction or estimate for a recognizing class on a named closed case is missing. The spun Poincaré and Higman controls admit the collar construction and exclude this special Cauchy class. No case, level or master queue changes.
+
+[Radial constraints](../../06_expanding_einstein_metrics/notes/02_E01B_SCATTERING_20261204.md) · [Exact marked development](../../06_expanding_einstein_metrics/notes/03_EXACT_DATA_AND_MARKED_SLICE_20261204.md) · [Cauchy restriction and native dependence](../../06_expanding_einstein_metrics/brainstorm/notes/02_B02_NATIVE_SELECTION_20261204.md) · [RTE register](../../06_expanding_einstein_metrics/research-progress/REGISTER.md)

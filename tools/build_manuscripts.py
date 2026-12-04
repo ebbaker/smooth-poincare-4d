@@ -16,6 +16,15 @@ MANUSCRIPTS = {
     'master/01_fixed_type_variational_descent': ('.', 'fixed_type_chiral_energy_descent.tex'),
     'master-2': ('.', 'self_dual_pole_forms_and_smooth_poincare.tex'),
     'master-3': ('.', 'homotopy_four_spheres_by_cases.tex'),
+    '06_real_time_dynamics/02_two_puncture_form_flows': (
+        'investigations-3', 'propagation_and_relative_repair.tex'
+    ),
+    '06_real_time_dynamics/03_inertial_weyl_metrics': (
+        'investigations-3', 'inertial_chiral_weyl_energy.tex'
+    ),
+    '06_real_time_dynamics/04_hyperbolic_yang_mills': (
+        'investigations-3', 'hyperbolic_yang_mills_and_chiral_reconstruction.tex'
+    ),
     '01_chiral_metric_evolution': ('investigations-1', 'chiral_curvature_and_metric_evolution.tex'),
     '02_bach_flow': ('investigations-1', 'bach_flow_and_smooth_poincare.tex'),
     '03_first_order_twistor': ('investigations-1', 'first_order_twistor_and_smooth_poincare.tex'),
@@ -150,6 +159,15 @@ MANUSCRIPTS = {
     ),
     '09_embedded_surface_disproof/02_standard_sphere_recognition': (
         'investigations-2', 'standard_sphere_recognition.tex'
+    ),
+    '06_real_time_dynamics/01_punctured_hypercomplex_waves': (
+        'investigations-3', 'the_linearized_nijenhuis_wave.tex'
+    ),
+    '06_real_time_dynamics/05_dirac_twistor_evolution': (
+        'investigations-3', 'inertial_twistor_energy.tex'
+    ),
+    '06_real_time_dynamics/06_expanding_einstein_metrics': (
+        'investigations-3', 'conformal_infinity_and_smooth_recognition.tex'
     ),
     '01_generalized_isothermal_coordinates': ('initial-investigations', 'generalized_isothermal_wave_metrics.tex'),
     '02_chiral_descent_and_double_copy': ('initial-investigations', 'chiral_connection_descent_and_double_copy.tex'),

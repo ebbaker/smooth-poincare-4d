@@ -1,0 +1,781 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.04in,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage{xcolor,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=blue!40!black,citecolor=blue!40!black,urlcolor=blue!40!black]{hyperref}
+\hypersetup{pdftitle={The chiral twistor energy on homotopy four-spheres},
+ pdfsubject={Stationary pairs and inertial evolution},pdfauthor={Drafted for Edward B. Baker III}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small The chiral twistor energy}
+\fancyhead[R]{\small Stationary pairs and inertial evolution}\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{1.7em}
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\dv}{\,dV_g}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\fr}{\mathrm{fr}}
+\newcommand{\rd}{\mathrm{rd}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Vol}{Vol}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\sym}{sym}
+\title{The chiral twistor energy on homotopy four-spheres\\[3pt]
+\large Stationary pairs and inertial evolution}
+\author{Drafted for Edward B. Baker III}
+\date{Working manuscript \(\cdot\) 4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the squared twistor defect of a Riemannian metric and a positive
+half-spinor at fixed volume and unit integral spinor norm. On a smooth homotopy
+four-sphere, every smooth constrained critical pair has zero defect. The proof
+uses conformal covariance and a compulsory zero of the half-spinor. Twistor
+prolongation, the signature formula and conformal development then identify
+the underlying smooth manifold. For an inertial evolution with this potential
+we derive the full metric and spinor force at rest. The potential has strictly
+negative initial second derivative at every positive-defect release, whenever
+a classical solution exists. At a spinor zero the spatial symbol loses its principal energy in five
+transverse metric directions, presenting a difficulty for local existence. For a global damped solution we give a same-manifold
+compactness condition on unit time intervals that suffices for recognition.
+An exact round calculation evaluates both parts of the force and compares
+them with the conserved defect of a free Dirac orbit.
+\end{abstract}
+
+\section{The variational question}
+
+Let \(M\) be a closed, connected, oriented smooth four-manifold homotopy
+equivalent to \(S^4\). A smooth Riemannian metric on \(M\) carrying a
+nonzero positive twistor spinor determines the smooth type of \(M\)
+\cite[\S2]{Baker2026DiracYamabe}. This
+suggests varying both the metric and the spinor to decrease the energy
+\[
+ F(g,\psi)=\tfrac12\int_M |P_g\psi|^2\dv ,
+ \qquad \Vol(M,g)=V,\qquad \int_M|\psi|^2\dv=1 .
+\]
+Here \(P_g\) is the part of the covariant derivative annihilated by
+Clifford contraction. The constraints remove uniform changes of length
+scale and of spinor amplitude. Every such \(M\) admits admissible
+pairs, for instance by normalizing a smooth spinor supported in a
+coordinate ball. Whether the infimum is attained on that same \(M\) is
+a geometric question.
+
+There are two reasons to study critical pairs before choosing an evolution.
+First, damping can remove velocity while leaving a stationary value of the
+potential. Second, in this problem the critical value itself can be
+determined. Put \(\lambda=2F(g,\psi)\). At a critical pair a normalized
+conformal variation gives the pointwise identity
+\begin{equation}\label{eq:intro-trace}
+ 3|P_g\psi|^2=\lambda\bigl(5|\psi|^2-2/V\bigr).
+\end{equation}
+Topology forces \(\psi\) to vanish somewhere. At that point
+\eqref{eq:intro-trace} forces \(\lambda=0\). Thus a smooth critical pair
+would suffice for recognition. Conversely, the standard sphere carries
+such a pair. The resulting equivalence leaves the existence of a critical
+pair on an arbitrary smooth homotopy sphere open.
+
+The evolution below takes place on the given smooth manifold. Every
+comparison preserves orientation, spin structure and any prescribed
+markings. Appendix~\ref{app:round} evaluates the release on the round sphere.
+
+\section{The twistor equation and the smooth carrier}\label{sec:endpoint}
+
+All spinors are smooth complex untwisted spinors unless a limiting
+regularity is specified. The spin structure on a homotopy four-sphere is
+unique up to equivalence since its first and second cohomology with
+\(\mathbb Z/2\) coefficients vanish. Use the chirality convention in which
+real self-dual two-forms act on \(S_g^+\), and \(c(X)^2=-|X|^2\).
+We use the real part of the Hermitian pairing for variations. The spatial
+connection is the Levi--Civita spin connection. In an orthonormal frame
+write \(c_i=c(e_i)\), \(\nabla_i=\nabla_{e_i}\) and
+\(D=\sum_i c_i\nabla_i\). The Dirac operator interchanges \(S^+\) and \(S^-\).
+
+On \(T^*M\otimes S^+\) define \(C(T)=\sum_i c_i T_i\).
+Since \((C^*\eta)_i=-c_i\eta\) and \(CC^*=4I\), the orthogonal
+projection onto \(\ker C\) is \(\Pi=I-C^*C/4\). In particular
+\begin{equation}\label{eq:twistor}
+ (P_g\psi)_i=(\Pi\nabla\psi)_i=\nabla_i\psi+\tfrac14c_iD\psi,\qquad
+ |P_g\psi|^2=|\nabla\psi|^2-\tfrac14|D\psi|^2 .
+\end{equation}
+Integrating and using \(D^2=\nabla^*\nabla+\mathrm{Scal}/4\) gives
+\begin{equation}\label{eq:weitzen}
+ A:=P_g^*P_g=\tfrac34 D^2-\tfrac14\mathrm{Scal},
+ \qquad \sigma_2(A)(\xi)=\tfrac34|\xi|^2 I .
+\end{equation}
+Here \(D^2\) acts on \(S^+\) by \(D^-D^+\). The same identities on the
+full spin bundle will be used for the free evolution.
+
+\begin{proposition}[Recognition by a twistor]\label{prop:recognition}
+A smooth metric on a closed oriented homotopy four-sphere with a nonzero
+positive twistor spinor is conformally diffeomorphic to the round sphere.
+Conversely, the standard sphere admits a normalized twistor pair at any
+prescribed total volume.
+\end{proposition}
+\begin{proof}
+Set \(\eta=D\psi\) and
+\(B=\tfrac12(\Ric^\sharp-\mathrm{Scal}\,I/6)\).
+For \(P_g\psi=0\) the prolonged equations are
+\[
+ \nabla_X\psi=-\tfrac14c(X)\eta,\qquad \nabla_X\eta=-2c(BX)\psi .
+\]
+Indeed \eqref{eq:weitzen} gives \(D\eta=\mathrm{Scal}\,\psi/3\).
+Contracting the spin curvature commutator of the first equation with
+\(\sum_i c_i\) gives
+\(-\tfrac12 c(\Ric^\sharp X)\psi
+=\tfrac14(2\nabla_X\eta-c(X)D\eta)\), yielding the second equation.
+Substituting it in the uncontracted commutator cancels the Schouten
+part of the curvature, leaving \(W^S(X,Y)\psi=0\), the spin action of
+the Weyl tensor \cite[\S2, pp.~61--62]{Friedrich1990TwistorSpinors}.
+
+At a point with \(\psi\ne0\), a real self-dual two-form acts as a traceless
+skew-Hermitian endomorphism of a complex two-plane. This representation
+is faithful, and such an endomorphism with a kernel is zero. It follows
+that \(W^+=0\) there. The prolonged pair is parallel for a connection,
+so if \(\psi\) vanished on an open set, both components would vanish
+everywhere. Continuity gives \(W^+=0\) on all of \(M\). In fact at a
+zero of a nontrivial twistor, \(\eta\ne0\), and
+\(X\mapsto-c(X)\eta/4\) is a real isomorphism. Such a zero is isolated.
+
+In Hilbert--Schmidt norms on the Weyl operators on \(\Lambda^\pm\),
+the signature identity reads
+\[
+ \int_M (|W^+|^2-|W^-|^2)\dv=12\pi^2\tau(M)=0
+\]
+\cite[\S4]{Hirzebruch1971Signature}\cite[pp.~293--294]{GoverGursky2024}.
+Thus \(W^-=0\) as well. The conformally flat charts develop into \(S^4\).
+Simple connectivity makes the developing map single-valued on \(M\)
+\cite[\S1]{SchoenYau1988Conformal}. This local diffeomorphism from a
+compact connected manifold onto its open and closed image is a covering
+of \(S^4\), hence a diffeomorphism. In the converse direction, project a
+round Killing spinor to a nontrivial positive component, rescale the
+metric by a constant and normalize the spinor
+\cite[\S2, Lemma~1]{Bar1996SphereDirac}.
+\end{proof}
+
+A second use of topology applies to \emph{every} positive spinor on \(M\).
+The adjoint representation identifies \(\Lambda^+\) with
+\(\mathfrak{su}(S^+)\). If the formal Chern roots of \(S^+\) are
+\(u,-u\), its complexified adjoint has roots \(2u,0,-2u\), yielding
+\(p_1(\Lambda^+)=-4c_2(S^+)\). If the oriented tangent planes have
+formal Euler roots \(a,b\), the rotating plane in \(\Lambda^+\) has
+weight \(a+b\). Thus \(p_1(\Lambda^+)=(a+b)^2=p_1(TM)+2e(TM)\).
+Integration gives
+\begin{equation}\label{eq:chern}
+ \langle c_2(S^+),[M]\rangle=-\tfrac14(3\tau(M)+2\chi(M))=-1 .
+\end{equation}
+The underlying real bundle has Euler class \(c_2(S^+)\). Every section
+therefore has a zero, independently of the metric or an equation for the
+section.
+
+\section{Conformal stationarity forces zero defect}\label{sec:critical}
+
+For the moment let \(M\) be any closed oriented spin four-manifold.
+Given \(a>0\), write \(\hat g=a^2g\) and let \(\beta\) denote the
+isometry of spinor bundles induced by rescaling orthonormal frames.
+In the original spin frame, for \(\omega=\log a\) the conformal spin
+connection in direction \(X\) has correction
+\(-\tfrac12c(X)c(\nabla\omega)-\tfrac12X(\omega)\).
+Upon differentiating \(a^{1/2}\beta\psi\) the scalar derivative cancels.
+The remaining correction is in the image of \(C^*\), and hence disappears
+under \(\Pi\). Evaluation on the new orthonormal vector \(a^{-1}X\)
+gives weight \(a^{-1/2}\) for the resulting twistor residual
+\cite[\S1]{Friedrich1990TwistorSpinors}. Choose \(a\) so
+\(\int_M a^4\dv=V\). The normalized pair then satisfies
+\begin{equation}\label{eq:conformal}
+ \hat\psi=\frac{a^{1/2}\beta\psi}{(\int_M a^5|\psi|^2\dv)^{1/2}},
+ \qquad F(\hat g,\hat\psi)=
+ \frac{\int_M a^3 |P_g\psi|^2\dv}{2\int_M a^5|\psi|^2\dv}.
+\end{equation}
+The differing powers of \(a\) in this quotient drive the stationarity
+argument.
+
+\begin{theorem}[Conformal variations at a zero]\label{thm:critical}
+Let \(\|\psi\|_2=1\), \(\Vol(g)=V\), and \(\lambda=\|P_g\psi\|_2^2\).
+If \(F\) is stationary under the variations in \eqref{eq:conformal},
+then \eqref{eq:intro-trace} holds pointwise. In particular, if \(\psi\)
+has a zero, it is a twistor spinor. On a smooth homotopy four-sphere the
+constrained critical pairs are precisely the normalized twistor pairs.
+\end{theorem}
+\begin{proof}
+For any smooth real function \(f\), take
+\(a_s=e^{sf}(V/\int e^{4sf}\dv)^{1/4}\). Then
+\(a'_0=f-\bar f\), with \(\bar f=V^{-1}\int f\dv\). Differentiate
+\eqref{eq:conformal}. The resulting variation \(X_f\) of the pair obeys
+\begin{equation}\label{eq:conf-diff}
+ 2\,dF[X_f]=\int_M(f-\bar f)
+       \bigl(3|P_g\psi|^2-5\lambda|\psi|^2\bigr)\dv .
+\end{equation}
+If this vanishes for all \(f\), the second factor is constant. Its
+integral is \(3\lambda-5\lambda=-2\lambda\), giving
+\eqref{eq:intro-trace}. At a zero one obtains
+\(3|P_g\psi|^2=-2\lambda/V\), where the sides have opposite weak signs.
+Consequently \(\lambda=0\), and the smooth nonnegative integrand
+\(|P_g\psi|^2\) vanishes everywhere. A full constrained critical pair is
+stationary under this conformal family. Apply \eqref{eq:chern} on a
+homotopy sphere. Conversely, a zero of the squared norm \(F\) has
+vanishing first variation in every direction.
+\end{proof}
+
+This proof gives an explicit direction of descent. Define the mean-zero
+function
+\[
+ H=3|P_g\psi|^2-5\lambda|\psi|^2+2\lambda/V .
+\]
+If \(\lambda>0\) and \(\psi\) vanishes somewhere, then \(H\) is
+positive at that zero. Taking \(f=-H\) in \eqref{eq:conf-diff}
+gives \(dF[X_{-H}]=-\tfrac12\int H^2\dv<0\). The size of this
+decrease depends on the pair. Together with Proposition~\ref{prop:recognition}
+this proves that existence of a smooth constrained critical pair on a
+homotopy four-sphere is equivalent to its standard smooth type.
+
+\section{Inertia, transport and the first variation}\label{sec:mechanics}
+
+\subsection{The kinetic metric}
+
+Write \(q=(g,\psi)\). Along a path of metrics, transport an orthonormal
+frame by \(\dot e_i=-\tfrac12(g^{-1}\dot g)e_i\) and lift its transport
+to spin frames. Differentiation in these frames defines
+\(\nabla_t^{\fr}\). This is the infinitesimal symmetric-frame
+comparison of Bourguignon and Gauduchon \cite[\S3]{BourguignonGauduchon1992}.
+It is unitary on the fibers. Since
+\(\partial_t dV_g=\tfrac12\tr_g(\dot g)dV_g\), the derivative unitary
+for the moving integral pairing is
+\begin{equation}\label{eq:transport}
+ \cD_t\psi=\nabla_t^{\fr}\psi+\tfrac14\tr_g(\dot g)\psi .
+\end{equation}
+Indeed applying the product rule with \(\cD_t\) on both entries accounts
+for the whole volume derivative. A tangent vector is consequently given by
+\(h=\dot g,\ \eta=\cD_t\psi\), satisfying
+\begin{equation}\label{eq:constraints}
+ \int_M\tr_g h\dv=0,\qquad (\eta,\psi)_2=0 .
+\end{equation}
+Round parentheses denote the real spinor pairing, either fiberwise or
+integrated as indicated.
+
+The kinetic energy \(K=\tfrac12\|\dot q\|_{\GG}^2\) is determined by
+\[
+ \|(h,\eta)\|_{\GG}^2=\int_M |h|_g^2\dv+\|\eta\|_{2,g}^2.
+\]
+The potential is \(F\), the Lagrangian is \(L=K-F\), and the Rayleigh
+coefficient is \(\gamma=1\) in the chosen time unit. We keep
+\(\gamma\ge0\) visible to distinguish the effect of the initial force
+from that of dissipation. The proposed equation in any smooth chart on
+the constrained configuration space is
+\begin{equation}\label{eq:dalembert}
+ \frac{d}{dt}\partial_{\dot q}L-\partial_q L
+     =-\gamma\,\partial_{\dot q}K .
+\end{equation}
+Equivalently, test this identity against smooth constrained variations
+of compact time support. A classical solution here is \(C^2\) in time
+with values in smooth spatial fields. The smooth carrier is fixed in
+time (zero shift). Time-independent spin diffeomorphisms preserving the
+marks and constant phases act on solutions. A comparison using a
+different diffeomorphism at each instant would contribute a transport
+term to \eqref{eq:dalembert}.
+
+\subsection{The stress of the metric}
+
+For a path \(g_s\) with initial velocity \(h\), put
+\(\rho_s=dV_{g_s}/dV_g\). The field
+\(\rho_s^{-1/2}\beta_s\psi\), for the symmetric-frame comparison
+\(\beta_s\), has zero moving \(L^2\) velocity at \(s=0\). We call the
+derivative of \(F\) in this direction its horizontal metric derivative.
+It differs from \eqref{eq:conf-diff}, where the spinor varies together
+with the metric.
+
+\begin{proposition}[Constrained force]\label{prop:force}
+Put \(T_i=(P_g\psi)_i\), \(c_{jk}=[c_j,c_k]/2\), and let
+\(\sym_{ik}\) denote averaging over \(i,k\). In an orthonormal frame,
+the tensor representing the horizontal derivative is
+\begin{equation}\label{eq:stress}
+ S_{ik}=-\tfrac12\sym_{ik}(T_i,\nabla_k\psi)
+        -\tfrac14\sym_{ik}\nabla_j(T_i,c_{jk}\psi)
+        +\tfrac14g_{ik}\nabla_j(T_j,\psi).
+\end{equation}
+The two components of \(\operatorname{grad}_{\GG}F\) are
+\begin{equation}\label{eq:grad}
+ G_g=S+\frac{F}{4V}g,\qquad
+ G_\psi=A\psi-\lambda\psi,\qquad \lambda=\|P_g\psi\|_2^2 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let \(e_i(s)\) be symmetric frames, normal in space at the point in
+question when \(s=0\). Differentiating the metric connection using the
+Koszul formula and the frame variation gives
+\[
+ \partial_s\big|_0
+ \langle\nabla^{g_s}_{e_i(s)}e_j(s),e_k(s)\rangle_{g_s}
+   =\tfrac12(\nabla_jh_{ik}-\nabla_kh_{ij}).
+\]
+The \(\nabla_i h_{jk}/2\) term of the connection variation cancels the
+derivative of the frame vector \(e_j(s)\). The spin lift contracts the
+displayed coefficients with \(c_jc_k/4\). In orthonormal components
+\(\Pi\) is fixed, so \(T=\Pi T\) can be paired directly with the
+variation of the spin derivative. This gives
+\begin{align}
+ d^{\rm hor}_gF[h]=\int_M\bigl\{&
+ -\tfrac12 h_{ik}(T_i,\nabla_k\psi)
+ +\tfrac14\nabla_jh_{ik}(T_i,c_{jk}\psi) \notag\\
+ &-\tfrac14\nabla_i(\tr_g h)(T_i,\psi)\bigr\}\dv . \label{eq:rawstress}
+\end{align}
+The last summand comes from differentiating the half-density factor
+in space. Its undifferentiated term cancels the variation of \(dV_g\)
+in the integral. Integrating by parts on the closed manifold proves
+\eqref{eq:stress}.
+
+Under \(g\mapsto k g\), horizontal transport multiplies the field in
+orthonormal components by \(k^{-1}\). The covariant derivative slot
+contributes another \(k^{-1/2}\), and the density contributes \(k^2\).
+Thus \(F\mapsto k^{-1}F\) and
+\(\int\tr_g S\dv=-F\). Projecting away the constant normal \(g\)
+subtracts \(g\int\tr_g S\dv/(4V)\). Finally,
+\(d_\psi F[\eta]=(A\psi,\eta)_2\), and
+\((A\psi,\psi)_2=\lambda\). Removing the real spinor normal \(\psi\)
+proves \eqref{eq:grad}.
+\end{proof}
+
+\subsection{Release from rest}
+
+Testing \eqref{eq:dalembert} against the velocity and using the
+quadratic homogeneity of \(K\) gives the energy law
+\begin{equation}\label{eq:dissipate}
+ \frac{d}{dt}(K+F)=-2\gamma K .
+\end{equation}
+At rest both the damping force and the derivatives of the kinetic
+coefficients multiplied by velocities vanish. In local coordinates
+\eqref{eq:dalembert} then pairs the acceleration with every admissible
+variation as \(-dF\). Since the two norm constraints are stationary to
+first order at rest, their differentiated tangent conditions give
+\begin{align}
+ \ddot g(0)&=-G_g,\qquad \cD_t^2\psi(0)=-G_\psi, \notag\\
+ F'(0)&=0,\qquad F''(0)=-\|G_g\|_2^2-\|G_\psi\|_2^2 .
+ \label{eq:rest}
+\end{align}
+In symmetric frames the ordinary second spin derivative is
+\(-G_\psi+\tfrac14(\tr_gG_g)\psi\), by \eqref{eq:transport}. The
+trace correction is pointwise even though the volume constraint is
+integral.
+
+\begin{corollary}\label{cor:release}
+At every positive-defect pair on a smooth homotopy four-sphere, the
+formal release from rest has \(F''(0)<0\). Every classical solution
+through those rest data satisfies \(F'(t)<0\) for all sufficiently small
+positive times. The forced coefficient is independent of \(\gamma\).
+\end{corollary}
+\begin{proof}
+The conformal descent direction after Theorem~\ref{thm:critical} makes
+the differential nonzero. Apply \eqref{eq:rest} and, along an actual
+solution, \(F'(t)=tF''(0)+o(t)\).
+\end{proof}
+An exact pair at rest is a constant solution of the weak variational
+law. The instantaneous test at positive defect determines a two-jet.
+Realization of that jet by an actual trajectory requires local existence.
+
+\section{The spatial symbol and compulsory zeros}\label{sec:symbol}
+
+Let \(R(g,\psi)=P_g\psi\), expressed in symmetric orthonormal frames.
+Its dependence on first spatial derivatives of the pair is affine.
+Consequently the second-order principal quadratic form of the spatial
+Hessian of \(F\) is \(|\sigma_\xi(dR)(h,\eta)|^2\). In the second
+variation, terms with an undifferentiated \(R\) carry at most one
+derivative on the two variations together. This calculation applies
+also at a pair of positive defect. We now compute the kernel.
+
+\begin{proposition}\label{prop:symbol}
+Fix a unit covector \(\xi\). Modulo the four coordinate directions in
+the symbol, \(\ker\sigma_\xi(dR)\) is one-dimensional where \(\psi\ne0\),
+represented by a simultaneous conformal change of metric and spinor.
+At a zero of \(\psi\) the quotient identifies with the six-dimensional
+space \(\operatorname{Sym}^2((\ker\xi)^*)\). On its five transverse
+trace-free metric directions the principal quadratic form, with
+\(\eta=0\), equals \(|\psi|^2|h|^2/16\).
+\end{proposition}
+\begin{proof}
+Use the real symbol convention \(\nabla_j\mapsto\xi_j\) and a frame
+with \(\xi=e^0\). In the calculation of \eqref{eq:rawstress} the
+derivatives of the variation come from the spin connection and the
+derivative of the frame spinor velocity
+\(\eta-\tfrac14\tr(h)\psi\). Write
+\(a=h_{00}\), \(b_\alpha=h_{0\alpha}\),
+\(B_{\alpha\beta}=h_{\alpha\beta}\), and
+\(J_\alpha=c_0c_\alpha\), with Greek indices in \(\{1,2,3\}\).
+Before applying \(\Pi\), these terms are
+\[
+ U_0=\eta-\tfrac14(a+\tr B)\psi+\tfrac14\sum_\beta b_\beta J_\beta\psi,
+ \qquad U_\alpha=\tfrac14\sum_\beta B_{\alpha\beta}J_\beta\psi .
+\]
+The projected tensor vanishes precisely when \(U_i=c_i\kappa\) for
+some \(\kappa\in S^-\), or equivalently \(U_\alpha=J_\alpha U_0\).
+
+For \(\psi\ne0\), the four spinors
+\(\psi,J_1\psi,J_2\psi,J_3\psi\) are an orthogonal real basis of
+\(S^+\) of equal lengths. This follows from skew-adjointness and the
+Clifford anticommutation relations. Since \((U_\alpha,\psi)=0\), the
+kernel condition makes \(U_0\) orthogonal to all three
+\(J_\alpha\psi\). Thus \(U_0=\ell\psi/4\), and comparison gives
+\[
+ B=\ell I_3,\qquad
+ \eta=\tfrac14(a+4\ell)\psi-\tfrac14\sum_\beta b_\beta J_\beta\psi .
+\]
+The four coordinate directions are the symbols of spin pullback. Their
+metric part is \(\xi\otimes Y^\flat+Y^\flat\otimes\xi\), so
+\(a=2Y_0,\ b=Y_\perp,\ B=0\). Naturality puts these directions in the kernel, since the pullback of the
+residual depends on at most one derivative of the generator and the
+composition of the two first-order symbols tests two derivatives. The metric component already has rank four.
+The remaining parameter has a representative \(h=\ell g\),
+\(\eta=5\ell\psi/4\), in agreement with the infinitesimal conformal
+weight in moving \(L^2\) coordinates.
+
+At \(\psi=0\), the kernel condition says \(\eta=0\) and leaves \(h\)
+arbitrary. The same four coordinate directions remove its first row
+and column. Finally take \(a=b=0,\ \tr B=0,\ \eta=0\). Then \(U_0=0\)
+and \(\sum_\alpha c_\alpha U_\alpha=0\) by symmetry and zero trace of
+\(B\). Therefore \(\Pi U=U\), and summing \(|U_\alpha|^2\) gives the
+asserted coefficient. The integral tangencies in \eqref{eq:constraints}
+can be imposed by corrections supported away from the observation point,
+using a spinor correction where \(\psi\ne0\). They leave the local
+symbol unchanged.
+\end{proof}
+
+For a general covector the shear coefficient is
+\(|\xi|^2|\psi|^2/16\), by homogeneity. At the nodal latitude in
+Appendix~\ref{app:round}, \(|\psi|^2=(1+3x)^2(1+x)/(4V)\), so the
+coefficient vanishes quadratically in normal distance. The quotient is
+a test of spatial coercivity. In the fixed-carrier
+evolution the conformal mode is a field to be evolved. Formula
+\eqref{eq:conformal} explains the loss of its spatial derivative,
+whereas \eqref{eq:chern} makes the loss of transverse metric energy
+somewhere unavoidable. The positive kinetic mass and the spinor
+ellipticity in \eqref{eq:weitzen} thus coexist with a degenerate
+metric block. A local Cauchy theory must control lower-order coupling
+through moving spinor zeros and recover a solution in the original
+fixed-carrier convention. The symbol by itself settles neither
+existence nor uniqueness.
+
+\section{From compactness to attainment}\label{sec:limits}
+
+A prospective long-time argument has two possible inputs. One may
+already know that the defect tends to zero along a sequence of times.
+Alternatively, the dissipative equation can force that conclusion if
+whole intervals of configurations are compact on the original manifold.
+The first implication is the spatial attainment criterion of
+\cite[\S3.3]{Baker2026DiracYamabe}.
+The second uses the variational equation.
+
+\begin{proposition}[Compactness at a sequence of times]\label{prop:sequence}
+Let \(g_j\) be smooth metrics on a fixed closed oriented spin
+four-manifold, and let \(\|\psi_j\|_{2,g_j}=1\). Suppose that, after
+marking-preserving smooth spin pullbacks, \(g_j\to g_*\) uniformly and
+strongly in \(W^{1,4}\), where \(g_*\) is smooth and positive. If
+\(\|P_{g_j}\psi_j\|_{2,g_j}\to0\), the limit metric admits a nonzero
+smooth positive twistor spinor.
+\end{proposition}
+\begin{proof}
+Identify the bundles by the symmetric-frame maps for \(g_*\), including
+the derivative slots of \(P\), and call the identified spinors \(u_j\).
+The principal coefficients of \(P_{g_j}\) converge uniformly. Its
+lower-order coefficients depend linearly on first derivatives of the
+metric with smooth metric-dependent factors, so they converge in
+\(L^4\). By \(H^1\hookrightarrow L^4\) in dimension four the identified
+operators converge from \(H^1\) to \(L^2\) in operator norm.
+Ellipticity of \(P_{g_*}^*P_{g_*}\) gives
+\(\|u\|_{H^1}\le C(\|P_{g_*}u\|_2+\|u\|_2)\). Absorbing the operator
+difference on the left bounds \(u_j\) in \(H^1\). Take a subsequence
+weakly convergent in \(H^1\) and strongly convergent in \(L^2\).
+Uniform convergence of volume densities preserves unit norm. The limit
+solves \(P_{g_*}u=0\) weakly and hence is smooth by elliptic regularity.
+\end{proof}
+
+The conformal concentration construction of
+\cite[\S3.1]{Baker2026DiracYamabe} explains the metric convergence
+hypothesis. Fix a smooth
+metric, a normal ball, and the spinor \(v_r\) obtained by radially
+parallel transport of a unit spinor and a cutoff which is one on
+\(B_{2r}\) and zero off \(B_{4r}\), with derivative \(O(r^{-1})\).
+In radial gauge the connection is \(O(r)\) on \(B_{2r}\). Choose \(a_r\)
+equal to \(r^{-1}\) on \(B_r\), equal to one off \(B_{2r}\), and between
+these bounds elsewhere, before multiplying by a constant to fix volume.
+That constant stays bounded above and below. In the quotient
+\eqref{eq:conformal}, with \(v_r\) as input, the inner \(2r\)-ball
+contributes at most \(C r^{-3}r^2r^4=O(r^3)\) to the numerator,
+while the cutoff annulus contributes \(O(r^{-2}r^4)=O(r^2)\).
+On \(B_r\) the denominator is bounded below by \(c r^{-5}r^4=c/r\).
+Hence the normalized defect squared is \(O(r^3)\). This argument works even in
+a kernel-free conformal class, where covariance in \eqref{eq:conformal}
+precludes attainment in the class. These are spatial configurations.
+Their construction uses no equation in time.
+
+\begin{theorem}[Compact intervals of a damped orbit]\label{thm:windows}
+Let \(q(t)\) be a global classical solution of \eqref{eq:dalembert}
+with \(\gamma>0\) on a smooth homotopy four-sphere \(M\). Suppose
+there are times \(t_j\to\infty\) and a single smooth marking-preserving
+spin pullback and constant phase for each interval \([t_j,t_j+1]\)
+such that the following hold.
+\begin{enumerate}
+\item All configurations in the pulled-back intervals have compact
+closure in spatial \(C^1\) on \(M\) in comparison with a fixed smooth
+metric. The metrics are uniformly positive.
+\item At the initial times of a subsequence the metrics converge to
+a smooth metric \(g_*\).
+\end{enumerate}
+Then \(g_*\) has a nonzero smooth positive twistor spinor, and \(M\)
+is diffeomorphic to \(S^4\). Along the original solution
+\(\lim_{t\to\infty}(K+F)(t)=0\).
+\end{theorem}
+\begin{proof}
+Write the pulled-back paths as \(q_j(s)\), \(0\le s\le1\). Each obeys
+the original equation since its relabeling is time independent. By
+\eqref{eq:dissipate},
+\(\int_0^\infty K\,dt\le (K+F)(0)/(2\gamma)\). In particular
+\(\int_0^1 K_j\,ds\to0\).
+
+For a fixed reference metric \(g_b\), use coordinates \((g,v)\) with
+\(v=(dV_g/dV_{g_b})^{1/2}\beta_g^{-1}\psi\), where \(\beta_g\) is the
+symmetric-frame lift from \(g_b\). Thus \(\int |v|^2dV_{g_b}=1\).
+In these coordinates \(K\) is an integral of positive quadratic forms
+in \((\dot g,\dot v)\). Differentiating the reference comparison in time adds a term algebraic
+in the fields and linear in \(\dot g\). Thus their coefficients are
+smooth pointwise functions of \((g,v)\).
+On the compact positive family these forms and the fixed \(L^2\)
+pairing are uniformly equivalent. Cauchy--Schwarz therefore gives
+\[
+ \sup_{0\le s\le1}\|q_j(s)-q_j(0)\|_{L^2(g_b)}
+     \le C\Bigl(\int_0^1K_j\,ds\Bigr)^{1/2}\longrightarrow0 .
+\]
+On a compact set in \(C^1\) the inverse of the continuous injection
+into \(L^2\) is uniformly continuous. Extracting a subsequence of the
+initial configurations, we obtain convergence, uniform in \(s\) in
+spatial \(C^1\), to a constant pair \(q_*=(g_*,v_*)\).
+
+It remains to prove stationarity of the limit under conformal variations.
+The dissipation bound alone has controlled velocities, while the
+variational equation also controls the limiting force. For a fixed smooth
+\(f\), the infinitesimal variation used in \eqref{eq:conf-diff}, in
+the reference coordinates, is
+\[
+ X_f(g,v)=
+ \left(2(f-\bar f)g,\ \tfrac52(f-m_f)v\right),\qquad
+ m_f=\int_M f|v|^2dV_{g_b}.
+\]
+Indeed the reference spinor transforms by multiplication by \(a^{5/2}\)
+followed by normalization. For any smooth \(\zeta\) supported in
+\(0<s<1\), test the weak equation with \(\delta q_j=\zeta X_f(q_j)\).
+It is the variation of an admissible path, obtained by using \(s\)-dependent
+conformal amplitude. The weak identity reads
+\begin{equation}\label{eq:weak-window}
+ \int_0^1 \zeta\,dF[X_f]\,ds
+ =\int_0^1\bigl(\delta K-\gamma\zeta\,
+                 \partial_{\dot q}K[X_f]\bigr)\,ds .
+\end{equation}
+All terms on the right tend to zero. In detail, \(X_f\) is uniformly
+bounded in \(C^0\), and \(DX_f\) is bounded from fixed \(L^2\) to
+\(L^2\) on this family. In addition to multiplication by bounded
+coefficients, its derivative only differentiates the two scalar means,
+which are bounded linear functionals of the variation. Differentiating
+the kinetic coefficients in direction \(\zeta X_f\) thus costs
+\(C|\zeta|K_j\). Differentiating the velocity gives
+\(\zeta'X_f+\zeta DX_f[\dot q_j]\), with contribution bounded by
+\(C(|\zeta'|\sqrt{K_j}+|\zeta|K_j)\). The damping term is bounded by
+\(C|\zeta|\sqrt{K_j}\).
+
+The left side of \eqref{eq:weak-window} passes to the limit by
+\eqref{eq:conf-diff} and uniform spatial \(C^1\) convergence. Choosing
+\(\int\zeta=1\) gives \(dF(q_*)[X_f]=0\) for every smooth \(f\).
+The argument of Theorem~\ref{thm:critical} uses only continuity of the
+densities in \eqref{eq:conf-diff} and applies to this \(C^1\) spinor.
+Its norm is one and \eqref{eq:chern} forces a zero. Hence \(P_{g_*}\psi_*=0\).
+Elliptic regularity for \eqref{eq:weitzen} at the smooth metric \(g_*\)
+gives a smooth spinor, and Proposition~\ref{prop:recognition} identifies \(M\).
+
+Finally \(F_j\to0\) uniformly on these intervals. Select one time in
+each at which \(K_j\le\int_0^1K_j\,ds\). Along these times \(K+F\to0\).
+Monotonicity and nonnegativity in \eqref{eq:dissipate} give the asserted
+full-time energy limit.
+\end{proof}
+
+A pullback at a single time suffices for Proposition~\ref{prop:sequence}.
+In Theorem~\ref{thm:windows} one pullback is used on the whole interval
+so that velocities and damping still refer to the same equation. The
+theorem assumes long-time existence and spatial compactness on the
+original carrier. The release calculation and the symbol identify what
+the equation does at rest and what a local estimate must control.
+Constructing such a solution with compact intervals on a specified
+unrecognized homotopy four-sphere remains open.
+
+\clearpage
+\appendix
+\section{An exact release on the round sphere}\label{app:round}
+
+Let \(g=g_{\rm rd}\) be the unit round metric on the outward-oriented
+\(S^4\), and put \(V=8\pi^2/3\). Write \(x=\cos r\) for the fifth
+coordinate, where \(r\) is distance from the north pole \(N\). Fix a
+unit \(s\in S^+_N\) in the unique spin structure. Bär's round Killing
+trivialization gives a unique spinor \(\Phi\) with \(\Phi(N)=s\) and
+\(\nabla_X\Phi=\tfrac12 c(X)\Phi\) \cite[Section~2]{Bar1996SphereDirac}.
+In radial parallel frames,
+\[
+ \Phi^+=\cos(r/2)s,\qquad
+ \Phi^-=\sin(r/2)c(\partial_r)s.
+\]
+Set \(u_0=\sqrt{2/V}\,\Phi^+\), \(u_1=(5x-1)u_0/2\), and
+\[
+ \psi=\tfrac45u_0+\tfrac35u_1=\tfrac{1+3x}{2}u_0.
+\]
+Under \(dV_g/V\) the law of \(x\) has density \(\tfrac34(1-x^2)\) on
+\([-1,1]\). Its odd moments vanish and
+\(\mathbb E x^{2k}=3/[(2k+1)(2k+3)]\). Since
+\(|u_0|^2=(1+x)/V\), integration gives
+\[
+ \|u_0\|_2^2=\mathbb E(1+x)=1,\qquad
+ \langle u_0,u_1\rangle_2=\tfrac12\mathbb E[(5x-1)(1+x)]=0,\qquad
+ \|u_1\|_2^2=\tfrac14\mathbb E[(5x-1)^2(1+x)]=1.
+\]
+
+\subsection{Free evolution and spinor force}
+
+The Killing equation yields \(D\Phi=-2\Phi\), so \(D^2u_0=4u_0\).
+Radial transport gives \(2\nabla_{\nabla x}u_0=(1-x)u_0\). With the
+nonnegative Laplacian \(\Delta x=4x\), the Lichnerowicz formula and
+the product rule give
+\[
+ D^2(xu_0)=xD^2u_0+(\Delta x)u_0-2\nabla_{\nabla x}u_0
+          =(9x-1)u_0,\qquad D^2u_1=9u_1.
+\]
+For \(w_0=\sqrt{2/V}\,\Phi^-\) and \(w_1=(5x+1)w_0/2\), the radial
+formula gives \(c(\nabla x)u_0=-(1+x)w_0\). The Dirac product rule
+therefore gives \(Du_j=-(2+j)w_j\) for \(j=0,1\), and the squared
+equations give \(Dw_j=-(2+j)u_j\). Formal self-adjointness of \(D\)
+shows that \(w_0,w_1\) are orthonormal. Thus \(i\partial_t\Psi=D\Psi\)
+with \(\Psi(0)=\psi\) has the smooth full-spinor solution
+\[
+ \Psi(t)=\tfrac45\bigl(\cos(2t)u_0+i\sin(2t)w_0\bigr)
+        +\tfrac35\bigl(\cos(3t)u_1+i\sin(3t)w_1\bigr).
+\]
+On the full bundle \(A=\tfrac34(D^2-4I)\), and the round Dirac
+spectrum is \(\{\pm(2+k): k=0,1,\ldots\}\).
+The first positive eigenvalue of \(A\) is \(15/4\)
+\cite[Section~2, Theorem~1]{Bar1996SphereDirac}. The squared norm in
+the \(D^2=9\) sector is \(9/25\) for every \(t\), giving
+\(F_{\rm free}(t)=27/40\) and distance \(3/5\) from the full twistor
+kernel.
+
+In the coupled law the projection to the real unit \(L^2\) sphere gives
+the spinor gradient
+\[
+ G_\psi=A\psi-\operatorname{Re}\langle A\psi,\psi\rangle_2\psi
+       =\tfrac95(2x-1)u_0,\qquad
+ \|G_\psi\|_2^2=\left(\tfrac{15}{4}\right)^2
+                 \tfrac9{25}\tfrac{16}{25}=\tfrac{81}{25}.
+\]
+Its negative is the spinor acceleration in the moving \(L^2\)
+identification at rest.
+
+\subsection{Horizontal stress and the metric force}
+
+Put \(u=u_0\), \(f=(1+3x)/2\), \(m=f'=3/2\), \(Z=\nabla x\),
+\(\rho=|Z|^2=1-x^2\), \(p=|u|^2=(1+x)/V\) and
+\(a=1/[2(1+x)]\). Here primes on functions of \(x\) denote derivatives
+with respect to \(x\). Use a \(g\)-orthonormal frame and set
+\[
+ B_i=\tfrac12[c(e_i),c(Z)],\qquad
+ c_{jk}=\tfrac12[c(e_j),c(e_k)],\qquad \beta=mfp/4 .
+\]
+Write \((\, ,\,)\) for the real spinor pairing and \(\operatorname{sym}_{ik}\)
+for averaging over the two displayed indices. Away from the south
+pole, \(w_0=-c(Z)u/(1+x)\). Using this relation in the Killing equation,
+and \(Pu=0\) in the twistor product rule, gives
+\[
+ \nabla_i\psi=\bigl((m+af)Z_i-af B_i\bigr)u,\qquad
+ T_i=P_{e_i}\psi=\tfrac m4(3Z_i+B_i)u .
+\]
+The three pairings for the horizontal stress \eqref{eq:stress} are
+\begin{align*}
+ (T_i,\nabla_k\psi)&=\tfrac{mp}{4}
+        \bigl[(3m+4af)Z_iZ_k-af\rho g_{ik}\bigr],\\
+ (T_i,\psi)&=3\beta Z_i,\\
+ \operatorname{sym}_{ik}(T_i,c_{jk}\psi)
+    &=\beta\bigl[\tfrac12(g_{ij}Z_k+g_{kj}Z_i)-g_{ik}Z_j\bigr].
+\end{align*}
+Indeed, skew-adjointness of the Clifford action of two-forms gives
+\((u,B_i u)=0\) and
+\((B_i u,B_k u)=p(\rho g_{ik}-Z_iZ_k)\). In the last pairing
+skew-adjointness reduces the real expectation to the anticommutator
+of two Clifford two-forms. Its four-form component is alternating in
+\(i,k\), and its scalar component gives the displayed contraction.
+
+With \(\nabla_i Z_k=-xg_{ik}\), the two differentiated terms in the
+integrated stress, \(\tfrac14 g_{ik}\nabla_j(T_j,\psi)\) and
+\(-\tfrac14\nabla_j\operatorname{sym}_{ik}(T_i,c_{jk}\psi)\), sum to
+\[
+ -\tfrac14\beta'Z_iZ_k+
+       \bigl(\beta'\rho-\tfrac{15}{4}x\beta\bigr)g_{ik}.
+\]
+Adding \(-\tfrac12\operatorname{sym}_{ik}(T_i,\nabla_k\psi)\)
+gives the stress on all smooth symmetric variations,
+\[
+ S=\frac{51+36x-231x^2-216x^3}{64V}\,g
+        -\frac{39+54x}{32V}\,dx\otimes dx .
+\]
+The polynomial coefficients give its smooth extension at the poles.
+The latitude moments give \(\int\operatorname{tr}_g S\,dV_g=-27/40\),
+so the volume projection is \(G_g=S+27g/(160V)\). In particular,
+\(h=2xg\) is volume tangent and
+\(d_g^{\rm hor}F[2xg]=2\int x\operatorname{tr}_g S\,dV_g=-9/5\).
+
+Write \(VG_g=b(x)g+q(x)\,dx\otimes dx\), with
+\(b(x)=3(103+60x-385x^2-360x^3)/320\) and
+\(q(x)=-(39+54x)/32\). The three angular eigenvalues of \(VG_g\) are
+\(b\), and the radial eigenvalue is \(b+\rho q\). The moments
+\(\mathbb E x^2=1/5\), \(\mathbb E x^4=3/35\), and
+\(\mathbb E x^6=1/21\) now give
+\[
+ \|G_g\|_2^2=\frac1V\mathbb E\bigl[3 b^2+(b+\rho q)^2\bigr]
+            =\frac{27621}{6400V}.
+\]
+
+At the equator \(\Sigma=\{x=0\}\) the tangential restriction of \(G_g\)
+is \(309g|_{T\Sigma}/(320V)\). For any smooth vector field \(X\),
+\(\operatorname{tr}_\Sigma(\mathcal L_Xg)=2\operatorname{div}_\Sigma
+X^\top\) there because \(\Sigma\) is totally geodesic. Its integral
+therefore vanishes. The corresponding integral for \(G_g\) is
+positive, ruling out a Lie derivative for the metric acceleration
+\(-G_g\). At zero initial velocity the induced volume of the fixed
+equator has strictly negative second derivative for any classical
+solution.
+
+For the initial pair \((g,\psi)\) with both velocities zero,
+\eqref{eq:rest} forces accelerations \((-G_g,-G_\psi)\) in the kinetic
+splitting. Consequently
+\[
+ F'(0)=0,\qquad
+ F''(0)=-\|G_\psi\|_2^2-\|G_g\|_2^2
+       =-\frac{81}{25}-\frac{27621}{6400V}.
+\]
+These identities determine the initial acceleration formally. Any local
+solution with two continuous time derivatives in smooth spatial fields
+realizes them and has \(F'(t)<0\) for all sufficiently small \(t>0\).
+
+\section*{Sources and draft provenance}
+The recognition, same-carrier compactness and concentration arguments
+in Sections~\ref{sec:endpoint} and~\ref{sec:limits} draw on
+Edward B. Baker III's working manuscript \emph{Twistor spinors, Dirac
+concentration, and Yamabe spectral rigidity in dimension four},
+Sections 2--3. The force and symbol were derived in the Dirac--twistor
+evolution investigation. The conformal stationarity theorem and the
+compact-interval implication are consequences developed in preparing
+this draft. The proofs concern smooth Riemannian geometry. The draft
+contains no local existence theorem for the coupled evolution.
+
+Prepared for Edward B. Baker III with OpenAI Codex on 4 December 2026.
+The lead was configured as \texttt{gpt-6.2-astra} at ultra effort.
+Bounded algebraic and editorial checks used \texttt{gpt-6.2-sol} at
+ultra effort. The working inputs were checkout \texttt{515d7317ac2f}
+and the branch's initial force, symbol and assessment records. Their
+versions are identified in the manuscript directory.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

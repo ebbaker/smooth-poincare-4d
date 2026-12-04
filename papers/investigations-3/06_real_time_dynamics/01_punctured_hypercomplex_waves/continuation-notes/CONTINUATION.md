@@ -1,5 +1,7 @@
 # SP4-RTH · Continuation and launch prompt
 
+The opening prompt below is historical. For the activated branch use the [assessed closing and continuation](01_CLOSING_FLAT_WAVE_20261204.md).
+
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 | Routing | Dependency and deliverable |

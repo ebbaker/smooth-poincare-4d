@@ -1,0 +1,585 @@
+% SP4-RTW. Prepared for Edward B. Baker III, 4 December 2026, America/New_York.
+% Input checkout 515d7317ac2f and the RTW-M1 working-tree evidence.
+% B01 freeze afa7ad72c292; E01a 09d8e4cf59ce; E01b 3e7b9ec8eb10;
+% B02 energy comparison e57cecbc34c0. E02 independently replayed these calculations.
+% OpenAI Codex lead configuration gpt-6.2-astra/ultra; bounded readers
+% gpt-6.2-sol/ultra. Serving-level telemetry and realized effort unavailable.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The chiral Weyl Hessian in damped metric evolution},
+  pdfauthor={Drafted for Edward B. Baker III with OpenAI Codex assistance}}
+\setlength{\emergencystretch}{1.5em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\HS}{HS}
+\newcommand{\dvol}{\,dV}
+\newcommand{\T}{\mathcal T}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\newcommand{\tf}{\mathrm{tf}}
+\newcommand{\R}{\mathbb R}
+\title{The chiral Weyl Hessian in damped metric evolution}
+\author{Drafted for Edward B. Baker III}
+\date{Working manuscript \(\,\cdot\,\) 4 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the chiral Weyl energy as a potential for damped motion on an
+affine space of positive Riemannian metrics on the standard four-sphere.
+For each nonzero covector, the principal part of the Hessian measures
+the trace-free restriction of the metric variation to its perpendicular
+three-plane. This formula gives ellipticity on a fixed transverse-traceless
+space at every smooth positive metric in the chart. It also identifies
+the obstruction to using the round Hessian throughout the motion.
+Along an explicit smooth deformation, a unit shear coefficient varies
+from \(1/8\) with derivative \(-1/4\). At each fixed small positive parameter,
+exact transverse-traceless perturbations of unit \(H^8\) norm then have
+residual \(H^6\) norm of order \(N^2\) at frequency \(N\). Retaining the
+Hessian at the deformed metric yields an energy estimate for the frozen
+linearized equation. We identify the additional estimate required when
+the metric moves. A smooth slice with positive Yamabe constant and
+chiral Weyl energy below \(4\pi^2\) would recognize the original
+homotopy four-sphere.
+\end{abstract}
+
+\section{A metric potential and its equation of motion}\label{sec:model}
+
+On a closed oriented Riemannian four-manifold \((M,g)\), the Hodge star
+splits two-forms into the two rank-three bundles \(\Lambda_g^\pm\).
+Write \(W_g^+\) for the trace-free self-adjoint Weyl endomorphism of
+\(\Lambda_g^+\). Its energy
+\begin{equation}\label{eq:potential}
+ E_+(g)=\int_M |W_g^+|_{\HS}^2\dvol_g
+\end{equation}
+is conformally invariant and invariant under orientation-preserving
+diffeomorphisms. There is a geometric reason to try to decrease it.
+On a smooth homotopy four-sphere, a positive-Yamabe class with
+\(E_+<4\pi^2\) determines the smooth type by the sphere theorem of
+Chang, Gursky and Yang \cite[Theorem~A]{ChangGurskyYang2003}.
+Section~\ref{sec:recognition} derives this threshold in the convention
+of \eqref{eq:potential}. The dynamical question is how to reach such a
+metric on the given manifold.
+
+We address the spatial estimate that arises already on the standard
+sphere. Let \(g_0\) be its unit round metric, fix its usual orientation
+and identity marking, and use \(g_0\) for all unqualified Sobolev norms.
+Write \((\,\cdot\,,\,\cdot\,)_0\) for the round \(L^2\) tensor pairing,
+\(\delta_0 b=-\nabla_0^i b_{ij}\), and
+\[
+ \T^r=\{b\in H^r(S^2T^*S^4):\delta_0 b=0,\ \tr_0 b=0\}.
+\]
+These are the transverse-traceless (TT) tensors. Superscripts denote
+Sobolev order, and \(\T\) denotes the smooth TT sections. Let \(P_0\) be the
+\(L^2(g_0)\)-orthogonal projection onto \(\T^0\).
+Our configurations are \(g=g_0+h>0\), with \(h\in\T^8\), and the
+velocities belong to \(\T^6\). The pointwise condition
+\(\tr_0 g=4\) fixes the conformal scale, and the fixed divergence
+condition selects the transverse directions. These equations define
+the affine model. Its definition requires neither a nonlinear quotient
+theorem nor a choice of comparison diffeomorphisms along a trajectory.
+Pullback of the marked model transports its reference metric as well
+as its state.
+
+For smooth \(h\), define the positive gradient \(F(h)\) by
+\((F(h),b)_0=DE_+(g_0+h)[b]\) for smooth TT tensors \(b\).
+With the flat kinetic pairing on the affine chart, the equation and
+its mechanical energy are
+\begin{align}
+ h_{tt}+h_t+F(h)&=0, \label{eq:motion}\\
+ \frac{d}{dt}\left(\tfrac12\|h_t\|_0^2+E_+(g_0+h)\right)
+   &=-\|h_t\|_0^2. \label{eq:mechanical}
+\end{align}
+We take the constant damping to be one and use dimensionless time.
+Pairing \eqref{eq:motion} with \(h_t\) proves \eqref{eq:mechanical}
+on every smooth solution in the positive chart. The potential by itself
+has derivative \((F(h),h_t)_0\), which can have either sign. First-order
+modified Bach flow has a separate short-time existence theory after
+a diffeomorphism adjustment \cite[Theorem~C]{BahuaudHelliwell2011HigherOrder}.
+The acceleration in \eqref{eq:motion} leads to a different energy estimate.
+
+\paragraph{Round normalization.}
+Put \(L=\nabla_0^*\nabla_0\). At the round rest state the linear
+spatial operator on TT tensors is
+\begin{equation}\label{eq:round}
+ H=DF(0)=\tfrac18(L+2)(L+4).
+\end{equation}
+Here is the normalization. Write \(|W|_4\) for the full four-index
+tensor norm. Skew symmetry in each index pair gives
+\(|W|_4^2=4(|W^+|_{\HS}^2+|W^-|_{\HS}^2)\).
+The signature vanishes on \(S^4\), so the two chiral integrals
+are equal. The four-dimensional Gauss--Bonnet formula
+\cite[(0.4)]{ChangGurskyYang2003} consequently gives
+\begin{equation}\label{eq:gb}
+ E_+=\tfrac18\int |W|_4^2\dvol_g
+ =4\pi^2\chi(S^4)+\tfrac14\int
+       (|\Ric|^2-\tfrac13 R^2)\dvol_g .
+\end{equation}
+In the conventions of Gursky--Viaclovsky, the Hessian of the last
+integral on TT tensors at an Einstein metric of dimension four is
+\(\tfrac12(\Delta_L+R/2)(\Delta_L+R/3)\)
+\cite[Theorem~3.10, (3.41), with \(\tau=-1/3\)]{GurskyViaclovsky2015}.
+At the unit sphere \(R=12\) and \(\Delta_L=-L-8\). Substitution in
+\eqref{eq:gb} gives \eqref{eq:round}, also derived by chiral connection
+variation in \cite{Baker2026ChiralMetricEvolution}.
+For a TT mode of \(L\) with eigenvalue \(\lambda\), the displacement
+amplitude solves \(z''+z'+(\lambda+2)(\lambda+4)z/8=0\).
+Both roots have negative real part. At high spatial frequency \(N\),
+the stiffness has order \(N^4\) and the temporal frequency has order
+\(N^2\). This is the reason for placing two fewer spatial derivatives
+on the velocity.
+
+\section{The principal Hessian on a fixed transverse space}\label{sec:symbol}
+
+Let \(B_g\) be the unrestricted Hessian of \(E_+\) in the fixed round
+pairing,
+\((B_g b,d)_0=D^2E_+(g)[b,d]\).
+It is a formally self-adjoint differential operator of order four.
+Since the constraint space is affine, the spatial derivative of the
+force is \(A_g=DF(h)=P_0 B_g|_{\T}\). When taking symbols we extend it
+to the whole bundle as \(P_0 B_g P_0\). For \(\xi\ne0\), define
+\[
+ T_0(\xi)=\{b:\tr_0 b=0,\ b(\xi^{\sharp_0},\cdot)=0\},
+ \qquad V=\ker\xi\subset T_xS^4 .
+\]
+For any symmetric tensor \(b\), let \(b_g^\circ\) be the trace-free
+part of \(b|_{V\times V}\) in the three-metric \(g|_V\).
+The hyperplane \(V\) depends only on the covector. Its metric, trace
+and tensor inner product in the next formula all come from \(g\).
+
+\begin{theorem}[Transverse principal form]\label{thm:symbol}
+At every smooth positive \(g=g_0+h\) in the chart, for
+\(b,d\in T_0(\xi)\),
+\begin{equation}\label{eq:symbol}
+ \pair{\sigma_4(A_g)(x,\xi)b}{d}_0
+ =\frac{\rho_g|\xi|_g^4}{8}
+      \pair{b_g^\circ}{d_g^\circ}_{g|_V},
+ \qquad \rho_g=\frac{dV_g}{dV_0}.
+\end{equation}
+This form is positive definite on \(T_0(\xi)\). For fixed \(g\), its
+least eigenvalue at round unit covectors has a positive lower bound.
+\end{theorem}
+
+\begin{proof}
+First compute the unrestricted symbol. Use an oriented \(g\)-orthonormal
+coframe at \(x\) with \(\xi=q e^1\), \(q=|\xi|_g\). Use
+\(\partial_j\mapsto i\xi_j\) and the curvature convention with
+\(R_{ijij}>0\) on the unit sphere for \(i\ne j\). The second-derivative
+terms in the variation of curvature have symbol
+\[
+ \tfrac12(\xi_i\xi_k b_{jl}+\xi_j\xi_l b_{ik}
+                  -\xi_i\xi_l b_{jk}-\xi_j\xi_k b_{il}).
+\]
+Thus the only independent block is
+\(\sigma_2(D\mathrm{Rm})(\xi)b_{1\alpha 1\beta}
+=q^2 b_{\alpha\beta}/2\), with \(\alpha,\beta=2,3,4\).
+Write \(U_b=(b_{\alpha\beta})\). In the two-form basis consisting of
+\(E_\alpha=e^1\wedge e^\alpha\) and \(*E_\alpha\), this curvature
+symbol is \(\operatorname{diag}(q^2 U_b/2,0)\).
+Its compression to the unit self-dual forms
+\((E_\alpha+*E_\alpha)/\sqrt2\) is \(q^2U_b/4\). The trace of
+the self-dual curvature block determines its scalar-curvature part,
+one third of the trace times the identity. Removing it gives
+\begin{equation}\label{eq:DW}
+ \sigma_2(DW^+_g)(\xi)b=\tfrac14 q^2
+       (U_b-\tfrac13\tr U_b\,I).
+\end{equation}
+Variations of the Hodge splitting, the frame and the contractions are
+algebraic in \(b\), so they do not enter \eqref{eq:DW}.
+
+In the mixed second variation of \eqref{eq:potential} the only term of
+total order four is twice the pairing of the two linearized Weyl
+symbols. Indeed, curvature is affine in the second metric jet, with
+principal coefficients depending only on the metric. Its second
+variation contains at most two derivatives distributed among the
+variations. This also bounds the terms where a variation hits the
+density or an algebraic pairing alongside a curvature variation.
+Squaring \eqref{eq:DW} gives the coefficient \(2(1/4)^2=1/8\).
+Representing the resulting integral in the round pairing introduces
+\(\rho_g\). This proves the unrestricted bilinear formula for arbitrary
+\(b,d\).
+
+For the projection, let \(S_0 b=b-(\tr_0 b)g_0/4\) and let \(K\)
+be the round trace-free symmetric gradient on one-forms. On
+trace-free tensors its adjoint is \(\delta_0\) if the symmetrization
+in \(K\) includes the factor \(1/2\). At \(\xi\ne0\), the trace-free
+part of \(\xi\otimes v+v\otimes\xi\) vanishes only when \(v=0\):
+restriction to \(V\) first kills the possible scalar part, and
+contraction in the normal direction then kills \(v\). Thus \(K^*K\)
+is elliptic. Its Green operator \(G\) on the complement of the
+conformal Killing fields has order \(-2\). The decomposition
+\[
+ P_0=(I-KGK^*)S_0
+\]
+shows that \(P_0\) has order zero, is bounded on every \(H^r\), and has
+principal symbol the round orthogonal projection onto \(T_0(\xi)\).
+Here we use the smooth compact-manifold parametrix and composition
+calculus \cite[\S\S0.3--0.5 and 0.12]{Taylor1991Nonlinear}. Restricting
+both slots of the unrestricted bilinear formula gives \eqref{eq:symbol}.
+
+Finally, if \(b\in T_0(\xi)\) and \(b_g^\circ=0\), then
+\(b|_V=\lambda g|_V\). Its round tangential trace is zero, since the
+round normal row of \(b\) vanishes. Positivity of \(g|_V\) forces
+\(\lambda=0\). The restriction and the normal row together determine
+\(b\). Compactness of the round unit cosphere and continuity now give
+the claimed uniform bound at the fixed metric.
+\end{proof}
+
+\paragraph{The first change of stiffness.}
+Formula \eqref{eq:symbol} also separates the contributions to its
+derivative. Set \(g=g_0+\epsilon k\), \(n=\xi^{\sharp_0}/|\xi|_0\).
+At \(\epsilon=0\), raise one tangential index in \(b|_V,d|_V,k|_V\)
+with \(g_0|_V\), denoting the resulting matrices by \(U,Z,J\).
+The derivative of the right side of \eqref{eq:symbol} is
+\begin{equation}\label{eq:first}
+ \frac{|\xi|_0^4}{8}\left[
+ \big(\tfrac12\tr_0 k-2k(n,n)\big)\tr(UZ)
+       -\tr\!\big(J(UZ+ZU)\big)\right].
+\end{equation}
+Indeed \(\rho'_0=\tr_0 k/2\) and
+\((|\xi|_g^4)'_0=-2k(n,n)|\xi|_0^4\).
+Differentiating the two tangential inverse metrics gives the last
+trace. The correction from removing the live traces is quadratic in
+those traces, both of which vanish at zero. Along a TT deformation the
+density has zero first variation, even though it remains a factor in
+the exact symbol.
+
+\section{The obstruction to fixed-round forcing}\label{sec:loss}
+
+Writing \eqref{eq:motion} as a round linear equation puts
+\(-[F(h)-Hh]\) on the right. At the regularity
+\(\T^8\times\T^6\) this suggests a locally Lipschitz estimate for
+\(F-H\) from \(\T^8\) to \(\T^6\). Such a bound would require
+\begin{equation}\label{eq:bad}
+ \|(A_g-H)u\|_{H^6}\le C_g\|u\|_{H^8}
+ \qquad (u\text{ smooth and round TT}).
+\end{equation}
+In fact one can take the difference quotient of the proposed nonlinear
+estimate along the smooth line \(h+t u\). For each fixed smooth \(u\)
+the line stays in the positive chart for small \(|t|\), and its
+difference quotient converges to \((A_g-H)u\) in \(H^6\).
+
+\begin{proposition}[A spatial criterion for loss]\label{prop:loss}
+Fix a smooth positive chart metric \(g\). Suppose that at one round unit
+covector \((p,\xi)\) there is a real unit \(a\in T_0(\xi)\) such that
+\(\pair{\sigma_4(A_g-H)(p,\xi)a}{a}_0\ne0\).
+Then there are real smooth round-TT tensors \(u_N\), supported in an
+arbitrarily small fixed neighborhood of \(p\), such that
+\begin{equation}\label{eq:loss}
+ \|u_N\|_{H^8}\asymp N^8,\qquad
+ \|(A_g-H)u_N\|_{H^6}\asymp N^{10}.
+\end{equation}
+The constants can depend on the fixed metric and neighborhood.
+In particular \eqref{eq:bad} fails.
+\end{proposition}
+
+\begin{proof}
+There is a support-preserving way to impose the exact TT constraints.
+At \(g_0\) the unrestricted Hessian \(B_{g_0}\) takes every smooth
+tensor to a TT tensor. To see this, differentiate the identities
+\(DE_+(g)[\phi g]=DE_+(g)[\mathcal L_X g]=0\) at \(g_0\).
+The terms from varying the test directions vanish since
+\(W^+_{g_0}=0\) and hence \(DE_+(g_0)=0\). Testing the resulting
+identities against all functions \(\phi\) and vector fields \(X\)
+gives zero trace and zero divergence. As a differential operator,
+\(B_{g_0}\) preserves support.
+
+Choose coordinates \(x\) with \(dx^1(p)=\xi\). Extend \(a\) smoothly
+to \(\widetilde a\) on this ball and choose a real cutoff \(\chi\)
+equal to one near \(p\). Extend the following input by zero:
+\[
+ u_N=8N^{-4} B_{g_0}\big(\chi\widetilde a\cos(Nx^1)\big),
+ \qquad N=1,2,\ldots .
+\]
+Its leading amplitude is \(\chi b\), where
+\(b=8\sigma_4(B_{g_0})(x,dx^1)\widetilde a\). At \(p\) we have
+\(b(p)=a\) by \eqref{eq:symbol} and the unrestricted formula in its
+proof. All remaining amplitudes are fixed smooth compactly supported
+tensors multiplied by \(N^{-j}\), \(1\le j\le4\), times a sine or
+cosine. Taking eight derivatives and averaging the square of the leading
+oscillation gives \(\|u_N\|_{H^8}\asymp N^8\). Integrating six times
+by parts against an \(H^6\) test tensor yields
+\(\|u_N\|_{H^{-6}}\le C N^{-6}\).
+
+Set \(S(x,\eta)=\sigma_4(B_g-B_{g_0})(x,\eta)\).
+Since \(u_N\) is exactly TT, self-adjointness of the output projection
+gives
+\[
+ ((A_g-H)u_N,u_N)_0=((B_g-B_{g_0})u_N,u_N)_0.
+\]
+Shrink the ball so that \(\pair{S(x,dx^1)b}{b}_0\) keeps its
+strict sign there. The product rule and averaging give
+\begin{equation}\label{eq:pairlimit}
+ \lim_{N\to\infty} N^{-4}((A_g-H)u_N,u_N)_0
+ =\tfrac12\int\chi^2\pair{S(x,dx^1)b}{b}_0\dvol_0\ne0 .
+\end{equation}
+Thus duality against \(u_N\) gives an \(H^6\) lower bound of
+order \(N^{10}\). The upper bound follows from
+\(\|(A_g-H)u_N\|_{H^6}\le C_g\|u_N\|_{H^{10}}\) and the same
+oscillatory expansion. All limits keep the background metric fixed.
+\end{proof}
+
+\begin{corollary}\label{cor:nonlinear}
+Every \(H^8\)-neighborhood of zero in the round TT chart contains a
+smooth \(h\) at which \eqref{eq:bad} fails. In particular the residual
+\(h\mapsto F(h)-Hh\) on smooth positive chart points has no locally
+Lipschitz \(H^8\)-to-\(H^6\) bound on a neighborhood of zero.
+\end{corollary}
+\begin{proof}
+Appendix~\ref{app:shear} constructs a global smooth TT tensor \(h_*\)
+and a fixed unit covector and shear for which the principal coefficient at
+\(g_0+\epsilon h_*\) has derivative \(-1/4\) at zero. It differs from
+the round coefficient for every sufficiently small positive \(\epsilon\).
+Apply Proposition~\ref{prop:loss} at any one such metric and then the
+difference-quotient argument above.
+\end{proof}
+
+\section{Energy with the Hessian at the deformed metric}\label{sec:energy}
+
+The coefficient responsible for \eqref{eq:loss} belongs to a positive
+principal form. This suggests retaining the full spatial derivative on
+the left of the linearized equation. We first hold the metric fixed, so
+that the constants in the estimate may depend on its smooth coefficients.
+
+\begin{theorem}[Frozen linearized energy]\label{thm:energy}
+Fix a smooth positive \(g=g_0+h\) in the chart. There exists a constant
+\(\mu\ge0\) such that the shifted Hessian \(A=A_g+\mu I\) has a
+self-adjoint realization on \(\T^0\) with \(A\ge I\), and
+\[
+ D(A^{1/2})=\T^2,\qquad D(A)=\T^4,\qquad
+ D(A^{3/2})=\T^6,\qquad D(A^2)=\T^8 .
+\]
+The associated graph norms are equivalent to the indicated Sobolev
+norms. If \(u_{tt}+u_t+A_gu=f\) on \([0,T]\), then smooth TT solutions obey
+\begin{align}
+ \sup_{0\le t\le T}\big(\|u(t)\|_{H^8}+\|u_t(t)\|_{H^6}\big)
+ \le C_{g,T}\bigg(&\|u(0)\|_{H^8}+\|u_t(0)\|_{H^6}
+             +\int_0^T\|f(t)\|_{H^6}\,dt\bigg).
+ \label{eq:estimate}
+\end{align}
+\end{theorem}
+
+\begin{proof}
+Choose a smooth pointwise identification of the chiral endomorphism
+bundles near \(g\), and let \(C_g=DW^+_g\) in this identification.
+Keep the entire square in the second variation. For smooth \(u\),
+\[
+ D^2E_+(g)[u,u]
+   =2\int |C_g u|_g^2\dvol_g+r_g(u,u),
+ \qquad |r_g(u,u)|\le C(g)\|u\|_{H^1}^2 .
+\]
+Indeed the terms outside this square have total derivative count at
+most two on the two variations. Integrating by parts once handles a
+term in which both derivatives fall on one factor. Smoothness of the
+fixed metric bounds all coefficient derivatives involved.
+
+The system \((C_g,\nabla_0\delta_0,\nabla_0^2\tr_0)\) has injective
+second-order symbol. The last two components impose the round TT symbol
+conditions and \eqref{eq:DW} is injective on their common kernel by
+Theorem~\ref{thm:symbol}. A left parametrix, obtained by composing the
+parametrix of the normal operator with the adjoint of the system,
+therefore gives
+\[
+ \|u\|_{H^2}\le C(g)(\|C_g u\|_{L^2(g)}+\|u\|_0),\qquad u\in\T^2 .
+\]
+Use interpolation
+\(\|u\|_{H^1}^2\le\delta\|u\|_{H^2}^2+C_\delta\|u\|_0^2\)
+to absorb the remainder. Adding \(\mu\|u\|_0^2\) for sufficiently
+large \(\mu\) gives a closed positive form equivalent to
+\(\|u\|_{H^2}^2\) on \(\T^2\). Smooth TT sections are dense there by
+smooth approximation followed by \(P_0\). The self-adjoint operator
+defined by this form has \(D(A^{1/2})=\T^2\).
+
+For the higher domains, extend the TT block by
+\((I-P_0)(1+L)^2(I-P_0)\) on its round orthogonal complement.
+The two diagonal symbols give an elliptic order-four system on all
+symmetric tensors. Thus a distributional TT solution with \(Au\in H^r\)
+gains four Sobolev derivatives by the smooth parametrix. This identifies
+the operator domain as \(\T^4\), and iteration gives \(D(A^2)=\T^8\).
+The spectral theorem gives \(u\in D(A^{3/2})\) precisely when
+\(u\in D(A)\) and \(Au\in D(A^{1/2})\), which gives \(\T^6\).
+The same elliptic estimates and \(A\ge I\) give the norm equivalences.
+
+Set \(w=u_t\). For smooth solutions define
+\begin{equation}\label{eq:graph}
+ \mathcal E_8=\tfrac12\big(\|A^{3/2}w\|_0^2+\|A^2u\|_0^2\big).
+\end{equation}
+The force term in its derivative cancels by self-adjointness, since
+\((A^{3/2}w,A^{5/2}u)_0=(A^2w,A^2u)_0\). Hence
+\begin{equation}\label{eq:graphder}
+ \dot{\mathcal E}_8=-\|A^{3/2}w\|_0^2+
+       (A^{3/2}w,A^{3/2}(f+\mu u))_0 .
+\end{equation}
+Since \(\|A^{3/2}u\|_0\le\|A^2u\|_0\), the right side is bounded by
+\(C_g(\mathcal E_8+\sqrt{\mathcal E_8}\|f\|_{H^6})\).
+Gr\"onwall's inequality applied to \(\sqrt{\mathcal E_8}\)
+(by regularization at zero) gives \eqref{eq:estimate}.
+\end{proof}
+
+\paragraph{Allowing the metric to move.}
+Let \(g(t)=g_0+h(t)\) now be a prescribed smooth positive path.
+For the linearized equation along this path, the shifted base energy
+\(\tfrac12(\|w\|_0^2+D^2E_+(g)[u,u]+\mu\|u\|_0^2)\) has derivative
+\[
+ -\|w\|_0^2+(w,f+\mu u)_0+\tfrac12D^3E_+(g)[h_t,u,u].
+\]
+One may choose a common shift on a compact interval of a smooth
+positive path by the preceding coercivity argument. The integrand in
+\eqref{eq:potential} is smooth in the metric and its first two jets.
+On a bounded \(C^2\) set with uniformly positive metrics, the product
+rule, with the \(h_t\) factor in \(C^2\) and both \(u\) factors in
+\(H^2\), yields
+\begin{equation}\label{eq:movingbase}
+ |D^3E_+(g)[h_t,u,u]|
+       \le C\|h_t\|_{C^2}\|u\|_{H^2}^2.
+\end{equation}
+In four dimensions \(\|h_t\|_{C^2}\) is controlled by
+\(\|h_t\|_{H^6}\). The change of the base form is therefore within
+the proposed regularity.
+
+At order eight the displacement energy contains \(A(t)^2u\).
+Differentiating this expression introduces
+\((\dot A A+A\dot A)u\) in addition to \(A^2w\).
+In particular, the term \((A^2u,A\dot A u)_0\) would require
+\(\dot A u\) in \(H^4\) if estimated directly. In the differentiated
+Hessian, a coefficient containing four spatial derivatives of \(h_t\)
+is controlled only in \(H^2\) by the \(H^6\) velocity norm.
+The corresponding terms from the velocity energy and the variational
+structure must be treated together, or a different differentiated
+energy must be found. Estimate \eqref{eq:movingbase} controls one
+quadratic form and does not bound these compositions. A nonlinear
+Cauchy theorem still requires a closed estimate with constants
+depending on the phase-space norms and a positivity margin, followed
+by an existence and uniqueness argument.
+
+\section{What a smooth time slice would recognize}\label{sec:recognition}
+
+Let \(M\) now be a fixed closed connected oriented smooth homotopy
+four-sphere. Write \(E_-(g)\) for the negative-chirality counterpart of
+\eqref{eq:potential}. The smooth signature formula with curvature-operator
+norms \cite[\S2, (2.2), smooth case]{AtiyahLeBrun2013Curvature} gives
+\[
+ E_+(g)-E_-(g)=12\pi^2\tau(M)=0 .
+\]
+Together with the factor of four from the skew index pairs, this yields
+\(\int_M |W|_4^2\dvol_g=8E_+(g)\). The Yamabe constant \(Y(M,[g])\)
+is the infimum of the volume-normalized total scalar curvature in
+the conformal class of \(g\).
+
+\begin{proposition}[Finite-slice recognition]\label{prop:endpoint}
+Suppose a smooth evolution on this marked \(M\) has a time \(t\) at
+which \(g(t)\) is a smooth positive metric with
+\[
+ Y(M,[g(t)])>0,\qquad E_+(g(t))<4\pi^2 .
+\]
+Then \(M\) admits an orientation-preserving diffeomorphism to \(S^4\).
+\end{proposition}
+\begin{proof}
+Since \(\chi(M)=2\), the second hypothesis gives
+\(\int |W|_4^2\dvol_{g(t)}<32\pi^2=16\pi^2\chi(M)\).
+These are precisely the hypotheses of
+\cite[Theorem~A and Remarks~1--2, p.~107]{ChangGurskyYang2003}.
+Its conclusions are \(S^4\) and \(\mathbb{RP}^4\). Simple connectivity
+excludes the latter. Composing with a round reflection if needed gives
+the oriented conclusion.
+\end{proof}
+
+There is a useful way to express the entry question along a smooth
+solution of \eqref{eq:motion}. If \(\mathcal H_0\) denotes its initial
+mechanical energy, then by \eqref{eq:mechanical} the strict Weyl bound
+at time \(t\) is equivalent to
+\[
+ \int_0^t\|h_t(s)\|_0^2\,ds+\tfrac12\|h_t(t)\|_0^2
+      >\mathcal H_0-4\pi^2 .
+\]
+The two terms measure energy dissipated and energy still kinetic.
+To apply Proposition~\ref{prop:endpoint}, the Yamabe condition must
+hold at this same time. A smooth nondegenerate limit would also suffice
+if marking-preserving comparisons identify the limiting metric on the
+original smooth manifold and it satisfies the two inequalities.
+
+On the standard sphere \(h=h_t=0\) gives an exact stationary solution
+with \(E_+=0\) and positive scalar curvature. Indeed, sufficiently
+small smooth \(C^2\) perturbations of the round metric already lie in
+the recognizing set at time zero. On an unresolved smooth type one
+would have to specify initial data and a reference there, construct
+a smooth solution, and prove entry while retaining its marking.
+The local Hessian computation uses no fundamental-group information.
+Simple connectivity enters the endpoint proof, and the smooth type
+enters the requirement that the metric be attained on the given \(M\).
+Attainment on such a type remains open.
+
+\appendix
+\section{An exact transverse deformation of the round sphere}\label{app:shear}
+
+The proof of the obstruction uses one globally defined displacement.
+View \(S^4\) as the unit sphere in \(\R^5\) with the outward-normal-first
+orientation. For the standard basis \((e_1,\ldots,e_5)\), let
+\(J_{ij}e_i=e_j,\ J_{ij}e_j=-e_i\), with \(J_{ij}\) zero on the other
+basis vectors. Define two round Killing fields and a symmetric tensor by
+\[
+ X(x)=(J_{12}+J_{34})x,\quad Z(x)=(J_{13}-J_{24})x,\qquad
+ h_*=X^\flat\otimes X^\flat-Z^\flat\otimes Z^\flat .
+\]
+Here the flats are round. Both fields have squared length \(1-x_5^2\),
+so \(\tr_0h_*=0\). A Killing field satisfies
+\(\nabla^i(X_iX_j)=-\tfrac12\partial_j|X|^2\), by its vanishing
+divergence and the Killing equation. Equal lengths therefore also give
+\(\delta_0 h_*=0\). For any vector \(v\), each of
+\(\pair{X}{v}_0^2,\pair{Z}{v}_0^2\) lies in \([0,|v|_0^2]\).
+Consequently \(g_\epsilon=g_0+\epsilon h_*\) is positive on the whole
+sphere for \(|\epsilon|<1\).
+
+At \(p=e_1\), write \((\theta^1,\ldots,\theta^4)\) for the round coframe
+dual to \((e_2,e_3,e_4,e_5)\). Here \(X=e_2,\ Z=e_3\), and
+\[
+ g_\epsilon=\operatorname{diag}(1+\epsilon,1-\epsilon,1,1),\qquad
+ \xi=\theta^1,\qquad
+ a=\frac{\theta^3\otimes\theta^4+\theta^4\otimes\theta^3}{\sqrt2}.
+\]
+This shear is unit and transverse-traceless for both symbol metrics.
+Its two indices belong to directions whose metric entries stay one.
+For every test tensor \(d\), the tangential inner product in
+\eqref{eq:symbol} consequently contracts \(a\) with \(d\) just as
+the round pairing does. Both fixed projections preserve the shear.
+Since \(\rho_{g_\epsilon}=\sqrt{1-\epsilon^2}\) and
+\(|\xi|_{g_\epsilon}^2=(1+\epsilon)^{-1}\), the full vector identity is
+\begin{equation}\label{eq:coefficient}
+ \sigma_4(A_{g_\epsilon})(p,N\xi)a
+ =N^4 c(\epsilon)a,\qquad
+ c(\epsilon)=\frac{\sqrt{1-\epsilon^2}}{8(1+\epsilon)^2},\qquad
+ c'(0)=-\tfrac14 .
+\end{equation}
+The derivative also follows from \eqref{eq:first}: the tangential
+matrix \(J\) kills the shear directions and \(h_*(n,n)=1\).
+The sign in \eqref{eq:coefficient} is for the positive gradient in
+\eqref{eq:motion}; the acceleration carries the opposite sign.
+
+At the prescribed fixed value \(\epsilon=10^{-3}\), the numerator of
+\(8c(\epsilon)\) is less than one and the denominator exceeds one.
+The same strict inequality holds for every \(0<\epsilon<1\) in this
+family. Thus \(N^4(c(\epsilon)-1/8)a\) survives the subtraction of the
+round force at fixed \(\epsilon\), which supplies the premise of
+Proposition~\ref{prop:loss}. The conclusion is a spatial estimate on
+the original marked sphere.
+
+\clearpage
+\paragraph{Draft provenance.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance on
+4 December 2026 from the SP4-RTW initial derivations at checkout
+\texttt{515d7317ac2f} and the branch's working notes. The lead
+configuration was \texttt{gpt-6.2-astra}/ultra and the bounded readers
+were configured as \texttt{gpt-6.2-sol}/ultra. The recorded independent
+reading checked the coefficient, exact TT packets and frozen energy.
+These are analytical results for the stated model. The high-order
+moving estimate and native attainment are research questions.
+
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

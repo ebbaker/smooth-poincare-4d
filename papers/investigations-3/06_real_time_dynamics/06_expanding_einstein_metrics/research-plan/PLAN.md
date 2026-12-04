@@ -11,3 +11,7 @@
 **Predictions to check.** Pure boundary conformal changes and diffeomorphisms give zero linearized Weyl at the round boundary. A realizable transverse variation with nonzero linearized Weyl would retain a nonround observation despite nearby stability.
 
 **Tool and disposition.** Use the first-master Weyl functional on the boundary metric and the prior closed-sphere recognition argument. Report the distinction between a boundary construction in a collar and a Cauchy evolution extending to the selected initial surface. Reconfirm the prediction before issuing the packet. A change of equation, boundary data, quotient or target returns to B01. Check any universal inference against the spun Poincaré and Higman homology spheres. Close a case only with a smooth recognition or an obstruction surviving the forgotten auxiliary choices. Record a computed control at its own scope.
+
+**SP4-RTE-E02 · E, gpt-6.2-sol/ultra.** After E01 and the B02 decisions, replay the one marked round calculation, its elliptic continuation, global scattering hypothesis and the intrinsic Gauss–Codazzi sufficient class. [Finite request](../research-progress/handoffs/04_ISSUE_E02_REPLAY_20261204.md). A mismatch returns to B02.
+
+**Native construction gate.** A future B03 needs a specified closed presentation, its gluing and spin marks, and a Cauchy-side construction or estimate extending over that native closing. Compare the first-master positive-Yamabe energy threshold before requiring exact conformal flatness. [Live disposition](../research-progress/REGISTER.md).

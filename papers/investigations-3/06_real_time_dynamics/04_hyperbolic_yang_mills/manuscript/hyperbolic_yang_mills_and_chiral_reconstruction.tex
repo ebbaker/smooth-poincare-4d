@@ -1,0 +1,616 @@
+% SP4-RTY, first manuscript. Input HEAD 515d7317ac2f plus working notes.
+% SHA-256 prefixes: B01 1a0c0ab08578, E01 c2a0b8b95803,
+% metric replay cabd00ca0e3a, E02 2c367aa55a62, B02 605d814a35f6.
+% Series 1 reconstruction manuscript SHA-256 prefix 5e2d46c84518.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.13in,top=0.98in,bottom=1.03in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[backend=bibtex,style=numeric,sorting=nyt,giveninits=true,isbn=false,eprint=false]{biblatex}
+\addbibresource{references.bib}
+\AtEveryBibitem{\ifentrytype{unpublished}{}{\clearfield{note}}}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A free Yang--Mills wave through a perfect chiral connection},pdfauthor={Drafted for Edward B. Baker III with OpenAI assistance},pdfsubject={Chiral reconstruction and smooth four-sphere recognition}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\diag}{diag}
+\newcommand{\dV}{\,dV}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\gh}{\widehat g}
+\newcommand{\Cmap}{\mathcal C}
+\newcommand{\br}[2]{[#1\wedge #2]}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\inner}[2]{\langle #1,#2\rangle}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+\begin{center}
+{\LARGE A free Yang--Mills wave through\\[2pt] a perfect chiral connection\par}
+\vspace{0.7em}
+Drafted for Edward B. Baker III\\[2pt]
+4 December 2026
+\end{center}
+\begin{abstract}
+A definite connection on an oriented four-manifold determines a Riemannian
+metric from its curvature. We ask how the positive chiral Levi--Civita
+connection of that metric compares with a connection evolving by the free
+Yang--Mills equation on a fixed spatial background. At the round connection
+the derivative of their difference factors through the covariant derivative
+of the trace-free curvature wedge matrix. We construct a smooth electric
+field on the round bundle satisfying Gauss's law exactly, and compute a
+nonzero coefficient of this derivative. The resulting smooth wave passes
+through the perfect round connection at an isolated time while its electric
+field is nonzero. Its energy prevents strong \(L^2\) convergence of the
+electric field and curvature to a background-self-dual rest state.
+A positive perfect slice would recognize any closed smooth homotopy
+four-sphere on which it occurred. Producing that slice from the marked data
+of an unresolved sphere remains open.
+\end{abstract}
+
+\section{The compatibility question}\label{sec:intro}
+
+A Yang--Mills field propagates on a prescribed spatial metric \(g\).
+In four dimensions a definite connection \(A\) also determines a metric
+\(\gh_A\) whose self-dual plane is spanned by the three curvature forms
+and whose volume is prescribed by their wedge squares. Curvature identifies its adjoint bundle
+with \(\Lambda^+_{\gh_A}\) by a signed polar isometry. Pulling the chiral
+Levi--Civita connection back by this isometry gives a connection
+\(\Gamma_A\) on the original bundle. The one-form \(b(A)=A-\Gamma_A\)
+measures their difference.
+
+When the three curvature forms are orthogonal and have equal length,
+the connection is called \emph{perfect}. In the round sign convention
+perfection forces \(b(A)=0\) and determines an Einstein metric.
+The round sphere supplies such a connection. Does Gauss's law force
+a wave through it to remain compatible with its reconstructed metric?
+
+\begin{theorem}[A nonstationary perfect slice]\label{thm:main}
+Let \(g_0\) be the round metric of sectional curvature \(K>0\) on the
+oriented \(S^4\), and let \(A_0=A_0^+\) be its positive chiral
+Levi--Civita connection. Fix the normal chart and ordered frames at the
+north pole \(p\) as in Section~\ref{sec:datum}. There is a smooth electric
+one-form \(e_*\) supported in that chart with \(d_{A_0}^{*g_0}e_*=0\).
+Its smooth temporal-gauge Yang--Mills solution on the fixed product
+\(-dt^2+g_0\) has \(A(0)=A_0\), \(\partial_t A(0)=e_*\) and
+\begin{equation}\label{eq:main}
+ \left.\frac{d}{dt}\right|_{0} b(A(t))(p)
+ =\frac{1}{6K}\bigl(2\theta^2 T_1-\theta^3 T_2-\theta^4 T_3\bigr).
+\end{equation}
+For some \(\varepsilon>0\), every slice with \(|t|<\varepsilon\) is
+definite, and \(t=0\) is the only perfect slice in this interval. For
+every \(0<\tau<\varepsilon\), the state at \(-\tau\) reaches the perfect
+round connection after positive elapsed time \(\tau\).
+\end{theorem}
+
+We first differentiate \(b\) with respect to the connection. Its
+differential at \(A_0\) involves two spatial derivatives of the connection
+variation. An electric field whose value and first derivative vanish at
+\(p\) can therefore produce a mismatch there. We then realize this
+velocity by a constrained Cauchy development on the closed round bundle.
+
+\section{Geometry of a definite connection}\label{sec:geometry}
+
+Let \(M\) be a closed, connected, oriented smooth four-manifold, and
+\(P\) an \(\SO(3)\) bundle with adjoint bundle \(E\). Use the invariant
+inner product for which an oriented orthonormal frame \(T_i\) has
+\([T_i,T_j]=\epsilon_{ijk}T_k\), with \(\epsilon_{123}=1\).
+Write \(F_A=dA+\tfrac12\br{A}{A}=\sum_i F_iT_i\). Relative to the
+prescribed orientation, assume that the symmetric matrix of four-forms
+\((F_i\wedge F_j)\) is positive definite. Set
+\begin{equation}\label{eq:Q}
+ \mu_A=\frac13\sum_i F_i\wedge F_i,\qquad
+ F_i\wedge F_j=Q_{ij}\mu_A,\qquad \tr Q=3 .
+\end{equation}
+The positive three-plane spanned by the \(F_i\) determines a unique
+oriented conformal class in which it is the \(+1\) eigenspace of the
+Hodge star. Fix its scale by \(dV_{\gh_A}=\mu_A/(2K^2)\).
+This is the definite-connection construction of Fine
+\cite[Definitions 1.3--1.5]{Fine2011}, with the scale and sign used in
+\cite[\S4]{Baker2026ChiralMetricEvolution}. Smooth definite curvature
+gives a smooth positive metric.
+
+In this paper the \emph{round-compatible sign} means that
+\begin{equation}\label{eq:polar}
+ \Sigma_A=-K^{-1}Q^{-1/2}F_A
+\end{equation}
+is a positively oriented triple of self-dual forms. Multiplying
+\eqref{eq:Q} on both sides by \(Q^{-1/2}\) gives
+\(\Sigma_{A,i}\wedge\Sigma_{A,j}=2\delta_{ij}\,dV_{\gh_A}\).
+Thus \(T_i\mapsto\Sigma_{A,i}/\sqrt2\) is the required oriented
+fiber isometry. In a matched orthonormal tangent coframe the triple reads
+\begin{equation}\label{eq:basis}
+ \Sigma_1=\theta^{12}+\theta^{34},\qquad
+ \Sigma_2=\theta^{13}-\theta^{24},\qquad
+ \Sigma_3=\theta^{14}+\theta^{23}.
+\end{equation}
+Here \(\theta^{ab}=\theta^a\wedge\theta^b\). Internal vectors and their
+covectors are identified by the invariant pairing.
+
+The isometry makes the triple parallel for the product of \(\Gamma_A\)
+and the Levi--Civita connection of \(\gh_A\). Alternating gives
+\(d_{\Gamma_A}\Sigma_A=0\). Let \(D_A\) denote the induced derivative
+on endomorphisms of \(E\). Subtracting the two covariant exterior
+derivatives and using \(d_AF_A=0\) gives
+\begin{equation}\label{eq:mismatch}
+ \br{b(A)}{\Sigma_A}=d_A\Sigma_A
+             =-K^{-1}(D_A Q^{-1/2})\wedge F_A .
+\end{equation}
+In the last expression the endomorphism acts on the internal index before
+wedging the spatial forms. In particular the moving polar frame has
+already been differentiated in \eqref{eq:mismatch}.
+
+\paragraph{Inverting the torsion equation.}
+At one point put \(J_i\alpha=*(\alpha\wedge\Sigma_i)\) on covectors,
+using the reconstructed star, and define
+\[
+ (\Cmap v)_i=(*\br{v}{\Sigma})_i=\epsilon_{ijk}J_kv_j .
+\]
+The ordered triple \eqref{eq:basis} gives
+\(J_iJ_j=-\delta_{ij}\Id+\epsilon_{ijk}J_k\).
+Contracting the two epsilon tensors gives
+\[
+ (\Cmap^2v)_i=\sum_j J_jJ_i v_j+3v_i
+             =2v_i-(\Cmap v)_i .
+\]
+Consequently \(\Cmap^{-1}=(\Id+\Cmap)/2\). This algebra proves directly
+that \(d_A\Sigma_A=0\) characterizes \(\Gamma_A\) among metric
+connections on \(E\), the torsion-free characterization in
+\cite[Proposition 2.3 and Lemma 2.4]{Fine2011}. It also gives a useful
+simplification. If \(H=(H_{ij})\) is a symmetric trace-free matrix of
+covectors and \(z_i=\sum_jJ_jH_{ij}\), the same multiplication gives
+\begin{equation}\label{eq:tracefree}
+ (\Cmap z)_i
+ =-\sum_{j,k}\epsilon_{ijk}H_{jk}+\sum_jJ_jH_{ji}-J_i\tr H=z_i .
+\end{equation}
+
+\begin{proposition}[Recognition at a perfect connection]\label{prop:endpoint}
+Suppose \(M\) is a smooth homotopy four-sphere. If a smooth definite
+connection on \(M\) has round-compatible sign and \(Q=\Id\) everywhere,
+then \((M,\gh_A)\) is isometric to the round sphere of sectional
+curvature \(K\).
+\end{proposition}
+
+\begin{proof}
+At perfection, \(\Sigma_A=-F_A/K\). Bianchi and
+\eqref{eq:mismatch} give \(b=0\). To read the curvature of \(\Gamma_A\),
+take the convention \(R_{ab}=d\omega_{ab}+\sum_c\omega_{ac}\wedge
+\omega_{cb}\), so that constant sectional curvature \(K\) gives
+\(R_{ab}=K\theta^{ab}\). If \(\mathcal R\) is the curvature operator on
+two-forms with \(\mathcal R(\theta^{ab})=R_{ab}\), the positive chiral
+projection gives \(F_{\Gamma_A,i}=-\mathcal R(\Sigma_i)\). For instance
+its first entry is \(-(R_{12}+R_{34})\), and the other two follow from
+\eqref{eq:basis}. Hence \(\mathcal R(\Sigma_i)=K\Sigma_i\). The
+off-diagonal block from \(\Lambda^+\) to \(\Lambda^-\) represents
+trace-free Ricci curvature and therefore vanishes. The positive diagonal
+block is \(W^++(s/12)\Id\), whose trace and trace-free part give \(s=12K\)
+and \(W^+=0\). This recovers Fine's perfect-connection correspondence
+in the chosen scale \cite[Theorem 2.1 and Lemma 2.2]{Fine2011}.
+
+Since \(H^2(M;\RR)=0\), the signature is zero. The four-dimensional
+signature identity with Hilbert--Schmidt norms on two-form operators is
+\[
+ 12\pi^2\operatorname{sign}(M)
+ =\int_M\bigl(|W^+|^2-|W^-|^2\bigr)\dV_{\gh_A}.
+\]
+It follows that \(W^-=0\) everywhere by smoothness
+\cite[\S4, eq.~(16)]{Hirzebruch1971Signature}. Thus
+\(\mathcal R=K\Id\) on all of \(\Lambda^2\). Compactness gives
+completeness. The simply connected space-form theorem identifies this
+metric with the sphere of radius \(K^{-1/2}\). The isometry may be
+chosen orientation preserving by composition with a round reflection.
+\end{proof}
+
+\section{The differential of chiral compatibility}\label{sec:linear}
+
+Use the round background \(g_0\) and its positive chiral connection
+\(A_0\). Then \(F_{0,i}=-K\Sigma_i\), \(\mu_0=2K^2dV_{g_0}\),
+\(Q_0=\Id\) and \(b(A_0)=0\). Write \(d_0=d_{A_0}\), \(*_0=*_{g_0}\)
+and \(D_0=D_{A_0}\). A smooth adjoint-valued one-form \(v\) defines a
+variation of the connection. Using the fixed round star, define
+\[
+ W=d_0 v,\qquad W_i^+=\sum_j U_{ij}\Sigma_j,\qquad
+ S=\tfrac12(U+U^{\mathsf T})-\tfrac13(\tr U)\Id .
+\]
+Thus \(U_{ij}=\inner{W_i}{\Sigma_j}_{g_0}/2\). These coefficients
+transform as an endomorphism in matched frames, so \(S\) is a global
+symmetric trace-free endomorphism of \(E\).
+
+\begin{proposition}[Round linearization]\label{prop:linear}
+For every smooth \(v\), the signed polar mismatch has derivative
+\begin{equation}\label{eq:Db}
+ Db_{A_0}[v]_i
+     =\frac1K\sum_j J_j(D_0 S)_{ij}
+     =-\frac12\sum_j J_j(D_0 q)_{ij},\qquad q=DQ_{A_0}[v].
+\end{equation}
+Both expressions are taken in the round frame and patch to the same
+\(E\)-valued one-form on \(S^4\).
+\end{proposition}
+
+\begin{proof}
+Differentiate along \(A_0+tv\), which is definite for small \(|t|\).
+Only \(W^+\) pairs with \(F_0\) in the wedge product. Dividing the
+derivative of \(F_i\wedge F_j=Q_{ij}\mu\) by \(\mu_0\) gives
+\[
+ q_{ij}+\delta_{ij}\frac{\dot\mu}{\mu_0}
+    =-\frac{U_{ij}+U_{ji}}{K}.
+\]
+Taking the trace yields \(\dot\mu/\mu_0=-2\tr U/(3K)\), since
+\(\tr q=0\). Substitution gives \(q=-2S/K\).
+
+Differentiate \eqref{eq:mismatch}. The variation of \(D_A\) on \(\Id\)
+is zero, the derivative of \(Q^{-1/2}\) at \(\Id\) is \(-q/2\),
+and \(D_0\Id=0\). On the left the term involving \(\dot\Sigma\)
+vanishes because \(b(A_0)=0\). Using \(F_0=-K\Sigma\) yields
+\[
+       \br{\dot b}{\Sigma}=-\tfrac12(D_0 q)\wedge\Sigma .
+\]
+Applying the fixed star gives \(\Cmap\dot b=z\), where
+\(z_i=-\frac12\sum_j J_j(D_0q)_{ij}\).
+The covariant derivative \(D_0q\) remains symmetric and trace-free
+in its two internal indices. By \eqref{eq:tracefree}, \(\Cmap z=z\);
+invertibility gives \(\dot b=z\).
+\end{proof}
+
+Equation~\eqref{eq:Db} detects a spatial derivative of the change in
+relative curvature lengths and angles. An overall change of volume
+disappears in the trace-free part. Infinitesimal gauge variations of
+the round connection give zero as well because a gauge transformation acts on
+\(b\) tensorially and the initial tensor vanishes. A nonzero derivative
+therefore survives the residual bundle gauge freedom of temporal gauge.
+
+\section{A smooth velocity satisfying Gauss's law}\label{sec:datum}
+
+The constraint at \(A_0\) is \(d_0^*v=0\), where the adjoint uses \(g_0\).
+A useful source of such one-forms follows from the two dualities on the
+round four-manifold. The construction realizes the prescribed jet
+without estimating a nonlocal correction at its center.
+
+\begin{lemma}[Gauss projection of a coexact seed]\label{lem:gauss}
+If \(B\in\Omega^2_-(E)\) and \(u\in\Omega^0(E)\) are smooth, then the
+\(L^2\)-orthogonal Gauss projection of \(a=d_0^*B+d_0u\) is \(d_0^*B\).
+\end{lemma}
+\begin{proof}
+In dimension four \(d_0^*=-*_0d_0*_0\). Since \(*_0^2=-\Id\) on
+three-forms,
+\[
+ (d_0^*)^2 B=-*_0d_0^2(*_0B)=-*_0\br{F_0}{*_0B}=0 .
+\]
+Each wedge in the bracket vanishes because its first two-form is
+self-dual and its second anti-self-dual. On the closed sphere let \(G\)
+be the inverse of \(d_0^*d_0\) on the orthogonal complement of its
+kernel, extended by zero on the kernel. The kernel consists of parallel
+sections by integration by parts. Thus \(d_0Gd_0^*d_0u=d_0u\), and the
+Gauss projector \(I-d_0Gd_0^*\) removes exactly the second summand of \(a\).
+\end{proof}
+
+Take \(S^4\) of radius \(K^{-1/2}\) in oriented \(\RR^5\), with boundary
+orientation, north pole \(p\), and the ordered first four coordinate axes
+at \(p\). Let \(x\) be its geodesic normal coordinates there.
+Radially parallel transport gives the coframe \(\theta\), the triple
+\eqref{eq:basis} and its matched adjoint frame \(T_i\). Keep this
+chart in a finite atlas (the stereographic chart from \(p\) covers the
+complement of \(p\)). Set \(r=1/(4\sqrt K)\), define the fields on
+\(|x|<2r\), and extend their seeds by zero. To specify a single smooth
+datum, set \(h(y)=e^{-1/y}\) for \(y>0\) and zero otherwise, and put
+\[
+ s_x=|x|^2/r^2,\qquad
+ \chi(x)=\frac{h(1-s_x)}{h(1-s_x)+h(s_x-1/4)} .
+\]
+This cutoff is one on \(|x|\le r/2\) and zero on \(|x|\ge r\). With
+\(\xi=x^1\), choose
+\begin{equation}\label{eq:seed}
+ B=-\tfrac16\chi\,\xi^3(\theta^{12}-\theta^{34})T_1,\qquad
+ u=\chi\,\xi T_2,\qquad
+ e_*=(I-d_0Gd_0^*)(d_0^*B+d_0u).
+\end{equation}
+The radial coframe keeps \(B\) anti-self-dual throughout its support.
+Lemma~\ref{lem:gauss} gives a smooth global field \(e_*=d_0^*B\)
+satisfying the exact constraint.
+
+\paragraph{Evaluation at the marked point.}
+Write \(O_m\) for a smooth remainder whose Taylor series has no terms of
+degree below \(m\) at \(p\). In normal coordinates
+\(\theta^a=dx^a+O_2\), and the coefficients of the tangent and adjoint
+connections in the radial frames are \(O_1\). In
+\((d_0^*B)_j=-g_0^{ab}\nabla_aB_{bj}\), the Euclidean divergence of the
+cubic term differentiates \(B_{12}=-\xi^3 T_1/6\). The \(34\) entry
+contributes zero because \(\partial_3\xi=\partial_4\xi=0\).
+Metric corrections have order at least two before contraction, and the
+connection terms multiply the cubic potential. It follows that
+\begin{equation}\label{eq:jet}
+ e_*=\tfrac12\xi^2 dx^2 T_1+O_4,\qquad
+ d_0e_*=\xi\,\theta^{12}T_1+O_3 .
+\end{equation}
+The leading term of \(e_*\) proves it is a nonzero field. Since
+\((\theta^{12})^+=\Sigma_1/2\), the coefficient matrix and its
+trace-free variation satisfy
+\[
+ U=\tfrac12\xi\,\diag(1,0,0)+O_3,\qquad
+ (D_0q)(p)=\frac{\theta^1}{3K}\diag(-2,1,1).
+\]
+Now \(J_1\theta^1=\theta^2,\ J_2\theta^1=\theta^3,\ J_3\theta^1=\theta^4\).
+Proposition~\ref{prop:linear} gives \eqref{eq:main}. In particular the
+first nonzero component in the ordered internal and then cotangent
+frames is \(+1/(3K)\) in the \(T_1,\theta^2\) entry. Both
+\(e_*(p)\) and \(d_0e_*(p)\) vanish. The effect comes from the first
+spatial derivative of \(d_0e_*\), as \eqref{eq:Db} predicts.
+
+\section{Realization by the free wave}\label{sec:wave}
+
+On the Lorentzian product \((\RR\times M,-dt^2+g)\) pull back \(P\)
+from \(M\). In temporal gauge write \(A(t)\) for the spatial connection
+and \(e_i=F_{ti}\) for the electric field. The equation
+\(D^\mu F_{\mu\nu}=0\) gives the evolution and Gauss constraint
+\begin{equation}\label{eq:YM}
+ A_t=e,\qquad e_t=-d_A^{*g}F_A,\qquad d_A^{*g}e=0.
+\end{equation}
+Indeed, raising the time index introduces a minus sign, while
+\((d_A^{*g}F_A)_i=-D^j F_{ji}\). The temporal component is the spatial
+covariant divergence of \(e\). Time-independent bundle gauges preserve
+this description. Throughout the evolution \(g\) is fixed, including
+at times when \(\gh_A\) varies.
+
+\begin{lemma}[Local constrained evolution]\label{lem:cauchy}
+Smooth data \((A_*,e_0)\) on a smooth closed Riemannian four-manifold
+with \(d_{A_*}^{*g}e_0=0\) determine a unique smooth solution of
+\eqref{eq:YM} in a fixed temporal-gauge representative on a two-sided
+interval about zero.
+\end{lemma}
+
+\begin{proof}
+Use the fixed reference \(A_*\) and write \(a=A-A_*\). Introduce a
+magnetic two-form \(H\) as an independent unknown and solve
+\begin{equation}\label{eq:hyperbolic}
+ a_t=e,\qquad e_t=-d_A^{*g}H,\qquad H_t=d_Ae,\qquad
+ (a,e,H)|_{t=0}=(0,e_0,F_{A_*}).
+\end{equation}
+In fixed orthonormal frames the real spatial coefficient at a covector
+\(\zeta\), acting on a potential, an electric one-form and a magnetic
+two-form, is
+\[
+ L(\zeta)(v,w,Z)=(0,\iota_{\zeta^\sharp} Z,\zeta\wedge w).
+\]
+Wedge and contraction are adjoints, so \(L(\zeta)\) is symmetric and
+has norm at most \(|\zeta|_g\). The time matrix is the identity, and all
+nonlinearities are of order zero. This gives a semilinear symmetric
+hyperbolic system even in the longitudinal directions of the potential.
+
+For completeness, Taylor's local theorem applies on a torus to smooth
+symmetric coefficients and \(H^s\) data for \(s>4/2+1\)
+\cite[Theorem 5.1.B and Propositions 5.1.C--E]{Taylor1991Nonlinear},
+using the numbering of the \href{https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2018/04/NLIN.pdf\#page=107}{author's revised text}.
+To apply it on this bundle, take finitely many nested chart balls
+\(U_i\Subset V_i\Subset W_i\) with the \(U_i\) covering \(M\).
+In fixed orthonormal bundle frames, extend the coefficients and data
+from \(V_i\) to a torus chart by cutoff inside \(W_i\). A common scalar
+cutoff preserves symmetry. Take a common two-sided interval inside the
+existence intervals for \(s=4\). Uniqueness and the \(C^1\) continuation
+criterion propagate every higher Sobolev norm on compact subintervals.
+Indeed, a higher-regularity solution agrees with the \(H^4\)
+solution, whose \(C^1\) norm stays bounded by Sobolev embedding. Equation
+\eqref{eq:hyperbolic} then gives all time derivatives.
+
+On an overlap, transfer both solutions to the same frame. Their
+difference satisfies a linear system with the same principal matrices
+and bounded lower-order coefficients. Around each point of \(U_i\cap
+U_j\) take a ball of radius \(\rho\) in \(V_i\cap V_j\), with \(\rho>0\)
+chosen uniformly using compact containment and finiteness. On the
+shrinking ball of radius \(\rho-|t|\) the outward flux of the difference
+is bounded by the energy density, since \(\norm{L(\nu)}\le1\) for unit
+conormal \(\nu\). The moving boundary cancels this upper bound. The
+interior estimate and zero initial difference give equality of the
+solutions by Gronwall, in either time direction. Shrinking the common
+interval thus glues a smooth bundle solution. The same difference
+estimate on closed \(M\) gives uniqueness.
+
+It remains to recover the two constraints. Varying curvature gives
+\(\partial_t F_A=d_Ae\), so \(H-F_A\) is constant in time and initially
+zero. In a time-independent orthonormal tangent frame \(X_j\),
+\[
+ \partial_t(d_A^{*g}e)
+   =d_A^{*g}e_t-\sum_j[e(X_j),e(X_j)]
+   =-(d_A^{*g})^2F_A .
+\]
+For every smooth adjoint section \(z\), the \(L^2\) pairing of the last
+square with \(z\) equals
+\(\inner{F_A}{d_A^2z}_{L^2}=\inner{F_A}{[F_A,z]}_{L^2}=0\) by
+invariance of the pairing. The Gauss constraint therefore propagates
+on the same interval.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+Apply Lemma~\ref{lem:cauchy} at \((A_0,e_*)\).
+At \(t=0\) the curvature wedge matrix relative to \(dV_{g_0}\) is
+\(2K^2\Id\). Compactness and smoothness keep its least eigenvalue
+positive for sufficiently small \(|t|\), and the sign of the polar
+identification persists by continuity. All reconstructed metrics and
+connections therefore vary smoothly on the original bundle.
+
+The derivative computed in Section~\ref{sec:datum} depends only on
+\(A_t(0)=e_*\), so the \(T_1,\theta^2\) coefficient of the mismatch
+at \(p\) is
+\[
+                     b_{1,2}(A(t))(p)=t/(3K)+O(t^2).
+\]
+It is nonzero on both punctured halves of a sufficiently short
+interval. If \(Q=\Id\) on an entire slice, then \(D_AQ^{-1/2}=0\), and
+\eqref{eq:mismatch} forces \(b=0\) everywhere. Thus each nearby
+nonzero-time connection is nonperfect. The witness at \(p\) detects a
+failure of the global slice condition \(Q\equiv\Id\).
+Finally \(s\mapsto(A(s-\tau),e(s-\tau))\) solves \eqref{eq:YM} with
+the same fixed background and marking by time-translation invariance.
+At \(s=\tau\) its spatial connection is exactly \(A_0\) and its velocity
+is the nonzero field \(e_*\).
+\end{proof}
+
+\section{Energy and the scope of recognition}\label{sec:scope}
+
+The perfect slice in Theorem~\ref{thm:main} is a condition on the
+spatial connection. Rest is a condition on the full Cauchy state.
+To compare them, use the energy of the wave and the charge of its bundle,
+\[
+ \mathcal E_g=\tfrac12\int_M(|e|_g^2+|F_A|_g^2)\dV_g,\qquad
+ \mathcal Q_P=\tfrac12\int_M\langle F_A\wedge F_A\rangle .
+\]
+Here \(\langle F_A\wedge F_A\rangle\) denotes contraction of the internal
+indices by the invariant pairing.
+
+\begin{proposition}[Energy above the self-dual rest sector]\label{prop:energy}
+For a smooth solution of \eqref{eq:YM} on a closed fixed spatial
+background, both quantities are constant, and
+\begin{equation}\label{eq:excess}
+ \mathcal E_g-\mathcal Q_P
+     =\tfrac12\norm{e}_{L^2(g)}^2+\norm{F_A^{-,g}}_{L^2(g)}^2 .
+\end{equation}
+Zero excess consists precisely of the states with \(e=0\) and
+\(*_gF_A=F_A\). Each is stationary.
+\end{proposition}
+
+\begin{proof}
+Differentiating the energy gives
+\(-\inner{e}{d_A^{*g}F_A}_{L^2}+\inner{F_A}{d_Ae}_{L^2}=0\).
+For any smooth connection path of velocity \(v\), Bianchi gives
+\(\partial_t\langle F_A\wedge F_A\rangle=2d\langle v\wedge F_A\rangle\).
+Closedness of \(M\) and the affine structure of its connection space
+show that \(\mathcal Q_P\) is constant on the whole bundle's space of
+connections. Split \(F_A\) into its orthogonal positive and negative
+parts for \(g\). The wedge pairing subtracts their squared norms, and
+the magnetic energy adds them, giving \eqref{eq:excess}. For a
+background-self-dual curvature \(d_A^{*g}F_A=-*_g d_A F_A=0\), so
+zero electric field gives a time-independent solution.
+\end{proof}
+
+There is also a direct geometric interpretation of the charge. On every
+definite slice, \eqref{eq:Q} and the volume normalization give
+\[
+  \mathcal Q_P=\tfrac32\int_M\mu_A
+              =3K^2\operatorname{Vol}(M,\gh_A).
+\]
+The reconstructed volume is therefore constant even as the mismatch
+changes. On the crossing orbit the conserved excess is
+\(\tfrac12\norm{e_*}_{L^2(g_0)}^2>0\). A visit to the zero-excess sector,
+or convergence to a state there with electric field and curvature
+converging strongly in \(L^2(g_0)\), would contradict
+\eqref{eq:excess}. The self-duality entering that identity refers to the
+background \(g_0\). Along a definite trajectory the reconstructed metric
+makes the curvature self-dual by construction. Its additional algebraic
+condition \(Q=\Id\) can hold instantaneously at positive excess.
+
+\paragraph{The remaining existence statement.}
+Fix a closed smooth homotopy four-sphere together with its presentation,
+orientation and chiral bundle. A sufficient dynamical criterion is an
+admissible state whose wave reaches a smooth round-compatible perfect
+spatial connection on this manifold. Another is a sequence of smooth
+slices converging in \(C^\infty\) to such a definite connection on the
+same bundle after marked comparisons. Bundle gauges and lifts of
+orientation-preserving self-diffeomorphisms must retain the presentation
+and transport the background in any change of spatial marking. The
+limit is then an input to Proposition~\ref{prop:endpoint} on the
+original carrier. Smoothness on the complement of a concentration point
+alone leaves the extension across that point to be proved.
+
+Theorem~\ref{thm:main} constructs earlier data by solving from an
+already perfect round endpoint. To recognize an unresolved carrier,
+one must construct data from its own marked presentation and prove one
+of the two attainment statements. If it is a sphere specified by a
+surgery, an isometry of the closed carrier transports the surgery data.
+Identifying those data with a separately prescribed belt or framing
+requires the comparison map. Fine's stability theorem assumes proximity
+to a supplied perfect connection and uses a downward gradient equation
+\cite[Theorem 4.11]{Fine2011}. Finite-time concentration results for
+equivariant Yang--Mills fields on flat \(4+1\)-dimensional Minkowski
+space concern a different background
+\cite[Theorem 1.1]{KriegerSchlagTataru2009CriticalYangMills, RaphaelRodnianski2012StableBlowup}.
+The existence question here concerns a smooth endpoint on the entire
+marked closed manifold.
+
+The endpoint also detects the fundamental group among integral homology
+four-spheres. On any such manifold the signature argument still gives
+constant positive curvature from a round-compatible perfect slice.
+Its universal cover would then be the compact round \(S^4\), and the
+finite covering degree \(d\) would satisfy \(2=d\,\chi(M)=2d\).
+Thus the perfect geometry forces a trivial fundamental group. In
+particular the spun Poincar\'e homology sphere and a homology four-sphere
+with Higman's group cannot admit this endpoint, although both admit
+smooth initial states with zero electric velocity satisfying Gauss's law.
+For the latter example, Higman's infinite group has a balanced presentation
+with trivial abelianization \cite{Higman1951Group}, so Kervaire's
+four-dimensional construction applies
+\cite[p.~68]{Kervaire1969HomologySpheres}.
+
+\appendix
+\section{A metric derivation of the signed coefficient}\label{sec:metric}
+
+The coefficient in \eqref{eq:main} can also be obtained by differentiating
+the metric and its Levi--Civita connection. This gives an independent
+check on the polar frame, whose first spatial derivative contributes to
+the connection transformation law.
+
+Let \(h=\left.\partial_t\right|_0\gh_{A_0+t e_*}\) and
+\(\bar\Sigma_1=\theta^{12}-\theta^{34}\). By \eqref{eq:jet}, the first
+jet of the curvature variation is
+\(\xi(\Sigma_1+\bar\Sigma_1)T_1/2\). Since \(F_{0,i}=-K\Sigma_i\),
+the positive plane, represented as a graph over \(\Lambda^+_{g_0}\),
+moves with first jet \(\Sigma_1\mapsto-\xi\bar\Sigma_1/(2K)\) and
+annihilates the other two basis forms to this order. The volume variation found in
+Proposition~\ref{prop:linear} gives \(\tr h=2\dot\mu/\mu_0
+=-2\xi/(3K)+O_3\).
+
+In the coframe with symmetric velocity
+\(\dot\vartheta^a=\frac12 h_{ab}\theta^b\), a trace-free stretch
+\(\diag(d,d,-d,-d)\) changes the first self-dual form by
+\(d\bar\Sigma_1\) and leaves the other two unchanged to first order.
+To see that the graph determines the entire trace-free variation, suppose a
+trace-free symmetric stretch produces zero graph variation and diagonalize
+it in an oriented orthonormal basis. Zero variation of the three
+positive wedge pairs and zero trace imply
+\(\lambda_1+\lambda_j=0\) for \(j=2,3,4\), whence all four eigenvalues
+vanish. Taking \(d=-\xi/(2K)\) and adding the volume contribution gives
+\[
+             (h_{ab})=\frac{\xi}{3K}\diag(-2,-2,1,1)+O_3 .
+\]
+The symmetric coframe induces a positive triple with variation
+\(-\xi\Sigma/(6K)-\xi(\bar\Sigma_1,0,0)/(2K)+O_3\).
+On the other hand the signed polar formula gives
+\(\dot\Sigma_A=-K^{-1}d_0e_*-\tfrac12 q\Sigma\), which has exactly
+this first jet. The relative rotation of the two triples thus has
+infinitesimal value and first spatial derivative zero at \(p\).
+
+In the symmetric coframe, differentiate
+\(d\vartheta^a+\omega_{ab}\wedge\vartheta^b=0\). The background connection
+vanishes at \(p\), so skew symmetry gives
+\[
+ \dot\omega_{ab}(p)
+   =\tfrac12(\partial_bh_{ac}-\partial_ah_{bc})(p)\,\theta^c(p).
+\]
+For \(a<b\) the three nonzero entries are
+\(\dot\omega_{12}=\theta^2/(3K)\),
+\(\dot\omega_{13}=-\theta^3/(6K)\) and
+\(\dot\omega_{14}=-\theta^4/(6K)\).
+The positive chiral projection in \eqref{eq:basis} is
+\(-(\omega_{12}+\omega_{34},\omega_{13}-\omega_{24},
+\omega_{14}+\omega_{23})\). Since the polar and symmetric frames agree
+to the required order, this yields \(\dot\Gamma_A\) at \(p\).
+Subtracting from \(e_*(p)=0\) gives all three signed terms of
+\eqref{eq:main}.
+
+\paragraph{Draft and sources.}
+Prepared for Edward B. Baker III with OpenAI Codex on 4 December 2026.
+The analytic inputs are the SP4-RTY round-datum, linearization, metric
+replay, local-orbit and recognition notes at repository base
+\texttt{515d7317ac2f} with the 4 December working files. The configured
+lead was \texttt{gpt-6.2-astra} at ultra effort, with bounded
+\texttt{gpt-6.2-sol} readers at ultra effort. The signed differential
+was checked by both derivations. The results have written analytic
+proofs. Formal verification and attainment from data on an unresolved
+smooth type remain open.
+
+\clearpage
+\printbibliography
+\end{document}

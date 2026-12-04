@@ -1,5 +1,7 @@
 # SP4-RTE · Continuation and launch prompt
 
+The initial control has been run. Use the [R01/R02 closing and native construction gate](01_CLOSING_R01_R02_20261204.md) for continuation. The launch prompt below records the original scope.
+
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 | Routing | Dependency and deliverable |

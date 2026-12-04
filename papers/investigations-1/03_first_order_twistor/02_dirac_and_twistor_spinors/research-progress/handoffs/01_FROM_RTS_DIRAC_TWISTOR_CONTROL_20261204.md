@@ -1,0 +1,9 @@
+# 01 · Return to the series-1 Dirac and twistor-spinor owner
+
+4 December 2026, America/New_York. For Edward B. Baker III from SP4-RTS with OpenAI Codex. Source checkout 515d7317ac2f. Lead gpt-6.2-astra/ultra and bounded gpt-6.2-sol/ultra checks, as configured.
+
+SP4-RTS used your spatial twistor identity, conformal covariance, concentration example and smooth same-manifold attainment test. The new result concerns the real-time model on the known round four-sphere. Its free full Dirac group preserves \(27/40\) of potential on the frozen mixed positive field. For the proposed inertial pair, a local classical solution through this field at rest would have \(F''(0)=-81/25-27621/(6400V)\). Direct metric variation and an independent warped variation agree with both constraint projections. The transported acceleration is compatible with spinor zeros.
+
+The conformal weight from your stationary calculation explains a joint null direction in the spatial principal symbol. Five further metric directions lose their restoring coefficient at a spinor zero. An initial-value estimate for this degeneracy is the first missing trajectory hypothesis. Your sufficient endpoint requires an actual normalized sequence with vanishing defect and metric convergence uniformly and strongly in \(W^{1,4}\) to a smooth positive metric on the original marked carrier. The computation supplies no such sequence on a new closed case. The existing series-1 attainment and concentration statements retain their original scope.
+
+[Round calculation](../../../../../investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/notes/01_ROUND_ACCELERATION_20261204.md) · [Cauchy and recognition assessment](../../../../../investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/reviews/01_CAUCHY_AND_RECOGNITION_20261204.md) · [Sole branch register](../../../../../investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/research-progress/REGISTER.md)

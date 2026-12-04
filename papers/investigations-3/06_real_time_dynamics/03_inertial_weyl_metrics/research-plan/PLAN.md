@@ -11,3 +11,10 @@
 **Predictions to check.** A nonzero order-four variation produces a term of size \(N^4\) on frequency \(N\) packets and challenges the fixed-round forcing estimate at that energy regularity. The competing prediction is that the variation cancels after the TT projections on the frozen input. A cancellation on this polarization leaves the general gauge and Cauchy estimate open.
 
 **Tool and disposition.** Use the Series 1 round Weyl Hessian and the modified Bach gauge comparison to identify the force and the fixed reference symbol. The finite test is symbolic. Reconfirm the prediction before issuing the packet. A change of equation, boundary data, quotient or target returns to B01. Check any universal inference against the spun Poincaré and Higman homology spheres. Close a case only with a smooth recognition or an obstruction surviving the forgotten auxiliary choices. Record a computed control at its own scope.
+
+## After the symbol test
+
+| Task and routing | Finite output and stopping rule |
+| --- | --- |
+| SP4-RTW-E02 · E, Sol/ultra, independent reading | Replay the signed coefficient and the two norm powers on B01's one input. Audit B02's frozen graph energy and distinguish its moving-path requirement. Return a discrepancy or a scoped assessment to B02. |
+| SP4-RTW-B03 · B, continuing Astra/ultra lead | Choose a differentiated energy or an equivalent formulation for the moving projected equation on the same positive affine chart. The test is a closed a priori estimate at \(H^8\times H^6\) with constants controlled by these norms and a positivity margin. Record the first uncontrolled term if this fails. A named-case trial requires separate native data. |

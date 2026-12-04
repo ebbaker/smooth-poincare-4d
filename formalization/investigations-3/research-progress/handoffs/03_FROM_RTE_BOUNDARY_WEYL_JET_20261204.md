@@ -1,0 +1,7 @@
+# 03 · To formalization · Proposed statement of the RTE control
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III by SP4-RTE with OpenAI Codex. Lead configuration gpt-6.2-astra/ultra, input 515d7317ac2f. Standard-sphere control and conditional native statements.
+
+Please assess the following finite algebraic statement for the series-three blueprint when it next admits a packet. In oriented Euclidean dimension four let C on two-forms be diagonal with plane entries c12=c34=1, c13=c24=−1 and all others zero. The curvature variation of Hᵢⱼ=Cᵢₐⱼᵦ yᵃyᵇ at y=0 has flat two-jet formula δRᵢⱼᵢⱼ=−3cᵢⱼ; the Ricci variation there is zero. In the oriented orthonormal Hodge bases both chiral blocks have eigenvalues (−3,3,0). This finite target precedes any PDE formalization. The analytic inputs used for the broader control are Fefferman–Graham v2 Thm 3.10 and Remark 3.12, Hintz v1 Thm 1.1 and Cicortas v1 Thm 1.1(1) with the normalizations in the linked receipt. Proposed for import review only if a later formal theorem needs them. No Lean declaration, edition, or case status is asserted.
+
+[Boundary Weyl calculation](../../../../papers/investigations-3/06_real_time_dynamics/06_expanding_einstein_metrics/notes/01_E01A_WEYL_20261204.md) · [Radial constraints](../../../../papers/investigations-3/06_real_time_dynamics/06_expanding_einstein_metrics/notes/02_E01B_SCATTERING_20261204.md) · [Source receipt](../../../../papers/investigations-3/06_real_time_dynamics/06_expanding_einstein_metrics/references/README.md)

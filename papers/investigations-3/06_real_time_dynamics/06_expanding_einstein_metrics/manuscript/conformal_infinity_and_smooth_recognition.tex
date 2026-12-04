@@ -1,0 +1,871 @@
+% Working manuscript drafted for Edward B. Baker III on 4 December 2026.
+% Inputs: SP4-RTE B01, E01a/b, B02 and E02 on base 515d7317ac2f.
+% The source, working-tree input fingerprints and verification scope are
+% identified in the manuscript README. The scientific status is preserved.
+\documentclass[11pt,letterpaper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,mathtools,amssymb}
+\usepackage[only,owedge]{stmaryrd}
+\SetSymbolFont{stmry}{bold}{U}{stmry}{m}{n}
+\usepackage[letterpaper,textwidth=6.20in,textheight=8.60in,centering]{geometry}
+\usepackage{xurl}
+\usepackage[hidelinks,bookmarksnumbered,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Conformal infinity and smooth recognition for expanding Einstein data},
+  pdfauthor={Drafted for Edward B. Baker III},pdfsubject={Working research manuscript}}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\divg}{div}
+\DeclareMathOperator{\Scal}{Scal}
+\DeclareMathOperator{\tf}{tf}
+\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\dS}{dS}
+\title[Conformal infinity and smooth recognition]{Conformal infinity and smooth recognition\\for expanding Einstein data}
+\author[Edward B. Baker III (working draft)]{Drafted for Edward B. Baker III}
+\date{Working draft, 4 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Can expansion in a five-dimensional vacuum spacetime select a conformal metric
+that determines the smooth type of a four-dimensional Cauchy surface?
+For a future collar with a freely chosen initial slice, every smooth positive
+metric on a closed four-manifold occurs at conformal infinity. We derive the
+fourth-order constraints and explain why their global solvability leaves this
+freedom intact. In the opposite direction, expanding Cauchy data satisfying the
+full Gauss--Codazzi equations of unit de Sitter space develop with round
+conformal infinity. On a homotopy four-sphere the existence of these data is
+equivalent to smooth standardness. Between these extremes we construct an
+explicit perturbation of the round boundary whose chiral Weyl energy has
+quadratic coefficient \(96\pi^2/7\). An elliptic correction and the global
+small-data scattering theorem realize it at infinity from a marked finite
+Cauchy slice. Its conformal class is nonround and satisfies the integral
+sphere theorem. The remaining problem is to control
+a recognizing boundary metric from Cauchy data constructed on a four-manifold
+of unknown smooth type.
+\end{abstract}
+\maketitle
+
+\section{The marked future boundary}\label{sec:problem}
+
+Let \(M\) be a closed, connected, oriented smooth four-manifold. A spacetime
+evolution of fields on \(M\) carries its differentiable structure with it.
+This gives conformal infinity a possible role in the smooth Poincar\'e problem.
+If the future boundary is smoothly identified with \(M\), a Riemannian
+criterion at infinity can recognize \(M\) itself. The direction of construction
+is crucial. Solving the Einstein equations inward from a metric chosen at
+infinity and evolving outward from given data on \(M\) pose different existence
+questions. Throughout, a \emph{homotopy four-sphere} is such an \(M\)
+homotopy equivalent to \(S^4\). To recognize it means to prove that its
+closed smooth carrier is diffeomorphic to the standard sphere.
+
+We work in signature \((-++++)\) and in units of de Sitter radius one.
+Write \(\boldsymbol g\) for the spacetime metric and \(\nu\) for the future
+unit normal of a spacelike hypersurface. The vacuum equation and the sign of
+the second fundamental form are
+\[
+  \Ric(\boldsymbol g)=4\boldsymbol g,\qquad
+  k=\tfrac12\mathcal L_\nu h ,
+\]
+where \(h\) is the induced Riemannian metric. In Einstein-tensor units the
+cosmological constant is \(6\). Contracting Gauss twice removes the normal
+Ricci component and gives
+\(R_h+(\tr_h k)^2-|k|_h^2=R_{\boldsymbol g}+2\Ric(\nu,\nu)=20-8\).
+Contracting Codazzi gives the vanishing mixed Ricci component. Thus marked
+smooth Cauchy data satisfy
+\begin{equation}\label{eq:cauchy}
+ R_h+(\tr_h k)^2-|k|_h^2=12,\qquad
+ \divg_h k=d\tr_h k ,
+\end{equation}
+with \((\divg_h k)_i=\nabla^j k_{ji}\). We call a slice \emph{strictly
+expanding} when \(h^{-1}k\) is positive definite.
+
+Near a spacelike future infinity choose a product identification
+\((0,a)_r\times M\) and a geodesic defining function decreasing to zero
+towards the future. In this gauge
+\begin{equation}\label{eq:geodesic}
+ \boldsymbol g=r^{-2}(-dr^2+h_r),\qquad g=h_0 .
+\end{equation}
+The positive metric \(g\) is the leading spatial metric. We keep the
+identification of this boundary with the original smooth \(M\).
+Changing \(r\) to a defining function with leading ratio \(e^\omega\)
+replaces \(g\) by \(e^{2\omega}g\). A change of angular coordinates acts by
+pullback. The observation is therefore the conformal class \([g]\) on the
+marked carrier, modulo orientation-preserving diffeomorphisms respecting the
+marking. We use smooth angular coefficients and convergence of \(h_r\) to
+\(g\) at least in spatial \(C^2\). Logarithms at higher radial order are
+allowed. All curvatures at infinity below are curvatures of \(g\).
+
+For the reference solution take the unit round sphere \((S^4,\gamma)\) and
+\(\boldsymbol g_{\mathrm{dS}}=-dt^2+\cosh^2t\,\gamma\).
+The slice \(t=0\) has data \((\gamma,0)\), and \(t>0\) gives strictly
+expanding slices. With \(r=2e^{-t}\) its spatial numerator in
+\eqref{eq:geodesic} is \((1+r^2/4)^2\gamma\). This one change of variables
+fixes both the boundary scale and the background fourth-order coefficient.
+
+Our first result concerns the possible endpoints when the initial slice may
+be chosen late. We then develop a sufficient condition at a prescribed
+Cauchy surface and ask how much topology that condition already contains.
+Finally, we calculate an actual family reaching the round comparison
+slice with varying conformal infinity. Its Weyl energy distinguishes
+roundness of a metric from recognition of the manifold that carries it.
+
+\section{The fourth-order boundary data}
+\label{rad:boundary}
+
+We use the curvature convention in which \(R_{ijij}=1\) on a unit round
+orthonormal pair, and write \((\divg_g U)_i=\nabla^jU_{ji}\).
+Consider the geodesic expansion
+\begin{equation}
+  h_r\sim g+r^2P+r^4(Q+L\log r)+\cdots ,
+  \qquad r\searrow0 .
+  \label{rad:expansion}
+\end{equation}
+All coefficients are smooth tensors on the four-dimensional boundary.
+The higher terms in this even polyhomogeneous expansion have powers
+of \(r\) and \(\log r\). Write \(P^2_{ij}=P_{ia}g^{ab}P_{bj}\),
+\(J=\tr_g P\), \(b=|P|_g^2\), and \((P\cdot dJ)_i=P_i{}^a\nabla_aJ\).
+
+\begin{proposition}
+\label{rad:jet}
+The Einstein equation for \eqref{rad:expansion}, through order
+\(r^2\) in its normal and tangential components and through order
+\(r^3\) in its mixed component, yields
+\begin{equation}
+  P=\tfrac12\bigl(\Ric(g)-\tfrac16\Scal(g)g\bigr),
+  \qquad J=\tfrac16\Scal(g),\qquad \divg_gP=dJ ,
+  \label{rad:schouten}
+\end{equation}
+and the fourth-order equations
+\begin{align}
+  \tr_g L&=0,\qquad \divg_g L=0,\qquad
+  2L=-D\Ric_g[P]+2P^2-\tfrac12 b\,g,
+  \label{rad:log}\\
+  \tr_g Q&=\tfrac14 b,\qquad
+  \divg_g Q=\tfrac12\divg_g(P^2)-\tfrac14P\cdot dJ-\tfrac18db.
+  \label{rad:Q}
+\end{align}
+Here \(D\Ric_g\) linearizes the covariant Ricci tensor. Equivalently,
+the trace-free coefficient \(S=Q-\tfrac1{16}b\,g\) satisfies
+\begin{equation}
+  \tr_g S=0,\qquad
+  \divg_g S=F(g):=\tfrac12\divg_g(P^2)
+            -\tfrac14P\cdot dJ-\tfrac3{16}db .
+  \label{rad:S}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Set \(K=\tfrac12 h_r'\), \(u=\tr_{h_r}K\),
+\(\overline{\boldsymbol g}=-dr^2+h_r\), and
+\(E=\Ric(\boldsymbol g)-4\boldsymbol g\).
+In the compactified metric the normal Christoffel symbols are
+\(\overline\Gamma^r_{ij}=K_{ij}\),
+\(\overline\Gamma^i_{rj}=h_r^{ia}K_{aj}\), and
+\(\overline\Gamma^\mu_{rr}=\overline\Gamma^r_{ri}=0\).
+Thus \(\overline\nabla^2 r\) has tangential part \(-K\) and
+\(\overline\Delta r=-u\). Since
+\(|dr|_{\overline{\boldsymbol g}}^2=-1\), the conformal Ricci
+formula gives
+\(E=\Ric(\overline{\boldsymbol g})+
+r^{-1}(3\overline\nabla^2r-u\overline{\boldsymbol g})\).
+Substituting the Christoffel symbols yields
+\begin{equation}
+\begin{aligned}
+  E_{rr}&=-\tr_{h_r}K'+\tr_{h_r}(K^2)+u/r,\\
+  E_{ri}&=(\divg_{h_r}K)_i-\partial_i u,\\
+  E_{ij}&=\Ric(h_r)_{ij}+K'_{ij}+uK_{ij}-2(K^2)_{ij}
+          -3K_{ij}/r-uh_{r,ij}/r .
+\end{aligned}
+\label{rad:components}
+\end{equation}
+The products of \(K\) contract with \(h_r^{-1}\),
+and \(K'\) differentiates the covariant tensor.
+
+The constant term of \(E_{ij}\) is \(\Ric(g)-2P-Jg\).
+Taking its trace and using the contracted Bianchi identity gives
+\eqref{rad:schouten}. Put \(\ell=\log r\). The next terms of
+\(K\), \(h_r^{-1}\), and \(u/r\) are obtained from
+\begin{align*}
+ K&=rP+r^3\bigl(2Q+(2\ell+\tfrac12)L\bigr)+\cdots ,\\
+ h_r^{ij}&=g^{ij}-r^2P^{ij}+\cdots ,\\
+ u/r&=J+r^2\bigl(2\tr_gQ+(2\ell+\tfrac12)\tr_gL-b\bigr)+\cdots .
+\end{align*}
+The order-\(r^2\) polynomial in \(E_{rr}\) is
+\(b-4\tr_gQ-(4\ell+3)\tr_gL\). Its vanishing gives both
+trace equations. At this order, \(K'-3K/r\) supplies \(2L\)
+and the contributions \(JP\) from \(uK\) and \(-uh_r/r\)
+cancel. The remaining tangential equation is
+\[
+  2L+D\Ric_g[P]-2P^2+\tfrac12 b\,g=0 .
+\]
+Indeed, \(\tr_gD\Ric_g[P]=\nabla^i\nabla^jP_{ij}-\Delta_gJ=0\),
+where \(\Delta_g=\nabla^i\nabla_i\).
+
+For the mixed component, set
+\(A^m{}_{ij}=\tfrac12g^{mk}(\nabla_iP_{jk}+\nabla_jP_{ik}
+-\nabla_kP_{ij})\), the connection variation in direction \(P\).
+Differentiating the inverse metric and connection in the divergence
+gives
+\begin{align*}
+  \bigl(D(\divg)_g[P]P\bigr)_j
+   &=-P^{ia}\nabla_aP_{ij}
+      -g^{ia}A^m{}_{ai}P_{mj}-g^{ia}A^m{}_{aj}P_{im}\\
+   &=-(\divg_g P^2)_j+\tfrac12(P\cdot dJ)_j-\tfrac14(db)_j .
+\end{align*}
+In the last line \(g^{ia}A^m{}_{ai}=\tfrac12\nabla^mJ\),
+and \(g^{ia}A^m{}_{aj}P_{im}=\tfrac14(db)_j\) by symmetry.
+The order-\(r\) mixed residual vanishes by \eqref{rad:schouten}.
+Using the trace equations, the order-\(r^3\) polynomial in the
+mixed residual is
+\[
+  2\divg_g Q+(2\ell+\tfrac12)\divg_g L-\divg_g(P^2)
+    +\tfrac12P\cdot dJ+\tfrac14 db .
+\]
+The contribution \(db-2d\tr_gQ\) from \(-du\) is included here.
+The logarithmic part forces \(\divg_gL=0\), which also removes
+the constant term \(\tfrac12\divg_gL\) from differentiating
+\(r^4\log r\). The remaining equation gives \eqref{rad:Q}.
+Subtracting \(\divg_g((b/16)g)=db/16\) proves \eqref{rad:S}.
+\end{proof}
+
+\begin{remark}[Coefficient and derivative conventions]
+In the exact round solution, with \(\gamma\) the unit round metric
+and \(r=2e^{-t}\), the compactified tangential metric is
+\[
+  h_r=(1+r^2/4)^2\gamma,
+  \qquad P=\gamma/2,\quad b=1,\quad Q=\gamma/16,\quad L=S=0 .
+\]
+The raw coefficient has \(\tr_\gamma Q=1/4\). If one sets
+\(\tr_\gamma Q=0\) at this lower jet with \(L=0\), the
+order-\(r^2\) normal equation has residual \(1\).
+The raw fourth derivative of the smooth nonlogarithmic summand
+is \(24Q\), with trace \(6b\). Its trace-free part is \(24S\).
+The full fourth derivative contains \((24\log r+50)L\).
+With negative divergence \(\delta_g=-\divg_g\), the prescribed
+one-form for \(S\) is \(-F(g)\). The round calculation fixes the
+interpretation of the trace-free data described after Hintz's
+(1.2) and after Leimbacher's (4) as \(24S\) and \(S\),
+respectively~\cite[(1.2) and Appendix~A, arXiv v1]{Hintz2024DeSitterScattering},
+\cite[\S1.2 and Theorem~4.1, arXiv v1]{Leimbacher2026DeSitterStability}.
+Hintz's Appendix~A includes the scalar correction before prescribing the
+additional trace-free coefficient.
+\end{remark}
+
+\begin{theorem}[Prescribed compact conformal boundary]
+\label{rad:collar}
+Let \(M\) be a smooth closed four-manifold and \(g\) any smooth
+Riemannian metric on \(M\). There is an \(a>0\) and a smooth
+Lorentzian metric \(\boldsymbol g=r^{-2}(-dr^2+h_r)\) on
+\((0,a)\times M\) with \(\Ric(\boldsymbol g)=4\boldsymbol g\)
+whose marked future boundary representative is \(g\). It has a
+log-smooth compactification of the form \eqref{rad:expansion}.
+Every smooth solution \(S\) of \eqref{rad:S} can be realized.
+Such an \(S\) exists for every \(g\). Each sufficiently late
+slice is a strictly expanding Cauchy surface for the collar, and
+its metric and second fundamental form satisfy the vacuum
+constraints on the original smooth \(M\).
+\end{theorem}
+
+\begin{proof}
+Use the straight ambient normal form with positive ambient
+coordinate \(\rho\) and dilation coordinate \(\lambda>0\).
+Its metric, at the level of formal expansions, is
+\[
+  2\rho\,d\lambda^2+2\lambda\,d\lambda\,d\rho
+    +\lambda^2\widehat g_\rho .
+\]
+With \(\rho=r^2/2\) and \(s=r\lambda\), this is
+\(ds^2+s^2\boldsymbol g\) with \(h_r=\widehat g_{r^2/2}\).
+The tangential Ricci tensor of this cone is
+\(\Ric(\boldsymbol g)-4\boldsymbol g\), and its components
+involving \(ds\) vanish. Thus the all-order straight ambient
+solution provides an all-order formal Einstein solution in geodesic
+gauge. Theorem~3.10 of Fefferman--Graham specifies as ambiguity
+the trace-free second \(\rho\)-derivative of the smooth ambient
+summand at \(\rho=0\), with the factor \(\lambda^2\) removed.
+Writing this ambiguity as \(U\), the conversion is
+\begin{equation}
+ U=8S+4(\log 2)L, \qquad
+ (8F(g))_i=4P^{jk}\nabla_kP_{ij}
+          -3P^{jk}\nabla_iP_{jk}
+          +2P_i{}^j\nabla_jJ .
+ \label{rad:ambient}
+\end{equation}
+The conversion follows from
+\(r^4(Q+L\log r)=4\rho^2(Q+\tfrac12L\log 2+\tfrac12L\log\rho)\).
+The one-form in \eqref{rad:ambient} is the straightness
+divergence in dimension four, by Remark~3.11. Remark~3.12
+gives a smooth trace-free solution \(U\) to that divergence
+equation for any compact positive-definite \(g\).
+This first straight expansion gives \(L\) and \(S\) by
+Proposition~\ref{rad:jet}. In particular \(\divg_gL=0\)
+for every such \(g\). For any other prescribed \(S\)
+satisfying \eqref{rad:S}, inserting \eqref{rad:ambient}
+gives a trace-free ambiguity with the required divergence,
+so Theorem~3.10 provides the corresponding straight
+expansion~\cite[Theorem~3.10 and Remarks~3.11--3.12]{FeffermanGraham2008Ambient}.
+
+Log-smooth Borel realization of the formal series yields a
+geodesic metric \(\boldsymbol g_0\) for which
+\(\Ric(\boldsymbol g_0)-4\boldsymbol g_0\) extends smoothly
+and is flat at the boundary. Hintz's Theorem~1.1 applies
+to this all-order defect and gives a smooth flat correction
+with only tangential components, preserving geodesic gauge
+and every expansion coefficient. The neighborhood given by
+the theorem contains a common collar by compactness. The
+boundary marking is the product identification with \(M\),
+and \(h_r\to g\) with all derivatives tangent to \(M\)
+\cite[(1.2), footnote~1 and Theorem~1.1]{Hintz2024DeSitterScattering}.
+
+On a slice let \(h=r^{-2}h_r\) be its induced metric and
+\(k=\tfrac12\mathcal L_\nu h\), with future unit normal
+\(\nu=-r\partial_r\). The shape operator is
+\begin{equation}
+  h^{-1}k=I-\tfrac r2 h_r^{-1}h_r'=I+O(r^2).
+  \label{rad:shape}
+\end{equation}
+The estimate is uniform on \(M\), so \(k\) is positive definite
+for all sufficiently small \(r\). The Gauss and Codazzi contractions yield the vacuum
+constraints \eqref{eq:cauchy}.
+Each level of \(r\) in the collar is Cauchy. Along a causal
+curve parametrized by \(r\), the spatial velocity obeys
+\(h_r(dx/dr,dx/dr)\le 1\). On each closed interior subslab
+this gives a uniform bound in a fixed Riemannian metric on
+\(M\), so a curve with an endpoint at an interior value
+of \(r\) has a spatial limit and extends. An inextendible
+causal curve therefore crosses each slice exactly once.
+Along each normal line the proper time to \(r=0\) is
+\(\int_0^{r_0}dr/r=\infty\).
+\end{proof}
+
+\begin{corollary}[Prescribing an endpoint property]
+\label{rad:endpoint}
+Fix a property of a smooth marked conformal class on a closed
+smooth four-manifold \(M\). The property occurs at the future
+boundary of a collar with smooth expanding Cauchy data on \(M\)
+if and only if some smooth conformal class on \(M\) has that
+property.
+\end{corollary}
+
+\begin{proof}
+A representative of a class with the given property produces
+the collar by Theorem~\ref{rad:collar}. In the other direction,
+the marked smooth boundary metric supplies the required class.
+The Cauchy slice in this construction is chosen within the collar
+after the boundary metric has been prescribed.
+\end{proof}
+
+\section{Recognition and a restriction on Cauchy data}\label{sec:recognition}
+
+The collar theorem reduces any condition stated entirely at infinity to a
+question in four-dimensional Riemannian geometry. We first describe two
+such conditions. We then exhibit a condition on \((h,k)\) that forces a
+specific boundary class.
+
+\subsection{The chiral Weyl energy}
+For an oriented Riemannian four-manifold, the Hodge star splits two-forms
+as \(\Lambda^2=\Lambda^+\oplus\Lambda^-\). Regard \(W^\pm\) as the real
+symmetric trace-free Weyl operators on the two summands. Put
+\[
+ E_\pm(g)=\int_M |W^\pm(g)|_{\mathrm{HS}}^2\,dv_g .
+\]
+Here \(\mathrm{HS}\) denotes the Hilbert--Schmidt norm in an orthonormal
+basis of two-forms. Thus
+\(|W|_{\mathrm{tens}}^2=4(|W^+|_{\mathrm{HS}}^2+|W^-|_{\mathrm{HS}}^2)\).
+Under \(g\mapsto e^{2\omega}g\) the Hodge splitting is unchanged, the Weyl
+operators acquire a factor \(e^{-2\omega}\), and the volume acquires
+\(e^{4\omega}\). Consequently \(E_\pm\) are functions on the marked conformal
+quotient. This is the normalization used in the chiral variational approach
+to the smooth Poincar\'e conjecture~\cite{Baker2026ChiralMaster}.
+
+\begin{proposition}[Three boundary conclusions]\label{prop:criteria}
+Let \([g]\) be a smooth positive boundary conformal class on a marked
+homotopy four-sphere \(M\).
+\begin{enumerate}
+\item If \(E_+(g)=0\), the marked class is conformally round.
+\item If \(Y([g])>0\) and \(E_+(g)<4\pi^2\), then \(M\) is diffeomorphic to \(S^4\).
+\item Under the hypotheses of the second assertion, a smooth geodesic
+Einstein compactification forces \([g]\) to be conformally round.
+\end{enumerate}
+Here \(Y([g])\) is the Yamabe constant of this class. Its positivity is
+equivalent to the existence of a representative of positive scalar curvature.
+\end{proposition}
+
+\begin{proof}
+The signature formula in operator normalization reads
+\begin{equation}\label{eq:signature}
+  E_+(g)-E_-(g)=12\pi^2\,\sigma(M).
+\end{equation}
+It follows from the four-dimensional signature theorem and the two chiral
+blocks in the Chern--Weil representative of \(p_1\)
+\cite[\S4]{Hirzebruch1971Signature}.
+The intersection form of a homotopy sphere has rank zero. Thus vanishing
+of \(E_+\) implies vanishing of both nonnegative squared norms everywhere.
+In dimension four \(W=0\) gives locally conformally flat charts. Their
+transitions are restrictions of M\"obius transformations, so simple
+connectivity gives a developing map \(M\to S^4\). It is a conformal local
+diffeomorphism. Compactness makes it a covering, and the target is simply
+connected. This proves the first assertion, including identification of the
+conformal class. The orientation of the development can be chosen freely
+\cite[\S1]{SchoenYau1988Conformal}.
+
+For the second assertion \(\chi(M)=2\), and \eqref{eq:signature} gives
+\[
+  \int_M |W|_{\mathrm{tens}}^2\,dv_g=8E_+(g)<32\pi^2=16\pi^2\chi(M).
+\]
+Theorem~A and Remark~2 of Chang, Gursky and Yang~\cite{ChangGurskyYang2003}
+apply on the closed positive-Yamabe four-manifold and give the smooth
+alternatives \(S^4\) and \(\mathbb{RP}^4\). Simple connectivity selects
+\(S^4\).
+
+For the last assertion, smoothness in the geodesic defining function
+eliminates the \(r^4\log r\) term. In boundary dimension four its coefficient
+is a nonzero constant multiple of the Bach tensor, the ambient obstruction
+\cite[Theorem~3.10 and Chapter~3]{FeffermanGraham2008Ambient}.
+The second assertion supplies a diffeomorphism to the standard sphere.
+On that sphere, the Bach-flat rigidity theorem of Chang and Chen applies to
+a positive Yamabe class with full tensor Weyl integral at most \(32\pi^2\).
+It identifies the class itself with the round one
+\cite[Theorem~2.1]{ChangChen2021RicciSphere}.
+\end{proof}
+
+\subsection{Space-form Gauss--Codazzi data}
+
+Equation~\eqref{eq:cauchy} retains only contractions of the Gauss and
+Codazzi equations. Suppose instead that all their components agree with
+those of a spacelike hypersurface in a Lorentzian space form of curvature
+\(+1\). In the convention \(R_{ijkl}=h(R(e_i,e_j)e_l,e_k)\),
+\(R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}\), the condition is
+\begin{align}
+ R^h_{ijkl}
+   &= h_{ik}h_{jl}-h_{il}h_{jk}-k_{ik}k_{jl}+k_{il}k_{jk},
+       \label{eq:gauss}\\
+ \nabla_i k_{jl} &= \nabla_j k_{il} . \label{eq:codazzi}
+\end{align}
+Both equations concern tensors on the original Cauchy manifold. There is
+no boundary input in them.
+
+\begin{theorem}[Recognition from full Gauss--Codazzi data]\label{thm:graph}
+Let \(M\) be closed, connected and simply connected. Smooth data
+\((h,k)\) on \(M^4\), with \(h\) Riemannian and \(k\) symmetric, satisfying
+\eqref{eq:gauss}--\eqref{eq:codazzi} have a development as a smooth Cauchy
+graph in unit \(\dS^5\), which is their maximal globally hyperbolic
+development. The angular projection identifies \(M\)
+diffeomorphically with \(S^4\) and identifies its marked future boundary
+with the round conformal sphere. In particular, for a smooth homotopy
+four-sphere the following conditions are equivalent.
+\begin{enumerate}
+\item \(M\) admits such data with \(k>0\).
+\item \(M\) is diffeomorphic to the standard \(S^4\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Adjoin two trivial line bundles to \(TM\), with orthogonal unit sections
+\(N,Z\) of squared lengths \(-1,+1\), respectively. The resulting bundle
+has signature \((5,1)\). Put \(A=h^{-1}k\) and define
+\begin{align*}
+ D_XV &= \nabla_XV+k(X,V)N-h(X,V)Z,\\
+ D_XN &= AX,\qquad D_XZ=X .
+\end{align*}
+For tangent \(V\), metric compatibility of \(D\) follows from
+\(h(AX,V)=k(X,V)\) and the two normal signs. The tangent component
+of its curvature on \(V\) is
+\[
+ R^h(X,Y)V+k(Y,V)AX-k(X,V)AY-h(Y,V)X+h(X,V)Y ,
+\]
+which vanishes by Gauss. Its \(N\) component vanishes by Codazzi and its
+\(Z\) component by \(\nabla h=0\). The curvature on \(Z\) vanishes by
+torsion-freeness and symmetry of \(h,k\). On \(N\) its tangential part is
+\((\nabla_XA)Y-(\nabla_YA)X\), and both normal terms cancel by symmetry.
+This proves that \(D\) is flat.
+
+Simple connectivity gives a parallel trivialization with target
+\(\mathbb R^{5,1}\). In it the section \(Z\) defines a map
+\(F:M\to\{z:\langle z,z\rangle=1\}=\dS^5\). Since \(D_XZ=X\), its
+differential preserves \(h\) and \(F\) is spacelike. The section \(N\)
+is its unit normal in the hyperboloid, with second fundamental form \(k\).
+Choose the time orientation so that \(N\) is future. In the global
+coordinates \(\mathbb R_t\times S^4\) of de Sitter space, the kernel of
+angular projection \(\pi\) is timelike. Thus \(\pi F\) is a local
+diffeomorphism. Its image is open and compact in \(S^4\), hence all of
+\(S^4\). The resulting covering has one sheet. Choosing the spatial
+orientation of the parallel frame makes this diffeomorphism oriented
+whenever an orientation was prescribed.
+
+It remains to check that the graph carries Cauchy data for all of de Sitter
+space. In conformal time \(\eta=\arctan(\sinh t)\) the cones are those of
+\(-d\eta^2+\gamma\) on \((-\pi/2,\pi/2)\times S^4\). Write the graph
+as \(\eta=f(\omega)\). Spacelikeness and compactness give
+\(\max |df|_\gamma<1\). An inextendible future causal curve, parametrized
+by \(\eta\), has angular speed at most one and traverses the whole time
+interval. Any interior endpoint in time would give an angular limit and a
+causal extension. Along this curve \(\eta-f(\omega(\eta))\) increases
+strictly from a negative to a positive value. The graph is crossed exactly
+once. Angular projection now provides the same smooth marking at the graph
+and at future infinity. Changing the parallel frame by a time- and
+orientation-preserving isometry induces a conformal change of coordinates
+on that boundary.
+
+To identify the maximal development, observe that an affinely parametrized
+geodesic \(z\) on the unit hyperboloid satisfies
+\(z''=-\langle z',z'\rangle z\) in \(\mathbb R^{5,1}\). Its constant
+coefficient gives existence for all affine time. Thus de Sitter space
+admits no proper smooth isometric extension of the same dimension. Indeed,
+in a convex normal neighborhood of an extension boundary point, a geodesic
+segment from the open image to that point would exit it in finite affine
+time. The geometric uniqueness theorem of Choquet-Bruhat and Geroch now
+identifies this development with the maximal one, by an isometry preserving
+the Cauchy embedding~\cite[\S2 and Theorem~2.8]{Sbierski2015MaximalDevelopment}.
+
+Finally, on standard \(S^4\), each slice of de Sitter space at \(t_*>0\)
+has \(h=\cosh^2(t_*)\gamma\) and \(k=\tanh(t_*)h>0\).
+Both tensors pull back along an oriented diffeomorphism. This proves the
+converse. Small smooth perturbations of this graph also carry strictly
+expanding data satisfying the full equations, by openness of spacelikeness
+and positivity of \(k\) in the \(C^2\) topology.
+\end{proof}
+
+The first implication in Theorem~\ref{thm:graph} uses no expansion estimate.
+It is the flat connection on the Cauchy surface that supplies the global
+projection. Thus requiring full Gauss--Codazzi on each unknown homotopy
+sphere places the entire existence problem at the initial surface.
+Appendix~\ref{app:groups} illustrates the role of its fundamental group.
+
+\section{A transverse boundary deformation on the round sphere}
+\label{mode:section}
+
+Full Gauss--Codazzi data force round infinity. To see which curvature is
+compatible with the vacuum constraints alone, we now vary the boundary
+metric and follow its fourth-order data. Work on the standard unit sphere
+\((S^4,\gamma)\subset\mathbb R^5\) with the outward orientation. Regard a curvature tensor as an operator on two-forms, with matrix entries \(R_{ijkl}\) in the orthonormal wedge basis indexed by \(i<j\), \(k<l\). Let \(C\) be the diagonal algebraic curvature operator on \(\mathbb R^5\) with
+\[
+  c_{12}=c_{34}=1,\qquad c_{13}=c_{24}=-1,\qquad
+  c_{ij}=C_{ijij}=0\quad\text{on the remaining planes}.
+\]
+Each diagonal summand is a multiple of the tensor square of a simple two-form and satisfies the first Bianchi identity. All row sums \(\sum_{i\ne j}c_{ij}\) vanish, so the ambient Ricci contraction is zero. Set
+\begin{equation}\label{mode:family}
+  H_x(u,v)=C(u,x,v,x),\qquad g_\epsilon=\gamma+\epsilon H,
+  \qquad |\epsilon|<1 .
+\end{equation}
+The operator norm of \(C\) is one. Since \(|u\wedge x|=|u|_\gamma\) for \(u\in T_xS^4\), the metrics in \eqref{mode:family} are smooth and positive definite throughout this interval.
+
+\begin{proposition}\label{mode:weyl}
+The tensor \(H\) is transverse and trace-free with respect to \(\gamma\). With \(C_T=C|_{TS^4}\) and \(\owedge\) denoting the Kulkarni--Nomizu product, the all-lowered Weyl variation is
+\begin{equation}\label{mode:weyl-derivative}
+  DW_\gamma[H]=-3\bigl(C_T+\tfrac12 H\owedge\gamma\bigr).
+\end{equation}
+At \(p=e_5\) the two chiral Weyl operators of \(g_\epsilon\) both have eigenvalues \((-3\epsilon,3\epsilon,0)\), exactly. The Weyl derivative at \(\gamma\) descends to the quotient by infinitesimal diffeomorphisms and conformal rescalings, and its value on \([H]\) is nonzero. Every \(g_\epsilon\) with \(0<|\epsilon|<1\) has nonround conformal class.
+\end{proposition}
+
+\begin{proof}
+An orthonormal tangent frame together with \(x\) computes the ambient Ricci contraction, giving \(\tr_\gamma H=0\). The sphere Gauss formula gives
+\[
+  (\nabla_wH)(u,v)=C(u,w,v,x)+C(u,x,v,w).
+\]
+The normal parts from differentiating \(u,v\) vanish by the skew symmetries of \(C\). Contracting \(w\) with \(u\) leaves \(-\Ric(C)(x,v)=0\), so \(\divg_\gamma H=0\).
+
+At \(x\), take graph coordinates \(X(y)=\sqrt{1-|y|^2}\,x+y\), with \(y\in T_xS^4\) and orthonormal coordinate directions \(e_i\) at the origin. Since
+\[
+  \partial_iX\wedge X=e_i\wedge x+e_i\wedge y
+        -\tfrac12 |y|^2 e_i\wedge x+y_i y\wedge x+O(|y|^3),
+\]
+the quadratic part of \(H_{ij}(y)\) is
+\[
+  C_{ia\,jb}y^a y^b-|y|^2H_{ij}
+       +y_iH_{aj}y^a+y_jH_{ia}y^a ,
+\]
+where the coefficients are evaluated at \(x\). At the origin \(\partial\gamma=0\), so the quadratic Christoffel terms in the all-lowered curvature have zero variation. For \(i\ne j\), the remaining variation
+\(H_{ij,ij}-(H_{ii,jj}+H_{jj,ii})/2\) is
+\(-3(C_T)_{ijij}+2(H_{ii}+H_{jj})\). This holds in every orthonormal frame. Polarization gives \(DR_\gamma[H]=-3C_T+2H\owedge\gamma\), with \((H\owedge\gamma)_{ijij}=H_{ii}+H_{jj}\) on orthonormal pairs.
+The round contractions of \(C_T\) and \(H\owedge\gamma\) are \(-H\) and \(2H\), respectively. In the Ricci variation the inverse metric contributes another \(H\) from the round curvature. Thus
+\begin{equation}\label{mode:ricci}
+  D\Ric_\gamma[H]=8H,\qquad D\Scal_\gamma[H]=0,\qquad
+  DP_\gamma[H]=3H,\qquad
+  P=\tfrac12(\Ric-\tfrac16\Scal\,g).
+\end{equation}
+Differentiating \(W=R-P\owedge g\) with \(P(\gamma)=\gamma/2\) proves \eqref{mode:weyl-derivative}.
+
+At \(p=e_5\) every component of \(C\) with a normal slot vanishes. Hence \(H\) and \(\partial H\) vanish there. The exact curvature change at \(p\) is \(\epsilon DR_\gamma[H](p)\), since the metric and its first derivatives there agree for every \(\epsilon\). The Weyl projection is also taken at a fixed metric there, giving \(W(g_\epsilon)(p)=-3\epsilon C_T(p)\). The Hodge star pairs the planes \(12,34\), \(13,24\), and \(14,23\) in the positively oriented frame \(e_1,\ldots,e_4\). The eigenvalues on each paired plane agree, giving the stated chiral spectra and squared norms \(|W^\pm|_{\mathrm{HS}}^2(p)=18\epsilon^2\).
+
+At the infinitesimal level, \(H\) is \(L^2(\gamma)\)-orthogonal to \(2f\gamma+\mathcal L_V\gamma\) by its trace and divergence. The conformal covariance and diffeomorphism naturality of all-lowered \(W\), together with \(W(\gamma)=0\), give \(DW_\gamma[2f\gamma+\mathcal L_V\gamma]=0\). Its value on \(H\) at \(p\) therefore detects the class even modulo all such directions, including the marking-compatible ones. At finite \(\epsilon\), the nonzero Weyl tensor at \(p\) rules out a conformal pullback of the round metric.
+\end{proof}
+
+\begin{proposition}\label{mode:energy}
+The chiral energy \(E_+(g_\epsilon)\) is positive for \(0<|\epsilon|<1\) and satisfies
+\[
+  E_+(g_\epsilon)=\frac{96\pi^2}{7}\epsilon^2+O(|\epsilon|^3).
+\]
+\end{proposition}
+
+\begin{proof}
+Positivity follows from the nonzero value of \(W^+\) at \(p\) and continuity.
+
+Write \(\Ric_0=\Ric-\tfrac14\Scal\,g\) and \(I(g)=\int_{S^4}\Scal_g^2\,dv_g\). In the curvature-operator Hilbert--Schmidt convention, Chern--Gauss--Bonnet gives \cite[eq.~(0.4) and Remark~2]{ChangGurskyYang2003}
+\[
+  8\pi^2\chi(S^4)=
+    \int_{S^4}\bigl(|W|_{\mathrm{HS}}^2-\tfrac12|\Ric_0|_g^2\bigr)\,dv_g
+    +\tfrac1{24} I(g).
+\]
+For a covariant metric variation, integration by parts in the scalar curvature variation gives the first-variation tensor of \(I\) as
+\(-2\Scal\,\Ric_0+2\nabla^2\Scal-2(\Delta\Scal)g\), where \(\Delta=\nabla^i\nabla_i\).
+It vanishes at \(\gamma\). By \eqref{mode:ricci}, \(D\Ric_0[H]=5H\) and \(D\Scal[H]=0\), so \(I''(0)=-120\int|H|_\gamma^2\,dv_\gamma\) along \eqref{mode:family}. The quadratic coefficient of the full Weyl energy is therefore \((25/2+60/24)\int|H|_\gamma^2\,dv_\gamma=15\int|H|_\gamma^2\,dv_\gamma\). Reflection in the first ambient coordinate preserves \(C\) and \(g_\epsilon\) and reverses the sphere orientation. It exchanges the integrated chiral energies, so half of the full coefficient belongs to \(E_+\).
+
+Extend \(H\) by zero in the normal direction. Its diagonal entries in ambient coordinates are \(x_2^2-x_3^2\), \(x_1^2-x_4^2\), \(x_4^2-x_1^2\), \(x_3^2-x_2^2\), and \(0\). Its nonzero off-diagonal entries have the form \(-c_{ij}x_ix_j\) on the four listed planes. For normalized round measure the fourth moments are \(\mathbb E x_i^4=3/35\) and \(\mathbb E x_i^2x_j^2=1/35\) for \(i\ne j\). Rotation by \(\pi/4\) in a coordinate plane gives the ratio \(3:1\), and \(\mathbb E(\sum_i x_i^2)^2=1\) fixes the denominator. Thus the diagonal and off-diagonal contributions to \(\mathbb E|H|^2\) are \(16/35\) and \(8/35\). With \(\operatorname{vol}_\gamma(S^4)=8\pi^2/3\), the coefficient in \(E_+\) is \((15/2)(24/35)(8\pi^2/3)=96\pi^2/7\). Smooth dependence on \(\epsilon\) on the compact sphere gives the cubic remainder.
+\end{proof}
+
+\begin{proposition}[The linearized order-four coefficients]\label{mode:constraints}
+At the round de Sitter solution, \(Q_0=\gamma/16\) and \(S_0=L_0=0\). In the boundary direction \(H\), the linearized order-four equations admit \(\dot S=0\), with
+\begin{equation}\label{mode:response}
+  \dot Q=\tfrac1{16}H,\qquad \dot L=-\tfrac{15}{2}H ,
+\end{equation}
+where dots denote differentiation at \(\epsilon=0\).
+\end{proposition}
+
+\begin{proof}
+The exact round expansion in Section~\ref{rad:boundary} gives
+\(P_0=\gamma/2\), \(b_0=1\), and the stated fourth coefficients. Along \eqref{mode:family}, \eqref{mode:ricci} gives \(\dot P=3H\), so the variation of \(g^{-1}P\) is \(\tfrac52\gamma^{-1}H\). Its trace vanishes, giving \(\dot J=\dot b=0\) at the scalar endomorphism \(\tfrac12\operatorname{Id}\). The covariant square varies by \(\frac{d}{d\epsilon}P^2|_0=(3/2+3/2-1/4)H=11H/4\).
+
+Setting \(\dot S=0\) gives \(\dot Q=H/16\) in \eqref{rad:S}. The trace residual in \eqref{rad:Q} has zero derivative since \(H\) is trace-free. For any constant \(c\), the identity \(\divg_{g_\epsilon}g_\epsilon=0\) gives \((D(\divg)_\gamma[H])(c\gamma)=-c\,\divg_\gamma H=0\). The divergences of \(Q\) and \(P^2\) therefore each have zero derivative by transversality of \(H\). The terms \(P\cdot dJ\) and \(db\) also have zero derivative, proving the linearized mixed constraint in \eqref{rad:Q}.
+
+Covariant Ricci is unchanged by constant rescaling, so \(D\Ric_g[P]=D\Ric_g[P-g/2]\). The direction \(P-g/2\) vanishes at the base and has derivative \(5H/2\). Thus the derivative of \(D\Ric_g[P]\) is \(20H\) by \eqref{mode:ricci}. Differentiating \eqref{rad:log} gives \(2\dot L=-(20-11/2+1/2)H=-15H\). Its trace and divergence vanish to first order because \(L_0=0\) and \(H\) is transverse and trace-free. The nonzero logarithmic coefficient is forced in the linearized jet.
+\end{proof}
+
+\section{From a boundary deformation to a global spacetime}\label{sec:global}
+
+A solution of the linearized constraints need not be tangent to a curve
+of exact data. Extending the associated future collar to a fixed Cauchy
+slice is a second problem. We resolve both for the family
+\eqref{mode:family} on standard \(S^4\).
+
+\begin{theorem}[A nonround conformal infinity on the global time product]
+\label{thm:global}
+For all sufficiently small \(|\epsilon|\) there are smooth vacuum
+Cauchy data on the marked \(t=0\) copy of \(S^4\) with a global interior
+development on \(\mathbb R\times S^4\). Its future boundary representative
+in the chosen scale is \(g_\epsilon=\gamma+\epsilon H\). For
+\(\epsilon\ne0\) the end is strictly expanding at late times, the leading
+class is nonround, and its positive chiral Weyl energy lies in
+\((0,4\pi^2)\). The leading metric is smooth on \(S^4\), and the full
+radial expansion has a nonzero fourth-order logarithmic term.
+\end{theorem}
+
+\begin{proof}
+We first choose a trace-free fourth coefficient solving \eqref{rad:S} for
+each \(\epsilon\), with the first derivative determined in
+\eqref{mode:response}. At the round metric the conformal Killing operator
+has a kernel. The diagonal tensor \(C\) defining \(H\) provides a way to
+remove it. Let \(G\) be the finite group of diagonal sign changes on
+\(\mathbb R^5\) with determinant \(+1\). Every element fixes \(C\),
+so \(g_\epsilon\) and \(F(g_\epsilon)\) are \(G\)-invariant. We solve the
+equation in invariant tensors on the original sphere.
+
+For a one-form \(u\), set
+\[
+ (\mathcal K_g u)_{ij}
+   =\nabla_i u_j+\nabla_j u_i-\tfrac12(\nabla^a u_a)g_{ij},
+ \qquad A_g u=\divg_g\mathcal K_g u .
+\]
+The first tensor is trace-free. Integration by parts gives
+\(\langle u,A_gu\rangle_{L^2}=-\tfrac12\|\mathcal K_gu\|_{L^2}^2\).
+The principal symbol of \(-A_g\) is
+\(|\xi|^2 I+\tfrac12\xi\otimes\xi^\sharp\). Hence \(A_g\) is
+self-adjoint elliptic and its kernel consists of conformal Killing
+one-forms.
+
+To identify the invariant part of this kernel at \(\gamma\), suppose
+\(\mathcal L_X\gamma=2f\gamma\). The conformal Ricci variation in dimension
+four is \(-2\nabla^2 f-(\Delta f)\gamma\). Since
+\(\Ric_\gamma=3\gamma\), naturality makes this equal to \(6f\gamma\).
+Taking a trace gives \(\Delta f=-4f\), hence \(\nabla^2 f=-f\gamma\).
+Along each unit geodesic, \(f\) solves \(f''=-f\). Its value and gradient
+at a point identify it with the restriction of a linear function
+on \(\mathbb R^5\). The field \(X+\nabla f\) is Killing. The Killing
+fields of the unit sphere are rotations, since its isometries preserve
+round distances and hence the Euclidean inner product. Thus the two
+representations contributing to the kernel are \(\mathbb R^5\) and
+\(\Lambda^2\mathbb R^5\). Each coordinate and each coordinate bivector
+changes sign under some even sign flip. Neither representation has an
+invariant vector. Self-adjointness and averaging over \(G\) give zero
+cokernel on invariant one-forms as well.
+
+The inverse \(A_\gamma^{-1}:H^s_{\rm inv}\to H^{s+2}_{\rm inv}\) persists
+for small \(\epsilon\) by bounded perturbation of the elliptic operator.
+The coefficients vary smoothly in \(\epsilon\). Elliptic regularity gives
+smooth solutions and smooth parameter dependence at every fixed Sobolev
+order. Define
+\begin{equation}\label{eq:exact}
+ S_\epsilon=\mathcal K_{g_\epsilon} A_{g_\epsilon}^{-1} F(g_\epsilon),
+ \qquad
+ Q_\epsilon=S_\epsilon+\tfrac1{16}|P(g_\epsilon)|^2g_\epsilon .
+\end{equation}
+The inverse is taken on the invariant subspace.
+By construction \(\divg_{g_\epsilon}S_\epsilon=F(g_\epsilon)\), so the
+nonlinear constraints hold exactly. At the round metric \(F=0\) and,
+by the linearized mixed equation, \(\dot F=0\) in direction \(H\). Thus
+\(S_\epsilon=O(\epsilon^2)\) in each fixed smooth norm. This recovers the
+desired first jet and gives exact straight scattering data. Theorem
+\ref{rad:collar} realizes them in a collar.
+
+For extension to a fixed Cauchy slice use the global scattering theorem
+of Cicortas~\cite[Theorem~1.1(1)]{Cicortas2024NonlinearDeSitter}.
+In even spatial dimension \(n\ge4\) it gives a global smooth interior
+solution on the standard spherical time product for smooth straight
+scattering data sufficiently close to the de Sitter data at either end,
+in the specified high-order norm. To check the smallness hypothesis,
+use the past-end notation of that paper and reverse time by \(T=-t\).
+Then \(r=2e^T\) and the spatial numerator in its convention is \(h_r/4\).
+Comparing the coefficients of \(e^{2T}\), \(Te^{4T}\) and \(e^{4T}\) in
+its expansion (1.8) gives
+\begin{equation}\label{eq:cicortas}
+ \begin{aligned}
+  g^{\rm sc}_0&=g_\epsilon/4, &g^{\rm sc}_1&=4P, &\mathcal O&=64L,\\
+  \check k&=128\bigl(Q+(\log 2)L\bigr),&
+  \check h&=\tf_{g^{\rm sc}_0}\check k .
+ \end{aligned}
+\end{equation}
+In particular \((g^{\rm sc}_0,\check h)=(\gamma/4,0)\) at \(\epsilon=0\).
+The constant shift of the logarithm contributes to the nonlogarithmic
+scattering tensor. Straightness is preserved by this coordinate change.
+The exact round solution fixes the reference scale.\footnote{In arXiv v1,
+the de Sitter normalization following (1.4) and in \S1.2 gives \(\gamma/4\),
+while Definition~8.1 denotes its ambient reference metric by \(\gamma\).
+In the stated coordinates \(e^T=2\sqrt{v/|u|}\), the angular part of the
+flat cone is \((2v-u/2)^2\gamma\), giving \(\gamma/4\) at \((u,v)=(-1,0)\).
+The slice \(T=0\) corresponds to \(v/|u|=1/4\).}
+
+Fix the differentiability index in the scattering theorem sufficiently
+large before taking \(\epsilon\) small. The lower-order coefficients,
+the obstruction \(\mathcal O\), and the tensors in \eqref{eq:exact} tend
+to their background values in every required angular norm. The
+renormalized datum is \(\check h-2(\log\nabla)\mathcal O\).
+In the geometric dyadic decomposition the logarithmic weight grows
+linearly in the frequency index, whereas one spatial derivative has
+exponential weight in that index. Thus one additional Sobolev derivative
+bounds the logarithm uniformly for these near-round metrics, including
+the bounded low frequencies. The obstruction is \(O(|\epsilon|)\) with
+that extra derivative by its local curvature formula. All terms in the
+fixed-order norm are consequently small
+\cite[Remark~1.2, Definition~8.1 and proof of Proposition~8.1]{Cicortas2024NonlinearDeSitter}.
+The global theorem applies to the data in \eqref{eq:cicortas}.
+
+Its time-product gauge has unit lapse and zero shift. On each compact time
+interval the smooth positive spatial metrics bound angular speeds of causal
+curves uniformly. The argument of Theorem~\ref{rad:collar} shows that the
+\(T=0\) slice is Cauchy. Its induced data satisfy \eqref{eq:cauchy}.
+It is marked by the same angular variables as \(g_\epsilon\). Here \(t=0\)
+specifies the comparison slice, and the perturbed second fundamental form
+is allowed to vary. This is the boundary-to-Cauchy direction of the
+argument. Stability results starting with small constrained data at the
+round neck describe the forward development and its expansion
+\cite[\S\S1.1--1.2 and Theorems~3.2, 4.1]{Leimbacher2026DeSitterStability}.
+
+Finally \eqref{rad:shape} gives strict expansion towards the selected end.
+Equation~\eqref{mode:response} gives
+\(L_\epsilon=-(15/2)\epsilon H+O(\epsilon^2)\), so \(L_\epsilon\) is
+nonzero for all sufficiently small nonzero \(\epsilon\). The energy
+expansion of Proposition~\ref{mode:energy} gives the claimed strict
+interval. Scalar curvature remains positive by smooth closeness to
+\(\gamma\), and Proposition~\ref{prop:criteria} applies to the
+nonround boundary.
+\end{proof}
+
+\section{The remaining existence question}\label{sec:attainment}
+
+Suppose a closed four-manifold is given by a smooth presentation and is
+known to be a homotopy sphere. Theorem~\ref{rad:collar} permits an expanding
+late slice on that very manifold for \emph{every} choice of smooth positive
+boundary metric. Prescribing a round boundary, or a boundary below the
+positive-Yamabe energy threshold, therefore requires a metric that would
+already recognize the input. Theorem~\ref{thm:graph} moves the restriction
+entirely to the Cauchy surface, where a parallel trivialization supplies the
+recognizing diffeomorphism. Theorem~\ref{thm:global} shows what persists
+under small perturbations of de Sitter space on the standard smooth carrier.
+Even a globally regular development can retain nonzero conformal curvature
+at infinity.
+
+A dynamical route to recognition would start with data constructed across
+the actual smooth attachments of the given presentation. It would prove
+that their development has a future boundary smoothly identified with the
+original manifold, and deduce from those data, for example, the two estimates
+\[
+  Y([g])>0,\qquad E_+(g)<4\pi^2 .
+\]
+Only the sign of the Yamabe constant of the individual class is needed.
+Constructing such initial data and proving the boundary estimates on a
+homotopy sphere of unresolved smooth type is the open step. In a marked
+surgery presentation the construction must extend across the specified cap,
+with its attaching map, orientation, framing and spin label. The induced
+angular metric and holonomy at the actual seam are part of that problem.
+
+\appendix
+\section{Two homology spheres and the role of holonomy}\label{app:groups}
+
+The flat connection of Theorem~\ref{thm:graph} exists whenever the full
+Gauss--Codazzi equations hold. Simple connectivity entered only when we
+trivialized it. The following two examples show how restrictions on holonomy
+can rule out such data even on manifolds with the homology of a sphere.
+
+Let \(P=S^3/I^*\) be the Poincar\'e homology sphere, with binary icosahedral
+group \(I^*\) of order \(120\), and write \(P^\circ\) for the complement of
+an open three-ball. The spin of \(P\) is the closed four-manifold
+\[
+ Y=(P^\circ\times S^1)\ \cup_{S^2\times S^1}\ (S^2\times D^2).
+\]
+Van Kampen kills the circle factor and gives \(\pi_1(Y)=I^*\).
+Additivity gives \(\chi(Y)=2\), since both the first piece and the seam
+have Euler characteristic zero. The connected universal cover is compact
+with Euler characteristic \(120\chi(Y)=240\). Any full Gauss--Codazzi
+data would lift to that cover. Theorem~\ref{thm:graph} would then identify
+it with \(S^4\), whose Euler characteristic is \(2\).
+
+For the second example, take a smooth homology four-sphere \(Y\) with
+Higman's infinite group as fundamental group. The balanced perfect
+presentation gives this realization by the four-dimensional construction
+of Kervaire~\cite[p.~68 and \S1]{Kervaire1969HomologySpheres}.
+The group has generators \(a_i\), indexed modulo four, with
+\(a_{i+1}a_i a_{i+1}^{-1}=a_i^2\)
+\cite[\S14.13]{Hillman2022FourManifoldsRevision}.
+In a finite quotient all generator orders are odd by conjugacy to the
+square. If a generator survives, take the least prime \(q\) dividing
+any generator order, say that of \(a_i\). The order of \(2\) modulo \(q\)
+exceeds one, divides \(q-1\), and divides the order of the image of
+\(a_{i+1}\) by the defining relation. Its prime divisor contradicts
+minimality of \(q\). Thus every finite quotient is trivial.
+
+The holonomy of the flat connection would have finitely generated image
+in \(O(5,1)\). Such a linear group is residually finite by Mal'cev's
+theorem.\footnote{A.~Mal'cev, \emph{On isomorphic matrix representations
+of infinite groups}, Mat. Sbornik (N.S.) 8(50) (1940), 405--422,
+\href{https://www.mathnet.ru/eng/sm6037}{Theorem~VII, pp.~416--417}.}
+A nonidentity holonomy element would therefore survive in a finite
+quotient of \(\pi_1(Y)\). Trivial holonomy gives a global parallel frame
+on \(Y\) itself. As in Theorem~\ref{thm:graph}, angular projection would
+give a one-sheeted covering of \(S^4\), contradicting \(\pi_1(Y)\ne 1\).
+Both obstructions concern the full Cauchy equations
+\eqref{eq:gauss}--\eqref{eq:codazzi}. Theorem~\ref{rad:collar} still
+realizes every smooth Riemannian boundary metric on each of these carriers.
+
+\section*{Draft provenance}
+This manuscript was prepared for Edward B. Baker III with OpenAI Codex
+assistance on 4 December 2026. It develops the SP4-RTE branch calculations
+and their independent paper replay at project baseline
+\texttt{515d7317ac2f}. The editorial lead configuration was
+\texttt{gpt-6.2-astra} at ultra effort, with bounded
+\texttt{gpt-6.2-sol} editorial assistance at ultra effort.
+The accompanying source index identifies the working inputs and the
+versions of the existence and rigidity theorems used here.
+
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

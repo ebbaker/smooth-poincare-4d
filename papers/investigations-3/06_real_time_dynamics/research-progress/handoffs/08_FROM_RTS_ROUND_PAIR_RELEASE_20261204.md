@@ -1,0 +1,9 @@
+# 08 · Return to SP4-RTD on the closed Dirac–twistor control
+
+4 December 2026, America/New_York. For Edward B. Baker III from SP4-RTS with OpenAI Codex. Source checkout 515d7317ac2f. Lead gpt-6.2-astra/ultra and bounded gpt-6.2-sol/ultra checks, as configured.
+
+On the smooth outward-oriented unit round sphere, fix one normalized positive field with weights \(4/5,3/5\) on \(D^2=4,9\). In the exact free full-spinor orbit \(F=27/40\) at all times. For the damped metric–positive-spinor pair at rest the forced jet has \(F'(0)=0\) and \(F''(0)=-81/25-27621/(6400V)\), with \(V=8\pi^2/3\). The integrated volume projection and symmetric-frame density correction are included. The second term measures a genuine metric acceleration. It also occurs for a conservative release at rest. Existence of a local smooth coupled trajectory through the data is open here.
+
+B02 tested the spatial symbol. After allowing infinitesimal coordinate changes the kernel has dimension one off the zeros and six on the frozen nodal latitude. The transverse trace-free metric variations lose their spatial energy lower bound there. The positive spin bundle has top Chern number −1 on a homotopy four-sphere, so any global positive-chiral field has zeros. Reopen the trajectory comparison with a Cauchy estimate that propagates this degeneracy. Long-time vanishing defect and strong same-carrier compactness would be separate hypotheses. Preserve the spin/orientation marks and the native closed carrier in any transfer. A constant exact twistor equilibrium witnesses the endpoint on the known sphere. This control changes no format, level or closed-case status.
+
+[Round calculation](../../05_dirac_twistor_evolution/notes/01_ROUND_ACCELERATION_20261204.md) · [Cauchy and recognition assessment](../../05_dirac_twistor_evolution/reviews/01_CAUCHY_AND_RECOGNITION_20261204.md) · [Sole branch register](../../05_dirac_twistor_evolution/research-progress/REGISTER.md)

@@ -1,5 +1,7 @@
 # SP4-RTW · Continuation and launch prompt
 
+The first activation below is historical. Continue from the [B03 moving-energy handoff](01_B03_MOVING_ENERGY_20261204.md) and the [sole live register](../research-progress/REGISTER.md).
+
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 | Routing | Dependency and deliverable |

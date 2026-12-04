@@ -2,6 +2,8 @@
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
+The original launch prompt below was executed on 4 December 2026. Use the [R01 closing and native-data dependency](01_CLOSING_R01_20261204.md) for continuation.
+
 | Routing | Dependency and deliverable |
 | --- | --- |
 | SP4-RTF-B01, Astra/ultra | On activation, select the closure and gauge. Begin with Fine–Yao on the ordered positive triple. Freeze the end class at \(q\), the held exterior cut at \(p\), the gauge and the finite time interval on the round control. Use the first variation \(S\) of \(Q\) about the constant triple to test propagation of the \(p\) marking. Hold Streets–Tian to the distinct one-pair test with the extending structure and helicity criterion. |

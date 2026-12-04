@@ -1,0 +1,553 @@
+% Drafted for Edward B. Baker III, 4 December 2026 (America/New_York).
+% OpenAI Codex manuscript lead gpt-6.2-astra / ultra, as configured.
+% Inputs: checkout 515d7317ac2f and the SP4-RTF R01 notes 01--03
+% and review 01 in the working tree. R01 readers: gpt-6.2-sol / ultra.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[backend=biber,style=numeric,sorting=none,giveninits=true]{biblatex}
+\addbibresource{references.bib}
+% Inspection notes are retained in the repository's canonical bibliography.
+\AtEveryBibitem{\clearfield{note}}
+\renewcommand*{\bibfont}{\small}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Propagation and relative repair of exact triples on a twice-punctured four-sphere},
+  pdfauthor={Drafted for Edward B. Baker III with OpenAI Codex assistance}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\Id}{Id}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dv}{\mathrm{d}V_0}
+\newcommand{\tf}{\operatorname{tf}}
+\newcommand{\W}{\mathcal W}
+\newcommand{\B}{\mathcal B}
+
+\setlength{\emergencystretch}{1.2em}
+\title{Propagation and relative repair of exact triples\\on a twice-punctured four-sphere}
+\author{Drafted for Edward B. Baker III}
+\date{Working manuscript, 4 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An ordered positive triple of exact two-forms can recognize a smooth homotopy four-sphere if it is exactly calibrated at one puncture and simultaneously tames the quaternionic structures of a prescribed chart at the other.
+We study how evolution affects these two hypotheses. At the flat quaternionic triple,
+the linearized hypersymplectic equation factors through the trace-free variation of the wedge matrix. This variation satisfies the Euclidean heat equation, and its initial value determines whether the first variations of the forms can vanish on a fixed exterior at positive time. An independent damped wave on the same initial potentials preserves both calibrations up to the first possible support contact. We also give a relative cutoff for a single positive slice and show that uniform decay of the full form error supplies the required primitive estimate sufficiently far out. Constructing a recognizing slice from native data on an arbitrary smooth homotopy sphere remains open.
+\end{abstract}
+
+\section{The two marked ends}\label{sec:ends}
+
+Let \(M\) be a connected, closed, oriented smooth homotopy four-sphere. Fix distinct
+points \(p,q\) and write \(X=M\setminus\{p\}\), \(V=X\setminus\{q\}\).
+Take a smooth positive chart \(y\) centred at \(p\) and use \(x=y^{-1}=\bar y/|y|^2\)
+on its punctured neighbourhood. This is an oriented affine exterior chart in \(\HH\) because
+quaternionic conjugation and radial inversion each reverse orientation.
+A separate smooth positive chart \(z\) takes \(q\) to the origin in \(\HH\).
+The two charts and the smooth compactification at \(p\) belong to the data. All spatial metrics in
+this paper are positive definite.
+
+Give \(\HH\) its Euclidean inner product and the orientation of
+\((1,\mathbf i,\mathbf j,\mathbf k)\). Let \(e_1,e_2,e_3\) be the ordered imaginary units
+and let \(J_i=L_{e_i}\) denote left multiplication. Write \(S^2\) for the unit sphere
+in \(\operatorname{Im}\HH\). In each chart our calibration is
+\begin{equation}\label{eq:calibration}
+ \beta_i(v,w)=\langle J_i v,w\rangle,\qquad *_0\beta_i=\beta_i,\qquad
+ \beta_i\wedge\beta_j=2\delta_{ij}\dv .
+\end{equation}
+Thus \(|\beta_i|_0=\sqrt2\). For \(u\in S^2\) use \(J_u=L_u\) and a subscript \(u\)
+for the same linear combination of an ordered triple. The calibration satisfies
+\(\beta_u(v,J_uv)=|v|^2\).
+
+The geometric state on \(V\) consists of three smooth forms \(\omega_i=dA_i\)
+such that \(\omega_u\wedge\omega_u>0\) everywhere for every \(u\in S^2\).
+At \(p\) we ask for literal equality \(\omega_i=\beta_i\) in the marked exterior.
+At \(q\) the scalar that enters the repair theorem is
+\begin{equation}\label{eq:observer}
+ m_\omega(z)=\min_{u\in S^2,\ |v|_0=1}\omega_u(z)(v,J_uv).
+\end{equation}
+Here we identify tangent vectors by the fixed chart. A primitive change
+\(A_i\mapsto A_i+df_i\) preserves both conditions. Coordinate comparisons
+preserve the two chart markings and the order of the forms.
+
+\paragraph{The recognition implication.}
+We use the simultaneous removal and recognition statements of
+\cite[Theorems 7.6 and 7.10]{Baker2026RemovalOfAPuncture} at their working-manuscript
+status. For an exact positive triple with the calibrated \(p\) end, assume
+\(m_\omega(z)>0\) at every point of one punctured ball about \(q\).
+The minimum may approach zero at its centre. Within any smaller prescribed neighbourhood,
+the primitives can be replaced by smooth primitives on \(X\), agreeing with the old ones
+outside that neighbourhood and keeping all nonzero combinations positive.
+The resulting triple determines a conformal class extending over \(p\), with a
+nowhere-zero pole form. The cap and relative splitting in
+\cite[Proposition 1.3 and Theorem 1.6(3)]{Baker2026SelfDualPoleMaster}
+identify the original closed smooth \(M\) with \(S^4\). In that argument one caps the core using a product of two equal-area spheres.
+The two coordinate spheres have trivial normal bundle and meet positively once.
+Since \(H_2(X;\mathbb Z)=0\), their classes generate the homology in degree two
+of the capped space and its spherical periods are multiples of their common area.
+The relative splitting agrees with the model near those spheres. On deleting
+them one obtains an identification of \(X\) with \(\R^4\) that agrees with a Euclidean
+similarity far out. Such a similarity extends smoothly across the marked \(p\).
+In the unit-norm basis of the latter reference one divides all three components
+by \(\sqrt2\). This common scaling preserves the sign in \eqref{eq:observer}.
+The cited existence result supplies positive exact triples on \(V\) with prescribed
+exterior data. It leaves their behaviour near \(q\) undetermined.
+
+The calculations below start from the standard smooth \(S^4\) with \(p=\infty\),
+\(q=0\) and \(X=\R^4=\HH\). The metric on the affine chart is Euclidean.
+We solve the Cauchy problems on all of \(X\) with data smooth through the origin,
+then restrict to \(V\). The cuts are observation regions. There are no boundary
+conditions or sources on either cut. We first determine when a compact perturbation
+retains its calibrated exterior under the two evolutions. We then ask when a
+single slice whose exterior has changed can be used in the recognition implication.
+
+\subsection*{What the wedge matrix measures}
+For any positive triple the span of the \(\omega_i\) is the self-dual subspace for
+a unique oriented conformal class. Relative to a positive reference density \(\nu\),
+put \(W_{ij}=\omega_i\wedge\omega_j/(2\nu)\). The choices
+\begin{equation}\label{eq:volume}
+ \mu=(\det W)^{1/3}\nu,\qquad Q=(\det W)^{-1/3}W
+\end{equation}
+give \(\det Q=1\), independent of \(\nu\). The induced metric \(g_\omega\) has volume
+\(\mu\) in that conformal class. At the calibration, \(g_\beta=g_0\) and \(Q=I_3\).
+These are the conventions of Fine and Yao
+\cite[Definition 2.3 and Lemma 2.4]{FineYao2018Hypersymplectic}.
+
+The difference between \(Q\) and the chart observer can be seen pointwise.
+Let \(\bar\beta_j(v,w)=\langle ve_j,w\rangle\) be the anti-self-dual basis given
+by right multiplication. In the \(q\) chart write
+\(\omega_i=\sum_j(F_{ij}\beta_j+G_{ij}\bar\beta_j)\), with \(\nu=\dv\).
+Orthogonality of the two chiral subspaces and \eqref{eq:calibration} give
+\begin{equation}\label{eq:two-matrices}
+ W=FF^{\mathsf T}-GG^{\mathsf T},\qquad
+ m_\omega=\min_{u\in S^2}\bigl(u^{\mathsf T}Fu-|G^{\mathsf T}u|\bigr).
+\end{equation}
+For the second equality, set \(f=F^{\mathsf T}u,\ h=G^{\mathsf T}u\) and take
+\(|v|=1\). Right multiplication of both arguments by \(\bar v\) gives
+\(\langle fv+vh,uv\rangle=\langle f+vh\bar v,u\rangle\).
+Conjugation by unit quaternions ranges over all rotations of \(h\), which yields
+the claimed minimum \cite[Remark 7.7]{Baker2026RemovalOfAPuncture}.
+For instance, the ordered constant triple \((\beta_1,-\beta_2,-\beta_3)\)
+has \(Q=I_3\) and \(m_\omega=-1\) in this chart. Consequently an exterior
+change in \(Q\) detects a loss of calibration. Control of \(m_\omega\)
+requires information about the forms in the marked chart.
+
+\section{The flat hypersymplectic linearization}\label{sec:linear}
+
+The geometric equation for an ordered hypersymplectic triple is
+\begin{equation}\label{eq:fy}
+ \partial_t\omega_i=d\tau_i,\qquad
+ \tau_i=\sum_{k,j}Q_{ik}\,d^*_{g_\omega}(Q^{kj}\omega_j),
+ \qquad (Q^{kj})=Q^{-1}.
+\end{equation}
+Fine and Yao establish short-time existence on a compact spatial four-manifold
+\cite[equation (3) and Proposition 2.1]{FineYao2018Hypersymplectic}.
+In the following we differentiate the operator at its constant stationary triple
+and solve the resulting linear equation on \(\R^4\).
+We use \(\Delta=\sum_{\alpha=0}^3\partial_\alpha^2\) and reserve \(\partial_t\)
+for time differentiation. Write \(\eta_i=\partial_\varepsilon\omega_i|_0\) and
+\(S=\partial_\varepsilon Q|_0\) for variations of the forms and matrix.
+
+\subsection*{Two linear maps}
+Define the algebraic map \(\W\) on triples of two-forms by
+\begin{equation}\label{eq:wmap}
+ C_{ij}=\langle\eta_i,\beta_j\rangle_0,\qquad
+ \W\eta=\tf\!\left(\tfrac12(C+C^{\mathsf T})\right).
+\end{equation}
+Here \(\tf H=H-(\tr H)I_3/3\).
+Indeed, \(\eta_i\wedge\beta_j=\langle\eta_i,\beta_j\rangle_0\dv\).
+Differentiating the two factors in the wedge gives the symmetric matrix, and
+differentiating \((\det W)^{-1/3}\) at the identity removes its trace. Thus \(S=\W\eta\).
+
+For a symmetric trace-free matrix field \(S\), define a triple of one-forms by
+\begin{equation}\label{eq:bmap}
+ (\B S)_i=\sum_j\iota_{\nabla S_{ij}}\beta_j .
+\end{equation}
+To see its geometric origin, each \(\omega_j\) is closed and self-dual for
+\(g_\omega\), hence co-closed. The adjoint product rule in \eqref{eq:fy} gives
+\(\tau_i=-\sum_{k,j}Q_{ik}\iota_{\nabla_{g_\omega}Q^{kj}}\omega_j\).
+At \(Q=I_3\) the gradient of every \(Q^{kj}\) vanishes and the inverse matrix
+has variation \(-S\). The only surviving first-order term is therefore \(\B S\).
+
+\begin{lemma}\label{lem:pair}
+For a smooth real function \(f\) on \(\R^4\),
+\[
+ \langle d(\iota_{\nabla f}\beta_j),\beta_i\rangle_0
+       =\delta_{ij}\Delta f .
+\]
+Consequently \(\W d\B S=\Delta S\) on symmetric trace-free matrix fields.
+\end{lemma}
+\begin{proof}
+With \(H=\nabla^2 f\) viewed as a symmetric endomorphism, the skew endomorphism
+of \(d(\iota_{\nabla f}\beta_j)\) is \(J_jH+HJ_j\).
+The inner product of two-forms with skew endomorphisms \(A,B\) is
+\(-\tfrac12\tr(AB)\). Cyclicity of trace and
+\(J_iJ_j+J_jJ_i=-2\delta_{ij}\Id\) give
+\[
+ -\tfrac12\tr\!\bigl(H(J_iJ_j+J_jJ_i)\bigr)
+   =\delta_{ij}\tr H.
+\]
+Apply this identity to each entry of \eqref{eq:bmap}.
+The matrix of pairings is \(\Delta S\), already symmetric and trace-free.
+\end{proof}
+
+\begin{theorem}[Criterion for an exact exterior at first order]\label{thm:heat}
+Let \(\eta^0\) be a smooth compactly supported triple of exact two-forms on
+\(\R^4\), vanishing on a chosen exterior. In fixed geometric coordinates take
+the whole-space heat semigroup for the matrix variation. Then
+\begin{equation}\label{eq:factorization}
+ S(t)=P_t\W\eta^0,\qquad
+ \eta(t)=\eta^0+d\int_0^t\B S(s)\,ds,\qquad P_t=e^{t\Delta}.
+\end{equation}
+The first variations \(\eta_i(t)\) vanish on the chosen exterior at some positive
+time if and only if \(\W\eta^0=0\). In that case \(\eta(t)=\eta^0\) at every time.
+If \(\W\eta^0\ne0\), then at each \(t>0\) the matrix variation is nonzero
+somewhere on every nonempty open set.
+\end{theorem}
+\begin{proof}
+The linearized equation \(\partial_t\eta=d\B\W\eta\) and
+Lemma~\ref{lem:pair} give \(\partial_t S=\Delta S\). This also follows by
+linearizing Fine and Yao's matrix evolution. Its gradient and torsion terms are
+quadratic at the flat triple, and a variation of the scalar Laplacian annihilates
+the constant \(I_3\) \cite[Corollary 4.2]{FineYao2018Hypersymplectic},
+\cite[equations (3.4) and (3.8)]{FineYao2020HypersymplecticReport}.
+Integration gives \eqref{eq:factorization}. Conversely, applying \(\W\) to its
+right-hand side gives \(S(0)+\int_0^t\Delta S(s)\,ds=S(t)\), so the reconstructed
+forms solve the prescribed equation, including the initial component invisible to \(\W\).
+
+For \(t>0\), \(P_t\) is convolution with
+\(G_t(x)=(4\pi t)^{-2}\exp(-|x|^2/(4t))\). Its convolution with compactly supported
+data is real analytic in space, as one sees by complexifying the four coordinates
+in the exponential. A matrix that vanishes on an open set then vanishes everywhere.
+The Fourier multiplier \(e^{-t|\xi|^2}\) never vanishes, so \(S(t)\equiv0\) implies
+\(S(0)=0\). The converse and stationarity follow from \eqref{eq:factorization}.
+Finally, exact calibration to first order on the chosen exterior gives
+\(\eta=0\) there and hence \(S=0\) there.
+\end{proof}
+
+The matrix entries transform as scalar functions under spatial pullback. An
+infinitesimal coordinate change generated by \(Y\) therefore contributes
+\(\mathcal L_Y I_3=0\) to \(S\). The exterior obstruction survives all allowed
+infinitesimal chart-preserving changes as well as all primitive gauges.
+The theorem tests the unforced linear Cauchy realization at the flat triple.
+
+\subsection*{A scalar potential and recovery of all three forms}
+Let \(\chi\in C_c^\infty(\R^4)\) be real and supported away from the two held
+regions. Take \(a_1^0=d_0^*(\chi\beta_1)\), \(a_2^0=a_3^0=0\), and
+\(\eta_i^0=da_i^0\). The adjoint convention gives
+\(a_1^0=-\iota_{\nabla\chi}\beta_1\). By Lemma~\ref{lem:pair} the only nonzero
+entry possible in the raw wedge variation is the first diagonal entry,
+\(-\Delta\chi\). Put \(D=\diag(-2,1,1)/3\), with diagonal entries \(d_i\).
+Then \eqref{eq:factorization} becomes
+\begin{align}
+ S(0)&=D\Delta\chi, & S(t)&=D\Delta P_t\chi, \label{eq:scalar}\\
+ \eta_i(t)&=db_i(t), &
+ b_i(t)&=a_i^0+d_i\iota_{\nabla(P_t\chi-\chi)}\beta_i . \label{eq:lift}
+\end{align}
+The time integral in the second line uses
+\(\int_0^t\Delta P_s\chi\,ds=P_t\chi-\chi\). Any nonzero compactly supported
+\(\chi\) excites the matrix, since a compactly supported harmonic function vanishes.
+The formula for \(b_i\) determines what reaches the second puncture even when
+the initial perturbation occupies only the first component.
+
+At each fixed positive time \(b_i,db_i\) decay faster than any inverse power of
+\(|x|\), by differentiation of the Gaussian. Their sup norms on a bounded time
+interval starting at zero are finite, since \(P_t\) commutes with spatial
+derivatives and contracts the sup norm. In particular, define the affine
+approximation \(\omega^{\mathrm{lin}}_i(t)=\beta_i+\varepsilon db_i(t)\). In a
+fixed Euclidean chart,
+\begin{equation}\label{eq:m-bound}
+ m_{\omega^{\mathrm{lin}}}(t,z)
+ \ge 1-|\varepsilon|\sup_{|u|=1}|db_u(t,z)|_0 .
+\end{equation}
+This estimate follows by evaluating the actual form error on the orthonormal pair
+\((v,J_uv)\). It applies to the explicit affine approximation. Obtaining it for
+a solution of the nonlinear evolution would require control of that solution.
+
+\section{Finite propagation of the potentials}\label{sec:wave}
+
+On the same affine chart let \(E_x=x\cdot\partial_x\) be the Euler vector field.
+The calibrated primitives are \(A_i^0=\tfrac12\iota_{E_x}\beta_i\), since
+\(d\iota_{E_x}\beta_i=\mathcal L_{E_x}\beta_i=2\beta_i\). Starting with the same
+positions \(a_i^0\) as above, prescribe zero initial velocity and solve
+\begin{equation}\label{eq:wave}
+ \partial_t^2a_i+\partial_t a_i+\Delta_{H,0}a_i=0,\qquad
+ a_i(0)=a_i^0,\qquad \partial_t a_i(0)=0 .
+\end{equation}
+Here \(\Delta_{H,0}=dd_0^*+d_0^*d=-\Delta\) acts componentwise in Cartesian
+coordinates. The Euclidean kinetic metric, damping coefficient one, and unit
+speed specify this independent equation. Its exact two-forms are
+\(\omega_i^{\mathrm w}=d(A_i^0+\varepsilon a_i)\).
+The spatial Fourier transform gives a scalar damped oscillator at each frequency,
+and smooth compact initial data give a smooth finite-energy solution through \(q\).
+
+\begin{proposition}\label{prop:wave}
+Let \(K=\supp a_1^0\). Then \(d_0^*a_i(t)=0\), and
+\[
+ \supp a_i(t),\ \supp da_i(t)
+       \ \subseteq\ K_t=\{x:\dist(x,K)\le t\}.
+\]
+For the scalar-potential data above put
+\begin{equation}\label{eq:small}
+ \delta=\frac{|\varepsilon|}{4\sqrt2\,\pi}\|da_1^0\|_{H^3(\R^4)}.
+\end{equation}
+If \(\delta<1\), all nonzero combinations have positive square.
+On any marked region disjoint from \(K_t\) the primitives are calibrated
+and \(m_{\omega^{\mathrm w}}=1\) in the aligned quaternionic chart.
+\end{proposition}
+\begin{proof}
+The Euclidean codifferential commutes with the Hodge Laplacian. Applying it to
+\eqref{eq:wave} gives a scalar damped wave with zero position and velocity,
+since \((d_0^*)^2=0\). Uniqueness propagates the co-closed gauge and also gives
+\(a_2=a_3=0\). Write \(a=a_1\). Pair the equation with \(\partial_t a\) and
+integrate over \(\R^4\). Co-closedness gives the exact energy identity
+\begin{equation}\label{eq:energy}
+ E(t)+\int_0^t\|\partial_s a(s)\|_2^2\,ds=E(0),\qquad
+ E(t)=\tfrac12\bigl(\|\partial_t a(t)\|_2^2+\|da(t)\|_2^2\bigr).
+\end{equation}
+Only the perturbations enter this integral. The constant two-forms have
+infinite total square volume on the affine chart.
+
+The local identity uses the coordinate energy
+\(e=(|\partial_t a|^2+|\nabla a|^2)/2\) and the flux
+\(f_j=\langle\partial_t a,\partial_j a\rangle\). Direct differentiation gives
+\(\partial_t e=\operatorname{div} f-|\partial_t a|^2\).
+On a ball whose boundary moves inward at unit speed the boundary contribution
+is \(f\cdot n-e\le0\) by Cauchy--Schwarz. A backward cone with initial ball
+disjoint from \(K\) consequently has zero energy. Its potential vanishes there
+by the initial value. This proves the support bound for \(a\) and \(da\).
+
+For positivity apply \((1-\Delta)^{3/2}\) to \eqref{eq:wave} and repeat
+\eqref{eq:energy}. Zero initial velocity gives
+\(\|da(t)\|_{H^3}\le\|da_1^0\|_{H^3}\), using the inhomogeneous Fourier norm.
+In the unitary Fourier convention, inversion and Cauchy--Schwarz give
+\[
+ \|da(t)\|_\infty\le
+ (2\pi)^{-2}\!\left(\int_{\R^4}(1+|\xi|^2)^{-3}d\xi\right)^{1/2}
+                 \|da(t)\|_{H^3}
+ =\frac{\|da(t)\|_{H^3}}{4\sqrt2\,\pi}.
+\]
+Indeed the radial integral is \(2\pi^2\int_0^\infty r^3(1+r^2)^{-3}dr=\pi^2/2\).
+For a unit \(u\), write \(\zeta=\varepsilon u_1 da\) and
+\(b_\pm=|\zeta^\pm|\) in the Euclidean chiral splitting. Then
+\(b_++b_-\le\sqrt2\,\delta\), and
+\[
+ \frac{\omega_u^{\mathrm w}\wedge\omega_u^{\mathrm w}}{\dv}
+ \ge (\sqrt2-b_+)^2-b_-^2
+ \ge 2(1-\delta)^2 .
+\]
+The final bound follows by factoring the difference of squares and bounding
+each factor below by \(\sqrt2-b_+-b_-\). Off \(K_t\) the perturbation vanishes.
+Equation \eqref{eq:calibration} then gives the stated observer.
+\end{proof}
+
+If \(K\) is the closed annulus \(r_-\le |x|\le r_+\), the two held cuts
+\(|x|\le r_q<r_-\) and \(|x|\ge r_p>r_+\) have first possible
+contact times \(r_--r_q\) and \(r_p-r_+\), respectively. These times concern the
+closed support bound. At equality the smooth perturbation still vanishes on the
+cut by continuity from its unperturbed side.
+
+\section{Relative recovery of the exterior on a time slice}\label{sec:cutoff}
+
+Losing an exact exterior under evolution raises a second question. At a chosen
+time, can the forms be modified far from \(q\) to recover the prescribed model?
+We give an estimate on a single collar and then derive it from an asymptotic
+hypothesis. The construction retains the primitives specified on the interior.
+It adapts the cutoff in the one-component recognition proof
+\cite[Proposition 1.3]{Baker2026SelfDualPoleMaster}.
+
+\begin{theorem}[Cutoff on a prescribed collar]\label{thm:cut}
+Let \(\omega_i=dA_i\) be a smooth positive triple on \(V\).
+In the marked \(p\) chart take a spherical collar \(C=\{R\le r\le R+w\}\),
+\(w>0\), with the held \(q\) neighbourhood on its interior side. Suppose
+\(dh_i=\omega_i-\beta_i\) on \(C\). Choose a smooth radial \(0\le\rho\le1\),
+equal to one on an inner plateau and zero on an outer plateau, with
+\(|d\rho|\le c_\rho/w\). A sufficient condition for relative recovery is
+\begin{equation}\label{eq:collar}
+ \sup_{|u|=1}\left(\|dh_u\|_{L^\infty(C)}
+          +\frac{c_\rho}{w}\|h_u\|_{L^\infty(C)}\right)<1 .
+\end{equation}
+There are smooth primitives \(\widetilde A_i\) agreeing with \(A_i\) on the
+interior side \(r\le R\) (including the core) and with \(A_i^0\) for \(r\ge R+w\),
+whose curvatures form a positive triple. In particular every value of \(m_\omega\)
+on the held \(q\) neighbourhood is preserved.
+\end{theorem}
+\begin{proof}
+On \(C\) the difference \(A_i-A_i^0-h_i\) is closed and \(H^1(C;\R)=0\), so
+write the difference as \(df_i\). Put
+\[
+ \widetilde A_i=A_i^0+\rho h_i+d(\rho f_i),\qquad
+ d\widetilde A_i=\beta_i+\rho\,dh_i+d\rho\wedge h_i .
+\]
+The two plateau identities glue these primitives smoothly to the specified
+ones on either side. For each unit \(u\) the full two-form error has norm
+strictly below one by \eqref{eq:collar}. Its evaluation on \((v,J_uv)\),
+\(|v|=1\), therefore has absolute value below one. The straight path from
+\(\beta_u\) to \(d\widetilde A_u\) tames \(J_u\) at every point of \(C\).
+Along this path each form is nondegenerate and has the orientation of
+\(\beta_u\), so its square is positive. The original interior and the calibrated
+exterior are positive as well.
+\end{proof}
+
+\begin{corollary}[Uniform form convergence on the marked end]\label{cor:asymp}
+Under the interior and chart hypotheses of Theorem~\ref{thm:cut}, suppose
+\[
+ e(r)=\sup_{|u|=1}\|\omega_u-\beta_u\|_{L^\infty(S_r,g_0)}
+           \longrightarrow0 \qquad(r\to\infty),
+\]
+where the norm measures the \emph{full ambient two-form} at points of \(S_r\).
+Then a relative cutoff exists on \([R,2R]\) for every sufficiently large \(R\).
+\end{corollary}
+\begin{proof}
+In polar coordinates on the marked end write the closed error as
+\[
+ \omega_i-\beta_i=dr\wedge\alpha_i(r)+\sigma_i(r),
+ \qquad d_{S^3}\sigma_i=0,\qquad \partial_r\sigma_i=d_{S^3}\alpha_i .
+\]
+The angular forms here live on the unit sphere. Choose \(r_0\) on the end and
+use \(H^2(S^3;\R)=0\) to write \(\sigma_i(r_0)=d_{S^3}\lambda_i\).
+A primitive in radial gauge is
+\(h_i(r)=\lambda_i+\int_{r_0}^r\alpha_i(s)\,ds\), as one verifies by differentiating
+in \(r\) and in the angular variables. An angular tangent vector of unit length
+on \(S^3\) has length \(s\) on \(S_s\), so
+\(\|\alpha_u(s)\|_{S^3,\infty}\le s e(s)\). Converting the norm of the resulting
+one-form back to that of \(S_r\) gives
+\begin{equation}\label{eq:primitive}
+ \sup_{|u|=1}\|h_u(r)\|_{0,\infty}\le
+ \frac1r\left(\sup_{|u|=1}\|\lambda_u\|_{S^3,\infty}
+                      +\int_{r_0}^r s e(s)\,ds\right)=o(r).
+\end{equation}
+For the last equality split the integral at a fixed radius beyond which
+\(e(s)\) is arbitrarily small. On \([R,2R]\) it follows that \(R^{-1}\|h_u\|_\infty=o(1)\)
+uniformly in \(u\). The other term in \eqref{eq:collar} tends to zero directly
+from the hypothesis. Rescale a single smooth unit-width cutoff and apply the theorem.
+\end{proof}
+
+Consequently a single smooth positive exact slice that satisfies
+Corollary~\ref{cor:asymp} at \(p\) and \(m_\omega>0\) on an entire punctured ball at
+\(q\) gives a filling on \(X\). First perform the exterior cutoff, then invoke the
+relative repair at \(q\) from Section~\ref{sec:ends}. Their supports are disjoint.
+Recovery at a \emph{particular} exterior radius requires
+\eqref{eq:collar}, or another sufficient estimate, on a collar ending there.
+The cutoff is a modification of the chosen slice. An evolution through such
+modified slices would require a separate equation.
+
+\section{The remaining existence question}\label{sec:scope}
+
+On an arbitrary \(M\), the relative open-manifold construction in
+\cite[Theorem 7.10(1)]{Baker2026RemovalOfAPuncture} supplies positive exact
+triples on \(V\) with the prescribed exterior. A dynamical construction of a
+recognizing slice must start with at least one such triple in a specified
+analytic class at \(q\). It must give a solution on that carrier in a gauge
+compatible with both markings, control the exterior at the level of forms, and
+attain \(m_\omega>0\) on a whole punctured ball at some time. The flat Euclidean
+realization supplies a regular centre by construction. On an unknown carrier,
+a positive smooth extension there with the calibrated exterior would already give
+a filling. The compact short-time theorem for \eqref{eq:fy} leaves open the
+possibly singular end of the native problem.
+
+A finite-time slice with the stated properties suffices for recognition.
+Passing to a limit would require recovery of the forms on the original smooth
+carrier with both chart markings. Positive exact triples with the prescribed
+exterior also exist on the spin of the Poincar\'e homology sphere and on the
+integral homology four-sphere with Higman's group considered in
+\cite[Theorem 7.10]{Baker2026RemovalOfAPuncture}.
+Their nontrivial fundamental groups exclude a globally attained repairing slice.
+The local propagation and collar estimates can be tested in charts independently
+of those groups. The missing step is to reach the chart inequality on the
+native twice-punctured homotopy sphere.
+
+\appendix
+\section{An annular perturbation between two prescribed cuts}\label{sec:example}
+
+This example evaluates the two evolutions on the same smooth initial triple.
+Let \(p=\infty\), \(q=0\), hold \(0<r\le1\) and \(r\ge5\), and compare the evolutions
+on \(0\le t\le1/2\). Use \(a_1^0=d_0^*(\chi\beta_1)\), \(a_2^0=a_3^0=0\), with
+\[
+ \chi(r)=
+ \begin{cases}
+  \exp\!\bigl(-1/((r-2)(3-r))\bigr),&2<r<3,\\
+  0,&\text{otherwise}.
+ \end{cases}
+\]
+All derivatives vanish at the two edges. At \(r=5/2\), writing
+\((r-2)(3-r)=1/4-(r-5/2)^2\) gives \(\chi'=0\), \(\chi''=-32e^{-4}\).
+Thus \(\Delta\chi=-32e^{-4}\) there and \eqref{eq:scalar} gives
+\(S_{11}(0)=64e^{-4}/3\).
+
+\paragraph{Exterior sign and inner chart value.}
+In four dimensions
+\[
+ \Delta G_t(y)=G_t(y)\frac{|y|^2-8t}{4t^2}.
+\]
+For \(r=|x|\ge5\) and \(y\) in the open annulus, \(|x-y|>2\ge\sqrt{8t}\)
+for \(0<t\le1/2\). Since \(\chi\) is positive in that annulus,
+\(\Delta P_t\chi(x)>0\) and \(S_{11}(t,x)<0\) on the entire held exterior.
+At \(x=0\) the same argument gives \(c(t)=\Delta P_t\chi(0)>0\).
+Radial symmetry implies \(\nabla^2 P_t\chi(0)=c(t)\Id/4\).
+Equation \eqref{eq:lift} then gives
+\(db_i(t,0)=d_i c(t)\beta_i/2\). For \(\varepsilon>0\), minimization in
+\eqref{eq:observer} at the centre gives
+\[
+ \lim_{z\to0}m_{\omega^{\mathrm{lin}}}(t,z)
+ =\min_{u\in S^2}\sum_i(1+\varepsilon d_i c(t)/2)u_i^2
+ =1-\varepsilon c(t)/3 .
+\]
+The limit follows by continuity of the minimum over the two compact direction
+spheres. Throughout the held ball, \eqref{eq:m-bound} gives strict positivity for
+sufficiently small \(|\varepsilon|\), uniformly on the interval.
+The bounds on \(db_i\) hold on all of \(\R^4\), so at small amplitude every unit
+combination tames its constant \(J_u\) there and has positive square. The uniform
+bounds for \(b_i,db_i\) also put \(h_i=\varepsilon b_i\) within
+\eqref{eq:collar} on the specific collar \([4,5]\). Thus the affine approximation
+can be cut back to the prescribed \(p\) calibration while keeping its \(q\) data.
+
+\paragraph{Wave support and helicity.}
+The support of \(a_1^0\) is the closed annulus \(K=\{2\le r\le3\}\), since
+\(a_1^0=-(\chi'(r)/r)\iota_{E_x}\beta_1\) and \(\chi'\) has just one zero in
+the open annulus. If \(g=\chi'/r\), evaluating \(da_1^0\) on \((v,J_1v)\)
+for unit \(v\perp\operatorname{span}(x,J_1x)\) gives \(-2g\), so its support
+is also \(K\). The closed unit-speed bound lies in
+\(\max(0,2-t)\le r\le3+t\). Its first possible contacts are \(t_q=1\) and \(t_p=2\).
+Both cuts therefore retain the exact calibrated potentials on the comparison
+interval. The wave has \(m_{\omega^{\mathrm w}}=1\) on the held \(q\) ball.
+
+There is a scalar check with a different endpoint hypothesis. Orient
+\(S_r=\partial B_r\) outwards and take \(|u|=1\). The calibrated primitives
+extend smoothly across this ball, so Stokes gives the unhalved helicity
+\[
+ \int_{S_r} A_u^0\wedge\beta_u
+ =\int_{B_r}\beta_u\wedge\beta_u
+ =2\,\operatorname{Vol}_0(B_r)=\pi^2r^4,\qquad 0<r\le1 .
+\]
+For one native exact form \(F=dA\) strictly taming a fixed smooth positive
+almost complex structure extending over \(q\), Stokes gives
+\(\mathcal H(r)-\mathcal H(s)=\int_{B_r\setminus B_s}F\wedge F\),
+where \(\mathcal H(r)=\int_{S_r}A\wedge F\). Thus a lower bound along radii
+tending to zero is equivalent to finite square volume. Relative repair under
+these hypotheses, in coordinates Hermitian at the centre, is the working
+finite-volume theorem in \cite[section on finite volume at a tame puncture]{Baker2026SelfDualPoleMaster}.
+For the ordered triple the relevant input is simultaneous taming
+\eqref{eq:observer}. The known sphere satisfies it already at the initial time.
+
+\paragraph{Draft provenance.}
+Prepared for Edward B. Baker III with OpenAI Codex assistance,
+4 December 2026. The mathematical inputs are the SP4-RTF R01 derivations
+on the matrix variation, the damped wave and the exterior cutoff, and their
+non-author analytic reading, based on repository revision
+\texttt{515d7317ac2f} and the R01 working files. The lead was configured as
+\texttt{gpt-6.2-astra} at ultra effort and the bounded readers as
+\texttt{gpt-6.2-sol} at ultra effort. The two cited project manuscripts
+are read in their 3 December working versions.
+
+\printbibliography[title={References}]
+\end{document}

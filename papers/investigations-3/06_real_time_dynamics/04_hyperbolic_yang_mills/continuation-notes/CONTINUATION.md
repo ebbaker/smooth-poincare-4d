@@ -1,5 +1,7 @@
 # SP4-RTY · Continuation and launch prompt
 
+The opening prompt below was executed on 4 December 2026. Use the [closing note and native-entry dependency](01_CLOSING_ROUND_CONTROL_20261204.md) for subsequent work.
+
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 | Routing | Dependency and deliverable |

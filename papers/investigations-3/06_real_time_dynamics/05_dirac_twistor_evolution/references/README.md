@@ -9,3 +9,12 @@ The opening receipt identifies Bär–Ballmann's closed Dirac domain comparison,
 The series-2 quartic twistor action concerns Euclidean spatial trace data. [Quartic action overview](../../../../investigations-2/07_counterexample_tests/04_twistor_action/research-overview/OVERVIEW.md)
 
 The proposed inertial law in this child is a distinct variational prescription with its own time derivative, kinetic metric and damping. The opening bibliography adds no new theorem about this law.
+
+## Passages used for RTS-M1
+
+4 December 2026. Lead reading at checkout 515d7317ac2f for the [round calculation](../notes/01_ROUND_ACCELERATION_20261204.md) and [endpoint assessment](../reviews/01_CAUCHY_AND_RECOGNITION_20261204.md). The source keys and versions in the opening receipt and canonical bibliography apply. Passage-level readings only.
+
+- Bär, §2, equation (1), Lemma 1 and Theorem 1, give prescribed initial values for Killing spinors and the unit round full Dirac spectrum. The chiral two-mode construction is calculated here. [Published paper](https://www.jstage.jst.go.jp/article/jmath1948/48/1/48_1_69/_pdf/-char/en#page=2)
+- Bär–Ballmann, v2, §4.2, Theorem 4.2(3) treats the closed Dirac domain through the zero boundary trace. The finite sum for the free orbit solves the equation directly. [Inspected preprint](https://arxiv.org/pdf/1307.3021v2#page=8)
+- Friedrich, §§1–2, equation (2.2) and prolonged curvature on pp. 61–62 give the conformal weight and curvature condition for a Riemannian twistor in dimension at least three. The four-dimensional signature and simple connectivity enter separately in the native recognition proof. [Published scan](https://dml.cz/bitstream/handle/10338.dmlcz/701462/WSGP_09-1989-1_7.pdf#page=5)
+- Bourguignon–Gauduchon (1992), existing key BourguignonGauduchon1992. The symmetric-frame comparison on Riemannian spin bundles was checked in §3, Theorems 3.1 and 3.3, of the English translation. The calculation differentiates the orthonormal connection directly and includes the additional moving-volume factor used by this branch. [Publication](https://doi.org/10.1007/BF02099184) · [Translation, §3](https://www.igt.uni-stuttgart.de/dokumente/schwahn/SpineursVariations_EN.pdf#page=14)

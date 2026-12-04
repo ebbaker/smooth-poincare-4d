@@ -1,0 +1,13 @@
+# 01 · Continuing SP4-RTS after the round release
+
+4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex, lead configured as gpt-6.2-astra/ultra. Checkout 515d7317ac2f plus the dated B01/E01/E02 files in the [sole register](../research-progress/REGISTER.md). The [review](../reviews/01_CAUCHY_AND_RECOGNITION_20261204.md) records RTS-M1 and the transfer boundary.
+
+| Task and routing | Dependency and next deliverable |
+| --- | --- |
+| B02, selected Astra/ultra lead, because the PDE formulation and estimate require a decision | Continue from the original pair law, fixed-carrier convention and frozen field. Choose an equivalent gauge or a mixed evolution formulation. Treat the conformal mode explicitly and derive a Cauchy estimate through the zero set, or isolate the first term that prevents that estimate. Show how the purported solution satisfies the original constrained variational equation. |
+| Later bounded E, gpt-6.2-sol/ultra | After B02 identifies a specific system, norm, gauge recovery and finite test, freeze a disjoint calculation for a lower-order term or energy estimate. The previously computed symbol and second derivative are available as checks. |
+| B02, native transfer | A new closed-sphere inference needs native data, an attained recognizing pair or the same-marked-manifold compactness hypotheses. The unresolved closed case and the control on the already standard sphere have separate evidence. |
+
+**Pasteable continuation prompt**
+
+> Resume SP4-RTS-B02 in papers/investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution with the selected lead and effort. Read the branch register, 01_ROUND_ACCELERATION_20261204.md, 06_RETURN_RTS_E02_20261204.md, and 01_CAUCHY_AND_RECOGNITION_20261204.md, together with the branch equation and parent criterion. Seek the first local smooth Cauchy estimate for the same constrained inertial pair law. At the frozen datum the spinor vanishes on x=−1/3 and at the south pole. The trace-free transverse spatial coefficient is proportional to |ψ|² and the conformal mode has a joint metric–spinor null direction. Preserve total volume, moving spin norm, spin marks, and the original equation after gauge recovery. Specify whether an estimate treats general smooth data or a narrower class, how it propagates all lower-order terms through a moving zero, and what remains before actual long-time attainment. Freeze any justified E packet before using a gpt-6.2-sol/ultra helper. End at an assessed local theorem or a precise failed estimate, and return a change in evidence to the owners. Use an atlas handoff only for a justified case change.
