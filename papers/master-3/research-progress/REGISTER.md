@@ -1,8 +1,10 @@
-# SP4-M3 · Sole progress register
+# SP4-M3 · Historical set 01 progress register
+
+**4 December 2026 transition.** The [set 02 progress register](02_PROGRESS.md) is now the sole live SP4-M3 register. Its R00 crosswalk carries the existing task IDs and the Stage B boundary forward. The entries below record the opening set.
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. The setup session used no subagents. This register tracks the task family **SP4-M3** of the third master. [Overview](../research-overview/OVERVIEW.md) · [Plan and task specifications](../research-plan/PLAN.md) · [Manuscript](../manuscript/README.md) · [Continuation and launch prompt](../continuation-notes/CONTINUATION.md)
 
-**Current milestone.** M3-M1, end of Stage B. The [B03 contest assessment](../reviews/B03_CONTEST_REVIEW_20261204.md) gives the disposition of C1–C12, the case-status changes and the unresolved labels. The [CLOSING note](../continuation-notes/CLOSING_STAGE_B_20261204.md) is the continuation boundary. The historical opening entries follow.
+**Closing milestone of set 01.** M3-M1, end of Stage B. The [B03 contest assessment](../reviews/B03_CONTEST_REVIEW_20261204.md) gives the disposition of C1–C12, the case-status changes and the unresolved labels. The [CLOSING note](../continuation-notes/CLOSING_STAGE_B_20261204.md) is the continuation boundary. The historical opening entries follow.
 
 **Opening status at M3-M0 (historical).** Set up, with a first draft of the manuscript. Not activated: no round of the plan has run, no contest has been tested, and nothing in the draft has been replayed. From activation on, the lead selected by the author is the sole writer of this register. The branches of the [third series](../../investigations-3/README.md) are not activated on their own; they receive material through the tasks of this plan. Section and theorem numbers are those of the manuscript at SHA-256 prefix `9903021e26674114`.
 

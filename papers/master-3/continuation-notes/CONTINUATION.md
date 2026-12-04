@@ -1,6 +1,8 @@
 # Continuation — Third master
 
-**Current boundary.** The [Stage B CLOSING note](CLOSING_STAGE_B_20261204.md) supersedes the historical launch directions below. The [B03 review](../reviews/B03_CONTEST_REVIEW_20261204.md) assesses M3-M1.
+**Current entry point.** Use the [set 02 continuation](02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) and [live register](../research-progress/02_PROGRESS.md) for further discussion or activation.
+
+**Boundary of set 01.** The [Stage B CLOSING note](CLOSING_STAGE_B_20261204.md) supersedes the historical launch directions below. The [B03 review](../reviews/B03_CONTEST_REVIEW_20261204.md) assesses M3-M1.
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. On resumption the [SP4-M3 register](../research-progress/REGISTER.md) has priority. Routing follows the [model workflow](../../../GPT_RESEARCH_MODEL_WORKFLOW.md): Astra/ultra for the lead and B tasks, bounded `gpt-6.2-sol`/ultra helpers for E tasks; in a Claude session Fable leads and Opus takes E packets. The author's selection takes precedence. Saving this prompt activates nothing.
 

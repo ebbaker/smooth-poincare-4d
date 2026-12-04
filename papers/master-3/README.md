@@ -4,18 +4,23 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 
 | Start here | What it supplies |
 | --- | --- |
-| [Research overview](research-overview/OVERVIEW.md) | The frame, the objects, what is inherited with its evidence level, what the first draft adds, the tools of the earlier programs and where each acts on a case, and the reasons the frame may fail. |
-| [Research plan](research-plan/PLAN.md) | One ordered sequence of stages and tasks for the family `SP4-M3`, the three opening contests with predictions, and the closing rules. |
+| [02 · Research overview](research-overview/02_OVERVIEW.md) | The open prism closings, working representations of all smooth homotopy spheres and the provisional broader objective. |
+| [02 · Research plan](research-plan/02_PLAN.md) | The named-case route, the comparison of exhaustive formats and the tests that could change their priority. |
+| [02 · Progress register](research-progress/02_PROGRESS.md) | Sole live status for SP4-M3 from set 02 onward. |
+| [02 · Exhaustive inputs](brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) | Three surface-group maps, marked surgery diagrams and other exhaustive descriptions. |
+| [Group trisections and Andrews–Curtis moves](../investigations-3/05_group_trisections_and_andrews_curtis/README.md) | B09's branch for lifting one based relator move, then testing a marked prism return. |
+| [Set 01 overview](research-overview/OVERVIEW.md) | The frame, the objects, what is inherited with its evidence level, what the first draft adds, the tools of the earlier programs and where each acts on a case, and the reasons the frame may fail. |
+| [Set 01 plan](research-plan/PLAN.md) | One ordered sequence of stages and tasks for the family `SP4-M3`, the three opening contests with predictions, and the closing rules. |
 | [Stage B review](reviews/B03_CONTEST_REVIEW_20261204.md) | Assessed working theorems, finite certificates and unresolved cases at B03. |
-| [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-M3`. |
+| [Set 01 progress](research-progress/REGISTER.md) | Historical evidence and task identities through the end of Stage B. |
 | [Manuscript](manuscript/README.md) | The first draft, *Homotopy four-spheres by cases: hosts, slopes and circle actions*, with the evidence level of each result. |
-| [Continuation](continuation-notes/CONTINUATION.md) | Status boundary, routing, exact inputs and the launch prompt. |
+| [Set 02 continuation](continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) | Separate prompts for continuing the brainstorm and for later research activation. |
 | [Design and derivations](brainstorm/notes/claude/MASTER_3_DESIGN_AND_DERIVATIONS_20261204.md) | The working note from which the draft was written, with the points a replay should attack first. |
 | [Supporting numerics](numerics/README.md) | Machine checks of the finite statements about spherical cases. Supporting evidence only. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels, and dated milestones. |
-| [Third series](../investigations-3/README.md) | The four supporting branches: case atlas, fibred two-knot spheres, census spheres, descent and bounds. |
+| [Third series](../investigations-3/README.md) | The five supporting branches, including group trisections and Andrews–Curtis moves. |
 
-**What the first draft contains.** The following list describes the opening draft. For the corrected claim scopes, signed prism construction and bounded tests see the [sole register](research-progress/REGISTER.md).
+**What the first draft contains.** The following list describes the opening draft. For the corrected claim scopes, signed prism construction and bounded tests see the [set 01 record](research-progress/REGISTER.md).
 
 - *Cases.* The correspondence between cases and two-spheres in homotopy four-spheres, in spin form (Section 3). The framework is Hillman's.
 - *Change of host.* A circle surgery equals a torus surgery followed by a circle surgery on the new core; the result depends only on a class modulo two, so a framed torus with a marked curve carries exactly three fillings; in spin form the sphere is the spin filling and every spin Dehn filling is a host for it; the Gluck twist is a torus surgery (Section 4). These restate results of Baykur and Sunukjian, Montesinos and Iwase in one calculus.
@@ -23,6 +28,6 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 - *Spherical cases.* Hosts that are mapping tori of spherical three-manifolds are classified by a finite group with a normal generator. All cases of fixed type are standard. The displayed free models comprise five explicit families, among them the prism family that contains the order-17 object of the second master (Section 6). Hillman's abstract group list leaves a separate conjugacy question for linear embeddings.
 - *The tools of the earlier programs on these cases.* Spherical hosts are conformally flat with positive scalar curvature, every spherical case carries a positive Yamabe class, and its chiral energy is carried by the surgery region alone (Section 7). This puts the entry question of the first master on a finite list of explicit manifolds.
 
-**How the work is organized.** At the author's instruction of 4 December 2026 the research of the third series is led from this folder in one sequence, one task at a time. The four branches of the [third series](../investigations-3/README.md) hold supporting material and are not activated on their own. The author also asked that the tools built in the other parts of the repository be used on the cases, because they are the best chance of a result that is not already in the literature; Section 5 of the [overview](research-overview/OVERVIEW.md) and Stage B of the [plan](research-plan/PLAN.md) say how.
+**How the work is organized.** At the author's instruction of 4 December 2026 the research of the third series is led from this folder in one sequence, one task at a time. The supporting branches of the [third series](../investigations-3/README.md) hold supporting material and are not activated on their own. The author also asked that the tools built in the other parts of the repository be used on the cases, because they are the best chance of a result that is not already in the literature; Section 5 of the [overview](research-overview/OVERVIEW.md) and Stage B of the [plan](research-plan/PLAN.md) say how.
 
 Setup provenance. 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted.

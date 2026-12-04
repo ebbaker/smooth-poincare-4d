@@ -17,6 +17,26 @@
 | `GromovLawson1980Surgery`, `Kuiper1949`, `ChangGurskyYang2003`, `BamlerKleiner2019Contractibility`, `Freedman1982` | Positive scalar curvature under surgery; conformally flat simply connected manifolds; thresholds; isometries of spherical manifolds; homeomorphism type | Existing records; from memory in this session | M3-E06 for the first three |
 | `Baker2026MarkedCutCalculations`, `Baker2026ChiralMaster`, `Baker2026SelfDualPoleMaster` | The repository's own calculations and the two earlier masters | Repo | none |
 
+## Exhaustive inputs for set 02
+
+Passage checks on 4 December 2026 for [brainstorm 02](../brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md). The [shared bibliography](../../../references/references.bib) owns the citation records. The geometric return on a marked prism remains a proposal.
+
+| Source and version | Checked passage and scope |
+| --- | --- |
+| [Gay–Kirby, published 2016](https://msp.org/gt/2016/20-6/gt-v20-n6-p02-p.pdf) | Remark 2, Definition 3, Theorem 4 and Corollary 6, pp. 3098–99. Closed connected oriented smooth input, balanced trisection, handle counts and diagram realization. Theorem 11 gives common stabilization. |
+| [Abrams–Gay–Kirby, published 2018](https://msp.org/gt/2018/22-3/gt-v22-n3-p06-p.pdf) | Definition 1 and the adjacent pushout construction, Theorem 5, Corollary 6 and its discussion, pp. 1538–42. The oriented full cube realizes the smooth manifold. The Euler sign is checked against the Gay–Kirby handle counts. A universal geometric reduction is a further assertion. |
+| [Gay–Meier, published 2022](https://doi.org/10.1017/S0305004121000165) | Theorems A, C(i)–(ii) and D, pp. 164–65, Figures 1–2, with §6 Figures 17 and 20 as the proposed sign controls. The identification with any native prism framing must be constructed. |
+| [Burke–Burton–Spreer, arXiv v2, 13 May 2026](https://arxiv.org/pdf/2412.04768v2) | Introduction p. 2, §§2.1 and 2.4. Their census and handle conventions are direct descriptions. Their smooth triangulation and low-dimensional smoothing paragraph is an explicit synthesis of the classical results, whose original proofs were not re-audited. |
+| [Iori–Piergallini, published 2002](https://msp.org/gt/2002/6-1/gt-v6-n1-p13-p.pdf) | Representation theorem p. 395 and §2 pp. 395–96. Closed connected orientable PL four-manifold, simple five-sheeted cover, locally flat branch surface. The fifth-sheet stabilization gives a separate unknotted transposition sphere. |
+| [Wall, published 1964](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/w4.pdf) and [Kirby, published 1996](https://journals.tubitak.gov.tr/math/vol20/iss1/7/) | Wall Theorems 2–3, p. 141, identify the h-cobordism and finite stabilization inputs. Kirby p. 85, theorem, addenda (A), (D), and corollary, give the embedded contractible piece and boundary involution for an arbitrary homotopy four-sphere. The exterior and original gluing belong to the format. |
+| [Gabai, published 2020](https://web.math.princeton.edu/facultypapers/Gabai/Light.Bulb.pdf) | Theorem 10.1, pp. 646–47. Requires absence of two-torsion in the ambient fundamental group, two componentwise homotopic systems of spheres, a common disjoint transverse system with trivial normal bundles, and agreement near those duals. The standard stabilized ambient is simply connected. |
+
+The [group-trisection and AC source receipt](../../investigations-3/05_group_trisections_and_andrews_curtis/references/README.md) adds the proof of Gay–Kirby Theorem 11 for a specified band, Romary–Zupan on reading relators from geometric slides, and Blackwell–Kirby–Klug–Longo–Ruppik on encoding embedded surfaces.
+
+## Finite orbit groups after Stage B
+
+The [discussion of descent](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_20261204.md) uses Dinkelbach–Leeb, Theorem E, for a finite smooth action on the transverse three-sphere. The [shared catalog](../../../references/README.md) records the primary passage and the [bibliography](../../../references/references.bib) has the entry `DinkelbachLeeb2009FiniteActions`.
+
 ## Stage A and B readings
 
 4 December 2026. The [lead's primary passages](STAGE_AB_LEAD_PASSAGES_20261204.md) and [E02 crosswalk and retrieval record](../research-progress/handoffs/RETURN_E02.md) supersede the setup reading levels where specified. The published and revised Hillman locators are distinct. Montesinos, the original Fintushel papers and Pao remain historical pointers here. The smooth extension uses Laudenbach–Poénaru and circle recognition uses the printed Galaz-García–Searle Theorem 3.2. The shared bibliography records both Hillman editions and Teragaito's thesis.

@@ -47,6 +47,32 @@ folders. Count an existing unnumbered opening set as the first set, so the
 next set begins with `02_`. Each numbered progress file identifies the task
 family it tracks.
 
+### Numbering notes and other research documents
+
+Give new standalone research documents in investigations and their children a
+leading sequence number in the destination folder, for example
+`01_WEIGHT_SECTION.md`, `02_E11_SIGNED_LONGITUDES.md` or
+`03_MARKED_RETURN_20261204.md`. Apply this to derivations, brainstorm notes,
+explanations, reviews, standalone source or execution notes, handoffs and
+continuations. Use the convention at the master as well. Keep the B/E task
+ID and date in the name or heading when they identify the work.
+
+Read the folder index and existing filenames first. Use the next unused
+number after the largest assigned number, starting with `01_` in a new
+sequence. Pad to at least two digits. Each folder has its own sequence.
+Count an earlier unnumbered document when the index identifies it as a
+predecessor. The overview, plan and progress files of a set share their set
+number across their three folders. For a continuation tied to that set, its
+heading can carry the set number independently of its local file number.
+For concurrent packets the lead assigns distinct filenames in the frozen
+requests. Link the new document from the relevant index, plan or register.
+
+Apply this prospectively. Existing filenames, citations, issued task IDs and
+replay records keep their identities. Canonical entry points such as
+`README.md`, `AGENTS.md`, `DRAFT_HISTORY.md` and an opening `REGISTER.md`,
+as well as manuscript entry points, executable inputs and tool-managed chat
+archives, retain the names their readers and tools expect.
+
 Keep empty working directories with short purpose READMEs. Do not invent
 calculations, review outcomes or chat registrations to populate them. Existing
 manuscripts may be imported with provenance; routine setup does not create a

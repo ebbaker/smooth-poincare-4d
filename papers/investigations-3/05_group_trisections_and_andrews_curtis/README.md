@@ -1,0 +1,9 @@
+# Group trisections and Andrews–Curtis moves
+
+**SP4-GTA** studies which operations on an ordered presentation of a homotopy four-sphere lift to moves on its full group trisection, and whether those lifts give a smooth recognition or a descent. The first experiment is the single right product in the Master-3 prism calculation, first on two copies of the standard stabilization of \(S^4\), then, if the geometry can be recovered, on the marked prism \(P_{11}\).
+
+This is a sibling in the third series because its inputs range over every smooth oriented homotopy four-sphere. Series-2 [ACP](../../investigations-2/14_andrews_curtis_and_handle_presentations/README.md) owns ordered word moves, [ACM](../../investigations-2/14_andrews_curtis_and_handle_presentations/03_relative_handle_moves_and_word_lifts/README.md) and [GHM](../../investigations-2/15_geometric_handle_moves/README.md) own their relative handle constructions. Here the object to construct is the lift on three maps of the same surface, including any marked surgery data required by the application. The algebra and geometry share one register so that a word certificate can be compared directly with its proposed lift.
+
+[Overview](research-overview/OVERVIEW.md) · [Research plan](research-plan/PLAN.md) · [Sole progress register](research-progress/REGISTER.md) · [Continuation and activation prompt](continuation-notes/01_ACTIVATE_GTA_20261204.md) · [Sources and inputs](references/README.md) · [Draft history](DRAFT_HISTORY.md)
+
+[Master-3 set 02](../../master-3/research-plan/02_PLAN.md) owns the series sequence. Report a prospective descent to [Descent and bounds](../04_descent_and_bounds/README.md), a change on the marked prism to [Fibred two-knot spheres](../02_fibred_two_knot_spheres/README.md), and any change of case status to the [case atlas](../01_case_atlas/README.md). Setup on 4 December 2026 prepared the first contest. The activation prompt begins the research.
