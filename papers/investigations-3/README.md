@@ -12,6 +12,8 @@ The series was proposed in the [program review of 3 December 2026](../master-2/r
 4. [Descent and bounds](04_descent_and_bounds/README.md) asks how a classification could end: complexity functions with finite levels, the least counterexample and a descent step, each tested on the controls first.
 5. [Group trisections and Andrews–Curtis moves](05_group_trisections_and_andrews_curtis/README.md) owns the lift from an ordered relator move to the three surface maps and geometric markings, first on a standard sphere, then on a marked prism. [Branch activation under Master-3 B09](05_group_trisections_and_andrews_curtis/continuation-notes/01_ACTIVATE_GTA_20261204.md)
 
+6. [Real-time dynamics and geometric attractors](06_real_time_dynamics/README.md) investigates whether evolution of fields on a given smooth case can produce a recognizing metric, connection, spinor or marked puncture. Its six children compare specified equations. The [Master-3 brainstorm](../master-3/brainstorm/notes/03_REAL_TIME_ATTRACTORS_20261204.md) gives the recognition criterion and first flat test.
+
 ## Status of a case
 
 Only the [case ledger](01_case_atlas/notes/CASE_LEDGER.md) of the atlas records the status of a case, and only the atlas lead writes in it. A branch that changes a status sends a handoff named `NN_TO_ATL_<subject>_<date>.md` for new packets.

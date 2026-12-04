@@ -9,3 +9,5 @@
 - 4 December 2026. Opened the [set 02 overview](research-overview/02_OVERVIEW.md), [plan](research-plan/02_PLAN.md) and [sole live progress register](research-progress/02_PROGRESS.md). The initial [exhaustive-input brainstorm](brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) identifies an exact group-trisection domain and a marked geometric test. The broader priority remains provisional. The Stage B record retains its evidence and task IDs.
 
 - 4 December 2026. Opened [SP4-GTA](../investigations-3/05_group_trisections_and_andrews_curtis/README.md) under B09 to compare a based Andrews–Curtis product with a fully marked trisection move. The [set 02 register](research-progress/02_PROGRESS.md) records the assignment and the branch's activation boundary.
+
+- 4 December 2026. Opened [SP4-RTD](../investigations-3/06_real_time_dynamics/README.md) after the author proposed geometric attractors. [Brainstorm 03](brainstorm/notes/03_REAL_TIME_ATTRACTORS_20261204.md) records the recognition criterion and first flat calculation. The six child investigations have separate activation prompts.

@@ -1,0 +1,3 @@
+# Real-time dynamics and smooth recognition · Reviews
+
+Reserved for scoped reviews that identify the claims and sources independently checked. [Master-3 entry](../../../master-3/README.md)

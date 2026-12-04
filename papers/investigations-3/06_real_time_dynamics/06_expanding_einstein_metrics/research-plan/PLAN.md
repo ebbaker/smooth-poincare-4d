@@ -1,0 +1,13 @@
+# SP4-RTE · Research plan
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
+
+| Task and recommendation | Bounded work, evidence and completion |
+| --- | --- |
+| SP4-RTE-B01 · B, Astra/ultra for the candidate, quotient and marking | Take the first-master chiral Weyl energy of the limiting four-dimensional boundary metric as observer, with the calibrated de Sitter solution as baseline. Freeze one equation, the observer, data, symmetry and end assumptions on the stated control. Compare against this alternative. The source scattering map allows varied leading boundary metrics. Unrestricted small-data stability can therefore preserve nonround boundary conformal data on a single smooth sphere. |
+| SP4-RTE-E01 · E, gpt-6.2-sol/ultra for a prescribed computation | After B01, on one frozen input only. At the round future boundary, choose one smooth trace-free variation with nonzero linearized Weyl and check the order-four trace and divergence compatibility for one accompanying scattering tensor in the source convention. Identify its linearized Weyl modulo boundary diffeomorphisms and conformal rescaling. If compatibility fails for the selected pair, record which equation fails. Return the calculation and its first failed hypothesis to the lead. |
+| SP4-RTE-B02 · B, Astra/ultra for transfer to a case | After E01, decide whether the measured observable can reach the recognizing endpoint on an input constructed on its native smooth carrier. If boundary freedom survives, require a geometrically defined restriction of Cauchy data that forces a recognized boundary and can be constructed on the native case. Retire unrestricted asymptotic de Sitter behavior as a recognition criterion if only qualitative expansion remains. |
+
+**Predictions to check.** Pure boundary conformal changes and diffeomorphisms give zero linearized Weyl at the round boundary. A realizable transverse variation with nonzero linearized Weyl would retain a nonround observation despite nearby stability.
+
+**Tool and disposition.** Use the first-master Weyl functional on the boundary metric and the prior closed-sphere recognition argument. Report the distinction between a boundary construction in a collar and a Cauchy evolution extending to the selected initial surface. Reconfirm the prediction before issuing the packet. A change of equation, boundary data, quotient or target returns to B01. Check any universal inference against the spun Poincaré and Higman homology spheres. Close a case only with a smooth recognition or an obstruction surviving the forgotten auxiliary choices. Record a computed control at its own scope.

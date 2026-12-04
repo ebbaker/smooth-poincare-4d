@@ -1,0 +1,7 @@
+# RTD-E01d · Flat Nijenhuis symbol
+
+Revision 1, 4 December 2026. Prepared for Edward B. Baker III with OpenAI Codex assistance. Baseline `81951a139563`; lead variant and effort unavailable. Sol 6.2/ultra bounded execution.
+
+At the standard stereographic quaternionic triple on flat oriented Riemannian ℍ take e0=1, e1=i, e2=j, e3=k, Ia left multiplication. Parametrize triple variations by A_a=[H,I_a], H any real four-by-four matrix. Restrict the homogeneous principal symbol of H ↦ (DN_I,DN_J,DN_K) to ξ=e⁰. Use the standard bracket definition of N. Determine exactly the kernel, dimension on triple tensors and after quotient by infinitesimal diffeomorphisms. State why the one-covector test covers other directions and what it says about positive definiteness of the quadratic potential on the symbol quotient. Hypotheses to test are quaternionic centralizer plus coordinate variations versus an additional undetected direction. Give a transparent algebra proof or an exact independent elimination. No numerical launch. Do not look at the lead’s calculation or work on the nonlinear evolution or weighted end. Return a scoped failure to B01 if the quotient is not injective. Preserve the difference between quotienting the tensor test and covariance of a proposed fixed-density dynamics.
+
+Sole output [numbered master return](../../../../master-3/brainstorm/notes/07_FLAT_TRIPLE_SYMBOL_20261204.md). Shared register, integration and master note 03 belong to the lead. [Register](../REGISTER.md)

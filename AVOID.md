@@ -87,3 +87,11 @@ Read this before writing an overview or a plan, and again before a contest revie
 ## In reading signed gluing formulas
 
 36. **Using the same arrow after exchanging the two marked disks.** On p. 9 of Fukuda v1 the printed lower shear carries the exterior orbit vector to the new cap vector. Reading it cap to exterior in the convention of (3.4) produces the wrong weight. Put the source, target and an oriented orbit vector on the arrow. Check the zero-disk face in the stated domain before assigning a sphere label. The older seam and the newly selected seam use complementary faces of the same pieces. [SP4-M2CUT E01b, 3 December 2026](papers/master-2/research-progress/handoffs/RETURN_M2CUT_E01B_20261203.md)
+
+## In tracking marked surgery spheres
+
+37. **Identifying the two belts of a host change.** At the original even \(P_{11}\) closing the first surgery belt and the compressed orbit torus are spheres in the same smooth four-manifold. Their exteriors have nonisomorphic groups. The common exterior in one surgery comparison belongs to the sphere drilled at that step. Mark the two intersections, retain their joint exterior and specify which meridian each filling kills. In this case the first belt becomes a knotted-arc annulus on drilling the second sphere. [SP4-GTA, native two-belt comparison, 4 December 2026](papers/investigations-3/05_group_trisections_and_andrews_curtis/notes/03_B03_P11_TWO_BELTS.md)
+
+## In interpreting geometric evolution
+
+38. **Inferring attraction from stability in a norm that sees a conserved mode.** On the unit round four-sphere the free Dirac evolution preserves the size of the first excited mode and its squared twistor defect, even for arbitrarily small perturbations of a normalized twistor field. A time-dependent phase or a spin isometry leaves this obstruction intact. Test the proposed observer and symmetry quotient against a single nearby mode before seeking a basin theorem. If decay requires an outgoing end, damping or a changing metric, include that mechanism and its effect on recognition in the equation. [SP4-RTD round Dirac control, 4 December 2026](papers/master-3/brainstorm/notes/06_DIRAC_TWISTOR_DYNAMICS_20261204.md)

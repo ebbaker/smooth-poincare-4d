@@ -1,0 +1,11 @@
+# SP4-RTH · Research overview
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
+
+Fix the original smooth marked point p in a closed oriented smooth homotopy four-sphere M. On X=M∖{p}, an oriented quaternionic triple u determines a positive conformal class. Use the Euclidean triple on stereographic ℍ as baseline. On the flat end choose Euclidean density and compactly supported perturbations for the first interval. A positive density μ selects the compatible metric gᵤ with that volume. With its L² pairing on tangent triples, use V(u)=½∫Σₐ|N(Iₐ)|² dμ. The proposed dynamics is the constrained inertial equation ∇ₜu̇+γu̇=−grad V, γ≥0, with the connection of the kinetic pairing. The configuration contains conformal metric variations. At a flat zero the Hessian has symbol (DN)*DN. For each nonzero covector it is positive on the eight-dimensional quotient by spatial coordinate variations. This is the working algebra in the [flat-symbol return](../../../../master-3/brainstorm/notes/07_FLAT_TRIPLE_SYMBOL_20261204.md). Treat the density as transported data under a relabelling. Holding it fixed in a chart leaves a smaller symmetry group. The symbol calculation by itself fixes neither a nonlinear gauge nor domain.
+
+**Geometric endpoint.** Smooth integrability of the three endomorphisms and smooth nondegenerate extension of their induced conformal class through p imply recognition by PHI. The triple need only be defined on X. Local convergence on compact subsets needs a further estimate at the marked end, with a limiting positive conformal metric on the original M.
+
+**Opening comparison.** Select a density convention, a marked-end gauge and a Hilbert space for the linearized flat inertial system. Treat γ=0 and one fixed γ>0 with identical phase data. Compare a projected frame wave on fixed Euclidean conformal geometry, where rotations can change N but the Weyl tensor of the chosen class is fixed.
+
+The state in this investigation is geometric data on a fixed smooth manifold. The topology of convergence, symmetries and any marked ends enter the proposed recognition implication. The [parent criterion](../../research-overview/OVERVIEW.md) gives the quantifiers.

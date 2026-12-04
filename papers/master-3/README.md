@@ -9,6 +9,7 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 | [02 · Progress register](research-progress/02_PROGRESS.md) | Sole live status for SP4-M3 from set 02 onward. |
 | [02 · Exhaustive inputs](brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) | Three surface-group maps, marked surgery diagrams and other exhaustive descriptions. |
 | [Group trisections and Andrews–Curtis moves](../investigations-3/05_group_trisections_and_andrews_curtis/README.md) | B09's branch for lifting one based relator move, then testing a marked prism return. |
+| [Real-time dynamics and geometric attractors](../investigations-3/06_real_time_dynamics/README.md) | [Master brainstorm 03](brainstorm/notes/03_REAL_TIME_ATTRACTORS_20261204.md) and six candidate equation families. |
 | [Set 01 overview](research-overview/OVERVIEW.md) | The frame, the objects, what is inherited with its evidence level, what the first draft adds, the tools of the earlier programs and where each acts on a case, and the reasons the frame may fail. |
 | [Set 01 plan](research-plan/PLAN.md) | One ordered sequence of stages and tasks for the family `SP4-M3`, the three opening contests with predictions, and the closing rules. |
 | [Stage B review](reviews/B03_CONTEST_REVIEW_20261204.md) | Assessed working theorems, finite certificates and unresolved cases at B03. |
@@ -18,7 +19,7 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 | [Design and derivations](brainstorm/notes/claude/MASTER_3_DESIGN_AND_DERIVATIONS_20261204.md) | The working note from which the draft was written, with the points a replay should attack first. |
 | [Supporting numerics](numerics/README.md) | Machine checks of the finite statements about spherical cases. Supporting evidence only. |
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels, and dated milestones. |
-| [Third series](../investigations-3/README.md) | The five supporting branches, including group trisections and Andrews–Curtis moves. |
+| [Third series](../investigations-3/README.md) | The supporting branches, including group trisections and geometric evolution. |
 
 **What the first draft contains.** The following list describes the opening draft. For the corrected claim scopes, signed prism construction and bounded tests see the [set 01 record](research-progress/REGISTER.md).
 
