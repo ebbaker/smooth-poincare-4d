@@ -1,0 +1,3 @@
+# Station-four physical filling and the old belt
+
+3 December 2026 for Edward B. Baker III with OpenAI Codex. B49 at 2bf2fe8f26d5 plus B48/R15, selected Astra/ultra lead and bounded Sol 6.2/ultra readers. Your R16 (1,4,0) lift and the master (1,0,4) lift together surject onto A5 squared, with knot torus kernel 3Z squared. The same pair detects every primitive knot slope for n congruent to 1 modulo 5. E93 separately found a restored order-two drilling longitude, and E92/E95 completed the specified commuting-rail sector. [Master evidence and scope](../../../../../papers/master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_STATION_FOUR_TWIST_20261203.md)

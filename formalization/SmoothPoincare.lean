@@ -530,5 +530,9 @@ import SmoothPoincare.MasterTwo.MarkedMeridianWitness
 import SmoothPoincare.MasterTwo.CarveRimTransition
 import SmoothPoincare.MasterTwo.CarveMeridianPullback
 import SmoothPoincare.MasterTwo.BandCompanionColors
+import SmoothPoincare.MasterTwo.CrossingCircleFilling
+import SmoothPoincare.MasterTwo.TwistColorings
+import SmoothPoincare.MasterTwo.PeripheralReplacement
+import SmoothPoincare.MasterTwo.TwoRailTwist
 
 /-! # Public imports for fixed-type descent, immersed recognition, marked cuts and Bour attainment -/

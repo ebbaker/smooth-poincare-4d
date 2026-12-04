@@ -1,0 +1,3 @@
+# Station-one twist and the old belt
+
+3 December 2026, for Edward B. Baker III with OpenAI Codex. B48 from checkout 2bf2fe8f26d5, selected Astra/ultra lead and bounded Sol 6.2/ultra readers. The last followup assignment in the linked lead receipt verifies the twist and restoration with W=1. It proves meridian survival through the common quotient killing both drilling generators. The present receipt includes full indexing, both physical words and a fresh literal perturbation control. [Master result and evidence](../../../../../papers/master-2/research-progress/handoffs/TO_CRV_SHC_NSV_SPB_CERT_FORMAL_M2C_STATION_ONE_TWIST_20261203.md)

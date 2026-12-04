@@ -1,0 +1,87 @@
+import SmoothPoincare
+
+/-! Literal base checks for the signed physical station-four twist, 3 December
+2026, for Edward B. Baker III with OpenAI Codex assistance. Actual serving
+variant and effort unavailable. Every emitted file contains one complete
+indexed movie and both true hole slopes. The audit establishes the two
+marked values on its literal presentation. Its physical identification
+with the common drilled exterior is a separate material comparison. -/
+
+namespace BASE_NAMESPACE
+
+open SmoothPoincare.MasterTwo.MarkedMeridianWitness
+
+abbrev LetterIndex := Fin GENERATOR_COUNT
+abbrev Word := SignedWord LetterIndex
+abbrev Target := alternatingGroup (Fin 5)
+
+-- GENERATED LITERAL WORD CHECKS
+
+-- GENERATED R16 BASE INPUT
+
+def relators : List Word := chunks.flatMap Subtype.val
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem relator_count : relators.length = FILLED_COUNT := by
+  decide +kernel
+
+theorem relators_satisfied : ∀ w ∈ relators, evalWord assignment w = 1 := by
+  intro w hw
+  obtain ⟨chunk, _, hword⟩ := List.mem_flatMap.mp hw
+  exact checkWord_sound (List.all_eq_true.mp chunk.property w hword)
+
+/-- One-based generator g32, positively oriented. -/
+def meridianIndex : LetterIndex := 31
+
+theorem positive_value : assignment meridianIndex = b46PositiveMeridian := by
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  fin_cases point <;> decide +kernel
+
+/-- The fourth positive disk boundary reads g1349 g1348. -/
+def diskWord : Word := [(1348, true), (1347, true)]
+
+private theorem disk_fifth : evalWord assignment diskWord ^ 5 = 1 := by
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  fin_cases point <;> decide +kernel
+
+private theorem disk_ne_one : evalWord assignment diskWord ≠ 1 := by
+  intro h
+  have hp := congrArg (fun σ : Target => σ.val (MOVED_POINT : Fin 5)) h
+  exact (by decide +kernel : (evalWord assignment diskWord).val (MOVED_POINT : Fin 5) ≠
+    (1 : Target).val (MOVED_POINT : Fin 5)) hp
+
+theorem disk_order : orderOf (evalWord assignment diskWord) = 5 := by
+  let : Fact (Nat.Prime 5) := ⟨by decide⟩
+  exact orderOf_eq_prime disk_fifth disk_ne_one
+
+abbrev BaseGroup := PresentedGroup (relatorSet relators)
+
+def meridian : BaseGroup := PresentedGroup.of meridianIndex
+
+def disk : BaseGroup := PresentedGroup.mk _ (FreeGroup.mk diskWord)
+
+theorem literal_base_witness :
+    ∃ φ : BaseGroup →* Target, φ meridian = b46PositiveMeridian ∧
+      orderOf (φ meridian) = 3 ∧ orderOf (φ disk) = 5 := by
+  refine ⟨presentationHom relators assignment relators_satisfied, ?_, ?_, ?_⟩
+  · rw [meridian, presentationHom_of, positive_value]
+  · rw [meridian, presentationHom_of, positive_value, b46PositiveMeridian_order]
+  · rw [disk, presentationHom_mk, disk_order]
+
+#check relator_count
+#print axioms relator_count
+#check relators_satisfied
+#print axioms relators_satisfied
+#check positive_value
+#print axioms positive_value
+#check disk_order
+#print axioms disk_order
+#check literal_base_witness
+#print axioms literal_base_witness
+
+end BASE_NAMESPACE

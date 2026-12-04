@@ -1,0 +1,227 @@
+import SmoothPoincare
+
+/-! Physical station-four positive unit twist, 3 December 2026, for Edward
+B. Baker III with OpenAI Codex assistance. Serving variant and effort
+unavailable. Both representations have the same literal presented group,
+with the B49 movie and both signed hole words. Filled word-list digest
+aa8f4ba7f72f4ce400cf704d5e97ce26ec1607b393f4c43ce4011318c90fdc08.
+Their one common framed longitude has digest
+f22bad8399969d83cf09ff3c15aee5f78b1bf906e38cd10a5a560736dd1ddc56. -/
+
+namespace M2FCR16LiteralReplay
+
+open SmoothPoincare.MasterTwo.MarkedMeridianWitness
+open SmoothPoincare.MasterTwo.TwoRailTwist
+
+abbrev LetterIndex := Fin 16283
+abbrev Word := SignedWord LetterIndex
+abbrev Target := alternatingGroup (Fin 5)
+
+-- GENERATED LITERAL WORD CHECKS
+
+-- GENERATED R16 PAIRED ASSIGNMENTS AND FILLED WORDS
+
+def relators : List Word := filledChunks.flatMap CheckedRelatorChunk.words
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem relator_count : relators.length = 16285 := by decide +kernel
+
+theorem formal_relators_satisfied : ∀ w ∈ relators, evalWord FormalColors.assignment w = 1 := by
+  intro w hw
+  obtain ⟨chunk, _, hword⟩ := List.mem_flatMap.mp hw
+  exact checkWord_sound (List.all_eq_true.mp chunk.formalCheck w hword)
+
+theorem master_relators_satisfied : ∀ w ∈ relators, evalWord MasterColors.assignment w = 1 := by
+  intro w hw
+  obtain ⟨chunk, _, hword⟩ := List.mem_flatMap.mp hw
+  exact checkWord_sound (List.all_eq_true.mp chunk.masterCheck w hword)
+
+private def checkFramedChunk (assignment : LetterIndex → Target) (word : Word) (value : Target) :
+    Bool :=
+  ([0, 1, 2, 3, 4] : List (Fin 5)).all fun point =>
+    decide ((evalWord assignment word).val point = value.val point)
+
+private theorem checkFramedChunk_sound {assignment : LetterIndex → Target} {word : Word}
+    {value : Target} (h : checkFramedChunk assignment word value = true) :
+    evalWord assignment word = value := by
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  have hmem : point ∈ ([0, 1, 2, 3, 4] : List (Fin 5)) := by fin_cases point <;> decide
+  exact of_decide_eq_true (List.all_eq_true.mp h point hmem)
+
+private structure CheckedFramedChunk where
+  word : Word
+  formalValue : Target
+  masterValue : Target
+  formalSound : evalWord FormalColors.assignment word = formalValue
+  masterSound : evalWord MasterColors.assignment word = masterValue
+
+private def checkedFramedChunk (word : Word) (formalValue masterValue : Target)
+    (hf : checkFramedChunk FormalColors.assignment word formalValue = true)
+    (hm : checkFramedChunk MasterColors.assignment word masterValue = true) : CheckedFramedChunk :=
+  ⟨word, formalValue, masterValue, checkFramedChunk_sound hf, checkFramedChunk_sound hm⟩
+
+-- GENERATED R16 FRAMED WORD CHUNKS
+
+private theorem evalWord_framedChunks (assignment : LetterIndex → Target)
+    (value : CheckedFramedChunk → Target)
+    (sound : ∀ chunk, evalWord assignment chunk.word = value chunk)
+    (chunks : List CheckedFramedChunk) :
+    evalWord assignment (chunks.map CheckedFramedChunk.word).flatten =
+      (chunks.map value).prod := by
+  have append (left right : Word) :
+      evalWord assignment (left ++ right) = evalWord assignment left * evalWord assignment right := by
+    simp only [evalWord, List.map_append, List.prod_append]
+  induction chunks with
+  | nil => rfl
+  | cons chunk rest ih =>
+    simp only [List.map_cons, List.flatten_cons, append, sound, ih, List.prod_cons]
+
+/-- The zero-framed knot longitude based at the positive meridian's lower stem. -/
+def framedLongitude : Word := (framedChunks.map CheckedFramedChunk.word).flatten
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem framedLongitude_count : framedLongitude.length = 14561 := by
+  rw [framedLongitude, List.length_flatten]
+  decide +kernel
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem formal_framedLongitude_value : evalWord FormalColors.assignment framedLongitude = 1 := by
+  rw [framedLongitude, evalWord_framedChunks _ _ CheckedFramedChunk.formalSound]
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  fin_cases point <;> decide +kernel
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem master_framedLongitude_value :
+    evalWord MasterColors.assignment framedLongitude = b46PositiveMeridian := by
+  rw [framedLongitude, evalWord_framedChunks _ _ CheckedFramedChunk.masterSound]
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  fin_cases point <;> decide +kernel
+
+abbrev PhysicalGroup := PresentedGroup (relatorSet relators)
+
+def formalRepresentation : PhysicalGroup →* Target :=
+  presentationHom relators FormalColors.assignment formal_relators_satisfied
+
+def masterRepresentation : PhysicalGroup →* Target :=
+  presentationHom relators MasterColors.assignment master_relators_satisfied
+
+/-- The common positive knot meridian, g32 in one-based indexing. -/
+def meridian : PhysicalGroup := PresentedGroup.of (31 : LetterIndex)
+
+def longitude : PhysicalGroup := PresentedGroup.mk _ (FreeGroup.mk framedLongitude)
+
+/-- The right-then-left product in the original fourth incoming page. -/
+def diskLongitude : Word := [(1348, true), (1347, true)]
+
+def disk : PhysicalGroup := PresentedGroup.mk _ (FreeGroup.mk diskLongitude)
+
+def formalDiskColor : Target := palette[58]?.getD 1
+
+def masterDiskColor : Target := palette[42]?.getD 1
+
+theorem formal_peripheral_values :
+    formalRepresentation meridian = b46PositiveMeridian ∧
+    formalRepresentation longitude = 1 := by
+  constructor
+  · rw [formalRepresentation, meridian, presentationHom_of]
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  · rw [formalRepresentation, longitude, presentationHom_mk, formal_framedLongitude_value]
+
+theorem master_peripheral_values :
+    masterRepresentation meridian = b46PositiveMeridian ∧
+    masterRepresentation longitude = b46PositiveMeridian := by
+  constructor
+  · rw [masterRepresentation, meridian, presentationHom_of]
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  · rw [masterRepresentation, longitude, presentationHom_mk, master_framedLongitude_value]
+
+theorem disk_values :
+    formalRepresentation disk = formalDiskColor ∧ masterRepresentation disk = masterDiskColor := by
+  constructor
+  · rw [formalRepresentation, disk, presentationHom_mk]
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  · rw [masterRepresentation, disk, presentationHom_mk]
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+
+theorem disk_one_line_values :
+    List.ofFn (fun i : Fin 5 => (formalDiskColor.val i).val) = [4, 3, 1, 0, 2] ∧
+    List.ofFn (fun i : Fin 5 => (masterDiskColor.val i).val) = [3, 2, 0, 4, 1] := by
+  constructor <;> decide +kernel
+
+/-- All signed slope coordinates simultaneously killed by both representations. -/
+theorem joint_slope_kernel (p q : ℤ) :
+    (formalRepresentation (meridian ^ p * longitude ^ q) = 1 ∧
+      masterRepresentation (meridian ^ p * longitude ^ q) = 1) ↔
+    (3 : ℤ) ∣ p ∧ (3 : ℤ) ∣ q := by
+  simpa only [b46PositiveMeridian_order, Nat.cast_ofNat] using
+    paired_peripheral_kernel formalRepresentation masterRepresentation meridian longitude
+      b46PositiveMeridian formal_peripheral_values.1 formal_peripheral_values.2
+      master_peripheral_values.1 master_peripheral_values.2 p q
+
+/-- A primitive ordered slope is detected by at least one of the two colorings. -/
+theorem primitive_slope_detected (p q : ℤ) (hprim : Int.gcd p q = 1) :
+    formalRepresentation (meridian ^ p * longitude ^ q) ≠ 1 ∨
+      masterRepresentation (meridian ^ p * longitude ^ q) ≠ 1 := by
+  by_contra h
+  push Not at h
+  obtain ⟨hp, hq⟩ := (joint_slope_kernel p q).mp h
+  have hgcd : Int.gcd p q ∣ 1 := hprim ▸ dvd_rfl
+  obtain ⟨u, v, huv⟩ := Int.gcd_dvd_iff.mp hgcd
+  have hsum : (3 : ℤ) ∣ p * u + q * v :=
+    dvd_add (dvd_mul_of_dvd_left hp _) (dvd_mul_of_dvd_left hq _)
+  rw [← huv] at hsum
+  exact (by decide : ¬ (3 : ℤ) ∣ 1) hsum
+
+theorem primitive_slope_ne_one (p q : ℤ) (hprim : Int.gcd p q = 1) :
+    meridian ^ p * longitude ^ q ≠ 1 := by
+  intro h
+  rcases primitive_slope_detected p q hprim with hf | hm
+  · exact hf (by rw [h, map_one])
+  · exact hm (by rw [h, map_one])
+
+#check relator_count
+#print axioms relator_count
+#check formal_relators_satisfied
+#print axioms formal_relators_satisfied
+#check master_relators_satisfied
+#print axioms master_relators_satisfied
+#check framedLongitude_count
+#print axioms framedLongitude_count
+#check formal_peripheral_values
+#print axioms formal_peripheral_values
+#check master_peripheral_values
+#print axioms master_peripheral_values
+#check disk_values
+#print axioms disk_values
+#check disk_one_line_values
+#print axioms disk_one_line_values
+#check joint_slope_kernel
+#print axioms joint_slope_kernel
+#check primitive_slope_detected
+#print axioms primitive_slope_detected
+#check primitive_slope_ne_one
+#print axioms primitive_slope_ne_one
+
+end M2FCR16LiteralReplay

@@ -512,6 +512,119 @@ restriction of the direct B46 witness on both curves of that torus,
 so they extend by van Kampen. The attachments, the based axis and the
 identity on both physical hole fillings are checked in the R14 return.
 
+\begin{lemma}[Signed crossing-circle filling]\label{m2:crossing-circle-filling}
+\uses{m2:band-meridian-pullback}
+\lean{SmoothPoincare.MasterTwo.CrossingCircleFilling.factorization_iff, SmoothPoincare.MasterTwo.CrossingCircleFilling.b46_factorization_iff, SmoothPoincare.MasterTwo.CrossingCircleFilling.map_peripheralWord_shear}
+\leanok
+A representation of the drilled group factors uniquely through filling the
+specified hole slopes and $\mu_C\lambda_C^n$ precisely when it kills those
+hole slopes and sends $\mu_C$ to the inverse $n$th power of its longitude
+image. If the restored meridian is killed and the longitude image has order
+three, the allowable signed indices are exactly the multiples of three.
+For the test-to-restoration shear with commuting target marks, the coordinate
+pair $(p,q)$ goes to $(p,q-np)$.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the normal closure of all specified slopes and surjectivity of the
+quotient projection. On the torus the two factors commute, so the signed
+power of the sheared meridian gives the stated action on the pair.
+\end{proof}
+
+\begin{lemma}[Marked colorings across twists]\label{m2:twist-colorings}
+\uses{m2:crossing-circle-filling}
+\lean{SmoothPoincare.MasterTwo.TwistColorings.sameRestriction_iff, SmoothPoincare.MasterTwo.TwistColorings.allTwists_of_longitude_one, SmoothPoincare.MasterTwo.TwistColorings.a5ColorEquiv_on_drilled_word, SmoothPoincare.MasterTwo.TwistColorings.noComparison_of_missingMarkedColor}
+\leanok
+Fix a representation of filling $n$ and let $d$ be the order of its
+crossing-circle longitude image, with $d=0$ for infinite order. For $d=3$ the same kernel occurs for
+longitude images $(1,c^{-1})$ or $(c,c^{-1})$ when both meridians map to $c$. Its
+restriction to the common drilled group extends to filling $m$ exactly
+when $m\equiv n\pmod d$. For $A_5$, all colorings at indices congruent
+modulo 30 correspond bijectively, preserving the value on every drilled
+word. A missing prescribed coloring rules out a homomorphism carrying all
+its based marks to the corresponding marks of a group admitting it, up to
+one common automorphism there.
+\end{lemma}
+\begin{proof}
+\leanok
+Compare the two signed powers of the common longitude. An even permutation
+on five letters can have cycles of lengths two, three and five. A four-cycle
+would leave just one letter and would be odd. Thus every order divides 30.
+Unique factorization gives the inverse bijections. For the last assertion
+compose a proposed map and the inverse change of marks with the witness.
+\end{proof}
+
+\begin{lemma}[Coloring a replacement with a prescribed boundary]\label{m2:peripheral-replacement}
+\uses{m2:crossing-circle-filling}
+\lean{SmoothPoincare.MasterTwo.PeripheralReplacement.extends_trivially, SmoothPoincare.MasterTwo.PeripheralReplacement.trivial_on_torus_of_basis, SmoothPoincare.MasterTwo.PeripheralReplacement.cyclicBoundary_agrees_of_generators, SmoothPoincare.MasterTwo.PeripheralReplacement.surjective_of_agrees_drilled}
+\leanok
+Representations agreeing on the peripheral group extend to the glued
+group. The extension preserves every outside value, and inherits
+surjectivity from a surjective outside representation. Killing both
+basis loops suffices for gluing the trivial representation to a torus.
+For a ball tangle with a supplied integer meridional exponent, a cyclic
+inside representation agrees on the boundary if the colors agree on a
+generating set of the punctured sphere.
+\end{lemma}
+\begin{proof}
+\leanok
+Take the free product modulo the normal closure of the gluing relations.
+Agreement on generators gives agreement on the boundary group. The two
+integer basis loops generate the torus group.
+\end{proof}
+
+For the signed station-one twist the literal replay checks all $16{,}285$
+relations, the original positive meridian and the disk longitude word
+$g_{36}g_{35}$. The latter maps to the identity for the fresh seed $(1,2,0)$.
+This representation detects the knot meridian throughout the integer twist
+family. Applying either gluing statement to a new physical attachment
+requires the actual based boundary identifications.
+
+\begin{lemma}[Two ordered rails and the paired peripheral kernel]\label{m2:two-rail-twist}
+\uses{m2:crossing-circle-filling,m2:twist-colorings}
+\lean{SmoothPoincare.MasterTwo.TwoRailTwist.turn_one, SmoothPoincare.MasterTwo.TwoRailTwist.diskWord_turn, SmoothPoincare.MasterTwo.TwoRailTwist.turn_add, SmoothPoincare.MasterTwo.TwoRailTwist.positiveCrossings_fixed_iff, SmoothPoincare.MasterTwo.TwoRailTwist.restoration_iff, SmoothPoincare.MasterTwo.TwoRailTwist.paired_peripheral_kernel, SmoothPoincare.MasterTwo.TwoRailTwist.parity_peripheral_kernel}
+\leanok
+For incoming positive page colors $(a,b)$ the two positive crossing rows
+conjugate both colors by $ba$ and preserve the ordered disk word $ba$.
+Signed turns add, and a single turn fixes the ordered pair precisely when
+$a$ and $b$ commute. A representation of the unit filling preserves its
+entire drilled restriction on restoration exactly when its disk longitude
+has identity image.
+
+If two representations on the same group send a based meridian and
+longitude to $(c,1)$ and $(c,c)$, their joint kernel on the two integer
+slope coordinates is $d\mathbb Z\oplus d\mathbb Z$ for $d=\operatorname{ord}(c)$,
+with $d=0$ for infinite order. For $d=3$ the same kernel occurs for
+longitude images $(1,c^{-1})$ or $(c,c^{-1})$ when both meridians map to $c$.
+\end{lemma}
+\begin{proof}
+\leanok
+The first crossing replaces $a$ by $bab^{-1}$. The second conjugates
+$b$ by that new first color. The unchanged right-left product then
+gives the formula for iterated turns. On the filling torus use
+$\mu_C\lambda_C=1$. On the knot torus the two images of slope $(p,q)$
+are $c^p$ and $c^{p+q}$, which are both trivial exactly when $d$ divides
+both coordinates. For the other order-three pairs the exponents are
+$(p,p-q)$ and $(p+q,p-q)$, each an invertible change modulo three.
+\end{proof}
+
+\begin{lemma}[Five detectors for all fourth-station twists]\label{m2:five-twist-detectors}
+\uses{m2:twist-colorings,m2:two-rail-twist}
+\lean{SmoothPoincare.MasterTwo.TwoRailTwist.detects_all_five}
+\leanok
+Fix the drilled group, all retained hole slopes, the drilling meridian
+and longitude, and an outside knot meridian. Suppose each filling at
+$r=-2,-1,0,1,2$ admits a representation detecting the outside meridian
+and giving order five to the drilling longitude. Every integer filling
+then admits a representation detecting that same outside meridian.
+\end{lemma}
+\begin{proof}
+\leanok
+Choose the centered residue of the filling index modulo five. The
+representation at that residue factors with the same drilled restriction,
+so its value on the knot meridian survives.
+\end{proof}
+
 \begin{theorem}[The compact partial carving]\label{m2:partial-carve}
 \uses{m2:carve-product,m2:carve-counts,m2:carve-signed-transport,m2:one-survivor-sewing,m2:one-survivor-ray}
 Let $P$ be an oriented coordinate puncture of $M$. In a supplied

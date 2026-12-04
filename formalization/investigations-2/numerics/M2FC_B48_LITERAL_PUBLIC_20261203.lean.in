@@ -1,0 +1,117 @@
+import SmoothPoincare
+
+/-! Signed station-one twist, 3 December 2026, for Edward B. Baker III with OpenAI
+Codex assistance. Actual serving and effort unavailable. The data are the complete
+positive B48 movie and both physical inverse product longitudes, marked digest
+f02d76acdf5bbf20240c3c0297bcf56e26b863a673e045f222fca0c507693a9d.
+The framed knot longitude follows the E87 word with digest
+ad55c9d7277662565b9821960bd0a3f20aa119a2623b6006d554de523f193f8f.
+The knot longitude and the longitude of the drilling circle use their own marks. -/
+
+namespace M2FCB48LiteralReplay
+
+open SmoothPoincare.MasterTwo.MarkedMeridianWitness
+
+abbrev LetterIndex := Fin 16283
+abbrev Word := SignedWord LetterIndex
+abbrev Target := alternatingGroup (Fin 5)
+
+-- GENERATED LITERAL WORD CHECKS
+
+-- GENERATED LITERAL B48 INPUT
+
+private structure CheckedFramedChunk where
+  word : Word
+  value : Target
+  sound : evalWord assignment word = value
+
+private def checkFramedChunk (word : Word) (value : Target) : Bool :=
+  ([0, 1, 2, 3, 4] : List (Fin 5)).all fun point =>
+    decide ((evalWord assignment word).val point = value.val point)
+
+private def checkedFramedChunk (word : Word) (value : Target)
+    (h : checkFramedChunk word value = true) : CheckedFramedChunk := by
+  refine ⟨word, value, ?_⟩
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  have hmem : point ∈ ([0, 1, 2, 3, 4] : List (Fin 5)) := by fin_cases point <;> decide
+  unfold checkFramedChunk at h
+  exact of_decide_eq_true (List.all_eq_true.mp h point hmem)
+
+-- GENERATED B48 FRAMED LONGITUDE
+
+private theorem evalWord_framedChunks (chunks : List CheckedFramedChunk) :
+    evalWord assignment (chunks.map CheckedFramedChunk.word).flatten =
+      (chunks.map CheckedFramedChunk.value).prod := by
+  have append (left right : Word) :
+      evalWord assignment (left ++ right) = evalWord assignment left * evalWord assignment right := by
+    simp only [evalWord, List.map_append, List.prod_append]
+  induction chunks with
+  | nil => rfl
+  | cons chunk rest ih =>
+    simp only [List.map_cons, List.flatten_cons, append, chunk.sound, ih, List.prod_cons]
+
+/-- The zero-framed positive knot longitude based at the same lower stem as `+g32`. -/
+def framedLongitude : Word := (framedChunks.map CheckedFramedChunk.word).flatten
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem framedLongitude_count : framedLongitude.length = 14561 := by
+  rw [framedLongitude, List.length_flatten]
+  decide +kernel
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem framedLongitude_value : evalWord assignment framedLongitude = b46PositiveMeridian := by
+  rw [framedLongitude, evalWord_framedChunks]
+  apply Subtype.ext
+  apply Equiv.ext
+  intro point
+  fin_cases point <;> decide +kernel
+
+def relators : List Word := chunks.flatMap Subtype.val
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 40000000 in
+theorem relator_count : relators.length = 16285 := by decide +kernel
+
+theorem relators_satisfied : ∀ w ∈ relators, evalWord assignment w = 1 := by
+  intro w hw
+  obtain ⟨chunk, _, hword⟩ := List.mem_flatMap.mp hw
+  exact checkWord_sound (List.all_eq_true.mp chunk.property w hword)
+
+/-- The positively based circle in the unmodified incoming page reads g36 g35. -/
+def diskLongitude : Word := [(35, true), (34, true)]
+
+theorem literal_twist_representation :
+    ∃ φ : PresentedGroup (relatorSet relators) →* Target,
+      φ (PresentedGroup.of (31 : LetterIndex)) = b46PositiveMeridian ∧
+      φ (PresentedGroup.mk _ (FreeGroup.mk diskLongitude)) = 1 ∧
+      φ (PresentedGroup.mk _ (FreeGroup.mk framedLongitude)) = φ (PresentedGroup.of (31 : LetterIndex)) := by
+  have hmeridian : assignment 31 = b46PositiveMeridian := by
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  refine ⟨presentationHom relators assignment relators_satisfied, ?_, ?_, ?_⟩
+  · rw [presentationHom_of, hmeridian]
+  · rw [presentationHom_mk]
+    apply Subtype.ext
+    apply Equiv.ext
+    intro point
+    fin_cases point <;> decide +kernel
+  · rw [presentationHom_mk, presentationHom_of, framedLongitude_value, hmeridian]
+
+#check relator_count
+#print axioms relator_count
+#check relators_satisfied
+#print axioms relators_satisfied
+#check framedLongitude_count
+#print axioms framedLongitude_count
+#check framedLongitude_value
+#print axioms framedLongitude_value
+#check literal_twist_representation
+#print axioms literal_twist_representation
+
+end M2FCB48LiteralReplay
