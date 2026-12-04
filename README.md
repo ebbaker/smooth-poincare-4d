@@ -55,6 +55,7 @@ The [historical project overview](papers/research-overview/PROJECT_SUMMARY_2026-
 ## Local tools
 
 The [Lean formalization](formalization/README.md) has its own Lake package and toolchain in `formalization/`.
+For the classification by cases, start with the [third formalization series](formalization/investigations-3/README.md) and its [Lean blueprint](formalization/blueprint-3/README.md).
 
 ```sh
 python3 tools/check_repository_hygiene.py

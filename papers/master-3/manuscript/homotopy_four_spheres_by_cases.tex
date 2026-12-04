@@ -2,7 +2,7 @@
 % by Claude (Anthropic, model claude-fable-5-2, Cowork session, reasoning
 % effort at the session's configured maximum), from the design note
 % papers/master-3/brainstorm/notes/claude/MASTER_3_DESIGN_AND_DERIVATIONS_20261204.md
-% at repository baseline 03d016df. Evidence scope: working proofs that have
+% at repository baseline 03d016df. Setup evidence scope: working proofs that have
 % not been replayed or formalized; imports are marked where they are used;
 % machine checks are supporting evidence only. Statements that failed while
 % the draft was written are recorded in
@@ -47,15 +47,18 @@ of cases. First we prove a calculus for changing the manifold \(V\)
 without changing the sphere: a circle surgery on a torus surgery does
 not depend on which of two slopes is filled first, the result depends
 only on a class modulo two, and in spin form the sphere is the unique
-spin filling of the exterior of a torus, so that every spin Dehn filling
+spin filling of the exterior of a torus, when its boundary functional is nonzero on the slope lattice, so that every admissible Dehn filling
 is again a host. Second, a case whose loop is an orbit of a circle
-action is standard, and a loop transverse to a fixed-point-free action
+action is standard, and a loop projecting immersively to a regular knot of a locally free action
 yields a host over each admissible Dehn filling of the orbit orbifold.
-Third, we classify the cases whose host is the mapping torus of a
-spherical three-manifold: they are given by a finite subgroup of
-\(SO(4)\) with a normal generator, those of fixed type are standard, and
-the others form five explicit families, the first of which is the
-family of the prism manifolds with group \(Q_8\times C_n\). Finally the hosts of these cases are conformally
+Third, we describe cases whose host is the mapping torus of a
+spherical three-manifold. Such models are given by a finite subgroup of
+\(SO(4)\) with a normal generator. Those of fixed type are standard, and
+the displayed models have five free families. For the prisms with fibre
+group \(Q_8\times C_n\), both spin closings are standard at every odd
+order prime to three by a marked change of section. Marked fillings
+also recognize six spin-labelled closings on the first tetrahedral and
+icosahedral inputs. Spherical hosts are conformally
 flat with positive scalar curvature, so each sphere carries a positive
 Yamabe class whose chiral Weyl energy is carried by the surgery region.
 The conjecture remains open, and much of the calculus restates known
@@ -63,14 +66,12 @@ results in one language.
 \end{abstract}
 
 \paragraph{Status of this draft.}
-Prepared on 4 December 2026 with Claude (Anthropic, model
-\texttt{claude-fable-5-2}) in one working session. Every statement
-proved here is a working result: none has been replayed by an
-independent reader or formalized. Statements taken from the literature
-are marked \emph{import}; the level at which each source was read is
-recorded in the repository's source receipt for this draft, and several
-were read only through summaries. Machine checks are supporting
-evidence and are collected in Appendix~\ref{sec:checks}.
+Drafted for Edward B. Baker III on 4 December 2026 with Claude Fable 5.2;
+Stage A and B revisions with OpenAI Codex (gpt-6.2-astra/ultra lead,
+bounded gpt-6.2-sol/ultra readers). The baseline TeX digest begins
+\texttt{9903021e26674114}. A proof-blind reader reconstructed
+Sections~3--5. Primary-source scope, finite certificates and remaining
+geometric hypotheses are recorded separately below.
 
 \section{Introduction}
 
@@ -78,7 +79,7 @@ evidence and are collected in Appendix~\ref{sec:checks}.
 
 Let \(\Sigma\) be a closed, connected, oriented smooth four-manifold
 homotopy equivalent to \(S^4\). By Freedman's theorem \(\Sigma\) is
-homeomorphic to \(S^4\) \cite{Freedman1982}. The smooth Poincar\'e
+homeomorphic to \(S^4\) \cite[Theorem~1.6]{Freedman1982}. The smooth Poincar\'e
 conjecture asks for a diffeomorphism.
 
 The two earlier manuscripts of this program approached the conjecture
@@ -120,19 +121,20 @@ the core circle with push-off \(\lambda\). Then
 \(Z(\kappa,\lambda)\cong Z(\lambda,\kappa)\)
 (Theorem~\ref{thm:rotation}), and \(Z(\kappa,\lambda)\) depends only on
 the class \(\bar\kappa+\bar\lambda\) in \(L/2L\)
-(Theorem~\ref{thm:three}). So \((X,T,C)\) has exactly three fillings,
+(Theorem~\ref{thm:three}). This gives three marked filling labels,
 two of which are the surgeries on \(C\). In spin form
-(Theorem~\ref{thm:spin-filling}): a spin structure on the exterior of
-\(T\) extends over exactly one of the three, and that filling is the
+(Theorem~\ref{thm:spin-filling}), an exterior spin structure whose
+boundary functional is nonzero on \(L\) extends over exactly one
+of the three. For zero restriction it extends over none.
+The unique filling in the former case is the
 spin surgery on the core of every torus surgery over which the spin
 structure extends. The Gluck twist is then a torus surgery
-(Corollary~\ref{cor:gluck}). These statements are known in other
-language: the first is the equivalence between round two-handles and
-integral logarithmic transforms \cite{BaykurSunukjian2013RoundHandles},
-the second is Montesinos's theorem on twins
-\cite{Montesinos1983TwinsI}, the last is Iwase's theorem
-\cite{Iwase1988DehnSurgery}. We prove them together, in an arbitrary
-ambient manifold, because the classification needs them as one tool.
+(Corollary~\ref{cor:gluck}). Baykur and Sunukjian identify the round-handle trace with an integral
+logarithmic transform \cite[Lemma~2]{BaykurSunukjian2013RoundHandles}.
+Montesinos's work on twins is a historical comparison
+\cite{Montesinos1983TwinsI}. Iwase proves the tubed-sphere construction
+for a knot in the standard sphere \cite[Proposition~3.5]{Iwase1988DehnSurgery}.
+Here the exterior and the second slope are marked.
 
 \paragraph{Circle actions (Section~\ref{sec:actions}).}
 If the loop of a case is an orbit of a smooth effective circle action
@@ -140,14 +142,14 @@ on the host, the action extends over the surgery for both framings
 (Lemma~\ref{lem:equivariant}), and the classification of circle actions
 on simply connected four-manifolds makes the sphere standard
 (Theorem~\ref{thm:recognition}). If the action has no fixed point and
-the loop is transverse to the orbits, lying over a knot \(\ell\) in the
+the loop is everywhere nonparallel to the orbits, projecting injectively onto a knot \(\ell\) in the
 orbit orbifold \(O\), then for every admissible slope \(\kappa\) the
 sphere is the spin surgery on a section of the circle manifold over the
 Dehn filling \(O(\ell;\kappa)\) (Theorem~\ref{thm:fillings}). This is
 the mechanism by which one of the two prism spheres of order seventeen
 was recognized in the program's calculations
 \cite{Baker2026MarkedCutCalculations}; Jab\l{}onowski's treatment of
-order seven \cite{Jablonowski2026Prism}, read here only in part, uses
+order seven \cite{Jablonowski2026Prism}, on the marked clasp belt uses
 fillings of the same kind.
 
 \paragraph{Spherical cases (Section~\ref{sec:spherical}).}
@@ -159,56 +161,48 @@ commutator subgroup acts freely on \(S^3\), and a normal generator
 \emph{fixed type} if \(g\) acquires a fixed point after multiplication
 by a finite-order element on a circle subgroup of the centralizer of
 \(G\); such cases are standard (Theorem~\ref{thm:fixed}).
-Theorem~\ref{thm:classification} lists all spherical cases, granting
-Hillman's list of the possible commutator subgroups: the cases of free
-type are the prism family \(P_n\) and four further families \(T\),
-\(I_3\), \(I_5\), \(I_5'\). For these it is not known in general
-whether the spheres are standard.
+The explicit models in Theorem~\ref{thm:classification} have five
+free families, the prisms \(P_n\) and the families \(T,I_3,I_5,I_5'\).
+Hillman's finite-commutator theorem gives the abstract group list.
+An exhaustive identification of marked linear embeddings remains open.
 
 \paragraph{Geometry (Section~\ref{sec:geometry}).}
 The host of a spherical case is conformally flat with positive scalar
 curvature. Every such sphere therefore carries metrics of positive
 scalar curvature that are conformally flat outside a tube, its chiral
 Weyl energy is that of the surgery region, and this energy is strictly
-positive for every such metric (Proposition~\ref{prop:geometry}). This
+positive when the exterior retains nontrivial conformal holonomy (Proposition~\ref{prop:geometry}). This
 places the entry question of \cite{Baker2026ChiralMaster} on a finite
 list of explicit manifolds for each bound on \(\lvert G\rvert\).
 
-\subsection{What is not claimed}
+\subsection{Scope and evidence}
 
-No case of unknown status is settled in this paper. The calculus of
-Section~\ref{sec:change} and the scheme of Section~\ref{sec:actions}
-are close to the literature, and the list of
-Theorem~\ref{thm:classification} refines one of Hillman; the paper of
-Plotnick and Suciu \cite{PlotnickSuciu1987}, which may contain the
-division into fixed and free type, was not read. What is offered is the
-organization: one object, the moves that preserve it, one recognition
-theorem, and for one class of hosts a complete list of what that
-theorem leaves over. Section~\ref{sec:status} states what would turn
-such a list into a proof.
-
-\subsection{Evidence labels}
-
-An \emph{import} is a published statement used here without proof. A
-\emph{working} result has a written proof in this draft that has not
-been replayed. A \emph{machine check} is an enumeration kept with its
-output. The last column records where a statement, or one close to it,
-is already in the literature or in the program's earlier work.
+The two opposite prism closings at 11 and 17 have working smooth
+recognitions on the marked E70/E07 inputs (Section~\ref{sec:status}).
+The classifications of meridional automorphisms in
+\cite[Proposition~5.1]{PlotnickSuciu1987} already distinguish the
+corresponding prism, tetrahedral and icosahedral types. The question
+here concerns the marked section and the smooth spin closings.
+An \emph{import} is used at the scope of a checked primary passage.
+A \emph{working project theorem} has a written argument. A
+\emph{certificate} verifies a specified finite statement from exact
+data. A \emph{heuristic} proposes a conclusion awaiting proof.
+The repository receipts distinguish independent replay from first derivation.
 \begin{center}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}p{0.48\textwidth}@{}}
 \toprule
 Result & Label & Dependence and earlier statements\\
 \midrule
 \ref{thm:correspondence}, \ref{prop:mapping-tori} & working &
- \cite{Gluck1962Embedding}; restates Hillman's knot manifolds and weight
+ \cite{LaudenbachPoenaru1972Handlebodies,Gluck1962Embedding}; compare Hillman's knot manifolds and weight
  classes \cite{Hillman2002FourManifolds}\\
-\ref{thm:rotation}, \ref{thm:three} & working & known:
+\ref{thm:rotation}, \ref{thm:three} & working & compare
  \cite{BaykurSunukjian2013RoundHandles}, and
  \cite{Montesinos1983TwinsI} for twins\\
 \ref{thm:spin-filling} & working & not located in the sources read\\
-\ref{cor:gluck} & working & known: \cite{Iwase1988DehnSurgery}\\
+\ref{cor:gluck} & working & compare \cite{Iwase1988DehnSurgery}\\
 \ref{thm:recognition}, \ref{thm:fixed} & working, on an import &
- \cite{Fintushel1976Circle,Pao1978Nonlinear}\\
+ \cite[Theorem~3.2]{GalazGarciaSearle2014}\\
 \ref{thm:fillings}, \ref{lem:dihedral} & working & the mechanism of
  \cite{Baker2026MarkedCutCalculations} and
  \cite{Jablonowski2026Prism}\\
@@ -216,13 +210,12 @@ Result & Label & Dependence and earlier statements\\
  3~December 2026; one assertion corrected in drafting\\
 \ref{thm:classification} & working, on imports; machine check for small
  parameters & \cite[Theorem~15.13]{Hillman2002FourManifolds};
- \cite{PlotnickSuciu1987} not read\\
+ \cite[Proposition~5.1]{PlotnickSuciu1987}\\
 \ref{prop:prism}, \ref{prop:twin} & working & the remark after
  \ref{prop:twin} is unchecked\\
 \ref{prop:geometry} & working, on imports &
- \cite{GromovLawson1980Surgery,Kuiper1949}\\
-\ref{prop:endings}, \ref{prop:descent} & formal & no content beyond the
- form\\
+ \cite[Theorem~A]{GromovLawson1980Surgery}\\
+\ref{prop:endings}, \ref{prop:descent} & working & conditional induction\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -240,10 +233,12 @@ is \emph{exhaustive} if \(\rho\) is onto. A description \(d\) is
 \(\mathcal D\).
 \end{definition}
 
-Triangulations by number of pentachora and handle decompositions by
-number of handles are exhaustive formats. The spherical cases of
-Section~\ref{sec:spherical}, with size \(\lvert G\rvert\), are a format
-that is not exhaustive.
+Finite triangulations with size the number of pentachora give an
+exhaustive format. For handle descriptions a finite-level size must
+also control the attaching data. The spherical cases of
+Section~\ref{sec:spherical} have size \(\lvert G\rvert\). Whether their
+sphere map is exhaustive is open. For example, if smooth Poincar\'e
+holds, the trivial-knot host alone realizes every sphere type.
 
 \begin{proposition}\label{prop:endings}
 Let \((\mathcal D,\rho,\lvert\cdot\rvert)\) be an exhaustive format.
@@ -409,7 +404,7 @@ coefficient theorem, so \(H_2(V)=0\). Then \(H^2(V;\Z/2)=0\), so \(w_2(V)=0\), a
 (ii) The normal bundle of \(K\) is trivial because \(K\cdot K=0\).
 Hence \(\partial X=S^2\times S^1\), and \(M(K)\) does not depend on the
 gluing, since every diffeomorphism of \(S^2\times S^1\) extends over
-\(B^3\times S^1\) \cite{Gluck1962Embedding},
+\(B^3\times S^1\) \cite[proof of Theorem~A, p.~342]{LaudenbachPoenaru1972Handlebodies}; compare \cite{Gluck1962Embedding},
 \cite[\S14.1]{Hillman2002FourManifolds}. We have \(\chi(M(K))=2-2+0=0\)
 and \(\pi_1(M(K))=\pi_1(X)\), which is normally generated by a meridian
 of \(K\) because \(\pi_1(\Sigma)=1\). The meridian is the class of the
@@ -662,13 +657,10 @@ The third filling \(Z^{\bar\mu}\) is not one of the two surgeries on
 \(C\); it is a surgery on the core circle of \(X_T(a)\). The closure of \(Z(\kappa,\lambda)\setminus X_0\) is a regular
 neighbourhood of two embedded spheres that meet transversally in two
 points, the belt spheres in the two descriptions of
-Theorem~\ref{thm:rotation}. For \(X=S^4\) such a pair is a twin in the
-sense of Montesinos, and (ii) corresponds to his theorem that the gluings
-of the neighbourhood of a twin to its exterior fall into three classes,
-governed by the matrices that are even in his sense
-\cite[Theorem~5.3]{Montesinos1983TwinsI}. His matrix conditions were
-read through a transcription and have not been compared with
-Theorem~\ref{thm:three} entry by entry.
+Theorem~\ref{thm:rotation}. If the filled \(Z(\kappa,\lambda)\) is the
+standard sphere, this is the ambient setting of Montesinos's twins
+\cite{Montesinos1983TwinsI}. The original matrix criterion has not been
+checked against the marked classes here.
 \end{remark}
 
 \subsection{The spin form}
@@ -804,10 +796,10 @@ with a tube whose belt circle is \(c'\).
 \end{proof}
 
 \begin{remark}
-This is Iwase's theorem that a Gluck twist is a logarithmic transform
-of multiplicity one on a torus obtained from the sphere by a tube
-\cite{Iwase1988DehnSurgery}, as quoted in
-\cite[Theorem~1.9]{NaylorSchwartz2022GluckRollSpun}. When \(H\) is the
+Iwase gives the tubed-torus surgery in the standard ambient sphere
+\cite[Proposition~3.5, pp.~296--297]{Iwase1988DehnSurgery}.
+The proof above works in the prescribed neighbourhood in the general
+ambient manifold. When \(H\) is the
 product of a meridian disk of the slice with the circle factor in a
 chart of a torus through \(C\), so that \(T'=c'\times S^1_v\) with
 \(c'\) a curve of class \(\mu\) in the slice, the corollary is also a
@@ -874,10 +866,10 @@ Lemma~\ref{lem:equivariant} the sphere carries a smooth effective
 circle action. \emph{Import:} a closed simply connected smooth
 four-manifold with a smooth effective circle action is diffeomorphic to
 a connected sum of copies of \(S^4\), \(\pm\mathbb{CP}^2\) and
-\(S^2\times S^2\) \cite{Fintushel1976Circle,Pao1978Nonlinear},
-\cite[Theorem~3.2]{GalazGarciaSearle2014}; the statement rests on the
-three-dimensional Poincar\'e conjecture
-\cite{Perelman2002,Perelman2003Surgery,Perelman2003Extinction}. Since
+\(S^2\times S^2\)
+\cite[Theorem~3.2, p.~1404]{GalazGarciaSearle2014}. The authors
+attribute this statement to the circle-action classifications and
+three-dimensional Poincar\'e theorem. Since
 \(b_2=0\), the sphere is \(S^4\).
 \end{proof}
 
@@ -885,7 +877,7 @@ three-dimensional Poincar\'e conjecture
 The hypothesis is a statement about a conjugacy class. For twist-spun
 knots and their branched generalizations it is the classical fact that
 the knot and its Gluck twist lie in \(S^4\)
-\cite{Zeeman1965Twisting,Gordon1976Knots,Pao1978Nonlinear,Fukuda2018Gluck}.
+for the classical family in \cite[\S6, pp.~453--455]{Plotnick1984FiberedKnots}.
 On the
 control \(P\times S^1\), with \(P\) the Poincar\'e homology sphere, the
 circle factor is an orbit and \(\chi=0\), but its class is not a weight
@@ -904,7 +896,7 @@ free.
 \begin{lemma}\label{lem:generic}
 A generic embedded circle in \(V\) is a section over an embedded knot
 \(\ell\subset O^\circ\): it meets each orbit at most once and
-transversally to the orbits.
+with tangent line distinct from the orbit direction.
 \end{lemma}
 
 \begin{proof}
@@ -1069,9 +1061,9 @@ arc, in general a different knot with different fillings, and its
 fillings \(a+q\mu\), with the longitude carried along by the twist,
 serve the spin structure that the fillings of \(\ell\) with the same
 \(q\) do not. This is the step by which the
-candidate recognition of the second prism sphere at orders seventeen
-and eleven proceeds. The candidate is recorded in the repository's
-program review of 3~December 2026 and has not been replayed.
+recognition of the opposite framings at orders seventeen and eleven
+proceeds. The program review of 3~December proposed it. The signed
+SP4-M3-E04 hand replay confirmed it on the E70/E07 marked diagrams.
 
 \section{Spherical cases}\label{sec:spherical}
 
@@ -1207,12 +1199,13 @@ cyclic of order \(n\ge3\) & inverts \(K\) & one & fixed\\
 In the last three rows conjugation by \((1,i)\) normalizes \(G\) and
 exchanges the classes with \(\re l\) and \(-\re l\).
 
-\emph{Import.} Every spherical case is conjugate in \(O(4)\), up to
-replacing \(g\) by its inverse, to one in the table: by Hillman's list
-of the finite commutator subgroups of two-knot groups
-\cite[Theorem~15.13]{Hillman2002FourManifolds} and the classical
-classification of the finite groups acting freely and linearly on
-\(S^3\), the group \(K\) is one of those listed.
+\emph{Import for the abstract group.} The finite commutator subgroup of
+a two-knot group has the abstract types and meridional automorphisms in
+\cite[Theorem~15.13, p.~304]{Hillman2002FourManifolds}
+(\cite[Theorem~15.4]{Hillman2022FourManifoldsRevision}).
+The preceding conclusions concern the indicated embeddings. Exhaustion
+up to marked \(O(4)\)-conjugacy would additionally require a proof that
+every allowable embedding and generator are represented.
 \end{theorem}
 
 \begin{proof}
@@ -1324,14 +1317,11 @@ fixed point exactly when \(\re l=0\).
 The numbers of weight classes up to the normalizer are \(1\) for
 \(P_n\), \(2\) for the rows with \(T^*_k\) and \(4\) for the rows with
 \(I^*\), in agreement with the weight orbits counted by Hillman
-\cite[p.~305]{Hillman2002FourManifolds}. In the fixed rows the knots
-include two-twist spins of two-bridge, pretzel and Montesinos knots,
-when \(g\) is an involution fixing a circle, and twist spins and
-branched twist spins of torus knots
-\cite{Zeeman1965Twisting,Plotnick1984FiberedKnots,PlotnickSuciu1987};
-these identifications are taken from
-\cite[Chapter~15]{Hillman2002FourManifolds} and were not checked
-against the primary sources. The
+\cite[p.~306]{Hillman2002FourManifolds} under abstract automorphisms.
+Named standard examples and their monodromies appear in
+\cite[Prop.~5.1, Types I, II, III and V]{PlotnickSuciu1987}.
+Identifying a chosen periodic map of the closed fibre with a pointed
+realization requires the section data. The
 finite statements of the theorem were checked by enumeration for small
 parameters (Appendix~\ref{sec:checks}).
 \end{remark}
@@ -1378,9 +1368,9 @@ contains \((i,j)(j,j)^{-1}=(-k,1)\), hence \(Q_8\times1\), and
 which is \(g^3\) modulo \(K_n\), it is the subgroup of index three.
 \end{proof}
 
-By the elliptization theorem
-\cite{Perelman2002,Perelman2003Surgery,Perelman2003Extinction}
-\(\lvert O_n\rvert\) is a lens space with group of order three. In the program's calculations
+The marked derivation for the named inputs gives a genus-one splitting
+of the underlying three-manifold, which has fundamental group of order three.
+In the program's calculations
 \cite{Baker2026MarkedCutCalculations} the section is taken over a
 closed geodesic \(\ell\), the image of the great circle
 \(p_0e^{j\theta}\) with \(\omega p_0=p_0e^{j\pi/3}\), which is a core
@@ -1396,7 +1386,7 @@ spherical orbifold \(S^3/G'\). Then \(V_T(\kappa)\) is the host
 \(W(G',g')\) of a spherical case, with the class of \(\delta\) as its
 weight class. Moreover:
 \begin{enumerate}
-\item[\textup{(i)}] If \(G'=D_{2p}\) with \(p\) odd, then
+\item[\textup{(i)}] If \(G'=D_{2p}\) with odd \(p>1\), or \(p=1\) with the generator fixing a circle, then
 \(V_T(\kappa)\) is the mapping torus of an involution with
 one-dimensional fixed set on the lens space \(S^3/C_p\), and the class
 of \(\delta\) is the class of the section through a fixed point.
@@ -1434,7 +1424,7 @@ inversion \([\delta]\) is the class of \((g',1/d)\) with
 \(K'=[G',G']\) and \(\nc{g'}=G'\).
 
 (i) Here \([G',G']=C_p\), \(d=2\) and \(g'\) is a reflection of
-\(D_{2p}\). It is an involution of \(SO(4)\) that is not central. An
+\(D_{2p}\). For \(p>1\) it is noncentral; for \(p=1\) the fixed circle is assumed. An
 involution \((l,r)\) other than \(-1\) has \(l^2=r^2=-1\), so
 \(\re l=\re r=0\), and by Lemma~\ref{lem:fixed} it is the rotation
 through \(\pi\) about a great circle. By Lemma~\ref{lem:dihedral} the
@@ -1448,15 +1438,9 @@ after Theorem~\ref{thm:three} applies.
 \end{proof}
 
 \begin{remark}
-In case (i) the sphere \(S\) is, by Zeeman's theorem
-\cite{Zeeman1965Twisting} and Theorem~\ref{thm:correspondence}, up to
-a Gluck twist the two-twist spin of the knot in \(S^3\) whose double branched cover is
-the lens space with the given involution, which is a two-bridge knot
-(from memory: Hodgson and Rubinstein); for \(G'=S_3\) it is the
-two-twist-spun trefoil. In case (ii) \(S\) is the trivial knot. So in
-each instance recognized so far, the prism knot forms a twin, in the
-sense of Montesinos, with a two-twist-spun two-bridge knot or with the
-trivial knot. This remark has not been checked against the sources.
+\emph{Heuristic.} A two-bridge branch description would identify the
+marked belt knot via its branched cover and involution. The abstract
+group and lens-space order leave that marked identification open.
 \end{remark}
 
 \section{Geometry of a spherical case, and the questions of the
@@ -1480,7 +1464,9 @@ outside the surgery region \(U'\subset\Sigma\), so
 \(\int_\Sigma\lvert W^+\rvert^2=\int_{U'}\lvert W^+\rvert^2\).
 \item[\textup{(iv)}] \emph{(Uses an import.)} This integral is
 strictly positive for every metric on \(\Sigma\) that equals \(h_L\)
-outside \(U\).
+outside \(U\), provided \(U\) is an embedded open tubular neighbourhood
+with smooth closed tube. More generally it suffices that the retained
+open exterior carry a loop with nontrivial conformal holonomy.
 \end{enumerate}
 \end{proposition}
 
@@ -1493,14 +1479,19 @@ curvature by a construction supported near the surgery
 \cite{GromovLawson1980Surgery}. (iii) is (i). (iv) The signature of
 \(\Sigma\) is zero, so \(\int\lvert W^+\rvert^2=\int\lvert
 W^-\rvert^2\) by the signature formula. If the integral vanished, the
-metric would be locally conformally flat, and since \(\Sigma\) is
-simply connected its developing map would be a conformal
-diffeomorphism onto the round \(S^4\) \cite{Kuiper1949}. The
-restriction to \(\Sigma\setminus U'=W\setminus U\) would then be a
-conformal embedding of \((W\setminus U,h_L)\) into \(S^4\), so the
-conformal holonomy of \(h_L\) on \(W\setminus U\) would be trivial.
-But \(\pi_1(W\setminus U)=\pi_1(W)\), and the holonomy of the class of
-a principal orbit is the dilation by \(e^{L}\).
+metric would be locally conformally flat. Its conformal holonomy
+would therefore be a representation of \(\pi_1(\Sigma)=1\): continuation
+of a chart around a contractible loop has trivial monodromy.
+Restriction to the retained exterior would give trivial holonomy
+there as well. This uses only the monodromy part of the classical
+developing-map argument; see \cite{Kuiper1949} for context.
+A tubular exterior deformation retracts from the complement of the
+core, and removing a circle in dimension four preserves the fundamental
+group by general position. The exterior therefore carries the class of
+a principal orbit, whose conformal holonomy is dilation by \(e^{L}\).
+For an arbitrary neighbourhood in (ii) this last implication can fail:
+on the product host take \(U=W\); the resulting standard sphere admits
+the round metric.
 \end{proof}
 
 Proposition~\ref{prop:geometry} places the two questions of the earlier
@@ -1529,8 +1520,8 @@ normalization used there.
 For a case of fixed type the circle may be taken invariant under the
 circle action of Theorem~\ref{thm:fixed}, and the surgery of
 Lemma~\ref{lem:equivariant} is equivariant, so the problem has a
-symmetry reduction. For a case of free type no orbit is available and
-the tube is around a section over a knot in \(S^3/G\).
+symmetry reduction. For the specified free-type linear model the centralizer construction
+supplies no weight orbit. The native tube is around a section over a knot in \(S^3/G\).
 
 \begin{problem}[Pole forms]
 On the sphere of a case of fixed type, with a conformal class as in
@@ -1542,11 +1533,63 @@ so closed self-dual forms there are closed self-dual forms on a domain
 of flat space that are equivariant under the holonomy.
 \end{problem}
 
-Neither problem is attempted here. They are stated because they pose
-the entry and pole questions on manifolds given by explicit data
-outside one tube: standard spheres for the cases of fixed type, where
-an answer can be checked, and spheres of unknown status for the cases
-of free type.
+\paragraph{Matched calibration (working project theorem).}
+For the constant-frame trivial-knot surgery write the smooth join as
+\((\sin r\,u,\cos r\,e^{i\theta})\in S^4\).
+Let \(\eta\) increase smoothly from zero to one between \(1/3\) and
+\(2/3\) and be constant elsewhere. Put
+\[
+ g_\delta=dr^2+A_\delta^2 d\theta^2+\sin^2 r\,g_{S^2},
+ \qquad A_\delta'=-\sin r\,\eta(r/\delta),\quad
+ A_\delta(r)=\cos r\quad(r\ge\delta).
+\]
+This equals the product host on the retained antipodal ball
+\(r\le\delta/4\) and its collar. Both polar ends are smooth.
+The sectional curvatures of the radial-circle and circle-sphere
+planes are \(a=-A_\delta''/A_\delta\) and
+\(b=-A_\delta'\cot r/A_\delta\), respectively; the remaining
+three equal one. Thus \(s=6+2a+4b\ge6\) and the eigenvalues of
+\(W^+\) are \((a-b)(1/3,-1/6,-1/6)\). In the operator norm convention
+of the first master (squared Hilbert--Schmidt norm),
+\[
+  e(g_\delta)=\frac{4\pi^2}{3\delta^2}
+  \int_0^\delta \frac{\sin^4 r}{A_\delta(r)}
+             \eta'(r/\delta)^2\,dr=O(\delta^3).
+\]
+Each sufficiently small positive parameter beats \(8\pi^2\) and
+\(4\pi^2\). The limit varies the circumference \(2\pi A_\delta(0)\)
+and the retained tube exterior.
+
+On the trefoil calibration the embedded fibre radius is at most
+\(\pi/4\) and the fixed-centre normal holonomy is a third-turn.
+On the native order-17 helical section, with normal holonomy angle
+\(5\pi/6\), the induced metric on every positive embedded Fermi
+normal two-sphere is nonround. The radius bound is \(\pi/17\).
+The same local obstruction applies at the still-open order nine
+with bound \(\pi/9\): the common perpendicular to the right cyclic
+translate at equal time has length \(2\pi/9\). The E06 return gives
+the equatorial Gauss curvature test. These seams exclude the indicated
+round-normal profile; the general positive-scalar-curvature surgery
+construction gives no energy estimate.
+
+\paragraph{Pole-space calibration (working project theorem).}
+On one sufficiently small positive \(g_\delta\) of the preceding
+family take the pole on the fixed cap sphere. The pole space has
+dimension three, with residues in \(\Lambda^-_p\), since inversion
+reverses orientation at the pole. Its invariant part is one-dimensional.
+In the positively oriented stereographic chart of radial scale
+\(\tfrac12\cot(\rho/2)\), each unit-residue round solution has
+round norm at least \(1/16\). On the fixed join the Hodge star changes
+by \(O(\delta^{2-\alpha})\) in \(C^{0,\alpha}\), away from the pole.
+On round Coulomb-gauge one-forms the anti-self-dual part of the
+exterior derivative admits a bounded inverse: the sphere has neither
+harmonic one-forms nor harmonic anti-self-dual two-forms, and the
+elliptic gauge estimate is the one detailed in the E07 return.
+A Neumann-series correction preserves the residue and has norm
+less than \(1/32\) when \(\delta\) is sufficiently small. Thus every
+unit-residue field has round norm at least \(1/32\) throughout
+the punctured sphere. In particular the invariant field has empty zero
+set. The calibration uses one matched metric on a known smooth sphere.
 
 \section{Status, reduction and descent}\label{sec:status}
 
@@ -1561,32 +1604,193 @@ the free families the record known to this draft is the following.
 Case & Status and source\\
 \midrule
 \(P_7\) & Both spheres standard, through fillings with groups \(S_3\)
-and \(\Z/8\). Stated in \cite{Jablonowski2026Prism}, read at the level
-of the abstract and in part.\\
+and \(\Z/8\). For the clasp-belt unit section in \cite[Theorems~8.1, 8.10]{Jablonowski2026Prism}.\\
 \(P_{17}\), \(P_{11}\): the sphere for which \(a\) is admissible &
 Standard. At \(n=17\) through the filling with group \(S_3\): working
 proof with replays in \cite{Baker2026MarkedCutCalculations}; the
 diagram was not rederived here. At \(n=11\) the first master records a
-replayed transfer \cite{Baker2026ChiralMaster}; taken from the program
-review, not re-read for this draft.\\
-\(P_{17}\), \(P_{11}\): the other sphere & Candidate, through fillings
-with groups \(D_{22}\) and \(D_{18}\) after
-Proposition~\ref{prop:second-action}; recorded in the program review of
-3~December 2026. Not replayed.\\
-\(P_n\), \(n=3,5,11,13,19,21,27\) & A fibred knot in \(S^4\) for at
-least one sphere, by constructions of Kanenobu and Teragaito, as
-reported in \cite[p.~305]{Hillman2002FourManifolds}; see also
-\cite{Teragaito1989Twisting}. Not read.\\
-other \(P_n\); \(T_{k,n}\); \(I_3,I_5,I_5'\) & No recognition known to
-this draft. Hillman writes that it is not known whether all fibred
-knots with spherical fibre lie in the standard sphere
-\cite{Hillman2010SolvableTwoKnots}.\\
+replayed transfer \cite{Baker2026ChiralMaster}. The certificate
+owner's E03 and E10 identify the group at eleven as \(C_2\).\\
+\(P_{17}\), \(P_{11}\): the other sphere & Standard on the inherited
+marked sections by the SP4-M3-E04 hand replay. The orbit groups are
+\(D_{22},D_{18}\), respectively, and the oriented intermediate fibres
+are \(L(11,9),L(9,7)\) in the complex quotient convention. \\
+\(P_n\), \(n=3,5,11,13,19,21,27\) & A fibred prism example in the standard four-sphere, by the constructions
+listed in \cite[Chapter I, Theorem~3.5]{Teragaito1991KnottedSpheresTori};
+see also the PL constructions in \cite{Teragaito1989Twisting}.
+These existence statements do not label the two native framings.\\
+First tetrahedral inputs & Both closings of \(T_{2,1}\) and the
+\(\alpha(\lambda)=0\) closing of \(T_{1,5}\) have the marked E05
+recognition below.\\
+First icosahedral inputs & At \(I^*\times C_7\) the E05 construction
+recognizes both \(I_5'\) closings and the \(\alpha(\lambda)=0\) closing
+of \(I_3\). Both \(I_5\) labels remain unresolved.\\
+Other free cases & Beyond the stated inputs, no general recognition of
+the two smooth closings is supplied here.\\
 \bottomrule
 \end{tabular}
 \end{center}
 The smallest free cases outside the prism family are \(T_{2,1}\)
 (\(\lvert G\rvert=144\)), \(T_{1,5}\) (\(240\)) and the three classes
 of \(I^*\times C_7\) (\(1680\)).
+
+\paragraph{A model section for the coprime prisms (working project theorem).}
+For every odd \(n\ge3\) prime to three both spin surgeries of the
+prism host with fibre group \(Q_8\times C_n\) are standard. This
+statement concerns the unordered pair of smooth closings. Its knot
+is chosen in a marked ball in the orbit space.
+
+\begin{proof}
+Choose \(N\in\{n,-n\}\) congruent to 5 modulo 6 and put
+\(k=(N-8)/3\). Use \(\pi/N\) as the signed regular Hopf period.
+For negative \(N\) reverse the quotient and host orientations when
+using the model drawing. The standard sphere admits either orientation.
+The even quotient by left \(T^*\) and right \(C_n\) is smooth by
+the real-part test. The other coset reverses the Hopf fibre and
+reflects its base, a sphere with cones \(3,3,2\), exchanging the
+three-cones. Remove disks at the cones. Choose a section among the
+fixed fibre phases over the mirror interval, extend over the half
+annulus and reflect. A gauge of arbitrary degree on the annulus
+constant near the interval fixes the integral lift at both three-cones.
+Their positive advances can thus both be taken as \(2/3\). The Hopf
+connection has curvature minus half the unit area form, and the base
+area is \(4\pi/12\). Stokes' theorem gives the sum of the section
+advances as \(N/6\). The last advance is \(k/2\).
+
+The quotient of the product disk times circle by base and fibre
+reflection is a ball with two vertical singular strands. The exchanged
+holes give one ordinary core \(F\), filled along
+\(3\mu_F-2\lambda_F\). The remaining corner attachment kills
+\(2d_2-kf\) in the doubled boundary, with \(d_2\) the section
+translation and \(f\) the fibre. For example, in a radial gauge at the
+corner the section coordinate is \(kx/2\) over the base turn \(x\);
+smooth solid-torus angles in section and fibre coordinates \((x,t)\)
+are \(((k+1)x/2+t,kx+2t)\), a unimodular change. This keeps the
+endpoint involution as well as the meridian.
+
+Use the same marked interior drawing for every \(N\). In the
+projection disk the old strands stand at \(\pm1\); the circles
+\(F,L\) have radii \(2,3/2\) and centres \(0,1\), and heights
+\(Y,-Y\), respectively. Restoring the ordinary knot tube makes its
+meridian trivial. The resulting abelianized relations give
+\(3F=0,2b=2c=0,b=c\) for \(F\) and the two old meridians; the
+longitude of \(L\) is \(-b-F\), of order six. Orient the knot so its
+suspension character is \(1/6\), and adjust its lift by whole regular
+orbits to obtain degree one. The host group is solvable with
+abelianization \(\mathbb Z\); its quotient by a degree-one element is
+solvable and perfect, hence trivial. Proposition~\ref{prop:prism}(i)
+identifies the unordered pair of spin surgeries for these sections.
+
+For the bare slope \(\lambda_L-\mu_L\), eliminating the filled
+meridians gives \(F=1,L=b,d_2=1,f=cb\), leaving two involutions.
+For the disk twist in the same ball, the E04 signed peripheral
+calculation gives \(d_2=(bc)^4,f=(bc)^{-1}\), again before the corner
+is attached. The disk meets the section once and one old singular
+strand once. The comparison turns the normal three-frame once, and the
+two added meridian turns have even parity. The two constructions serve
+opposite original framings. The corner relation gives the two groups
+\[
+  \langle b,c\mid b^2=c^2=(bc)^p=1\rangle,
+  \qquad p=|k|,\ |k+8|,
+\]
+of order \(2p\), with \(p\) odd. An old exceptional orbit of order two
+survives, so Lemma~\ref{lem:dihedral} recognizes both smooth spheres.
+The detailed marked reductions and independent reconstruction are in
+the repository's B02 note and replay.
+\end{proof}
+
+At 23 the groups are \(D_{10}\) and \(D_{26}\).
+The positive-height isotopy for the native geodesic fails at that
+order. At odd multiples of three the orbit orbifold has an order-three
+stratum as well: vertex-axis order-three rotations on the left have a
+matching right rotation, and the other coset exchanges the two vertex
+orbits. A regular-stratum filling preserves an order-three exceptional
+orbit, so the principal orbit is three times its class in homology.
+An odd-dihedral intermediate would require the principal degree to be
+two. This excludes that terminal for these fillings and leaves other
+changes of host open.
+
+\paragraph{First tetrahedral and icosahedral cases (working project theorem).}
+For \(T_{2,1},T_{1,5}\), and the three free pairs of \(I^*\times C_7\)
+the index-two even Hopf quotient is smooth. Its base is the oriented
+double of a triangle with mirror edges \(1,2,3\). The three cone
+orders \(a_i\) and the signed section charges \(k_i\) in cyclic order
+are
+\[
+\begin{array}{c|c|c}
+ & (a_1,a_2,a_3)&(k_1,k_2,k_3)\\ \hline
+ T_{2,1}&(3,3,2)&(1,2,-1)\\
+ T_{1,5}&(3,3,2)&(2,2,-1)\\
+ I^*\times C_7&(3,5,2)&(1,2,-1).
+\end{array}
+\]
+The regular Hopf periods are \(\pi/3,\pi/5,\pi/7\), respectively.
+Choose real fibre phases along the truncated mirror intervals and
+extend over one face, then reflect. The positive local advances at the
+corners give the indicated fractions modulo one. The connection
+integral fixes their sum as \(1/2,5/6,7/30\), respectively. In the
+twisted tetrahedral input the right factors at the two vertex axes are
+oppositely twisted, accounting for the unequal charges.
+
+Write \(b_i,c_i\) for the two singular arcs over a truncated mirror
+edge. Base meridians through the common front ball. A rectangular
+strip crosses \(b_1,c_1,c_2,b_2,b_3,c_3\) in order.
+In a box thickening the strip, run one ordinary strand successively
+around the indicated \(b_i\) and return on the outside of the box.
+This realizes the words \(123,123,12323,(123)^3,123\), respectively,
+on \(T_{2,1},T_{1,5},I_3,I_5,I_5'\). The curve is embedded as a
+single strand with increasing height along the word. On the three
+icosahedral words the absolute real parts of the quaternionic left
+lifts are \(1/2,\cos(\pi/5),\cos(2\pi/5)\), so their marked classes
+are distinguished. On each tetrahedral word it is \(1/\sqrt2\).
+A traversal has suspension character \(1/2\) and lifts to a degree-one
+weight section. In the solvable hosts this follows by abelianization;
+in the icosahedral host a noncentral left component normally kills
+the perfect binary factor by commutators, and inversion kills the
+odd cyclic factor.
+
+At the corner between edges \(i\) and \(i+1\), let \(B_s,C_s\) be the
+outgoing and \(B_e,C_e\) the incoming endpoint half-turns in the
+positive cap coordinates. The boundary obeys \(B_s C_s C_e B_e=1\).
+The restoring relation is \((B_eB_s)^{a_i}=(C_sB_s)^{k_i}\), retaining
+both signed translations. Use the diagram push-off \(\lambda\) (no
+self-writhe) and ordinary meridian \(\mu\). At all five inputs, the
+meridian restores the group of the original spherical quotient.
+For the following six nonmeridional inputs the independent checker
+reads signed permutations for the original seven generators. It
+contracts a spanning tree and eliminates every generator in the
+resulting vertex stabilizer, proving exactness of the finite orders.
+It exhibits the two generating reflections whenever the order exceeds two.
+\[
+\begin{array}{c|c|c}
+ & \lambda-\mu & 2\lambda-\mu \\ \hline
+ T_{2,1} & C_2 & D_{18}\\
+ T_{1,5} & C_2 & \text{undecided}\\
+ I_3     & D_{30} & \text{undecided}\\
+ I_5     & \text{undecided} & \text{undecided}\\
+ I_5'    & C_2 & D_{14}
+\end{array}
+\]
+An untouched seam supplies an exceptional orbit of order two.
+The boundary functional has \(\alpha(\mu)=1\). Thus the first slope
+is admissible for \(\alpha(\lambda)=0\), and the second is admissible
+for both spin structures. Lemma~\ref{lem:dihedral} gives the stated
+smooth recognitions. The finite search tested every primitive pair
+\(p\lambda+q\mu\) up to sign with \(|p|,|q|\le6\) on one knot per
+input. The other 229 enumerations attained the cutoff of 600,000
+provisional rows. Their orders remain undecided by enumeration.
+The E05 return gives the strip coordinates, crossing starts and
+the admissibility rule in the second longitude convention.
+
+\paragraph{Prism handle presentations.}
+At \(n=3,5,7,9,11\), section surgery kills the stable letter in the
+prism semidirect product. Elementary word operations on the resulting
+relators give the abstract balanced pair \((ab^{-1},a^{-1})\). It
+admits a one-product Andrews--Curtis reduction up to signed basis and
+slot changes. On the punctured genus-two fibre construction the actual
+handle counts after the section cancellation are \((1,2,4,2,1)\).
+A geometric balance would require two further marked 2/3 cancellations.
+The E08 word replay checks only the abstract operations.
 
 \subsection{Reduction and descent}
 
@@ -1608,12 +1812,9 @@ Induction on \(\lvert G\rvert\), with Theorem~\ref{thm:fixed} for the
 cases of fixed type; this is Proposition~\ref{prop:endings}(c).
 \end{proof}
 
-Every reduction recorded above lowers the order: from \(816\) to
+For example, the recognized terminal orders decrease from \(816\) to
 \(6\) at \(n=17\), and from \(336\) to \(6\) and to \(8\) at \(n=7\).
-Whether reductions exist in general is open. When the exterior
-of \(\ell\) in \(S^3/G\) is hyperbolic, all but finitely many of its
-fillings are hyperbolic \cite{Thurston1980GeometryTopology}, so each
-knot offers finitely many spherical fillings. On the other hand the
+Whether reductions exist in general is open. Here the
 knot \(\ell\) may be any knot in the regular part that represents the
 image of the weight class in the orbifold group
 (Lemma~\ref{lem:generic}), and Proposition~\ref{prop:second-action}
@@ -1624,13 +1825,11 @@ each case a search over the knots of one explicit orbifold.
 \subsection{Problems}
 
 \begin{enumerate}
-\item Replay the candidate at orders seventeen and eleven, and
-determine for which odd \(n\) the longitude filling of the geodesic
+\item Beyond the marked replays at eleven and seventeen, determine for which odd \(n\) the longitude filling of the geodesic
 core has group \(S_3\).
-\item Find a reduction for one case of each of \(T\), \(I_3\), \(I_5\),
-\(I_5'\), or a reason why none exists. A family in which reduction is
-obstructed for a structural reason would be the most concrete
-candidate for an exotic sphere that this program has.
+\item Determine the unresolved spin labels on the first tetrahedral and
+icosahedral inputs, beginning with the \(I_5\) pair. A resource cutoff
+gives no obstruction to a different filling.
 \item Compute the surgery energy of Section~\ref{sec:geometry} on a
 case of fixed type and on \(P_{17}\).
 \item Extend the classification to hosts that are mapping tori of
@@ -1638,7 +1837,7 @@ flat, nilpotent and solvable three-manifolds, where the weight orbits
 are known \cite{Hillman2002FourManifolds,Hillman2010SolvableTwoKnots}.
 The hosts of the Cappell--Shaneson spheres carry no circle action, and
 the moves there are of a different kind.
-\item Give certificates and formal statements for the finite parts of
+\item Extend the exact finite certificates and formalize the statements of
 Theorem~\ref{thm:classification} and Lemma~\ref{lem:dihedral}.
 \end{enumerate}
 
@@ -1669,9 +1868,16 @@ embedding at \(k=1\) does not act freely. For \(I^*\times C_n\) with
 script and its output are in the repository under
 \texttt{papers/master-3/numerics/claude/spherical\_cases}. This is an
 exhaustive enumeration for the listed parameters and not a formal
-certificate. The group computations behind the candidate of
-Section~\ref{sec:status} are in the numerics of the program review of
-3~December 2026 and were not rerun.
+certificate. The exact E03 certificate in
+\texttt{papers/master-3/numerics/e03} uses a separate reader for
+4,539 signed-action rows over 17 inputs, including two controls.
+It covers cyclic, quaternion, tetrahedral and icosahedral fixed
+representatives, the five odd prisms from 3 through 11, both named
+tetrahedral inputs, \(I^*\times C_7\) and the specified terminals.
+The negative twisted control has eight nonidentity elements fixing
+points. This verifies group orders, normal closures, fixed points and
+marked classes for those inputs. The E04 hand replay separately
+identifies its geometric attaching maps.
 
 \bibliographystyle{unsrturl}
 \bibliography{references}

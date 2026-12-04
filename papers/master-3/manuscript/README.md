@@ -4,22 +4,22 @@
 
 | File | Role |
 | --- | --- |
-| [homotopy_four_spheres_by_cases.tex](homotopy_four_spheres_by_cases.tex) | *Homotopy four-spheres by cases: hosts, slopes and circle actions.* Working draft of 4 December 2026: 22 pages, 28 references, 1678 source lines. |
+| [homotopy_four_spheres_by_cases.tex](homotopy_four_spheres_by_cases.tex) | *Homotopy four-spheres by cases: hosts, slopes and circle actions.* Working manuscript, revised at B03 on 4 December 2026. The current build has 25 pages and 21 cited references. |
 
-**Status.** A first draft, written in one session for the author by Claude. Each result proved in it is a *working project theorem*: it has a written proof, no second reader has replayed it, and nothing is formalized. Statements from the literature are marked as *imports* where they are used, at the reading levels of the [source receipt](../../../references/claude/SOURCE_NOTES_MASTER_3_20261204.md). The machine checks are supporting evidence. The draft settles no case of unknown status and does not prove the conjecture. Its Section 1.4 lists every result with its label and the earlier statements it is close to.
+**Stage B revision.** The authorship and input hashes below describe the opening draft. A proof-blind reader reconstructed §§3–5. Six nonmeridional E05 presentations have independent exact group certificates. The revised status section gives the two native E04 closings, the coprime prism construction and six recognized T/I spin labels. Its analytic calibration gives small energy and a zero-free invariant pole field on a matched standard sphere. The [contest review](../reviews/B03_CONTEST_REVIEW_20261204.md) records the mathematical scope of each result and the [source crosswalk](../research-progress/handoffs/RETURN_E02.md) gives the original passages actually used.
 
 ## Contents
 
 | Section | Content | Label |
 | --- | --- | --- |
 | 2 | Formats, levels, and the three ways a classification can end: finite split, bound, descent | Formal |
-| 3 | Framings and spin structures; cases; the correspondence between cases and two-spheres in homotopy four-spheres; mapping tori and fibred two-knots | Working. Restates Hillman's framework. Gluck's theorem is an import |
-| 4 | Change of host: rotation, the three fillings, the spin filling theorem, the Gluck twist as a torus surgery | Working. Rotation, the three fillings and the corollary are known (Baykur and Sunukjian; Montesinos; Iwase). The spin filling theorem was not located in the sources read |
+| 3 | Framings and spin structures; cases; the correspondence between cases and two-spheres in homotopy four-spheres; mapping tori and fibred two-knots | Working. Hillman's knot-manifold framework; smooth boundary extension by Laudenbach–Poénaru |
+| 4 | Change of host: rotation, the three fillings, the spin filling theorem, the Gluck twist as a torus surgery | Working. The marked rotation and parity statements were replayed. Baykur–Sunukjian and Iwase give primary comparisons; the Montesinos matrix crosswalk is open |
 | 5 | Circle actions: equivariant surgery on an orbit, recognition, hosts over the Dehn fillings of the orbit orbifold, dihedral and cyclic terminals, a second action | Working, on the imported classification of circle actions. The mechanism is that of the repository's E76 and of Jabłonowski's preprint |
-| 6 | Spherical cases: fixed points of quaternion pairs, the weight criterion, fixed type is standard, the classification table, the prism family, what a dihedral or cyclic filling means | Working, on Hillman's list of groups and the classification of free linear actions. Machine check at small parameters |
-| 7 | Spherical hosts are conformally flat with positive scalar curvature; every spherical case has a positive Yamabe class; no conformally flat metric extends the host metric; two problems for the tools of the first and second masters | Working, on Gromov and Lawson and on Kuiper |
+| 6 | Spherical cases: fixed points of quaternion pairs, the weight criterion, fixed type is standard, the classification table, the prism family, what a dihedral or cyclic filling means | Working on the specified models. Hillman gives the abstract group list. E03 certifies its finite range |
+| 7 | Spherical hosts are conformally flat with positive scalar curvature; every spherical case has a positive Yamabe class; strict positivity on holonomy-bearing exteriors; matched energy and pole calibration | Working, with the Gromov–Lawson surgery import and a local holonomy argument |
 | 8 | Status of the free families, reduction and descent, problems, limits | Status at the level of each source |
-| Appendix A | The supporting enumeration | Machine check |
+| Appendix A | The opening floating enumeration and the E03 exact checks | Finite tests and certificates |
 
 ## Statements corrected while the draft was written
 
@@ -33,7 +33,7 @@ The manuscript is registered in the build tool as `master-3`, at the author's in
 
 The [reading copy (PDF)](../../../output/pdf/master-3/homotopy_four_spheres_by_cases.pdf) goes under `output/pdf/master-3/`, which git ignores. The bibliography is the repository's [references.bib](../../../references/references.bib) with the style `unsrturl`, as in the other manuscripts.
 
-The author's computer lacks that style (entry 27 of the [list of traps](../../../AVOID.md)), and there the tool stops at the bibliography step for this manuscript as it does for the others. On 4 December 2026 the tool was therefore run in the session's cloud workspace, on copies of the tool, the source and the bibliography with the hashes below. It ended with status 0 and printed `BUILT` for a PDF of 22 pages. A direct `latexmk` run with the same flags reported no undefined reference, no undefined citation and no overfull box.
+The Stage B revision built locally with the installed TeX Live 2023 copy of the style. A separate clean latexmk run had no undefined cross-reference or citation, no LaTeX warning and no overfull box. The following hashes describe the earlier M0 build, when the setup environment required a separate cloud run.
 
 | Input or output | SHA-256 prefix |
 | --- | --- |

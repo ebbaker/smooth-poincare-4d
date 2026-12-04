@@ -14,7 +14,7 @@ The scientific master now has an attained minimizer for its rigidity question co
 
 ## Verification at issue
 
-The pinned Lake build completed 11,309 jobs. The public E47/E48 type and axiom transcript reproduced byte for byte. The print and web builds contain all eight new open problems, and every problem maps to an owner, a source statement and a proposed public declaration in the plan. All fifteen numbered overview, plan and baseline files from Editions 01–05 match the intake commit. [Verification receipt](../research-progress/handoffs/ED06_SETUP_INPUTS_20261126.md) · [Web chapter](../../blueprint/web/sec-ed06.html) · [Print blueprint](../../blueprint/print/print.pdf)
+The pinned Lake build completed 11,309 jobs. The public E47/E48 type and axiom transcript reproduced byte for byte. The print and web builds contain all eight new open problems, and every problem maps to an owner, a source statement and a proposed public declaration in the plan. All fifteen numbered overview, plan and baseline files from Editions 01–05 match the intake commit. [Verification receipt](../research-progress/handoffs/ED06_SETUP_INPUTS_20261126.md) · [Chapter source](../../blueprint/src/edition_six_rigidity_and_suppliers.tex) · [Local blueprint build](../../blueprint/README.md#local-builds)
 
 The repository navigation check passed. Its optional historical import comparison flags the Investigation 01 chiral-evolution manuscript and its local PDF against their original imported hashes. The tracked source matches the intake commit. Separately, nine of ten fresh manuscript builds matched their local PDF page text exactly. The immersed-construction comparison differs in two bibliography dates. [Original import manifest](../../../IMPORT_MANIFEST.json)
 

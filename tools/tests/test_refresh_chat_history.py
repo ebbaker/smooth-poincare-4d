@@ -395,16 +395,18 @@ class RefreshTests(unittest.TestCase):
                 self.assertEqual(self.entry()['message_count'], 3 + offset)
                 self.assert_registry_integrity()
 
-    def test_second_formalization_series_registration_is_discoverable(self):
-        folder = self.repo / 'formalization/investigations-2/01_fixture/chat-histories'
-        folder.parent.mkdir(parents=True)
-        self.history.rename(folder)
-        self.history = folder
-        self.append()
-        self.assertEqual(self.refresh()['status'], 'refreshed')
-        self.assert_registry_integrity()
-        with self.assertRaisesRegex(REFRESH.HistoryError, 'already registered'):
-            self.refresh(history_dir=HISTORY_REL, title='Duplicate must not be created')
+    def test_numbered_formalization_series_registrations_are_discoverable(self):
+        for series in (2, 3):
+            with self.subTest(series=series):
+                folder = self.repo / f'formalization/investigations-{series}/01_fixture/chat-histories'
+                folder.parent.mkdir(parents=True)
+                self.history.rename(folder)
+                self.history = folder
+                self.append(seconds=10 + series)
+                self.assertEqual(self.refresh()['status'], 'refreshed')
+                self.assert_registry_integrity()
+                with self.assertRaisesRegex(REFRESH.HistoryError, 'already registered'):
+                    self.refresh(history_dir=HISTORY_REL, title='Duplicate must not be created')
 
     def test_root_registration_prevents_second_registration_in_branch(self):
         destination = self.repo / 'chat-histories'

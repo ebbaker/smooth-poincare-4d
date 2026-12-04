@@ -1,0 +1,75 @@
+# SP4-M3-E08 r1 · Prism presentations and the standing AC graph
+
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. The issued E packet specifies `gpt-6.2-sol/ultra`. The independently served variant and effort are unavailable in the helper view. Baseline `2eb438a31d7d`, issue blob `1f7285d49ac6`, frozen third-master TeX SHA-256 `9903021e26674114` (§§3 and 6, recovered from the baseline). E03 supplies the verified finite identifications of the marked actions. [Issue](ISSUE_E08.md) · [Prior prediction](../REGISTER.md#b01-decision-and-prior-predictions--4-december-2026) · [E03](RETURN_E03.md) · [TeX](../../manuscript/homotopy_four_spheres_by_cases.tex)
+
+For \(n=3,5,7,9,11\), both spin closures yield the same trivial fundamental group. The group presentation yields an abstract balanced rank-two tuple and a one-product reverse-checked Andrews–Curtis path. A smooth punctured-fibre construction gives an actual four-dimensional presentation with two generators, four relators and two 3-handles after the section cancellation. An identification of a balanced presentation of the marked prism with that construction remains open in this packet. ACP's standing numerical comparisons are rooted at other presentations. Its signed-word interpreter and CERT's product rule both verify the specified abstract path.
+
+## The marked group and section surgery
+
+Use the oriented unit quaternions \(S^3\), with \((l,r)\) acting by \(q\mapsto lqr^{-1}\) and common sign factored out. Write \(a=(i,1)\), \(b=(j,1)\), \(c=(1,e^{2\pi i/n})\), \(g=(\omega,j)\), \(\omega=(1+i+j+k)/2\). The map \(Q_8\times C_n\to SO(4)\) on these generators is injective since \(n\) is odd. Its image acts freely. Of the right real parts, none equals zero or \(-1\), and \(+1\) occurs only at the identity. The left real parts are \(0,\pm1\). Thus \(M_n=S^3/K_n\), \(K_n=Q_8\times C_n\), has this deck group. The quotient \(G_n/K_n\) has order six by E03 and §6, so the marked translation lift is \(t=(g,1/6)\). The real translation shows \(\langle t\rangle\cap K_n=1\) and every deck transformation of \(S^3\times\mathbb R\) has the unique form \(k t^m\). For the conjugation convention \(t h t^{-1}=\theta(h)\),
+\[
+\pi_1(W_n)=K_n\rtimes_\theta\mathbb Z,\qquad
+\theta(a)=b,\quad\theta(b)=ab,\quad\theta(c)=c^{-1}.
+\]
+The first two identities follow from the \(i,j,k\) cycle under \(\operatorname{Ad}_\omega\), the last from \(j e^{i\alpha}j^{-1}=e^{-i\alpha}\). The finite image \(g^6\) equals \((-1,1)\) in \(SO(4)\). The lifted \(t\) is infinite and has no power relator. The other marked \(K_n\)-conjugacy class has representative \((-\omega,j)\), with the same conjugation action on \(K_n\).
+
+In the order used below, a presentation of the host is
+\[
+\left\langle a,b,c,t\ \middle|\
+a^2b^{-2},\ bab^{-1}a,\ c^n,\ [a,c],\ [b,c],\
+tat^{-1}b^{-1},\ tbt^{-1}(ab)^{-1},\ tct^{-1}c
+\right\rangle ,
+\]
+where \([a,c]=aca^{-1}c^{-1}\). The first two words present \(Q_8\): they imply \(a^2=b^2\) is central and \(a^4=b^4=1\), so at most eight normal forms \(a^i b^j\) with \(0\le i<4\), \(0\le j<2\) remain. The quaternion assignment realizes all eight. The next three relations give the commuting cyclic direct factor.
+
+Section surgery adds the relator \(t\). Indeed, removing the section leaves \(\pi_1\) unchanged by general position, and van Kampen for \(D^2\times S^2\) kills the generator of the common \(S^1\times S^2\). Twisting the normal framing preserves this generator, with the chosen positive base orientation. Algebraic generator elimination using \(t\) leaves
+\[
+(a^2b^{-2},\ bab^{-1}a,\ c^n,\ [a,c],\ [b,c],\ ab^{-1},\ a^{-1},\ c^2)
+\quad\text{in }F(a,b,c).
+\]
+In particular the same argument works at the multiples of three, where the singular set of the auxiliary orbit orbifold has a different analysis. That orbifold analysis is unused here.
+
+## Reversible algebraic reductions
+
+Put \(n=2k+1\). Right multiply the \(c^n\) slot by the inverse \(c^2\) slot \(k\) times to get \(c\). Right multiply the \(c^2\) slot by the inverse of the new \(c\) slot twice to turn it into the empty word. The other monodromy slots now give the balanced rank-three tuple \((ab^{-1},a^{-1},c)\), with the other fibre slots consequences of it. To exhibit their removal algebraically, invert \(a^{-1}\), multiply \(ab^{-1}\) on the right by \(a^{-1}\), conjugate the result by \(a^{-1}\), and invert. The three surviving slots read \(b,a,c\). Reduce each remaining fibre word from the right by the repeatedly appropriate signed one-letter slot. Every relator move up to this point is reversible at fixed generator and slot counts. Inverse steps are reverse order, with the opposite multiplication or conjugation and with each inversion self-inverse. There are five empty relator slots. Deleting empty relator slots preserves the group and changes the presentation complex.
+
+For a balanced start with the \(c\) slot already isolated, discard the five redundant fibre and cyclic slots before the one-letter reductions of \(a,b\), then remove the generator \(c\) with its own relator. This is a paired algebraic stabilization in reverse. In the ordered basis \(x=a,y=b\), the resulting tuple is \((x y^{-1},x^{-1})\). In ASCII notation with upper case the inverse, a fixed based ledger is
+
+```text
+(xY,X) -> (yX,X) -> (yX,x) -> (y,x) -> (x,y).
+```
+
+The first two moves invert the indicated slots, the third right multiplies the first by the second, and the last interchanges slots. The inverse interchanges first and reverses the product by using \(x^{-1}\) as multiplier, then reverses both inversions. For the signed cyclic graph the endpoints are `(X,Xy)` and `(X,Y)`, with total cyclic height three. The first has a length-two relator and the second has two length-one relators, so they are distinct vertices, and the exact product distance in that graph is one.
+
+| \(n\) | \(k\) | Reversible moves on the eight-slot tuple in each direction, with signed products counted as single moves | Abstract balanced result |
+| ---: | ---: | ---: | --- |
+| 3 | 1 | 23 | Same rank-two path, height 3, one product |
+| 5 | 2 | 24 | Same rank-two path, height 3, one product |
+| 7 | 3 | 25 | Same rank-two path, height 3, one product |
+| 9 | 4 | 26 | Same rank-two path, height 3, one product |
+| 11 | 5 | 27 | Same rank-two path, height 3, one product |
+
+## Handle origin and the missing attachments
+
+There is a genus-two Heegaard decomposition of \(M_n\) in this model. Use the right Hopf map \(q\mapsto q i q^{-1}\), with base the unit imaginary sphere. The left \(Q_8\) induces the three half turns about the coordinate axes and the right \(C_n\) is along the fibres. After factoring out the generic fibre kernel \(\langle -1,C_n\rangle=C_{2n}\), the quotient base is a sphere with three cone points of multiplicity two from the three pairs of axis endpoints. The preimage of each cone disk is a fibre solid torus. The regular part is \(P\times S^1\), for \(P\) a pair of pants, since the circle bundle over \(P\) is trivial. Join two of the three solid tori by a thin 1-handle along an arc joining their two boundary components in \(P\times\{\mathrm{pt}\}\). Their union is a genus-two handlebody. In its complement, cutting the base along that arc gives an annulus \(A\). The complement before gluing the third solid torus is \(A\times S^1\) with one 1-handle. To see the added handle, delete a small rectangle about the arc during a small interval of the circle factor. During the complementary interval that same rectangle times the interval is a 1-handle attached along its two long sides to \(A\times S^1\). Filling the boundary torus corresponding to the third hole of \(P\) gives a solid torus with that 1-handle. This proves the genus-two decomposition in the smooth category after rounding the corners. The noncyclic deck group also excludes genus zero or one. Puncture an interior ball and use the corresponding fibre \(F_n\) with handles of counts \((1,2,2)\).
+
+As in §3, fix the ball and its collar in a representative of the section monodromy, and use the punctured-fibre mapping torus for the exterior. For its handle decomposition take one fibre sector \(F_n\times I\), with counts \((1,2,2)\). Glue the second sector using both ends. A fibre handle of index \(j\) in the second sector gives an index \(j+1\) handle relative to the two end fibres. Its core is the old core times the base interval, with the two ends included in the attaching region. The relative counts are therefore one 1-handle, two 2-handles and two 3-handles. The 1-handle from the fibre 0-handle is the stable handle. The 2-handles of the first sector are the two fibre relators in its Heegaard generators. Those of the second sector impose the two based monodromy relations, by traversing the stable handle, a fibre generator, the inverse stable handle and the inverse monodromy image. This gives a geometric source of relators, in the Heegaard basis.
+
+The surgery cap \(D^2\times S^2\) contributes a relative 2-handle followed by a relative 4-handle. Its first attaching core is the section push-off. Choose the basepoint for the stable handle inside the fixed fibre collar and the push-off corresponding to it on the boundary. The product arc through the second sector meets the stable 1-handle's belt once, giving a 1/2 cancellation. For the framing twist one can take the push-off at a fixed pole of the normal \(S^2\) rotation, so the core and the single geometric passage are the same. The cap framing can change with the spin structure. The full counts and the resulting geometric presentation are
+\[
+(h_0,h_1,h_2,h_3,h_4)=(1,3,5,2,1)\ \longrightarrow\ (1,2,4,2,1).
+\]
+
+For this decomposition, obtaining a balanced presentation by deletion of two 2-handles requires two cancelling 2/3 pairs. That requires the attaching spheres of the 3-handles in the boundary after the 2-handles, arranged to meet the designated 2-handle belt circles geometrically once. The algebraic empty-slot deletion supplies no such spheres. The explicit \(a,b,c\) relators above describe the marked group, and their algebraic simplifications do not identify the framed circles of this Heegaard-basis construction. Realizing the rank-three or rank-two tuple in a five-dimensional \(0,1,2\)-handlebody would use the usual five-dimensional slide and cancellation hypotheses. Using its boundary to recognize a prism closure would additionally require a diffeomorphism identifying that boundary with the chosen closure and carrying any retained marking. To lift the paired \(c\)-elimination on a marked four-dimensional diagram one would likewise need a matched attaching circle and belt with the geometric cancellation condition. [ACP dimensional scope and role of 3-handles](../../../investigations-2/14_andrews_curtis_and_handle_presentations/research-overview/OVERVIEW.md) · [Five-dimensional realization and markings](../../../investigations-2/14_andrews_curtis_and_handle_presentations/manuscript/realization.tex)
+
+## Owner controls and standing limits
+
+The prediction in the master register was that the enumeration has restricted inputs and triviality of the group would be insufficient for intake. ACP's numerical-work record directs fixed word graphs and ledgers to CERT. Its own ACS-E02 based checker has its fixed tag-168 Miller–Schupp input and the recorded external receipts. That control ran before the prism ledger. It reproduced all 486 saved states in the two forward and two inverse ledgers, the twelve specified splice misses and the \(\mathbb F_{11}\) traces \((2,1,0)\). Then its elementary interpreter accepted the specified prism word path and its inverse. [ACP numerical scope](../../../investigations-2/14_andrews_curtis_and_handle_presentations/numerics/README.md) · [ACS-E02 owner replay](../../../investigations-2/14_andrews_curtis_and_handle_presentations/02_six_product_paths/numerics/e02_native_replay.py) · [Fixed E08 replay](../../numerics/e08/replay.py)
+
+The standing CERT-E16 whole-pair graph uses rank two, one fixed free basis, relator classes modulo conjugation, inversion and interchange, and one product by a signed conjugate per edge. The registered executable hardcodes source `(XyyxYYY,YxxyXXX)` and the signed-generator images of AK(3) `(xyxYXY,xxxYYYY)`. It offers its own `--self-test` and its frozen sweep. The self-test passed before intake and checks the reverse edge using a nonempty connector at height seven. The attempt to pass the prism words `xY x` to the unmodified executable returned usage and exit code 2. The registered inclusive height schedule is 18, 20, 22, 24, 26, 28, at most 100,000 discoveries per level and 200 seconds across the sweep. The archived run exhausted 18, 20 and 22, hit the state cap at 24, and did not start 26 or 28. These are bounds for its recorded endpoints. A temporary call to the existing E16 local edge checker `emits` verified the specified prism edge in each direction at height three, with an empty connector and no breadth-first traversal. [Owner graph, bounds and receipt](../../../investigations-2/05_certificates/notes/E16_N2_CONJUGACY_HEIGHT.md) · [Owner graph code](../../../investigations-2/05_certificates/numerics/e16_n2_height.cpp)
+
+The later E27 independent driver also has a general `--fixed height held source target` mode for a single canonical held class with rank-two words. For the abstract pair, `--fixed 3 X xY y` meets its input format and the displayed edge is in that held graph. Its prefix routine carries a 100,000-discovery limit and a 360-second deadline in addition to the chosen height. This mode was inspected and left unrun for the prism, as it would invoke a new enumeration. E27's recorded interleaved comparison is for \(P_1\) and AK(3), with respective raw inclusive bounds 26 and 24 and per-side caps of 250,000 states, 15,000,000 emissions and 175 seconds. Those recorded runs do not include the prism. The eight-slot group tuple and the native four-relator geometric presentation are outside the input type of both rank-two graphs. [E27 driver](../../../investigations-2/05_certificates/numerics/e27_graph_replay.cpp) · [E27 recorded comparisons and bounds](../../../investigations-2/05_certificates/reviews/E27_INTERLEAVED_AND_HELD_REPLAY_20261129.md)
+
+Reproduction from the repository root is `python3 -B papers/master-3/numerics/e08/replay.py` (Python 3.10.0). File SHA-256 prefixes are `ff67406f3ec4` for the ACS interpreter, `98de70fc8255` for E16 and `5dd98d56e736` for E27. The E16 self-test and temporary edge call used Apple Clang 15.0.0. The latter included the preserved owner source with its `main` renamed, giving an unused entry-point return warning. The actual edge routine and control both completed. No search campaign was started.
+
+For ACP and CERT, the finite return is the shared abstract path and signed replay at these five orders. For the geometric owner, the remaining input is an identification of a marked balanced realization or the two actual 2/3 cancellations in the punctured-fibre decomposition. This packet changes no smooth recognition status.

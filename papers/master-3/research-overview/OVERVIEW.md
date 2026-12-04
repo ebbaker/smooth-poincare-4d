@@ -1,6 +1,6 @@
 # Research overview — Third master
 
-4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. The [register](../research-progress/REGISTER.md) alone owns live status. Evidence words: *import* (a published theorem, at the reading level the [reference index](../references/README.md) gives), *working project theorem* (proved in the draft, not replayed), *certificate* (a finite statement checked by a script), *heuristic*, and *Repo* (a statement of another part of the repository, with its own status).
+4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. The [register](../research-progress/REGISTER.md) alone owns live status. Evidence words: *import* (a published theorem, at the reading level the [reference index](../references/README.md) gives), *working project theorem* (supported by a written argument, with replay status recorded separately), *certificate* (a finite statement checked by a script), *heuristic*, and *Repo* (a statement of another part of the repository, with its own status).
 
 ## 1. Frame and question
 
@@ -15,9 +15,9 @@ All manifolds are smooth, oriented and connected.
 - A **host** is a closed four-manifold \(V\) with \(\chi(V)=0\) whose fundamental group is the normal closure of one element. A **weight class** \(\gamma\) is the conjugacy class of such an element, up to inversion.
 - A **case** is \((V,\mathfrak s,\gamma)\) with \(\mathfrak s\) one of the two spin structures of \(V\). Its sphere \(\Sigma(V,\mathfrak s,\gamma)\) is the spin surgery on a circle in \(\gamma\). Changing \(\mathfrak s\) is the Gluck twist.
 - A **spherical case** is given by a finite subgroup \(G\subset SO(4)\) whose commutator subgroup acts freely on \(S^3\), and a normal generator \(g\) of \(G\); its host is \(S^3\times_GS^1\). It is of **fixed type** if \(g\), multiplied by an element of finite order on a closed one-parameter subgroup of the centralizer of \(G\), has a fixed point, and of **free type** otherwise.
-- *Format*, *level*, *class* and the status of a case are as in the [README of the third series](../../investigations-3/README.md). The spherical cases form a format with size \(\lvert G\rvert\) and finite levels. It is not exhaustive.
+- *Format*, *level*, *class* and the status of a case are as in the [README of the third series](../../investigations-3/README.md). The spherical cases form a format with size \(\lvert G\rvert\) and finite levels. Exhaustivity of its map to smooth sphere types is open.
 
-## 3. What is inherited
+## 3. What was inherited at setup
 
 | Input | Use | Evidence level |
 | --- | --- | --- |
@@ -30,12 +30,14 @@ All manifolds are smooth, oriented and connected.
 | The first master: entry into the positive Yamabe band of chiral Weyl energy below \(8\pi^2\), and recognition there | The entry question, asked on explicit cases | Repo; both halves open |
 | The second master: pole forms, and recognition of \(S^4\) from a zero-free one | The pole question, asked on explicit cases | Repo; recognition replayed, existence open |
 
+The [Stage A source crosswalk](../research-progress/handoffs/RETURN_E02.md) and [marked prism replay](../research-progress/handoffs/RETURN_E04.md) give the subsequent reading and replay levels.
+
 ## 4. What the first draft adds
 
 All of this is working project theorem unless marked; attributions are in the manuscript.
 
 1. *Section 3.* Cases correspond to two-spheres in homotopy four-spheres; the framing of the surgery is the spin structure of the host.
-2. *Section 4.* Rotation: a circle surgery on a torus surgery does not depend on which of two slopes is filled first. Three fillings: the result depends on a class modulo two. Spin form: the sphere is the unique spin filling, and every spin Dehn filling along the lattice of the curve is a host. Corollary: the Gluck twist is a torus surgery.
+2. *Section 4.* Rotation: a circle surgery on a torus surgery does not depend on which of two slopes is filled first. Three fillings: the result depends on a class modulo two. Spin form: when the boundary functional is nonzero on the slope lattice, the sphere is the unique spin filling, and every spin Dehn filling along the lattice of the curve is a host. Corollary: the Gluck twist is a torus surgery.
 3. *Section 5.* Equivariant surgery on an orbit for both framings; recognition; transverse circles and hosts over the Dehn fillings of the orbit orbifold; the dihedral and cyclic terminal cases; a second circle action after a twist through a singular disk, which serves the other spin structure on slopes with odd longitude coefficient.
 4. *Section 6.* Classification of spherical cases: fixed type is standard; the free type consists of the families P, T, I3, I5 and I5′. Machine check at small parameters in the [numerics](../numerics/README.md); it is not an independently checked certificate.
 5. *Section 7.* Spherical hosts are conformally flat with positive scalar curvature; every spherical case has a positive Yamabe class; its chiral energy is the energy of the surgery region.
@@ -60,7 +62,7 @@ The author's instruction of 4 December: the tools built elsewhere in the reposit
 ## 6. Reasons the frame may fail
 
 - The circle format is exhaustive only trivially: the host of the trivial knot is \(\Sigma\#(S^1\times S^3)\). A class of hosts with structure reaches the spheres that contain a two-knot of that kind and no others.
-- Sections 3 to 5 may contain nothing that is not in Montesinos, Iwase, Baykur and Sunukjian, Hillman, Plotnick and Suciu, and Jabłonowski. Plotnick and Suciu was not read. The draft claims the organization and the division into fixed and free type until the sources are read in full.
+- Sections 3 to 5 may contain nothing that is not in Montesinos, Iwase, Baykur and Sunukjian, Hillman, Plotnick and Suciu, and Jabłonowski. The subsequent primary reading of Plotnick and Suciu identifies their meridional automorphism types. Going from those to marked embedded linear representatives requires its own argument.
 - The reductions found so far are exceptional fillings of knot exteriors in orbifolds. They may be sporadic, and the families T and I may have none.
 - The energy and pole questions of Section 5 may be no easier on explicit cases than in general. Both tools have so far recognized no input, and their local models hold on the controls.
 - A classification of spherical cases settles a small part of the conjecture.

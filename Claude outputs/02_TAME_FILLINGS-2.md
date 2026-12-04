@@ -1,6 +1,6 @@
 # SP4-QTF · Sole progress register for tame fillings
 
-1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic, model `claude-fable-5-2`, Cowork session, reasoning effort max as configured, no subagents). This register tracks task family **SP4-QTF** only. The [SP4-QAF register](REGISTER.md) remains the sole register of its family. Baseline `9cef4638` plus this session's uncommitted files. [Overview](../research-overview/02_TAME_FILLINGS.md) · [Plan and task specifications](../research-plan/02_TAME_FILLINGS.md) · [Activation prompt](../continuation-notes/claude/CONTINUATION_20261201.md)
+1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic, model `claude-fable-5-2`, Cowork session, reasoning effort max as configured, no subagents). This register tracks task family **SP4-QTF** only. The [SP4-QAF register](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/research-progress/REGISTER.md) remains the sole register of its family. Baseline `9cef4638` plus this session's uncommitted files. [Overview](02_TAME_FILLINGS.md) · [Plan and task specifications](02_TAME_FILLINGS-1.md) · [Superseding handoff for the QTF activation prompt](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/continuation-notes/claude/CONTINUATION_20261201.md#status-boundary)
 
 **Status.** Set up, not activated. No round has run. The lead selected by the author is the sole writer from activation on. Until then nothing below is a result of this family: the entries under "Evidence brought to the opening" were produced in the setup session and are working statements without replay.
 
@@ -8,12 +8,12 @@
 
 | Input | Scope and first missing implication |
 | --- | --- |
-| Manuscript §8.1, Proposition 8.1 | Working. The constructions and tests of §§2–4 hold on integral homology four-spheres; with nontrivial group no marked filling exists. Missing: a non-author replay. [Note, §2](../notes/claude/RIGID_AND_FLEXIBLE_AT_THE_SECOND_PUNCTURE_20261201.md) |
+| Manuscript §8.1, Proposition 8.1 | Working. The constructions and tests of §§2–4 hold on integral homology four-spheres; with nontrivial group no marked filling exists. Missing: a non-author replay. [Note, §2](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/notes/claude/RIGID_AND_FLEXIBLE_AT_THE_SECOND_PUNCTURE_20261201.md) |
 | Manuscript §8.2, Proposition 8.2, Theorem 8.3, Corollary 8.4 | Working, from imports already used by the parent. No weakly convex cut; a contact cut is tight and fills; actions of invariant measures. Missing: replay; primary reading of two imports (McDuff 1991, Kronheimer–Mrowka 39.1.2), which were taken from secondary statements |
 | Manuscript §8.3, Proposition 8.5, Corollary 8.6 | Working, with a numerical check of the construction on three random forms. Missing: replay; the scale-covariant version |
 | Manuscript §8.4, Proposition 8.7 | Working. Members with an exact Lagrangian torus do not fill at cuts that leave the torus outside. Missing: replay |
 | Manuscript §8.5, Propositions 8.8 and 8.10, Corollary 8.9 | Working, from Sullivan's theorem as stated by Cattalani. Tame filling if and only if no compact cycle; convexity; cycles pass through \(q\). Missing: replay; the converse of 8.10 |
-| [Review of 08/02](../reviews/claude/REVIEW_02_QUATERNIONIC_ANNULAR_FILLINGS_20261201.md) | Assessment of rounds R01 to R48 of SP4-QAF. Its recommendations are entered in that family's register as proposals for its lead |
+| [Review of 08/02](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/reviews/claude/REVIEW_02_QUATERNIONIC_ANNULAR_FILLINGS_20261201.md) | Assessment of rounds R01 to R48 of SP4-QAF. Its recommendations are entered in that family's register as proposals for its lead |
 
 ## Seeded contests
 
@@ -27,7 +27,7 @@ Predictions are those of the setup session and are to be confirmed or replaced b
 
 ## Queue
 
-All readiness presupposes activation by the author. Specifications, scopes and escalation are in the [plan](../research-plan/02_TAME_FILLINGS.md#tasks).
+All readiness presupposes activation by the author. Specifications, scopes and escalation are in the [plan](02_TAME_FILLINGS-1.md#tasks).
 
 | ID | State | Assignment |
 | --- | --- | --- |
@@ -57,4 +57,4 @@ For each executed round: dated identifier; owners and the model and effort actua
 
 ## Milestones
 
-Section 8 replayed; QTF-K1 decided; the certificate format validated or retired; a statement of QTF-K3 that fails on both controls for a named reason. Each is reported when it occurs and entered in [`DRAFT_HISTORY.md`](../DRAFT_HISTORY.md).
+Section 8 replayed; QTF-K1 decided; the certificate format validated or retired; a statement of QTF-K3 that fails on both controls for a named reason. Each is reported when it occurs and entered in [`DRAFT_HISTORY.md`](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/DRAFT_HISTORY.md).

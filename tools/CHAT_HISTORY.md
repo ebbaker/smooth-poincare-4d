@@ -91,7 +91,8 @@ python3 tools/refresh_chat_history.py --thread-id ACTUAL_THREAD_ID
 An unregistered chat is skipped; `skipped_unregistered` is not a capture.
 Automatic registration lookup covers the repository-root history folders,
 `chat-histories/early-chats`, and the history folders under `papers/`,
-`formalization/investigations/`, and `formalization/investigations-2/`.
+`formalization/investigations/`, `formalization/investigations-2/`,
+and `formalization/investigations-3/`.
 Check for an existing registration before importing.
 Verify the returned success status and the registry's recorded counts,
 source/configuration metadata, sizes and hashes. Hashes establish byte

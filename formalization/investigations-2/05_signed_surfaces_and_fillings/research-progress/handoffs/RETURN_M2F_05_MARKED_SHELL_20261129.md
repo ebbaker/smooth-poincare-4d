@@ -23,7 +23,7 @@ product of the three-dimensional Euclidean model and the one-dimensional
 half-space model with the four-dimensional half-space model.
 [Implementation](../../../../SmoothPoincare/MasterTwo/MarkedShellTransport.lean) ·
 [Reviewed radial diffeomorphism](../../../../SmoothPoincare/MasterTwo/SmoothReflectedRadial.lean) ·
-[Pinned embedding composition](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/SmoothEmbeddingLocalDiffeomorph.lean)
+[Pinned embedding composition](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/SmoothEmbeddingLocalDiffeomorph.lean)
 
 The complement boundary pulls back to the product slice $t=0$ in the
 selected atlas. The transported map has exact source boundary preimage and
@@ -48,7 +48,7 @@ $(y/\lVert y\rVert,1-\lVert y\rVert)$. Smoothness holds through the
 outer boundary. The two shell types use the charts inherited from the
 actual closed ball and the product, respectively.
 [Polar diffeomorphism](../../../../SmoothPoincare/MasterTwo/MarkedShellTransport.lean#L200) ·
-[Pinned closed-ball charts and boundary](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/ClosedBall.lean)
+[Pinned closed-ball charts and boundary](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/ClosedBall.lean)
 
 Given an embedded $f$ in the standard closed ball, strict radial clearance
 $r<\lVert f(x)\rVert$ for every source point puts it in that shell.

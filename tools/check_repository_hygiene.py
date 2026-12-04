@@ -48,13 +48,31 @@ def files(root):
         relative = path.relative_to(root)
         if relative.parts[0] == 'smooth-poincare-4d-storage':
             continue
-        if (relative.parts[:2] in {('formalization', 'blueprint'), ('formalization', 'blueprint-2')}
+        if (relative.parts[:2] in {('formalization', 'blueprint'), ('formalization', 'blueprint-2'),
+                                   ('formalization', 'blueprint-3')}
                 and relative.parts[2:3] in {('print',), ('web',)}):
             continue
         if any(part in {'.git', '.lake', '__pycache__', '.venv', '.chat-history-transaction'} for part in relative.parts):
             continue
         if path.is_file():
             yield path
+
+def markdown_prose(text: str) -> str:
+    """Return lines outside fenced code blocks for the Markdown link check."""
+    prose = []
+    fence = None
+    for line in text.splitlines(keepends=True):
+        marker = re.match(r'^ {0,3}(`{3,}|~{3,})(.*)$', line)
+        if fence is not None:
+            if marker and marker[1].startswith(fence) and not marker[2].strip():
+                fence = None
+        elif marker and (marker[1][0] == '~' or '`' not in marker[2]):
+            fence = marker[1]
+            prose.append('\n')
+        else:
+            prose.append(line)
+    return ''.join(prose)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -102,7 +120,7 @@ def main():
         if path.stat().st_size > 1024 * 1024 and rel not in local_only:
             errors.append('Tracked-source candidate exceeds 1 MiB: ' + rel)
         if path.suffix != '.md': continue
-        text = re.sub(r'^```[^\n]*\n.*?^```\s*$', '', path.read_text(), flags=re.M | re.S)
+        text = markdown_prose(path.read_text())
         for match in re.finditer(r'\[[^\]\n]+\]\((<[^>]+>|[^\s)]+)(?:\s+"[^"]*")?\)', text):
             link = match.group(1).strip('<>')
             parts = urlsplit(link)

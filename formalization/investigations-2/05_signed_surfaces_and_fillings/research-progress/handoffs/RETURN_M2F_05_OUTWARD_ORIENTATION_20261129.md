@@ -19,7 +19,7 @@ original coordinate-zero reflection $R$. The inverse uses the inverse of
 the existing radial diffeomorphism and takes its first component. The
 boundary-locus equation and the original chart's injectivity force the
 second component to be zero.
-[New module](../../../../SmoothPoincare/MasterTwo/ReflectedBoundaryOrientation.lean) · [Smooth radial return](RETURN_M2F_05_SMOOTH_RADIAL_20261129.md) · [Pinned intrinsic charts and smooth factorization](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/Boundary/SmoothMap.lean)
+[New module](../../../../SmoothPoincare/MasterTwo/ReflectedBoundaryOrientation.lean) · [Smooth radial return](RETURN_M2F_05_SMOOTH_RADIAL_20261129.md) · [Pinned intrinsic charts and smooth factorization](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/Boundary/SmoothMap.lean)
 
 ## Outward-first criterion
 
@@ -36,7 +36,7 @@ hyperplane in that exterior. The two chart differentials are invertible,
 so the derivative of the first coordinate is nonzero. The pinned
 directional derivative lemma proves strict positivity along $z$, and the
 opposite vector then has the required negative coordinate in the actual
-half-space chart. [Pinned directional derivative lemma](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Analysis/Calculus/LocalExtrema.lean)
+half-space chart. [Pinned directional derivative lemma](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Analysis/Calculus/LocalExtrema.lean)
 
 For every tangent basis $b$ of $S^3$ at $u$, let $T=d(\iota_\partial\circ j)_u$
 for the intrinsic boundary inclusion into the complement. The inherited
@@ -48,7 +48,7 @@ on the first vector contributes a second factor of $-1$. The orienting
 volume comparison uses `C.orientation_map_inclusion` and the positive
 chart hypothesis. The pinned sphere frame dictionary gives the final
 equivalence at every $u$.
-[Pinned inclusion orientation](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/SmoothBoundaryAtlas/Orientation.lean) · [Pinned sphere frame dictionary](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/SphereOutwardFrameDictionary.lean)
+[Pinned inclusion orientation](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/SmoothBoundaryAtlas/Orientation.lean) · [Pinned sphere frame dictionary](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/SphereOutwardFrameDictionary.lean)
 
 This is the outward-first criterion for the actual marked boundary. A
 bundled induced target `ManifoldOrientation` and a corresponding
@@ -56,7 +56,7 @@ bundled induced target `ManifoldOrientation` and a corresponding
 pinned reusable `normalFirstOrientation` contraction is specialized to
 ambient dimension three. Shell transfer, standard-ball return, genus
 nonemptiness and signed surface realization remain open.
-[Pinned normal-first contraction](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/BoundaryOrientationContraction.lean)
+[Pinned normal-first contraction](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/BoundaryOrientationContraction.lean)
 
 ## Pinned checks
 

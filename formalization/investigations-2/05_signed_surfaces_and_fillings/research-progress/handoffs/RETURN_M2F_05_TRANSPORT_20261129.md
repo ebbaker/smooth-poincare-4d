@@ -82,7 +82,7 @@ and the outward-first orientation proof at zero depth. In the ball chart
 the candidate inverse at coordinate $x$ is $(R(x/\|x\|),\|x\|-1)$.
 The Euclidean determinant supplies the reflection sign. The positive
 boundary mark requires combining it with the complement's inward radial
-direction in the induced orientation structure. [Pinned atlas](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/PuncturedBoundaryAtlas.lean)
+direction in the induced orientation structure. [Pinned atlas](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/PuncturedBoundaryAtlas.lean)
 
 Full E01 still requires shell transfer, a standard-sphere return with the
 specified mark, and genus realization and nonemptiness. The two checked

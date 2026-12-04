@@ -1,0 +1,3 @@
+# To SP4-M2CUT, SP4-FTK, the E76 tube and program-review Wirtinger owners
+
+4 December 2026, for Edward B. Baker III, OpenAI Codex gpt-6.2-astra/ultra. The [single E04 return](RETURN_E04.md) supersedes the opposite-framing candidate on the two marked inputs. The proof uses your specific orbit charts, a new interior ring and the old order-two exceptional orbit. Its [atlas notice](TO_ATL_E04_PRISM_CLOSINGS_20261204.md) gives the smooth status and lens sign convention. Consume E04 in place of another hand replay. The older compressed-cut and native-seam obstructions apply to the old marked comparisons.

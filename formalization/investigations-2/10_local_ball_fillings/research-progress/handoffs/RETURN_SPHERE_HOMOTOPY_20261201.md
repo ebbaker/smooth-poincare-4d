@@ -8,7 +8,7 @@ For an open set $U$ in a real normed space $E$, take a smooth real two-form fiel
 \[
  dK_x=\eta_{(x,1)}|_{E\times0}-\eta_{(x,0)}|_{E\times0}.
 \]
-The proof expands the alternating derivative of the closed two-form on $((0,1),(u,0),(v,0))$. This equates the spatial exterior derivative of the contracted one-form with the time derivative of the spatial two-form. Compact-parameter differentiation and the interval fundamental theorem then give the displayed sign. [Lean implementation](../../../../SmoothPoincare/QAF/SphereHomotopy.lean) · [Pinned compact differentiation](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Analysis/Integration/Measure/Parametric/FiniteIntegral.lean)
+The proof expands the alternating derivative of the closed two-form on $((0,1),(u,0),(v,0))$. This equates the spatial exterior derivative of the contracted one-form with the time derivative of the spatial two-form. Compact-parameter differentiation and the interval fundamental theorem then give the displayed sign. [Lean implementation](../../../../SmoothPoincare/QAF/SphereHomotopy.lean) · [Pinned compact differentiation](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Analysis/Integration/Measure/Parametric/FiniteIntegral.lean)
 
 This is a product-coordinate theorem. For a smooth rotation sweep on a Euclidean annulus, the closed product two-form to which it applies is the pullback of the ambient closed extension by the sweep. An intrinsic implementation on $\mathbb R\times S^3$ would additionally need the coordinate compatibility of the bundle-valued integral. The geometric sphere and Haar-logarithm construction is a separate supplier.
 

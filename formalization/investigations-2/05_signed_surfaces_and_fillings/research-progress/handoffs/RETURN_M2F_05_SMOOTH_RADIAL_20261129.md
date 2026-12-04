@@ -16,7 +16,7 @@ union is rewritten to the image of the original open unit ball, so the
 chosen `SmoothBoundaryAtlas` is on the original `c.Punctured`. Its charts
 are `C.toChartedSpace`, with smooth compatibility from `C.isManifold`.
 `reflectedPuncture_isBoundaryPoint_iff` checks the boundary locus in exactly
-these charts. [Pinned complement construction](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/PuncturedBoundaryAtlas.lean) · [Pinned chart compatibility](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/SmoothBoundaryAtlas.lean)
+these charts. [Pinned complement construction](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/PuncturedBoundaryAtlas.lean) · [Pinned chart compatibility](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/SmoothBoundaryAtlas.lean)
 
 The source is the metric unit sphere of Euclidean four-space in mathlib's
 three-dimensional sphere charts, times `[0,1)` in the pinned
@@ -29,7 +29,7 @@ partial-diffeomorphism transition from the radial chart to the chosen chart
 is smooth there, and the restricted target chart has the same coordinate
 value on the overlap. `contMDiff_reflectedPunctureRadialMap` then gives
 `ContMDiff` into the chosen half-space atlas at every point of the strip.
-[Lean proof](../../../../SmoothPoincare/MasterTwo/SmoothReflectedRadial.lean) · [Pinned radial chart](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/BallBoundaryCoordinates.lean) · [Pinned interval charts](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/HalfClosedInterval.lean)
+[Lean proof](../../../../SmoothPoincare/MasterTwo/SmoothReflectedRadial.lean) · [Pinned radial chart](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/BallBoundaryCoordinates.lean) · [Pinned interval charts](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/HalfClosedInterval.lean)
 
 ## Inverse and open image
 

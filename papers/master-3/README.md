@@ -6,6 +6,7 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 | --- | --- |
 | [Research overview](research-overview/OVERVIEW.md) | The frame, the objects, what is inherited with its evidence level, what the first draft adds, the tools of the earlier programs and where each acts on a case, and the reasons the frame may fail. |
 | [Research plan](research-plan/PLAN.md) | One ordered sequence of stages and tasks for the family `SP4-M3`, the three opening contests with predictions, and the closing rules. |
+| [Stage B review](reviews/B03_CONTEST_REVIEW_20261204.md) | Assessed working theorems, finite certificates and unresolved cases at B03. |
 | [Progress register](research-progress/REGISTER.md) | Sole live status for `SP4-M3`. |
 | [Manuscript](manuscript/README.md) | The first draft, *Homotopy four-spheres by cases: hosts, slopes and circle actions*, with the evidence level of each result. |
 | [Continuation](continuation-notes/CONTINUATION.md) | Status boundary, routing, exact inputs and the launch prompt. |
@@ -14,12 +15,12 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 | [References](references/README.md) · [Draft history](DRAFT_HISTORY.md) | Sources with inspection levels, and dated milestones. |
 | [Third series](../investigations-3/README.md) | The four supporting branches: case atlas, fibred two-knot spheres, census spheres, descent and bounds. |
 
-**What the first draft contains.** Its statements are working results of one session. None has been replayed or formalized.
+**What the first draft contains.** The following list describes the opening draft. For the corrected claim scopes, signed prism construction and bounded tests see the [sole register](research-progress/REGISTER.md).
 
 - *Cases.* The correspondence between cases and two-spheres in homotopy four-spheres, in spin form (Section 3). The framework is Hillman's.
 - *Change of host.* A circle surgery equals a torus surgery followed by a circle surgery on the new core; the result depends only on a class modulo two, so a framed torus with a marked curve carries exactly three fillings; in spin form the sphere is the spin filling and every spin Dehn filling is a host for it; the Gluck twist is a torus surgery (Section 4). These restate results of Baykur and Sunukjian, Montesinos and Iwase in one calculus.
 - *Circle actions.* A case whose loop is an orbit of a circle action is standard for both spin structures, by the imported classification of circle actions; a loop transverse to a fixed-point-free action gives a host over every admissible Dehn filling of the orbit orbifold (Section 5). The scheme is that of the repository's E76 and of Jabłonowski's preprint.
-- *Spherical cases.* Hosts that are mapping tori of spherical three-manifolds are classified by a finite group with a normal generator. All cases of fixed type are standard. The rest are five explicit families, among them the prism family that contains the order-17 object of the second master (Section 6). The list of groups is Hillman's.
+- *Spherical cases.* Hosts that are mapping tori of spherical three-manifolds are classified by a finite group with a normal generator. All cases of fixed type are standard. The displayed free models comprise five explicit families, among them the prism family that contains the order-17 object of the second master (Section 6). Hillman's abstract group list leaves a separate conjugacy question for linear embeddings.
 - *The tools of the earlier programs on these cases.* Spherical hosts are conformally flat with positive scalar curvature, every spherical case carries a positive Yamabe class, and its chiral energy is carried by the surgery region alone (Section 7). This puts the entry question of the first master on a finite list of explicit manifolds.
 
 **How the work is organized.** At the author's instruction of 4 December 2026 the research of the third series is led from this folder in one sequence, one task at a time. The four branches of the [third series](../investigations-3/README.md) hold supporting material and are not activated on their own. The author also asked that the tools built in the other parts of the repository be used on the cases, because they are the best chance of a result that is not already in the literature; Section 5 of the [overview](research-overview/OVERVIEW.md) and Stage B of the [plan](research-plan/PLAN.md) say how.

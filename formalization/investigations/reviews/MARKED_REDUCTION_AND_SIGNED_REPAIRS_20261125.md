@@ -127,6 +127,6 @@ The public `lake build` finished successfully in 10,278 jobs without warnings. T
 
 The [public milestone receipt](../research-progress/handoffs/ED03_MARKED_REDUCTION_CHECKS.lean) passed 65 exact type/axiom pairs and seven application examples. These include the native selected attachment, tied critical-value counts, unequal candidate counts per core, saturated physical gap identity, and the exact half-division finite saving for the same positive cap. The three earlier Edition 03 opening, geometric and global-geometry public receipts also passed on the closing import.
 
-Both blueprint formats rebuilt. All 119 labels resolved in the rendered HTML and the PDF destinations. The 343 distinct Lean links lead to the indexed source lines. The new section contains eight statements and their proofs on pages 27–30. [30-page PDF](../../blueprint/print/print.pdf) · [Web chapter](../../blueprint/web/sec-ed03-marked-reduction.html) · [Dependency graph](../../blueprint/web/dep_graph_document.html)
+Both blueprint formats rebuilt. All 119 labels resolved in the rendered HTML and the PDF destinations. The 343 distinct Lean links lead to the indexed source lines. The new section contains eight statements and their proofs on pages 27–30. The local PDF had 30 pages. [Chapter source](../../blueprint/src/marked_reduction_and_repairs.tex) · [Local blueprint build](../../blueprint/README.md#local-builds)
 
 The exact public conversation source was unavailable to the recorder. The project receipts above document the mathematical work and its verification.

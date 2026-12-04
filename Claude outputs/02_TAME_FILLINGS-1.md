@@ -1,12 +1,12 @@
 # Research plan for tame fillings (SP4-QTF)
 
-1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic, model `claude-fable-5-2`, Cowork session, reasoning effort max as configured, no subagents). Baseline `9cef4638` plus this session's uncommitted additions. [Overview and targets](../research-overview/02_TAME_FILLINGS.md) · [Sole SP4-QTF register](../research-progress/02_TAME_FILLINGS.md) · [Derivations](../notes/claude/RIGID_AND_FLEXIBLE_AT_THE_SECOND_PUNCTURE_20261201.md) · [Manuscript, Section 8](../manuscript/rigidity_and_tameness.tex)
+1 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic, model `claude-fable-5-2`, Cowork session, reasoning effort max as configured, no subagents). Baseline `9cef4638` plus this session's uncommitted additions. [Overview and targets](02_TAME_FILLINGS.md) · [Sole SP4-QTF register](02_TAME_FILLINGS-2.md) · [Derivations](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/notes/claude/RIGID_AND_FLEXIBLE_AT_THE_SECOND_PUNCTURE_20261201.md) · [Manuscript, Section 8](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/manuscript/rigidity_and_tameness.tex)
 
-Setup activates nothing. The author activates the family with the prompt in the [continuation note](../continuation-notes/claude/CONTINUATION_20261201.md). Recommended routing follows the repository's model workflow: Astra/ultra for the lead and for B tasks, bounded `gpt-6.2-sol`/ultra helpers for E tasks. For a Claude session the corresponding pair is Fable and Opus at maximum effort. The author's selection takes precedence, and each return records the model and effort actually used.
+Setup activates nothing. The proposed QTF activation prompt was superseded by the [later handoff](../papers/investigations-2/08_last_circle_proof/02_quaternionic_annular_fillings/continuation-notes/claude/CONTINUATION_20261201.md#status-boundary). Recommended routing follows the repository's model workflow: Astra/ultra for the lead and for B tasks, bounded `gpt-6.2-sol`/ultra helpers for E tasks. For a Claude session the corresponding pair is Fable and Opus at maximum effort. The author's selection takes precedence, and each return records the model and effort actually used.
 
 ## Self-play
 
-Proposer, challenger, lead and independent reader as in the [setup workflow](../../../../../INVESTIGATION_SETUP_WORKFLOW.md#open-ended-research-and-self-play). Predictions are written in the register before a result is seen. One model may play proposer and challenger; that is not an independent reading. Every round is closed under the two rules of the overview (bearing; negative control on both homology spheres), and a round that does not pass the first is recorded as a control.
+Proposer, challenger, lead and independent reader as in the [setup workflow](../INVESTIGATION_SETUP_WORKFLOW.md#open-ended-research-and-self-play). Predictions are written in the register before a result is seen. One model may play proposer and challenger; that is not an independent reading. Every round is closed under the two rules of the overview (bearing; negative control on both homology spheres), and a round that does not pass the first is recorded as a control.
 
 ## The first contests
 
@@ -37,7 +37,7 @@ Failed estimates are recorded for the class examined and are followed by the alt
 
 ## Milestones and end states
 
-A milestone is one of: Section 8 replayed by a non-author; QTF-K1 decided; the certificate format of QTF-K2 validated or retired; a statement of QTF-K3 that fails on both controls for a named reason. Components and their end states, in the terms of the [second series](../../../README.md#how-sessions-work-in-this-series): (a) the rigid statements, *replayed* then requested for Lean; (b) the one-point reduction, *replayed* or *refuted*; (c) the computation, *certificate* or *refuted* as a format; (d) removal, *reduced* to one open statement with an impasse note, or *external* to the decision program.
+A milestone is one of: Section 8 replayed by a non-author; QTF-K1 decided; the certificate format of QTF-K2 validated or retired; a statement of QTF-K3 that fails on both controls for a named reason. Components and their end states, in the terms of the [second series](../papers/investigations-2/README.md#how-sessions-work-in-this-series): (a) the rigid statements, *replayed* then requested for Lean; (b) the one-point reduction, *replayed* or *refuted*; (c) the computation, *certificate* or *refuted* as a format; (d) removal, *reduced* to one open statement with an impasse note, or *external* to the decision program.
 
 ## Beyond the first horizon
 

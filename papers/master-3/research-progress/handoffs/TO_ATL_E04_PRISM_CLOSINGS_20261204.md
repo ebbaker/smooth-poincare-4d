@@ -1,0 +1,5 @@
+# SP4-M3-E04 to the case atlas · F5 prism closings
+
+4 December 2026, for Edward B. Baker III. OpenAI Codex, gpt-6.2-astra/ultra session configuration, based on 2eb438a31d7d. [E04 return](RETURN_E04.md) · [Proof and source versions](../../notes/E04_PRISM_FRAMING_RING_AND_LENS.md) · [F5 ledger rows at issue](../../../investigations-3/01_case_atlas/notes/CASE_LEDGER.md)
+
+For the F5 order-17 and order-11 prism rows, the closing opposite to the \(a\)-framed closing now has a hand-replayed working proof of standardness on the marked orbit diagrams. Their filled orbit groups are \(D_{22}\) and \(D_{18}\). The corresponding mapping-torus fibres, with E70's orientation and the complex quotient convention, are \(L(11,9)\) and \(L(9,7)\). Each old order-two orbit realizes the primitive reverse-surgery class, and either cap framing admits the circle action. E70 at seventeen and E07 at eleven supply the identification with the original marked quaternionic section. The proof derives the additional ring, group, two meridians and lens parameter in each case.

@@ -21,7 +21,7 @@ After the addendum to round R02 (Remark 8.7 revised, Proposition 8.8 added, the 
 
 ## R03 checked reading copy
 
-2 December 2026. The selected Codex lead built the revised TeX and canonical bibliography from clean copies in a fresh temporary directory with `latexmk -pdf -halt-on-error`. The manuscript and bibliography were compared byte-for-byte with the working sources again after the build. The PDF has 33 pages and 35 bibliography entries; the final TeX and BibTeX logs had no undefined references or citations, BibTeX warnings or overfull boxes. Ghostscript processed all pages successfully. No result is labelled established in Lean. [R03 reading PDF](../../../../output/pdf/12_hypercomplex_forms_and_quaternionic_lines/quaternionic_lines_and_hypercomplex_forms.pdf) · [Closing note](../continuation-notes/CLOSING_20261202.md)
+2 December 2026. The selected Codex lead built the revised TeX and canonical bibliography from clean copies in a fresh temporary directory with `latexmk -pdf -halt-on-error`. The manuscript and bibliography were compared byte-for-byte with the working sources again after the build. The PDF has 33 pages and 35 bibliography entries; the final TeX and BibTeX logs had no undefined references or citations, BibTeX warnings or overfull boxes. Ghostscript processed all pages successfully. No result is labelled established in Lean. The local reading copy was saved at `output/pdf/12_hypercomplex_forms_and_quaternionic_lines/quaternionic_lines_and_hypercomplex_forms.pdf`. [R03 manuscript source](quaternionic_lines_and_hypercomplex_forms.tex) · [Closing note](../continuation-notes/CLOSING_20261202.md)
 
 | Input or output | SHA-256 |
 | --- | --- |

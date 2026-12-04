@@ -85,6 +85,6 @@ The fresh print and web render resolved all 266 source labels. Nine new problem 
 | Artifact | SHA-256 |
 | --- | --- |
 | [Chapter source](../../../blueprint/src/edition_seven_entry_and_marked_recognition.tex) | `50f3c670e1331af497fdd7e787328651792e44ab63c878daa2494ea735472e69` |
-| [Rendered print](../../../blueprint/print/print.pdf) | `e34c87c3840353a495c8fb35913df1b0ae76311b3fd7a8eac19da86c28edc8f8` |
-| [Rendered chapter](../../../blueprint/web/sec-ed07.html) | `c34e0a9bd80c56f4f5a7df17cf51883a1aee04365fe9c3cacaf49e4a6b847ad7` |
-| [Rendered dependency graph](../../../blueprint/web/dep_graph_document.html) | `ccc582251cde424c62a7964f1f53d7bcfb0d06e957a91a4a6e2881beacd65925` |
+| `formalization/blueprint/print/print.pdf` ([Local blueprint build](../../../blueprint/README.md#local-builds)) | `e34c87c3840353a495c8fb35913df1b0ae76311b3fd7a8eac19da86c28edc8f8` |
+| `formalization/blueprint/web/sec-ed07.html` ([chapter source](../../../blueprint/src/edition_seven_entry_and_marked_recognition.tex)) | `c34e0a9bd80c56f4f5a7df17cf51883a1aee04365fe9c3cacaf49e4a6b847ad7` |
+| `formalization/blueprint/web/dep_graph_document.html` | `ccc582251cde424c62a7964f1f53d7bcfb0d06e957a91a4a6e2881beacd65925` |

@@ -26,7 +26,7 @@ The finite union has the same bound. Applying this to the inclusion
 of `ClosedCell 4` gives `standardBall_exists_missed_point` by density of
 the complement of every image of dimension strictly below four. Every
 open ball about zero contains such a point.
-[Pinned Hausdorff-dimension calculations](../../../../.lake/packages/mathlib/Mathlib/Topology/MetricSpace/HausdorffDimension.lean) · [Pinned closed-ball model](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/ClosedBall.lean)
+[Pinned Hausdorff-dimension calculations](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Topology/MetricSpace/HausdorffDimension.lean) · [Pinned closed-ball model](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/ClosedBall.lean)
 
 For any prescribed radius $\rho>0$, take a smooth bump $b$ equal to one
 for $\lVert z\rVert\le\rho/4$ and zero for $\lVert z\rVert\ge\rho/2$.
@@ -37,7 +37,7 @@ $u(z)=-b(z)a$ has Lipschitz bound $\lVert a\rVert C<1$.
 to $z\mapsto z+u(z)$. This smooth ambient diffeomorphism sends $a$ to zero,
 fixes every point of radius at least $\rho$, and its displacement has
 topological support contained in the open ball of radius $\rho$.
-[Pinned perturbation diffeomorphism](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Diffeomorph/Perturbation.lean)
+[Pinned perturbation diffeomorphism](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Diffeomorph/Perturbation.lean)
 
 If $\rho\le 1$, this ambient map fixes the complement of the unit closed
 ball. Bijectivity makes the closed ball invariant in both directions.
@@ -47,7 +47,7 @@ with it. Centering a point missed by the original surface makes the
 new image avoid zero by injectivity. The image is compact in Euclidean
 four-space, so there is an open ball about zero disjoint from it.
 A smaller positive radius $r<\rho$ gives $r<\lVert Df(x)\rVert$ for
-every source point. [Pinned restriction](../../../../.lake/packages/DifferentialGeometry/DifferentialGeometry/Topology/Manifold/ClosedBall/Diffeomorph.lean)
+every source point. [Pinned restriction](https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/DifferentialGeometry/Topology/Manifold/ClosedBall/Diffeomorph.lean)
 
 ## Exact collar and mark
 

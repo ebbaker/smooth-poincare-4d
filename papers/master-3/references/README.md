@@ -16,3 +16,7 @@
 | `Teragaito1989Twisting`, `Fukuda2018Gluck` | Known orders of the prism family; Gluck twists of branched twist spins | Not reopened | M3-E04 |
 | `GromovLawson1980Surgery`, `Kuiper1949`, `ChangGurskyYang2003`, `BamlerKleiner2019Contractibility`, `Freedman1982` | Positive scalar curvature under surgery; conformally flat simply connected manifolds; thresholds; isometries of spherical manifolds; homeomorphism type | Existing records; from memory in this session | M3-E06 for the first three |
 | `Baker2026MarkedCutCalculations`, `Baker2026ChiralMaster`, `Baker2026SelfDualPoleMaster` | The repository's own calculations and the two earlier masters | Repo | none |
+
+## Stage A and B readings
+
+4 December 2026. The [lead's primary passages](STAGE_AB_LEAD_PASSAGES_20261204.md) and [E02 crosswalk and retrieval record](../research-progress/handoffs/RETURN_E02.md) supersede the setup reading levels where specified. The published and revised Hillman locators are distinct. Montesinos, the original Fintushel papers and Pao remain historical pointers here. The smooth extension uses Laudenbach–Poénaru and circle recognition uses the printed Galaz-García–Searle Theorem 3.2. The shared bibliography records both Hillman editions and Teragaito's thesis.

@@ -1,10 +1,12 @@
 # Continuation — Third master
 
+**Current boundary.** The [Stage B CLOSING note](CLOSING_STAGE_B_20261204.md) supersedes the historical launch directions below. The [B03 review](../reviews/B03_CONTEST_REVIEW_20261204.md) assesses M3-M1.
+
 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. On resumption the [SP4-M3 register](../research-progress/REGISTER.md) has priority. Routing follows the [model workflow](../../../GPT_RESEARCH_MODEL_WORKFLOW.md): Astra/ultra for the lead and B tasks, bounded `gpt-6.2-sol`/ultra helpers for E tasks; in a Claude session Fable leads and Opus takes E packets. The author's selection takes precedence. Saving this prompt activates nothing.
 
 **RESUME.** Setup is complete and the first draft of the manuscript exists. The next action is the author's activation of SP4-M3-B01 with the prompt below.
 
-## Status boundary
+## M0 status boundary (historical)
 
 **Done on 4 December 2026, uncommitted at `03d016df`.** The folder of the third master; the [overview](../research-overview/OVERVIEW.md) with the matrix of tools and cases; one ordered [plan](../research-plan/PLAN.md); the register with milestone M3-M0; the first draft of the [manuscript](../manuscript/README.md), 22 pages, built; the [enumeration of spherical cases](../numerics/claude/spherical_cases/README.md); five bibliography records, the [source receipt](../../../references/claude/SOURCE_NOTES_MASTER_3_20261204.md) and the [reference index](../references/README.md); the navigation of the repository; and a note on repository tools in each branch of the [third series](../../investigations-3/README.md).
 
@@ -49,7 +51,7 @@ The conjecture, organized as a classification of cases. For the first horizon: d
 
 The first horizon is Stages A and B of the plan and ends at SP4-M3-B03. Its bounds are those of the plan: one knot and slopes of absolute value at most six for each case of E05; rotationally symmetric profiles in E06; the calibration case and one metric in E07; no new search in E08. Stages C to E open only by a decision recorded at B03.
 
-## Launch prompt
+## Original launch prompt (executed)
 
 > Read AGENTS.md, AVOID.md, the workflow files, papers/master-3/README.md and the overview, plan and sole register of papers/master-3, then the manuscript papers/master-3/manuscript/homotopy_four_spheres_by_cases.tex and Section 10 of the design note in papers/master-3/brainstorm/notes/claude. You lead task family SP4-M3 for Edward B. Baker III and are the only writer of its register. The work is one sequence: one task open at a time, and at most two E packets together. Begin with SP4-M3-B01: freeze claims M3-C1 to M3-C12 with their evidence classes, write your predictions for M3-K1 to M3-K3 before any test, fix the range of the certificates, and record my decision on which family runs the prism replay; it runs once. Issue SP4-M3-E01 to a helper who has not seen the proofs and SP4-M3-E02 as readings with fixed statements. For every E task name the repository tool it uses, as in Section 5 of the overview, or say why none applies; run each tool first on a case whose answer is known, and return its result to the tool's owner by handoff. Integrate each return, record every statement that fails with its failed step, send every change of status to the atlas of the third series by handoff, and continue through Stage B to SP4-M3-B03. Do not activate the branches of the third series on their own. Use Astra/ultra leadership and bounded gpt-6.2-sol/ultra helpers unless I have selected otherwise. Read every source in its primary text before using it as an import and follow the reference workflow. Label every result as an import, a working project theorem, a certificate or a heuristic, apply the bearing rule at the contest review, keep failed attempts visible, maintain authentic public chat history, do not commit, and finish with an assessed milestone and a `CLOSING` or `RESUME` note.
 

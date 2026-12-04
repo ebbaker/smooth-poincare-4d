@@ -63,7 +63,7 @@ The final default public Lake build completed successfully with 10,564 jobs on L
 
 The six historical Edition 03 acceptance files also passed 256 type queries, 254 axiom reports and 31 applications. The two earlier physical reader fixtures passed a further public-root replay. The balanced-physical fixture retains two existing unused-tactic diagnostics at the same line. [Balanced-physical fixture](../07_fixed_type_variational_descent/reviews/ED03_BALANCED_PHYSICAL_PUBLIC_REPLAY.lean) · [Quadratic fixture](../07_fixed_type_variational_descent/reviews/ED03_QUADRATIC_PUBLIC_REPLAY.lean)
 
-Both blueprint builds passed. All 143 labels resolve in both formats, including all seven new headings on PDF pages 35–37. The audit checked 470 distinct Lean anchors in 471 text occurrences and 471 dependency-graph occurrences, across 216 source pages with 38,923 source-line anchors. The PDF has 37 pages. [Blueprint chapter](../../blueprint/src/rounded_edges_and_reference_cost.tex) · [Rendered PDF](../../blueprint/print/print.pdf) · [Web chapter](../../blueprint/web/sec-ed03-rounded-edges.html)
+Both blueprint builds passed. All 143 labels resolve in both formats, including all seven new headings on PDF pages 35–37. The audit checked 470 distinct Lean anchors in 471 text occurrences and 471 dependency-graph occurrences, across 216 source pages with 38,923 source-line anchors. The PDF has 37 pages. [Blueprint chapter](../../blueprint/src/rounded_edges_and_reference_cost.tex) · [Local blueprint build](../../blueprint/README.md#local-builds)
 
 | Frozen working set | Files | SHA-256 prefix |
 | --- | ---: | --- |
