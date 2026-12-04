@@ -12,3 +12,7 @@
 The lead dates predictions before tests, routes the tool-specific return to its owner and uses the third-series bearing rule. Close a named case only on a smooth recognition or a closed smooth obstruction independent of auxiliary data. A proposed universal classification must give an exhaustive split, bound or descent and explain where both controls fail. A branch offering only local stability remains a control.
 
 **RTD-E01d · B01 bounded follow-up.** Sol 6.2/ultra, because the operator and symbol test have now been fixed. Compute one flat symbol kernel exactly, at a single nonzero covector modulo the quaternionic centralizer and infinitesimal coordinate changes. Record a basis or a direct quotient argument, and stop if extra directions occur. [Frozen request](../research-progress/handoffs/04_ISSUE_RTD_E01d.md)
+
+## Parent synthesis and proposed follow-up
+
+RTD-B03 and RTD-E03a–d compare the six current manuscripts and test the fixed-point formulation at its stated regularity. The [issue](../research-progress/handoffs/12_ISSUE_RTD_SYNTHESIS_20261204.md) fixes input versions, proof checks and disjoint ownership. After synthesis, RTD-B04 would choose the test for the spectral question at one round twistor rest state. RTD-E04 depends on that choice and a defined orthogonal complement of the kernel. The [continuation](../continuation-notes/02_AFTER_THE_SYNTHESIS_20261204.md) gives the equation, predictions and completion conditions. See the [parent register](../research-progress/REGISTER.md) for status.

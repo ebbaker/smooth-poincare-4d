@@ -16,6 +16,9 @@ MANUSCRIPTS = {
     'master/01_fixed_type_variational_descent': ('.', 'fixed_type_chiral_energy_descent.tex'),
     'master-2': ('.', 'self_dual_pole_forms_and_smooth_poincare.tex'),
     'master-3': ('.', 'homotopy_four_spheres_by_cases.tex'),
+    '06_real_time_dynamics': (
+        'investigations-3', 'real_time_geometric_evolution.tex'
+    ),
     '06_real_time_dynamics/02_two_puncture_form_flows': (
         'investigations-3', 'propagation_and_relative_repair.tex'
     ),

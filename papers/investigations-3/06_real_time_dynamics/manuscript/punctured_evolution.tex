@@ -1,0 +1,321 @@
+% RTD-E03a, drafted for Edward B. Baker III with OpenAI Codex assistance,
+% 4 December 2026. Inputs c1480ff8cd45 and the current RTH and RTF manuscripts.
+
+\section{The transverse Nijenhuis wave and the marked pole}\label{pu:wave}
+
+Let \(M\) be a closed oriented smooth homotopy four-sphere and \(p\) a
+marked smooth point. A positive quaternionic triple on \(X=M\setminus\{p\}\)
+determines a Riemannian conformal class. For any common Hermitian metric
+the positive frame \((v,I_1v,I_2v,I_3v)\) is orthogonal with equal lengths.
+If the generators are integrable, all unit imaginary combinations are
+integrable and the fundamental two-forms are self-dual in this orientation.
+The hyper-Hermitian curvature identity gives \(W^+=0\) on \(X\).
+A smooth positive representative across \(p\) therefore gives the closed
+recognition hypothesis by continuity. The triple is required only on \(X\).
+\cite[Theorem~1]{Kaledin1996Twistor}
+\href{https://arxiv.org/pdf/math/9808137}{Dunajski, \S1.}
+
+Fix a positive density \(\mu\) and use the compatible metric of that volume
+in the \(L^2(d\mu)\) kinetic pairing and in
+\(\mathcal V=\frac12\int_X\sum_i|N_{I_i}|^2\,d\mu\).
+Use the bracket tensor
+\(N_I(v,w)=[Iv,Iw]-I[Iv,w]-I[v,Iw]-[v,w]\)
+and count each unordered orthonormal pair once in its squared norm.
+Linearize the proposed damped inertial equation with force
+\(-\operatorname{grad}\mathcal V\) at the stationary left-multiplication
+triple \(U=(L_i,L_j,L_k)\) on stereographic \(\mathbb H\) with \(\mu=d^4x\).
+Since \(N(U)=0\) and the velocity is zero, the varying pairings contribute no
+linear term and the equation is \(a_{tt}+\gamma a_t+La=0\), where
+\(D=DN|_U\) and \(L=D^*D\).
+
+\begin{proposition}[Transverse wave and flux]\label{pu:symbol}
+Let \(T=\{B(H):H\in\operatorname{End}_{\mathbb R}(\mathbb H)\}\), where
+\(B(H)_j=[H,U_j]\). At every \(\xi\ne0\) the Fourier symbol of \(L\)
+is \(\frac32|\xi|^2P_\xi\), with \(P_\xi\) the orthogonal projection
+away from \(\{B(v\otimes\xi):v\in\mathbb H\}\).
+Transverse \(H^1\times L^2\) data, whose Fourier transforms lie in
+\(\operatorname{im}P_\xi\) almost everywhere, give a unique global energy
+solution of the componentwise damped wave with speed \(c=\sqrt{3/2}\).
+For smooth compactly supported transverse data the support expands at most
+at speed \(c\). With \(e=(|a_t|^2+|Da|^2)/2\), a moving ball satisfies
+\[
+ \frac{d}{dt}\int_{B_{R(t)}}e+\gamma\int_{B_{R(t)}}|a_t|^2
+  = \int_{\partial B_{R(t)}}(J_n+R'e),\qquad
+ J_n=\langle S_n a_t,Da\rangle,\qquad |J_n|\le ce ,
+\]
+where \(S_n\) is the real symbol of \(D\) at the outward unit conormal.
+\end{proposition}
+
+\begin{proof}
+At \(J=U_j\) and \(A=a_j\), the real symbol evaluated on \(v,w\) is
+\(\xi(Jv)Aw-\xi(Jw)Av+\xi(w)JAv-\xi(v)JAw\).
+Naturality at \(N(U)=0\) kills the four coordinate directions
+\(B(v\otimes\xi)\). The centralizer of \(U\) consists of right
+multiplications and has dimension four, so \(T\) has dimension twelve.
+Averaging the conjugations by \(1,L_i,L_j,L_k\) projects onto the
+centralizer and gives \(|B(H)|^2=8|H|^2\) on its Hilbert--Schmidt
+orthogonal complement. At \(\xi=e^0\), dual to \(1\), transversality
+then says \(H1=0\). For \(J=L_u\), \(u=i,j,k\), only the pairs joining
+\(\operatorname{span}(1,u)\) to its orthogonal complement contribute
+to the symbol norm. They contribute \(2|A|^2-4|Hu|^2\), since
+\(A1=Hu\) and \(AJ=-JA\). Thus \(|S_{e^0}a|^2=2|a|^2-4|H|^2=\frac32|a|^2\).
+Unit right multiplications take \(e^0\) to every unit covector and preserve
+the ordered triple.
+
+For the wave on this sector, each Fourier mode satisfies
+\(q''+\gamma q'+c^2|\xi|^2q=0\). The modal energy bounds the velocity
+and homogeneous spatial derivative, and time integration bounds the
+\(L^2\) position on bounded intervals. The sector is preserved. The flux
+follows from
+\(\partial_t e+\gamma|a_t|^2=\sum_j\partial_j\langle S_{e^j}a_t,Da\rangle\).
+On a backward cone \(R'=-c\), so the flux is nonpositive, giving finite
+propagation. Integration over all of space gives
+\(E(t)+\gamma\int_0^t\|a_s\|_2^2\,ds=E(0)\), with \(E=\int e\).
+Restriction of these nonnegative terms bounds the same sum on every
+fixed ball uniformly in its radius. The flux at a fixed cut has indefinite
+sign, depending on the velocity and conormal trace.
+\end{proof}
+
+Transversality is a flat Fourier condition. An active relabelling that
+holds \(\mu\) fixed preserves that datum only if it preserves volume.
+For \(\gamma=0\) the energy of nonzero transverse compact data is
+conserved. For every datum in the transverse energy space and
+\(\gamma=1\), dominated convergence of the modal energies gives \(E(t)\to0\).
+The slow root \(-c^2|\xi|^2+O(|\xi|^4)\) rules out a uniform exponential
+energy rate.
+
+Take \(H_0=\operatorname{diag}(0,1,-1,0)\) in the affine basis,
+\(b=B(H_0)\), a nonzero nonnegative \(\chi\in C_c^\infty(B_1)\), and
+\(a(0)=L(\chi b)\), \(a_t(0)=0\). The density-fixed metric variation is
+\(h(B(H))=-2(\operatorname{sym}H)_0\), with the subscript denoting the
+trace-free part, by differentiating the volume-normalized pullback by
+\(\exp(-\varepsilon H)\). In particular
+\(\langle b,a\rangle=-4\langle H_0,h(a)\rangle\).
+For either \(\gamma=0\) or \(\gamma=1\) the Laplace moment
+\(M_\kappa=\int e^{\kappa x^0}\langle b,a\rangle\,dx\) satisfies
+\(M_\kappa''+\gamma M_\kappa'-c^2\kappa^2 M_\kappa=0\) for \(\kappa>0\).
+Integration by parts is valid by finite propagation. Its nonzero initial
+value and zero initial velocity excite the growing root. If \(h(a)\)
+vanished outside any fixed radius at arbitrarily late times, the moment
+there would grow at most linearly by
+\(\|a(t)\|_2\le\|a(0)\|_2+t\sqrt{2E(0)}\).
+Thus every fixed exterior contains a nonzero shear at each sufficiently
+late time, even though every bounded time interval has a common flat tail.
+
+\begin{proposition}[Regularity in the original pole chart]\label{pu:pole}
+For this datum with \(\gamma=1\), the compactified first metric
+variation \(k\) is smooth for each finite time and has uniform norm
+\(\|k(t)\|_{C^0(S^4,g_{\mathrm{rd}})}\asymp t^{-3}\).
+On every fixed pole ball \(\|\partial_y^6k\|_\infty\) is bounded below
+by a positive constant and \(\|\partial_y^7k\|_\infty\) is bounded below
+by a positive multiple of \(\sqrt t\), for all sufficiently large \(t\).
+In particular there is no \(C^6\)-convergent subsequence there with \(t\to\infty\).
+\end{proposition}
+
+\begin{proof}
+Put \(d=c^2\) and \(G_d(z)=(4\pi d)^{-2}e^{-|z|^2/(4d)}\).
+For the zero-velocity displacement multiplier of \(q''+q'+\lambda q=0\),
+the slow coefficient tends to one as \(\lambda\downarrow0\).
+For \(0\le\lambda\le1/8\) the multiplier is bounded by \(Ce^{-\lambda t}\).
+On the complementary frequencies it is bounded by \(C(1+t)e^{-\delta t}\)
+for some \(\delta>0\), including the repeated root.
+\cite[\S2]{Michihisa2021DampedProfiles}
+Writing \(\xi=\eta/\sqrt t\) in the Fourier inversion gives \(t^{-2}\)
+from the volume and \(t^{-1}\) from the quadratic symbol. The rescaled
+low-frequency integrand is dominated by \(C|\eta|^2e^{-d|\eta|^2}\),
+and rapid decay of \(\widehat\chi\) controls the high-frequency remainder.
+Hence \(t^3a(t,\sqrt t\,z)\to F(z)=(\int\chi)\,L_z(G_d b)\) uniformly in \(z\).
+The inverse transform at zero paired with \(b\) is positive because its
+integrand is a positive Gaussian times \(|S_\eta b|^2\), nonzero near \(e^0\).
+Thus \(h(F(z_*))\ne0\) for some \(z_*\ne0\).
+
+The round scale is \(2/(1+|x|^2)\). In the original chart \(y=x^{-1}\),
+the differential of inversion is \(|y|^{-2}O_y\) with \(O_y\in SO(4)\)
+depending only on the direction. The compactified variation is
+\(4(1+|y|^2)^{-2}O_y^{\mathsf T}h(a(t,y^{-1}))O_y\).
+This gives the uniform upper bound and gives a nonzero limit for
+\(t^3k(t,y_t)\) at \(y_t=t^{-1/2}z_*^{-1}\).
+Every jet at zero vanishes for each finite \(t\). Taylor's formula along
+the segment to \(y_t\), applied to a scalar component of \(k\) with
+nonzero rescaled limit, gives \(\|\partial_y^j k\|_\infty\gtrsim t^{j/2-3}\)
+for \(j=6,7\).
+\end{proof}
+
+The named unknotted Gluck attachment has an explicit smooth identification
+relative to the marked ball. Its exterior \(D^3\times S^1\) admits the inverse
+boundary rotation \(R_{-\theta}\), corrected by \(R_{\chi_E(|u|^2)b_E(\theta)}\)
+so that it is the identity near the mark. Here \(\chi_E\) vanishes near the
+seam and \(b_E=\theta\) near the marked angular arc. The inverse rotation
+cancels the Gluck map on the whole signed band
+\cite[Definition~2.1]{GabaiNaylorSchwartz2025DoublesGluck}. Transport of the density,
+triple, data and marked chart by this fixed identification gives the same
+pole bounds on that reconstructed sphere.
+\childresult[section.6]{01_punctured_hypercomplex_waves/manuscript/the_linearized_nijenhuis_wave.tex}{The linearized Nijenhuis wave, the exact symbol, pole theorem and marked attachment (Appendix~A).}
+
+The limit in this calculation has the smooth round representative. A
+separate exact integrable triple illustrates the need for regularity of
+the limiting class itself. Pull back the flat stereographic triple by the
+radial modification \(y\mapsto(1+\kappa|y|)y\), for small nonzero \(\kappa\),
+cut off to the identity away from the pole. This is smooth off \(p\)
+and \(C^1\) at \(p\). In the original chart the pulled-back round metric
+extends positively and continuously, but on \(y=se_1\) its conformally
+invariant component ratio is
+\((1+2\kappa|s|)^2/(1+\kappa|s|)^2\). The unequal one-sided derivatives
+exclude a positive \(C^1\) representative. The unresolved implication is
+to obtain a globally integrable limiting triple from native nonlinear data
+and establish regularity of its class in the original smooth chart.
+
+\section{Two punctures and relative repair of exact forms}\label{pu:repair}
+
+Mark another point \(q\) by a separate smooth positive quaternionic chart
+and set \(V=M\setminus\{p,q\}\). Use \(\beta_i(v,w)=\langle L_{e_i}v,w\rangle\)
+in both Euclidean charts, with \(\beta_i\wedge\beta_j=2\delta_{ij}dV_0\).
+Consider smooth ordered exact triples \(\omega_i=dA_i\) on \(V\) with
+\(\omega_u^2>0\) for every unit \(u\in\mathbb R^3\), where
+\(\omega_u=\sum_i u_i\omega_i\) and the square denotes wedge product.
+The chart condition at \(q\) is measured by the full forms through
+\[
+ m_\omega(z)=\min_{|u|=|v|=1}\omega_u(z)(v,L_uv).
+\]
+The normalized wedge matrix \(Q_{ij}=\omega_i\wedge\omega_j/(2\mu)\)
+fixes the volume \(\mu\) by \(\det Q=1\) in the conformal class with
+\(\operatorname{span}(\omega_i)=\Lambda^+\). It omits chart alignment.
+Writing \(\omega_i=\sum_j(F_{ij}\beta_j+G_{ij}\bar\beta_j)\) in the
+left and right quaternionic bases gives the raw wedge matrix
+\(FF^{\mathsf T}-GG^{\mathsf T}\) and
+\(m_\omega=\min_{|u|=1}(u^{\mathsf T}Fu-|G^{\mathsf T}u|)\).
+The latter follows by minimizing the pairing of \(u\) with
+\(F^{\mathsf T}u+v(G^{\mathsf T}u)\bar v\) over unit \(v\).
+For example, \((\beta_1,-\beta_2,-\beta_3)\) has \(Q=I_3\) and \(m_\omega=-1\).
+
+\paragraph{Propagation on the round control.}
+Work on all of \(\mathbb R^4\), with \(q=0\) a regular centre and \(p=\infty\).
+For the Fine--Yao operator \(\partial_t\omega
+=d(Qd^*_{g_\omega}(Q^{-1}\omega))\), put
+\(S=\delta Q=\mathcal W\eta\) at the stationary triple \(\beta\), where
+\(\eta=\delta\omega\) and \(\mathcal W\eta\) is the symmetric trace-free part
+of \(C_{ij}=\langle\eta_i,\beta_j\rangle\). This follows by
+differentiating the wedge pairings and determinant normalization.
+Closedness and self-duality give \(d^*_{g_\omega}\omega_i=0\).
+The adjoint product rule and \(\delta(Q^{-1})=-S\) therefore give
+\(\partial_t\eta=d\mathcal B S\), where
+\((\mathcal B S)_i=\sum_j\iota_{\nabla S_{ij}}\beta_j\).
+Indeed \(d(\iota_{\nabla f}\beta_j)\) has skew endomorphism
+\(L_{e_j}\nabla^2 f+\nabla^2 f L_{e_j}\). The trace pairing and the
+quaternionic anticommutator then yield
+\(\langle d(\iota_{\nabla f}\beta_j),\beta_i\rangle=\delta_{ij}\Delta f\).
+Thus \(\mathcal Wd\mathcal B S=\Delta S\), where
+\(\Delta=\sum_{j=0}^3\partial_j^2\).
+\cite[equation (3), Proposition~2.1, and Definition~2.3]{FineYao2018Hypersymplectic}
+
+For every smooth compactly supported exact \(\eta^0\), the whole-space
+heat realization has
+\[
+ S(t)=e^{t\Delta}\mathcal W\eta^0,\qquad
+ \eta(t)=\eta^0+d\int_0^t\mathcal B S(s)\,ds .
+\]
+At positive time the first variation can vanish on a prescribed exterior
+where \(\eta^0=0\) exactly when \(\mathcal W\eta^0=0\). Indeed \(S(t)\)
+is analytic in \(x\) and the heat multiplier is injective. In the
+zero-matrix case the form variation stays stationary.
+An infinitesimal pullback adds \(\mathcal L_Y I_3=0\) to \(S\).
+This obstruction to exact exterior preservation concerns the unforced flat
+linearization. The compact short-time theorem has a compact spatial domain.
+
+For \(a_1^0=d_0^*(\chi\beta_1)\), \(a_2^0=a_3^0=0\), take
+\(\eta_i^0=da_i^0\) and a nonzero smooth bump \(\chi\) in \(2<|x|<3\).
+The lift of the heat solution has primitive
+\(a_i^0+D_{ii}\iota_{\nabla(e^{t\Delta}\chi-\chi)}\beta_i\), where
+\(S=D\Delta e^{t\Delta}\chi\) and \(D=\operatorname{diag}(-2,1,1)/3\).
+The form and primitive errors are bounded on each bounded time interval and
+decay rapidly at infinity at each \(t>0\). The affine first-order
+approximation thus retains \(m_\omega>0\) on the held inner ball at small
+amplitude. On the same data the independent unit-damped Hodge wave
+\(a_{tt}+a_t+(dd_0^*+d_0^*d)a=0\) with zero initial velocity propagates
+\(d_0^*a=0\). The backward-cone energy identity at unit speed gives support in
+\(\{\operatorname{dist}(x,\operatorname{supp}a^0)\le t\}\).
+Differentiated energy gives \(\|da(t)\|_{H^3}\le\|da^0\|_{H^3}\),
+so small fixed amplitude preserves positive squares by
+\(H^3(\mathbb R^4)\subset L^\infty\). The wave holds both calibrations
+on \(|x|\le1\) and \(|x|\ge5\) before first possible contacts
+at \(1\) and \(2\), respectively. These whole-space data already satisfy
+the inner repair condition at \(t=0\).
+
+\begin{proposition}[Recovery on one exterior collar]\label{pu:cutoff}
+On a single smooth exact positive slice, let
+\(dh_i=\omega_i-\beta_i\) on a marked collar \([R,R+w]\) at \(p\).
+Choose \(\rho\) equal to one at the inner plateau and zero at the outer
+plateau with \(|d\rho|\le c_\rho/w\). If
+\[
+ \sup_{|u|=1}\left(\|dh_u\|_\infty+
+              (c_\rho/w)\|h_u\|_\infty\right)<1 ,
+\]
+one can recover exact calibration outside the collar with the same
+interior primitives and a positive triple. In particular, uniform
+\(o(1)\) ambient two-form error at infinity permits the recovery on
+\([R,2R]\) for every sufficiently large \(R\).
+\end{proposition}
+
+\begin{proof}
+Take \(A_i^{\mathrm{cal}}=\frac12\iota_{x\cdot\partial_x}\beta_i\).
+On the spherical collar \(H^1=0\), so
+\(A_i-A_i^{\mathrm{cal}}-h_i=df_i\). The primitive
+\(A_i^{\mathrm{cal}}+\rho h_i+d(\rho f_i)\) matches the given primitives
+on the plateaux and has error \(\rho\,dh_i+d\rho\wedge h_i\).
+Each error combination has norm below one. Since
+\(\beta_u(v,L_uv)=1\) on unit \(v\), the entire straight interpolation
+from \(\beta_u\) tames \(L_u\) on the collar and has positive square.
+
+For the asymptotic statement, let \(E(r)\) be the supremum of the full
+ambient error over unit \(u\) on \(S_r\). Write the closed errors as
+\(dr\wedge\alpha_i(r)+\sigma_i(r)\) on the unit angular sphere.
+At \(r_0\) take \(d_{S^3}\lambda_i=\sigma_i(r_0)\).
+Since \(\partial_r\sigma_i=d_{S^3}\alpha_i\), the radial primitive is
+\(h_i=\lambda_i+\int_{r_0}^r\alpha_i(s)\,ds\).
+The angular norm of \(\alpha_u(s)\) is bounded by \(sE(s)\).
+Conversion to the ambient one-form norm gives
+\(\sup_u\|h_u(r)\|_\infty\le r^{-1}(C+\int_{r_0}^r sE(s)\,ds)=o(r)\).
+Both terms in the collar hypothesis then tend uniformly to zero.
+\end{proof}
+
+\paragraph{Filling at the second point.}
+With a calibrated \(p\) exterior obtained exactly or by
+Proposition~\ref{pu:cutoff}, the working simultaneous removal theorem
+requires \(m_\omega>0\) at every point of one whole punctured \(q\) ball.
+The lower bound may tend to zero at the centre. A common regularization
+of the three closed currents preserves taming inside, and compact annular
+smallness permits matching the primitives outside a smaller ball.
+The filled triple on \(X\) gives a nowhere-zero pole form for a conformal
+class extending over \(p\). The cap uses two equal-area symplectic spheres
+with trivial normal bundles, one positive transverse intersection, and
+spherical periods in the integral multiples of their area. Relative
+splitting gives a Euclidean similarity at the held exterior and so a
+smooth identification of the original \(M\) with \(S^4\).
+\cite[Theorems~7.6 and~7.10]{Baker2026RemovalOfAPuncture}
+\cite[Proposition~1.3]{Baker2026SelfDualPoleMaster}
+\cite[\S2.4.A$'_1$--A$'_2$]{Gromov1985PseudoHolomorphic}
+
+For one exact form \(F=dA\) taming a fixed smooth positive almost complex
+structure that extends across \(q\), the separate finite-volume criterion
+uses \(\mathcal H(r)=\int_{\partial B_r}A\wedge F\) with outward
+orientation. Stokes gives
+\(\mathcal H(r)-\mathcal H(s)=\int_{B_r\setminus B_s}F\wedge F>0\)
+for \(r>s\). A lower bound along radii tending to zero is equivalent
+to finite unhalved square volume. Under the extending taming hypothesis
+this gives a relative repair by the working finite-volume theorem.
+The flat calibration has \(\mathcal H(r)=\pi^2r^4\).
+The compact Streets--Tian equation evolves a compatible pair and provides
+short-time existence in that compact setting. The extending \(J\) and the
+helicity bound for a punctured solution require separate estimates.
+\cite[Finite volume at a tame puncture]{Baker2026SelfDualPoleMaster}
+\cite[equation (1.4) and Theorem~1.6]{StreetsTian2014SymplecticCurvatureFlow}
+
+The relative existence result for exact positive triples supplies data on
+the twice-punctured carrier with a calibrated exterior. A native analytic
+class at \(q\), a marked Cauchy theorem for that class, and a finite-time
+estimate attaining simultaneous taming on one full punctured ball remain
+open. The same relative existence input applies to the spun Poincar\'e and
+Higman integral homology four-spheres. The repair and calibration hypotheses
+together would contradict their nontrivial fundamental groups.
+\cite[Theorem~7.10]{Baker2026RemovalOfAPuncture}
+\childresult[section.4]{02_two_puncture_form_flows/manuscript/propagation_and_relative_repair.tex}{Propagation and relative repair, the heat criterion, collar theorem and annular comparison (Appendix~A).}

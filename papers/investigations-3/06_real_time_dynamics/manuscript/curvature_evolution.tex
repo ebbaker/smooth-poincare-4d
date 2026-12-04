@@ -1,0 +1,287 @@
+% RTD-E03b, 4 December 2026. Drafted for Edward B. Baker III with OpenAI Codex.
+% Input c1480ff8cd45, RTW manuscript f1baccbe866f, RTY manuscript d741938dda52.
+\section{Damped evolution of the chiral Weyl energy}\label{cu:weyl}
+
+On the oriented standard sphere with its unit round metric \(g_0\), use
+the fixed \(L^2(g_0)\) pairing \((\cdot,\cdot)_0\). Write \(\mathcal T^r\)
+for the \(H^r(g_0)\) tensors with \(\operatorname{tr}_0 h=0\) and
+\(\delta_0 h=-\nabla_0^i h_{ij}=0\), and \(P_0\) for the corresponding
+orthogonal projection in \(L^2\). The model is the positive affine chart
+\(g=g_0+h>0\), with \((h,h_t)\in\mathcal T^8\times\mathcal T^6\).
+Both constraints use the reference metric. This specifies the marked model
+without a nonlinear quotient theorem. On smooth states define the force
+\(F(h)\) by \((F(h),u)_0=DE_+(g)[u]\) for smooth transverse-traceless (TT)
+\(u\). The equation with damping one and its mechanical energy identity are
+\begin{equation}\label{cu:motion}
+ h_{tt}+h_t+F(h)=0,\qquad
+ \frac{d}{dt}\left(\tfrac12\|h_t\|_0^2+E_+(g)\right)=-\|h_t\|_0^2.
+\end{equation}
+The identity follows by pairing with \(h_t\) and holds on every smooth
+solution staying in the chart. The derivative of the potential alone is
+\((F(h),h_t)_0\), which can have either sign.
+
+Put \(L=\nabla_0^*\nabla_0\). The round Hessian on TT tensors is
+\(H=DF(0)=(L+2)(L+4)/8\). Indeed, in this normalization the signature
+and Gauss--Bonnet identities give
+\(E_+=4\pi^2\chi+\frac14\int(|\operatorname{Ric}|^2-s^2/3)\,dV\)
+on \(S^4\) \cite[(0.4)]{ChangGurskyYang2003}. The Einstein TT Hessian of
+the integral is \((\Delta_L+s/2)(\Delta_L+s/3)/2\) by
+\cite[Theorem~3.10, (3.41), \(n=4,\tau=-1/3\)]{GurskyViaclovsky2015}.
+Here \(s=12\) and their \(\Delta_L=-L-8\). A TT mode with \(L\)-eigenvalue
+\(\lambda\) is a damped oscillator with stiffness
+\((\lambda+2)(\lambda+4)/8\). At spatial frequency \(N\) its temporal
+frequency is of order \(N^2\), motivating the two-derivative difference
+between the displacement and velocity norms.
+
+\paragraph{The principal part at the current metric.}
+Let \(B_g\) represent the unrestricted Hessian in \((\cdot,\cdot)_0\).
+Then \(A_g=DF(h)=P_0B_g|_{\mathcal T}\), with \(\mathcal T\) denoting
+smooth round TT tensors. At \(\xi\ne0\) put \(V=\ker\xi\) and
+\(T_0(\xi)=\{u:u(\xi^{\sharp_0},\cdot)=0,\ \operatorname{tr}_0u=0\}\).
+For a symmetric tensor \(u\), denote the trace-free part of its restriction
+to \(V\), taken using \(g|_V\), by \(u_g^\circ\). For every smooth
+positive chart metric the order-four symbol satisfies
+\begin{equation}\label{cu:symbol}
+ \big\langle\sigma_4(A_g)(x,\xi)u,v\big\rangle_0
+ =\frac{(dV_g/dV_0)|\xi|_g^4}{8}
+       \big\langle u_g^\circ,v_g^\circ\big\rangle_{g|_V},
+ \qquad u,v\in T_0(\xi).
+\end{equation}
+In a \(g\)-orthonormal frame with \(\xi=|\xi|_g\theta^1\), the curvature
+variation at order two has only the independent block
+\(R_{1\alpha 1\beta}'=|\xi|_g^2u_{\alpha\beta}/2\).
+Compressing this block to unit self-dual forms divides by two. Removing its
+trace gives \(\sigma_2(DW_g^+)(\xi)u=|\xi|_g^2u_g^\circ/4\) in that frame.
+Variations of the frame, Hodge splitting and density are algebraic in
+the metric variations. Curvature is affine in the second metric jet,
+so the only term with four derivatives in the second variation of the
+integral is twice the pairing of the two linearized Weyl symbols.
+This gives the right side of \eqref{cu:symbol} for the unrestricted Hessian.
+The trace-free symmetric gradient \(\mathcal K_0\) has injective symbol.
+Thus \(\mathcal K_0^*\mathcal K_0\) has an order-minus-two Green operator
+\(G\) on its kernel complement, and \((I-\mathcal K_0 G\mathcal K_0^*)\)
+following round trace removal is \(P_0\). Its order-zero symbol is the
+round orthogonal projector to \(T_0(\xi)\)
+\cite[\S\S0.3--0.5, 0.12]{Taylor1991Nonlinear}.
+If \(u\in T_0(\xi)\) and \(u_g^\circ=0\), then \(u|_V=cg|_V\).
+The round trace of this restriction is zero and \(g|_V\) is positive,
+so \(c=0\). This proves positivity, uniform on the round unit cosphere
+for each fixed \(g\).
+
+\paragraph{Failure of the fixed-round forcing estimate.}
+In \(\mathbf R^5\) let \(J_{ij}\) send \(e_i\) to \(e_j\) and \(e_j\)
+to \(-e_i\), vanishing on the other axes. The Killing fields
+\(X=(J_{12}+J_{34})x\) and \(Z=(J_{13}-J_{24})x\) have the same squared
+length \(1-x_5^2\). Thus \(h_*=X^\flat\otimes X^\flat-Z^\flat\otimes Z^\flat\)
+is exactly TT, since the divergence of each Killing square is minus half
+the differential of its squared length. The metrics \(g_\epsilon=g_0+\epsilon h_*\)
+are positive for \(|\epsilon|<1\). At \(p=e_1\), in the round coframe
+dual to \((e_2,e_3,e_4,e_5)\), take \(\xi=\theta^1\) and the unit shear
+\(a=(\theta^3\otimes\theta^4+\theta^4\otimes\theta^3)/\sqrt2\).
+The metric entries are \((1+\epsilon,1-\epsilon,1,1)\). Hence
+\eqref{cu:symbol} acts on this shear by the scalar
+\begin{equation}\label{cu:shear}
+ c(\epsilon)=\frac{\sqrt{1-\epsilon^2}}{8(1+\epsilon)^2},\qquad
+ c'(0)=-\frac14.
+\end{equation}
+For every fixed \(0<\epsilon<1\), the difference \(c(\epsilon)-1/8\) is
+strictly negative. It is a difference of principal coefficients.
+
+The round unrestricted Hessian \(B_{g_0}\) maps every smooth tensor to a
+TT tensor. Differentiate the conformal and diffeomorphism invariance
+identities for \(DE_+\) at \(g_0\), where \(DE_+=0\), and test against
+arbitrary scalar and Lie derivative variations. Since \(B_{g_0}\) is
+differential, the packets
+\(u_N=8N^{-4}B_{g_0}(\chi\widetilde a\cos(Nx^1))\) are exactly TT and
+supported in the cutoff ball. Here \(dx^1(p)=\xi\) and \(\widetilde a\)
+extends \(a\). Their leading amplitudes are nonzero at \(p\) and the
+quadratic symbol of \(B_{g_\epsilon}-B_{g_0}\) on these amplitudes keeps
+strict sign on a sufficiently small ball. Averaging the square of the
+oscillation gives \(\|u_N\|_{H^8}\asymp N^8\) and
+\(|((A_{g_\epsilon}-H)u_N,u_N)_0|\asymp N^4\), since the output projection
+drops out of this pairing. Integration by parts gives
+\(\|u_N\|_{H^{-6}}\le C N^{-6}\). Duality gives an \(H^6\) lower bound of
+order \(N^{10}\) for the residual, and its order-four mapping bound gives
+the matching upper bound. After \(H^8\) normalization the residual grows
+like \(N^2\). Taking a smooth directional difference quotient at any
+such \(g_\epsilon\) therefore rules out a locally Lipschitz
+\(H^8\)-to-\(H^6\) estimate for \(F(h)-Hh\) on every neighborhood of
+zero in this chart.
+
+\paragraph{Energy at a fixed smooth metric.}
+Fix any smooth positive chart metric \(g\). Extend the projected Hessian
+to the whole bundle by adding \((I-P_0)(1+L)^2(I-P_0)\) on the complement.
+The resulting symbol is positive elliptic in both blocks by
+\eqref{cu:symbol}. G\aa rding's inequality gives a closed coercive
+\(H^2\) form after a sufficiently large scalar shift
+\cite[\S\S0.6, 0.12]{Taylor1991Nonlinear}. On the TT space let
+\(A=A_g+\mu I\ge I\) be its self-adjoint realization. The form gives
+\(D(A^{1/2})=\mathcal T^2\) and the elliptic parametrix gives
+\(D(A)=\mathcal T^4\). Iteration and the spectral theorem give
+\(D(A^{3/2})=\mathcal T^6\) and \(D(A^2)=\mathcal T^8\), with equivalent
+Sobolev norms. For smooth TT solutions of \(u_{tt}+u_t+A_gu=f\), the
+graph energy and its derivative are
+\begin{align*}
+ \mathcal E_8&=\tfrac12\big(\|A^{3/2}u_t\|_0^2+\|A^2u\|_0^2\big),\\
+ \dot{\mathcal E}_8&=-\|A^{3/2}u_t\|_0^2+
+      (A^{3/2}u_t,A^{3/2}(f+\mu u))_0 .
+\end{align*}
+The principal terms cancel by self-adjointness. Gr\"onwall's inequality
+bounds the supremum of \(\|u\|_{H^8}+\|u_t\|_{H^6}\) on \([0,T]\) by
+the initial norm plus \(\|f\|_{L^1([0,T];H^6)}\), with constant depending
+on \(g,T\).
+
+For a smooth positive path, the derivative of the base energy includes
+\(\tfrac12D^3E_+(g)[h_t,u,u]\). This term is bounded by
+\(C\|h_t\|_{C^2}\|u\|_{H^2}^2\) because the potential uses only two
+spatial jets. At order eight the square of \(A(t)\) also produces
+\((A^2u,A\dot A u)_0\). Estimating this term directly would require
+\(\dot A u\) in \(H^4\), while its differentiated coefficients can
+contain four spatial derivatives of an \(H^6\) velocity. The moving
+equation requires a closed high-order estimate with constants controlled
+by the phase norms and a positivity margin, followed by a Cauchy
+construction. For any smooth trajectory of the prescribed form on a
+marked homotopy sphere, \eqref{cu:motion} makes the strict Weyl bound at
+time \(t\) equivalent to
+\(\int_0^t\|h_t(s)\|_0^2\,ds+\tfrac12\|h_t(t)\|_0^2>
+\mathcal E_{\rm mech}(0)-4\pi^2\), where \(\mathcal E_{\rm mech}\)
+is the energy in \eqref{cu:motion}. Recognition still requires positive
+Yamabe constant on the same slice of the original carrier. The round
+rest state already meets both inequalities. The control gives no
+entry estimate from native data on an unresolved smooth type.
+\childresult[section.2]{03_inertial_weyl_metrics/manuscript/inertial_chiral_weyl_energy.tex}{The chiral Weyl Hessian in damped metric evolution, \S\S2--5 and Appendix A}.
+
+\section{A perfect slice in a free Yang--Mills wave}\label{cu:yangmills}
+
+Take a closed oriented Riemannian four-manifold with fixed spatial metric
+\(g\) and the \(\mathrm{SO}(3)\) bundle of positive chiral frames. On
+\(-dt^2+g\) the smooth temporal-gauge equations are
+\begin{equation}\label{cu:yang}
+ A_t=e,\qquad e_t=-d_A^{*g}F_A,\qquad d_A^{*g}e=0 .
+\end{equation}
+The bracket in an oriented orthonormal adjoint frame is
+\([T_i,T_j]=\epsilon_{ijk}T_k\). For a positive definite curvature wedge
+matrix write \(F_i\wedge F_j=Q_{ij}\mu_A\), with
+\(\mu_A=\frac13\sum_i F_i\wedge F_i\) and \(\operatorname{tr}Q=3\).
+The curvature span is the self-dual plane of the reconstructed metric
+\(\widehat g_A\) \cite[Definitions~1.3--1.5]{Fine2011}. For fixed \(K>0\)
+take \(dV_{\widehat g_A}=\mu_A/(2K^2)\). In the round-compatible sign the
+triple \(\Sigma_A=-K^{-1}Q^{-1/2}F_A\) is positively oriented and
+\(\Sigma_i\wedge\Sigma_j=2\delta_{ij}dV_{\widehat g_A}\). Its normalized
+forms identify the bundle with the positive chiral bundle of \(\widehat g_A\).
+Let \(\Gamma_A\) denote the Levi--Civita connection pulled back through
+that identification and put \(b=A-\Gamma_A\). The torsion equation and
+Bianchi identity yield
+\begin{equation}\label{cu:mismatch}
+ [b\wedge\Sigma_A]=d_A\Sigma_A
+   =-K^{-1}(D_AQ^{-1/2})\wedge F_A,
+\end{equation}
+where \(D_A\) acts on adjoint endomorphisms.
+
+In an oriented orthonormal coframe write
+\((\Sigma_1,\Sigma_2,\Sigma_3)=(\theta^{12}+\theta^{34},
+\theta^{13}-\theta^{24},\theta^{14}+\theta^{23})\), with
+\(\theta^{ab}=\theta^a\wedge\theta^b\). The maps
+\(J_i\alpha=*(\alpha\wedge\Sigma_i)\) obey the quaternion relations.
+For \((\mathcal C v)_i=\epsilon_{ijk}J_k v_j\), contraction gives
+\(\mathcal C^2=2I-\mathcal C\), so \(\mathcal C^{-1}=(I+\mathcal C)/2\).
+If \(Q=I\) everywhere, \eqref{cu:mismatch} gives \(b=0\). The chiral
+curvature is then \(F_{A,i}=-\mathcal R_{\widehat g_A}\Sigma_i=-K\Sigma_i\).
+Thus the off-diagonal Ricci block vanishes and the positive block has
+\(W^+=0\) and scalar curvature \(12K\), the perfect-connection
+correspondence in this sign and scale
+\cite[Theorem~2.1, Lemma~2.2 and Proposition~2.3]{Fine2011}.
+On a smooth closed homotopy sphere the signature identity also gives
+\(W^-=0\). Completeness and simple connectivity identify the marked
+carrier's metric with the round sphere of curvature \(K\). On a closed
+oriented integral homology four-sphere the same curvature calculation
+forces the universal cover to be round. Its degree is one because both
+Euler characteristics are two, excluding this endpoint for the
+nontrivial fundamental-group controls.
+
+\begin{theorem}[Local crossing of the perfect locus]\label{cu:crossing}
+On the oriented round \(S^4\) of curvature \(K>0\), let \(A_0\) be its
+positive chiral Levi--Civita connection. There is a smooth compactly
+supported electric datum \(e_*\) in a marked normal chart around \(p\)
+satisfying \(d_{A_0}^{*g_0}e_*=0\). Its two-sided smooth evolution
+from \((A_0,e_*)\) remains definite on a sufficiently short interval
+\((-\varepsilon,\varepsilon)\) and is perfect only at \(t=0\), when
+\(e_*\ne0\). For every \(0<\tau<\varepsilon\) the state at \(-\tau\)
+reaches this slice after elapsed time \(\tau\).
+\end{theorem}
+
+\begin{proof}
+At the round connection \(F_0=-K\Sigma\) and \(Q_0=I\). Write
+\(d_0=d_{A_0}\) and \(D_0=D_{A_0}\). For a smooth variation \(v\) set
+\((d_0v)^+_i=U_{ij}\Sigma_j\). Differentiating the wedge matrix gives
+\(q=DQ_{A_0}[v]=-2\operatorname{sym}_0(U)/K\), where \(\operatorname{sym}_0\)
+is the symmetric trace-free part. Indeed the two curvature terms yield
+\(-(U+U^{\mathsf T})/K\) after division by \(\mu_0\), and the volume
+variation removes the trace. The derivative of \(Q^{-1/2}\) is \(-q/2\),
+so \eqref{cu:mismatch} gives \(\mathcal C Db[v]=z\), with
+\(z_i=-\frac12\sum_jJ_j(D_0q)_{ij}\). The quaternion relations give
+\(\mathcal C z=z\) because \(D_0q\) is symmetric and trace-free in the
+internal indices. Hence \(Db[v]=z\).
+
+In the marked normal chart with radially parallel frames, choose a smooth
+cutoff \(\chi=1\) near \(p\), supported in the chart, and set
+\(B=-\tfrac16\chi\,(x^1)^3(\theta^{12}-\theta^{34})T_1\).
+The form \(B\) is anti-self-dual in \(g_0\), and \(e_*=d_0^*B\) satisfies Gauss since
+\((d_0^*)^2 B=-*_0[F_0\wedge *_0B]=0\) by opposite duality. The Euclidean
+leading divergence is \(\tfrac12(x^1)^2dx^2T_1\), with terms of Taylor
+order at least four from the frame and connection. Thus
+\(d_0e_*=x^1\theta^{12}T_1+O(|x|^3)\) and
+\((D_0q)(p)=\theta^1\operatorname{diag}(-2,1,1)/(3K)\). With
+\(J_i\theta^1=\theta^{i+1}\), this gives the signed differential
+\begin{equation}\label{cu:signed}
+ Db_{A_0}[e_*](p)=\frac{2\theta^2 T_1-\theta^3 T_2-\theta^4 T_3}{6K}.
+\end{equation}
+
+For local realization, take a magnetic unknown \(H_m\) with initial
+value \(F_0\), replace \(F_A\) by \(H_m\) in the electric equation
+and add \(\partial_t H_m=d_Ae\). The spatial matrices couple the
+electric and magnetic slots by wedge and contraction, which are adjoint
+and have norm at most one for a unit covector. The time matrix is the
+identity and the nonlinear terms are algebraic. The symmetric hyperbolic
+theorem applies in charts for \(H^s\) data with \(s>3\), with smoothness
+by persistence of regularity \cite[Theorem~5.1.B and Propositions~5.1.C--E
+in the author-hosted revision]{Taylor1991Nonlinear}.
+Localize on finitely many nested chart balls and glue on overlaps by
+the difference energy on cones of slope one, in both time directions.
+Curvature variation gives \(\partial_t(H_m-F_A)=0\). The derivative of
+Gauss is \(-(d_A^{*g_0})^2F_A\), whose pairing with any adjoint section
+\(z\) vanishes by \(\langle F_A,[F_A,z]\rangle=0\). This recovers
+\eqref{cu:yang} for the smooth solution. Compactness keeps the wedge
+matrix positive and the polar sign fixed for small times. By
+\eqref{cu:signed} the mismatch at \(p\) is nonzero for sufficiently
+small \(t\ne0\). Each such slice is therefore nonperfect.
+Time translation gives the stated earlier data.
+\end{proof}
+
+The conserved wave energy \(\mathcal E_g=\tfrac12(\|e\|_g^2+\|F_A\|_g^2)\),
+with \(L^2(g)\) norms, follows from \(F_{A,t}=d_Ae\) and adjointness.
+The charge \(\mathcal Q_P=\tfrac12\int\langle F_A\wedge F_A\rangle\) is
+constant on the fixed bundle because its variation is an exact form by
+Bianchi. The orthogonal Hodge splitting on the fixed background gives
+\begin{equation}\label{cu:excess}
+ \mathcal E_g-\mathcal Q_P
+     =\tfrac12\|e\|_{L^2(g)}^2+\|F_A^{-,g}\|_{L^2(g)}^2 .
+\end{equation}
+Zero excess implies \(e=0\) and background self-duality, which by Bianchi
+give a stationary solution. On any definite slice
+\(\mathcal Q_P=3K^2\operatorname{Vol}(M,\widehat g_A)\), fixing the
+reconstructed total volume. On the crossing orbit the excess is the
+strictly positive \(\tfrac12\|e_*\|_{L^2(g_0)}^2\). It bars strong
+\(L^2(g_0)\) convergence of the electric field and curvature to the
+background-self-dual rest sector, while the same orbit attains a perfect
+spatial connection. This distinction uses the fixed background star in
+\eqref{cu:excess} and the reconstructed star in the definition of perfection.
+
+An unresolved case needs admissible data from its native marked
+presentation and a proof that they attain a smooth round-compatible
+perfect connection, or converge along marked comparisons to such a
+connection on the same closed bundle. Those comparisons must carry the
+background when changing the spatial marking. The crossing construction
+chooses its orbit at the known round endpoint and supplies a local control
+for this implication.
+\childresult[section.1]{04_hyperbolic_yang_mills/manuscript/hyperbolic_yang_mills_and_chiral_reconstruction.tex}{A free Yang--Mills wave through a perfect chiral connection, Theorem 1.1, \S\S2--6 and Appendix A}.

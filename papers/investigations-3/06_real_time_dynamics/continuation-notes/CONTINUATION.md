@@ -1,5 +1,7 @@
 # SP4-RTD · Continuation and launch prompt
 
+This is the historical opening prompt. [Continue from the parent manuscript and all six child results](02_AFTER_THE_SYNTHESIS_20261204.md).
+
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
 | ID | Status at opening | Work and output |

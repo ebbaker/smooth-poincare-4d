@@ -1,0 +1,212 @@
+% Parent manuscript, input tree c1480ff8cd4522533b7fd4dbedbbab78ec531409.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,mathtools,amssymb,amsthm}
+\usepackage[letterpaper,textwidth=6.25in,textheight=8.65in,centering,headheight=15pt]{geometry}
+\usepackage{xcolor,xurl,fancyhdr,booktabs,tabularx,array}
+\definecolor{inkblue}{HTML}{244968}
+\usepackage[colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,filecolor=inkblue,bookmarksnumbered,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Real-time geometric evolution and smooth recognition of the four-sphere},pdfauthor={Drafted for Edward B. Baker III}}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize Real-time geometric evolution}
+\fancyhead[R]{\footnotesize Smooth recognition of the four-sphere}
+\fancyfoot[C]{\thepage}
+\setlength{\headsep}{14pt}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+% Map the tracked scientific source to its sibling reading PDF. Named PDF
+% destinations are stable across pagination changes in a child manuscript.
+\def\resultfile#1/manuscript/#2.tex\relax#3#4{\href{#1/#2.pdf\##3}{#4}}
+\newcommand{\childresult}[3][section.1]{\resultfile#2\relax{#1}{#3}}
+\title{\bfseries Real-time geometric evolution and\\ smooth recognition of the four-sphere}
+\author{Drafted for Edward B. Baker III}
+\date{Working manuscript \enspace$\cdot$\enspace 4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Which asymptotic features of an evolving field can determine the smooth manifold on which it moves? For the coupled metric and positive twistor spinor we obtain an exact answer at rest. A smooth homotopy four-sphere is standard if and only if the normalized twistor energy has a smooth critical pair. Every such pair has zero defect. Nearby conformal equilibria preclude attraction to an individual round pair, while damping drives the linearized finite-energy evolution to its stationary subspace. For a classical nonlinear orbit, compactness of configurations on suitably marked late time intervals suffices for recognition. Five complementary equations explain why other endpoints matter. On punctured manifolds, decay can lose differentiability at the original pole, whereas relative repair of forms can recover an exact exterior on a single slice. For metrics the Weyl Hessian changes at principal order. For connections a conservative wave can cross a perfect slice with nonzero velocity. For an expanding Einstein spacetime every smooth positive boundary metric is possible in a future collar. The open existence question is how to produce a recognizing state from data available on a sphere of unknown smooth type.
+\end{abstract}
+\tableofcontents
+
+\section{What an orbit can recognize}\label{rt:recognition}
+
+Let \(M\) be a closed, connected, oriented smooth manifold homotopy equivalent to \(S^4\).
+The smooth four-dimensional Poincar\'e conjecture (SPC4) asserts that every such \(M\) is diffeomorphic to \(S^4\).
+A round reflection adjusts the orientation of a diffeomorphism when necessary.
+A smooth evolution changes a metric, a connection or another field on \(M\). Its entire history takes place on the differentiable manifold supplied at the beginning. The object that could attract is therefore a geometry on \(M\), possibly a family modulo symmetries. Establishing its smooth type is a geometric inference from the state that is reached.
+
+\subsection{Witnesses, marks and basins}
+For a chosen equation let \(\mathcal P(M)\) contain admissible data, including velocities for second-order laws. Include bundle, orientation, gauge constraints, and the original charts at any punctures. Auxiliary background metrics, densities and charts are transported together with the fields. Let \(\mathcal R(M)\) be a set of observations for which a theorem gives a diffeomorphism \(M\to S^4\). An observation can forget velocities, or recover a metric by filling a puncture. Write \(G(M)\) if some admissible solution on \(M\) has one of the following properties.
+\begin{enumerate}
+\item At one finite smooth time its data give an observation in \(\mathcal R(M)\).
+\item It exists to arbitrarily late times and a sequence of observations converges to an element of \(\mathcal R(M)\) with the smooth identification and regularity required by the recognition theorem.
+\end{enumerate}
+On a closed carrier, smooth convergence after smooth marked self-diffeomorphisms to a positive metric on \(M\) suffices for many uses. On a puncture one must in addition recover the class through the \emph{given} smooth point. At conformal infinity one must identify the smooth boundary with the original Cauchy carrier. Convergence off a concentration set carries only the smooth structure there until a recovery argument has been supplied.
+
+\begin{proposition}[Transport of a recognizing orbit]\label{rt:witness}
+Suppose the equation, its data class, the comparisons and \(\mathcal R\) transport under oriented diffeomorphisms. Suppose \(S^4\) has a witnessing solution with admissible markings. With existentially chosen markings, \(M\cong S^4\) if and only if \(G(M)\). For a prescribed marking the reverse implication from standardness requires a witness in its transported marked class.
+\end{proposition}
+\begin{proof}
+Given the solution in \(G(M)\), apply the recognition theorem to the observation on \(M\). Conversely, pull back the standard witness along a diffeomorphism \(M\to S^4\), including all its auxiliary data and comparison maps. This produces the specified solution on \(M\). The same proof works with prescribed markings whenever that pullback realizes them.
+\end{proof}
+
+Taking the universal quantifier gives a reformulation of SPC4 for each calibrated equation. Pullback supplies the easy direction. The research problem is to construct a witness using information available before one knows a diffeomorphism.
+
+To strengthen this to attraction, fix a well-posed semiflow and a topology on the gauge quotient. An asymptotically stable set is invariant, stable under sufficiently small perturbations, and attracts a neighborhood in that topology. If the standard model admits such a set, consisting of recognizing states with compactness sufficient to recover a limit, the entire marked neighborhood transports with the equation. Thus an equivalent \emph{basin} statement is possible under this extra standard-sphere theorem. Its assertion is that each \(M\) admits such a recognizing basin. Uniqueness of an attractor across a disjoint union of phase spaces says nothing about a component consisting entirely of recurrent or escaping orbits. One can also have distinct invariant sets on the very same smooth sphere.
+
+\subsection{Conservation, damping and the observer}
+For a metric \(G\) on a constrained configuration space and potential \(U\), an inertial law at smooth states takes the form
+\[
+ \nabla_t\dot q+\gamma\dot q=-\operatorname{grad}_G U,\qquad
+ \frac{d}{dt}\left(\tfrac12\|\dot q\|_G^2+U(q)\right)=-\gamma\|\dot q\|_G^2.
+\]
+The identity follows by pairing with \(\dot q\), using compatibility of the kinetic connection. On a domain with boundary there is also the boundary term from spatial integration by parts. A full-space conservative system with continuous conserved quantity \(H\) can have strong convergence to a rest state \(z\) only from \(H^{-1}(H(z))\). Indeed continuity passes \(H\) to every strong limit. If \(H\) varies in every neighborhood of \(z\), this excludes an attracting neighborhood. Passing to a local observer can discard radiated energy. That choice is geometrically valid only if enough information remains to recover the marked manifold.
+
+At positive Hessian eigenvalue \(\lambda\), the conservative displacement solves \(a''+\lambda a=0\). Positive damping replaces its imaginary frequencies by the roots of \(r^2+\gamma r+\lambda=0\), both with negative real part. A zero mode may approach a displaced rest position. Free unitary propagation \(e^{-itL}\) preserves spectral weights for a self-adjoint \(L\). These calculations explain why a rest set, a finite slice, or a boundary observable can be more informative than a single attractor. Real time also admits concentration on a standard spatial carrier. For the critical equivariant Yang--Mills wave on Minkowski space, Krieger, Schlag and Tataru construct a concentrating instanton profile in a light cone at energy-level regularity \cite[\S1, Theorem~1.1]{KriegerSchlagTataru2009CriticalYangMills}.
+
+\subsection{Two metric criteria}
+Use the orientation in which the quaternionic fundamental forms are self-dual and real self-dual two-forms act on positive spinors. Every spatial metric below is Riemannian. The Einstein development in Section~\ref{si:infinity} is Lorentzian. Write \(W^\pm:\Lambda^\pm\to\Lambda^\pm\) and use Hilbert--Schmidt norms on these curvature operators. Set \(E_\pm=\int_M|W^\pm|^2\,dV_g\). Since \(H^2(M;\mathbb R)=0\), the smooth signature identity and the skew symmetry in each index pair give
+\begin{equation}\label{rt:signature}
+ E_+-E_-=12\pi^2\sigma(M)=0,\qquad
+ \int_M |W|_{\mathrm{tens}}^2\,dV_g=4(E_++E_-)=8E_+ .
+\end{equation}
+These energies are conformally invariant in dimension four. The operator scales by \(e^{-2f}\) and volume by \(e^{4f}\) when \(g\) is multiplied by \(e^{2f}\) \cite[\S2, (2.2), smooth case]{AtiyahLeBrun2013Curvature}.
+
+If \(E_+=0\), smoothness and \eqref{rt:signature} give \(W=0\) everywhere. The locally conformally flat charts develop on the universal cover into the conformal sphere \cite[\S1]{SchoenYau1988Conformal}. Simple connectivity gives a single-valued conformal local diffeomorphism on \(M\) itself. Its image is open and compact, hence all of \(S^4\). Properness makes it a covering and simple connectivity of the target makes it one-sheeted. Thus the \emph{conformal class} is round.
+
+A wider recognizing set consists of metrics with
+\begin{equation}\label{rt:cgy}
+ Y(M,[g])>0,\qquad E_+(g)<4\pi^2 .
+\end{equation}
+Here \(Y\) is the infimum, over the class, of the total scalar curvature divided by the square root of the volume. Since \(\chi(M)=2\), \eqref{rt:signature} gives \(\int |W|_{\mathrm{tens}}^2<16\pi^2\chi(M)\). The conformal sphere theorem of Chang, Gursky and Yang gives the smooth alternatives \(S^4\) and \(\mathbb{RP}^4\), and simple connectivity leaves \(S^4\) \cite[Theorem A and Remark 2]{ChangGurskyYang2003}. The conclusion here concerns the smooth carrier. A nonround metric can satisfy \eqref{rt:cgy}, as the expanding example will show.
+
+\section{A fixed-point formulation of smooth Poincar\'e}\label{rt:fixed}
+
+On the unique spin structure of \(M\), take all smooth pairs \(q=(g,\psi)\) with \(g\) positive of volume \(V=8\pi^2/3\) and \(\psi\) an untwisted positive half-spinor of \(L^2(g)\) norm one. An initial configuration exists on any \(M\). To construct one, rescale any smooth metric and normalize a smooth spinor supported in a coordinate ball. Let \(P_g\) be the orthogonal projection of the spin covariant derivative away from its Clifford trace, and put
+\[
+                     F(q)=\tfrac12\int_M|P_g\psi|^2\,dV_g .
+\]
+The paired dynamics uses the kinetic metric and constrained variational equation specified in Section~\ref{si:spinors}. By a \emph{rest state} we mean a spatially smooth time-independent solution with zero velocity. Its definition makes sense even before a general Cauchy theory has been established.
+
+\begin{theorem}[Three equivalent existence questions]\label{rt:equiv}
+For a smooth homotopy four-sphere \(M\) the following are equivalent.
+\begin{enumerate}
+\item \(M\) is diffeomorphic to \(S^4\).
+\item The normalized metric--spinor equation admits a rest state on \(M\).
+\item For fixed \(\gamma>0\) it admits a global classical solution having a sequence of late unit intervals with relatively compact spatial \(C^1\) configurations on \(M\), under one smooth marking-preserving spin pullback and one constant phase per interval. The metrics in these comparisons are uniformly positive and some subsequence of the initial metrics converges to a smooth metric.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Round Killing spinors have nontrivial positive twistor components. Normalize one such component on the unit sphere and pull the pair back to \(M\) in (1) \cite[\S2]{Bar1996SphereDirac}. At a zero of \(F\) its first variation vanishes, so the constant path solves the constrained equation. It satisfies (3) with the identity comparisons. In the other direction, a rest state is a constrained critical pair. Normalized conformal variations force
+\[
+ 3|P_g\psi|^2=(2F)\big(5|\psi|^2-2/V\big).
+\]
+The characteristic number \(\langle c_2(S^+),[M]\rangle=-1\) forces a zero of \(\psi\). Evaluation there gives \(F=0\). The prolongation equations for this nonzero twistor force \(W^+=0\), and \eqref{rt:signature} gives (1). Section~\ref{si:spinors} derives the variation and proves that the weak evolution on the intervals in (3) yields the same stationary identity at a limit. Hence (3) also gives (1).
+\end{proof}
+
+The smooth conjecture is thus equivalent to existence of a rest state on every smooth homotopy four-sphere. The third formulation requires control of the time evolution on late intervals. The interval argument also forces the full mechanical energy to decay to zero. The existential quantifier permits a constant path in the converse. Attraction from an open class of data, or construction from a particular presentation, is a further analytic claim.
+
+\subsection{Why the round pair cannot be a single attractor}
+Fix a normalized round twistor \(\psi_0\). Its conformal covariance \cite[\S1]{Friedrich1990TwistorSpinors} gives an exact family of equilibria. For a positive smooth \(a\) with \(\int a^4\,dV_0=V\), the metric \(a^2g_0\) carries the normalized twistor proportional to \(a^{1/2}\beta_a\psi_0\), where \(\beta_a\) is the rescaling isometry of spin bundles. We compare solutions modulo time-independent spin diffeomorphisms and constant spinor phase. Changing the conformal factor generally changes the configuration even in this quotient.
+
+For instance take \(f=x_1^2-x_2^2\) on the unit sphere in \(\mathbb R^5\) and \(a_s=e^{sf}(V/\int e^{4sf}\,dV_0)^{1/4}\). Since \(f\) has mean zero, \(a'_0=f\). Restricting the harmonic homogeneous polynomial of degree two gives \(\Delta f=-10f\), where \(\Delta=\operatorname{div}\nabla\). For the variation \(h=2fg_0\), the scalar curvature derivative is
+\[
+ -\langle\operatorname{Ric},h\rangle+\nabla^i\nabla^jh_{ij}
+       -\Delta\operatorname{tr}h=-24f-6\Delta f=36f .
+\]
+At points with different \(f\)-values, scalar curvature consequently differs for all sufficiently small \(s\ne0\). Its oscillation is invariant under diffeomorphisms, positive for these metrics, and zero for \(g_0\). The associated constant trajectories stay distinct from the round orbit in the \(C^2\) metric topology, although their initial data approach it smoothly as \(s\to0\). This excludes attraction of a whole neighborhood to that individual equilibrium. The family of recognizing rest states remains a possible object of attraction.
+
+\subsection{What damping proves at a rest state}\label{rt:linear}
+There is an affirmative linear statement even when the spatial symbol degenerates. Fix one smooth exact twistor pair at rest. Let \(\mathcal H\) be its real \(L^2\) tangent space with the kinetic inner product, including the linearized volume and spinor-norm constraints. Write \(T(h,\eta)=D_{(g,\psi)}(P_g\psi)[h,\eta]\) in smooth bundle comparisons at this pair. Because \(P_g\psi=0\), differentiation twice gives the constrained Hessian
+\[
+                     D^2F[u,w]=\langle Tu,Tw\rangle_{L^2}.
+\]
+Terms from differentiating the density, the norm or the constraint chart carry an undifferentiated residual and vanish. The first-order operator on smooth constrained variations is densely defined and closable. Indeed, if \(u_j\to0\) in \(\mathcal H\) and \(Tu_j\to b\) in \(L^2\), integration by parts against arbitrary smooth target sections gives \(b=0\). Denote its closure by \(\overline T\). Linearization of the inertial equation at a constant path has zero background velocity and uses the fixed kinetic pairing. Its Friedrichs realization has spatial operator \(A=\overline T^{\,*}\overline T\), self-adjoint and nonnegative in \(\mathcal H\).
+
+\begin{proposition}[Attraction to the linear stationary subspace]\label{rt:linear-attraction}
+Let \(\gamma>0\). For data \((u_0,v_0)\in D(\overline T)\times\mathcal H\), the finite-energy solution of \(u''+\gamma u'+Au=0\) converges in \(D(\overline T)\times\mathcal H\), with the graph norm, to
+\[
+                  \big(\Pi_0(u_0+\gamma^{-1}v_0),0\big),
+              \qquad \Pi_0=\mathbf 1_{\{0\}}(A).
+\]
+\end{proposition}
+\begin{proof}
+In the spectral representation of \(A\), the fiber with value \(\lambda\) solves \(a''+\gamma a'+\lambda a=0\). At \(\lambda=0\) one integrates \(a'=e^{-\gamma t}v_0\). At every \(\lambda>0\) both displacement and velocity tend to zero, including the repeated-root case. To pass to the graph norm, scalar energy bounds \(|a'|^2+\lambda|a|^2\) by its initial value. For \(\lambda\ge\gamma^2/8\) this bounds displacement as well. On \(0\le\lambda<\gamma^2/8\) the two real roots are separated by at least \(\gamma/\sqrt2\), have absolute value at most \(\gamma\), and have nonpositive real parts. The explicit two-exponential solution gives \(|a(t)|\le C_\gamma(|u_0|+|v_0|)\) uniformly there. Spectral integration gives the finite-energy solution and dominated convergence for displacement, \(A^{1/2}u\), and velocity. Finally \(\|A^{1/2}u\|=\|\overline T u\|\).
+\end{proof}
+
+This conclusion is strong convergence for \emph{each} linear solution in a specified Hilbert space. A positive spectral gap on \((\ker\overline T)^\perp\) would also yield a uniform exponential rate there by the same scalar equations. Smoothness of the limiting Jacobi field, integration of that field to a nonlinear equilibrium, and compactness of nonlinear solutions in spatial \(C^1\) each require more information. There are even nonsmooth stationary vectors in this completion. For smooth mean-zero \(f\), differentiate the conformal equilibria above using the moving \(L^2\) comparison of Section~\ref{si:spinors}. Their tangents are
+\[
+ \left(2fg,\ \tfrac52\big(f-\textstyle\int_M f|\psi|^2\,dV_g\big)\psi\right)\in\ker T .
+\]
+The coefficient \(5/2\) is the sum of the twistor weight \(1/2\) and the four-dimensional half-density weight \(2\). Approximation in \(L^2\) and closure put the same vectors in \(\ker\overline T\) for all real mean-zero \(f\in L^2\). A nonsmooth \(f\) gives a stationary finite-energy linear solution with nonsmooth metric displacement. Its existence explains why the topology of this convergence matters. The following six investigations identify the geometric consequences of precisely such choices of norm and observation.
+
+\input{punctured_evolution}
+\input{curvature_evolution}
+\input{spinors_and_infinity}
+
+\section{Outstanding challenges}\label{rt:open}
+
+\paragraph{A first question about attraction.}
+The twistor system is the only one of the six for which the coupled variational argument classifies \emph{every} smooth rest state on a homotopy sphere. It also supplies admissible initial configurations on every carrier. The immediate analytical question is what the positive part of its Hessian controls near a zero of a spinor. For example, at the normalized positive projection of a round Killing spinor with a single simple zero, consider the spectral gap
+\begin{equation}\label{rt:gap}
+ c_*=\inf\left\{\|\overline T u\|_2^2:
+ u\in D(\overline T)\cap(\ker\overline T)^\perp,\ \|u\|_{\mathcal H}=1\right\}.
+\end{equation}
+Positivity would separate the decay rates of all transverse linear modes from zero. A unit sequence in this space with vanishing residual would establish the opposite. The projection matters because smooth conformal motions themselves have zero residual. At a simple zero, \(|\psi|\) is comparable to distance, so concentrating a shear at radius \(r\) with gradient of order \(r^{-1}\) need not make its residual small. Both the lower-order terms and the modes removed by the projection enter this test. Whichever answer holds, a smooth local Cauchy theory must control the coupled metric and spinor near moving zeros before one can ask for a nonlinear basin.
+
+\paragraph{Compactness or a finite observation.}
+For a global damped spinor trajectory, one smooth metric limit and relative compactness of the pairs on late unit intervals suffice. The equation gives an integrated velocity bound. It still needs estimates in space to obtain that compactness on the original manifold. A small twistor defect alone can be obtained by conformal concentration on a ball. For the inertial Weyl equation, by contrast, one could stop as soon as the two inequalities in \eqref{rt:cgy} hold. This requires controlling the varying fourth-order operator and the Yamabe sign at the same time. The Yang--Mills equation gives an actual finite-time crossing on the round sphere. To use it on an unresolved sphere one would need a choice of definite connection, background and Gauss-admissible velocity on that sphere, followed by an estimate giving perfection somewhere along that very development.
+
+\paragraph{Two distinct end problems.}
+On a once-punctured manifold we need integrability and a smooth, nondegenerate representative of the limiting conformal class in the original smooth chart. A removability theorem for the limit might suffice even if the individual slices lose high derivatives there. It would have to exclude the radial example of Section~\ref{pu:wave}. On a twice-punctured manifold the relative cutoff already recovers a calibrated exterior from full-form \(o(1)\) error. The independent question is a marked evolution from native exact data, possibly singular at the second puncture, with simultaneous taming on a whole punctured ball at one time. For an expanding Einstein development one must estimate the conformal boundary from constrained Cauchy data on the specified smooth carrier, and keep its smooth identification at infinity. Solvability inward from infinity establishes the freedom of that boundary.
+
+\paragraph{Where the smooth topology must enter.}
+The spin of the Poincar\'e homology three-sphere and a homology four-sphere with Higman fundamental group both have the homology of \(S^4\). Their local smooth balls support the same local tests. The strict integral sphere theorem would exclude both, since their fundamental groups are neither trivial nor \(\mathbb Z/2\). Even conformal development illustrates the distinction. The spun example has a compact universal cover of Euler characteristic \(120\cdot2=240\), incompatible with a conformally flat simply connected cover developing onto \(S^4\). For the Higman example, the group has no nontrivial finite quotients. Its finitely generated conformal holonomy is linear and residually finite, hence trivial. Development would descend to a covering from the original compact manifold to \(S^4\), contrary to its fundamental group. In contrast, the unrestricted future-collar construction works on both. The group calculations and the parallel flat-connection argument are given in the \childresult[appendix.A]{06_expanding_einstein_metrics/manuscript/conformal_infinity_and_smooth_recognition.tex}{expanding Einstein investigation, Appendix~A}.
+
+On a named homotopy sphere the input must include its actual attaching maps and any specified spin or framing label. A test supported in a ball, a transplanted round solution, or reversal from a supplied perfect slice leaves the global construction open. A proof for all smooth types would require one construction valid for every \(M\), or an exhaustive reduction to cases on which the construction succeeds. None of the six equations has yet yielded such a construction.
+
+\clearpage
+\section{Conclusions}\label{rt:conclusion}
+
+The smooth type can already be read from a stationary pair for the metric--twistor equation. Topology forces every positive spinor to vanish somewhere. The conformal variational identity at that point forces its twistor defect to vanish everywhere, and the resulting conformal structure recognizes the sphere. This gives an exact fixed-point formulation of SPC4. The round equilibrium has nearby inequivalent equilibria, and damping of its linearization selects a member of the linear stationary subspace. For the nonlinear law the compact-interval theorem gives a route to existence which asks for spatial compactness on the original smooth carrier.
+
+The six investigations give the following choices of observation. In each row the last column states what the calculation or theorem actually delivers.
+
+\medskip
+\begingroup\small
+\renewcommand{\arraystretch}{1.2}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth} >{\raggedright\arraybackslash}p{0.33\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+Equation & Recognizing observation & Result on evolution or attainment \\
+\midrule
+\hyperref[pu:wave]{Nijenhuis wave} & An integrable triple with smoothly compactifying conformal class & Flat transverse waves dissipate. In one compact perturbation, uniform decay coexists with failure of \(C^6\) convergence at the marked end.\\
+\hyperref[pu:repair]{Two-puncture forms} & A calibrated exterior and simultaneous taming at the inner puncture & Uniform decay of the full form error repairs the exterior on one slice. The inner taming condition is independent.\\
+\hyperref[cu:weyl]{Inertial Weyl metric} & A positive-Yamabe metric with \(E_+<4\pi^2\) & The live Hessian at a fixed metric gives an energy estimate. Its variation contributes a leading fourth-order term.\\
+\hyperref[cu:yangmills]{Yang--Mills wave} & A round-compatible perfect spatial connection & A smooth conservative orbit attains perfection with nonzero electric field on the round carrier.\\
+\hyperref[si:spinors]{Metric and spinor} & Any smooth normalized rest pair & Every critical pair is a twistor. Compact late intervals of a classical damped orbit suffice for attainment.\\
+\hyperref[si:infinity]{Einstein expansion} & A smoothly marked future class satisfying a sphere criterion & Unrestricted expanding collars allow all boundary metrics. Full space-form Cauchy data select a round boundary.\\
+\bottomrule
+\end{tabularx}
+\endgroup
+\medskip
+
+Finite-time recognition can therefore end the argument before asymptotic behavior is known. Conversely, regularity for all times can coexist with loss of smooth control at a mark or with freedom of the limiting conformal metric. A construction on every original smooth homotopy sphere would turn one of the recognition criteria into a proof of SPC4. The standard-sphere controls establish the converse implications and isolate what that construction still needs.
+
+\bigskip
+\noindent\textit{Sources and scope.} This analytical draft was prepared for Edward B. Baker III with OpenAI Codex assistance on 4 December 2026. It synthesizes the six linked investigation manuscripts at repository revision \texttt{c1480ff8cd45}. Their local proofs, published inputs and working recognition criteria retain their stated scope. Sections~\ref{rt:fixed} and~\ref{rt:linear} combine the equilibrium and compactness results and derive the conformal non-isolation and finite-energy linear attraction statements. The configured research lead was \texttt{gpt-6.2-astra} at ultra effort, with bounded \texttt{gpt-6.2-sol} readers at ultra effort. The results are written mathematical arguments. The named geometric examples support them at the smooth types indicated.
+
+\clearpage
+\begingroup
+\small
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\endgroup
+\end{document}

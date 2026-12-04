@@ -1,0 +1,469 @@
+\section{Twistor stationarity and damped evolution}\label{si:spinors}
+
+On a closed oriented smooth homotopy four-sphere \(M\), the vanishing
+of \(H^1(M;\mathbb Z/2)\) and \(H^2(M;\mathbb Z/2)\) gives a unique
+spin structure up to equivalence. Use the convention
+that real self-dual two-forms act on \(S_g^+\), with Clifford
+multiplication satisfying \(c(X)^2=-|X|_g^2 I\).
+For a smooth positive Riemannian metric \(g\) of volume \(V=8\pi^2/3\)
+and a smooth untwisted positive half-spinor \(\psi\) of unit \(L^2(g)\)
+norm, put
+\[
+ P_{g,X}\psi=\nabla_X\psi+\tfrac14c(X)D_g^+\psi,qquad
+ F(g,\psi)=\tfrac12\int_M |P_g\psi|^2\,dV_g .
+\]
+The orthogonal projection to the kernel of Clifford contraction
+takes \(\nabla\psi\) to \(P_g\psi\). The squared norm then equals
+\(|\nabla\psi|^2-|D_g^+\psi|^2/4\), so the Schr\"odinger--Lichnerowicz
+formula gives \(P_g^*P_g=\tfrac34D_g^-D_g^+-\tfrac14 R_g\).
+
+\begin{theorem}[Stationarity and the compulsory zero]\label{si:stationarity}
+Stationarity of \(F\) under normalized conformal variations of the pair
+forces \(P_g\psi=0\). The smooth constrained critical pairs are exactly
+the normalized twistor pairs. Their existence on \(M\) is equivalent
+to \(M\) being diffeomorphic to \(S^4\).
+\end{theorem}
+
+\begin{proof}
+The adjoint of \(S^+\) identifies with \(\Lambda^+\). The Chern roots
+\(u,-u\) of \(S^+\) give complexified adjoint roots \(2u,0,-2u\),
+hence \(p_1(\Lambda^+)=-4c_2(S^+)\). With Euler roots \(a,b\)
+for the two oriented tangent planes, \(\Lambda^+\) has rotation
+weight \(a+b\), giving \(p_1(\Lambda^+)=p_1(TM)+2e(TM)\).
+Thus
+\[
+ \langle c_2(S^+),[M]\rangle=-(3\tau(M)+2\chi(M))/4=-1 .
+\]
+As this is the Euler number of the real rank-four bundle underlying
+\(S^+\), even a continuous spinor must have a zero.
+
+Let \(\beta\) identify the spinor bundles by rescaled frames for
+\(\widehat g=a^2g\), where \(a>0\) and \(\int a^4\,dV_g=V\).
+For the spinor \(a^{1/2}\beta\psi\), the derivative of the rescaling
+cancels the scalar term in the conformal spin connection. The remaining
+term is Clifford multiplication in the derivative slot and projects
+out of \(P\). Evaluating in the rescaled orthonormal frame therefore
+gives twistor weight \(a^{-1/2}\) \cite[\S1]{Friedrich1990TwistorSpinors}.
+Division by the moving spinor norm gives
+\[
+ F\left(a^2g,\frac{a^{1/2}\beta\psi}
+                   {(\int a^5|\psi|^2\,dV_g)^{1/2}}\right)
+ =\frac{\int a^3|P_g\psi|^2\,dV_g}{2\int a^5|\psi|^2\,dV_g}.
+\]
+Use \(a_s=e^{sf}(V/\int e^{4sf}\,dV_g)^{1/4}\) for smooth real \(f\)
+and denote the resulting tangent by \(X_f\). With \(\bar f=V^{-1}\int f\,dV_g\)
+and \(\lambda=2F(g,\psi)\), differentiation yields
+\begin{equation}\label{si:confdiff}
+ 2dF[X_f]=\int_M (f-\bar f)
+             \bigl(3|P_g\psi|^2-5\lambda|\psi|^2\bigr)\,dV_g .
+\end{equation}
+Stationarity makes the second factor equal to its mean \(-2\lambda/V\).
+At a spinor zero this gives \(3|P_g\psi|^2=-2\lambda/V\), hence
+\(\lambda=0\). Conversely \(F=0\) minimizes the squared norm.
+
+For a nonzero twistor let \(\eta=D_g^+\psi\) and
+\(B=\tfrac12(\operatorname{Ric}^{\sharp}-R_g I/6)\).
+The prolongation equations
+\(\nabla_X\psi=-c(X)\eta/4\) and \(\nabla_X\eta=-2c(BX)\psi\)
+make the pair parallel for a connection. Substitution in the curvature
+commutator cancels the Schouten part, leaving the spin action of
+\(W(X,Y)\) annihilating \(\psi\) \cite[\S2, pp.~61--62]{Friedrich1990TwistorSpinors}.
+A real self-dual two-form acts faithfully by a traceless skew-Hermitian
+matrix on a complex two-plane, so annihilation of a nonzero spinor
+forces the form to vanish. Thus \(W^+=0\) wherever \(\psi\ne0\).
+That set is dense because \(\psi=0\) on an open set would give
+\((\psi,D_g^+\psi)=0\) there and hence everywhere by parallel transport.
+The signature and development
+argument identifies \([g]\) with the round conformal class. On the
+standard sphere, a round Killing spinor with positive initial value
+has a nonzero positive twistor component \cite[\S2, Lemma~1]{Bar1996SphereDirac}.
+It can be normalized after fixing the volume.
+\end{proof}
+
+For the inertial law define \(\mathcal D_t\psi=\nabla_t^{\rm fr}\psi+
+\tfrac14\operatorname{tr}_g(\dot g)\psi\), where the frame derivative
+uses the symmetric transport \(\dot e_i=-\tfrac12(g^{-1}\dot g)e_i\)
+and its spin lift \cite[\S3]{BourguignonGauduchon1992}. The volume
+variation makes \(\mathcal D_t\) unitary for the moving integral pairing.
+Set
+\[
+ 2K=\|\dot q\|_{\mathcal G}^2
+    =\int_M |\dot g|_g^2\,dV_g+\|\mathcal D_t\psi\|_{2,g}^2,
+ \qquad q=(g,\psi).
+\]
+Impose the Lagrange--d'Alembert law for \(K-F\) with force
+\(-\gamma\partial_{\dot q}K\) and constant \(\gamma\ge0\), tested
+against variations tangent to the volume and norm constraints.
+A classical path is \(C^2\) in time with smooth spatial fields on
+the fixed carrier. Testing by its velocity gives
+\((K+F)'=-2\gamma K\).
+At rest its acceleration is \(-\operatorname{grad}_{\mathcal G}F\)
+since all kinetic coefficient derivatives in the equation then multiply
+velocities. A smooth constrained gradient is obtained by integrating
+the spatial first variation by parts and removing the volume and
+spinor norm normals. Hence every classical release at \(F>0\)
+has \(F'(0)=0\) and \(F''(0)=-\|\operatorname{grad}_{\mathcal G}F\|_{\mathcal G}^2<0\).
+Indeed the mean-zero part \(m\) of the second factor in
+\eqref{si:confdiff} is positive at any zero of \(\psi\), and
+\(f=-m\) yields a strictly negative first variation. On the round
+sphere, free Dirac evolution on the full spin bundle commutes with
+\(P^*P=\tfrac34(D^2-4I)\). The explicit unit initial spinor with
+amplitudes \(4/5,3/5\) in the \(D^2=4,9\) sectors has
+\(F_{\rm free}=27/40\) for all time. In the coupled law the same
+pair at rest gives
+\(F''(0)=-81/25-27621/(6400V)\), including the metric force.
+
+The first Cauchy estimate must treat a degeneracy present on every
+admissible carrier. At a unit spatial covector \(e^0\), remove the
+first metric row and column by the four coordinate directions.
+In the remaining transverse variation \(h\), let \(\sigma\)
+be the moving \(L^2\) spinor variation. Before projecting out the
+Clifford trace, the first derivative terms in the residual are
+\(U_0=\sigma-\tfrac14(\operatorname{tr}h)\psi\) and
+\(U_\alpha=\tfrac14 h_{\alpha\beta}c_0c_\beta\psi\).
+The first formula includes the volume factor in the frame spinor.
+The projected symbol vanishes precisely when
+\(U_\alpha=c_0c_\alpha U_0\). Off the zeros the three
+\(c_0c_\beta\psi\) are orthogonal over \(\mathbb R\) with length
+\(|\psi|\), and together with \(\psi\) they span the fiber.
+Each \(U_\alpha\) is orthogonal to \(\psi\), so the kernel relation
+forces \(U_0\) to be a real multiple of \(\psi\) and \(h\) a
+multiple of the transverse identity. This remaining kernel is the
+simultaneous conformal variation modulo coordinate directions.
+At a zero the reduced kernel is the full six-dimensional space of
+transverse symmetric metric variations and the spinor symbol remains
+injective. For transverse trace-free \(h\) with \(\sigma=0\),
+the Clifford trace of \(U\) vanishes by symmetry and zero trace,
+and the squared principal residual is \(|\psi|^2|h|^2/16\).
+Thus the usual uniform transverse shear bound fails, and
+a local theory needs estimates for the conformal field and for coupling
+through moving zeros.
+
+\begin{theorem}[Compact intervals of a damped solution]\label{si:windows}
+Suppose a global classical solution on \(M\) has \(\gamma>0\).
+For some \(t_j\to\infty\), suppose a single marking-preserving smooth
+spin pullback and constant phase for each \([t_j,t_j+1]\) make
+the configurations on these intervals precompact in spatial \(C^1\)
+in fixed spin-bundle comparisons. Assume uniform metric positivity
+and that the initial metrics of a subsequence converge to a smooth
+\(g_*\). Then \(g_*\) has a unit smooth positive twistor spinor,
+\(M\) is diffeomorphic to \(S^4\), and \((K+F)(t)\to0\).
+\end{theorem}
+
+\begin{proof}
+In a reference metric \(g_b\) use the coordinates
+\(q=(g,v)\) with \(v=(dV_g/dV_{g_b})^{1/2}\beta_g^{-1}\psi\)
+and \(\beta_g\) the symmetric-frame identification. The relative
+time transport differs from differentiation of these coordinates by
+a term algebraic in the configuration and linear in the metric
+velocity. Consequently the kinetic quadratic form has smooth
+pointwise coefficients and is uniformly equivalent to the fixed
+\(L^2\) norm of the velocity on the compact positive family.
+The time-independent pullbacks preserve the equation and the energies.
+For the resulting paths \(q_j(s)\), \(0\le s\le1\), dissipation gives
+\(\int_0^1 K_j\,ds\to0\) and then Cauchy--Schwarz gives
+\[
+ \sup_s\|q_j(s)-q_j(0)\|_{L^2(g_b)}
+    \le C\left(\int_0^1 K_j\,ds\right)^{1/2}\longrightarrow0 .
+\]
+On the compact closure in \(C^1\) the inverse of the injection into
+\(L^2\) is uniformly continuous. Extracting a subsequence gives uniform
+convergence in spatial \(C^1\) on the interval to a constant \(q_*\).
+
+In these coordinates
+\(X_f=(2(f-\bar f)g,\tfrac52(f-\int f|v|^2dV_{g_b})v)\).
+Take \(\delta q_j=\zeta X_f(q_j)\), with \(\zeta\) smooth,
+supported in \((0,1)\), and of integral one. The weak law yields
+\[
+ \int_0^1\zeta\,dF[X_f]\,ds
+ =\int_0^1\bigl(\delta K-\gamma\zeta\partial_{\dot q}K[X_f]\bigr)\,ds .
+\]
+The pointwise kinetic coefficients and \(X_f\) are bounded and
+\(DX_f\) is bounded on fixed \(L^2\) because its nonlocal terms come
+from two scalar averages. Differentiating the coefficients and
+velocity bounds the right side in absolute value by
+\(C\int_0^1((|\zeta|+|\zeta'|)\sqrt{K_j}+|\zeta|K_j)\,ds\), which
+tends to zero. The left side converges by \eqref{si:confdiff}.
+The stationarity identity applies to the \(C^1\) limit, preserving
+unit norm and using the compulsory zero. Ellipticity of \(P_{g_*}^*P_{g_*}\)
+at the smooth metric gives a smooth twistor. Thus \(F_j\to0\) uniformly,
+and in each window some time has \(K_j\le\int_0^1 K_j\,ds\).
+Monotonicity of total energy gives its full-time limit zero.
+\end{proof}
+
+The compactness input concerns whole time intervals on the original
+smooth manifold. If vanishing defect is available independently,
+uniform and strong \(W^{1,4}\) metric convergence alone to a smooth
+positive metric suffices along a marked sequence. The operators then
+converge from \(H^1\) to \(L^2\) by the \(L^4\) control of the connection
+and the four-dimensional embedding \(H^1\hookrightarrow L^4\).
+The elliptic estimate absorbs their difference, and strong \(L^2\)
+spinor compactness preserves the norm and yields a twistor.
+With only volume control, conformal concentration gives normalized
+defect tending to zero even in a conformal class without a twistor.
+One can cut off a radially parallel spinor at distances between \(2r\)
+and \(4r\), and inflate the metric by conformal factor \(a=r^{-1}\)
+on the \(r\)-ball with \(a=1\) beyond \(2r\). Fixing volume changes
+\(a\) by a bounded factor. The conformal quotient above has numerator
+\(O(r^2)\) and denominator at least \(c/r\).
+The open steps are local existence through the zeros and production
+of a global orbit with same-manifold compactness on a marked unresolved
+case.
+\childresult[section.6]{05_dirac_twistor_evolution/manuscript/inertial_twistor_energy.tex}{\emph{The chiral twistor energy on homotopy four-spheres}, Theorems 3.1 and 6.2, Proposition 5.1, and Appendix A.}
+
+\section{Boundary freedom and selection in Einstein evolution}\label{si:infinity}
+
+Use spacetime signature \((-++++)\), de Sitter radius one, and
+\(\operatorname{Ric}(\boldsymbol g)=4\boldsymbol g\).
+With \(k=\tfrac12\mathcal L_\nu h\) for the future unit normal,
+the contracted Gauss and Codazzi equations are
+\[
+ R_h+(\operatorname{tr}_h k)^2-|k|_h^2=12,qquad
+ \operatorname{div}_h k=d\operatorname{tr}_h k .
+\]
+The vacuum constraints admit a large range of future conformal data.
+A geodesic defining function \(r\) decreasing to the future gives
+\(\boldsymbol g=r^{-2}(-dr^2+h_r)\). The observer is the leading
+positive spatial conformal class \([g]\), \(g=h_0\), on the smoothly
+marked boundary, with smooth angular coefficients and logarithms
+allowed in radial order. For unit de Sitter space, \(r=2e^{-t}\)
+gives \(h_r=(1+r^2/4)^2\gamma\) for the unit round metric \(\gamma\).
+
+\begin{theorem}[Prescribed conformal infinity]\label{si:collar}
+On every smooth closed four-manifold \(M\), each smooth Riemannian
+metric \(g\) is the marked future boundary representative of a smooth
+interior vacuum Einstein metric on some \((0,a)_r\times M\) with a
+log-smooth compactification. Every sufficiently late level of \(r\)
+is a strictly expanding Cauchy surface in this collar. For every
+property of a smooth marked conformal class, existence of such a
+collar with that property is equivalent to existence of a class with
+that property on \(M\).
+\end{theorem}
+
+\begin{proof}
+Write
+\[
+ h_r\sim g+r^2P+r^4(Q+L\log r)+\cdots,qquad
+ J=\operatorname{tr}_gP,\quad b=|P|_g^2.
+\]
+For \(K=h'_r/2\), \(u=\operatorname{tr}_{h_r}K\), the Einstein residual
+in normal, mixed and tangential components is respectively
+\[
+ \begin{aligned}
+ -\operatorname{tr}_{h_r}K'+\operatorname{tr}_{h_r}K^2+u/r,&\qquad
+ \operatorname{div}_{h_r}K-du,\\
+ \operatorname{Ric}(h_r)+K'+uK-2K^2-3K/r-uh_r/r.&
+ \end{aligned}
+\]
+Squares use the inverse spatial metric for contraction. The constant
+tangential term gives \(P=(\operatorname{Ric}(g)-R_g g/6)/2\),
+hence \(\operatorname{div}_gP=dJ\) by Bianchi. The next normal term,
+\(r^2(b-4\operatorname{tr}_gQ-(4\log r+3)\operatorname{tr}_gL)\),
+fixes both traces. The term \(K'-3K/r\) supplies \(2r^2L\).
+After the \(uK\) and \(-uh_r/r\) cross terms cancel, it fixes \(L\).
+In the mixed equation the connection and inverse-metric variation
+contributes
+\(-\operatorname{div}_g P^2+\tfrac12P\cdot dJ-\tfrac14 db\)
+at order \(r^3\). With \(S=Q-(b/16)g\), the equations become
+\begin{equation}\label{si:radial}
+ \begin{aligned}
+ 2L&=-D\operatorname{Ric}_g[P]+2P^2-\tfrac12 b g,&
+ \operatorname{tr}_gL&=0,&\operatorname{div}_gL&=0,\\
+ \operatorname{tr}_gQ&=b/4,& \operatorname{tr}_gS&=0,&
+ \operatorname{div}_gS&=\mathcal B(g),\\[-2pt]
+ \mathcal B(g)&=\tfrac12\operatorname{div}_g(P^2)
+                  -\tfrac14 P\cdot dJ-\tfrac3{16}db .
+ \end{aligned}
+\end{equation}
+In particular the freely specified tensor is trace-free after the
+forced trace of the raw coefficient is removed.
+
+To realize the full series, set \(\rho=r^2/2\), \(s=r\lambda\)
+in the straight ambient normal form
+\(2\rho\,d\lambda^2+2\lambda\,d\lambda\,d\rho+\lambda^2\widehat g_\rho\).
+This gives the cone \(ds^2+s^2\boldsymbol g\), whose tangential
+Ricci tensor is \(\operatorname{Ric}(\boldsymbol g)-4\boldsymbol g\).
+The trace-free ambient ambiguity is \(8S+4(\log2)L\), from the
+smooth part of the second \(\rho\)-derivative. Its divergence is
+\(8\mathcal B(g)\), the straightness one-form of Fefferman and Graham.
+Their compact definite solvability in dimension four supplies such an
+ambiguity for every \(g\), and their formal theorem applies to every
+smooth \(S\) obeying \eqref{si:radial}
+\cite[Theorem~3.10 and Remarks~3.11--3.12]{FeffermanGraham2008Ambient}.
+After log-smooth Borel realization, Hintz corrects the all-order
+Einstein residual by a smooth tangential tensor flat at the boundary,
+preserving the entire series. Compactness of \(M\) gives a common
+collar \cite[(1.2) and Theorem~1.1, arXiv v1]{Hintz2024DeSitterScattering}.
+
+The future normal is \(-r\partial_r\), so
+\(h^{-1}k=I-\tfrac r2 h_r^{-1}h_r'=I+O(r^2)\).
+For a causal curve parametrized by \(r\), its spatial speed in \(h_r\)
+is at most one. On every closed interior subslab this bound gives a
+spatial limit at any interior time endpoint and hence a causal extension.
+Each inextendible causal curve crosses each level of \(r\) once.
+The product supplies the smooth marking. A class with the desired
+property can therefore be prescribed, and in the reverse implication
+the leading boundary metric supplies the class.
+\end{proof}
+
+Theorem~\ref{si:collar} chooses the finite slice after the boundary
+metric. For a fixed Cauchy datum, a sufficient restriction for round
+selection is the full space-form Gauss--Codazzi system. In the convention
+\(R^h_{ijij}=+1\) for a round orthonormal pair it is
+\begin{equation}\label{si:gauss}
+ R^h_{ijkl}=h_{ik}h_{jl}-h_{il}h_{jk}-k_{ik}k_{jl}+k_{il}k_{jk},
+ \qquad \nabla_i k_{jl}=\nabla_j k_{il}.
+\end{equation}
+
+\begin{proposition}[A Cauchy restriction selecting round infinity]\label{si:graph}
+For a smooth Riemannian metric \(h\) and a smooth symmetric \(k\)
+satisfying \eqref{si:gauss} on a closed connected simply connected
+four-manifold, the
+maximal globally hyperbolic development is unit de Sitter space
+with the marked initial slice a spacelike graph. In particular the
+angular projection is a diffeomorphism to \(S^4\), and the induced
+marked future class is round. The existence of such data with \(k>0\)
+on a homotopy four-sphere is equivalent to its smooth standardness.
+\end{proposition}
+
+\begin{proof}
+Adjoin orthogonal unit sections \(N,Z\) of squared lengths \(-1,+1\)
+to \(TM\). The metric connection
+\[
+ D_XV=\nabla_XV+k(X,V)N-h(X,V)Z,qquad D_XN=h^{-1}k(X),\qquad D_XZ=X
+\]
+has zero curvature. The tangential curvature on \(V\) is the Gauss
+residual
+\[
+ R^h(X,Y)V+k(Y,V)D_XN-k(X,V)D_YN-h(Y,V)X+h(X,V)Y .
+\]
+The remaining curvature components vanish by
+Codazzi, symmetry and torsion-freeness. In a parallel trivialization
+on the simply connected carrier, \(Z\) is the isometric immersion into
+the unit hyperboloid in \(\mathbb R^{5,1}\), with future normal \(N\).
+The angular projection has timelike kernel, so its restriction to
+the immersion is a local diffeomorphism. Compactness and the simple
+connectivity of the target make it a diffeomorphism. It can be
+chosen orientation-preserving and gives the marking at infinity.
+
+In conformal time \(\eta=\arctan(\sinh t)\) the graph
+\(\eta=f(\omega)\) has \(\max|df|_\gamma<1\). Each inextendible
+causal curve traverses \(( -\pi/2,\pi/2)\) with angular speed
+at most one, so \(\eta-f(\omega(\eta))\) increases strictly and
+changes sign exactly once. The graph is Cauchy. Hyperboloid
+geodesics solve \(z''=-\langle z',z'\rangle z\) with constant
+coefficient, yielding affine completeness. A smooth extension
+would give a geodesic exiting the image in finite affine time
+inside a convex normal neighborhood of an extension boundary point.
+Geometric uniqueness of the maximal development
+then identifies it with this de Sitter solution, preserving the
+embedding. The cosmological term is of order zero in the reduced
+wave equations \cite[\S2 and Theorem~2.8]{Sbierski2015MaximalDevelopment}.
+On the standard sphere the positive-time slice has
+\(h=\cosh^2t\,\gamma\), \(k=\tanh(t)h>0\).
+\end{proof}
+
+There is also a global control with nonround conformal infinity. On
+the outward-oriented unit \(S^4\subset\mathbb R^5\), take the diagonal
+algebraic curvature operator \(C\) with entries \(c_{12}=c_{34}=1\),
+\(c_{13}=c_{24}=-1\), and zero on the other coordinate planes.
+Its Ricci contractions vanish. Set
+\(H_x(u,v)=C(u,x,v,x)\) and \(g_\epsilon=\gamma+\epsilon H\).
+The trace of \(H\) and the divergence obtained by differentiating its
+two \(x\)-slots both contract the ambient Ricci tensor. Thus \(H\) is
+transverse and trace-free. The bound \(\|C\|_{\rm op}=1\) gives positivity
+for \(|\epsilon|<1\).
+
+For the curvature variation, at \(x\) use graph coordinates
+\(X(y)=\sqrt{1-|y|^2}\,x+y\) with \(y\in T_xS^4\). The quadratic part
+of \(H_{ij}(y)\) is
+\(C_{ia,jb}y^ay^b-|y|^2H_{ij}+y_iH_{aj}y^a+y_jH_{ia}y^a\).
+Taking the second derivatives in sectional curvature and polarizing
+gives \(DR[H]=-3C_T+2H\mathbin{\wedge}\gamma\), where \(C_T\) is the
+tangential restriction and \(\mathbin{\wedge}\) is the Kulkarni--Nomizu product.
+Contracting, including the inverse metric variation, gives
+\(D\operatorname{Ric}[H]=8H\) and \(D\operatorname{Scal}_\gamma[H]=0\).
+Thus \(DP[H]=3H\) and
+\(DW[H]=-3(C_T+H\mathbin{\wedge}\gamma/2)\).
+At \(x=e_5\) the metric and first derivatives are fixed for the whole
+family, so the Weyl change there is exactly \(-3\epsilon C_T\).
+Hodge star pairs coordinate planes of equal diagonal entry, giving
+\((-3\epsilon,3\epsilon,0)\) in both chiral blocks.
+At the round metric \(DW\) annihilates infinitesimal diffeomorphisms
+and conformal changes by naturality and conformal covariance, so this
+nonzero variation survives on the marked conformal quotient.
+
+To compute the integral, the first variation of the trace-free
+Ricci tensor is \(5H\), and that of the scalar curvature vanishes.
+The second derivative of \(\int R_g^2\,dV_g\) is
+\(-120\int |H|^2dV_\gamma\), by differentiation of its first
+variation tensor \(-2R_g\operatorname{Ric}_0+2\nabla^2R_g-2(\Delta R_g)g\).
+Gauss--Bonnet in the Hilbert--Schmidt curvature-operator convention gives quadratic coefficient
+\((25/2+60/24)\int |H|^2dV_\gamma\) for the full Weyl energy
+\cite[eq.~(0.4) and Remark~2]{ChangGurskyYang2003}.
+The chiral blocks have equal energies by the signature formula.
+The normalized fourth moments \(\mathbb E x_i^4=3/35\) and
+\(\mathbb E x_i^2x_j^2=1/35\) for \(i\ne j\) give
+\(\mathbb E|H|^2=24/35\). Therefore
+\[
+ E_+(g_\epsilon)=\frac{96\pi^2}{7}\epsilon^2+O(|\epsilon|^3).
+\]
+
+For exact data, \(Q_0=\gamma/16\), \(S_0=L_0=0\), and
+\eqref{si:radial} gives \(\dot{\mathcal B}=0\),
+\(\dot Q=H/16\) when \(\dot S=0\), and \(\dot L=-15H/2\).
+Indeed \(\dot b=\dot J=0\), \(\dot P^2=11H/4\), and the derivative
+of \(D\operatorname{Ric}_g[P]\) is \(20H\), using the scale-invariant
+identity \(D\operatorname{Ric}_g[g/2]=0\). On one-forms let
+\(\mathcal K_g\) be the trace-free symmetric gradient, given by
+\(\mathcal L_{u^\sharp}g-\tfrac12(\operatorname{div}_g u^\sharp)g\),
+and \(A_g=\operatorname{div}_g\mathcal K_g\). Its elliptic kernel
+is the conformal Killing fields, by integration by parts.
+The group of even diagonal sign changes preserves \(C\) and its
+boundary family. At \(\gamma\), the conformal Killing fields are
+rotations and gradients of linear spherical functions. These carry
+\(\Lambda^2\mathbb R^5\) and \(\mathbb R^5\), neither with an invariant
+vector under the sign changes. The inverse of \(A_\gamma\) on invariant
+one-forms persists for small \(\epsilon\). Taking
+\(S_\epsilon=\mathcal K_{g_\epsilon}A_{g_\epsilon}^{-1}\mathcal B(g_\epsilon)\)
+solves the nonlinear constraint and gives \(S_\epsilon=O(\epsilon^2)\)
+in each fixed smooth norm.
+
+In Cicortas's past-end coordinates \(T=-t\), \(r=2e^T\), the spatial
+numerator is \(h_r/4\). Converting the coefficients gives the leading
+metric \(g_\epsilon/4\), the obstruction datum \(64L\) and the
+trace-free part of \(128(Q+(\log 2)L)\) as the fourth scattering datum.
+The exact de Sitter solution fixes the comparison datum
+\((\gamma/4,0)\), as in the normalization following (1.4) of arXiv~v1.
+The exact straight data approach it at every fixed
+angular order. The norm's logarithmic frequency weight is bounded by
+one additional spatial derivative, so its renormalized term is small
+as well. The global small-data scattering theorem on standard \(S^4\)
+then realizes these data in a smooth interior solution on
+\(\mathbb R\times S^4\) \cite[(1.8), Remark~1.2 and Theorem~1.1(1), arXiv v1]{Cicortas2024NonlinearDeSitter}.
+The finite comparison slice \(T=0\) is Cauchy by the causal speed
+bound on compact subslabs, with the same angular marking. For all
+sufficiently small nonzero \(\epsilon\) the end is strictly expanding,
+has \(L\ne0\) and has positive Yamabe class with
+\(0<E_+<4\pi^2\). The boundary class is nonround and still satisfies
+the smooth recognition inequality. If a geodesic compactification
+is smooth, the fourth logarithm vanishes and the boundary is Bach-flat
+\cite[Theorem~3.10 and Chapter~3]{FeffermanGraham2008Ambient}.
+Under the same Yamabe and energy inequalities, the Bach-flat gap
+theorem on the recognized standard sphere gives roundness
+\cite[Theorem~2.1]{ChangChen2021RicciSphere}.
+Forward small-data stability and its expansion theorem instead start
+from sufficiently small constrained perturbations of the standard
+round neck \cite[Theorems~3.2 and 4.1, arXiv v1]{Leimbacher2026DeSitterStability}.
+In the example the finite data are induced by the solution constructed
+from infinity.
+
+For an unresolved marked presentation the needed implication starts
+with constrained data constructed across the actual smooth attachments.
+It must produce a future boundary smoothly identified with that carrier
+and derive a recognizing bound, for example \(Y([g])>0\) and
+\(E_+(g)<4\pi^2\). The collar theorem permits the bound to be prescribed
+once a class satisfying it has been found. The graph criterion obtains
+the recognizing diffeomorphism already from the initial data, and the
+global perturbation uses a known standard carrier.
+\childresult[section.2]{06_expanding_einstein_metrics/manuscript/conformal_infinity_and_smooth_recognition.tex}{\emph{Conformal infinity and smooth recognition for expanding Einstein data}, Theorems 2.2, 3.2, and 5.1.}

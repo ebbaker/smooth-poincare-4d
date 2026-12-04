@@ -2,15 +2,17 @@
 
 **SP4-RTD.** Can a geometric evolution on a given smooth homotopy four-sphere yield data that recognize its closed smooth type?
 
-[Overview](research-overview/OVERVIEW.md) · [Plan](research-plan/PLAN.md) · [Sole progress register](research-progress/REGISTER.md) · [Sources](references/README.md) · [Continuation and launch prompt](continuation-notes/CONTINUATION.md) · [Milestones](DRAFT_HISTORY.md)
+[Overview](research-overview/OVERVIEW.md) · [Plan](research-plan/PLAN.md) · [Sole progress register](research-progress/REGISTER.md) · [Sources](references/README.md) · [Parent manuscript](manuscript/README.md) · [Current research continuation](continuation-notes/02_AFTER_THE_SYNTHESIS_20261204.md) · [Milestones](DRAFT_HISTORY.md)
 
 [Master-3](../../master-3/README.md) coordinates this work. The parent owns comparisons across equations and each equation branch owns its own calculations. The atlas lead owns all case statuses.
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Input checkout `81951a139563`. Actual lead model variant and effort unavailable.
 
+The [parent manuscript and six result locations](manuscript/README.md) supersede the opening comparison below. The coupled twistor equation gives a fixed-point formulation of SPC4. The six children identify which finite slices, marked limits and future boundary classes could recognize an original smooth carrier.
+
 ## Equation branches
 
-| Equation branch | State and first distinction |
+| Equation branch | Starting question at opening |
 | --- | --- |
 | [Almost hypercomplex waves](01_punctured_hypercomplex_waves/README.md) | A variable positive conformal class and quaternionic triple on the once-punctured sphere. The flat quotient symbol is injective. The next issue is the marked-end flux and gauge. |
 | [Two-puncture form flows](02_two_puncture_form_flows/README.md) | Exact symplectic forms or a closed positive triple on the twice-punctured manifold. Compare compact parabolic baselines and a real-time model against the native filling condition at the second puncture. |
