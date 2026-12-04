@@ -2,7 +2,11 @@
 
 **SP4-M2C · Series-wide research coordination.** Prepared for Edward B. Baker III, 3 December 2026, with OpenAI Codex assistance. The source baseline is checkout `39b1738b7057` and its 3 December working manuscripts. The lead runtime identified the GPT-6 family. Three bounded source readings were requested at Sol 6.2/ultra. Independent serving and effort telemetry was unavailable. The mathematical standing of each input is the standing in its owner's proof and review.
 
-[Plan](../research-plan/02_PLAN.md) · [Live coordination register](../research-progress/02_PROGRESS.md) · [Current continuation](../continuation-notes/M2C_AFTER_ALL_FOURTH_TWISTS_20261203.md) · [Opening launch prompt](../continuation-notes/02_COORDINATED_SPC4_20261203.md)
+[Plan](../research-plan/02_PLAN.md) · [Live coordination register](../research-progress/02_PROGRESS.md) · [Current continuation](../continuation-notes/M2C_ROUTE_SELECTION_AFTER_SERIES_TWO_20261203.md) · [Opening launch prompt](../continuation-notes/02_COORDINATED_SPC4_20261203.md)
+
+## Allocation after the second-series review
+
+For the named Miller–Schupp sphere, prioritize a replayable equivalence to a recognized thickening if new exact input appears. The ready geometric pilot concerns the cut-changing construction on the standard three-twist-spun trefoil. The original three-way comparison below records the program-level alternatives. [Current assessment](../brainstorm/notes/06_ROUTE_SELECTION_AFTER_SERIES_TWO_20261203.md) · [Results retained](../reviews/SECOND_SERIES_RESULTS_20261203.md)
 
 ## The decision
 

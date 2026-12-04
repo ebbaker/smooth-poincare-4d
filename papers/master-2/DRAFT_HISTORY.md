@@ -1,5 +1,13 @@
 # Draft history — second master
 
+## 3 December 2026 · Cut-changing recognition pilot prepared
+
+The [third master-2 set](research-overview/03_OVERVIEW.md) starts from the positive three-twist-spun trefoil and asks whether a specific step from its standardization transfers to the odd order-17 prism. The [plan](research-plan/03_PLAN.md) fixes the competing predictions and the [register](research-progress/03_PROGRESS.md) records setup. The [dated prompt](continuation-notes/03_CUT_CHANGING_RECOGNITION_20261203.md) is ready for activation.
+
+## 3 December 2026 · Results retained across the second series
+
+[Section 11](manuscript/second_series_results.tex) brings the entropy criterion, sparse-shell repair, marked Gluck comparisons, signed genus theorem and #75 disk evidence into the master manuscript. A [companion review](reviews/SECOND_SERIES_RESULTS_20261203.md) covers all 15 investigations and 18 children. The [new guidance](brainstorm/notes/06_ROUTE_SELECTION_AFTER_SERIES_TWO_20261203.md) ties further work to an explicit missing implication and proposes a comparison on a known standard smooth sphere.
+
 ## 3 December 2026 · Every integer fourth twist excludes the original-belt singleton
 
 The seventh filling supplies two order-two drilling restrictions with opposite knot-longitude characters. They give knot-torus kernel \(3\mathbb Z^2\) on every odd index, complementing the restored even pair. Proposition 9.3 proves the all-integer obstruction on the outward minus index-two specimen. Twelve restrictions on the common drilled exterior give four surviving simple factors at seven. The native handle counts remain \((1,2,5,2,0)\). [B50 proof](notes/M2C_SEVENTH_FILLING_AND_ALL_FOURTH_TWISTS_20261203.md) · [Continuation](continuation-notes/M2C_AFTER_ALL_FOURTH_TWISTS_20261203.md)

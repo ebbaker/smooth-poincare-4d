@@ -1,5 +1,9 @@
 # Second master — progress register
 
+## 3 December 2026 · Second-series results in the master
+
+The [results review](../reviews/SECOND_SERIES_RESULTS_20261203.md) covers all 33 parent and child owner registers. [Manuscript Section 11](../manuscript/second_series_results.tex) adds the entropy threshold, sparse-shell filling, prism comparison and signed genus and disk results alongside the Miller–Schupp endpoint. The [coordination decision](02_PROGRESS.md#decision-after-the-second-series-review) records the research priorities.
+
 27 November 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `b607bd1`. Sole live owner of the task family `SP4-M2`. The 27 November activation covered the original six investigations. The scientific series now comprises investigations 01–09 and their children. OpenAI Codex lead, precise variant/effort unavailable; bounded helpers dispatched as gpt-6.2-sol/ultra. Working base `6a422ce`. [Plan](../research-plan/PLAN.md) · [Overview](../research-overview/OVERVIEW.md) · [29 November Gate 3 and B08 handoff](../continuation-notes/EXTERIOR_PERIODS_AND_NATIVE_PEAKS_20261129.md) · [Gate 2 continuation](../continuation-notes/TWISTED_CIRCLE_20261127.md)
 
 ## 3 December 2026 · Finite-volume repair, upper Whitney disks and marked meridian winding

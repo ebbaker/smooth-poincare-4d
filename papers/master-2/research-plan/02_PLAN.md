@@ -1,5 +1,7 @@
 # 02 · A coordinated research plan for SPC4
 
+**Current allocation, 3 December.** The [second-series assessment](../brainstorm/notes/06_ROUTE_SELECTION_AFTER_SERIES_TWO_20261203.md) supersedes earlier recommendations to open B51 on an unspecified change of attachments. Its first priority for Miller–Schupp is the missing exact equivalence to AK(3), conditional on a new trajectory or identity. The proposed geometric pilot starts on a known standard example with an obstructed cut. [Current decision](../research-progress/02_PROGRESS.md#decision-after-the-second-series-review)
+
 **SP4-M2C.** Prepared for Edward B. Baker III, 3 December 2026, with OpenAI Codex assistance. Baseline 39b1738b7057 plus the dated working manuscripts. Lead runtime GPT-6 family. Exact serving variant and realized effort unavailable. [Overview and endpoints](../research-overview/02_OVERVIEW.md) · [Sole coordination register](../research-progress/02_PROGRESS.md) · [Continuation](../continuation-notes/02_COORDINATED_SPC4_20261203.md)
 
 ## Opening contest on the original handle trace
