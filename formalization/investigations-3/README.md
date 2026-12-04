@@ -6,7 +6,7 @@ This series supports Edward B. Baker III’s [third master](../../papers/master-
 
 ## Current milestone
 
-F3-M2 identifies the specified positive normal turn with sheet exchange in the host spin cover and determines the boundary spin of the cap. The next construction is the smooth closing of a chosen circle exterior, carrying its spin cover across the seam and marking the belt image. [Geometric argument and hypotheses](notes/F3_E02_NORMAL_TURN_AND_CAP.md) · [Master register](research-progress/REGISTER.md) · [Earlier product and marking controls](notes/F3_B01_SPIN_CASES.md) · [Fibred branch checks](02_fibred_two_knot_spheres/research-progress/REGISTER.md)
+F3-M3 constructs the chosen circle exterior and its smooth closing with the embedded belt image. The boundary derivative selects the cap-compatible framing of the specified host spin cover. The constructed quotient is simply connected with Euler characteristic two. The chosen returns and the remaining requirements for descent to the marked quotients are recorded in the [geometric derivation](notes/F3_E02_CHOSEN_CIRCLE_CLOSING.md) and the [master register](research-progress/REGISTER.md#f3-m3--closing-a-chosen-circle-tube). [Earlier turn and cap conventions](notes/F3_E02_NORMAL_TURN_AND_CAP.md) · [Fibred branch checks](02_fibred_two_knot_spheres/research-progress/REGISTER.md)
 
 ## Use the previous investigations
 

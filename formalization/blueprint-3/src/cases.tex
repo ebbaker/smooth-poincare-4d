@@ -153,8 +153,113 @@ The quotient is trivial exactly when the normal subgroup is the whole group.
 For the obstruction, homotopy equivalence preserves simple connectivity.
 \end{proof}
 
+\begin{lemma}[Cut and smooth closing of a chosen tube]\label{m3:chosen-closing}
+\uses{m3:spin-host,m3:closing-invariants}
+\lean{SmoothPoincare.Master3.CircleExterior.Chart.intrinsicExterior_boundary_iff, SmoothPoincare.Master3.CircleExterior.Chart.intrinsicExterior_collarDiffeomorph, SmoothPoincare.Master3.CircleExterior.Chart.smoothAtlas, SmoothPoincare.Master3.CircleExterior.Chart.belt_smoothEmbedding, SmoothPoincare.Master3.CircleExterior.Chart.closedOrientedClosing_exterior_orientation}
+\leanok
+In an oriented smooth tube about a chosen marked circle, delete the open
+unit normal disk bundle. The compact exterior has collar
+$(z,y,u)\mapsto e(z,(1+u)y)$. For each framing its union with
+$D^2\times S^2$ is a closed smooth four-manifold, oriented by the
+host on the exterior. The image of $\{0\}\times S^2$ is smoothly embedded.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the strict exterior of the closed tube and the open disk of radius
+two times the sphere as charts on the adjunction space. On the overlap,
+polar coordinates give the transition in both directions. The cap chart
+contains the centre and projects smoothly onto its sphere factor.
+Simple connectivity from Lemma~\ref{m3:closing-invariants} supplies an
+orientation, whose sign is fixed on the connected exterior.
+\end{proof}
+
+\begin{lemma}[Spin selection at the actual seam]\label{m3:chosen-spin}
+\uses{m3:normal-turn,m3:host-cap}
+\lean{SmoothPoincare.Master3.Cap.attachingLinearFrameMap_mfderiv, SmoothPoincare.Master3.Cap.attachingFrameMap_northMeridian, SmoothPoincare.Master3.Cap.linearBoundarySpinRestriction_commutes, SmoothPoincare.Master3.Cap.attachingLinearSpin_matchesCap_iff, SmoothPoincare.Master3.CircleExterior.Chart.linearMatchesCap_iff_selectedTurn}
+\leanok
+Reflect the last normal coordinate and, for label one, rotate the normal
+plane by $z$. Let $Q_j(z)$ denote that orthogonal map. At the unit rim
+the host component of the attaching chart is $e(z,rQ_j(z)y)$.
+The pullback of the given host spin cover along its actual frame map
+is isomorphic over all positive linear boundary frames to the cap restriction exactly
+when $m+j=1$ modulo two, where $m$ is the native framed core bit.
+\end{lemma}
+\begin{proof}
+\leanok
+For disk velocity $c$ write $a+ib=\bar z c$. The period-one angular
+velocity is $b/(2\pi)$. The normal velocity is
+$aQ_jy+Q_jv+jbJQ_jy$ for sphere velocity $v$ and the infinitesimal
+plane rotation $J$. At the north pole the shear vanishes. The constant
+positive change of basis there and radial transport preserve the
+monodromy. The full turn changes it by one. Apply the boundary-cover test
+on orthonormal frames and transport the cover along the Gram--Schmidt
+deformation to all positive linear frames.
+\end{proof}
+
+\begin{lemma}[Invariants of the constructed closing]\label{m3:closing-invariants}
+\uses{m3:spin-host,m3:group-euler}
+\lean{SmoothPoincare.Master3.CircleExterior.Chart.corePushOff_transport, SmoothPoincare.Master3.CircleExterior.Chart.fundamentalGroup_closing, SmoothPoincare.Master3.CircleExterior.Chart.eulerChar_closing, SmoothPoincare.Master3.CircleExterior.Chart.selectedClosing_simplyConnected, SmoothPoincare.Master3.CircleExterior.Chart.selectedClosing_eulerChar}
+\leanok
+For every boundary homeomorphism in the chosen adjunction space, the
+fundamental group of the closing is the quotient of the host group by the
+normal closure of a radial push-off of the marked core.
+Its rational Euler characteristic is $\chi(V)+2$. The marked host
+hypotheses give a simply connected closing of Euler characteristic two.
+\end{lemma}
+\begin{proof}
+\leanok
+The two open covers have the same exterior and a common band of homotopy
+type $S^1\times S^2$. The band-to-tube map induces an isomorphism on
+fundamental groups and the open cap is simply connected. Van Kampen
+identifies the killed subgroup. Transport down a radius identifies its
+generator. The Euler sums cancel the exterior and the band, replacing
+the tube contribution zero by the cap contribution two.
+\end{proof}
+
+\begin{lemma}[Transport and return with chosen tubes]\label{m3:chosen-return}
+\uses{m3:chosen-spin,m3:chosen-closing}
+\lean{SmoothPoincare.Master3.CircleExterior.Chart.exists_oriented_closingDiffeomorph, SmoothPoincare.Master3.CircleExterior.Chart.selectedTurn_aligned, SmoothPoincare.Master3.CircleExterior.Chart.exists_turnedTube_spinSelectedClosing, SmoothPoincare.Master3.CircleExterior.Chart.chosenHostReturn_quotient, SmoothPoincare.Master3.BeltPair.Tube.chosenPairReturn_quotient}
+\leanok
+A diffeomorphism aligning the circle tubes on the open radius-two margin induces a
+diffeomorphism of the closings carrying the entire belt image. A lift over
+its derivative preserves the selected label. A suitable signed full turn
+interchanges the label and fixes the cap of the selected closing. Cutting
+the chosen belt and putting back the original tube recovers the marked
+host for the smooth structure and spin pulled back through the return. Starting from a sphere pair with a chosen disk chart, reverse
+the filling and undo that boundary label. With the transported sphere
+atlas the return is an oriented diffeomorphism of marked pairs.
+\end{lemma}
+\begin{proof}
+\leanok
+The comparison on the open exterior is the restriction of the original
+map. On the cap it is the identity in product coordinates. Differentiate
+the alignment on the tube to identify all four native columns. For the
+returns, removing the open filling recovers the image of the original
+exterior. The two boundary labels cancel and the resulting piecewise map
+restricts to the original chart on the whole replacement piece.
+\end{proof}
+
+\begin{lemma}[Spin extension across the circle tube]\label{m3:tube-extension}
+\uses{m3:cap-spin}
+\lean{SmoothPoincare.Master3.CircleExterior.Chart.tubeFrameRimFundamentalGroup, SmoothPoincare.Master3.CircleExterior.Chart.exists_tubeSpinExtension, SmoothPoincare.Master3.CircleExterior.Chart.tubeSpinProjection_vertical_moves, SmoothPoincare.Master3.CircleExterior.Chart.extendTubeCoverHomeomorph}
+\leanok
+In the product frame coordinates, a connected, locally path-connected
+two-sheeted rim cover extends to the filled tube. The extension
+inherits vertical sheet exchange. A specified isomorphism between the rim
+restrictions of two such tube covers extends uniquely over the tube
+when its source restriction is preconnected and a reference lift is given.
+\end{lemma}
+\begin{proof}
+\leanok
+Reset the sphere direction of each tube frame to the north direction and
+pull back the rim cover. On the rim this reset acts identically on the
+fundamental group. Path lifting gives the comparison of covers, and
+agreement on one sheet determines an isomorphism on each connected
+total space.
+\end{proof}
+
 \begin{theorem}[Marked correspondence, manuscript Theorem 3.3]\label{m3:correspondence}
-\uses{m3:spin-host, m3:host-cap, m3:group-euler}
+\uses{m3:chosen-spin,m3:chosen-closing,m3:closing-invariants,m3:chosen-return,m3:tube-extension}
 For a closed connected oriented smooth spin four-manifold, spin surgery on
 a circle gives a homotopy four-sphere precisely when the Euler
 characteristic is zero and the circle normally generates the fundamental

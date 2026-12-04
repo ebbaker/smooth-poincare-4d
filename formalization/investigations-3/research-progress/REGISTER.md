@@ -1,12 +1,12 @@
 # Master-3 formalization register
 
-4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. The [overview](../research-overview/OVERVIEW.md) gives the source versions and setup configuration. This is the sole live register for the master’s `F3` tasks. Research was activated on 4 December 2026. F3-M2 identifies the full normal turn and the bounding cap spin. The M1 product and marking controls are retained below.
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. The [overview](../research-overview/OVERVIEW.md) gives the source versions and setup configuration. This is the sole live register for the master’s `F3` tasks. Research was activated on 4 December 2026. F3-M3 constructs the marked closing for a chosen oriented tube. Its group, Euler characteristic, spin selection, chosen returns and remaining quotient obligations are recorded below.
 
 | Task | Status | Next decision or required input |
 | --- | --- | --- |
 | F3-B01 · spin-case interface | Accepted at M1 | [Types, equivalences, product controls and framing convention](../notes/F3_B01_SPIN_CASES.md). |
 | F3-E01 · spin host data | Accepted at M1 | Double cover of positive frames, weight orbit, two labels, covering monodromy and its change on a marked loop. The geometric interpretation of the labels is checked at M2. |
-| F3-E02 · marked correspondence | Partial at M2 | The tube derivative, full-turn sheet exchange, cap spin, boundary isomorphism test and derivative covariance are checked. Construct the smooth exterior and gluing, its group and Euler calculations, and the marked inverse laws. |
+| F3-E02 · marked correspondence | Partial at M3 | The chosen collared exterior, cap-compatible framing, smooth oriented closing, embedded belt, group quotient, Euler increase and chosen marked returns are checked. Recognition and descent for arbitrary representative and tube choices remain open. [M3](#f3-m3--closing-a-chosen-circle-tube) |
 | F3-B02 · surgery energy | Accepted at M1 | [Metric, volume and density](../notes/F3_B02_SURGERY_ENERGY.md) fixed to the first-series definitions. |
 | F3-E03 · localization | Accepted conditionally at M1 | Pointwise vanishing on the exterior for the supplied metric gives equality with the regional integral. |
 | F3-B03 · invariant pole at the matched metric | Queued | E07 uses the constant-frame matched metric, fixed pole and residue, compact gauge inverse and global correction in the round norm. |
@@ -1579,3 +1579,41 @@ SmoothPoincare.Master3.Cap.exists_boundarySpinHomeomorph_iff_hostMeridianBit.{u_
 ```
 
 </details>
+
+## F3-M3 · Closing a chosen circle tube
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. F3-E02 is an activated geometric implementation packet under the conventions fixed at M1 and M2. Input checkout `0903a26a6b0e7270d7cc511ba0aae1714cec3503`, §3 manuscript SHA-256 `078c0232dd509cd5ae371882c5fbd220ab933027ebb140738e2b87cf7c332629`, Lean `v4.35.0-rc3`, Mathlib `c55e6e786f49`, DifferentialGeometry `788efe978944`. The selected lead settings were retained. Independent lead serving telemetry is unavailable. Bounded geometry and covering-space packets ran with `gpt-6.2-sol` at ultra effort. [Derivation and primary references](../notes/F3_E02_CHOSEN_CIRCLE_CLOSING.md) · [Blueprint §3](../../blueprint-3/src/cases.tex) · [Full declaration audit](handoffs/F3_E02_M3_PUBLIC_AUDIT.md)
+
+### Exterior and collar
+
+The input is a smooth open product tube about a circle in the specified weight orbit. Its reference frame is positive and its four columns are required to equal the actual derivative in the period-one angle coordinates. In that tube the exterior is the complement of the open unit normal bundle. It is compact. A regular defining function yields smooth four-dimensional half-space charts, with boundary exactly the unit rim. The collar in the host is the smooth map `(z,y,u) ↦ e(z,(1+u)y)`. It is a closed embedding. On a single intrinsic half-space atlas the half-open collar is a diffeomorphism onto its rim neighborhood. Its radial inverse is smooth on the full closed annulus.
+
+### Attaching derivative and spin test
+
+The two actual smooth attachers on the rim are obtained by normal reflection and optional full normal rotation. The frame map first resolves a cap quaternion vector into disk and sphere velocities, converts disk velocity to radial and angular speeds, differentiates the attaching map including its angular shear, and applies the given tube derivative. The north-meridian family joins the native core to the rim up to the displayed positive change of basis. For either label and any supplied spin lift, Lean identifies its actual boundary pullback with the bounding cap restriction exactly when the native core bit plus the label is one. The isomorphism is over every positive linear boundary frame. Its orthonormal restriction is the M2 cap comparison. Transport along Gram–Schmidt gives the linear-frame comparison over the identity of the whole boundary frame space.
+
+### Smooth closing and belt
+
+The smooth boundaryless atlas is on the compact Hausdorff adjunction space itself. It uses the strict exterior and a radius-two disk times the sphere. Their transition and inverse are smooth in the product collars. The orientation agrees with the given host on the exterior at every point. The centre sphere is smoothly embedded, and its range is the unparametrized belt. To package a `BeltPair` on a forward closing, `closingBeltPair` still requires a witness of homotopy equivalence to the standard four-sphere.
+
+### Fundamental group
+
+For every boundary homeomorphism, every overlap radius `1+t` with `0<t<1`, and every unit normal, the checked based isomorphism identifies the closing group with the host group at the actual push-off, modulo its singleton normal closure. The proof uses the two geometric van Kampen covers and identifies the generator by radial transport to the marked core. This gives simple connectivity for the chosen spin case.
+
+### Euler characteristic
+
+For every boundary homeomorphism the Mayer–Vietoris calculations on these two actual fillings give rational Euler characteristic of the closing equal to that of the host plus two. The host field `eulerChar_zero` thus gives two. Neither this proof nor the group calculation takes a surgery formula as a hypothesis.
+
+### Independence and inverse laws
+
+For tube charts aligned on the open radius-two margin, an oriented ambient diffeomorphism carries the constructed closing orientation and the whole belt image to their counterparts. The given lift above its derivative preserves all native columns and the selected framing label. A homotopy-sphere witness on one closing transports to the other. Changing the chart by the forward full turn for the old turned label or inverse full turn for the old reference label flips the bit and preserves the selected closing by a belt-carrying diffeomorphism. In the fixed product frame coordinates a connected, locally path-connected two-sheeted rim cover extends over the tube and retains its vertical exchange. Restriction induces an isomorphism on fundamental groups and mod-two characters from the tube to the rim. For connected, locally path-connected total spaces with preconnected rim restriction, an isomorphism on the rim extends uniquely to a homeomorphism over all tube frames.
+
+*Host return.* Cutting out the new open belt neighborhood recovers the original exterior. Reattaching the original tube gives a map agreeing with its inclusion on both pieces. Pull its smooth structure, orientation, specified spin cover and full weight orbit through that map. The resulting actual host satisfies `SpinCase.Equivalent` over the derivative of this same diffeomorphism, and the reattached core represents its orbit.
+
+*Sphere-pair return.* Start separately from any `BeltPair` with a chosen smooth product disk chart whose centre has exactly the marked image. Reverse-fill its exterior by the circle tube, remove that open tube and undo its boundary label. The return agrees with the original exterior and disk maps. For the resulting smooth structure pulled back by the reassembly, Lean proves `BeltPair.Equivalent` to the given pair with the full centre image.
+
+**Remaining mathematical obligations.** The [derivation](../notes/F3_E02_CHOSEN_CIRCLE_CLOSING.md) gives the classical integral homology and Whitehead argument for recognition. Lean still needs to produce the homotopy-equivalence field from the geometric results, construct the reverse spin host intrinsically from arbitrary sphere-pair data, glue the specified covers on the intrinsic positive frames, and prove descent for arbitrary smooth representative and tubular choices. The latter requires relative isotopy alignment and smooth extension over the circle handlebody. The two inverse laws on the marked quotient types depend on those steps. The chosen returns above use fixed coordinates and transported structures.
+
+### Public import and blueprint audit
+
+From `formalization/`, `lake build` passed (13,168 jobs). The public import accepted `#check`, `#print` and `#print axioms` for 382 declarations in 27 new modules. Lean reported `[propext, Classical.choice, Quot.sound]` for 381 declarations and an empty axiom list for one. The M1/M2 public replay also matched all 237 previously registered axiom lists. Two additional public examples instantiated the chosen returns at the exact host and belt quotient types. The seven-page blueprint PDF, HTML and dependency graph were rebuilt. All 24 new declaration links and all five new graph nodes resolved. [Each elaborated type, axiom list and source checksum](handoffs/F3_E02_M3_PUBLIC_AUDIT.md)

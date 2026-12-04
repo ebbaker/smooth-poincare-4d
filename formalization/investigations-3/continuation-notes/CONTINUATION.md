@@ -1,6 +1,12 @@
 # Continue the third-master Lean formalization
 
-## Current handoff after F3-M2
+## Current handoff after F3-M3
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. The chosen geometric closing, its smooth belt, actual attaching frame map, unique spin label, fundamental-group quotient, and Euler increase have been checked through the public import. Both chosen marked returns use the reassembled pieces. [Owning register](../research-progress/REGISTER.md#f3-m3--closing-a-chosen-circle-tube) · [Geometric derivation](../notes/F3_E02_CHOSEN_CIRCLE_CLOSING.md)
+
+> Continue F3-E02 from F3-M3. Start with the constructed oriented smooth simply connected closing of Euler characteristic two. Derive its integral homology, construct the homotopy equivalence to the standard four-sphere, and discharge the remaining input of `closingBeltPair`. In parallel pursue intrinsic positive-frame cover gluing, the smooth reverse host from sphere-pair data, and relative isotopy and extension for arbitrary representative and tube choices. Use the checked chosen returns to prove the two inverse laws on the existing marked quotients. Retain the specified cover over the derivative and the unparametrized belt. Audit each accepted declaration through `import SmoothPoincare` and update the master register and blueprint.
+
+## Archived handoff after F3-M2
 
 4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. The lead chat was configured as `gpt-6.2-astra` at ultra effort. The full turn in an oriented tube and the spin on the cap now have kernel proofs. [M2 derivation](../notes/F3_E02_NORMAL_TURN_AND_CAP.md) · [Public signatures and axiom checks](../research-progress/REGISTER.md#f3-m2--the-full-normal-turn-and-the-bounding-cap-spin)
 

@@ -7,6 +7,10 @@ import SmoothPoincare.Master3.TubeRadialComparison
 import SmoothPoincare.Master3.HostBoundaryComparison
 import SmoothPoincare.Master3.VerticalMonodromy
 import SmoothPoincare.Master3.MarkedSurgery
+import SmoothPoincare.Master3.SelectedCircleClosing
+import SmoothPoincare.Master3.ExteriorCollarSmooth
+import SmoothPoincare.Master3.TurnedTubeChoice
+import SmoothPoincare.Master3.TubeSpinExistence
 import SmoothPoincare.Master3.SurgeryEnergy
 import SmoothPoincare.Master3.FibredTwoKnotSpheres
 import SmoothPoincare.Heights.MarkedSeparatorDegree
