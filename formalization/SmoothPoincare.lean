@@ -1,6 +1,10 @@
 import FirstOrderTwistor.SignedCollarDefect
 import SmoothPoincare.Master3.PriorResults
 import SmoothPoincare.Master3.MarkedCases
+import SmoothPoincare.Master3.MarkedTurnTransport
+import SmoothPoincare.Master3.CircleTubeTurn
+import SmoothPoincare.Master3.TubeRadialComparison
+import SmoothPoincare.Master3.HostBoundaryComparison
 import SmoothPoincare.Master3.VerticalMonodromy
 import SmoothPoincare.Master3.MarkedSurgery
 import SmoothPoincare.Master3.SurgeryEnergy

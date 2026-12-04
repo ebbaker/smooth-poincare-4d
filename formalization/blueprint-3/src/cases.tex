@@ -69,8 +69,74 @@ cover is locally path connected and its total space is connected by the
 spin-lift condition. A path between the two lifts of the frame projects to
 the required loop. Its host projection is constant.
 \end{proof}
-Identification of this class with the explicit normal rotation, and
-extension across the surgery cap, remain geometric obligations.
+\begin{lemma}[The specified full normal rotation]\label{m3:normal-turn}
+\uses{m3:vertical-loop}
+\lean{SmoothPoincare.Master3.CircleTube.derivative_inFrame, SmoothPoincare.Master3.SpinFour.fullTurn_monodromy, SmoothPoincare.Master3.SpinLift.frameFiberLoop_exchanges_iff, SmoothPoincare.Master3.FramedWeightLoop.normalTurn_monodromyBit_eq_add_one}
+\leanok
+In an oriented circle tube, the smooth map $(z,s,w)\mapsto(z,s,zw)$ on
+$S^1\times(\mathbb R\oplus\mathbb C)$ induces the full turn of the
+last two normal columns. Its fixed-point frame loop represents the
+sheet-exchanging class in the positive-frame fibre of every specified
+host spin cover. Along a moving framed loop it preserves the core
+and adds one to the monodromy bit.
+\end{lemma}
+\begin{proof}
+\leanok
+The axial quaternion path $(u,u)$ with
+$u=\cos(\pi t)+i\sin(\pi t)$ lifts the four derivative columns
+from $(1,1)$ to $(-1,-1)$. The two-element kernel and simply connected
+source compute the fundamental group of the rotation space. Even products
+of hyperplane reflections realize all its positive isometries.
+Gram--Schmidt in the chosen reference frame deforms each vertical loop
+to that space while fixing its endpoints. The exchanging loop from
+Lemma~\ref{m3:vertical-loop} then detects the specified turn.
+\end{proof}
+
+\begin{lemma}[The bounding cap spin]\label{m3:cap-spin}
+\uses{m3:normal-turn}
+\lean{SmoothPoincare.Master3.Cap.frameTrivialization, SmoothPoincare.Master3.Cap.framedMeridian_north_columns, SmoothPoincare.Master3.Cap.framedMeridian_transport, SmoothPoincare.Master3.Cap.boundaryPullback, SmoothPoincare.Master3.Cap.exists_pointedCapSpinHomeomorph, SmoothPoincare.Master3.Cap.exists_boundarySpinHomeomorph_iff_framedMeridian_moves}
+\leanok
+In product coordinates the cap $D^2\times S^2$ has a unique spin cover
+up to isomorphism over its oriented orthonormal frames. For a boundary
+cover with path-connected, locally path-connected total space, a
+two-element reference fibre and exchange on the vertical generator,
+its restriction test is exchange on the moving meridian. At the north
+meridian the rotating disk columns are the outward radius and the positive
+tangent. The test yields a homeomorphism over the entire boundary frame space.
+\end{lemma}
+\begin{proof}
+\leanok
+For $y\in S^2$, $w\perp y$ and disk tangent $a+ib$, the map
+$(a+ib,w)\mapsto(w+ay,b)$ trivializes the tangent spaces. Order its
+coordinates so the disk directions at the north pole are $j,k$.
+The spin projection in this frame is the product quaternion cover.
+The cap base is simply connected. On the boundary the positive meridian
+generates the base fundamental group. Together with the vertical class it
+determines the double-cover character. Path lifting compares two covers
+with equal sheet stabilizers and gives the inverse comparison.
+\end{proof}
+
+\begin{lemma}[Transport to the specified host cover]\label{m3:host-cap}
+\uses{m3:cap-spin, m3:spin-host, m3:normal-turn}
+\lean{SmoothPoincare.Master3.Cap.exists_boundarySpinHomeomorph_iff_hostMeridianBit, SmoothPoincare.Master3.CircleTube.radialFrameLoop_monodromyBit, SmoothPoincare.Master3.SpinCase.Equivalent.exists_derivative_monodromy, SmoothPoincare.Master3.Cap.beltImage_of_reparametrization}
+\leanok
+Supply a boundary frame map to the host and a commuting map of the
+boundary cover to its spin cover, injective on the reference fibre.
+Under the preceding connectivity and cardinality hypotheses, if the
+mapped vertical loop is based homotopic to the host full turn, the
+cap comparison exists exactly when the host bit on the mapped framed
+meridian is one. A radial family of frames preserves that bit between the
+core and the boundary. A marked host equivalence preserves it over the
+derivative. The cap belt is the image $\{0\}\times S^2$ under every
+reparametrization of the sphere.
+\end{lemma}
+\begin{proof}
+\leanok
+The commuting cover map carries lifted paths to lifted paths. Fibre
+injectivity detects motion of their endpoints. The radial homotopy
+conjugates monodromy by sheet transport between the two starting frames.
+For a marked host equivalence the lift covers the four derivative columns.
+\end{proof}
 
 \begin{lemma}[Group and Euler tests for a given closing]\label{m3:group-euler}
 \lean{SmoothPoincare.Master3.circleSurgery_groupEuler_iff, SmoothPoincare.Master3.noSphereHomotopyEquiv_of_nontrivial_piOne}
@@ -88,7 +154,7 @@ For the obstruction, homotopy equivalence preserves simple connectivity.
 \end{proof}
 
 \begin{theorem}[Marked correspondence, manuscript Theorem 3.3]\label{m3:correspondence}
-\uses{m3:spin-host, m3:vertical-loop, m3:group-euler}
+\uses{m3:spin-host, m3:host-cap, m3:group-euler}
 For a closed connected oriented smooth spin four-manifold, spin surgery on
 a circle gives a homotopy four-sphere precisely when the Euler
 characteristic is zero and the circle normally generates the fundamental

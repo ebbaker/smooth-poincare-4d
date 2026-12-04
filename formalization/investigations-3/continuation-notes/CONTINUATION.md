@@ -1,6 +1,12 @@
 # Continue the third-master Lean formalization
 
-## Current handoff after F3-M1
+## Current handoff after F3-M2
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. The lead chat was configured as `gpt-6.2-astra` at ultra effort. The full turn in an oriented tube and the spin on the cap now have kernel proofs. [M2 derivation](../notes/F3_E02_NORMAL_TURN_AND_CAP.md) · [Public signatures and axiom checks](../research-progress/REGISTER.md#f3-m2--the-full-normal-turn-and-the-bounding-cap-spin)
+
+> Continue F3-E02 from F3-M2. For a chosen smooth embedded representative of the marked weight orbit and an oriented tubular chart, construct its compact exterior with a parametrized collar. Give the actual boundary frame map of the attaching diffeomorphism, with its radial comparison to the core frame and the pullback of the specified host spin cover. Apply the checked cap criterion to the two framings. Construct the smooth closing with the image of the cap centre sphere as belt. Derive the fundamental-group quotient and Euler increase for that closing, then address independence of choices and the two marked inverse laws. Keep the cover isomorphism over the derivative and the belt unparametrized. Audit each accepted declaration through `import SmoothPoincare` and update the owning register and blueprint.
+
+## Archived handoff after F3-M1
 
 4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. [Owning register and audit](../research-progress/REGISTER.md) · [Approved spin types and conventions](../notes/F3_B01_SPIN_CASES.md) · [Vertical loop theorem](../../SmoothPoincare/Master3/VerticalMonodromy.lean)
 
