@@ -16,23 +16,29 @@ Use the half-sum and half-difference of the block matrices in the skew
 pair basis, and sum the squared entries over the four ordered slots.
 \end{proof}
 
-\begin{proposition}[Localization on a given closing]\label{m3:surgery-energy}
+\begin{proposition}[Localization for the positive block]\label{m3:surgery-energy}
+\lean{SmoothPoincare.Master3.chiralEnergy_eq_surgeryRegion}
+\leanok
 \uses{m3:spin-host}
-Equip $S^3$ with sectional curvature one. The product metric on
-$S^3\times\mathbb R$ descends to the spherical host, with scalar
-curvature six and vanishing Weyl tensor. For a smooth Riemannian metric
-on the closing that agrees with this metric outside the surgery region
-$U'$, its self-dual Weyl energy satisfies
+For a specified smooth Riemannian metric $g$ on an oriented homotopy
+four-sphere, take a positive orthonormal frame at every point and a
+measurable region $U$. If the geometric positive Weyl block vanishes
+outside $U$, then
 \[
-  \int_{\Sigma}\lVert W^+\rVert_{\mathrm{HS}}^2\,dV
-  =\int_{U'}\lVert W^+\rVert_{\mathrm{HS}}^2\,dV .
+ \int_\Sigma \lVert W_g^+\rVert_{\rm HS}^2\,dV_g
+ =\int_U \lVert W_g^+\rVert_{\rm HS}^2\,dV_g .
 \]
-Existence of a supported positive-scalar-curvature surgery metric uses
-Gromov--Lawson, Theorem A. The manuscript's separate strict positivity
-claim requires a retained exterior carrying a loop of nontrivial conformal
-holonomy, as it does for the specified tube. Neither the identity nor the
-normalization supplies a bound below $8\pi^2$ on a new smooth type.
 \end{proposition}
+\begin{proof}
+\leanok
+Multiplying the squared block norm by the indicator of $U$ leaves it
+unchanged at every point. Both integrals use the volume of $g$.
+\end{proof}
+In the manuscript the exterior agrees locally with the conformally flat
+unit-round cylinder quotient. A geometric application must supply this
+exterior curvature calculation for its surgery metric. Positive scalar
+curvature, strict positivity of the integral and subcritical energy require
+further inputs.
 
 \begin{proposition}[Invariant pole form on the matched trivial-knot closing]
 \label{m3:invariant-pole}

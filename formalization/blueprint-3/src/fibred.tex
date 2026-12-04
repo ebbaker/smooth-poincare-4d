@@ -1,6 +1,8 @@
 \section{Framings, spherical models and fibred two-knots}
 
 \begin{lemma}[Three slope labels and spin parity]\label{m3:spin-parity}
+\lean{SmoothPoincare.Master3.isParityBasis_reduce_of_det, SmoothPoincare.Master3.admissibleLabel_iff, SmoothPoincare.Master3.existsUnique_admissibleLabel, SmoothPoincare.Master3.admissibleLabel_coordinateTable, SmoothPoincare.Master3.not_admissibleLabel_zeroFunctional, SmoothPoincare.Master3.integralSlopeLabel_even_shear_right}
+\leanok
 For an integral basis $(\kappa,\lambda)$ of the marked rank-two slope
 lattice $L$, the label $\bar\kappa+\bar\lambda$ is one of three nonzero
 classes in $L/2L$. The label is invariant under basis exchange and
@@ -11,6 +13,13 @@ $\alpha(\kappa)=\alpha(\lambda)=1$. If $\alpha|_L\ne0$, the admissible
 label is the unique nonzero element of its kernel. If $\alpha|_L=0$,
 there is no admissible basis.
 \end{lemma}
+\begin{proof}
+\leanok
+A basis with evaluations one sums to a nonzero kernel vector. Conversely,
+for a nonzero kernel vector $w$, choose $u$ with evaluation one and use the
+basis $(u,u+w)$. The coordinate table proves uniqueness. Integral column
+exchange, sign changes and even shears preserve the sum modulo two.
+\end{proof}
 
 \begin{theorem}[Change of host relative to the exterior]\label{m3:change-of-host}
 \uses{m3:spin-parity}

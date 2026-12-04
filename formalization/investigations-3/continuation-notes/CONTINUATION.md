@@ -1,13 +1,34 @@
-# Continue the third formalization
+# Continue the third-master Lean formalization
 
-4 December 2026, for Edward B. Baker III with OpenAI Codex. This handoff starts from the [setup register](../research-progress/REGISTER.md). The [overview](../research-overview/OVERVIEW.md) identifies the manuscript versions, source receipts and setup configuration.
+## Current handoff after F3-M1
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. [Owning register and audit](../research-progress/REGISTER.md) · [Approved spin types and conventions](../notes/F3_B01_SPIN_CASES.md) · [Vertical loop theorem](../../SmoothPoincare/Master3/VerticalMonodromy.lean)
+
+| Task | Route | Next input and output |
+| --- | --- | --- |
+| F3-E02 · geometric framing | Selected lead for the geometric specification, then a bounded E proof | For a chosen smooth tube, realize the full normal rotation in its positive frame fibre. Identify its sheet exchange using the standard fibre cover, then calculate the spin structure that extends over D² × S². |
+| F3-E02 · forward and inverse surgery | Depends on the geometric identification | Specify and build the marked smooth gluing, prove the actual group and Euler computations and the belt-preserving inverse laws. |
+| F3-B03/E04 · matched invariant pole | Independent as suppliers become available | Inspect E06/E07 for the fixed metric, gauge solution, round comparator and uniform correction. |
+| Child 02 | First finite control assessed | Consult its register before opening the separate odd-dihedral packet. |
+
+> Continue from F3-M1. Use the checked spin-cover and marked-equivalence types. Start at the specified full normal rotation in an oriented smooth circle tube. Compare its induced positive-frame loop with the nontrivial fibre-cover class and identify the bounding spin on the cap. Preserve the unparametrized belt image and the spin cover over the derivative. Check each accepted result through the public import and update the owning register and blueprint.
+
+## Opening handoff (completed)
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. The lead chat was configured as `gpt-6.2-astra` at ultra effort. At checkout `d4c410dab8d6`, the formal register records setup milestone F3-M0 and places F3-B01 first on activation. The paper has since closed Stage B. Its current manuscript has SHA-256 prefix `078c0232dd509cd5`. The paper replays and finite certificates are inputs to Lean packets at their recorded scopes. [Formal register](../research-progress/REGISTER.md) · [Manuscript](../../../papers/master-3/manuscript/homotopy_four_spheres_by_cases.tex) · [Paper Stage B closing](../../../papers/master-3/continuation-notes/CLOSING_STAGE_B_20261204.md)
 
 | Task | Route | Inputs and first output |
 | --- | --- | --- |
-| F3-B01 | Selected lead, recommended Astra/ultra · first after activation | §3, `lem:spin-framing`, `thm:correspondence`, the E02 source crosswalk, and `OrientedHomotopyFourSphere`. Write the shared type-and-premise table in `notes/`. |
+| F3-B01 | Selected lead, recommended Astra/ultra · first after activation | Compare §3, `lem:spin-framing` and `thm:correspondence`, with the [existing Lean sphere and standardness predicate](../../SmoothPoincare/Variational/RecognitionFromAttainment.lean). The [E01 replay](../../../papers/master-3/research-progress/handoffs/RETURN_E01.md) and [E02 source crosswalk](../../../papers/master-3/research-progress/handoffs/RETURN_E02.md) give the smooth framing and extension hypotheses. |
 | F3-E01 | Bounded Sol 6.2/ultra · after B01 | Implement the approved spin-case data in `SmoothPoincare/Master3/SpinHost.lean`. Escalate any change to either marked quotient. |
 | Child packets | Dispatch from this master | Start from the owning [index](../README.md) and the child register. Select one finite arithmetic control if its inputs can be frozen while smooth foundations remain open. |
 
-**Continuation prompt**
+### Original activation prompt
 
-> Activate the master-3 Lean formalization for Edward Baker. Read AGENTS.md, AVOID.md, formalization/FORMALIZATION_SETUP_WORKFLOW.md, and the overview, plan, register and PRIOR_RESULTS.md in formalization/investigations-3. Read the current §3 of papers/master-3, its E01 and E02 returns and any later correction to the spin or weight conventions. Preserve the selected lead settings. Start F3-B01 by comparing the existing oriented homotopy-sphere target with the marked spin-surgery and dual belt-sphere constructions. Record which types and geometric premises are already available, one finite first Lean target, and where the product controls pass or fail. Use one writer per artifact. After the decision, continue through useful ready dependencies in the master’s sequence, issuing at most two bounded Sol 6.2/ultra E packets at a time. Check each accepted theorem’s exact type and axioms in the pinned Lake package and update the owning register and blueprint. Keep the smooth equivalence or any other missing input explicit. Return an assessed milestone and the next concrete obligation.
+> Activate Lean research in `formalization/investigations-3` for Edward B. Baker III. Use its live register to resume the master’s sequence. Read `AGENTS.md`, `AVOID.md`, `formalization/FORMALIZATION_SETUP_WORKFLOW.md`, the third-series overview, plan and `PRIOR_RESULTS.md`. For the opening task, read §3 of `papers/master-3/manuscript/homotopy_four_spheres_by_cases.tex` and `RETURN_E01.md` and `RETURN_E02.md` in `papers/master-3/research-progress/handoffs/`.
+>
+> Begin **F3-B01**. Specify the two objects in the proposed correspondence. On the host side, record the spin structure, the normally generating loop class up to conjugacy and inversion, and how the spin structure selects a normal framing. On the surgery side, retain the embedded belt two-sphere in the oriented smooth homotopy four-sphere. Write down what a diffeomorphism must preserve on each side. Test the circle factor in both products. In `S¹ × S³` it normally generates the fundamental group. In `S¹ × P`, with `P` the Poincaré homology three-sphere, killing that factor leaves the fundamental group of `P`. Identify where the Higman-group homology four-sphere fails the proposed output conditions.
+>
+> Save the type-and-premise table in the investigation’s `notes/`. Use `import SmoothPoincare.Master3.PriorResults` to elaborate the first proposed declaration type in the pinned project. Record which prerequisites Lean supplies and which smooth constructions still need proofs. Once the type and framing conventions are fixed, release **F3-E01** for `formalization/SmoothPoincare/Master3/SpinHost.lean`. If a prerequisite is missing, record it and continue with the strongest independently justified statement or the next ready formal task.
+>
+> Preserve my selected lead settings. You may dispatch up to two bounded `gpt-6.2-sol`/ultra E packets at once, each with a frozen statement and its own files. Continue through ready dependencies. For each accepted result, run `lake build` from `formalization/`, then `#check`, `#print` and `#print axioms` through the public import. Record the exact hypotheses and axioms, update the owning register and blueprint, and rebuild the blueprint after changes. Follow the repository’s public chat-capture workflow. At the next assessed milestone, report the checked declarations and the first remaining mathematical obligation.

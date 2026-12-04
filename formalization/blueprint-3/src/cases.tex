@@ -8,16 +8,87 @@ $s(d)\le N$ is finite. Exhaustivity is a separate surjectivity hypothesis.
 The size of a handle description must control its attaching data.
 \end{definition}
 
-\begin{definition}[Spin host and weight]\label{m3:spin-host}
-A host is a closed connected oriented smooth four-manifold $V$ with
-$\chi(V)=0$ and a normally generating element of $\pi_1(V)$. A case
-chooses a spin structure and a normally generating conjugacy class up to
-inversion. Represent the latter by an embedded circle. The spin structure
-selects the normal framing for which it extends across circle surgery.
+\begin{definition}[Spin host and marked equivalences]\label{m3:spin-host}
+\lean{SmoothPoincare.Master3.SpinCase, SmoothPoincare.Master3.SpinLift, SmoothPoincare.Master3.spinCaseSetoid, SmoothPoincare.Master3.BeltPair, SmoothPoincare.Master3.beltPairSetoid}
+\leanok
+A small closed connected oriented smooth four-manifold of Euler characteristic
+zero carries a specified two-sheeted cover of the positive frame bundle,
+connected over the frames at each host point. Its marked orbit consists of the
+conjugates of a normal generator and of its inverse. An oriented diffeomorphism
+of cases lifts over its derivative on frames and preserves the marked free
+loops. On the other side an oriented ambient diffeomorphism carries the
+embedded two-sphere image onto the other image.
 \end{definition}
 
-\begin{theorem}[Marked correspondence, manuscript Theorem 3.3]\label{m3:correspondence}
+\begin{lemma}[Product control]\label{m3:product-weight}
+\lean{SmoothPoincare.Master3.circleFactor_quotientEquiv, SmoothPoincare.Master3.circleFactor_normallyGenerates_sphereThree, SmoothPoincare.Master3.circleFactor_notNormallyGenerates_binaryIcosahedralQuotient}
+\leanok
+At $(1,p)$ in $S^1\times P$, quotienting the fundamental group by the
+normal closure of the circle factor gives $\pi_1(P,p)$. For $P=S^3$ the
+factor normally generates. For a supplied continuous free action of
+$SL_2(\mathbf F_5)$ on $S^3$, the quotient at the north orbit retains this
+nontrivial group. The Poincar\'e homology sphere uses its binary icosahedral action.
+\end{lemma}
+\begin{proof}
+\leanok
+In product coordinates the singleton normal closure is the kernel of the
+second projection. Its elements are precisely the powers of the marked
+generator. For the negative control the sphere covering identifies the
+remaining group and a determinant-one matrix witnesses nontriviality.
+\end{proof}
+
+\begin{lemma}[Spin monodromy and the two labels]\label{m3:spin-label}
 \uses{m3:spin-host}
+\lean{SmoothPoincare.Master3.SpinLift.monodromyBit_eq_one_iff, SmoothPoincare.Master3.existsUnique_spinFramingLabel, SmoothPoincare.Master3.FramedWeightLoop.spinFramingLabel_of_twist, SmoothPoincare.Master3.productCircle_referenceFramingLabels}
+\leanok
+For a given loop of positive frames, the monodromy bit $m$ is one exactly
+when both sheets move. There is a unique label $j$ with $m+j=1$ modulo two.
+If twisting the cover adds the evaluation of a host character on the core
+to $m$, it adds the same value to $j$. The circle-factor character switches
+the labels on both product controls.
+\end{lemma}
+\begin{proof}
+\leanok
+Read the covering monodromy as a permutation of a two-element fibre. The
+label is $1-m$. The product character evaluates the winding number modulo two.
+\end{proof}
+
+\begin{lemma}[A sheet-exchanging loop in a frame fibre]\label{m3:vertical-loop}
+\uses{m3:spin-label}
+\lean{SmoothPoincare.Master3.SpinLift.fiber_isPathConnected, SmoothPoincare.Master3.SpinLift.exists_verticalLoop_monodromyBit_eq_one, SmoothPoincare.Master3.FramedWeightLoop.exists_appendVertical}
+\leanok
+For every specified spin lift and positive frame there exists a loop of
+frames over its fixed host point that exchanges the two sheets. Appending
+such a loop to a framed weight loop preserves its transported core class and
+changes its monodromy bit by one.
+\end{lemma}
+\begin{proof}
+\leanok
+The frame fibre is an open positive-determinant locus. Its restricted
+cover is locally path connected and its total space is connected by the
+spin-lift condition. A path between the two lifts of the frame projects to
+the required loop. Its host projection is constant.
+\end{proof}
+Identification of this class with the explicit normal rotation, and
+extension across the surgery cap, remain geometric obligations.
+
+\begin{lemma}[Group and Euler tests for a given closing]\label{m3:group-euler}
+\lean{SmoothPoincare.Master3.circleSurgery_groupEuler_iff, SmoothPoincare.Master3.noSphereHomotopyEquiv_of_nontrivial_piOne}
+\leanok
+Suppose the closed oriented smooth four-manifolds $V,X$ satisfy the surgery
+identities $\pi_1 X\cong\pi_1 V/\langle\!\langle g\rangle\!\rangle$ and
+$\chi(X)=\chi(V)+2$. Then $\pi_1 X=1$ and $\chi(X)=2$ precisely when $g$
+normally generates and $\chi(V)=0$. A nontrivial based fundamental group
+excludes a homotopy equivalence to $S^4$.
+\end{lemma}
+\begin{proof}
+\leanok
+The quotient is trivial exactly when the normal subgroup is the whole group.
+For the obstruction, homotopy equivalence preserves simple connectivity.
+\end{proof}
+
+\begin{theorem}[Marked correspondence, manuscript Theorem 3.3]\label{m3:correspondence}
+\uses{m3:spin-host, m3:vertical-loop, m3:group-euler}
 For a closed connected oriented smooth spin four-manifold, spin surgery on
 a circle gives a homotopy four-sphere precisely when the Euler
 characteristic is zero and the circle normally generates the fundamental

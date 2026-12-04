@@ -4,6 +4,10 @@ This series supports Edward B. Baker III’s [third master](../../papers/master-
 
 [Research overview](research-overview/OVERVIEW.md) · [Proof plan](research-plan/PLAN.md) · [Master register](research-progress/REGISTER.md) · [Continuation](continuation-notes/CONTINUATION.md) · [Blueprint-3](../blueprint-3/README.md)
 
+## First assessed milestone
+
+F3-M1 checks the marked spin-host and belt-pair types, the standard and Poincaré product controls, and a sheet-exchanging loop in each positive-frame fibre. Its first open smooth step identifies the explicit normal rotation and the spin structure on the surgery cap. The [master register](research-progress/REGISTER.md) records the Lean statements and axioms. The [type-and-premise table](notes/F3_B01_SPIN_CASES.md) gives the framing convention, and the [fibred branch](02_fibred_two_knot_spheres/research-progress/REGISTER.md) records the four slope-functional tests.
+
 ## Use the previous investigations
 
 All three series use the same [Lake package](../README.md). A third-series proof can start with

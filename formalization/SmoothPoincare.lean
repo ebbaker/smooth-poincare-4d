@@ -1,5 +1,10 @@
 import FirstOrderTwistor.SignedCollarDefect
 import SmoothPoincare.Master3.PriorResults
+import SmoothPoincare.Master3.MarkedCases
+import SmoothPoincare.Master3.VerticalMonodromy
+import SmoothPoincare.Master3.MarkedSurgery
+import SmoothPoincare.Master3.SurgeryEnergy
+import SmoothPoincare.Master3.FibredTwoKnotSpheres
 import SmoothPoincare.Heights.MarkedSeparatorDegree
 import SmoothPoincare.Heights.MarkedNativeRecognition
 import SmoothPoincare.IntrinsicEntry.ThreeCuffNeumann

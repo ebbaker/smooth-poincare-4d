@@ -1,7 +1,7 @@
 # Continuation for fibred two-knot spheres and marked surgery
 
-4 December 2026. The setup is complete. The first packet covers F3-FTK-B01 only. Read the [overview](../research-overview/OVERVIEW.md), [plan](../research-plan/PLAN.md), [live register](../research-progress/REGISTER.md) and [known traps](../../../../AVOID.md) before release.
+4 December 2026. F3-FTK-B01/E01 are complete. The [child register](../research-progress/REGISTER.md) records the three labels, all four functionals, the integral column moves and their Lean receipts.
 
-## Prompt for the next authorized session
+## Next child dispatch
 
-> On activation, take F3-FTK-B01. Freeze the four values of the boundary functional, the marked slope conventions and admissibility in the rank-two mod-two lattice. Use the zero functional as a rejection control. Record exactly which geometric maps are still needed to interpret the label after surgery. Record the decision in this child's register with the frozen statement or first missing input. Leave implementation to the separately released E packet.
+> Begin F3-FTK-B02 when the master selects the odd-dihedral control. Use the normal form trˣ for the degree-one coset of Cₚ ⋊ ℤ, inversion action and positive odd p. Freeze the sign x−2y and the separate smooth orbit and slice premises. Compare p=1,3,5 before releasing E02. Keep the marked host identification in the statement of every geometric application. [Plan](../research-plan/PLAN.md)
