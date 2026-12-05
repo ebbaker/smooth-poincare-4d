@@ -91,3 +91,7 @@ Verification: the manuscript builds with the repository tool and the shared bibl
 ## 25 November 2026 · collar manuscript integration
 
 Added §11 on the global seam correction, the critical norm and the curvature identity on actual Green spinors, and physical volume at comparison faces. The parent-owned results through E50 were already present at `0a0abde`. Research input through `5ff7014`. [Manuscript](manuscript/dirac_twistor_and_yamabe_rigidity.tex) · [Coverage and evidence](../reviews/MANUSCRIPT_COVERAGE_20261125.md)
+
+## 4 December 2026 · curvature cost at the zero spectral infimum
+
+Section 3.1 of the [manuscript](manuscript/dirac_twistor_and_yamabe_rigidity.tex) gives the sharp one-chart excess in unit-volume spectral normalization, with the equality case and the fixed-background hypotheses. Derived from [NMS-M1](../../../investigations-3/07_normalized_metric_spinor/manuscript/README.md) at `0290fe0d41f9` for Edward B. Baker III with OpenAI Codex assistance, gpt-6.2-astra/ultra lead.

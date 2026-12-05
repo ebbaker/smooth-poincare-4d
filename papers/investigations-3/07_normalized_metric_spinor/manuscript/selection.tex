@@ -1,0 +1,213 @@
+\section{The slope of the unrestricted infimum}\label{sec:slope}
+Let \(\mathcal A(M)\) denote the smooth normalized pairs on the fixed
+oriented spin carrier. Three infima distinguish the least curvature cost of
+a metric, the least cost at small defect, and the cost selected by a penalty:
+\begin{align}
+ c(M)&=\inf_{\operatorname{Vol}_g M=V} C(g), &
+ m_s(M)&=\inf_{\substack{(g,\psi)\in\mathcal A(M)\\F(g,\psi)\le s}} C(g),
+ \label{eq:infima}\\
+ I_\varepsilon(M)&=\inf_{\mathcal A(M)}(F+\varepsilon C), &
+ m(M)&=\lim_{s\downarrow0}m_s(M).\nonumber
+\end{align}
+Here \(s>0\). The constraint sets in \(m_s\) shrink as \(s\) decreases.
+The wide neck supplies a member for every \(s\) starting from any smooth
+background. In particular the limit defining \(m\) exists and is finite.
+
+\begin{theorem}[Slope and near-minimizers]\label{thm:slope}
+On every closed, connected, oriented smooth spin four-manifold with its
+given spin structure,
+\begin{equation}\label{eq:slope}
+    c(M)\le m(M)\le c(M)+32\pi^2,\qquad
+    \lim_{\varepsilon\downarrow0}I_\varepsilon(M)/\varepsilon=m(M).
+\end{equation}
+For every \(\varepsilon_j\downarrow0\) and every sequence in
+\(\mathcal A(M)\) with \(F_j+\varepsilon_j C_j\le
+I_{\varepsilon_j}(M)+o(\varepsilon_j)\), one has
+\(C_j\to m(M)\) and \(F_j=o(\varepsilon_j)\).
+\end{theorem}
+\begin{proof}
+The inequality \(c\le m_s\) holds for every \(s\). For any smooth background
+\(b\) of volume \(V\), Proposition~\ref{prop:wide} gives \(F_r\to0\) and
+\(C_r\to C(b)+32\pi^2\). For each fixed \(s>0\), taking \(r\) small shows
+\(m_s\le C(b)+32\pi^2\). Take first \(s\downarrow0\) and then the infimum
+over \(b\). No background attaining \(c\) is required.
+
+For the upper slope bound choose \(F\le\varepsilon^2\) with
+\(C\le m_{\varepsilon^2}+\varepsilon\). This gives
+\(I_\varepsilon/\varepsilon\le m+2\varepsilon\). On a sequence as in the
+statement, nonnegativity therefore gives \(F_j=O(\varepsilon_j)\) and
+\(\limsup C_j\le m\). Eventually \(F_j\le s\) for each fixed \(s>0\);
+then \(C_j\ge m_s\), so \(\liminf C_j\ge m\). Since
+\(0\le F_j/\varepsilon_j\le m-C_j+o(1)\), the defect assertion follows.
+Such sequences exist for every choice of \(\varepsilon_j\) by the
+definition of the infimum, which proves the lower slope bound as well.
+\end{proof}
+
+Exactly the same infimum argument applies in the chart class of
+Theorem~\ref{thm:chart}. There \(m=C(b)+32\pi^2\), so the wide neck
+with \(r=\varepsilon\) is within \(o(\varepsilon)\) of the restricted
+infimum and has no positive uniform metric limit under pullback. In fact,
+write \(F_r=\beta r^2+o(r^2)\), \(\beta>0\), for the chosen spinor cutoff.
+For a fixed \(t>0\), putting \(r=t\varepsilon\) in the flat-chart
+expansion yields
+\[
+ F_r+\varepsilon C_r
+ =\varepsilon\big(C(b)+32\pi^2\big)
+    +\big(\beta t^2-192\pi^2t\big)\varepsilon^2+o(\varepsilon^2).
+\]
+For \(0<t<192\pi^2/\beta\) these trials lie strictly below the leading
+comparison for small \(\varepsilon\), yet their separating area still
+tends to zero. The unrestricted value of \(m\) can be smaller: the
+round sphere has \(c=m=I_\varepsilon=0\) by its Einstein metric and
+normalized positive twistor. Equation~\eqref{eq:slope} gives a
+one-sided comparison with the cost of this one loss of compactness on
+an arbitrary carrier.
+
+\section{What equation does a penalized limit satisfy?}\label{sec:force}
+Put \(U_\varepsilon=F+\varepsilon C\). In a normalized conformal
+variation \(X_h\) the metric tangent is \(2(h-\bar h)g\).
+The covariant trace-free Ricci tensor varies by
+\(-2(\nabla^2 h)^\circ\): this follows from the conformal Ricci
+variation \(-2\nabla^2h-(\Delta h)g\) and differentiation of its trace
+subtraction. The inverse metrics in its square and the volume variation
+cancel. Contracted Bianchi gives \(\nabla^iE_{ij}=\partial_jR/4\).
+Integrating by parts twice therefore gives
+\begin{equation}\label{eq:conformal-cost}
+ dC[X_h]=-4\int_M\langle E,(\nabla^2h)^\circ\rangle\,dV_g
+        =-\int_M(h-\bar h)\Delta R\,dV_g .
+\end{equation}
+Together with \eqref{eq:variation}, this identifies the conformal part of
+the constrained Euler equation at fixed \(\varepsilon\):
+\begin{equation}\label{eq:penalized-trace}
+ 3|P_g\psi|^2-5\lambda|\psi|^2-2\varepsilon\Delta R=-2\lambda/V,
+ \qquad \lambda=2F .
+\end{equation}
+At a zero \(p\), this says \(3|P_g\psi(p)|^2+2\lambda/V
+=2\varepsilon\Delta R(p)\). Thus \(\Delta R(p)\le0\) at a single zero
+of a stationary spinor would force \(F=0\). The integral condition
+\(\int\Delta R=0\) does not locate a spinor zero. At a normalized twistor
+pair whose metric has nonconstant scalar curvature the conformal force
+is nonzero. Indeed \(dF=0\) at that pair, so
+\eqref{eq:conformal-cost} makes conformal stationarity equivalent to
+\(\Delta R=0\) at fixed \(\varepsilon>0\).
+
+The fixed-parameter law uses the original kinetic energy
+\[
+ 2K=\int_M |\dot g|_g^2\,dV_g+\|\mathcal D_t\psi\|_{2,g}^2,\qquad
+ \mathcal D_t\psi=\nabla_t^{\rm fr}\psi+\tfrac14
+                      \operatorname{tr}_g(\dot g)\psi .
+\]
+Here the frame derivative is given by the spin lift of symmetric metric
+transport. The trace term accounts for the moving volume in the integral
+spinor pairing \cite[\S3]{BourguignonGauduchon1992}. Use the constrained
+Lagrange--d'Alembert equation for \(K-U_\varepsilon\) with force
+\(-\gamma\partial_{\dot q}K\), \(\gamma>0\), as in the original model
+\cite[\S4]{Baker2026ChiralTwistorEnergy}. Testing a spatially smooth
+classical solution with its velocity differentiates \(K+U_\varepsilon\);
+homogeneity gives \(\partial_{\dot q}K[\dot q]=2K\). Consequently
+\begin{equation}\label{eq:energy}
+ H_\varepsilon(t)+2\gamma\int_0^t K(s)\,ds=H_\varepsilon(0),
+ \qquad H_\varepsilon=K+F+\varepsilon C .
+\end{equation}
+At fixed \(\varepsilon\), solutions of finite initial energy have
+\(C(g(t))\le H_\varepsilon(0)/\varepsilon\). This excludes the narrow
+family at sufficiently small \(r\). The wide-neck calculation shows
+why such an estimate by itself cannot supply the compactness of
+trajectories. Both profile calculations concern spatial data.
+
+\begin{proposition}[Removal in conformal tests]\label{prop:removal}
+Let \(\varepsilon_j\downarrow0\) on a smooth homotopy four-sphere. Suppose
+the normalized pairs, after smooth marking-preserving spin pullbacks
+and constant phases, converge in spatial \(C^1\) to a pair with smooth
+positive metric on the same carrier. Assume
+\(\sup_j\varepsilon_j C_j<\infty\) and
+\(dU_{\varepsilon_j}(q_j)[X_h(q_j)]\to0\) for each fixed smooth \(h\)
+in these comparisons. The limit is a smooth normalized original rest pair.
+\end{proposition}
+\begin{proof}
+By the first equality in \eqref{eq:conformal-cost},
+\[
+ |\varepsilon_j dC(q_j)[X_h]|
+ \le 4\sqrt{\varepsilon_j}\sqrt{\varepsilon_j C_j}\,
+             \|(\nabla^2_{g_j}h)^\circ\|_{2,g_j}.
+\]
+Uniform metric positivity and the \(C^1\) bound control the last norm.
+The original first variation \eqref{eq:variation} therefore passes to
+zero at the limit for every \(h\). Its pointwise identity holds for the
+\(C^1\) spinor by continuity, including at its compulsory zero. Thus
+\(F=0\), and ellipticity of \(P^*P\) at the smooth metric gives smoothness.
+\end{proof}
+
+\section{Selecting a limit on the original carrier}\label{sec:selection}
+For static near-minimizers the residual itself vanishes by
+Theorem~\ref{thm:slope}. This permits convergence with fewer derivatives
+than a direct passage in the stationary equation. All metric comparisons
+in the following statement are on \(M\); a limit after replacing a region
+by a bubble does not meet its hypothesis.
+
+\begin{theorem}[Compact selection]\label{thm:selection}
+Let \(M\) be a smooth oriented homotopy four-sphere. It is diffeomorphic
+to \(S^4\) if and only if there exist \(\varepsilon_j\downarrow0\) and
+normalized smooth \(o(\varepsilon_j)\)-minimizers for the unrestricted
+\(I_{\varepsilon_j}(M)\) whose metrics, after smooth marking-preserving
+spin pullbacks, converge uniformly and strongly in \(W^{1,4}\) to a
+smooth positive metric on \(M\). Every such sequence has a subsequence
+of spinors converging in \(L^2\) to a unit positive twistor in fixed
+spin-bundle comparisons.
+\end{theorem}
+\begin{proof}
+On a standard carrier pull back the normalized round twistor pair and
+take a constant sequence; it minimizes both terms. Conversely write \(g_*\)
+for the smooth positive limit after pullback. Identify spinors and the
+derivative slots by the symmetric frame maps of \(g_*\)
+\cite[\S3]{BourguignonGauduchon1992}. In these variables the principal
+coefficients of \(P_{g_j}\) converge uniformly. The connection
+coefficients are linear in first derivatives of the metric with
+coefficients smooth on positive matrices, and converge strongly in
+\(L^4\). Since \(H^1\hookrightarrow L^4\) in dimension four, it follows
+that \(\|P_{g_j}-P_{g_*}\|_{H^1\to L^2}\to0\).
+
+Write \(v_j\) for the identified spinors. The \(L^2(g_*)\) norms tend
+to one by uniform convergence of the volume forms. Ellipticity at \(g_*\)
+gives \(\|v\|_{H^1}\le A(\|P_{g_*}v\|_2+\|v\|_2)\).
+Insert \(P_{g_j}\) and absorb the operator error. Theorem~\ref{thm:slope}
+now bounds \(v_j\) in \(H^1\), since
+\(\|P_{g_j}v_j\|_2\to0\) in the identified norms. Rellich compactness
+gives a weak \(H^1\), strong \(L^2\) subsequential limit \(v_*\) of
+norm one. It solves \(P_{g_*}v_*=0\) distributionally, hence smoothly.
+Proposition~\ref{prop:recognition} completes the argument. The compactness
+step is the zero-defect sequence criterion of
+\cite[Proposition~6.1]{Baker2026ChiralTwistorEnergy}.
+\end{proof}
+
+The corresponding dynamical statement concerns whole time intervals.
+For the original law one global classical orbit suffices if on late unit
+intervals a single marking-preserving spin pullback and a single constant
+phase per interval make the configurations relatively compact in spatial
+\(C^1\), with uniform metric positivity and a smooth limiting metric on
+a subsequence of initial slices \cite[Theorem~2.1]{Baker2026RealTimeRecognition}.
+For solutions with \(\varepsilon_j\downarrow0\), assume these same joint
+compactness conditions on chosen unit windows, bounded initial
+\(H_{\varepsilon_j}\), fixed \(\gamma>0\), and \(\int_0^1K_j\,ds\to0\)
+there. Testing the weak equation by a time cutoff times \(X_h\) gives
+conformal stationarity in the limit: inertia and damping vanish with the
+integrated kinetic energy, and Proposition~\ref{prop:removal} controls
+the penalty on the same windows. The full interval argument is given
+in \cite[\S7]{Baker2026ChiralTwistorEnergy}. This requires a joint
+choice of windows and parameters. Equation~\eqref{eq:energy} alone
+supplies no spatial compactness on them.
+
+The sufficiency of compact selection is independent of how the sequence
+was found. The upper bound in \eqref{eq:slope} uses only a spin chart; it
+also holds on the spun Poincar\'e homology sphere and the Higman-group
+homology sphere. Their topology forbids the endpoint. On either carrier a
+twistor would give \(W^+=0\), and zero signature would give \(W=0\).
+The simply connected \(120\)-sheeted cover of the spun example would then
+develop diffeomorphically to \(S^4\), although its Euler characteristic
+is \(240\). In the Higman example the finitely generated linear image of
+conformal holonomy is residually finite. The absence of nontrivial finite
+quotients makes this image trivial, so development would descend to a
+covering of \(S^4\) from the non-simply-connected carrier
+\cite[\S9]{Baker2026RealTimeRecognition}. Local concentration estimates
+thus leave a global task: use geometric information available on each
+homotopy sphere to select a sequence retaining its smooth carrier.

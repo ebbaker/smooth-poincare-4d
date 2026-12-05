@@ -7,6 +7,9 @@
 % machine checks are supporting evidence only. Statements that failed while
 % the draft was written are recorded in
 % papers/master-3/research-progress/REGISTER.md.
+% Set 04 integration, 4 December 2026, for Edward B. Baker III with
+% OpenAI Codex, gpt-6.2-astra/ultra lead. Analytical source: SP4-NMS
+% NMS-M1 at 0290fe0d41f9. See research-progress/04_PROGRESS.md, R20.
 \documentclass[11pt,letterpaper]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage[T1]{fontenc}
@@ -61,8 +64,12 @@ also recognize six spin-labelled closings on the first tetrahedral and
 icosahedral inputs. Spherical hosts are conformally
 flat with positive scalar curvature, so each sphere carries a positive
 Yamabe class whose chiral Weyl energy is carried by the surgery region.
-The conjecture remains open, and much of the calculus restates known
-results in one language.
+On the surgered carrier we also study the least trace-free Ricci cost
+of a normalized spinor with vanishing twistor defect. A conformal change
+inside the surgery region can drive the defect to zero at finite cost
+even when the exterior obstructs every smooth twistor endpoint. A
+compact sequence of unrestricted near-minimizers on each carrier
+would suffice for smooth recognition. Its existence remains open.
 \end{abstract}
 
 \paragraph{Status of this draft.}
@@ -71,7 +78,9 @@ Stage A and B revisions with OpenAI Codex (gpt-6.2-astra/ultra lead,
 bounded gpt-6.2-sol/ultra readers). The baseline TeX digest begins
 \texttt{9903021e26674114}. A proof-blind reader reconstructed
 Sections~3--5. Primary-source scope, finite certificates and remaining
-geometric hypotheses are recorded separately below.
+geometric hypotheses are recorded separately below. The metric--spinor
+results in Section~\ref{sec:metric-spinor} are drawn from the December
+working manuscript \cite{Baker2026NormalizedMetricSpinor}.
 
 \section{Introduction}
 
@@ -175,6 +184,16 @@ positive when the exterior retains nontrivial conformal holonomy (Proposition~\r
 places the entry question of \cite{Baker2026ChiralMaster} on a finite
 list of explicit manifolds for each bound on \(\lvert G\rvert\).
 
+\paragraph{Analytical recognition (Section~\ref{sec:metric-spinor}).}
+On any smooth spin closing the least curvature cost at vanishing twistor
+defect is the slope of a penalized variational problem. An explicit
+trial gives a universal upper comparison. On a kernel-free background
+the excess \(32\pi^2\) is sharp for arbitrary conformal inflations
+inside one Euclidean ball. Applying the construction inside a surgery
+region keeps its exterior conformal structure and produces a sequence
+with no positive uniform metric limit. This separates the existence of
+small-defect pairs from the compact selection required for recognition.
+
 \subsection{Scope and evidence}
 
 The two opposite prism closings at 11 and 17 have working smooth
@@ -215,6 +234,9 @@ Result & Label & Dependence and earlier statements\\
  \ref{prop:twin} is unchecked\\
 \ref{prop:geometry} & working, on imports &
  \cite[Theorem~A]{GromovLawson1980Surgery}\\
+\ref{prop:case-slope}, \ref{cor:case-compact-selection} & working &
+ profile comparison and conditional attainment
+ \cite[\S\S3--7]{Baker2026NormalizedMetricSpinor}\\
 \ref{prop:endings}, \ref{prop:descent} & working & conditional induction\\
 \bottomrule
 \end{tabular}
@@ -1443,8 +1465,8 @@ marked belt knot via its branched cover and involution. The abstract
 group and lens-space order leave that marked identification open.
 \end{remark}
 
-\section{Geometry of a spherical case, and the questions of the
-earlier programs}\label{sec:geometry}
+\section{Geometry and recognition on the surgered carrier}\label{sec:geometry}
+\subsection{The conformal geometry of the exterior}
 
 \begin{proposition}\label{prop:geometry}
 Let \((G,g)\) be a spherical case with host \(W\), let \(\fs\) be a
@@ -1533,6 +1555,8 @@ so closed self-dual forms there are closed self-dual forms on a domain
 of flat space that are equivariant under the holonomy.
 \end{problem}
 
+\input{normalized_twistor_selection}
+\subsection{Supporting geometric comparisons}
 \paragraph{Matched calibration (working project theorem).}
 For the constant-frame trivial-knot surgery write the smooth join as
 \((\sin r\,u,\cos r\,e^{i\theta})\in S^4\).
@@ -1825,6 +1849,12 @@ each case a search over the knots of one explicit orbifold.
 \subsection{Problems}
 
 \begin{enumerate}
+\item On an arbitrary smooth homotopy sphere, select an unrestricted
+\(o(\varepsilon)\)-minimizing sequence for the problem in
+Section~\ref{sec:metric-spinor} with the metric convergence of
+Corollary~\ref{cor:case-compact-selection}. A comparison on a native
+closing must allow its exterior conformal geometry to change when that
+exterior has the holonomy of Proposition~\ref{prop:geometry}\textup{(iv)}.
 \item Beyond the marked replays at eleven and seventeen, determine for which odd \(n\) the longitude filling of the geodesic
 core has group \(S_3\).
 \item Determine the unresolved spin labels on the first tetrahedral and

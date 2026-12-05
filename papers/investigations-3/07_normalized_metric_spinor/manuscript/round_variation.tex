@@ -1,0 +1,117 @@
+\appendix
+\section{The round linearization}\label{app:round}
+The penalty has two different effects already at the unit round metric
+\(g_0\). In conformal directions it can remove exact twistor equilibria.
+In trace-free, divergence-free directions it adds a second-order spatial
+operator to the quadratic form. Both assertions can be computed at a
+fixed marking.
+
+\paragraph{A conformal direction.}
+On \(S^4\subset\mathbb R^5\) put \(h=x_1^2-x_2^2\). Its mean vanishes
+and \(\Delta h=-10h\). The normalized conformal path with factor \(a_s\)
+of Section~\ref{sec:variation} carries an exact normalized twistor for
+every \(s\). The scalar curvature derivative is
+\(-24h-6\Delta h=36h\). Hence \(\Delta_{g_s}R_{g_s}=-360s h+O(s^2)\),
+with smooth error. Equation~\eqref{eq:conformal-cost} gives
+\[
+ d U_\varepsilon[X_h]
+     =360\varepsilon s\int_{S^4}h^2\,dV_0+O(\varepsilon s^2).
+\]
+The round pair is stationary for every \(\varepsilon\), since both
+tensors in \eqref{eq:costs} vanish there. These nonconstant conformal
+representatives cease to be stationary for small \(s\ne0\).
+
+\paragraph{A transverse direction.}
+Suppose \(k\) is a symmetric covariant tensor with
+\(\nabla^i k_{ij}=0\) and \(\operatorname{tr} k=0\).
+Use \(\Delta=\nabla^i\nabla_i\) on tensors. In the linear Ricci formula
+\[
+ 2\operatorname{Ric}'[k]_{ij}=
+ \nabla_a\nabla_i k^a{}_j+\nabla_a\nabla_j k^a{}_i
+ -\Delta k_{ij}-\nabla_i\nabla_j\operatorname{tr}k
+\]
+each commutator on the round sphere contributes \(4k_{ij}\).
+Since \(R'=0\) and \(R=12\), one obtains
+\[
+ E'[k]=\tfrac12(-\Delta+2)k,\qquad
+ \operatorname{Hess}C[k,k]=\tfrac12\|(-\Delta+2)k\|_2^2
+       \ge 2\|k\|_2^2 .
+\]
+The last inequality follows by pairing with \(k\) and integrating by
+parts. Both Hessians here are evaluated at the round metric; the
+constrained Hessian has the same value since \(dC=0\).
+
+One can see the size of this term on the round sequence localized at a
+simple spinor zero \cite[\S\S1--2]{Baker2026RoundTwistorGap}. Use positively
+oriented stereographic coordinates from that zero, put
+\(t=\log|x|\), \(\Omega=2/(1+|x|^2)\), and take a nonzero algebraic Weyl
+tensor \(\mathcal W\) supported in the anti-self-dual block. Let
+\[
+ k_{ij}(x)=\mathcal W_{iajb}x^a x^b,\qquad
+ \widetilde h_L=\Omega^2 b(t/L)\,k,\qquad
+ h_L=\widetilde h_L/\|\widetilde h_L\|_2,
+\]
+where \(0\ne b\in C_c^\infty((1,2);\mathbb R)\). Weyl symmetries give
+\(\operatorname{tr} k=0\), \(\partial^i k_{ij}=0\), \(x^ik_{ij}=0\) in
+flat coordinates. Consequently the radial cutoff preserves divergence,
+and the conformal divergence correction \(4k(\nabla\log\Omega,\cdot)\)
+also vanishes. The round tangents \((h_L,0)\) thus have unit kinetic norm,
+with zero spinor component in integral-unitary transport.
+
+For comparison, let the round twistor be the conformal image of a
+constant flat spinor \(\phi\), \(|\phi|^2=1/V\). In symmetric-frame
+variation the flat spin-connection derivative in the \(i\)th residual slot
+is \(\tfrac14\partial_j k_{im} c_{jm}\phi\), projected off its Clifford
+trace, where \(c_{jm}=[c_j,c_m]/2\). The term with the undifferentiated
+cutoff vanishes: by Bianchi,
+\(\partial_j k_{im}-\partial_m k_{ij}=-3\mathcal W_{ibjm}x^b\),
+and the last two indices of this Weyl tensor
+act trivially on \(S^+\). The cutoff term has zero Clifford trace by
+symmetry, vanishing trace and radial contraction of \(k\). Its flat
+norm square is \(|\phi|^2 |k|^2|\partial_t b(t/L)|^2/(16|x|^2)\).
+Using the weights \(\Omega^3\) for the residual and \(\Omega^4\) for
+the metric tangent norm gives the quotient
+\[
+ \operatorname{Hess}F[(h_L,0),(h_L,0)]=
+ \frac{\int (1+e^{-2t})^{-3}|\partial_t b(t/L)|^2\,dt}
+ {32V\int(1+e^{-2t})^{-4}b(t/L)^2\,dt}
+ \sim\frac{\|b'\|_2^2}{32V L^2\|b\|_2^2}.
+\]
+These displacements are perpendicular to the full closed residual
+kernel by the linearized Weyl pairing of
+\cite[\S\S3--4]{Baker2026RoundTwistorGap}; this gives the zero transverse
+spectral infimum for the original Hessian at this particular pair.
+
+To compare the curvature variation, let \(y=2\arctan(e^{-t})\) be round
+distance from the zero and \(S=\sin y\). The angular components of the
+unnormalized tensor in an orthonormal frame are \(w(t)K\), where
+\(w=e^{2t}b(t/L)\) and \(K(\omega)=\mathcal W_{iajb}\omega^a\omega^b\)
+in tangential slots on \(S^3\). This angular tensor is divergence-free
+and trace-free. In the warped metric \(dy^2+S^2g_{S^3}\) the angular
+rough Laplacian on \(v(y)K\) is
+\[
+ (v''+3S'v'/S-2(S'/S)^2v)K+S^{-2}v\Delta_{S^3}K .
+\]
+The two angular covariant slots account for the term \(-2(S'/S)^2v\);
+trace and divergence kill the radial slots. Using \(S=y\), \(v=y^2\)
+in flat space and \(\Delta_{\mathbb R^4} k=0\) gives
+\(\Delta_{S^3}K=-6K\). Returning to the round sphere and using
+\(dy/dt=-S\), the operator \(-\Delta+2\) acts as
+\(S^{-2}(-w''+2\tanh(t)w'+8w)K\). Integration of its square against
+\(S^4dt\,dV_{S^3}\), followed by normalization, gives
+\[
+ \operatorname{Hess}C[h_L,h_L]=
+ \frac{\int|-w''+2\tanh(t)w'+8w|^2\,dt}
+      {32\int(1+e^{-2t})^{-4}b(t/L)^2\,dt}.
+\]
+Pair the numerator's differential expression with \(w\); integration
+by parts gives \(\int((w')^2+(8-\operatorname{sech}^2t)w^2)\ge
+7\|w\|_2^2\). Since the support lies in \(t>L\), the curvature Hessian
+is at least \((49/32)e^{4L}\). More precisely, with
+\(s_+=\sup\operatorname{supp} b\), its logarithm divided by \(L\) tends
+to \(4s_+\): the same lower bound restricted to an interval near \(s_+L\)
+gives the lower exponential rate, and direct differentiation of \(w\)
+gives the matching upper rate. Thus the fixed penalty controls this
+specific sequence despite its vanishing original Hessian. A nonlinear
+estimate uniform as \(\varepsilon\downarrow0\) would require additional
+control.

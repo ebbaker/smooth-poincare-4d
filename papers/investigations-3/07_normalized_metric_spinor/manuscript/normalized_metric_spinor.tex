@@ -1,0 +1,173 @@
+% SP4-NMS, NMS-M1 at 0290fe0d41f9. Drafted for Edward B. Baker III
+% on 4 December 2026, America/New_York, with OpenAI Codex assistance.
+% Lead turn configuration gpt-6.2-astra/ultra. Bounded manuscript
+% executions configured gpt-6.2-sol/ultra. See ../research-progress/REGISTER.md.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[textwidth=6.2in,textheight=8.65in,centering,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{inkblue}{HTML}{244968}
+\usepackage[colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
+  bookmarksnumbered,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Twistor defect and trace-free Ricci curvature on smooth homotopy four-spheres},
+  pdfauthor={Drafted for Edward B. Baker III}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize Twistor defect and trace-free Ricci curvature}
+\fancyhead[R]{\footnotesize E. B. Baker III}\fancyfoot[C]{\thepage}
+\setlength{\headsep}{14pt}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\title{\bfseries Twistor defect and trace-free Ricci curvature\\
+  on smooth homotopy four-spheres}
+\author{Drafted for Edward B. Baker III}
+\date{Working manuscript \(\cdot\) 4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+On a smooth homotopy four-sphere, a normalized positive twistor spinor
+determines the round conformal class. The squared twistor defect can
+nevertheless tend to zero by concentration in a conformal class with trivial
+twistor kernel. We measure the cost of this escape by the integral of
+trace-free Ricci curvature squared. For smooth conformal inflations supported
+in one Euclidean ball of a fixed kernel-free background, the least limiting
+excess cost is \(32\pi^2\). A radial family attains this limiting cost from
+below while a separating three-sphere of vanishing area cuts off positive
+volume. A Poisson comparison gives the matching lower bound for arbitrary
+inflations in the ball. For unrestricted metrics we identify the limiting
+slope of the penalized infimum and show that its near-minimizers have
+vanishing twistor defect. We derive separately the stationary equation at
+fixed penalty and the convergence hypotheses under which a smooth limit
+solves the original equation on the given manifold.
+\end{abstract}
+
+\section{Recognition and attainment}
+Let \(M\) be a closed, connected, oriented smooth four-manifold with a
+chosen spin structure. A smooth Riemannian metric \(g\) determines a
+positive half-spinor bundle \(S_g^+\) and a twistor operator \(P_g\).
+We consider smooth pairs satisfying
+\[
+   \operatorname{Vol}_g M=V=\frac{8\pi^2}{3},\qquad
+   \psi\in\Gamma(S_g^+),\qquad \|\psi\|_{L^2(g)}=1 .
+\]
+Such a pair exists on each carrier: one can rescale a metric and normalize
+a section supported in a trivializing ball. Write
+\begin{equation}\label{eq:costs}
+ F(g,\psi)=\frac12\int_M|P_g\psi|_g^2\,dV_g,\qquad
+ C(g)=\int_M |E_g|_g^2\,dV_g,\qquad
+ E_g=\operatorname{Ric}_g-\tfrac14 R_g g .
+\end{equation}
+The volume is that of the unit round sphere. The quantity \(C\) is invariant
+under constant rescaling in dimension four.
+
+If \(M\) is homotopy equivalent to \(S^4\), smooth critical pairs of \(F\)
+are precisely its zeros. Each zero gives an oriented diffeomorphism to
+\(S^4\) by Proposition~\ref{prop:recognition}. On the other hand, the
+infimum of \(F\) vanishes in every conformal class
+\cite[\S3.1]{Baker2026DiracYamabe}. Thus transporting a sequence with
+small defect to a smooth pair on the original manifold is a substantive
+part of the existence problem.
+
+There are two natural ways to ask what a Ricci bound contributes. First
+fix a smooth background \(b\) and inflate a ball conformally. Over a
+transition of width comparable to its inner radius \(r\), one can pay
+order \(\log^4(1/r)\) in \(C\). A longer transition gives a separating
+neck for a finite excess \(32\pi^2\), even on a curved background
+(Propositions~\ref{prop:narrow} and~\ref{prop:wide}). If \(b\) is Euclidean
+in the ball and \(\ker P_b=0\), Theorem~\ref{thm:chart} shows that a fixed
+margin below this cost bounds \(F\) away from zero for every smooth
+inflation supported there. The class and the margin are essential to this
+assertion.
+
+Next allow the metric and spinor to vary on the entire carrier. Consider
+\(I_\varepsilon=\inf(F+\varepsilon C)\) for \(\varepsilon>0\).
+Theorem~\ref{thm:slope} identifies its slope at zero and shows that an
+\(o(\varepsilon)\)-minimizer has \(F=o(\varepsilon)\). Its proof uses the
+neck as a competitor. A separate argument is needed to select one sequence
+with a smooth positive metric limit. Section~\ref{sec:selection} gives the
+precise marked convergence that suffices and explains its relation to the
+damped equation. The appendix examines the role of the same Ricci term in
+the linearization at the round pair.
+
+\section{The coupled conformal variation}\label{sec:variation}
+We use \(c(X)^2=-|X|^2\) and the orientation for which self-dual two-forms
+act on \(S^+\). In an orthonormal frame \(e_1,\dots,e_4\) write
+\[
+  D_g^+\psi=\sum_i c(e_i)\nabla_{e_i}\psi,\qquad
+  (P_g\psi)(X)=\nabla_X\psi+\tfrac14 c(X)D_g^+\psi .
+\]
+Thus \(P_g\) projects the spin covariant derivative to the kernel of
+Clifford contraction. We take \(\Delta=\operatorname{div}\nabla\).
+If \(\widehat g=a^2g\), let \(\beta_a\) denote the isometry of spin bundles
+induced by rescaling the orthonormal frames. Differentiating
+\(a^{1/2}\beta_a v\) in the rescaled frame gives a term of weight
+\(a^{-1/2}\) from \(\nabla v\). The derivative of \(a^{1/2}\) cancels
+the scalar connection term, and Clifford projection kills the term that is
+Clifford multiplication in the derivative slot
+\cite[\S1]{Friedrich1990TwistorSpinors}. Since \(dV_{\widehat g}=a^4dV_g\),
+the normalized transported spinor satisfies
+\begin{equation}\label{eq:nms-quotient}
+ 2F\left(a^2g,\frac{a^{1/2}\beta_a v}
+                     {(\int_M a^5|v|^2\,dV_g)^{1/2}}\right)
+ =\frac{\int_M a^3|P_gv|^2\,dV_g}{\int_M a^5|v|^2\,dV_g}.
+\end{equation}
+Every normalized spinor for the new metric has such a representative.
+
+For a real smooth function \(h\) put
+\[
+   a_s=e^{sh}\left(\frac{V}{\int_M e^{4sh}\,dV_g}\right)^{1/4},
+   \qquad \bar h=V^{-1}\int_M h\,dV_g .
+\]
+Let \(X_h\) be the tangent at zero of the normalized pair in
+\eqref{eq:nms-quotient} with \(v=\psi\) and \(a=a_s\).
+We have \(a'_0=h-\bar h\). Writing \(\lambda=2F\), differentiating
+the two weights in the quotient gives
+\begin{equation}\label{eq:variation}
+  2dF[X_h]=\int_M (h-\bar h)
+              \big(3|P_g\psi|^2-5\lambda|\psi|^2\big)\,dV_g .
+\end{equation}
+
+\begin{proposition}[Original rest equation]\label{prop:recognition}
+On a smooth oriented homotopy four-sphere, stationarity under all the
+variations \(X_h\) forces \(P_g\psi=0\). A normalized smooth pair with
+\(P_g\psi=0\) is a constrained critical pair of \(F\), and its conformal
+class is round.
+\end{proposition}
+\begin{proof}
+The mean of the factor multiplying \(h-\bar h\) in
+\eqref{eq:variation} is \(-2\lambda/V\). Stationarity identifies it with
+that constant pointwise. The spin structure is unique because
+\(H^1(M;\mathbb Z/2)=H^2(M;\mathbb Z/2)=0\). The adjoint of \(S^+\) is
+\(\Lambda^+\); its Pontryagin class is both \(-4c_2(S^+)\) and
+\(p_1(TM)+2e(TM)\). Thus
+\(\langle c_2(S^+),[M]\rangle=-(3\tau+2\chi)/4=-1\), forcing a zero \(p\)
+of \(\psi\). At that point \(3|P_g\psi(p)|^2=-2\lambda/V\), and hence
+\(\lambda=0\). Conversely a zero of the nonnegative functional is critical.
+
+For a twistor, the prolongation connection makes \((\psi,D_g^+\psi)\)
+parallel. Its curvature identity gives \(W(X,Y)\cdot\psi=0\)
+\cite[\S2]{Friedrich1990TwistorSpinors}. A nonzero real self-dual two-form
+acts invertibly on the positive fibre. Thus \(W^+=0\) off the zero set,
+which has empty interior by parallel uniqueness. Continuity gives
+\(W^+=0\) throughout \(M\). The signature formula with \(\tau=0\) gives
+\(\int |W^-|^2=\int|W^+|^2=0\), so the conformal structure is flat
+\cite[(2.2), smooth case]{AtiyahLeBrun2013Curvature}. Simple connectivity
+gives a developing map on \(M\) itself \cite[\S1]{SchoenYau1988Conformal}.
+It is a local conformal diffeomorphism into \(S^4\), hence by compactness
+a covering of the sphere. The target is simply connected. The converse
+construction on the round sphere takes a nonzero positive component of a
+round Killing spinor and normalizes it \cite[\S2]{Bar1996SphereDirac}.
+This is the recognition step in \cite[Theorem~2.1]{Baker2026RealTimeRecognition}.
+\end{proof}
+
+\input{concentration}
+\input{selection}
+\input{round_variation}
+\bibliographystyle{unsrturl}
+\bibliography{references}
+\end{document}

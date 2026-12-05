@@ -52,7 +52,10 @@
 \title{Twistor spinors, Dirac concentration, and\\
 Yamabe spectral rigidity in dimension four}
 \author{Edward B. Baker III}
-\date{Working draft --- 25 November 2026}
+\date{Working draft of 25 November 2026, revised 4 December 2026}
+% Revision for Edward B. Baker III with OpenAI Codex, gpt-6.2-astra/ultra.
+% Source: SP4-NMS milestone M1 at 0290fe0d41f9. Section 3.1 gives the
+% spectral form of its one-chart threshold in this paper's volume convention.
 % Prepared for Edward B. Baker III with OpenAI Codex assistance.
 % Actual selected model identifier and reasoning effort were unavailable.
 % Revised 24 November 2026 for Edward B. Baker III with LLM assistance:
@@ -432,6 +435,44 @@ embedding improves \(H^1\) first to \(W^{1,4}\) and then to \(W^{1,p}\)
 for finite \(p>4\). The continuous pair has continuous first
 derivatives by the same equation. The curvature compatibility and
 the isolated-zero argument therefore give \(E_+=0\), a contradiction.
+
+\paragraph{Curvature cost of the zero spectral infimum.}
+For a fixed smooth background \(b\) of unit volume set
+\(C(b)=\int_M|\Ric_b-\tfrac14 R_b b|^2\,dV_b\).
+The size of the metric transition matters even with the same limiting
+eigenvalue. A logarithmic interpolation from \(r^{-1}\) to one on
+\(B_{2r}\setminus B_r\) has \(C(h_r)\) of order \(\log^4(1/r)\).
+On any fixed smooth background the wider conformal factor
+\(1+\theta r/(r^2+\rho^2)\), with a smooth cutoff \(\theta\) supported
+in a normal ball and equal to one near its centre, gives a normalized
+family with \(\mu(h_r)=O(r^2)\) and \(C(h_r)-C(b)\to32\pi^2\).
+Both assertions use the trial quotient in \eqref{eq:conformal-spin};
+the sharp chart estimate takes the infimum over all spinors.
+
+\begin{proposition}[A spectral threshold in one ball]
+Suppose \(b\) is Euclidean on a marked ball \(B\) and has
+\(\ker(P_b|_{S^+})=0\). Let \(\mathcal H_B\) consist of the unit-volume
+metrics \(h=(Af)^2b\) with \(f\ge1\) smooth and \(f=1\) outside \(B\).
+Then
+\[
+ \lim_{s\downarrow0}\inf_{\substack{h\in\mathcal H_B\\\mu(h)\le s}}
+       \big(C(h)-C(b)\big)=32\pi^2 .
+\]
+At the budget \(C(h)-C(b)\le32\pi^2\), a sequence with
+\(\mu(h)\to0\) can separate two regions of positive limiting volume
+by a hypersurface of vanishing area.
+\end{proposition}
+\begin{proof}
+At each \(h\) the first eigenvalue equals twice the minimum of the
+normalized defect \(F=\tfrac12\|P_h\psi\|_2^2\), attained on its first
+eigenspace. Under \(h\mapsto k^2h\) the eigenvalue scales by \(k^{-2}\)
+and \(C\) is invariant. One fixed rescaling of all metrics therefore
+transfers the sharp chart theorem of
+\cite[\S\S3--4]{Baker2026NormalizedMetricSpinor} to unit volume.
+Its separating sequence has curvature excess approaching \(32\pi^2\)
+from below. The corresponding upper estimate on \(\mu\) follows by
+testing the transported spinor, without choosing it to be an eigenfield.
+\end{proof}
 
 \subsection{A conformally invariant relative error}
 

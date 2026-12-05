@@ -41,6 +41,8 @@ negative initial second derivative at every positive-defect release, whenever
 a classical solution exists. At a spinor zero the spatial symbol loses its principal energy in five
 transverse metric directions, presenting a difficulty for local existence. For a global damped solution we give a same-manifold
 compactness condition on unit time intervals that suffices for recognition.
+For a trace-free Ricci penalty we derive the changed conformal force
+and a sufficient same-manifold passage as the penalty vanishes.
 An exact round calculation evaluates both parts of the force and compares
 them with the conserved defect of a free Dirac orbit.
 \end{abstract}
@@ -452,8 +454,42 @@ somewhere unavoidable. The positive kinetic mass and the spinor
 ellipticity in \eqref{eq:weitzen} thus coexist with a degenerate
 metric block. A local Cauchy theory must control lower-order coupling
 through moving spinor zeros and recover a solution in the original
-fixed-carrier convention. The symbol by itself settles neither
-existence nor uniqueness.
+fixed-carrier convention.
+
+The round positive twistor \(\psi_0=\sqrt{2/V}\,\Phi^+\) from
+Appendix~\ref{app:round} has one simple zero at the south pole \(p\).
+For the flow \(f_s\) of \(X=x_1\partial_5-x_5\partial_1\) on the unit
+sphere, use its continuous spin lift and set \(s(t)=1-e^{-t}\).
+The original law with \(\gamma=1\) has the global smooth solution
+\[
+ (g(t),z(t))=(g_{\rm rd},f_{-s(t)}^*\psi_0),\qquad p(t)=f_{s(t)}p .
+\]
+These spinors are normalized twistors. Their time curve is a damped
+great circle in the real \(L^2\) unit sphere of spinors. The metric
+component of the kinetic variation vanishes on this fixed round path
+in symmetric frames and half-density coordinates
+\cite[\S1]{Baker2026MovingSimpleZero}.
+
+Along this solution let \(T_t\) be the metric--spinor residual
+derivative in those coordinates. With \(U\) the linearized
+displacement, \(D_0=I\), and \(D_1,\dots,D_{10}\) the infinitesimal
+pullbacks of the standard plane rotations, the tested energy is
+\[
+ E_1=\tfrac12\sum_{a=0}^{10}
+       \bigl(\|D_a\dot U\|_2^2+\|T_tD_aU\|_2^2+\|D_aU\|_2^2\bigr).
+\]
+For smooth constrained shear jets with zero initial physical variation
+velocity, packets centered at angular distance \(\alpha\) behind
+the zero have \(E_1'(0)/E_1(0)\to\cot(\alpha/2)\) as frequency
+tends to infinity at each fixed center. The ratio comes from the
+time derivative of the shear weight \(|z|^2\), which a coordinate
+frame following the zero recovers through its transport term.
+Letting \(\alpha\downarrow0\) excludes \(E_1'(0)\le c E_1(0)\) with one
+finite background-dependent \(c\) for these jets
+\cite[\S\S2--5]{Baker2026MovingSimpleZero}. The estimate is tested at
+initial jets with the acceleration assigned by the linearized
+equation. Local existence, uniqueness and continuous dependence near
+the rotating solution remain open.
 
 \section{From compactness to attainment}\label{sec:limits}
 
@@ -604,6 +640,159 @@ original carrier. The release calculation and the symbol identify what
 the equation does at rest and what a local estimate must control.
 Constructing such a solution with compact intervals on a specified
 unrecognized homotopy four-sphere remains open.
+
+\section{Curvature penalization and the original endpoint}\label{sec:penalty}
+
+Retain the metric--spinor constraints, kinetic pairing and time transport
+of Section~\ref{sec:mechanics}. For the modified potential set
+\[
+ E_g=\operatorname{Ric}_g-\tfrac14 R_g g,\qquad
+ C(g)=\int_M |E_g|_g^2\dv,\qquad U_\varepsilon(g,\psi)=F(g,\psi)+\varepsilon C(g),
+ \quad \varepsilon>0.
+\]
+The normalized metric--spinor analysis gives a separating neck with
+\(F\to0\) and \(C\to C(b)+32\pi^2\) on a fixed smooth background \(b\).
+The neck has area tending to zero and separates two regions of positive
+limiting volume, precluding uniform convergence to a positive
+metric after spin pullback. Its exact limiting cost is sharp for
+inflations in one flat chart of a fixed kernel-free background.
+The configuration estimates and the sharp chart proof are given in
+\cite[\S\S3--4]{Baker2026NormalizedMetricSpinor}. Its force and limit
+calculations give the following extension of the original recognition
+argument \cite[\S\S6--7]{Baker2026NormalizedMetricSpinor}.
+
+\subsection{The penalty force at a spinor zero}
+
+Let \(\operatorname{Ric}'_g[h]\) denote the derivative of the
+covariant Ricci tensor in the metric direction \(h\), and let
+\((E_g^2)_{ij}=(E_g)_i{}^k(E_g)_{kj}\). The derivative of \(R_g\)
+contributes a multiple of \(g\), which pairs to zero with \(E_g\).
+Differentiation of the two inverse metrics and the measure then gives
+\begin{align}
+ dC[h]
+ &=\int_M\bigl(2\langle E_g,\operatorname{Ric}'_g[h]\rangle
+    -\tfrac12 R_g\langle E_g,h\rangle
+    -2\langle E_g^2,h\rangle+\tfrac12|E_g|^2\tr_g h\bigr)\dv ,
+ \label{eq:penalty-first-var}\\
+ J_g
+ &=2(\operatorname{Ric}'_g)^* E_g
+    -\tfrac12 R_g E_g-2E_g^2+\tfrac12|E_g|^2g .
+ \label{eq:penalty-grad}
+\end{align}
+Here the adjoint in \eqref{eq:penalty-grad} is the formal integral
+adjoint on symmetric covariant two-tensors for \(g\), so \(dC[h]\)
+is the integral pairing with \(J_g\). Since \(C(kg)=C(g)\) for every
+positive constant \(k\) in dimension four, \(dC[g]=0\) and \(J_g\) is
+tangent to the volume constraint. The spinor variation of \(C\) is zero.
+Thus the constrained gradient of \(U_\varepsilon\) is
+\((G_g+\varepsilon J_g,G_\psi)\), where the original components are
+given in \eqref{eq:grad}.
+
+For a classical solution of \eqref{eq:dalembert} with
+\(L=K-U_\varepsilon\), testing by the velocity gives
+\begin{equation}\label{eq:penalty-dissipate}
+ H_\varepsilon(t)+2\gamma\int_0^tK(s)\,ds=H_\varepsilon(0),
+ \qquad H_\varepsilon=K+U_\varepsilon.
+\end{equation}
+At rest the forced acceleration is the negative of the displayed
+gradient, by the calculation for \eqref{eq:rest}. In particular a
+smooth stationary pair must solve \(dU_\varepsilon=0\) on the
+constraint tangent space. For a fixed \(\varepsilon\) the energy law
+gives \(C(g(t))\le H_\varepsilon(0)/\varepsilon\).
+
+For the normalized conformal variation \(X_f\) in
+\eqref{eq:conf-diff}, put \(\phi=f-\bar f\). The metric tangent is
+\(2\phi g\). With \(\Delta_g=\operatorname{div}_g\nabla\), the
+infinitesimal conformal change is
+\(\operatorname{Ric}'_g[2\phi g]=-2\nabla^2\phi-(\Delta_g\phi)g\).
+The inverse metric and volume terms in \eqref{eq:penalty-first-var}
+cancel and the \(R_g E_g\) term is orthogonal to \(2\phi g\).
+Contracted Bianchi gives \(\nabla^i(E_g)_{ij}=\tfrac14\nabla_j R_g\).
+Integrating by parts twice gives
+\begin{equation}\label{eq:penalty-conformal}
+ dC[X_f]=-4\int_M\langle E_g,(\nabla^2_g f)^\circ\rangle\dv
+         =-\int_M\phi\,\Delta_g R_g\dv ,
+\end{equation}
+where the circle denotes the \(g\)-trace-free part. Taking all \(f\)
+and using \(dC[g]=0\) also gives \(2\tr_g J_g=-\Delta_g R_g\).
+
+Writing \(\lambda=2F\), the mean-zero tests at a modified critical pair
+now give
+\begin{equation}\label{eq:penalty-stationarity}
+ 3|P_g\psi|^2-5\lambda|\psi|^2-2\varepsilon\Delta_g R_g=-2\lambda/V.
+\end{equation}
+On a homotopy sphere \eqref{eq:chern} forces a spinor zero \(p\). At that
+point \eqref{eq:penalty-stationarity} gives
+\[
+ 3|P_g\psi(p)|^2+2\lambda/V=2\varepsilon\Delta_g R_g(p).
+\]
+If \(\Delta_g R_g(p)\le0\) at one such zero, this forces \(\lambda=0\)
+and gives the recognition in Proposition~\ref{prop:recognition}.
+The bound in \eqref{eq:penalty-dissipate} supplies no sign for
+\(\Delta_g R_g\) at a zero.
+
+For calibration, the unit round normalized twistor has \(F=C=0\) and
+is critical for both potentials. Along the volume-normalized
+conformal family \(g_s=a_s^2g_{\rm rd}\) and the transported twistor,
+take \(f=x_1^2-x_2^2\) in the unit sphere and
+\(a_s=e^{sf}(V/\int e^{4sf}\,dV_{g_{\rm rd}})^{1/4}\). The energy
+\(F\) vanishes along this whole family.
+Since \(\Delta_{\rm rd}f=-10f\), the scalar curvature derivative at
+\(s=0\) is \(-24f-6\Delta_{\rm rd}f=36f\). Equation
+\eqref{eq:penalty-conformal} along the family therefore gives
+\[
+ dU_\varepsilon[X_f]
+ =360\varepsilon s\int_M f^2\,dV_{g_{\rm rd}}+O(\varepsilon s^2).
+\]
+For small nonzero \(s\) these exact twistor pairs fail modified
+stationarity.
+
+\subsection{Passing to zero penalty on the same carrier}
+
+For the static passage, let \(\varepsilon_j\downarrow0\) and take smooth
+normalized pairs \(q_j=(g_j,\psi_j)\) on one smooth homotopy
+four-sphere. Assume that after marking-preserving spin pullbacks and
+constant phases they
+converge in spatial \(C^1\) in fixed spin comparisons, with uniformly
+positive metrics and a smooth limit metric. If \(\varepsilon_j C(g_j)\)
+is bounded and \(dU_{\varepsilon_j}(q_j)[X_f]\to0\) for every fixed smooth
+real \(f\) in these comparisons, the limiting pair is a smooth normalized
+original rest pair \cite[\S6]{Baker2026NormalizedMetricSpinor}. The estimate
+behind that passage follows from \eqref{eq:penalty-conformal} and
+Cauchy--Schwarz:
+\begin{equation}\label{eq:penalty-small}
+ |\varepsilon_j dC[X_f]|
+ \le 4\sqrt{\varepsilon_j}\,(\varepsilon_j C(g_j))^{1/2}
+          \|(\nabla^2_{g_j} f)^\circ\|_{2,g_j}.
+\end{equation}
+The right side tends to zero. For fixed \(f\) the Hessian norm is bounded
+by positivity and the spatial \(C^1\) metric bound, since the Hessian uses
+first derivatives of the metric and at most two derivatives of \(f\).
+
+There is also a time-interval version. Fix \(\gamma>0\) and let the
+modified classical solutions for \(\varepsilon_j\downarrow0\) have
+uniformly bounded initial \(H_{\varepsilon_j}\). On selected unit
+intervals assume the joint spatial \(C^1\) precompactness and positivity
+of Theorem~\ref{thm:windows}, with one marking-preserving spin pullback
+and constant phase per interval and a smooth limit of a subsequence of
+initial metrics. Assume that the same intervals satisfy
+\(\int_0^1K_j\,ds\to0\) after translating time. The velocity estimate in
+Theorem~\ref{thm:windows} then gives uniform convergence in spatial
+\(C^1\) along a subsequence of the intervals to a constant pair.
+Testing the modified weak equation by \(\zeta X_f\) for a smooth
+compactly supported time test \(\zeta\) of integral one yields
+\(\int_0^1\zeta\,dU_{\varepsilon_j}[X_f]\,ds\to0\).
+Indeed the kinetic and damping terms in \eqref{eq:weak-window} are
+bounded by a constant times \(\int_0^1(\sqrt{K_j}+K_j)\,ds\).
+By \eqref{eq:penalty-dissipate}, \(\varepsilon_j C\) is uniformly
+bounded, so \eqref{eq:penalty-small} is uniform on the intervals.
+Continuity of \eqref{eq:conf-diff} gives \(dF[X_f]=0\) at the limit.
+The compulsory zero of the unit \(C^1\) spinor then forces \(F=0\) by
+Theorem~\ref{thm:critical}. Elliptic regularity at the smooth limit
+metric supplies a smooth positive twistor, and
+Proposition~\ref{prop:recognition} recognizes the carrier. Existence
+of classical solutions and joint selection of compact, low-velocity
+intervals require additional estimates.
 
 \clearpage
 \appendix
@@ -775,6 +964,12 @@ Bounded algebraic and editorial checks used \texttt{gpt-6.2-sol} at
 ultra effort. The working inputs were checkout \texttt{515d7317ac2f}
 and the branch's initial force, symbol and assessment records. Their
 versions are identified in the manuscript directory.
+
+Section~\ref{sec:penalty} integrates the 4 December normalized
+metric--spinor analysis at revision \texttt{0290fe0d41f9}
+\cite{Baker2026NormalizedMetricSpinor}. Its penalty force and
+vanishing-penalty implications concern smooth configurations and the
+stated hypotheses on classical modified orbits.
 
 \bibliographystyle{unsrt}
 \bibliography{references}

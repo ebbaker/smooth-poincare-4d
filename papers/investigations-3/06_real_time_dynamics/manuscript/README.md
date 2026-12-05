@@ -1,8 +1,12 @@
 # Real-time geometric evolution and smooth recognition of the four-sphere
 
-[Read the parent manuscript](../../../../output/pdf/06_real_time_dynamics/real_time_geometric_evolution.pdf) · [Editable LaTeX entry point](real_time_geometric_evolution.tex) · [Continuation at drafting](../continuation-notes/02_AFTER_THE_SYNTHESIS_20261204.md) · [Subsequent resolution of the round spectral question in §9](../notes/01_RTD_B04_ZERO_TRANSVERSE_GAP_20261204.md)
+[Read the parent manuscript](../../../../output/pdf/06_real_time_dynamics/real_time_geometric_evolution.pdf) · [Editable LaTeX entry point](real_time_geometric_evolution.tex) · [Continuation at drafting](../continuation-notes/02_AFTER_THE_SYNTHESIS_20261204.md)
 
 Working draft for Edward B. Baker III, 4 December 2026. Sections 1–2 give the orbit criterion, the fixed-point and compact-interval reformulations, the obstruction to a single attracting round pair, and linear attraction to the stationary subspace. Sections 3–8 derive the results of the six children. Sections 9–10 give the outstanding challenges and compare what each equation delivers.
+
+Section 2 gives zero transverse spectral infimum at the specified round twistor with one simple zero. The smooth shell variations lie exactly perpendicular to the full closed kernel. Section 7 records a separate round orbit with a moving zero and the failure of the tested once-spatially-commuted differential bound on linearized initial jets. [Round transverse gap calculation](../notes/01_RTD_B04_ZERO_TRANSVERSE_GAP_20261204.md) · [Moving-zero calculation](../05_dirac_twistor_evolution/notes/02_RTS_B02_MOVING_SIMPLE_ZERO_20261204.md)
+
+The [normalized metric–spinor analysis](../../07_normalized_metric_spinor/manuscript/README.md) is integrated into §§2 and 7 from revision `0290fe0d41f9`. The trace-free Ricci penalty detects the narrow cutoff, while the separating-neck construction defeats compactness at bounded cost. The sharp \(32\pi^2\) threshold applies to excess cost for inflation in one Euclidean chart with a fixed kernel-free background. Sections 2 and 7 specify compact-interval recognition for the original law and the conditional passage for a vanishing penalty.
 
 ## Scientific inputs
 

@@ -1,0 +1,458 @@
+\section{Two conformal concentration profiles}\label{sec:profiles}
+
+Let \(b\) be a fixed smooth metric of volume \(V=8\pi^2/3\) on a
+closed oriented Riemannian spin four-manifold \(M\). We use untwisted
+positive half-spinors and the Clifford convention \(c(X)^2=-|X|^2\).
+For a smooth positive function \(f\), let
+\[
+ A=\left(\frac{V}{\int_M f^4\,dV_b}\right)^{1/4},
+ \qquad a=Af,\qquad g=a^2b.
+\]
+For any nonzero smooth positive spinor \(v\) on \(b\), we use the
+normalized transport and weighted quotient in
+\eqref{eq:nms-quotient}, with \(b\) as the reference metric. Write
+\(\operatorname{Ric}_g^\circ=E_g\) and
+\(\Delta_b=\operatorname{div}_b\nabla_b\). With \(u=\log a\) and
+\((\cdot)^\circ_b\) denoting trace-free projection on covariant
+two-tensors,
+\begin{equation}\label{eq:profile-ricci}
+ \operatorname{Ric}_g^\circ
+ =\operatorname{Ric}_b^\circ
+   -2(\nabla_b^2 u-du\otimes du)^\circ_b,\qquad
+ C(g)=\int_M|\operatorname{Ric}_g^\circ|_b^2\,dV_b .
+\end{equation}
+The trace-free projection is unchanged by conformal scaling, and
+the tensor-square weight \(a^{-4}\) cancels the volume weight \(a^4\).
+The scalar transformation and the four-dimensional
+Chern--Gauss--Bonnet formula give
+\begin{equation}\label{eq:profile-cgb}
+ \begin{split}
+ R_g^2\,dV_g&=(R_b-6\Delta_b f/f)^2\,dV_b,\\
+ C(g)-C(b)&=\frac{1}{12}
+    \left(\int_M R_g^2\,dV_g-\int_M R_b^2\,dV_b\right).
+ \end{split}
+\end{equation}
+For the second line, the Euler formula has integrand
+\(\tfrac14|W|_{\mathrm{tens}}^2-\tfrac12|\operatorname{Ric}^\circ|^2
++\tfrac1{24}R^2\), with the full four-index Weyl norm. The integrated
+Weyl term is constant in the conformal class
+\cite[(0.4) and Remark~2]{ChangGurskyYang2003}.
+
+Choose a normal ball about \(p\in M\), write \(\rho=d_b(p,\cdot)\)
+there, and let \(\xi\) be the radial parallel transport of a unit
+positive spinor at \(p\). The normal polar density is
+\(\rho^3(1+O(\rho^2))\,d\rho\,d\omega\), where \(d\omega\) is the round
+measure of \(S^3\). Write \(\sigma_3=2\pi^2\) and
+\(\omega_4=\sigma_3/4\). In the smooth radially parallel spin frame the
+connection matrix \(B_i\) satisfies \(x^iB_i(x)=0\), which implies
+\(B_i(0)=0\) and \(|P_b\xi|_b=O(\rho)\). For any smooth radial cutoff
+\(\zeta\), the product rule gives \(P_b(\zeta\xi)=\zeta P_b\xi+
+\Pi_b(d\zeta\otimes\xi)\). Here \(\Pi_b\) is the orthogonal projection
+onto the kernel of Clifford contraction in the derivative slot.
+Clifford multiplication by a covector has norm equal to its length
+on a unit spinor, so
+\begin{equation}\label{eq:profile-projection}
+ |\Pi_b(d\zeta\otimes\xi)|_b^2=\tfrac34 |d\zeta|_b^2 .
+\end{equation}
+
+\subsection{The logarithmic transition}
+
+Set \(k(t)=e^{-1/t}\) for \(t>0\) and \(k(t)=0\) otherwise, and put
+\(H(t)=k(t)/(k(t)+k(1-t))\). Fix
+\(\chi(s)=1-H(s-1)\) and \(\eta(s)=1-H((s-2)/2)\).
+For \(r>0\) small and \(L=\log(1/r)\), we take the logarithmic
+realization of the shrinking-ball profile
+\cite[\S6]{Baker2026ChiralTwistorEnergy},
+\[
+ f_r=e^{L\chi(\rho/r)},\qquad v_r=\eta(\rho/r)\xi ,
+\]
+with \(f_r=1\) and \(v_r=0\) outside their chart supports. Normalize
+\(g_r=(A_rf_r)^2b\) and \(\psi_r\) as in
+\eqref{eq:nms-quotient}.
+
+\begin{proposition}\label{prop:narrow}
+For the logarithmic profile, \(A_r\to A_{\mathrm{n}}=(16/19)^{1/4}\)
+as \(r\downarrow0\). With \(q=\chi'\),
+\begin{align}
+ F(g_r,\psi_r)
+ &\sim \tfrac32 A_{\mathrm{n}}^{-2} r^3
+    \int_2^4 (\eta'(s))^2s^3\,ds, \label{eq:narrow-defect}\\
+ C(g_r)
+ &=C(b)+3\sigma_3\int_1^2
+   [L^2 q(s)^2-L(q'(s)-q(s)/s)]^2s^3\,ds
+   +O(r^2L^4). \label{eq:narrow-cost}
+\end{align}
+In particular, \(C(g_r)\sim 3\sigma_3 L^4\int_1^2 q(s)^4s^3\,ds\).
+\end{proposition}
+
+\begin{proof}
+On \(B_r\), \(f_r=r^{-1}\) and the contribution to \(\int_M f_r^4\,dV_b\)
+tends to \(\omega_4\). Off \(B_{2r}\) the contribution tends to \(V\).
+On \(r<\rho<2r\), the substitution \(s=\rho/r\) gives rescaled
+weight \(r^4f_r^4=e^{-4L(1-\chi(s))}\), bounded by one and tending to
+zero for \(s>1\). Thus \(A_r^4\to V/(V+\omega_4)=16/19\).
+For the denominator in \eqref{eq:nms-quotient}, the core gives
+\(A_r^5\omega_4/r\) to leading order. On \(r<\rho<2r\), the weight
+after extracting \(A_r^5/r\) is \(e^{-5L(1-\chi(s))}\) and again tends
+to zero almost everywhere. On \(2r<\rho<4r\) the denominator is
+\(O(r^4)\). Hence it is asymptotic to \(A_{\mathrm{n}}^5\omega_4/r\).
+
+The numerator on \(B_{2r}\) is \(O(r^3)\), using \(f_r\le r^{-1}\),
+\(|P_b\xi|_b=O(r)\) and the background volume \(O(r^4)\).
+On \(2r<\rho<4r\), \(f_r=1\) and \eqref{eq:profile-projection}
+gives the leading cutoff term
+\[
+ A_r^3 \tfrac34\sigma_3 r^2\int_2^4(\eta'(s))^2s^3\,ds .
+\]
+The polar density error and the cross term with \(\eta P_b\xi\)
+are \(O(r^4)\) on that annulus. The spinor vanishes off \(B_{4r}\).
+Division by twice the denominator yields \eqref{eq:narrow-defect}.
+
+For the curvature integral, the \(\log a\) terms in
+\eqref{eq:profile-ricci} vanish on the core, on the spinor cutoff
+annulus, and on the exterior. On \(1<s<2\) put
+\(T=d\rho\otimes d\rho-b/4\), so that \(|T|_b^2=3/4\). The normal
+coordinate expansion
+\[
+ \nabla_b^2\rho=\rho^{-1}(b-d\rho\otimes d\rho)+O(\rho)
+\]
+gives, uniformly on this whole annulus,
+\[
+ \operatorname{Ric}_{g_r}^\circ-\operatorname{Ric}_b^\circ
+   =2r^{-2}[L^2q^2-L(q'-q/s)]T+O(L)
+\]
+in the \(b\)-norm. Squaring and integrating with
+\(dV_b=r^4s^3(1+O(r^2))\,ds\,d\omega\) gives
+\eqref{eq:narrow-cost}. The \(O(r^2L^4)\) term includes the polar
+density error and the cross terms of the leading tensor with the
+bounded background curvature and the \(O(L)\) error. Since \(\chi\)
+changes from one to zero, the coefficient of \(L^4\) is positive.
+\end{proof}
+
+\begin{remark}
+For these specified cutoffs the pointwise peaks of both
+\(\lvert\operatorname{Ric}_{g_r}^\circ\rvert_{g_r}\) and the full
+four-index \(\lvert\operatorname{Rm}_{g_r}\rvert_{g_r}\) have order
+\(r^{-2}(\log L)^4\). In the metric transition the conformal
+curvature formula bounds the latter norm by a constant times
+\[
+ e^{-2L\chi(s)}
+ \bigl(1+r^{-2}(L|q|+L|q'|+L^2q^2)\bigr).
+\]
+Near the outer edge, \(\delta=2-s\) satisfies
+\(\delta^{-1}=\log(1/\chi)+O(1)\),
+\(q\sim-\chi\delta^{-2}\) and \(q'\sim\chi\delta^{-4}\), directly from
+the formula for \(H\). With \(x=L\chi\) the weighted derivative terms
+are bounded by a constant times
+\(e^{-2x}(x+x^2)(1+\log L+|\log x|)^4\), which has supremum
+\(O((\log L)^4)\). On the rest of the transition \(\chi\) is bounded
+below, and the constant rescalings give curvature \(O(r^2)\) on the
+core and \(O(1)\) on the exterior.
+At \(L\chi(s)=2\), the trace-free coefficient in
+\eqref{eq:narrow-cost} before squaring is asymptotic to
+\(2\delta^{-4}\), and \(a^{-2}\) tends to a positive constant.
+This matches the upper bound for the trace-free Ricci peak, hence
+also for the full curvature peak. On the unit round sphere with a
+normalized positive twistor, \(F=C=0\) and
+\(\lvert\operatorname{Rm}\rvert=\sqrt{24}\).
+\end{remark}
+
+For fixed \(\varepsilon>0\), Proposition~\ref{prop:narrow} excludes
+the tail of this sequence from every bounded sublevel of
+\(F+\varepsilon C\). The calculation concerns spatial configurations
+and a particular conformal transition.
+
+\subsection{A finite-cost separating neck}
+
+Keep the normal chart and \(\xi\), and fix \(d>0\) with \(B_{3d}\)
+in the chart. Use the same \(H\) to define
+\[
+ \begin{gathered}
+ w_r(\rho)=\frac{r}{r^2+\rho^2},\qquad
+ \theta(\rho)=1-H((\rho-d)/d),\qquad f_r=1+\theta w_r,\\
+ v_r=\zeta_r\xi,\qquad \zeta_r=1-H(\rho/\sqrt r-1).
+ \end{gathered}
+\]
+Here \(f_r=1\) off \(B_{2d}\), and the spinor is extended by zero.
+For all sufficiently small \(r\), its support lies in \(B_d\).
+Again use \eqref{eq:nms-quotient} for the normalized pair.
+
+\begin{proposition}\label{prop:wide}
+For this family on any fixed smooth background \(b\) as above,
+\[
+ \begin{split}
+ A_r^4&=16/17+O(r),\\
+ C(g_r)-C(b)&=32\pi^2+O(r\sqrt{\log(1/r)}),\\
+ F(g_r,\psi_r)&=\beta r^2+O(r^3),\\
+ \beta&=9\sqrt{17/16}\int_1^2
+        (1+s^{-2})^3[H'(s-1)]^2s^3\,ds>0.
+ \end{split}
+\]
+For \(\Omega_r=B_{\sqrt r}(p)\), the separating volumes are
+\(V/17+O(r)\) and \(16V/17+O(r)\), and
+\[
+ \operatorname{Area}_{g_r}(\partial\Omega_r)
+ =16\pi^2(16/17)^{3/4}r^{3/2}(1+O(r)).
+\]
+The metrics have no uniformly converging subsequence with positive
+limit after diffeomorphic pullbacks.
+\end{proposition}
+
+\begin{proof}
+For \(m>2\), the Euclidean integral of
+\((1+|y|^2)^{-m}\) on \(\mathbb R^4\) is
+\(\pi^2/((m-1)(m-2))\). Rescale \(\rho=r|y|\) to obtain
+\(\int_{B_d}w_r^4\,dV_b=\pi^2/6+O(r^2)\). The omitted Euclidean
+tail is \(O(r^4)\) and the polar density error is bounded by a
+constant times the integral of \(\rho^2w_r^4\), of order \(r^2\).
+The powers \(w_r,w_r^2,w_r^3\) have integrals over \(B_d\) of orders
+\(O(r)\), \(O(r^2\log(1/r))\), and \(O(r)\), respectively. On the
+fixed metric transition \(d\le\rho\le 2d\), \(f_r^4=1+O(r)\).
+Integrating gives \(V+\pi^2/6+O(r)\), so \(A_r^4=16/17+O(r)\).
+
+For the scalar-square budget put \(J_r=-6\Delta_b f_r/f_r\).
+The radial Laplacian of \(b\) has the form
+\(\partial_\rho^2+(3/\rho+O(\rho))\partial_\rho\).
+In four Euclidean dimensions \(\Delta w_r=-8w_r^3\). Therefore on
+\(B_d\),
+\[
+ J_r=48\frac{w_r^3}{1+w_r}
+       +O\left(\frac{\rho|w_r'|}{1+w_r}\right)
+     =48w_r^2+O(w_r).
+\]
+The last equality uses
+\(\rho|w_r'|\le 2w_r\) and \(w_r^2/(1+w_r)\le w_r\).
+On \(d\le\rho\le 2d\), all terms with derivatives of \(\theta\) and
+\(w_r\) contribute \(J_r=O(r)\), because \(w_r\) and its first two
+derivatives are \(O(r)\) there. Off \(B_{2d}\), \(J_r=0\). Hence
+\[
+ \|J_r-48w_r^2\mathbf 1_{B_d}\|_{2,b}
+   =O(r\sqrt{\log(1/r)}),\qquad
+ \|J_r\|_{1,b}=O(r\sqrt{\log(1/r)}).
+\]
+Using the \(w_r^4\) integral gives
+\(\int_M J_r^2\,dV_b=384\pi^2+O(r\sqrt{\log(1/r)})\).
+The same error bound holds for \(2\int_M R_bJ_r\,dV_b\), by
+boundedness of \(R_b\). Substitution in \eqref{eq:profile-cgb} gives
+the asserted excess on the entire carrier.
+
+Factor \(A_r^3\) and \(A_r^5\) from the numerator and denominator
+of \eqref{eq:nms-quotient}. In the denominator the \(w_r^5\)
+term on \(B_{\sqrt r}\) gives \(\pi^2/(12r)+O(r)\), by the same
+rescaling. Lower powers have bounded total integral, and on the
+spinor cutoff annulus \(\sqrt r\le\rho\le2\sqrt r\) the factor \(f_r\)
+is bounded. Thus this denominator is \(\pi^2/(12r)+O(1)\).
+The square of the parallel-frame error \(\zeta_rP_b\xi\) in the
+numerator contributes
+\(O(\int_0^{2\sqrt r}(1+w_r^3)\rho^5\,d\rho)
+ =O(r^3\log(1/r))\).
+The cross term on the cutoff annulus is \(O(r^2)\), from
+\(|P_b\xi|_b=O(\sqrt r)\), \(|d\zeta_r|_b=O(r^{-1/2})\) and
+background volume \(O(r^2)\). For the remaining square use
+\eqref{eq:profile-projection} and \(s=\rho/\sqrt r\). Then
+\(w_r=(r+s^2)^{-1}\) on the cutoff annulus and its contribution is
+\[
+ \tfrac34 \sigma_3 r\int_1^2(1+s^{-2})^3[H'(s-1)]^2s^3\,ds
+ +O(r^2).
+\]
+Combining these integrals with \(1/(2A_r^2)\) yields the asserted
+defect and its positive coefficient.
+
+The unnormalized \(f_r^4\)-volume of \(B_{\sqrt r}\) is
+\(\pi^2/6+O(r)\), since the \(w_r^4\)-tail beyond \(\sqrt r\)
+is \(O(r^2)\) and the lower powers have the bounds above.
+At its boundary \(f_r=1+(1+r)^{-1}\), and the background area is
+\(\sigma_3 r^{3/2}(1+O(r))\). Volume and area scale by the fourth
+and third powers of \(A_rf_r\), respectively, giving the stated
+formulas. If pullbacks of \(g_r\) converged uniformly to a
+positive metric, they would eventually be uniformly comparable
+to any fixed smooth metric on the compact manifold. On a
+connected manifold the fixed metric has positive Cheeger
+constant, so area and volume comparison would bound the
+Cheeger constants of the pullbacks uniformly from below. The
+Cheeger constant is invariant under pullback, and the separating
+volumes and area give an upper bound tending to zero.
+For a disconnected manifold,
+apply the comparison on the component containing \(p\), whose
+exterior volume has the positive limit
+\((16/17)\operatorname{Vol}_b(M_p)\), where \(M_p\) is that component.
+A subsequence of the diffeomorphisms identifies \(M_p\) with one
+fixed component.
+\end{proof}
+
+\section{The sharp threshold for inflation in a Euclidean ball}
+\label{sec:threshold}
+
+Fix \(b\) as in Section~\ref{sec:profiles}, with a specified
+Euclidean ball \(B_D\) of radius \(D\). Consider every smooth
+\(f\ge1\) equal to one off \(B_D\) and normalize \(g=(Af)^2b\)
+to volume \(V\). Let \(B=C(g)-C(b)\) denote its curvature
+excess. For every unit \(L^2(g)\) smooth positive spinor there is a
+nonzero smooth \(v\) representing it in
+\eqref{eq:nms-quotient}. Since \(R_b=0\) on the ball and \(f=1\)
+on its exterior, \eqref{eq:profile-cgb} gives the exact identity
+\begin{equation}\label{eq:chart-cost}
+ B=3\int_{B_D}q^2\,dx,\qquad q=\frac{|\Delta f|}{f}.
+\end{equation}
+Here \(\Delta\) and \(dx\) are Euclidean on the marked ball.
+
+\begin{theorem}\label{thm:chart}
+Suppose \(\ker P_b|_{S^+}=0\). For each \(0<\kappa<32\pi^2\)
+there is \(c(b,D,\kappa)>0\) such that every pair in the preceding
+class with \(B\le32\pi^2-\kappa\) has \(F\ge c(b,D,\kappa)\).
+The sharp limiting cost is
+\[
+ \lim_{s\downarrow0}\inf_{\substack{(g,\psi)\ \mathrm{in\ this\ class}\\
+                                   F(g,\psi)\le s}}
+      \{C(g)-C(b)\}=32\pi^2 .
+\]
+At the budget \(B\le32\pi^2\) there is a sequence with \(F\to0\)
+and a separating neck as in Proposition~\ref{prop:wide}.
+\end{theorem}
+
+\begin{proof}
+First consider the radial cost calculation. For a positive
+radial function \(U\) on Euclidean four-space, use
+\(t=\log(\rho/D)\) and \(p(t)=\partial_t\log U(De^t)\).
+Writing \(\sigma_3=|S^3|\), the radial identities are
+\[
+ \frac{\Delta U}{U}=\rho^{-2}(p'+p(p+2)),\qquad
+ 3\int_{\mathbb R^4}|\Delta U/U|^2\,dx
+ =3\sigma_3\int_{\mathbb R}(p'+p(p+2))^2\,dt .
+\]
+We use these identities for locally absolutely continuous \(p\)
+with \(p,p'\) decaying at the two ends. The cross term integrates
+to zero since \(p'p(p+2)\) is the derivative of \(p^3/3+p^2\).
+Thus the last integral equals
+\(3\sigma_3\int (p'^2+p^2(p+2)^2)\,dt\).
+If \(p\) reaches \(-z\) for some \(0\le z\le2\), the variation of
+a primitive of \(|v(v+2)|\) from each endpoint to that value gives
+\begin{equation}\label{eq:radial-excursion}
+ 3\sigma_3\int(p'^2+p^2(p+2)^2)\,dt
+ \ge 6\sigma_3\int |p'||p(p+2)|\,dt
+ \ge 12\sigma_3(z^2-z^3/3).
+\end{equation}
+The last expression increases strictly up to \(32\pi^2\) at \(z=2\).
+If the energy on the left is bounded by \(32\pi^2-\kappa\),
+continuity and the endpoint limits give \(p+2\ge\delta>0\) with
+\(\delta=\delta(\kappa)\). Dividing the potential term by
+\((p+2)^2\) gives \(\|p\|_{L^2(dt)}\le K\), where
+\(K^2=(32\pi^2-\kappa)/(3\sigma_3\delta^2)\).
+For a radial admissible \(f\), this proof applies with \(U=f\)
+extended by one. Its endpoint values follow from smoothness at
+the origin and constant exterior, and \(U(D)=1\) gives
+\(\log f(De^t)\le K\sqrt{-t}\) for \(t\le0\).
+
+For general \(f\), write \(z^*\) for the decreasing spherical
+rearrangement of a nonnegative function \(z\) on \(B_D\).
+Let \(h\) have zero Dirichlet trace and solve
+\(-\Delta h=qf=|\Delta f|\) on \(B_D\).
+Since \(-\Delta(h-(f-1))=|\Delta f|+\Delta f\ge0\) and
+\(f-1=0\) on the boundary, the maximum principle gives
+\(h\ge f-1\ge0\). Talenti's comparison gives \(h^*\le h_0\)
+almost everywhere, where \(h_0\) is the zero-Dirichlet solution
+with source \((qf)^*\) on the equal-volume ball, here \(B_D\).
+The comparison applies to the Euclidean Laplacian with bounded
+nonnegative source in \(L^{4/3}(B_D)\)
+\cite[\S2, Theorem~1(iv)]{Talenti1976EllipticRearrangements}.
+It follows that \(f^*=1+(f-1)^*\le 1+h_0\).
+
+For each \(0<s\le D\), the source satisfies the cumulative bound
+\begin{equation}\label{eq:chart-product}
+ \int_{B_s}(qf)^*\,dx\le \int_{B_s}q^*f^*\,dx .
+\end{equation}
+In fact the left side is the supremum of \(\int_E qf\,dx\) over sets
+\(E\subset B_D\) of volume \(|B_s|\). In the layer-cake formula for
+\(\int_E qf\,dx\), the intersection
+\(E\cap\{q>u\}\cap\{f>v\}\) has measure at most the minimum of the
+three measures. Concentric rearranged sets realize that minimum,
+so integration in \(u,v\) yields \eqref{eq:chart-product}.
+
+Let \(S=\mathbf 1_{B_D}q^*f^*\), \(m(s)=\int_{B_s}S\,dx\), and set
+\[
+ U(\rho)=1+\int_\rho^\infty\frac{m(s)}{\sigma_3s^3}\,ds .
+\]
+The radial Poisson formula for \(h_0\) integrates the cumulative
+source against \(ds/(\sigma_3s^3)\) from \(\rho\) to \(D\).
+By \eqref{eq:chart-product}, this gives \(f^*\le U\)
+almost everywhere on \(B_D\). In the whole space
+\(-\Delta U=S\), with continuous radial flux at \(\rho=D\).
+In particular \(-\Delta U/U\le q^*\) on \(B_D\), and
+\(\Delta U=0\) on the exterior. Equimeasurability and
+\eqref{eq:chart-cost} give
+\[
+ 3\int_{\mathbb R^4}|\Delta U/U|^2\,dx\le B .
+\]
+For each input \(S\) is bounded and compactly supported. The flux
+formula gives \(U'=O(\rho)\), \(U''=O(1)\) almost everywhere near
+zero, and \(U=1+k_0/\rho^2\) with \(k_0\ge0\) for \(\rho\ge D\).
+Consequently the logarithmic derivative \(p\) is locally absolutely
+continuous, with \(p,p'=O(e^{2t})\) as \(t\to-\infty\) and
+\(O(e^{-2t})\) as \(t\to+\infty\). The excursion estimate
+\eqref{eq:radial-excursion} applies. At \(t=0\) the harmonic tail
+gives \(p(0)+2=2/U(D)\), so the strict budget implies \(U(D)\le2/\delta\).
+Integration of \(p\) from zero then yields
+\[
+ U(De^t)\le(2/\delta)\exp(K\sqrt{-t}),\qquad t\le0 .
+\]
+
+For each fixed finite \(j>0\), the bound on \(U\) and
+equimeasurability bound the integral of \(f^j\) on \(B_D\) by
+\[
+ \sigma_3D^4(2/\delta)^j
+       \int_0^\infty e^{-4y+jK\sqrt{y}}\,dy<\infty .
+\]
+The integral off \(B_D\) is fixed. The case \(j=4\) supplies a positive
+lower bound for \(A\), and \(f\ge1\) implies \(a=Af\ge A\) and
+\(A\le1\). The case \(j=10\) bounds \(\|a\|_{10,b}\).
+The elliptic estimate on the closed, kernel-free background
+and the four-dimensional \(H^1\) Sobolev embedding give
+\(\|v\|_{4,b}\le S_b\|P_bv\|_{2,b}\). Indeed the principal symbol
+of \(P_b^*P_b\) is \(\tfrac34|{\cdot}|^2\operatorname{Id}\) by
+\eqref{eq:profile-projection}, and its positive spectral gap
+controls the lower-order \(L^2\) term. Hölder's inequality applied
+to \eqref{eq:nms-quotient} now gives the uniform positive bound
+\[
+ 2F\ge\frac{A^3\|P_bv\|_{2,b}^2}
+                 {\|a\|_{10,b}^5\|v\|_{4,b}^2}
+     \ge\frac{A^3}{S_b^2\|a\|_{10,b}^5}.
+\]
+For each \(\kappa>0\) in the stated range, this bounds the infimum
+of \(B\) from below by \(32\pi^2-\kappa\) when \(s\) is sufficiently
+small.
+
+For sharpness choose \(2d<D\) in Proposition~\ref{prop:wide}.
+That family has \(F\to0\) and \(B\to32\pi^2\). To check the equality
+budget, \eqref{eq:chart-cost} and \(\Delta w_r=-8w_r^3\) give
+\[
+ B=192\int_{|y|<d/r}(1+|y|^2)^{-4}
+             [1+r(1+|y|^2)]^{-2}\,dy+O(r^2).
+\]
+Here the \(O(r^2)\) term comes from the fixed cutoff annulus.
+Extending the integral to \(\mathbb R^4\) costs \(O(r^4)\). For
+\(x\ge0\),
+\((1+x)^{-2}=1-2x+x^2(3+2x)/(1+x)^2\).
+The remainder is bounded by a constant times \(\min(x^2,x)\).
+With \(x=r(1+|y|^2)\), integration of the remainder against
+\((1+|y|^2)^{-4}\) on \(x\le1\) gives \(O(r^2\log(1/r))\),
+and on \(x>1\) gives \(O(r^2)\). The integrals of
+\((1+|y|^2)^{-4}\) and \((1+|y|^2)^{-3}\) on \(\mathbb R^4\)
+are \(\pi^2/6\) and \(\pi^2/2\). Hence
+\begin{equation}\label{eq:chart-flat-correction}
+ B=32\pi^2-192\pi^2r+O(r^2\log(1/r)).
+\end{equation}
+In particular these pairs satisfy the equality budget for small
+positive \(r\), with the separating volumes and vanishing area
+proved above. This proves the upper bound on the limiting
+infimum and the failure of positive uniform compactness at
+equality.
+\end{proof}
+
+\begin{remark}
+The threshold uses a single fixed conformal background, nonnegative
+inflation and a Euclidean chart. The signed correction
+\eqref{eq:chart-flat-correction} likewise uses flatness on the entire
+metric cutoff region. If \(b\) has a nonzero positive twistor,
+\(f=1\) and its normalized kernel spinor give \(F=B=0\), and
+\eqref{eq:chart-cost} makes the limiting threshold zero in that case.
+\end{remark}

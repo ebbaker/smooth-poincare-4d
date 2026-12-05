@@ -2,6 +2,8 @@
 
 4 December 2026, America/New_York. Research program for Edward B. Baker III with OpenAI Codex assistance. SP4-M3, checkout b23a684e7b0d and the working set 03 evidence through M3-M3. Selected lead gpt-6.2-astra/ultra. Actual serving settings are unavailable independently. [Set 04 plan](../research-plan/04_PLAN.md) · [Sole live master register](../research-progress/04_PROGRESS.md) · [Direct investigation 07](../../investigations-3/07_normalized_metric_spinor/README.md)
 
+**Current result.** The first curvature-cost comparison and the unrestricted variational slope are developed in [Master §7.2](../manuscript/normalized_twistor_selection.tex) and in the [NMS paper](../../investigations-3/07_normalized_metric_spinor/manuscript/README.md). The next decision concerns smooth compact selection on the given carrier. [Continuation 08](../continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md)
+
 ## The conjecture and the missing existence argument
 
 For every closed, connected, oriented smooth four-manifold \(M\) homotopy equivalent to \(S^4\), construct a smooth normalized metric–spinor rest pair on **that** \(M\). The intended conclusion is an oriented diffeomorphism to the standard sphere. A diffeomorphism of the opposite sign can be composed with a reflection of the standard sphere. The given smooth structure, orientation and unique spin structure are the input. A proof may use a presentation of \(M\), provided its construction covers every admitted input, including one whose smooth type is unknown.

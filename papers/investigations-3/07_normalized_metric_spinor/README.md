@@ -9,7 +9,8 @@ Can one obtain a smooth normalized twistor rest pair on **every** closed, connec
 | [Research overview](research-overview/OVERVIEW.md) | The universal existence question, normalizations and inherited evidence. |
 | [Research plan](research-plan/PLAN.md) | Tests of concentration, proposed modifications and the recognition implication. |
 | [SP4-NMS register](research-progress/REGISTER.md) | Sole live record of this branch's task identities, decisions and reopening conditions. |
-| [Continuation prompt](continuation-notes/01_ACTIVATE_NMS_20261204.md) | Entry point for an author-activated research session. |
+| [Manuscript](manuscript/README.md) | Full profile estimates, the sharp chart theorem, the unrestricted variational slope and conditional attainment. |
+| [Current continuation](../../master-3/continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md) | Resume Master-3 B23 / NMS B02 at the missing compact selection argument. |
 | [Reference map](references/README.md) | Exact project passages, source owners and scope of their evidence. |
 
 SP4-NMS owns the proposed passage from arbitrary initial carrier to a recognizing pair. SP4-RTD and its SP4-RTS child own the baseline evolution, local Cauchy analysis and round-model tests. A curvature penalty is a candidate intervention. It needs evidence that it detects a specified loss of compactness and a derivation showing how a solution of the altered equation yields an original recognizing pair. Series 3 supplies test carriers and their markings. Master-3 B23 coordinates this work; the atlas owns named-case status. [Master set 04](../../master-3/research-plan/04_PLAN.md) · [SP4-RTD](../06_real_time_dynamics/README.md) · [SP4-RTS](../06_real_time_dynamics/05_dirac_twistor_evolution/README.md) · [Case atlas](../01_case_atlas/README.md)

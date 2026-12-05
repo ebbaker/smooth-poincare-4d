@@ -1,6 +1,6 @@
 # 04 · SP4-M3 progress register
 
-**Sole live master register.** 4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Selected gpt-6.2-astra/ultra lead; realized serving settings unavailable independently. Input b23a684e7b0d plus the set 03 working tree through M3-M3. [Overview](../research-overview/04_OVERVIEW.md) · [Plan](../research-plan/04_PLAN.md) · [Continuation](../continuation-notes/07_NORMALIZED_METRIC_SPINOR_20261204.md)
+**Sole live master register.** 4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Selected gpt-6.2-astra/ultra lead; realized serving settings unavailable independently. Input b23a684e7b0d plus the set 03 working tree through M3-M3. [Overview](../research-overview/04_OVERVIEW.md) · [Plan](../research-plan/04_PLAN.md) · [Current continuation](../continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md)
 
 ## R19 · Direct attack on SPC4 through the normalized metric–spinor equation
 
@@ -23,3 +23,15 @@ The author asked to make the existence question in RTD Theorem 2.1 the priority 
 | B20/E29, B21 and B22 | The two positive sheets obstruct the specified common-map interpolation on refined \(Q\). B21 owns the gluing-supplied spinor test. B22 owns strict native descent. These can inform case tests in B23. [Set 03 assessment](03_PROGRESS.md#m3-m3--matched-metric-and-seam-tests) |
 
 **Setup boundary.** Opening the investigation and transferring live status completes an organizational decision. No curvature calculation, modified law, numerical run or research packet was executed in this setup. No named case changed status. Historical requests, results and predictions remain in their original files.
+
+## R20 · Curvature cost and selection on the given carrier
+
+4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex, recorded lead configuration gpt-6.2-astra/ultra. Received the [B23 return](../../investigations-3/07_normalized_metric_spinor/research-progress/handoffs/12_TO_MASTER3_B23_COST_AND_ATTAINMENT.md) at NMS-M1, scientific baseline `0290fe0d41f9`. The [branch register](../../investigations-3/07_normalized_metric_spinor/research-progress/REGISTER.md) retains the frozen E01 and independent checks. The parallel report in its [versioned receipt](../../investigations-3/07_normalized_metric_spinor/references/README.md#activation-receipts--4-december-2026) identified pointwise neck curvature and separation. The branch computed the integrated trace-free Ricci cost.
+
+| Evidence | Master decision and reopening condition |
+| --- | --- |
+| The fixed positive Ricci penalty excludes the narrow transition by its energy identity. A wide neck loses positive-volume compactness at finite cost. | Accept the sharp excess \(32\pi^2\) for inflation in one flat chart of a fixed kernel-free background. Other metric classes need estimates for their own losses. |
+| On each given closed oriented spin four-manifold, unrestricted \(o(\varepsilon)\)-minimizers have \(F=o(\varepsilon)\) and \(C\to m\). | B23 prioritizes selecting a sequence with positive smooth metric limit on the original carrier. Such selection in uniform and strong \(W^{1,4}\) topology is equivalent to recognition on a homotopy four-sphere. Global selection is open. The alternative evolution requires all late-window hypotheses, and a varying penalty requires force removal. |
+| Refined Q supplies a descent direction. The selected framed P₉ closing admits a bounded-cost sequence with an obstructed fixed exterior. Both group controls admit the same local approximants. | Master §7.2 incorporates the fixed-exterior obstruction. Reopen Q at a seam-compatible global construction, P₉ at a construction allowing the exterior conformal class to change, and universal selection at a hypothesis that distinguishes both group controls. E32 stays reserved for a concrete recognition or coverage claim requiring separate replay. Named-case status stays as recorded in the atlas. |
+
+The [master manuscript](../manuscript/README.md) places the selection result before the case calibrations. The [NMS manuscript](../../investigations-3/07_normalized_metric_spinor/manuscript/README.md) supplies the full profile proofs. [Continuation 08](../continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md)

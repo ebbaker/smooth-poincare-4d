@@ -9,3 +9,5 @@
 - 4 December 2026, first manuscript. [The chiral twistor energy on homotopy four-spheres](manuscript/README.md) derives conformal stationarity at a spinor zero and conditional attainment from compact unit-time intervals. The round release is an exact supporting appendix. Smooth local existence and new-case attainment remain open.
 
 - 4 December 2026, RTS-B02/E03. Verified a moving round twistor solution of the original constrained law. The relative derivative of the once-commuted physical energy approaches \(\cot(\epsilon/2)\) on smooth packet jets at angular distance \(\epsilon\) behind the zero. [Derivation](notes/02_RTS_B02_MOVING_SIMPLE_ZERO_20261204.md) · [Parent return](../research-progress/handoffs/16_FROM_RTS_MOVING_SIMPLE_ZERO_20261204.md)
+
+- 4 December 2026. Added the moving-zero obstruction at its tested energy in §5. New §7 of the [manuscript](manuscript/README.md) derives the fixed-penalty metric force and the joint limit needed for original stationarity under compactness. Scientific input NMS-M1 at `0290fe0d41f9`.

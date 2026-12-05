@@ -2,6 +2,8 @@
 
 Set 04 seeks a direct proof of the smooth four-dimensional Poincaré conjecture. Its first question is how to produce a smooth normalized metric–spinor critical pair on each given closed, connected, oriented smooth homotopy four-sphere. Theorem 2.1 gives the recognizing implication. Branch 07 studies existence, including whether a change of dynamics could prevent concentration and still yield such a pair. The marked cases in the third series provide tests of each proposed step. [Theorem 2.1](../investigations-3/06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L99) · [Direct investigation](../investigations-3/07_normalized_metric_spinor/README.md)
 
+Set 04 now gives a sharp excess curvature cost of \(32\pi^2\) for one-chart conformal inflation and an unrestricted variational criterion on each given carrier. The unresolved step is selecting metrics that converge to a smooth positive metric there. [Master §7.2](manuscript/normalized_twistor_selection.tex) · [R20](research-progress/04_PROGRESS.md#r20--curvature-cost-and-selection-on-the-given-carrier)
+
 The opening manuscript organized the conjecture as a classification of cases. In its surgery formulation a **case** is a closed oriented four-manifold with Euler characteristic zero (the *host*), a spin structure on it, and a class of loops whose normal closure is the whole fundamental group. Spin surgery on the loop gives a smooth homotopy four-sphere. Every homotopy four-sphere arises in this way, the two spin structures of a host give a sphere and its Gluck twist, and the conjecture says that every case gives \(S^4\). The conjecture is open, and nothing here changes its standing.
 
 | Start here | What it supplies |
@@ -9,8 +11,8 @@ The opening manuscript organized the conjecture as a classification of cases. In
 | [04 · Current research overview](research-overview/04_OVERVIEW.md) | The universal metric–spinor existence problem and the role of the marked test cases. |
 | [04 · Current research plan](research-plan/04_PLAN.md) | The direct equation, tests for a change of dynamics, and the evidence required on an arbitrary smooth carrier. |
 | [04 · Sole live master register](research-progress/04_PROGRESS.md) | Current master decisions, dependencies and historical task crosswalk. |
-| [04 · Current master continuation](continuation-notes/07_NORMALIZED_METRIC_SPINOR_20261204.md) | Scope, priorities and the prompt for the next activation. |
-| [07 · Normalized metric–spinor investigation](../investigations-3/07_normalized_metric_spinor/README.md) | Universal construction, concentration controls and the [branch activation prompt](../investigations-3/07_normalized_metric_spinor/continuation-notes/01_ACTIVATE_NMS_20261204.md). |
+| [04 · Current master continuation](continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md) | The sharp chart cost, the missing same-carrier selection argument and a pasteable prompt. |
+| [07 · Normalized metric–spinor investigation](../investigations-3/07_normalized_metric_spinor/README.md) | Universal construction, concentration controls and the [analytical manuscript](../investigations-3/07_normalized_metric_spinor/manuscript/README.md). |
 | [03 · Geometric descent overview](research-overview/03_OVERVIEW.md) | Earlier program for recognizing a capped region and returning a smaller presentation. |
 | [03 · Native cut, refinement and selector assessment](reviews/01_SET_03_NATIVE_SELECTION.md) | Fourteen native exclusions on Q, the relative price, and a constructive stopping rule for stacked four-spheres. |
 | [03 · After the matched order-nine metric](continuation-notes/06_AFTER_MATCHED_P9_20261204.md) | Previous Weyl-entry comparison, its Yamabe sign question and the Q seam-flux test. |
@@ -29,7 +31,7 @@ The opening manuscript organized the conjecture as a classification of cases. In
 | [Set 01 plan](research-plan/PLAN.md) | One ordered sequence of stages and tasks for the family `SP4-M3`, the three opening contests with predictions, and the closing rules. |
 | [Stage B review](reviews/B03_CONTEST_REVIEW_20261204.md) | Assessed working theorems, finite certificates and unresolved cases at B03. |
 | [Set 01 progress](research-progress/REGISTER.md) | Historical evidence and task identities through the end of Stage B. |
-| [Manuscript](manuscript/README.md) | The first draft, *Homotopy four-spheres by cases: hosts, slopes and circle actions*, with the evidence level of each result. |
+| [Manuscript](manuscript/README.md) | *Homotopy four-spheres by cases*. Section 7 develops the variational selection criterion on a closing and the obstruction to retaining exterior holonomy. |
 | [Set 02 continuation](continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) | Separate prompts for continuing the brainstorm and for later research activation. |
 | [Design and derivations](brainstorm/notes/claude/MASTER_3_DESIGN_AND_DERIVATIONS_20261204.md) | The working note from which the draft was written, with the points a replay should attack first. |
 | [Supporting numerics](numerics/README.md) | Machine checks of the finite statements about spherical cases. Supporting evidence only. |

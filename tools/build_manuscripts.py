@@ -19,6 +19,9 @@ MANUSCRIPTS = {
     '06_real_time_dynamics': (
         'investigations-3', 'real_time_geometric_evolution.tex'
     ),
+    '07_normalized_metric_spinor': (
+        'investigations-3', 'normalized_metric_spinor.tex'
+    ),
     '06_real_time_dynamics/02_two_puncture_form_flows': (
         'investigations-3', 'propagation_and_relative_repair.tex'
     ),

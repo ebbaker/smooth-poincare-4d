@@ -139,6 +139,19 @@ Thus the usual uniform transverse shear bound fails, and
 a local theory needs estimates for the conformal field and for coupling
 through moving zeros.
 
+The original equation has a global smooth round orbit with a moving
+simple zero. With damping one, a rotation by angle \(-(1-e^{-t})\)
+pulls back a normalized positive twistor while the metric stays round.
+At this orbit the once-spatially-commuted energy using the rotation
+generators fails a uniform forward differential bound on smooth
+linearized Cauchy jets. For localized shear packets initially at
+angular distance \(\alpha\) behind the moving zero the ratio of the
+energy derivative to the energy approaches \(\cot(\alpha/2)\)
+at high frequency with the center fixed. The physical transport term
+retains the same contribution in a frame following the zero.
+This calculation leaves the local Cauchy theory for nearby data
+open \cite[\S\S1--5]{Baker2026MovingSimpleZero}.
+
 \begin{theorem}[Compact intervals of a damped solution]\label{si:windows}
 Suppose a global classical solution on \(M\) has \(\gamma>0\).
 For some \(t_j\to\infty\), suppose a single marking-preserving smooth
@@ -210,6 +223,84 @@ The open steps are local existence through the zeros and production
 of a global orbit with same-manifold compactness on a marked unresolved
 case.
 \childresult[section.6]{05_dirac_twistor_evolution/manuscript/inertial_twistor_energy.tex}{\emph{The chiral twistor energy on homotopy four-spheres}, Theorems 3.1 and 6.2, Proposition 5.1, and Appendix A.}
+
+\subsection{The Ricci penalty and loss of compactness}\label{si:ricci}
+For a smooth background \(b\) of volume \(V\), a marked normal ball, and
+the spinor cutoff just described, choose the metric inflation
+\(a_r=A_r\exp(\log(1/r)\chi(\rho/r))\). Here \(\rho\) is the background
+radial distance, \(\chi\) is a fixed smooth cutoff decreasing from one
+to zero on \([1,2]\), and \(A_r\) normalizes volume. For
+\[
+ C(g)=\int_M |\operatorname{Ric}_g-\tfrac14 R_g g|_g^2\,dV_g
+\]
+the leading curvature cost is
+\(6\pi^2\log^4(1/r)\int_1^2|\chi'(s)|^4s^3\,ds\).
+Thus for fixed \(\varepsilon>0\), bounded sublevels of
+\(U_\varepsilon=F+\varepsilon C\) exclude the tail of this narrow
+transition \cite[\S3]{Baker2026NormalizedMetricSpinor}.
+
+On the same background, use instead
+\(a_r=A_r(1+\theta r/(r^2+\rho^2))\) with a fixed smooth radial cutoff
+\(\theta\) equal to one near the center and zero outside the chart.
+Transport and normalize a radially parallel positive spinor cut off
+between radii \(\sqrt r\) and \(2\sqrt r\). This gives \(F=O(r^2)\) and
+\(C(a_r^2b)\to C(b)+32\pi^2\). The sphere \(\rho=\sqrt r\) has area of
+order \(r^{3/2}\) in \(a_r^2b\) and separates volumes tending to \(V/17\)
+and \(16V/17\). Its area divided by the smaller volume tends to zero.
+Uniform convergence to any positive metric on the closed carrier would,
+by metric comparison, give a uniform positive lower bound for the Cheeger
+constant. This constant is invariant under smooth pullback, so the
+example defeats even positive uniform compactness modulo diffeomorphisms.
+These comparisons concern configurations. Their realization by any
+particular orbit is a separate existence question
+\cite[\S3]{Baker2026NormalizedMetricSpinor}.
+
+The sharp cost theorem concerns a fixed background \(b\) with trivial
+positive twistor kernel that is Euclidean on a marked ball. Among all
+metrics \(g=(Af)^2 b\), where \(f\ge1\) is smooth and equals one outside
+the ball and \(A\) fixes volume, and all unit positive spinors for \(g\),
+the infimum of \(C(g)-C(b)\) subject to \(F\le s\) tends to \(32\pi^2\)
+as \(s\downarrow0\). A budget with any fixed positive gap below \(32\pi^2\)
+gives a positive lower bound for \(F\) in that class. With the cutoff
+entirely in the flat ball, the neck has excess
+\(32\pi^2-192\pi^2 r+o(r)\), so escape is possible at the equality
+budget. The radial and rearrangement arguments for this sharp threshold
+are given in \cite[\S4]{Baker2026NormalizedMetricSpinor}. A compactness claim
+for unrestricted metrics or actual unrestricted near-minimizers needs
+further estimates.
+
+For the original trajectory, the compact-interval criterion is
+Theorem~\ref{si:windows}. If a variational construction supplies \(F\to0\)
+independently, the uniform and strong \(W^{1,4}\) metric convergence
+criterion above suffices. On a fixed carrier, choosing smooth normalized
+pairs within \(o(\varepsilon)\) of the unrestricted infimum of
+\(U_\varepsilon\) supplies \(F=o(\varepsilon)\) and bounded \(C\)
+\cite[\S5]{Baker2026NormalizedMetricSpinor}. The metric convergence
+is the additional requirement for recognition along this sequence.
+
+In the penalized law with the same kinetic energy and damping, a
+classical solution satisfies
+\((K+U_\varepsilon)'=-2\gamma K\).
+This bounds the curvature by \(C(t)\le (K+U_\varepsilon)(0)/\varepsilon\).
+A fixed-\(\varepsilon\) critical pair satisfies
+\[
+ 3|P_g\psi(p)|^2+4F/V=2\varepsilon\Delta_g R_g(p)
+\]
+at each spinor zero \(p\), with \(\Delta_g=\operatorname{div}_g\nabla\).
+The original zero argument would apply if \(\Delta_g R_g(p)\le0\) at
+one such zero. The curvature bound supplies no such sign.
+Another sufficient passage uses \(\varepsilon_j\downarrow0\),
+bounded \(\varepsilon_j C(g_j)\), and spatial \(C^1\) convergence of
+the normalized pairs after marking-preserving spin comparisons on \(M\),
+with uniformly positive metrics and a smooth limiting metric.
+Approximate modified stationarity in each fixed conformal test then
+implies original stationarity under those tests. For trajectories one
+can use jointly precompact marked unit intervals with the same smooth
+limit hypothesis, uniformly bounded initial modified energy, and
+\(\int K_j\to0\) on those intervals. The modified
+weak equation supplies the conformal tests there. The convergence and
+the joint choice of windows are further inputs to this implication.
+\childresult[section.7]{05_dirac_twistor_evolution/manuscript/inertial_twistor_energy.tex}{\emph{The chiral twistor energy on homotopy four-spheres}, Section 7.}
 
 \section{Boundary freedom and selection in Einstein evolution}\label{si:infinity}
 

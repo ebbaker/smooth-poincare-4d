@@ -1,0 +1,134 @@
+\subsection{Twistor defect, curvature cost and compact selection}
+\label{sec:metric-spinor}
+The surgery specifies a smooth carrier and a spin structure on it. This
+is sufficient input for a variational construction even when the smooth
+type of the closing is unknown. Let \(M\) be a closed connected oriented
+smooth spin four-manifold; for a homotopy four-sphere use its unique spin
+structure. Set \(V_0=8\pi^2/3\), take \(\operatorname{Vol}_g M=V_0\) and
+a unit \(L^2(g)\) section \(\psi\) of the untwisted positive half-spin
+bundle. With self-dual two-forms acting on positive spinors, put
+\[
+  P_{g,X}\psi=\nabla_X\psi+\tfrac14 c(X)D_g^+\psi,\qquad
+  F=\tfrac12\int |P_g\psi|^2\,dV_g,\qquad
+  C=\int|\operatorname{Ric}_g-\tfrac14 R_g g|^2\,dV_g .
+\]
+Here \(c(X)^2=-|X|^2\). A chart-supported spinor gives an initial
+normalized pair on every such carrier.
+
+On a homotopy sphere a smooth critical pair for \(F\) solves
+\(P_g\psi=0\). Indeed, under \(g\mapsto a^2g\), the normalized conformal
+spinor is proportional to \(a^{1/2}\psi\) in the rescaled frame. The
+quotient for \(2F\) has weights \(a^3\) in its numerator and \(a^5\) in
+its denominator. Differentiating with the volume constraint gives at a
+critical pair
+\[
+ 3|P_g\psi|^2=2F(5|\psi|^2-2/V_0).
+\]
+Since \(\langle c_2(S^+),[M]\rangle=-(3\tau+2\chi)/4=-1\), the spinor
+has a zero; evaluation there forces \(F=0\). The Weyl action annihilates
+a twistor by the spin curvature identity. A nonzero real self-dual form
+acts invertibly on \(S^+\), so \(W^+=0\) wherever the spinor is nonzero.
+Twistor prolongation gives density of this set, and continuity and
+signature zero now give \(W^+=W^-=0\). The conformal developing map on the compact,
+simply connected carrier is a covering of \(S^4\), hence a
+diffeomorphism \cite[Theorem~2.1]{Baker2026RealTimeRecognition}.
+
+\begin{proposition}[The curvature cost of small defect]\label{prop:case-slope}
+Over all smooth normalized pairs on \(M\), write
+\[
+ c_M=\inf_g C(g),\qquad m_M=\lim_{s\downarrow0}\inf_{F\le s}C(g),
+ \qquad I_M(\varepsilon)=\inf(F+\varepsilon C).
+\]
+Then \(c_M\le m_M\le c_M+32\pi^2\) and
+\(I_M(\varepsilon)/\varepsilon\to m_M\). Along any sequence satisfying
+\(F+\varepsilon C\le I_M(\varepsilon)+o(\varepsilon)\) as
+\(\varepsilon\downarrow0\), one has \(C\to m_M\) and \(F=o(\varepsilon)\).
+\end{proposition}
+\begin{proof}
+For any fixed smooth normalized \(b\), let \(\rho\) be distance to the
+centre of a normal ball, and let \(\theta\) be one near its centre and
+zero outside it. Multiply \(b\) by the square of a constant times
+\[
+ f_r=1+\theta\,\frac{r}{r^2+\rho^2},
+\]
+where the constant restores volume. Use a radially transported positive
+spinor cut off between \(\sqrt r\) and \(2\sqrt r\), with the conformal
+weight and unit normalization above. Its weighted numerator is \(O(r)\)
+and its denominator is bounded below by a positive multiple of \(r^{-1}\).
+For the curvature cost, Gauss--Bonnet and conformal invariance of the
+Weyl integral express \(C(g_r)-C(b)\) as one twelfth of the change in
+the scalar-square integral. In normal coordinates the leading term in
+\(-6\Delta_b f_r/f_r\) is \(48w_r^2\), \(w_r=r/(r^2+\rho^2)\), with
+an error tending to zero in \(L^2\) on the ball. The integral of \(w_r^4\)
+tends to \(\pi^2/6\), while \(\int_{B}R_b w_r^2\,dV_b\to0\) on the
+chosen ball \(B\) since \(R_b\) is bounded and \(\int_B w_r^2\to0\).
+Thus the excess tends to
+\(48^2\pi^2/(12\cdot6)=32\pi^2\)
+\cite[\S3]{Baker2026NormalizedMetricSpinor}. Taking the infimum over
+\(b\) gives the asserted upper bound, and \(c_M\le m_M\) by definition.
+
+Choose \(F\le\varepsilon^2\) and \(C\le m_M+\varepsilon\); then
+\(I_M(\varepsilon)/\varepsilon\le m_M+2\varepsilon\). For any
+\(o(\varepsilon)\)-minimizer this entails \(F=O(\varepsilon)\) and
+\(\limsup C\le m_M\). Its eventual membership in every sublevel \(F\le s\)
+gives \(\liminf C\ge m_M\). The upper comparison now gives
+\(F/\varepsilon\to0\), and such approximants exist by the definition of
+the infimum.
+\end{proof}
+
+There is a sharp version with the background and the region fixed.
+Suppose \(b\) has trivial positive twistor kernel and is Euclidean on
+a ball \(B\). Allow \(g=A^2 f^2 b\) with \(f\ge1\) smooth, \(f=1\)
+outside \(B\), and \(A\) restoring the volume. All unit spinors are
+allowed. In this family the least limiting excess \(C(g)-C(b)\) at
+\(F\to0\) equals \(32\pi^2\). The upper bound is the preceding trial.
+For the lower bound, a fixed margin below \(32\pi^2\) gives a uniform
+\(L^{10}(b)\) bound on \(f\) by a radial scalar-curvature estimate and
+Talenti's comparison for the Poisson equation. Normalization then
+bounds \(Af\) from below, and the fixed-background estimate
+\(\|v\|_4\le S_b\|P_bv\|_2\) gives a positive lower bound for the
+weighted quotient. The calculation, including the borderline budget,
+is given in \cite[\S\S3--4]{Baker2026NormalizedMetricSpinor}.
+This threshold concerns one-sided conformal changes in a specified ball.
+
+\begin{corollary}[Recognition by compact selection]\label{cor:case-compact-selection}
+A smooth oriented homotopy four-sphere is standard if and only if it
+admits a sequence of unrestricted \(o(\varepsilon)\)-minimizers as in
+Proposition~\ref{prop:case-slope} whose metrics converge uniformly and
+strongly in \(W^{1,4}\) to a smooth positive metric on the given
+manifold after marking-preserving smooth spin pullbacks.
+\end{corollary}
+\begin{proof}
+The round twistor pair has \(F=C=0\). Conversely, under the stated
+convergence the spin connection coefficients converge in \(L^4\)
+in symmetric-frame comparisons, and the leading coefficients of \(P\)
+converge uniformly. By \(H^1\hookrightarrow L^4\), the operators
+converge \(H^1\to L^2\). The elliptic estimate at the limit metric
+therefore bounds the spinors in \(H^1\).
+Proposition~\ref{prop:case-slope} gives \(F\to0\); a strongly
+\(L^2\)-convergent subsequence retains norm one and solves the twistor
+equation weakly, hence smoothly \cite[Proposition~6.1]{Baker2026ChiralTwistorEnergy}.
+The recognition argument above applies.
+\end{proof}
+
+This points to a limitation of retaining host geometry all the way
+to the endpoint. In Proposition~\ref{prop:geometry}\textup{(iv)}, choose
+the normal ball strictly inside the surgery region. Every metric of the
+trial family has the same exterior conformal structure. Its twistor
+defect tends to zero, but a smooth twistor anywhere in this conformal
+class would force vanishing Weyl curvature and trivial conformal holonomy
+on the closing, hence on the retained exterior. Indeed the trials
+themselves split volumes tending to \(V_0/17\) and \(16V_0/17\) across
+a sphere of area \(O(r^{3/2})\). A positive uniform metric limit on a
+compact connected carrier would preserve a positive isoperimetric
+constant by comparison of areas and volumes. This obstruction holds
+under any change of marking. Producing the compact sequence of the
+corollary requires a global choice of geometry on the closing.
+
+The same distinction applies if the penalized functional is used as a
+potential for the damped metric--spinor law. Its energy identity controls
+\(\varepsilon C\). Its conformal stationary equation at a spinor zero
+has the extra term \(2\varepsilon\Delta R\); hence at fixed
+\(\varepsilon\) a bound on \(C\) does not give the original rest equation.
+The small-defect route in Corollary~\ref{cor:case-compact-selection}
+passes directly to that equation \cite[\S\S6--7]{Baker2026NormalizedMetricSpinor}.
