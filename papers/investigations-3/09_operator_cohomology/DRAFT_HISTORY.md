@@ -1,0 +1,3 @@
+# SP4-OPC setup and milestones
+
+- **5 December 2026, R00.** Prepared for Edward B. Baker III with OpenAI Codex at b544d16683f39a1d6c683158449c7184f1f64db7. Selected lead gpt-6.2-astra/ultra, independent serving metadata unavailable. Established 09 as a direct third-series sibling, documented how the twistor specialization differs from the December 4 skein construction, and routed the relative gauge and all-class twistor questions. All starting mathematical results are inherited. [Comparison](brainstorm/explanations/01_COMPARISON_WITH_THE_OPENAI_SKEIN_COMPLEX.md) · [R00](research-progress/REGISTER.md) · [Activation](continuation-notes/01_ACTIVATE_OPERATOR_COHOMOLOGY_20261205.md)

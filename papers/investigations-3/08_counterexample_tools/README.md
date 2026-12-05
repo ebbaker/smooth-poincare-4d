@@ -17,6 +17,8 @@ Can a test on a **specified closed smooth homotopy four-sphere** distinguish its
 
 Use the [parent brainstorming continuation](continuation-notes/05_PARENT_BRAINSTORM_20261205.md) to explore another mechanism or a connection between children. The [ownership crosswalk](research-progress/handoffs/27_CHILD_SETUP_CROSSWALK.md) traces each question back to its earlier results. Each child has its own sole task register.
 
+The operator brainstorm at R13–R16 led to the direct third-series sibling [09 · Operator cohomology](../09_operator_cohomology/README.md). It owns subsequent work on the twistor coefficient and the relative gauge evaluation of surfaces. CET retains the original checks and named-claim routing. [Dated transfer](research-progress/handoffs/44_TO_OPC_OPERATOR_COHOMOLOGY_20261205.md)
+
 ## Parent records
 
 | Entry | Use |

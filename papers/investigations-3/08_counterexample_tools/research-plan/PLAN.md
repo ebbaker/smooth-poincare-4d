@@ -8,7 +8,7 @@ The [method crosswalk](../research-progress/handoffs/27_CHILD_SETUP_CROSSWALK.md
 
 **CET-B09 · Parent brainstorming.** Compare a new mechanism with an existing child on the same smooth datum. State what supplies the input, which known case could falsify it, and the first unproved inference. The [original brief](../continuation-notes/05_PARENT_BRAINSTORM_20261205.md) and [operator decisions R13–R16](../research-progress/REGISTER.md#r13--operators-on-the-resolution-cube) record the comparison of a twistor coefficient, spatial gauge cochains and chiral transfers.
 
-**Proposed CET-B10 · One paired torus after sewing.** Test the compact longitude and matching inequalities on actual eligible knot representations before constructing the gauge evaluation on both sides. Two independent first-order images suffice for the basic standard-sphere comparison. The [separate handoff](../continuation-notes/06_RELATIVE_OPERATOR_AND_SADDLE_TEST_20261205.md) gives alternative outcomes and the different all-class input needed for the metric–spinor route.
+**CET-B10 · One paired torus after sewing.** The [original proposal](../continuation-notes/06_RELATIVE_OPERATOR_AND_SADDLE_TEST_20261205.md) identified the compact-character and gauge-sewing tests. Following the author's request for direct sibling 09, future scientific decisions on this question are owned by the [OPC register](../../09_operator_cohomology/research-progress/REGISTER.md). CET keeps the comparison and [dated transfer](../research-progress/handoffs/44_TO_OPC_OPERATOR_COHOMOLOGY_20261205.md).
 
 ## R11 program as issued · A uniform estimate on the fixed coordinate puncture
 

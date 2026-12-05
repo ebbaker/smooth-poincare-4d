@@ -75,3 +75,7 @@ Rows 32–34 yielded three new marked fillings on row 34. On the same ribbon dis
 ## R28 · CET child setup and parent brainstorm
 
 5 December 2026, for Edward B. Baker III with OpenAI Codex, lead configured gpt-6.2-astra/ultra. Input b86152bebe30 plus CET R10–R12. B24 coordinates six method children. The paired spinor infimum, the independent curvature price and the angular pole-form response each have a separate continuation. Two-sided seams, marked ends and ordinary-ball tools have their own owners. The parent holds the case register, named replay and the additional brainstorm. Setup produced no new case classification. [Crosswalk](../../investigations-3/08_counterexample_tools/research-progress/handoffs/27_CHILD_SETUP_CROSSWALK.md) · [Open brainstorming prompt](../../investigations-3/08_counterexample_tools/continuation-notes/05_PARENT_BRAINSTORM_20261205.md)
+
+## R29 · A third-series owner for operator cohomology
+
+5 December 2026, for Edward B. Baker III with OpenAI Codex. At the author's request, 09 is a direct sibling for the cochain questions from CET R13–R16. The twistor–Khovanov construction records the existing extension criterion. The proposed surface-dependent gauge evaluation needs its own signed gluing map. Setup assigns future decisions to OPC and preserves the provenance and scope of the CET checks. [Ownership handoff](../../investigations-3/08_counterexample_tools/research-progress/handoffs/44_TO_OPC_OPERATOR_COHOMOLOGY_20261205.md) · [OPC register](../../investigations-3/09_operator_cohomology/research-progress/REGISTER.md)

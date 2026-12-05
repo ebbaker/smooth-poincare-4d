@@ -1,0 +1,11 @@
+# CET to OPC · Ownership of the operator cohomology question
+
+5 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex, input b544d16683f39a1d6c683158449c7184f1f64db7. Selected lead gpt-6.2-astra/ultra, independent serving metadata unavailable. At the author's request, [09 · Operator cohomology](../../../09_operator_cohomology/README.md) is a direct sibling in the third series. This is a setup handoff. [CET R16](../REGISTER.md#r16--a-test-on-the-december-4-constructions) · [Sole OPC register](../../../09_operator_cohomology/research-progress/REGISTER.md)
+
+| CET origin | Ongoing scientific owner |
+| --- | --- |
+| B09, R13–R15, E08a–f. Raw transfer cube, relative twistor coefficient, saddle correspondences, exterior transfer and heat controls. | The issued computations and failed comparisons stay in CET. OPC-B02 owns new cochain applications of the twistor criterion. OPC-B03 owns the proposed surface-dependent relative cochain map. The [six-child crosswalk](27_CHILD_SETUP_CROSSWALK.md) continues to govern the original operator estimates and named ordinary-ball tests. |
+| B09, R16, E08g/j. Independent all-class curvature input on the reported sphere \(E\). | OPC-B02/E02 may use the existing conditional calibration. The original NMS and CET analyses own the metric estimates. [All-class check](39_YAMABE_AND_TWISTOR_RETURN.md) · [Closed spectrum](43_YAMABE_GAUGE_SPECTRUM_RETURN.md) |
+| B10 as proposed after E08h/i. Compact knot characters and vacuum versus one torus pair after sewing. | OPC-B01/E01 owns the eligible compact character test. OPC-B03/E03 owns the relative map and local replacement control. OPC-B04/E04 owns the signed closed comparison and non-author replay. CET-B10 is historical as a proposal. [Two-class scope](40_TORUS_POWERS_AND_OPERATOR_RETURN.md) · [Sharp first-bar threshold](42_COMPACT_KNOT_BAR_RETURN.md) |
+
+CET retains cross-method and named-claim routing to Master-3 and the atlas. OPC keeps its own single register. The prior [parent continuation](../../continuation-notes/06_RELATIVE_OPERATOR_AND_SADDLE_TEST_20261205.md) preserves the reasoning at the time of the proposal. The [OPC prompt](../../../09_operator_cohomology/continuation-notes/01_ACTIVATE_OPERATOR_COHOMOLOGY_20261205.md) is the entry point for future work on these cochains.

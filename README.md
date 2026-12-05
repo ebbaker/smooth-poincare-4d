@@ -38,6 +38,7 @@ The [master manuscript and research program](papers/master/README.md) study fixe
 | `investigations-3` | [04 — Descent and bounds](papers/investigations-3/04_descent_and_bounds/README.md) | What a classification by cases needs in order to end: a finite split, a bound or a descent, tested on the controls first. |
 | `investigations-3` | [07 — Normalized metric–spinor equation and SPC4](papers/investigations-3/07_normalized_metric_spinor/README.md) | Direct existence and compactness on each original smooth carrier, using the [real-time dynamics theorem](papers/investigations-3/06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L99). |
 | `investigations-3` | [08 — Counterexample tools](papers/investigations-3/08_counterexample_tools/README.md) | Develop the project’s geometric obstruction tools and use marked examples to test which conclusions survive a change of filling. |
+| `investigations-3` | [09 — Operator cohomology](papers/investigations-3/09_operator_cohomology/README.md) | Study Khovanov coefficients from a twistor boundary operator and seek a surface-dependent gauge evaluation that survives gluing. |
 | `initial-investigations` | [01 — Generalized isothermal coordinates](papers/initial-investigations/01_generalized_isothermal_coordinates/README.md) | Earlier coordinate and reconstruction study |
 | `initial-investigations` | [02 — Chiral descent and double copy](papers/initial-investigations/02_chiral_descent_and_double_copy/README.md) | Earlier descent and double-copy study |
 
