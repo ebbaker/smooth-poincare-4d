@@ -6,7 +6,9 @@
 
 The [method crosswalk](../research-progress/handoffs/27_CHILD_SETUP_CROSSWALK.md) assigns ongoing estimates and controls to six child registers. The parent owns comparisons, per-example decisions, intake of new marked examples when a tool calls for one, and separate replay and routing of named claims. A child may develop a relative method and report its precise scope before the parent has a closed implication.
 
-**CET-B09 · Further parent brainstorming.** Ready when the author starts the additional brainstorm. Use gpt-6.2-astra/ultra for the choice of mechanism. Compare at least one genuinely different proposal with an existing child on the same potential smooth datum. State where each would obtain its input, what would falsify it on a known case, and the first unproved inference. End the opening comparison with a measurable test, a conditional handoff or an identified reason to set the proposal aside. Continue with further ideas while useful. The [parent continuation](../continuation-notes/05_PARENT_BRAINSTORM_20261205.md) includes the launch prompt.
+**CET-B09 · Parent brainstorming.** Compare a new mechanism with an existing child on the same smooth datum. State what supplies the input, which known case could falsify it, and the first unproved inference. The [original brief](../continuation-notes/05_PARENT_BRAINSTORM_20261205.md) and [operator decisions R13–R16](../research-progress/REGISTER.md#r13--operators-on-the-resolution-cube) record the comparison of a twistor coefficient, spatial gauge cochains and chiral transfers.
+
+**Proposed CET-B10 · One paired torus after sewing.** Test the compact longitude and matching inequalities on actual eligible knot representations before constructing the gauge evaluation on both sides. Two independent first-order images suffice for the basic standard-sphere comparison. The [separate handoff](../continuation-notes/06_RELATIVE_OPERATOR_AND_SADDLE_TEST_20261205.md) gives alternative outcomes and the different all-class input needed for the metric–spinor route.
 
 ## R11 program as issued · A uniform estimate on the fixed coordinate puncture
 
