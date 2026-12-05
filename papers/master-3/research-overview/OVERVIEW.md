@@ -1,6 +1,6 @@
 # Research overview — Third master
 
-**Historical set 01.** The [set 03 overview](03_OVERVIEW.md) and [sole live progress register](../research-progress/03_PROGRESS.md) continue this family.
+**Historical set 01.** The [set 04 overview](04_OVERVIEW.md) and [sole live progress register](../research-progress/04_PROGRESS.md) continue this family.
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. The [set 01 register](../research-progress/REGISTER.md) records the status at this opening. Evidence words: *import* (a published theorem, at the reading level the [reference index](../references/README.md) gives), *working project theorem* (supported by a written argument, with replay status recorded separately), *certificate* (a finite statement checked by a script), *heuristic*, and *Repo* (a statement of another part of the repository, with its own status).
 

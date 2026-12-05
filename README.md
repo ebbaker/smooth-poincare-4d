@@ -19,7 +19,7 @@ The [master manuscript and research program](papers/master/README.md) study fixe
 | `investigations-1` | [07 — Positive subcritical entry](papers/investigations-1/07_positive_subcritical_entry/README.md) | Construct the first positive subcritical class on a marked smooth type and return its coverage to the master. |
 | Master | [Fixed-type variational descent](papers/master/01_fixed_type_variational_descent/README.md) | Intrinsic competitors, closed minimizers and round restarts |
 | Master 2 | [Self-dual forms with a pole](papers/master-2/README.md) | Pole-form recognition on a marked homotopy sphere, its existence question and the three research gates |
-| Master 3 | [Homotopy four-spheres by cases](papers/master-3/README.md) | The conjecture as a classification of cases: spin hosts with a weight class, change of host, circle actions and spherical cases. Leads the third series in one sequence; first draft with working results |
+| Master 3 | [Smooth recognition of homotopy four-spheres](papers/master-3/README.md) | Set 04 prioritizes the normalized metric–spinor existence problem. The case classification and surgery manuscript supply marked examples and comparison results. |
 | `investigations-2` | [01 — Chiral transfer and pole forms](papers/investigations-2/01_chiral_transfer_and_pole_forms/README.md) | Existence of the pole forms and recognition from a zero-free one |
 | `investigations-2` | [02 — Zero circles](papers/investigations-2/02_zero_circles/README.md) | Computed pole forms and the set where they vanish |
 | `investigations-2` | [03 — Lines and broken fibrations](papers/investigations-2/03_lines_and_broken_fibrations/README.md) | Curves, the last zero circle and broken Lefschetz fibrations |
@@ -36,6 +36,7 @@ The [master manuscript and research program](papers/master/README.md) study fixe
 | `investigations-3` | [02 — Fibred two-knot spheres](papers/investigations-3/02_fibred_two_knot_spheres/README.md) | Classes given by surgery on a section of a mapping torus, beginning with the prism family and the moves that change the intermediate manifold. |
 | `investigations-3` | [03 — Census spheres](papers/investigations-3/03_census_spheres/README.md) | Exhaustive lists by number of pentachora, their unresolved cases and certificates by moves. |
 | `investigations-3` | [04 — Descent and bounds](papers/investigations-3/04_descent_and_bounds/README.md) | What a classification by cases needs in order to end: a finite split, a bound or a descent, tested on the controls first. |
+| `investigations-3` | [07 — Normalized metric–spinor equation and SPC4](papers/investigations-3/07_normalized_metric_spinor/README.md) | Direct existence and compactness on each original smooth carrier, using the [real-time dynamics theorem](papers/investigations-3/06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L99). |
 | `initial-investigations` | [01 — Generalized isothermal coordinates](papers/initial-investigations/01_generalized_isothermal_coordinates/README.md) | Earlier coordinate and reconstruction study |
 | `initial-investigations` | [02 — Chiral descent and double copy](papers/initial-investigations/02_chiral_descent_and_double_copy/README.md) | Earlier descent and double-copy study |
 

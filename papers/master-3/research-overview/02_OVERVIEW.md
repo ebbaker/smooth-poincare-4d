@@ -2,7 +2,7 @@
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Family **SP4-M3**, second research set. Checkout **d4c410dab8d6**, manuscript SHA-256 prefix **078c0232dd50**, with the prior [Stage B brainstorm](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_20261204.md) in the working tree. The author's research routing is Astra/ultra for conceptual work with bounded Sol/ultra readers. Actual lead model and realized effort were unavailable. Two read-only source checks for the opening brainstorm were configured as gpt-6.2-sol/ultra.
 
-[Set 02 plan](../research-plan/02_PLAN.md) · [Historical set 02 record](../research-progress/02_PROGRESS.md) · [Current master register](../research-progress/03_PROGRESS.md) · [Exhaustive-input brainstorm](../brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) · [Continuation](../continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) · [Set 01 outcome](../reviews/B03_CONTEST_REVIEW_20261204.md)
+[Set 02 plan](../research-plan/02_PLAN.md) · [Historical set 02 record](../research-progress/02_PROGRESS.md) · [Current master register](../research-progress/04_PROGRESS.md) · [Exhaustive-input brainstorm](../brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) · [Continuation](../continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) · [Set 01 outcome](../reviews/B03_CONTEST_REVIEW_20261204.md)
 
 ## Objective
 

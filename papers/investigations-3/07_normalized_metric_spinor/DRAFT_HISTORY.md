@@ -1,0 +1,3 @@
+# Draft history
+
+- 4 December 2026, America/New_York. At Edward B. Baker III’s request, OpenAI Codex opened SP4-NMS under Master-3 B23 in Master-3 set 04, using `b23a684e7b0d` plus the set 03 working evidence. The branch takes responsibility for universal attainment on the original carrier and tests the compatibility of proposed changes to the dynamics with the recognition theorem. This milestone records setup. Scientific execution awaits activation. Selected lead gpt-6.2-astra/ultra. Independently observed model and effort unavailable. [Overview](research-overview/OVERVIEW.md) · [Sole register](research-progress/REGISTER.md) · [Activation prompt](continuation-notes/01_ACTIVATE_NMS_20261204.md)

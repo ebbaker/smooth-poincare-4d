@@ -1,6 +1,6 @@
 # 02 · Research plan for marked closings and an exhaustive input
 
-4 December 2026, America/New_York, for Edward B. Baker III with OpenAI Codex. Family **SP4-M3**. Baseline **d4c410dab8d6**, revised manuscript **078c0232dd50** and the [first discussion](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_20261204.md). Lead serving model/effort unavailable. Two source readers for the initial brainstorm were configured as gpt-6.2-sol/ultra. [Overview](../research-overview/02_OVERVIEW.md) · [Historical set 02 record](../research-progress/02_PROGRESS.md) · [Current master register](../research-progress/03_PROGRESS.md) · [Numbered brainstorm](../brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) · [Continuation](../continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md)
+4 December 2026, America/New_York, for Edward B. Baker III with OpenAI Codex. Family **SP4-M3**. Baseline **d4c410dab8d6**, revised manuscript **078c0232dd50** and the [first discussion](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_20261204.md). Lead serving model/effort unavailable. Two source readers for the initial brainstorm were configured as gpt-6.2-sol/ultra. [Overview](../research-overview/02_OVERVIEW.md) · [Historical set 02 record](../research-progress/02_PROGRESS.md) · [Current master register](../research-progress/04_PROGRESS.md) · [Numbered brainstorm](../brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) · [Continuation](../continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md)
 
 ## Order of work
 

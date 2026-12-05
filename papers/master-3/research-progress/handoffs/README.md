@@ -1,6 +1,6 @@
 # Handoffs
 
-Dated requests and returns between `SP4-M3` and the other task families. A change in the status of a case is sent to the atlas of the [third series](../../../investigations-3/01_case_atlas/README.md) as `TO_ATL_<subject>_<date>.md`. The [sole register](../REGISTER.md) indexes the issued packets, returns and transfers.
+Dated requests and returns between `SP4-M3` and the other task families. A change in the status of a case is sent to the atlas of the [third series](../../../investigations-3/01_case_atlas/README.md) as `TO_ATL_<subject>_<date>.md`. The [live master register](../04_PROGRESS.md) links the earlier registers that index each set’s issued packets and returns.
 
 ## Stage A and B
 

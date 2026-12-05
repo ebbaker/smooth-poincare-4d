@@ -2,7 +2,9 @@
 
 4 December 2026, America/New_York. Research program for Edward B. Baker III with OpenAI Codex. Family SP4-M3, opened at `24505fa14141` and revised after milestone M3-M2 at `a651fea4ec62`. Retained lead configuration gpt-6.2-astra/ultra. Realized effort is not independently measured.
 
-[Current plan](../research-plan/03_PLAN.md) · [Sole live master register](../research-progress/03_PROGRESS.md) · [M3-M2 assessment](../reviews/01_SET_03_NATIVE_SELECTION.md)
+**Historical set 03.** [Set 04](04_OVERVIEW.md) now leads the direct metric–spinor program. [Live master register](../research-progress/04_PROGRESS.md) · [Set 03 plan](../research-plan/03_PLAN.md) · [Set 03 results](../research-progress/03_PROGRESS.md) · [M3-M2 assessment](../reviews/01_SET_03_NATIVE_SELECTION.md)
+
+**4 December execution update.** The matched order-nine metric, comparison-host bounds and refined Q seam test are assessed in [M3-M3](../research-progress/03_PROGRESS.md#m3-m3--matched-metric-and-seam-tests). [Continuation 06](../continuation-notes/06_AFTER_MATCHED_P9_20261204.md) gives the next sign and marking tests. The design below records the hypotheses that led to these checks.
 
 ## Which route goes first
 

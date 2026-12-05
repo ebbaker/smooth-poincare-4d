@@ -1,15 +1,24 @@
-# Third master · Homotopy four-spheres by cases
+# Third master · Smooth recognition of homotopy four-spheres
 
-The third master organizes the smooth four-dimensional Poincaré conjecture as a classification of cases. A **case** is a closed oriented four-manifold with Euler characteristic zero (the *host*), a spin structure on it, and a class of loops whose normal closure is the whole fundamental group. Spin surgery on the loop gives a smooth homotopy four-sphere. Every homotopy four-sphere arises in this way, the two spin structures of a host give a sphere and its Gluck twist, and the conjecture says that every case gives \(S^4\). The conjecture is open, and nothing here changes its standing.
+Set 04 seeks a direct proof of the smooth four-dimensional Poincaré conjecture. Its first question is how to produce a smooth normalized metric–spinor critical pair on each given closed, connected, oriented smooth homotopy four-sphere. Theorem 2.1 gives the recognizing implication. Branch 07 studies existence, including whether a change of dynamics could prevent concentration and still yield such a pair. The marked cases in the third series provide tests of each proposed step. [Theorem 2.1](../investigations-3/06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L99) · [Direct investigation](../investigations-3/07_normalized_metric_spinor/README.md)
+
+The opening manuscript organized the conjecture as a classification of cases. In its surgery formulation a **case** is a closed oriented four-manifold with Euler characteristic zero (the *host*), a spin structure on it, and a class of loops whose normal closure is the whole fundamental group. Spin surgery on the loop gives a smooth homotopy four-sphere. Every homotopy four-sphere arises in this way, the two spin structures of a host give a sphere and its Gluck twist, and the conjecture says that every case gives \(S^4\). The conjecture is open, and nothing here changes its standing.
 
 | Start here | What it supplies |
 | --- | --- |
-| [03 · Geometric descent overview](research-overview/03_OVERVIEW.md) | How recognition on a capped region could justify a smaller presentation of the same smooth four-sphere. |
+| [04 · Current research overview](research-overview/04_OVERVIEW.md) | The universal metric–spinor existence problem and the role of the marked test cases. |
+| [04 · Current research plan](research-plan/04_PLAN.md) | The direct equation, tests for a change of dynamics, and the evidence required on an arbitrary smooth carrier. |
+| [04 · Sole live master register](research-progress/04_PROGRESS.md) | Current master decisions, dependencies and historical task crosswalk. |
+| [04 · Current master continuation](continuation-notes/07_NORMALIZED_METRIC_SPINOR_20261204.md) | Scope, priorities and the prompt for the next activation. |
+| [07 · Normalized metric–spinor investigation](../investigations-3/07_normalized_metric_spinor/README.md) | Universal construction, concentration controls and the [branch activation prompt](../investigations-3/07_normalized_metric_spinor/continuation-notes/01_ACTIVATE_NMS_20261204.md). |
+| [03 · Geometric descent overview](research-overview/03_OVERVIEW.md) | Earlier program for recognizing a capped region and returning a smaller presentation. |
 | [03 · Native cut, refinement and selector assessment](reviews/01_SET_03_NATIVE_SELECTION.md) | Fourteen native exclusions on Q, the relative price, and a constructive stopping rule for stacked four-spheres. |
-| [03 · After the Q test](continuation-notes/04_AFTER_NATIVE_Q_20261204.md) | The necessary six-cell predecessor, marked return and current crosswalk. |
-| [03 · Research plan](research-plan/03_PLAN.md) | A marked stellar calibration, a native census test, and comparison with the two prism belts. |
-| [03 · Progress register](research-progress/03_PROGRESS.md) | Sole live master status, inherited results, competing predictions and next decision. |
-| [03 · Sustained-research prompt](continuation-notes/03_GEOMETRIC_DESCENT_20261204.md) | Activate the joint program with its original markings and bounded checks. |
+| [03 · After the matched order-nine metric](continuation-notes/06_AFTER_MATCHED_P9_20261204.md) | Previous Weyl-entry comparison, its Yamabe sign question and the Q seam-flux test. |
+| [03 · Original B19 metric brief](continuation-notes/05_DIRECT_WEYL_ON_P9_20261204.md) | The selected spin framing and original E28 question. |
+| [03 · After the Q test](continuation-notes/04_AFTER_NATIVE_Q_20261204.md) | The necessary six-cell predecessor and the bounded census fallback. |
+| [03 · Research plan](research-plan/03_PLAN.md) | Original geometric descent, marked surgery and spinor trial assignments. |
+| [03 · Progress register](research-progress/03_PROGRESS.md) | Historical evidence for the native cuts, descent tests and framed order-nine metric. |
+| [03 · Opening research prompt](continuation-notes/03_GEOMETRIC_DESCENT_20261204.md) | Original activation of the joint program with its marked census test. |
 | [02 · Research overview](research-overview/02_OVERVIEW.md) | The open prism closings, working representations of all smooth homotopy spheres and the provisional broader objective. |
 | [02 · Research plan](research-plan/02_PLAN.md) | The named-case route, the comparison of exhaustive formats and the tests that could change their priority. |
 | [02 · Progress register](research-progress/02_PROGRESS.md) | Historical master status through R02, with its original tasks and predictions. |

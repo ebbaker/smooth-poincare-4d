@@ -1,6 +1,10 @@
 # Continuation — Third master
 
-**Current entry point.** Use the [set 03 sustained-research prompt](03_GEOMETRIC_DESCENT_20261204.md) and [live register](../research-progress/03_PROGRESS.md) for geometric descent. The [set 02 continuation](02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) preserves the earlier named-case and trisection routes.
+**Current entry point.** [Continuation 07](07_NORMALIZED_METRIC_SPINOR_20261204.md) directs set 04 toward attaining a normalized metric–spinor critical pair on every smooth homotopy four-sphere. Branch 07 contains the [direct investigation](../../investigations-3/07_normalized_metric_spinor/README.md) and its [activation prompt](../../investigations-3/07_normalized_metric_spinor/continuation-notes/01_ACTIVATE_NMS_20261204.md). The [set 04 register](../research-progress/04_PROGRESS.md) owns the master decision.
+
+**Earlier set 03 work.** The [set 03 progress record](../research-progress/03_PROGRESS.md) preserves the evidence and task identities from that program. [Continuation 06](06_AFTER_MATCHED_P9_20261204.md) records the sign test on the selected framed prism at nine after the matched-metric and ordered-form checks. [Continuation 05](05_DIRECT_WEYL_ON_P9_20261204.md) preserves the initial metric brief. [Continuation 04](04_AFTER_NATIVE_Q_20261204.md) specifies the bounded six-vertex census fallback, and [set 02](02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) preserves the earlier named-case and trisection routes.
+
+## Historical set 01 launch
 
 **Boundary of set 01.** The [Stage B CLOSING note](CLOSING_STAGE_B_20261204.md) supersedes the historical launch directions below. The [B03 review](../reviews/B03_CONTEST_REVIEW_20261204.md) assesses M3-M1.
 

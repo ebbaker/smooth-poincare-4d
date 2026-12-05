@@ -1,6 +1,6 @@
 # Research plan — Third master
 
-**Historical set 01.** The current [set 03 plan](03_PLAN.md) and [sole live progress register](../research-progress/03_PROGRESS.md) continue this family.
+**Historical set 01.** The current [set 04 plan](04_PLAN.md) and [sole live progress register](../research-progress/04_PROGRESS.md) continue this family.
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. The [overview](../research-overview/OVERVIEW.md) states the frame and the evidence level of each input. The [set 01 register](../research-progress/REGISTER.md) records the status at this opening. Section numbers refer to the [manuscript](../manuscript/README.md).
 

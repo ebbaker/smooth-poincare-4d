@@ -1,0 +1,13 @@
+# 01 · Activate the direct metric–spinor investigation
+
+4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex, selected gpt-6.2-astra/ultra lead, serving effort independently unavailable. Setup at b23a684e7b0d plus the set 03 working returns. The [branch register](../research-progress/REGISTER.md) owns live status. [Master set 04](../../../master-3/research-progress/04_PROGRESS.md) · [Reference map](../references/README.md)
+
+| Route | Readiness, first input and output |
+| --- | --- |
+| B01, Astra/ultra | Ready upon activation. Read the precise original equation, Theorem 2.1 and its concentration example. Choose one diagnostic and an endpoint-compatible use of it. Record the proposed law and rival predictions. |
+| E01, Sol/ultra | Reserved. For one frozen normalized profile and the round control, return a rigorous curvature and defect budget, with the first failed estimate identified. |
+| B02/E02 then B03/E03 | Conditional. Use the [plan](../research-plan/PLAN.md) for the original-carrier compactness test, case transfer, separate replay and reopening decisions. |
+
+## Pasteable prompt
+
+> Activate SP4-NMS under Master-3 set 04 for Edward B. Baker III. Read AGENTS.md, AVOID.md, the setup, model, reference and public chat workflows, branch 07's overview, plan, sole register and reference map, and RTD Theorem 2.1 with §7. Seek a smooth normalized metric and positive half-spinor giving an original twistor rest pair on **every closed, connected, oriented smooth homotopy four-sphere on its own carrier**. Start with NMS-B01. Use the specific normalized concentrating configurations; compare one Ricci quantity with the twistor defect on the full profile and on the round control. Incorporate a versioned return from the parallel Ricci study if available. Separate what a bounded observable detects, what the proposed dynamics actually controls, and why a limit solves the original recognizing equation. Specify whether the candidate changes the potential, the kinetic law, the damping or only the estimates. Freeze E01 before issue; do not assume its answer. Use the selected gpt-6.2-astra/ultra lead, at most two independent bounded gpt-6.2-sol/ultra checks at once, and disjoint outputs. Continue through ready comparisons and integration. Use marked cases to test individual hypotheses, maintain both negative controls, and obtain separate replay before routing a named change to the atlas. Record exact scopes and reopening conditions in the NMS register. A failed profile can prompt a different mechanism; a successful profile still owes same-carrier compactness and attainment.

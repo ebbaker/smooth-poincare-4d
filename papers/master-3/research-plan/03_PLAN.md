@@ -1,6 +1,10 @@
 # 03 · Testing geometric descent on the original presentation
 
-4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. SP4-M3, opening revision `24505fa14141`, current plan after M3-M2 at `a651fea4ec62`. Retain gpt-6.2-astra/ultra for conceptual decisions and bounded gpt-6.2-sol/ultra checks under the existing model workflow. These are configurations. [Overview](../research-overview/03_OVERVIEW.md) · [Sole live register](../research-progress/03_PROGRESS.md) · [Assessed results](../reviews/01_SET_03_NATIVE_SELECTION.md)
+4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. SP4-M3, opening revision `24505fa14141`, plan after M3-M2 at `a651fea4ec62`. Retain gpt-6.2-astra/ultra for conceptual decisions and bounded gpt-6.2-sol/ultra checks under the existing model workflow. These are configurations. [Overview](../research-overview/03_OVERVIEW.md) · [Set 03 record](../research-progress/03_PROGRESS.md) · [Assessed results](../reviews/01_SET_03_NATIVE_SELECTION.md)
+
+**4 December execution update.** The matched order-nine metric, comparison-host bounds and refined Q seam test are assessed in [M3-M3](../research-progress/03_PROGRESS.md#m3-m3--matched-metric-and-seam-tests). [Continuation 06](../continuation-notes/06_AFTER_MATCHED_P9_20261204.md) gives the next sign and marking tests. The design below records the hypotheses that led to these checks.
+
+**Historical set 03.** The order below records the decisions made at M3-M2. The [set 04 plan](04_PLAN.md) and [live master register](../research-progress/04_PROGRESS.md) govern subsequent work.
 
 ## Current research order after M3-M2
 

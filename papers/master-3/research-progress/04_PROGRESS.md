@@ -1,0 +1,25 @@
+# 04 · SP4-M3 progress register
+
+**Sole live master register.** 4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Selected gpt-6.2-astra/ultra lead; realized serving settings unavailable independently. Input b23a684e7b0d plus the set 03 working tree through M3-M3. [Overview](../research-overview/04_OVERVIEW.md) · [Plan](../research-plan/04_PLAN.md) · [Continuation](../continuation-notes/07_NORMALIZED_METRIC_SPINOR_20261204.md)
+
+## R19 · Direct attack on SPC4 through the normalized metric–spinor equation
+
+The author asked to make the existence question in RTD Theorem 2.1 the priority of the third master and authorized a fourth set. The objective is a construction on **each original smooth homotopy four-sphere**. Series 3 cases are test inputs. Set 04 opens [sibling 07, SP4-NMS](../../investigations-3/07_normalized_metric_spinor/README.md), for the universal construction. RTD and RTS retain the original evolution, local analytic questions and their returns.
+
+| Master task | Current disposition |
+| --- | --- |
+| B23, direct existence | First scientific decision ready upon activation. Choose a concrete way to test prevention of the known conformal concentration while preserving a recognizing endpoint. The [branch register](../../investigations-3/07_normalized_metric_spinor/research-progress/REGISTER.md) owns its detailed tasks and opening predictions. |
+| E32, independent recognition/coverage review | Reserved for a proof or certificate whose recognition or coverage claim still needs independent replay at the master. Specify its domain, markings and original endpoint. No issue at setup. |
+
+**Evidence at transfer.** The original equation has admissible initial configurations on every input. Its smooth critical pairs recognize, and a global damped orbit with the stated marked compactness suffices. Existence of either on a sphere of unknown type is open. The concentrating configurations, zero gap for the specified linearized round problem and failed once-commuted estimate are inherited at their tested scopes. The Ricci indication is a preliminary report from the author's parallel study. A versioned profile, measured curvature component and norm, and derivation are needed before integrating a quantitative result. [Theorem 2.1](../../investigations-3/06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L91) · [RTD register](../../investigations-3/06_real_time_dynamics/research-progress/REGISTER.md)
+
+## Dated crosswalk from set 03 · 4 December 2026
+
+| Existing identities | Evidence and disposition |
+| --- | --- |
+| B01–B10, E01–E15 | Retain the [set 02 crosswalk](02_PROGRESS.md) and [set 03 opening transfer](03_PROGRESS.md#dated-transfer-from-set-02--4-december-2026), including the signed filling at nine and marked bridge return at eleven. |
+| B11–B18, E16–E27 | The stacked selector, native cuts, based disks, refined marked minimum and six-vertex fallback keep their earlier domains. [Set 03 through R14](03_PROGRESS.md#r14--direct-recognition-and-conditional-descent) |
+| B19, E28, E30, E31 | The explicit \(P_9\) filling, comparison obstructions and sign test stand. Fixed-exterior Weyl entry is a secondary route with its [reopening conditions](03_PROGRESS.md#m3-m3--matched-metric-and-seam-tests). |
+| B20/E29, B21 and B22 | The two positive sheets obstruct the specified common-map interpolation on refined \(Q\). B21 owns the gluing-supplied spinor test. B22 owns strict native descent. These can inform case tests in B23. [Set 03 assessment](03_PROGRESS.md#m3-m3--matched-metric-and-seam-tests) |
+
+**Setup boundary.** Opening the investigation and transferring live status completes an organizational decision. No curvature calculation, modified law, numerical run or research packet was executed in this setup. No named case changed status. Historical requests, results and predictions remain in their original files.
