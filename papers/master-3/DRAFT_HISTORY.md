@@ -23,3 +23,7 @@
 - 4 December 2026, set 04 / R20. Master-3 §7.2 derives the unrestricted variational slope and compact selection criterion on a closing and applies the criterion to the obstructed exterior. The matched calibrations follow in §7.3. Universal selection remains open. The atlas retains the earlier status of each named case. [Master manuscript](manuscript/README.md) · [R20](research-progress/04_PROGRESS.md) · [Continuation 08](continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md)
 
 - 4 December 2026, set 04 / R21. B23 records a strict cost comparison on the framed order-nine closing and two sufficient mass-retention tests. A universal selection estimate remains open. [R21](research-progress/04_PROGRESS.md#r21--which-concentration-can-unrestricted-minimization-exclude)
+
+- 4 December 2026, set 04 / R22. B23 received the sharp partial-mass price, the weaker conformal compactness criterion, the two-point \(C^2\) counterexample and the exterior-independent order-nine cap obstruction. [R22](research-progress/04_PROGRESS.md#r22--partial-spinor-loss-and-selection-of-representatives) · [Continuation 10](continuation-notes/10_AFTER_SPINOR_MASS_PRICE_20261204.md)
+
+- 4 December 2026, set 04 / R23. Recorded the all-target puncture construction, the boundary-jet obstruction on the order-nine filling, and the partial inverse test on the signed knot of sphere #75. [Master decision](research-progress/04_PROGRESS.md#r23--reverse-tests-on-a-specified-carrier) · [Continuation 11](continuation-notes/11_AFTER_REVERSE_TESTS_20261204.md)

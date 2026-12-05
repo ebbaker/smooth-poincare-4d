@@ -2,7 +2,7 @@
 
 4 December 2026, America/New_York. Research program for Edward B. Baker III with OpenAI Codex assistance. SP4-M3, checkout b23a684e7b0d and the working set 03 evidence through M3-M3. Selected lead gpt-6.2-astra/ultra. Actual serving settings are unavailable independently. [Set 04 plan](../research-plan/04_PLAN.md) · [Sole live master register](../research-progress/04_PROGRESS.md) · [Direct investigation 07](../../investigations-3/07_normalized_metric_spinor/README.md)
 
-**Current result.** The first curvature-cost comparison and the unrestricted variational slope are developed in [Master §7.2](../manuscript/normalized_twistor_selection.tex) and in the [NMS paper](../../investigations-3/07_normalized_metric_spinor/manuscript/README.md). NMS-M3 gives geometric conditions for retaining a spinor through concentration. Selecting such a sequence on every target remains open. [Continuation 09](../continuation-notes/09_AFTER_CONFORMAL_VOLUME_AND_MASS_20261204.md)
+**Current result.** The [NMS paper](../../investigations-3/07_normalized_metric_spinor/manuscript/README.md) and [Master §7.2](../manuscript/normalized_twistor_selection.tex) give the unrestricted slope. NMS-M4 prices spinor mass at each point and treats varying conformal classes. In a compact positive class a single overlap estimate suffices. Selecting such a sequence on every target remains open. R23 tests an obstruction on sphere #75 and isolates the boundary data responsible for the cap cost. [Continuation 11](../continuation-notes/11_AFTER_REVERSE_TESTS_20261204.md)
 
 ## The conjecture and the missing existence argument
 
