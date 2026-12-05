@@ -1,5 +1,10 @@
 # Continue the positive spin comparison
 
+**Set 03 return, 5 December 2026.** Both chiral Levi–Civita derivatives have descended to the actual associated bundles. Parent E01 has applied the Clifford trace and returned the physical defect at M4. The round moving-frame operator remains with 09. [M4 continuation](../../continuation-notes/07_AFTER_PHYSICAL_TWISTOR_DEFECT.md) · [09 register](../research-progress/REGISTER.md)
+
+## Earlier real-time handoff
+
+
 **Shared set 03 work through F3-MS-M2.** Resume the Levi–Civita spin connection from the [marked atlas decision](../notes/03_MARKED_METRIC_SPIN_ATLAS.md) and [M2 handoff](../../continuation-notes/05_AFTER_MARKED_SPIN_ATLAS.md). The opening packet below records the earlier trace task.
 
 ## 4 December 2026 · Parent F3-RTD-M2

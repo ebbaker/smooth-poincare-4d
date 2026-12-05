@@ -1,12 +1,12 @@
 # F3-RTS · Formalization register
 
-**4 December 2026 · Set 03 F3-MS-M2.** This is the sole spinor-task register for the real-time parent and the shared set 03 spin construction. The smooth principal atlas on the given marked cover is checked. The next F3-RTS-B02 construction lifts the Levi–Civita connection on its actual tangent frames. [Decision and overlap proof](../notes/03_MARKED_METRIC_SPIN_ATLAS.md) · [M2 public checks](../../research-progress/handoffs/09_MS_M2_PUBLIC_CHECK.lean) · [Plan](../research-plan/PLAN.md)
+**5 December 2026 · Set 03 F3-MS-M3.** The given metric and marked spin lift now supply smooth covariant derivatives on both associated halves. This is the sole spinor-task register for the real-time parent and the shared set 03 construction. [M3 decision](../notes/04_DESCENDED_SPIN_CONNECTION.md) · [Public checks](../../research-progress/handoffs/11_MS_M3_PUBLIC_CHECK.lean) · [Plan](../research-plan/PLAN.md)
 
 | ID | Current state | Dependency or release |
 | --- | --- | --- |
 | F3-RTS-B01 | Frozen and checked at M2 | Continuous densities, smooth centered real tests, finite full-support Borel measure and unit integral of the spin density. |
 | F3-RTS-E01 | Checked at M2 | From these tests and a supplied zero, the nonnegative residual density vanishes at every point. |
-| F3-RTS-B02 | Smooth marked principal atlas and associated half-spin bundles checked at MS-M2 | Lift the actual Levi–Civita connection and verify its inhomogeneous gauge change on these overlaps. The earlier round comparison and M1 fiber conventions remain inputs. [M2 decision](../notes/03_MARKED_METRIC_SPIN_ATLAS.md) |
+| F3-RTS-B02 | Set 03 spin connection supplier checked at MS-M3 | Every marked chart realizes the same chiral derivative on differentiable sections. Parent E01 returned the [physical Clifford contraction and defect](../../notes/02_MS_E01_PHYSICAL_TWISTOR_DEFECT.md) at MS-M4. The round moving-frame operator still needs its own comparison. [M3 decision](../notes/04_DESCENDED_SPIN_CONNECTION.md) |
 | F3-RTS-E02 | Awaiting geometric suppliers | Derive the tests on real positive spin sections, force the zero by the Chern number, and prove the global twistor curvature implication. |
 | F3-RTS-B03 | Available on activation | Independent pointwise Clifford symbol. |
 | F3-RTS-E03 | Reserved | B03 adapted-frame and coordinate-quotient type. |
@@ -17,6 +17,10 @@
 | F3-RTS-E05 | Reserved | B05 types, E03 shear symbol, round solution and marked coordinate suppliers for (1)–(9). |
 
 The [paper register](../../../../papers/investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/research-progress/REGISTER.md) records the exact moving-zero orbit and the failure of the specified first-commuted forward energy bound on smooth jets. The paper's derivative-loss follow-up remains a separate open input.
+
+## Set 03 return · Smooth chiral derivatives
+
+Given the specified spin lift on the carrier and any smooth positive metric, `MarkedMetricSection.leviCivitaLift_transition` lifts the actual differentiated orthonormal-frame law. Native section division gives the negative potentials for the left action. `metricHalfSpinConnection_eval` and `metricHalfSpinConnection_smooth` identify smooth derivatives on both halves. For each `NormalizedMetricSpinorPair s` the positive formula uses its own metric, section and tangent bundle. This discharges the connection comparison requested at M2. [Packets](../../research-progress/handoffs/10_MS_B02_CONNECTION_ISSUE.md) · [Geometric derivation](../notes/04_DESCENDED_SPIN_CONNECTION.md) · [Parent verification](../../research-progress/03_REGISTER.md#m3-public-verification)
 
 ## Set 03 return · Marked principal atlas
 

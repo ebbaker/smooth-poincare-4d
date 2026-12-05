@@ -1,11 +1,11 @@
 # 03 · Master-3 metric–spinor formalization register
 
-**F3-MS-M2 · 4 December 2026.** Sole live parent register for set 03. The smooth marked principal atlas, its two associated half-spin bundles and the normalized metric–positive-spinor pair are checked. The first missing geometric supplier for the twistor defect is the Levi–Civita spin connection with its differentiated overlap law. [Set overview](../research-overview/03_OVERVIEW.md) · [Proof plan](../research-plan/03_PLAN.md) · [09 construction](../09_dirac_twistor_evolution/notes/03_MARKED_METRIC_SPIN_ATLAS.md) · [Resume from M2](../continuation-notes/05_AFTER_MARKED_SPIN_ATLAS.md)
+**F3-MS-M4 · 5 December 2026.** Sole live parent register for set 03. Parent E01 returned the finite nonnegative physical twistor defect on each normalized metric–spinor pair over the given spin carrier. Its positive Dirac trace and twistor one-form use the M3 covariant derivative in every marked chart. [Derivation](../notes/02_MS_E01_PHYSICAL_TWISTOR_DEFECT.md) · [Public checks](handoffs/13_MS_M4_PUBLIC_CHECK.lean) · [Resume from M4](../continuation-notes/07_AFTER_PHYSICAL_TWISTOR_DEFECT.md)
 
 | Parent ID | Current status | Condition for the next return |
 | --- | --- | --- |
 | F3-MS-B01 | Physical domain realized at M2 | On a fixed spin carrier take every normalized metric with an actual unit smooth positive half-spinor. [Domain decision](../notes/01_MS_B01_NORMALIZED_METRIC_SPINOR.md) · [Construction](../../SmoothPoincare/Master3/PhysicalMetricSpinor.lean) |
-| F3-MS-E01 | Physical pair, metric projection and Ricci cost checked at M2 | Formal 09 supplies the lifted Levi–Civita derivative next. Use it to construct the physical twistor residual and its nonnegative finite energy in the metric’s own volume. |
+| F3-MS-E01 | Both physical costs checked at M4 | The descended Clifford trace and twistor projection give a finite nonnegative defect on every normalized pair. Branch 12 owes the geometric recovery trials for branch 11. |
 | F3-MS-B02 | Queued after the domain decision | Freeze the cylindrical exterior, smooth matching and nontrivial holonomy loop for `prop:geometry`, and the placement of a trial strictly inside the surgery region. |
 | F3-MS-E02a | Awaits B02 and geometric imports | Supply the actual metric and stated support for localization and the per-metric holonomy obstruction. |
 | F3-MS-E02b | Awaits E02a, normal-chart trial, neck and twistor recognition | Apply the recovery and separation estimates on the same marked closing. |
@@ -14,6 +14,45 @@
 | F3-MS-B04 | Queued as a §7.3 supplier | Freeze the E06 join, its varying circle length and the actual frame for the curvature calculation. |
 | F3-MS-E04 | Awaits B04 and a realized smooth metric family | Prove the scalar and chiral energy estimates on the specified trivial-knot calibration. |
 | F3-MS-E04b | Awaits B04, the matched metric and set 01's pole-space suppliers | Verify the equivariant residue isomorphism, invariant dimension and the uniform round lower bound for every unit residue at a single parameter. |
+
+## F3-MS-M4 · Physical Dirac trace and twistor defect
+
+5 December 2026 (America/New_York), for Edward B. Baker III. OpenAI Codex lead gpt-6.2-astra / ultra. Bounded gpt-6.2-sol / ultra E packets followed the [issue freeze](handoffs/12_MS_E01_CLIFFORD_TRACE_ISSUE.md). Starting checkout `2e38be1099cb`, working-tree M3 and the [set 03 pins](../research-overview/03_OVERVIEW.md#source-edition-and-dependencies).
+
+On either actual associated half the Clifford symbol in every marked chart is complex-linear for the right complex structure. The successive symbols square to minus the metric length squared. In the specified oriented basis the volume element has signs − on the positive half and + on the negative half. The positive Dirac contraction of the given spinor is a smooth negative section. Adding one quarter of its negative Clifford action to the M3 derivative cancels the trace in four dimensions and yields a smooth positive spinor-valued one-form. [Signs and descent](../notes/02_MS_E01_PHYSICAL_TWISTOR_DEFECT.md) · [Projection](../../SmoothPoincare/Master3/PhysicalTwistorProjection.lean)
+
+The squared Hilbert–Schmidt norm of this one-form is continuous and integrable in the pair’s own Riemannian measure. Half its integral is finite and nonnegative. The four-column integral identity holds for every pointwise choice of marked orthonormal frame. The [public audit](handoffs/13_MS_M4_PUBLIC_CHECK.lean) also specializes formal 11’s slope to these actual costs with the every-background recovery hypothesis explicit. [Integral](../../SmoothPoincare/Master3/PhysicalTwistorDefect.lean) · [Blueprint](../../blueprint-3/src/metric_spinor_selection.tex)
+
+Formal 12 owns recovery at every normalized metric and the separate sharp lower bound on one fixed kernel-free background Euclidean on the chosen ball, over one-sided inflations there and all unit spinors. Formal 13 owns the cross-metric estimates and selection of some unrestricted near-minimizing sequence retaining a smooth positive metric on the original marked smooth type. [11 register](../11_variational_curvature_cost/research-progress/REGISTER.md) · [12 register](../12_conformal_chart_inflation/research-progress/REGISTER.md) · [13 register](../13_compact_metric_selection/research-progress/REGISTER.md)
+
+### M4 public verification
+
+The pinned full package build completed **13,240 jobs**. The [sole-import M4 audit](handoffs/13_MS_M4_PUBLIC_CHECK.lean) checked 68 new named declarations and four inherited physical inputs, with eight typed examples. Of the 72 individual axiom reports, the opposite-chirality selector uses none. The remaining 71 list exactly `propext`, `Classical.choice` and `Quot.sound`. Examples check both literal quaternion symbols, both physical output fibers on a specified homotopy sphere, vanishing projected trace, integrability and unit mass in the same measure, the arbitrary-frame integral and the conditional physical specialization of the slope. The [M3 audit](handoffs/11_MS_M3_PUBLIC_CHECK.lean) passed all 68 prior axiom reports both before the construction and against the final public import. Both final audits exited without warnings.
+
+The public verification ran from checkout `fcf83d50164b` with the M3–M4 formalization changes in the working tree. The intervening commit introduced the separate scientific counterexample investigation. The Lean and manuscript pins for this packet are those of its issue. Both print and web [blueprints](../../blueprint-3/README.md) and the dependency graph rebuilt. The Clifford/Dirac node, projection node and full normalized-pair cost node each have checked statements and proofs. Repository hygiene passed across 26 branches and 69,476 relative links with zero errors.
+
+## F3-MS-M3 · Descended Levi–Civita spin derivative
+
+4–5 December 2026 (America/New_York), for Edward B. Baker III. OpenAI Codex lead gpt-6.2-astra / ultra, with bounded disjoint gpt-6.2-sol / ultra E packets following the [freeze](handoffs/10_MS_B02_CONNECTION_ISSUE.md). Checkout `efd244b627af` and the [set 03 source edition](../research-overview/03_OVERVIEW.md#source-edition-and-dependencies).
+
+On each marked frame of any smooth positive metric on the fixed spin carrier, the ordinary Levi–Civita one-form of its projected columns lifts to a unique imaginary quaternion pair. The inhomogeneous law holds for every signed M2 transition in both the right-frame and native left conventions. Lean constructs a smooth covariant derivative on each associated half and identifies its value in every marked chart at every differentiable germ. The positive specialization differentiates the actual normalized spinor in its own metric. [Derivation and native signs](../09_dirac_twistor_evolution/notes/04_DESCENDED_SPIN_CONNECTION.md) · [Physical specialization](../../SmoothPoincare/Master3/RealTime/MetricHalfSpinConnection.lean)
+
+The geometry needed for recovery still quantifies over every normalized background. The sharp lower bound fixes a kernel-free background Euclidean on its chosen ball, the one-sided inflation class there and all unit spinors. Compact selection asks for some unrestricted near-minimizing sequence retaining a smooth positive metric on the same marked smooth type. [11](../11_variational_curvature_cost/research-progress/REGISTER.md) · [12](../12_conformal_chart_inflation/research-progress/REGISTER.md) · [13](../13_compact_metric_selection/research-progress/REGISTER.md)
+
+### M3 public verification
+
+The pinned package build completed with 13,229 jobs. The [M3 audit](handoffs/11_MS_M3_PUBLIC_CHECK.lean) ran with the sole import `SmoothPoincare`, checked 64 new declarations and replayed four M2 inputs. Of the 68 axiom reports, the chirality datatype uses none and the other 67 list exactly `propext`, `Classical.choice` and `Quot.sound`. Six literal examples check the positive derivative type, smoothness of the negative connection, its second-factor evaluation, the original homotopy-sphere carrier, first-factor evaluation for the normalized pair and unit mass in that metric's volume. The separate [M2 replay](handoffs/09_MS_M2_PUBLIC_CHECK.lean) passed all 124 earlier axiom reports against the rebuilt package.
+
+| New public declarations | Count |
+| --- | ---: |
+| Actual tangent columns, Levi–Civita matrix, smooth one-form and ordinary overlap | 15 |
+| Quaternion inverse, derivative, matrix comparison and native negative-potential law | 24 |
+| Associated spinor coordinates, product rules and covariant-derivative constructor | 10 |
+| General smoothness suppliers, chiral derivatives, physical specialization and regularity | 15 |
+
+The three new [blueprint nodes](../../blueprint-3/src/metric_spinor_selection.tex) have separate checked statement and proof marks. Both print and web editions and the dependency graph rebuilt. The full physical twistor-cost node still depends on the Clifford descent and the integral comparison. [Next packet](../continuation-notes/06_AFTER_DESCENDED_SPIN_CONNECTION.md)
+
+The relative targets in the changed formalization Markdown were checked directly (187 links). Repository hygiene passed during the packet. A subsequent whole-worktree run reported seven missing links in the concurrently created paper branch `papers/investigations-3/08_counterexample_tools/`, all targeting that branch’s register, continuation, references index or draft history. The M3 Lean and blueprint replays passed against that same working tree.
 
 ## F3-MS-M2 · Marked spin atlas and physical pair
 

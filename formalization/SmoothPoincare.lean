@@ -16,6 +16,10 @@ import SmoothPoincare.Master3.FibredTwoKnotSpheres
 import SmoothPoincare.Master3.ConformalRicciCost
 import SmoothPoincare.Master3.MetricUnitSection
 import SmoothPoincare.Master3.PhysicalMetricSpinor
+import SmoothPoincare.Master3.PhysicalTwistorDefect
+import SmoothPoincare.Master3.RealTime.MetricCliffordChirality
+import SmoothPoincare.Master3.RealTime.MetricHalfSpinConnection
+import SmoothPoincare.Master3.RealTime.NativeSpinConnectionLaw
 import SmoothPoincare.Master3.NormalizedMetricSpinor
 import SmoothPoincare.Master3.VariationalCurvatureCost
 import SmoothPoincare.Master3.RealTime.ConformalStationarity

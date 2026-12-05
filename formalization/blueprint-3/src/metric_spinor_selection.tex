@@ -394,8 +394,126 @@ bound the scaled defect, and take quadratic-tolerance approximants to
 get the lower value slope.
 \end{proof}
 
+\begin{lemma}[Levi--Civita coefficients in the marked frames]\label{m3:ms-lc-columns}
+\uses{m3:ms-charts}
+\lean{SmoothPoincare.Master3.RealTime.MarkedMetricSection.leviCivitaMatrix,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.contMDiff_leviCivitaMatrixForm,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.leviCivitaMatrix_skew,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.rotationMatrix_mul_leviCivitaMatrix}
+\leanok
+In every marked chart for the given spin lift and any smooth positive metric,
+the projected columns give a smooth skew matrix of one-forms
+$\Omega_{ij}(X)=g(e_i,\nabla_X e_j)$. On its overlap with another chart,
+$R\Omega_b=\Omega_a R+dR$ for the actual projected transition $R$.
+\end{lemma}
+\begin{proof}
+\leanok
+Metric compatibility differentiates the orthonormality equations and the
+entries $R_{ij}=g(e^a_i,e^b_j)$. Expand each derivative in its orthonormal
+basis. The zero extension of a column agrees with it on an open neighborhood
+of every point used in the calculation.
+\end{proof}
+
+\begin{lemma}[Differentiating the signed spin transition]\label{m3:ms-spin-gauge}
+\uses{m3:ms-lc-columns}
+\lean{SmoothPoincare.Master3.RealTime.quaternionConnectionLift_action,
+SmoothPoincare.Master3.RealTime.quaternionInfinitesimalAction_injective,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.mfderiv_transition_spinAction,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.rotationMatrixDerivative_spinAction,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.leviCivitaLift_transition}
+\leanok
+In the basis $(1,i,j,k)$ the skew matrix lifts uniquely to an imaginary pair
+$(\alpha,\beta)$ acting by $v\mapsto\alpha v-v\beta$. If $b=a k$, the
+right-frame forms satisfy $A_b=\operatorname{Ad}(k^{-1})A_a+k^{-1}dk$ on the overlap.
+\end{lemma}
+\begin{proof}
+\leanok
+Differentiate $v\mapsto lvr^{-1}$ on constant quaternions. The equations
+$\bar l l=\bar r r=1$ give imaginary logarithmic derivatives. Match the
+four column derivatives with the entrywise derivative of $R$.
+Injectivity of the infinitesimal action on imaginary pairs gives both coefficients.
+\end{proof}
+
+\begin{lemma}[The descended half-spin connections]\label{m3:ms-spin-derivative}
+\uses{m3:ms-spin-gauge,m3:ms-domain}
+\lean{SmoothPoincare.Master3.RealTime.MarkedMetricSection.nativeLeviCivitaPotential_transition,
+SmoothPoincare.Master3.RealTime.metricHalfSpinConnection,
+SmoothPoincare.Master3.RealTime.metricHalfSpinConnection_eval,
+SmoothPoincare.Master3.RealTime.metricHalfSpinConnection_smooth,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.covariantDerivative_eval}
+\leanok
+The actual associated positive and negative bundles carry smooth real
+covariant derivatives. In every marked chart they are $d\psi+A\psi$,
+where $A$ is respectively the left or right component of the lifted
+Levi--Civita form. The positive formula applies to the unit spinor of
+every normalized metric--spinor pair on the given carrier.
+\end{lemma}
+\begin{proof}
+\leanok
+Native section division is $h=k^{-1}$. The native left potential is
+$-A$, with inhomogeneous term $dh\,h^{-1}$. Equivariance and the product
+rule give the same covariant derivative in every marked chart. Evaluation
+at one marked frame identifies the associated fiber with the model, and
+the field in those charts is smooth because the coefficient one-forms are smooth.
+\end{proof}
+
+\begin{lemma}[Clifford multiplication and the positive Dirac trace]\label{m3:ms-physical-clifford}
+\uses{m3:ms-halves,m3:ms-half-spin-frame,m3:ms-spin-derivative}
+\lean{SmoothPoincare.Master3.RealTime.metricClifford_eval,
+SmoothPoincare.Master3.RealTime.metricClifford_complexSMul,
+SmoothPoincare.Master3.RealTime.metricClifford_square_positive,
+SmoothPoincare.Master3.RealTime.metricClifford_square_negative,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.metricClifford_volume_positive,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.metricClifford_volume_negative,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.metricClifford_selfDual01_positive_eval,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.metricClifford_selfDual01_negative_eval,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.positiveDirac_eq_frame,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.contMDiff_positiveDirac}
+\leanok
+If $v$ is the marked quaternion coordinate of $X$, Clifford multiplication
+on $S^+$ is left multiplication by $-\bar v$ and on $S^-$ by $v$.
+Both commute with right complex scalars and square, in succession, to
+$-g(X,X)$. In the oriented basis $1,i,j,k$, the ordered Clifford volume
+acts as $-1$ on $S^+$ and $+1$ on $S^-$. The self-dual generator
+$e^0\wedge e^1+e^2\wedge e^3$ acts as left multiplication by $2i$
+on $S^+$ and as zero on $S^-$. For a normalized positive spinor,
+$D^+\psi=\sum_j c(e_j)\nabla_{e_j}\psi$ is a smooth negative spinor.
+\end{lemma}
+\begin{proof}
+\leanok
+The tangent rotation $v\mapsto lvr^{-1}$ intertwines the two local
+symbols on the associated fibers. The change between orthonormal bases preserves the
+diagonal sum of a bilinear map by Parseval. In each chart it is a finite sum of smooth products.
+\end{proof}
+
+\begin{lemma}[The positive twistor projection]\label{m3:ms-physical-projection}
+\uses{m3:ms-physical-clifford}
+\lean{SmoothPoincare.Master3.positiveCliffordTrace_twistorProjection,
+SmoothPoincare.Master3.positiveTwistorProjection_idempotent,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.twistorForm_eval,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.contMDiff_twistorForm}
+\leanok
+For a positive spinor-valued one-form $L$, put $D_L=\sum_jc(e_j)L(e_j)$.
+The projection $L(X)+\tfrac14c(X)D_L$ has Clifford trace zero and is
+idempotent. Applied to $\nabla\psi$ it gives a smooth one-form with values
+in the original positive associated bundle.
+\end{lemma}
+\begin{proof}
+\leanok
+Each diagonal term of the correction contributes $-D_L/4$.
+There are four terms. In each marked chart smoothness follows from the
+covariant derivative, the negative Dirac section and Clifford multiplication.
+\end{proof}
+
 \begin{definition}[Normalized pairs and their two costs]\label{m3:normalized-pair-cost}
-\uses{m3:ms-domain,m3:ms-charts}
+\uses{m3:ms-domain,m3:ms-metric-cost,m3:ms-physical-projection}
+\lean{SmoothPoincare.Master3.NormalizedMetricSpinorPair,
+SmoothPoincare.Master3.traceFreeRicciCost,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.twistorDefect,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.twistorDefect_eq_frameIntegral,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.integrable_twistorDefectDensity,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair.twistorDefect_nonneg}
+\leanok
 On a closed connected oriented smooth spin four-manifold fix its spin
 structure and $V=8\pi^2/3$. An admissible pair consists of a smooth
 Riemannian metric of volume $V$ and a smooth untwisted positive
@@ -408,7 +526,16 @@ self-dual forms act on $S^+$. Write
 \]
 Every volume-normalized metric admits a smooth normalized spinor by
 normalizing a nonzero section supported inside a trivializing ball.
+The integrand of $2F$ is continuous and nonnegative. In any marked
+orthonormal basis it equals $\sum_j\lVert P_{g,e_j}\psi\rVert^2$.
 \end{definition}
+\begin{proof}
+\leanok
+Frame independence follows from Parseval and the isometric evaluation
+of the associated spinor. Smoothness of the evaluated one-form gives
+continuity in a marked chart. Compactness gives integrability for
+the metric's Riemannian volume.
+\end{proof}
 
 \begin{proposition}[Recovery in a normal chart]\label{m3:normal-chart-recovery}
 \uses{m3:normalized-pair-cost,m3:ms-euler-subtraction}

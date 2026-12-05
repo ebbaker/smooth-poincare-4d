@@ -5,7 +5,7 @@
 | Task | Readiness | Release or evidence required |
 | --- | --- | --- |
 | F3-CMS-B01 | Decision returned at M1 | Fixed H¹ positive-spinor space and L² Clifford-kernel target at the smooth positive limit. M2 supplies both associated halves at each fixed metric. Formal 09 still owes the symmetric identification between different metrics and comparison of both tensor slots. |
-| F3-CMS-E01 | Reserved | M2 supplies the actual pair. E01 needs the cross-metric comparison, connection difference and localized Sobolev estimate on the given carrier. |
+| F3-CMS-E01 | Reserved | M4 supplies the actual twistor form and its metric norm at each individual pair. E01 needs the cross-metric comparison, connection difference and localized Sobolev estimate on the given carrier. |
 | F3-CMS-B02 | Analytic interfaces specified at M1 | This branch owns the fixed-bundle Sobolev inequality, elliptic estimate, Rellich extraction and elliptic regularity. The volume-density comparison and subsequence quantifiers are in the note. |
 | F3-CMS-E02 | Reserved | E01 and B02's fixed analytic suppliers. |
 | F3-CMS-E03 | Reserved | E02, the unrestricted slope from 11, the positive twistor curvature and closed recognition from 09/RTD, and the marked round witness. |

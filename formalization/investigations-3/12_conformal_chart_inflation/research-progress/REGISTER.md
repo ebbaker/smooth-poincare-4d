@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | F3-CHI-B01 | Decision returned at M1 | The physical metric cost, conformal sign, integrated Euler supplier, arbitrary-background spin transport and normal-ball estimates are specified in the decision. |
 | F3-CHI-E01 | Conditional geometric identity checked at M1 | For normalized \(g=(Af)^2b\), \(f,A>0\), equality of their actual Euler integrals gives \(12(C(g)-C(b))=\int[(R_b-6\Delta_b f/f)^2-R_b^2]\,dV_b\). Both the log and positive-factor statements discharge the scalar, Weyl and integrability steps. The closed Euler-integral equality remains with this branch. |
-| F3-CHI-E02 | Reserved | B01, E01, parent domain and normalized geometric spin transport, normal-frame and cutoff estimates. |
+| F3-CHI-E02 | Reserved | M4 supplies the physical pair and defect. E02 needs E01, normalized geometric spin transport, and the normal-frame and cutoff estimates on every background. |
 | F3-CHI-E03 | Reserved | E02 identifies the family. Supply area, volume and Cheeger comparison on the original carrier. |
 | F3-CHI-B02 | Queued | B01 fixes the flat-chart specialization. The decision can proceed while the general trial is being implemented. |
 | F3-CHI-E04 | Reserved | B02 freezes the radial regularity and boundary hypotheses. |
