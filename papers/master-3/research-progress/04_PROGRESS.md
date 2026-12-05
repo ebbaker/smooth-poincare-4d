@@ -1,6 +1,6 @@
 # 04 · SP4-M3 progress register
 
-**Sole live master register.** 4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Selected gpt-6.2-astra/ultra lead; realized serving settings unavailable independently. Input b23a684e7b0d plus the set 03 working tree through M3-M3. [Overview](../research-overview/04_OVERVIEW.md) · [Plan](../research-plan/04_PLAN.md) · [Current continuation](../continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md)
+**Sole live master register.** 4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Selected gpt-6.2-astra/ultra lead; realized serving settings unavailable independently. Input b23a684e7b0d plus the set 03 working tree through M3-M3. [Overview](../research-overview/04_OVERVIEW.md) · [Plan](../research-plan/04_PLAN.md) · [Current continuation](../continuation-notes/09_AFTER_CONFORMAL_VOLUME_AND_MASS_20261204.md)
 
 ## R19 · Direct attack on SPC4 through the normalized metric–spinor equation
 
@@ -35,3 +35,9 @@ The author asked to make the existence question in RTD Theorem 2.1 the priority 
 | Refined Q supplies a descent direction. The selected framed P₉ closing admits a bounded-cost sequence with an obstructed fixed exterior. Both group controls admit the same local approximants. | Master §7.2 incorporates the fixed-exterior obstruction. Reopen Q at a seam-compatible global construction, P₉ at a construction allowing the exterior conformal class to change, and universal selection at a hypothesis that distinguishes both group controls. E32 stays reserved for a concrete recognition or coverage claim requiring separate replay. Named-case status stays as recorded in the atlas. |
 
 The [master manuscript](../manuscript/README.md) places the selection result before the case calibrations. The [NMS manuscript](../../investigations-3/07_normalized_metric_spinor/manuscript/README.md) supplies the full profile proofs. [Continuation 08](../continuation-notes/08_AFTER_CURVATURE_COST_AND_SELECTION_20261204.md)
+
+## R21 · Which concentration can unrestricted minimization exclude?
+
+4 December 2026, America/New_York. B23 for Edward B. Baker III with OpenAI Codex, lead gpt-6.2-astra/ultra, scientific input d47e08f55576. The [NMS-M3 register](../../investigations-3/07_normalized_metric_spinor/research-progress/REGISTER.md#nms-m3--selection-by-scalar-curvature-and-retained-spinor-mass) records scopes and reopening conditions. The fixed-class price for complete conformal volume loss is \(4e+Y_-^2/12\). On the original E28 closing at nine this excludes the specific fixed-background wide neck as an unrestricted near-minimizer, with a positive first-order cost gap. The conformal Green competitor still loses the exterior. Refined \(Q\) provides no new seam-compatible endpoint.
+
+The branch gives a scalar Dirichlet estimate that retains spinor mass and a second route using compact smooth conformal representatives, two-sided local conformal scale bounds off finitely many points and a Yamabe margin. Neither estimate has been obtained on every target. The two independently reconstructed calculations concern the Green profile and puncture recovery. The subsequent conditional selection theorem is lead work. Prior smooth classifications stand. No recognition or coverage change went to the atlas. [Selection proof](../../investigations-3/07_normalized_metric_spinor/notes/04_B02_DIRICHLET_SELECTION.md) · [Continuation 09](../continuation-notes/09_AFTER_CONFORMAL_VOLUME_AND_MASS_20261204.md)
