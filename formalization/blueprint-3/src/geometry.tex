@@ -1,5 +1,17 @@
 \section{Chiral energy and a pole form after surgery}
 
+\begin{proposition}[Exterior geometry on a spherical closing]\label{m3:spherical-exterior}
+The unit round cylinder quotient $h_L$ on a spherical host has scalar
+curvature six and is locally conformally flat for every $L>0$. For
+every embedded weight circle and neighborhood of it, codimension-three
+surgery yields a positive-scalar-curvature metric equal to $h_L$ on
+the retained exterior. For every matching metric on the closing, a loop
+of nontrivial conformal holonomy in the retained open exterior forces
+strictly positive integrated self-dual Weyl energy. A smooth closed
+tube about the weight circle supplies such a loop. The positivity
+conclusion concerns each metric individually.
+\end{proposition}
+
 \begin{lemma}[Inherited four-slot normalization]\label{m3:frame-energy}
 \lean{FirstOrderTwistor.frameTensorNormSq_eq_four_chiral}
 \leanok
@@ -58,3 +70,23 @@ This proposed Lean statement takes the matched metric, pole and residue
 from the E07 paper return. Its estimate uses the smooth compact correction
 to the round form and the same normalized end. Transferring it to a second
 closing requires fresh control of the metric, inverse and correction there.
+
+\begin{proposition}[Matched energy on the trivial-knot join]\label{m3:matched-join-energy}
+\uses{m3:frame-energy}
+For manuscript Section 7.3's fixed cutoff and constant-frame trivial-knot
+join, the stated smooth $g_\delta$ has scalar curvature at least six and
+self-dual Hilbert--Schmidt Weyl energy $O(\delta^3)$ as $\delta\downarrow0$.
+The circumference and retained exterior vary in this family.
+\end{proposition}
+
+\begin{proposition}[All unit residues on the matched join]\label{m3:matched-pole-residues}
+\uses{m3:matched-join-energy}
+At a single sufficiently small positive matching parameter on the
+constant-frame trivial-knot join, the residue map for the self-dual
+quartic pole space at the specified fixed pole $p$ is an equivariant
+linear isomorphism onto $\Lambda^-_p$. The pole space has real dimension
+three and its invariant subspace has dimension one. For every unit
+residue and every point away from $p$, the associated field has round
+norm at least $1/32$. The uniform correction estimate is needed on the
+whole residue space at that same parameter.
+\end{proposition}

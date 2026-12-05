@@ -2,7 +2,15 @@
 
 This series supports Edward B. Baker III’s [third master](../../papers/master-3/README.md) and its [paper investigations](../../papers/investigations-3/README.md). Its central question is which descriptions of a homotopy four-sphere come with an orientation-preserving diffeomorphism to the standard sphere. A finite group computation, a marked smooth surgery and an induction over cases each require different evidence.
 
-[Research overview](research-overview/OVERVIEW.md) · [Proof plan](research-plan/PLAN.md) · [Master register](research-progress/REGISTER.md) · [Continuation](continuation-notes/CONTINUATION.md) · [Blueprint-3](../blueprint-3/README.md)
+[Set 01 case overview](research-overview/OVERVIEW.md) · [Case proof plan](research-plan/PLAN.md) · [Case and surgery register](research-progress/REGISTER.md) · [Case continuation](continuation-notes/CONTINUATION.md) · [Blueprint-3](../blueprint-3/README.md)
+
+## Set 03 · Curvature cost and compact metric selection
+
+The [revised master §7.2](../../papers/master-3/manuscript/normalized_twistor_selection.tex) identifies the small-defect curvature cost and gives a criterion for recognizing the original manifold. This set maps the current manuscript, including the §7 calibrations and §8 marked cases, to its proof owners. The first decision is the common geometric type for a normalized metric and positive spinor. The abstract infimum proof can start independently. [03 overview](research-overview/03_OVERVIEW.md) · [03 plan](research-plan/03_PLAN.md) · [03 progress](research-progress/03_REGISTER.md) · [Activation prompt](continuation-notes/03_METRIC_SPINOR_SELECTION.md)
+
+- [11 · Variational curvature cost](11_variational_curvature_cost/README.md)
+- [12 · Conformal chart inflation](12_conformal_chart_inflation/README.md)
+- [13 · Compact metric selection](13_compact_metric_selection/README.md)
 
 ## Real-time dynamics
 
@@ -17,7 +25,7 @@ This series supports Edward B. Baker III’s [third master](../../papers/master-
 - [09 · Dirac–twistor evolution](09_dirac_twistor_evolution/README.md)
 - [10 · Expanding Einstein metrics](10_expanding_einstein_metrics/README.md)
 
-## Current milestone
+## Spin surgery milestone
 
 F3-M3 constructs the chosen circle exterior and its smooth closing with the embedded belt image. The boundary derivative selects the cap-compatible framing of the specified host spin cover. The constructed quotient is simply connected with Euler characteristic two. The chosen returns and the remaining requirements for descent to the marked quotients are recorded in the [geometric derivation](notes/F3_E02_CHOSEN_CIRCLE_CLOSING.md) and the [master register](research-progress/REGISTER.md#f3-m3--closing-a-chosen-circle-tube). [Earlier turn and cap conventions](notes/F3_E02_NORMAL_TURN_AND_CAP.md) · [Fibred branch checks](02_fibred_two_knot_spheres/research-progress/REGISTER.md)
 

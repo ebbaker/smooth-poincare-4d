@@ -1,5 +1,7 @@
 # Lean formalization
 
+**4 December 2026 · Series 3, set 03.** The revised master-3 formalization covers the unrestricted curvature cost at small twistor defect, the sharp one-chart comparison and recognition under compact selection on the original sphere. Investigations 11–13 own the new analytical work. [Overview and manuscript coverage](investigations-3/research-overview/03_OVERVIEW.md) · [Plan](investigations-3/research-plan/03_PLAN.md) · [Progress](investigations-3/research-progress/03_REGISTER.md)
+
 **4 December 2026 · Series 3, set 02.** The [real-time dynamics overview](investigations-3/research-overview/02_OVERVIEW.md) maps the six equation families and the round-twistor results to Lean proof tasks. [Proof plan](investigations-3/research-plan/02_PLAN.md) · [Progress](investigations-3/research-progress/02_REGISTER.md)
 
 **4 December 2026 · Homotopy four-spheres by cases.** The third series covers spin surgery, the case atlas, fibred two-knots, census certificates and descent. All three series share this Lake package. [Investigations-3](investigations-3/README.md) · [Prior results and imports](investigations-3/PRIOR_RESULTS.md) · [Blueprint-3](blueprint-3/README.md)

@@ -140,3 +140,14 @@ SmoothPoincare.Master3.integralSlopeLabel_even_shear_right (k : ℤ) (κ ℓ : �
 ```
 
 </details>
+
+## Set 03 · E05 marked smooth transfer and E08 abstract replay
+
+4 December 2026, for Edward B. Baker III with OpenAI Codex. At setup `d47e08f55576`, the E05 marked terminal argument and E08 word replay are paper inputs. These four new tasks have no accepted Lean returns. [Source scopes, versions and target declarations](../research-plan/PLAN.md#set-03--marked-terminal-closings-and-prism-relators) · [Series register](../../research-progress/03_REGISTER.md)
+
+| ID | Readiness | Required return |
+| --- | --- | --- |
+| F3-FTK-B04 | Reserved for series activation | Freeze the signed Hopf charts, degree-one weight, surviving seam and spin labels on the original closings. |
+| F3-FTK-E04 | Awaits B04, F3-ATL-E03 and the geometric recognition suppliers | Derive the six marked terminal transfers and identify their allowed closing labels. |
+| F3-FTK-B05 | Available independently on activation | Freeze the based word move ledger and the passage to the signed cyclic graph. |
+| F3-FTK-E05 | Awaits B05 | Replay the five abstract prism presentations and their one-product path in both directions. |

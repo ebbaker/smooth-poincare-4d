@@ -1,0 +1,98 @@
+\section{Curvature cost and compact selection on the original manifold}
+
+\begin{definition}[Normalized pairs and their two costs]\label{m3:normalized-pair-cost}
+On a closed connected oriented smooth spin four-manifold fix its spin
+structure and $V=8\pi^2/3$. An admissible pair consists of a smooth
+Riemannian metric of volume $V$ and a smooth untwisted positive
+half-spinor of $L^2(g)$ norm one. Use $c(X)^2=-|X|^2$ and let
+self-dual forms act on $S^+$. Write
+\[
+ P_{g,X}\psi=\nabla_X\psi+\tfrac14 c(X)D_g^+\psi,\qquad
+ F=\tfrac12\int |P_g\psi|^2\,dV_g,\qquad
+ C=\int|\operatorname{Ric}_g-\tfrac14R_g g|_g^2\,dV_g.
+\]
+Every volume-normalized metric admits a smooth normalized spinor by
+normalizing a nonzero section supported inside a trivializing ball.
+\end{definition}
+
+\begin{proposition}[Recovery in a normal chart]\label{m3:normal-chart-recovery}
+\uses{m3:normalized-pair-cost}
+For each smooth background $b$ of volume $V$, choose a normal ball.
+The cut-off inflation $f_r=1+\theta r/(r^2+\rho^2)$, its volume
+normalizer $A_r$, and the normalized cut-off spinor of the wide-neck
+construction give $F_r\to0$ and
+$C(A_r^2 f_r^2 b)-C(b)\to32\pi^2$ as $r\downarrow0$.
+The volumes on either side of the sphere of radius $\sqrt r$ tend to
+$V/17$ and $16V/17$, while its area is $O(r^{3/2})$.
+The resulting sequence admits no positive uniform metric limit under
+diffeomorphic pullbacks.
+\end{proposition}
+
+\begin{proposition}[Unrestricted slope and near-minimizers]\label{m3:variational-curvature-cost}
+\uses{m3:normalized-pair-cost,m3:normal-chart-recovery}
+Take the infima over all smooth normalized metrics or pairs on this carrier.
+\[
+ c_M=\inf_g C(g),\qquad m_M=\lim_{s\downarrow0}\inf_{F\le s}C,\qquad
+ I_M(\varepsilon)=\inf(F+\varepsilon C).
+\]
+Then
+\[
+ c_M\le m_M\le c_M+32\pi^2,\qquad
+ \lim_{\varepsilon\downarrow0} I_M(\varepsilon)/\varepsilon=m_M .
+\]
+For every $\varepsilon_j\downarrow0$ through positive values and
+every sequence within $o(\varepsilon_j)$ of that infimum,
+$C_j\to m_M$ and $F_j/\varepsilon_j\to0$.
+\end{proposition}
+
+\begin{theorem}[Sharp cost in one Euclidean ball]\label{m3:chart-inflation}
+\uses{m3:normal-chart-recovery}
+Fix $b$ with zero positive twistor kernel, Euclidean on a ball $B_D$.
+Allow all smooth $f\ge1$ equal to one off $B_D$, set
+$g=A^2 f^2 b$ with $A$ restoring volume, and allow every smooth unit
+positive spinor. For each $0<\kappa<32\pi^2$ there is
+$d(b,D,\kappa)>0$ such that $C(g)-C(b)\le32\pi^2-\kappa$ implies
+$F\ge d(b,D,\kappa)$. In this class the infimum of the excess on
+$F\le s$ tends to $32\pi^2$ as $s\downarrow0$. A separating sequence
+with excess at most $32\pi^2$ already exists at the equality budget.
+\end{theorem}
+
+\begin{corollary}[Recognition by compact metric selection]\label{m3:compact-metric-selection}
+\uses{m3:variational-curvature-cost,m3:positive-twistor-weyl,m3:rtd-metric-recognition}
+A smooth oriented homotopy four-sphere $M$ is oriented diffeomorphic to
+the standard sphere if and only if, for some $\varepsilon_j\downarrow0$,
+it has unrestricted smooth $o(\varepsilon_j)$-minimizers whose metrics
+converge uniformly and strongly in $W^{1,4}$ to a smooth positive
+metric on $M$ after marking-preserving smooth spin pullbacks.
+In the forward direction transport the normalized round pair. In the
+reverse direction the twistor operators converge from $H^1$ to $L^2$ in
+the fixed bundle comparison. Ellipticity and compactness give a smooth
+unit positive twistor at the limit, to which closed-carrier recognition
+applies. Existence of such a sequence on every smooth homotopy sphere is open.
+\end{corollary}
+
+\begin{proposition}[Inflation in the surgery region]\label{m3:retained-exterior}
+\uses{m3:normal-chart-recovery,m3:positive-twistor-weyl,m3:rtd-metric-recognition,m3:spherical-exterior}
+On the homotopy-sphere closing of manuscript Section 7.1, suppose the retained open exterior has a loop of
+nontrivial conformal holonomy. A recovery ball strictly inside the
+surgery region preserves that exterior conformal structure along the
+entire trial. The defect tends to zero, the excess tends to $32\pi^2$,
+and no metric in the conformal class admits a nonzero positive
+twistor. Such a twistor would give conformal flatness and trivial
+conformal holonomy on the simply connected closing. The separating
+sphere in the trial obstructs a positive uniform limit after any pullbacks.
+\end{proposition}
+
+\begin{proposition}[Conformal stationarity at fixed penalty]\label{m3:penalized-trace}
+\uses{m3:normalized-pair-cost}
+At a smooth constrained stationary pair of $F+\varepsilon C$ with
+$\varepsilon>0$, put $\lambda=2F$ and take $\Delta=\operatorname{div}\nabla$.
+At every zero $p$ of $\psi$ one has
+\[
+  3|P_g\psi(p)|^2+2\lambda/V=2\varepsilon\Delta R(p).
+\]
+This follows by differentiating along the normalized conformal
+variation, using contracted Bianchi and integration by parts on the
+closed carrier. Applying the original rest identity requires control
+of this extra term.
+\end{proposition}
