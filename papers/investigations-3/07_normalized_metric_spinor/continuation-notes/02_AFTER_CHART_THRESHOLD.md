@@ -1,0 +1,11 @@
+# 02 · Resume unrestricted same-carrier attainment
+
+4 December 2026, America/New_York. For Edward B. Baker III with OpenAI Codex. Lead turn metadata gpt-6.2-astra/ultra. Handoff at cb36326f658c with the working [NMS-M1 results](../research-progress/REGISTER.md#nms-m1--one-chart-threshold-and-the-remaining-attainment-problem). The [assessment](../reviews/01_SET04_ATTAINMENT.md) gives the definitions and evidence scopes.
+
+| Task | Class and recommendation | Next input and output |
+| --- | --- | --- |
+| NMS-B02, selection | B, Astra/ultra. The mechanism distinguishing unrestricted near-minimizers from separating and other degenerations is open. | Start with the unrestricted slope and both controls. Specify geometric data on an original M that could yield a strict loss comparison or an independent compactness estimate. State precisely how to produce one positive smooth marked limiting metric. |
+| Further E02 | Bounded Sol/ultra after a new estimate is frozen. | Identify its norm, comparisons and metric or approximate criticality hypotheses. Test a case meeting those hypotheses and the nearest negative control. |
+| B03/E03, native transfer | Conceptual selection then bounded independent replay. | A new Q construction must treat the seam. A P₉ construction must allow change in the exterior conformal class while retaining the marked filling. Replay any new named recognition before atlas routing. |
+
+> Resume SP4-NMS under Master-3 B23 for Edward B. Baker III. Read the branch register at NMS-M1, B02's unrestricted slope comparison, the fixed chart threshold and the native/negative control assessment. Seek a normalized original twistor rest pair on every closed connected oriented smooth homotopy four-sphere on its own carrier. Start with a mechanism that selects a geometrically compact sequence within o(ε) of the unrestricted infimum, or derive a different native construction reaching the original equation. Test what actually uses simple connectivity. A strict gap against the computed chart bubble alone leaves other losses possible. Use the selected Astra/ultra lead, freeze any bounded Sol/ultra checks and preserve the two-reader limit. Integrate changed evidence in the sole NMS register and replay any named change before atlas routing.

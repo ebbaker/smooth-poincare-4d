@@ -2,6 +2,8 @@
 
 Can one obtain a smooth normalized twistor rest pair on **every** closed, connected, oriented smooth homotopy four-sphere, starting from data constructed on that very sphere? A round example provides a calibration. The missing implication is existence on a smooth carrier of unknown type. Theorem 2.1 of the real-time dynamics manuscript gives precise sufficient compactness hypotheses for a trajectory of the original damped equation to produce that pair. [Theorem 2.1 and its proof](../06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L91)
 
+**Current result, 4 December 2026.** A fixed trace-free Ricci penalty detects the narrow RTS concentration. A wider neck pinches off positive volume at finite cost. The sharp limiting excess for normalized conformal inflation in one flat chart on a kernel-free background is \(32\pi^2\). Selecting a smooth limit on every original carrier remains open. [NMS-M1 assessment](reviews/01_SET04_ATTAINMENT.md) · [Live register](research-progress/REGISTER.md)
+
 | Start here | Use |
 | --- | --- |
 | [Research overview](research-overview/OVERVIEW.md) | The universal existence question, normalizations and inherited evidence. |
