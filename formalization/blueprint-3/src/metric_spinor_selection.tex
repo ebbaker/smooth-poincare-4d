@@ -537,8 +537,120 @@ continuity in a marked chart. Compactness gives integrability for
 the metric's Riemannian volume.
 \end{proof}
 
+\begin{lemma}[Integrated Euler comparison and physical Ricci cost]\label{m3:ms-closed-euler}
+\uses{m3:ms-euler-subtraction}
+\lean{SmoothPoincare.Master3.intrinsicEulerDensity_conformal_eq_polynomial,
+SmoothPoincare.Master3.integral_intrinsicEulerDensity_conformal,
+SmoothPoincare.Master3.conformalRicciCostDifference_closed,
+SmoothPoincare.Master3.conformalRicciCostDifference_scalarIntegrals}
+\leanok
+Every smooth log factor $u$ on the closed oriented four-carrier gives
+$\int \mathcal E_{e^{2u}b}\,dV_{e^{2u}b}=\int\mathcal E_b\,dV_b$.
+For normalized $g=(Af)^2b$ this proves
+\[
+ 12(C(g)-C(b))=\int R_g^2\,dV_g-\int R_b^2\,dV_b
+ =\int\big[(R_b-6\Delta_b f/f)^2-R_b^2\big]dV_b .
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+Put $v=\nabla u$, $H=\nabla^2u$, $l=\Delta u$ and $q=|v|^2$
+in the background. The conformal formulas and Weyl weights give the change
+of the Euler density in the background measure as
+\[
+  2\langle\mathrm{Ric},H\rangle-Rl+
+  2(l^2-|H|^2-\mathrm{Ric}(v,v))+2(ql+2H(v,v)).
+\]
+Contracted Bianchi and Green kill the first integral. Bochner and Green kill
+the second. The last group is $2\operatorname{div}(qv)$.
+Apply the physical curvature subtraction with the resulting Euler equality.
+\end{proof}
+
+\begin{lemma}[Normalized metric of the wide profile]\label{m3:ms-wide-metric}
+\uses{m3:ms-metric-cost,m3:ms-closed-euler}
+\lean{SmoothPoincare.Master3.normalChartTrialFactor_in_chart,
+SmoothPoincare.Master3.normalChartTrialFactor_smooth,
+SmoothPoincare.Master3.normalizedConformalTrial_volume,
+SmoothPoincare.Master3.normalChartTrialMetric_inner,
+SmoothPoincare.Master3.normalChartTrialMetric_costDifference}
+\leanok
+For every normalized $b$, center $p$ and $r>0$, the smooth cut-off factor
+$f_r=1+\theta r/(r^2+\rho^2)$ uses the physical distance $\rho=d_b(p,\cdot)$.
+It is one beyond $2d$ and the cutoff is one up to $d$. The trial metric is
+$(A_rf_r)^2b$, where $A_r^4\int f_r^4\,dV_b=V$. It satisfies the physical
+scalar-polynomial subtraction at each scale.
+\end{lemma}
+\begin{proof}
+\leanok
+Take one quarter of the coercive exponential radius. The orthonormal
+exponential parameter norm is the distance to $p$ inside the chart.
+Use the squared norm near its origin and the constant exterior across
+the outer edge. The conformal change of measure gives the normalizer.
+\end{proof}
+
+\begin{lemma}[Normal density and model masses]\label{m3:ms-wide-density}
+\uses{m3:ms-wide-metric}
+\lean{SmoothPoincare.Master3.normalChartTrialJacobian_bounds,
+SmoothPoincare.Master3.normalChartTrial_polarLogDerivative,
+SmoothPoincare.Master3.integral_normalChartBubble_four,
+SmoothPoincare.Master3.integral_normalChartBubble_five}
+\leanok
+In orthonormally framed exponential coordinates, the ratio $J(z)$ of the
+density to its central value satisfies $|J(z)-1|\le C|z|^2$ and
+$\|DJ(z)\|\le C|z|$ near zero. The logarithmic derivative of
+$\rho^3 J(\rho\omega)$ is $3/\rho+O(\rho)$ uniformly for unit $\omega$.
+For Lebesgue volume on $\mathbb R^4$ the uncut profile $w_r=r/(r^2+|z|^2)$
+has $\int w_r^4=\pi^2/6$ and $\int w_r^5=\pi^2/(12r)$.
+\end{lemma}
+\begin{proof}
+\leanok
+Linear change of the exponential parameters preserves the normalized
+density ratio and the vanishing first derivative at zero. Its derivative
+is locally Lipschitz. Apply the mean value bound on each radial segment
+and differentiate the positive polar density. Integrate the Euclidean
+profile in polar coordinates and rescale.
+\end{proof}
+
+\begin{lemma}[Radial Laplacian in physical distance]\label{m3:ms-wide-radial}
+\uses{m3:ms-wide-metric,m3:ms-wide-density}
+\lean{SmoothPoincare.Master3.normalChart_laplacian_halfSqDist_eq,
+SmoothPoincare.Master3.normalChart_laplacian_dist_eq_polarLogDerivative,
+SmoothPoincare.Master3.normalChart_laplacian_dist_sub_three_div_bound}
+\leanok
+For a parameter $z$ in the framed exponential ball, at $\exp_p z$ one has
+\[
+ \Delta_b(\rho^2/2)=4+
+   \left.\frac{d}{dt}\right|_{t=1}\log J(tz),\qquad \rho=d_b(p,\cdot).
+\]
+For sufficiently small $r>0$ and all unit directions $\omega$,
+$|\Delta_b\rho(\exp_p(r\omega))-3/r|\le Kr$.
+\end{lemma}
+\begin{proof}
+\leanok
+Choose the local inverse of the actual exponential on a neighborhood of the
+parameter. Its radial energy equals half the squared physical distance there.
+The Jacobi density transport formula computes its Laplacian, and the framed
+linear change of parameter preserves the density ratio. Away from the center
+the distance has unit gradient, so the chain rule gives the radial Laplacian
+as the logarithmic derivative of the polar density.
+\end{proof}
+
+\begin{lemma}[Physical cutoff projection]\label{m3:ms-cutoff-projection}
+\uses{m3:ms-physical-projection}
+\lean{SmoothPoincare.Master3.positiveTwistorProjection_rankOne_normSq,
+SmoothPoincare.Master3.positiveTwistorProjection_rankOne_normSq_of_unit}
+\leanok
+For every real covector $\alpha$ and every positive spinor value $\xi$,
+$|\Pi(\alpha\otimes\xi)|^2=\tfrac34|\alpha|^2|\xi|^2$.
+\end{lemma}
+\begin{proof}
+\leanok
+Evaluate the two physical Clifford actions on each of the four marked
+orthonormal columns and sum their squared lengths.
+\end{proof}
+
 \begin{proposition}[Recovery in a normal chart]\label{m3:normal-chart-recovery}
-\uses{m3:normalized-pair-cost,m3:ms-euler-subtraction}
+\uses{m3:normalized-pair-cost,m3:ms-wide-metric,m3:ms-wide-density,m3:ms-wide-radial,m3:ms-cutoff-projection}
 For each smooth background $b$ of volume $V$, choose a normal ball.
 The cut-off inflation $f_r=1+\theta r/(r^2+\rho^2)$, its volume
 normalizer $A_r$, and the normalized cut-off spinor of the wide-neck

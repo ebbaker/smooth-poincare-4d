@@ -1,6 +1,8 @@
 # Continue with the normal-chart trial
 
-**After activation.** [Current branch progress](../research-progress/REGISTER.md) · [M1 handoff](../../continuation-notes/04_AFTER_METRIC_AND_SLOPE.md). The opening packet below is retained as issued.
+**Current return, 5 December 2026.** Resume from the [M5 handoff](../../continuation-notes/08_AFTER_CLOSED_CONFORMAL_EULER.md). E01 is verified on arbitrary smooth conformal factors; E02 owns the curved integrals and spinor comparison.
+
+**Opening activation.** [Current branch progress](../research-progress/REGISTER.md) · [M1 handoff](../../continuation-notes/04_AFTER_METRIC_AND_SLOPE.md). The opening packet below is retained as issued.
 
 4 December 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex at `d47e08f55576`. Exact serving model and effort unavailable. The [live register](../research-progress/REGISTER.md) owns status. Start with the general normal-ball trial because it feeds the unrestricted slope. The lower bound on arbitrary angular factors needs a different background hypothesis and the separate Dirichlet comparison.
 

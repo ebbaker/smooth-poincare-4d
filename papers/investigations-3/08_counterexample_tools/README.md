@@ -6,13 +6,13 @@ Can a test on a **specified closed smooth homotopy four-sphere** distinguish its
 
 | Entry | Use |
 | --- | --- |
-| [Continuation and pasteable research prompt](continuation-notes/01_ACTIVATE_COUNTEREXAMPLE_TOOLS_20261205.md) | Start a sustained search with the bounded opening comparison. |
+| [Opening research prompt](continuation-notes/01_ACTIVATE_COUNTEREXAMPLE_TOOLS_20261205.md) | Start a sustained search with the bounded opening comparison. |
 | [Example directory](examples/README.md) | Find a marked dossier, a control or an unexamined part of a source list. |
 | [SP4-CET live register](research-progress/REGISTER.md) | Follow the work on each example, the current tool, the evidence and what would reopen the test. |
 | [Overview](research-overview/OVERVIEW.md) · [Research plan](research-plan/PLAN.md) | Closed implications, tool design, controls, dependencies and finite execution packets. |
 | [Prior searches and dynamics methods](reviews/01_PRIOR_SEARCHES_AND_DYNAMICS.md) · [Source map](references/README.md) | Which results and failures come from which owners, and how they enter the new search. |
 | [Third master](../../master-3/README.md) · [Case atlas](../01_case_atlas/notes/CASE_LEDGER.md) | Master-3 coordinates the series. The atlas lead records named smooth classifications after separate replay. |
 
-**Setup complete.** The branch is ready for research activation. Signed inputs and their certificates remain at their canonical locations. This branch owns new tool development, comparisons across cases, and its test results. [Dated setup milestone](DRAFT_HISTORY.md)
+**CET-M1, 5 December 2026.** The mirror test for #75 now reduces to a square on a 26-crossing knot. Two full twist families on the signed reverse row fail the ordinary two-disk test. On the new row 34, the framing-zero sewing is standard and the framing-two closed input has open smooth type. [Assessed milestone](reviews/02_CET_M1_SIGNED_SQUARE_SEAM_AND_SEWINGS.md) · [Current continuation](continuation-notes/02_AFTER_CET_M1_20261205.md)
 
-5 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Lead session configuration `gpt-6.2-astra` / `ultra`. Setup baseline `2e38be1099cb`. Evidence below is inherited unless described as a setup decision.
+5 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Lead session configuration `gpt-6.2-astra` / `ultra`. Setup baseline `2e38be1099cb`. The setup review used inherited evidence. The dated CET-M1 records identify new calculations and their inputs.

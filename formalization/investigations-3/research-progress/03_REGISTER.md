@@ -1,6 +1,6 @@
 # 03 · Master-3 metric–spinor formalization register
 
-**F3-MS-M4 · 5 December 2026.** Sole live parent register for set 03. Parent E01 returned the finite nonnegative physical twistor defect on each normalized metric–spinor pair over the given spin carrier. Its positive Dirac trace and twistor one-form use the M3 covariant derivative in every marked chart. [Derivation](../notes/02_MS_E01_PHYSICAL_TWISTOR_DEFECT.md) · [Public checks](handoffs/13_MS_M4_PUBLIC_CHECK.lean) · [Resume from M4](../continuation-notes/07_AFTER_PHYSICAL_TWISTOR_DEFECT.md)
+**F3-MS-M5 · 5 December 2026.** Formal 12 closed the integrated Euler comparison on every smooth conformal change of the given closed carrier and verified the physical subtraction at every scale of the actual normal-chart metric. The parent retains its M4 normalized metric–spinor costs. [Formal 12 register](../12_conformal_chart_inflation/research-progress/REGISTER.md) · [M5 audit](handoffs/15_MS_M5_PUBLIC_CHECK.lean) · [Resume from M5](../continuation-notes/08_AFTER_CLOSED_CONFORMAL_EULER.md)
 
 | Parent ID | Current status | Condition for the next return |
 | --- | --- | --- |
@@ -14,6 +14,22 @@
 | F3-MS-B04 | Queued as a §7.3 supplier | Freeze the E06 join, its varying circle length and the actual frame for the curvature calculation. |
 | F3-MS-E04 | Awaits B04 and a realized smooth metric family | Prove the scalar and chiral energy estimates on the specified trivial-knot calibration. |
 | F3-MS-E04b | Awaits B04, the matched metric and set 01's pole-space suppliers | Verify the equivariant residue isomorphism, invariant dimension and the uniform round lower bound for every unit residue at a single parameter. |
+
+## F3-MS-M5 · Closed Euler comparison and normal-chart inputs
+
+5 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. Lead gpt-6.2-astra / ultra, bounded gpt-6.2-sol / ultra executors after the [issue freeze](handoffs/14_CHI_EULER_AND_CHART_ISSUE.md), checkout `7ec81814aea7` with the [set 03 pins](../research-overview/03_OVERVIEW.md#source-edition-and-dependencies).
+
+Formal 12 proves conformal invariance of the integrated intrinsic Euler density by expanding the changed curvature and applying contracted Bianchi, Bochner and closed integration by parts. The physical scalar-square subtraction and the positive-factor formula have no residual Euler premise. The latter applies to the actual normalized chart metric at every positive scale. [Proof and source comparison](../12_conformal_chart_inflation/notes/02_CLOSED_EULER_AND_NORMAL_TRIAL.md) · [Physical cost](../../SmoothPoincare/Master3/ClosedConformalRicciCost.lean)
+
+The metric trial uses the actual background distance and smooth cutoff on any normalized background. The return includes uniform near-center density bounds and the physical estimate $|\Delta_b\rho-3/\rho|\le K\rho$, the flat fourth and fifth model masses, and the projected cutoff square in the actual positive half-spin fiber. [Owning progress](../12_conformal_chart_inflation/research-progress/REGISTER.md) · [Public type and axiom checks](handoffs/15_MS_M5_PUBLIC_CHECK.lean)
+
+Formal 11 still needs both trial limits at **every** normalized background. The sharp lower bound stays on **one fixed** kernel-free background, with one-sided inflations on its specified Euclidean ball and all unit spinors. Formal 13 asks for **some** unrestricted near-minimizing sequence with a smooth positive limiting metric after pullback on the same marked carrier. [11](../11_variational_curvature_cost/research-progress/REGISTER.md) · [12](../12_conformal_chart_inflation/research-progress/REGISTER.md) · [13](../13_compact_metric_selection/research-progress/REGISTER.md)
+
+### M5 public verification
+
+The pinned full package built successfully with **13,260 jobs**. From the sole import `SmoothPoincare`, the M5 audit checked all **61 public declarations in 12 new modules** and six typed examples. Each declaration lists exactly `propext`, `Classical.choice` and `Quot.sound`. The examples test the Euler integrals without volume or flow hypotheses, the positive-factor subtraction without an Euler premise, the prescribed volume and central value of the chart trial, the actual unit-spinor cutoff square, and both physical-scale model moments. The M4 audit passed all 72 prior axiom reports before construction and after public integration. Both final Lean audits exited successfully without warnings.
+
+The print and web editions of blueprint-3 and the dependency graph rebuilt. The five new nodes have separate checked statement and proof marks; the full normal-chart recovery node remains open. The repository hygiene check passed across 26 branches with zero errors. Public chat 0009 is registered once in the parent set's chat registry. [M5 audit](handoffs/15_MS_M5_PUBLIC_CHECK.lean) · [Blueprint chapter](../../blueprint-3/src/metric_spinor_selection.tex)
 
 ## F3-MS-M4 · Physical Dirac trace and twistor defect
 

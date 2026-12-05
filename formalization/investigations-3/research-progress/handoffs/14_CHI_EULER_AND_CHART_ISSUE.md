@@ -1,0 +1,35 @@
+# F3-CHI-E01 and E02 · Euler subtraction and the normal-chart trial
+
+5 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. Selected lead retained, Astra/ultra. Checkout `7ec81814aea7`, [M4 public interface](13_MS_M4_PUBLIC_CHECK.lean), [source edition](../../research-overview/03_OVERVIEW.md), [chart decision](../../12_conformal_chart_inflation/notes/01_CHART_INPUTS.md). Revision 1, frozen before dispatch. Each bounded executor uses gpt-6.2-sol / ultra and owns one module in `formalization/SmoothPoincare/Master3/`. The lead owns public imports, blueprint, registers, the positive-factor volume normalization and integration.
+
+* **E01, conformal transgression.** Own `ConformalEulerComparison.lean`. Audit closed Chern–Gauss–Bonnet, cap, flow and conformal change suppliers. Work on a fixed closed oriented smooth Riemannian four-carrier with the actual volume at each metric. If comparison exists, prove the physical subtraction without an Euler premise. Otherwise prove the integrated comparison and subtraction from a strictly local supplier: a smooth vector field on the background whose divergence equals the difference of the actual Euler densities pulled back to the background volume (the multiplier is exp(4u)). Use closed integration by parts. Return the first missing geometric identification with exact types and report which candidate imports fall short.
+* **E02, metric trial factor.** Own `NormalChartTrialFactor.lean`. On an arbitrary normalized background and each chosen point use its genuine metric exponential normal chart, choose a small positive cutoff radius and realize a globally smooth factor equal to 1 outside, equal to 1 plus r/(r²+ρ²) on its core for r>0, and at least 1. Specify the norm or distance used and prove its relation to the metric in this chart, or return the exact missing comparison. Use explicit radii and identify any change to the manuscript cutoff. Do not assume a Euclidean background ball. Return the actual passing Lean declarations and axioms.
+* **E02, cutoff projection.** Own `PhysicalCutoffProjection.lean`. In M4's actual positive half-spin fiber and marked orthonormal frame, compute the physical projected square of a rank-one real covector times a spinor. Prove the 3/4 identity with both norms, including the unit-spinor specialization if useful. Use the actual projection and Hilbert–Schmidt square. No differential transport premises are needed for this pointwise computation.
+
+Each packet ends at its specified proof or first missing comparison. [Master §7.2](../../../../papers/master-3/manuscript/normalized_twistor_selection.tex) · [NMS curvature subtraction and wide profile](../../../../papers/investigations-3/07_normalized_metric_spinor/manuscript/concentration.tex). General recovery requires both limits at every normalized background. The sharp lower class fixes one kernel-free background and one Euclidean ball and ranges over one-sided inflations and all unit spinors. Formal 13 asks for some retaining unrestricted near-minimizing sequence on the given smooth homotopy sphere.
+
+### E01 successor · finite conformal expansion
+
+Revision 2, after the local-divergence integration module elaborated. The E01 executor owns the new file `ConformalEulerPolynomial.lean` only. In the actual physical change from b to exp(2u)b, expand the pullback-weighted Euler density difference. Write p=grad u, q=|p|², H=Hess u, l=Δu, G=Ric−Rb/2 (R times the metric b). The target at each point is
+\[
+ 2\langle G,H\rangle+2(l^2-|H|^2-\mathrm{Ric}(p,p)+ql+2H(p,p)).
+\]
+Use the two Weyl blocks' conformal scaling, the physical conformal Ricci/scalar theorems and actual frame contractions. A checked frame formula in the entries of Ric, H and du, or a checked identification of the first geometric component missing from that formula, is a finite return. Keep the integration module fixed. The lead owns the proposed current and evidence classification.
+
+### E01 integrated coefficients
+
+Revision 3. Two independent finite checks on the integrated expansion from revision 2, with the same positive Riemannian background, logarithmic factor, Hessian and Laplacian conventions. In each use the actual Riemannian measure and give a typed return for the indicated coefficient even if the other one is unavailable. The lead combines the returns only after matching operands.
+
+* After the **metric factor** builds, its executor owns only `ConformalEulerBochner.lean`. Prove the vanishing integrals of (i) l²−|H|²−Ric(p,p) using the pinned scalar Bochner identity, the closed divergence formula and Green's identity, and (ii) ql+2H(p,p) using div(q grad u). Return the available physical tensor identities, with the first missing integration comparison if needed.
+* After the **cutoff projection** builds, its executor owns only `ConformalEulerEinstein.lean`. Prove the vanishing of the integral of the pairing of Hess u with Ric−(R/2)b by contracted Bianchi and integration by parts (equivalently 2 times the Ricci–Hessian pairing minus R times l). Use existing geometric tensor integration by parts. Report the actual normalization of the Ricci weight, and return the checked coefficient or its first missing comparison. Keep the physical cutoff module fixed.
+
+### E01 contractions
+
+Revision 4. After the physical frame polynomial passes, its executor owns `ConformalEulerContractions.lean`. Identify its finite sums with the intrinsic Einstein–Hessian contraction, the squared norm of the actual Hessian, Ric(p,p), H(p,p), and the squared gradient. Use the tensor convention of the two coefficient packets, in consultation with those writers. Return the basis-independent local Euler polynomial. The lead owns the subsequent assembly and physical subtraction.
+
+### E02 radial Laplacian and flat model mass
+
+Revision 5, after the radius/factor and rank-one projection compiled. These last two fixed E02 packets parallel the integration of E01. Return the specified components at their actual hypotheses.
+
+* The **projection** executor owns `NormalChartRadialLaplacian.lean`. In the actual framed exponential ball on each smooth normalized b, identify the physical radial Laplacian coefficient with the logarithmic radial derivative of the polar volume. The transport theorem for the normal Jacobian at time one computes the Laplacian of half the squared radius. It suffices to return this identity for the actual half squared distance in framed coordinates, or the first precise inverse-branch comparison. Use the pinned metric radius, the native distance used by the factor packet and its matching Riemannian instances. This packet can use the density ratio in `NormalChartTrialDensity.lean` once built. The lead owns all density-bound edits.
+* The **metric factor** executor owns `NormalChartBubbleMass.lean`. On Euclidean four-space with Lebesgue volume prove the two profile integrals of (1+|y|²) to powers −4 and −5, with values π²/6 and π²/12. Include the physical r-scaling in the flat model when ready. This is the model moment supplier to the curved chart; the curved cut-off integral and metric normalizer limit require transport and estimates.

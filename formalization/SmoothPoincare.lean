@@ -14,6 +14,10 @@ import SmoothPoincare.Master3.TubeSpinExistence
 import SmoothPoincare.Master3.SurgeryEnergy
 import SmoothPoincare.Master3.FibredTwoKnotSpheres
 import SmoothPoincare.Master3.ConformalRicciCost
+import SmoothPoincare.Master3.ClosedConformalRicciCost
+import SmoothPoincare.Master3.NormalChartBubbleMass
+import SmoothPoincare.Master3.NormalChartRadialLaplacian
+import SmoothPoincare.Master3.PhysicalCutoffProjection
 import SmoothPoincare.Master3.MetricUnitSection
 import SmoothPoincare.Master3.PhysicalMetricSpinor
 import SmoothPoincare.Master3.PhysicalTwistorDefect
