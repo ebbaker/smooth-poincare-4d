@@ -37,7 +37,7 @@ The [master manuscript and research program](papers/master/README.md) study fixe
 | `investigations-3` | [03 — Census spheres](papers/investigations-3/03_census_spheres/README.md) | Exhaustive lists by number of pentachora, their unresolved cases and certificates by moves. |
 | `investigations-3` | [04 — Descent and bounds](papers/investigations-3/04_descent_and_bounds/README.md) | What a classification by cases needs in order to end: a finite split, a bound or a descent, tested on the controls first. |
 | `investigations-3` | [07 — Normalized metric–spinor equation and SPC4](papers/investigations-3/07_normalized_metric_spinor/README.md) | Direct existence and compactness on each original smooth carrier, using the [real-time dynamics theorem](papers/investigations-3/06_real_time_dynamics/manuscript/real_time_geometric_evolution.tex#L99). |
-| `investigations-3` | [08 — Counterexample tools](papers/investigations-3/08_counterexample_tools/README.md) | Refine geometric and signed-knot tests on named examples and determine which obstructions survive on the closed smooth carrier. |
+| `investigations-3` | [08 — Counterexample tools](papers/investigations-3/08_counterexample_tools/README.md) | Develop the project’s geometric obstruction tools and use marked examples to test which conclusions survive a change of filling. |
 | `initial-investigations` | [01 — Generalized isothermal coordinates](papers/initial-investigations/01_generalized_isothermal_coordinates/README.md) | Earlier coordinate and reconstruction study |
 | `initial-investigations` | [02 — Chiral descent and double copy](papers/initial-investigations/02_chiral_descent_and_double_copy/README.md) | Earlier descent and double-copy study |
 

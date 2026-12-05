@@ -1,0 +1,17 @@
+# Continue CET with the chiral transfer and the boundary zero test
+
+**Child setup, 5 December 2026.** [Continue this method in child 01](../01_canonical_pole_forms/continuation-notes/01_ACTIVATE_20261205.md). [Further parent brainstorming](05_PARENT_BRAINSTORM_20261205.md)
+
+**Historical continuation.** The author redirected the primary tool to the normalized metric–spinor equation. [Current continuation](04_FIXED_PUNCTURE_20261205.md)
+
+5 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex, lead configured gpt-6.2-astra/ultra. Input b86152bebe30 plus CET-B05. This supersedes the example queue in continuations 01 and 02. The [sole register](../research-progress/REGISTER.md#r10--tool-development-takes-priority) holds the current decisions.
+
+**Start with the missing estimate.** Given the actual normalized pole pencil for a fixed smooth attachment, determine how to bound its full signed response on two measuring spheres when the interior conformal structure changes. The [first derivation](../notes/03_ANGULAR_TRACES_OF_THE_POLE_FORMS.md) treats changes away from both spheres in a fixed marking, with positive-plane graph norm at most \(\kappa<1\). It gives a signed boundary zero test, an off-support operator estimate and a separate exterior energy bound. The round control has zero mismatch. The nonzero model is local. The gap between those two scopes is the research problem.
+
+For the next B decision, compare the signed residual for an approximate interior source with the loss in the boundary response when \(\kappa\) approaches one. Preserve the global reference pencil, the actual transfer kernel and the common measuring frame. Seek an estimate strong enough to certify the winding or a sharp failure model for that estimate. The analytic question can be tested on a family of smooth controlled interiors before attaching any case label. If it fails, assess whether the matched twistor data or relative puncture-removal criterion in the [tool review](../reviews/03_TOOL_DEVELOPMENT_PRIORITIES.md) retain the information that was lost.
+
+**Choice of examples.** A named example enters when it supplies a needed measurement, a known answer testing the tool, or two fillings that the tool predicts will differ. A signed positive boundary map alone supplies no metric, pole pencil or angular response. The #75 square, the #84 slide and the RibbonLinks cursor remain available in the M1 register with their exact reopening conditions. The current direction concerns development of the instrument.
+
+**Pasteable continuation**
+
+> Continue Master-3 set 04 / SP4-CET for Edward B. Baker III with tool development primary. Read the branch overview, plan, sole register R10, tool review 03, note 03 and the linked POLE, ZERO and quaternionic sources. Start from the missing signed boundary-response estimate, state the permitted interior variations and derive a reusable improvement or a sharp failure model. Test it against the round pencil, the local quaternionic pencil and the false frame change before selecting a named example. Choose another project method if it addresses the identified loss more directly. Use published invariants where they check a prediction or complete an implication. Preserve gpt-6.2-astra/ultra as lead, freeze bounded independent E checks before dispatch, and retain the signed input owners and separate named replay. Assess the milestone by what the tool can now decide and under which choices.

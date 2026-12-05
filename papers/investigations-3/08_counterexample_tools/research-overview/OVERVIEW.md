@@ -4,6 +4,14 @@
 
 Seek a closed, connected, oriented smooth four-manifold \(M\) homotopy equivalent to \(S^4\), together with a proof that it is not diffeomorphic to the standard smooth \(S^4\). The two burdens are independent. Supply the marked construction and a verification of simple connectivity and the integral homology of the sphere, or a stronger certificate. For a closed simply connected smooth four-manifold these homological data suffice for the homotopy type by Hurewicz and Whitehead. An orientation-reversing diffeomorphism to the sphere can be composed with a round reflection. Boundary orientations, chiralities and framed surgery maps still matter in every individual test.
 
+## What this branch develops
+
+The long-term target is a named closed distinction. The primary work of 08 is to develop reusable tools from the project's own mathematics. For each one, identify which geometric datum it measures, prove how it transforms as the filling or marking changes, then choose a calibration capable of falsifying its proposed implication. The active question is whether the spinorial Dirichlet eigenvalue and the trace-free Ricci cost can approach zero together on a fixed smooth puncture. CET-M2 reduces the closed NMS infimum to that question with a prescribed Euclidean collar. The M1 signed dossiers and the series-2 pole-form calibration retain their stated scopes. [Current derivation](../notes/04_FIXED_COORDINATE_PUNCTURE.md) · [Assessment](../reviews/04_FIXED_PUNCTURE_ASSESSMENT.md)
+
+## Work shared across children
+
+The parent compares mechanisms, retains case provenance and asks which smooth datum could change an all-choice conclusion. The six [child investigations](../README.md#child-investigations) develop the distinct methods. The spinorial infimum and the all-class curvature price have separate implications. Pole forms have a continuation at the level of the signed global response even while a bridge to closed recognition is open. [Dated ownership crosswalk](../research-progress/handoffs/27_CHILD_SETUP_CROSSWALK.md) · [Parent brainstorming continuation](../continuation-notes/05_PARENT_BRAINSTORM_20261205.md)
+
 ## Where an obstruction could live
 
 | Object under test | Sufficient evidence | A failure a standard carrier can also exhibit |

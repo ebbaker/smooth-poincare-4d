@@ -1,5 +1,7 @@
 # 01 · Begin the search for a smooth counterexample on a named carrier
 
+**Historical prompt.** The author's tool-development correction supersedes the priority order below. [Current continuation](04_FIXED_PUNCTURE_20261205.md)
+
 5 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Lead session configuration `gpt-6.2-astra` / `ultra`. Setup baseline `2e38be1099cb`. Evidence below is inherited unless described as a setup decision. Setup is complete and scientific work is ready for activation. [Sole SP4-CET register](../research-progress/REGISTER.md) · [Example directory](../examples/README.md) · [Research plan](../research-plan/PLAN.md) · [Series-2 and dynamics review](../reviews/01_PRIOR_SEARCHES_AND_DYNAMICS.md) · [Master-3 set 04](../../../master-3/research-progress/04_PROGRESS.md)
 
 ## First inputs

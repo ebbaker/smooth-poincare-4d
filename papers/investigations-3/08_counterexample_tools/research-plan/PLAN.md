@@ -2,7 +2,19 @@
 
 5 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Lead session configuration `gpt-6.2-astra` / `ultra`. Setup baseline `2e38be1099cb`. Evidence below is inherited unless described as a setup decision. The [register](../research-progress/REGISTER.md) owns task status. **B** work chooses a mathematical mechanism under Astra/ultra. **E** work starts only when the theory, inputs, scope and terminal check are frozen, under bounded gpt-6.2-sol/ultra. The lead alone edits the register and case index. The [source review](../reviews/01_PRIOR_SEARCHES_AND_DYNAMICS.md) maps each instrument to its owner.
 
-## Opening contest on signed #75
+## Parent program after the child setup
+
+The [method crosswalk](../research-progress/handoffs/27_CHILD_SETUP_CROSSWALK.md) assigns ongoing estimates and controls to six child registers. The parent owns comparisons, per-example decisions, intake of new marked examples when a tool calls for one, and separate replay and routing of named claims. A child may develop a relative method and report its precise scope before the parent has a closed implication.
+
+**CET-B09 · Further parent brainstorming.** Ready when the author starts the additional brainstorm. Use gpt-6.2-astra/ultra for the choice of mechanism. Compare at least one genuinely different proposal with an existing child on the same potential smooth datum. State where each would obtain its input, what would falsify it on a known case, and the first unproved inference. End the opening comparison with a measurable test, a conditional handoff or an identified reason to set the proposal aside. Continue with further ideas while useful. The [parent continuation](../continuation-notes/05_PARENT_BRAINSTORM_20261205.md) includes the launch prompt.
+
+## R11 program as issued · A uniform estimate on the fixed coordinate puncture
+
+1. Use the normalized metric–spinor energy from 06 and 07. CET-B07 identifies its full penalized infimum with a Dirichlet twistor eigenvalue and a trace-free Ricci cost on one prescribed Euclidean collar. The two rounds of E07 checks are integrated in the [M2 assessment](../reviews/04_FIXED_PUNCTURE_ASSESSMENT.md).
+2. CET-B08 seeks an estimate that rules out simultaneous smallness for all fillings of that collar on a specified smooth puncture. A positive bound for the separate NMS curvature price would also suffice. The [derivation](../notes/04_FIXED_COORDINATE_PUNCTURE.md) gives the exact constants, the round sequence any proposed distinction must survive and a limitation of the scalar estimate.
+3. Select a named example when its smooth data supply a hypothesis of such an estimate or its known answer tests a prediction. The B05 angular test remains available for a specified pencil. B06 reopens when a proved implication leads from its controlled field measurements to the closed recognizing equation. The [M1 rows](../research-progress/REGISTER.md#cet-m1--current-decisions-by-example) retain the prior signed decisions.
+
+## Historical opening contest on signed #75
 
 The proposer targets the half-full coordinate \(r_+\) of the *mirror* of the literal signed recipient, giving \(r_-(J)\) with reversed sign. At the supported grading the incoming mod-two square has dimensions \(1\to17\). The comparison must preserve the projection from filtered Bar–Natan cohomology, the identified classes, and the source/target of the stable operation under any reduction. A nonzero image alone is insufficient. The challenger seeks a proof that the image is zero or misses the required filtered witness, checks the sign on the second presentation and tries to make the restriction lose necessary attaching or filtration data. That failure would retire the proposed shortcut. The previous four-zero prediction was only partially tested.
 
@@ -10,7 +22,7 @@ Before issuing an execution packet, record the predicted coordinate, its rival, 
 
 Two other decisions have useful work even while #75 is computationally unresolved. On the signed \(16n68278\) row, test a proposed ordinary seed disk against the exact published recipient and gluing. On \(P_9\), challenge a proposed necessary end or boundary datum with the standard cap-plus-loop transplant, changing the trace-free second fundamental form and exterior. The latter contest asks whether the same prediction would also reject a known standard sphere. Once activated, compare the opening pair of surface leads and one geometric control before expanding the search.
 
-## Bounded tasks and decisions
+## M1 task definitions and replay policy
 
 | Task and routing reason | First input and finite output | Completion or return to B |
 | --- | --- | --- |

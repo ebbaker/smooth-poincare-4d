@@ -1,0 +1,8 @@
+# CET-B05 · Reading checks for the tool-development priority
+
+5 December 2026, America/New_York, for Edward B. Baker III with OpenAI Codex. Input b86152bebe30, CET-M1, and the author's correction that tool development is primary. Lead B decision. Two bounded E source checks, gpt-6.2-sol/ultra configured, frozen before issue. They check repository evidence. Selection of a research mechanism stays with the lead.
+
+- E06a reads the series-2 chiral transfer, last-circle, and tame-puncture owner guides and at most four of their linked notes. For each, identify an actual mathematical output, an allowed change that defeats or transports it, and the first absent implication for a closed carrier. Cite the owner file and section. Check against one of the owner's own control models. Prediction: the transport and end tests have sharper hypotheses than a detector on arbitrary fillings. Return findings to the lead in chat only.
+- E06b reads the normalized metric–spinor, real-time twistor, and formalization owner guides and at most four linked notes. Verify the exact finite-dimensional positive-twistor prolongation, change of scale/frame, and which assumptions enter global recognition. Check the standard round control and the known puncture-concentration counterexample. Identify any existing two-sided restriction or gluing test so the branch can distinguish reuse from its own proposed step. Prediction: fixed-metric transport is available and the all-metric lower bound remains open. Return findings to the lead in chat only.
+
+Read-only, no computations, no candidate searches, one bounded source return apiece. Record discrepancies, unavailable settings and common dependencies. The lead owns all written integration and preserves the previous example results.
