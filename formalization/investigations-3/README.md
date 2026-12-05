@@ -6,7 +6,7 @@ This series supports Edward B. Baker III’s [third master](../../papers/master-
 
 ## Set 03 · Curvature cost and compact metric selection
 
-The [revised master §7.2](../../papers/master-3/manuscript/normalized_twistor_selection.tex) identifies the small-defect curvature cost and gives a criterion for recognizing the original manifold. This set maps the current manuscript, including the §7 calibrations and §8 marked cases, to its proof owners. The first decision is the common geometric type for a normalized metric and positive spinor. The abstract infimum proof can start independently. [03 overview](research-overview/03_OVERVIEW.md) · [03 plan](research-plan/03_PLAN.md) · [03 progress](research-progress/03_REGISTER.md) · [Activation prompt](continuation-notes/03_METRIC_SPINOR_SELECTION.md)
+The [revised master §7.2](../../papers/master-3/manuscript/normalized_twistor_selection.tex) identifies the small-defect curvature cost and gives a criterion for recognizing the original manifold. This set maps the current manuscript, including the §7 calibrations and §8 marked cases, to its proof owners. At F3-MS-M2 Lean checks the smooth principal atlas on the actual spin frames, both associated halves and the normalized metric–positive-spinor pair on the original carrier. The abstract slope uses recovery at every background. Formal 09 owns the Levi–Civita spin connection needed for the physical defect. [03 overview](research-overview/03_OVERVIEW.md) · [03 plan](research-plan/03_PLAN.md) · [03 progress](research-progress/03_REGISTER.md) · [Resume from M2](continuation-notes/05_AFTER_MARKED_SPIN_ATLAS.md)
 
 - [11 · Variational curvature cost](11_variational_curvature_cost/README.md)
 - [12 · Conformal chart inflation](12_conformal_chart_inflation/README.md)

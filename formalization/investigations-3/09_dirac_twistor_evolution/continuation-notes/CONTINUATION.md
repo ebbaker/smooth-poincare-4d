@@ -1,5 +1,7 @@
 # Continue the positive spin comparison
 
+**Shared set 03 work through F3-MS-M2.** Resume the Levi–Civita spin connection from the [marked atlas decision](../notes/03_MARKED_METRIC_SPIN_ATLAS.md) and [M2 handoff](../../continuation-notes/05_AFTER_MARKED_SPIN_ATLAS.md). The opening packet below records the earlier trace task.
+
 ## 4 December 2026 · Parent F3-RTD-M2
 
 B01 and E01 check the centered-test trace argument with a supplied zero. B02 has returned the round frame lift, its initial frame coefficient and the conditional smooth-section half-density comparison. The [decision](../notes/01_RTS_B01_B02_ROUND_COMPARISON.md) gives the marked bundle type and the [register](../research-progress/REGISTER.md) owns the individual proof returns.

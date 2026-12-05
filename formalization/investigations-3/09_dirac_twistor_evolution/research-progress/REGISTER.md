@@ -1,12 +1,12 @@
 # F3-RTS · Formalization register
 
-**4 December 2026 · Parent F3-RTD-M2.** The conformal trace implication and the round frame and half-density comparisons below are checked. The next geometric input is the smooth marked principal spin reduction on the original sphere. This is the sole status owner for the spinor tasks in [set 02](../../research-progress/02_REGISTER.md). [Decision, inputs and missing operation](../notes/01_RTS_B01_B02_ROUND_COMPARISON.md) · [Public Lean replay](../../research-progress/handoffs/F3_RTD_M2_PUBLIC_CHECK.lean) · [Plan](../research-plan/PLAN.md)
+**4 December 2026 · Set 03 F3-MS-M2.** This is the sole spinor-task register for the real-time parent and the shared set 03 spin construction. The smooth principal atlas on the given marked cover is checked. The next F3-RTS-B02 construction lifts the Levi–Civita connection on its actual tangent frames. [Decision and overlap proof](../notes/03_MARKED_METRIC_SPIN_ATLAS.md) · [M2 public checks](../../research-progress/handoffs/09_MS_M2_PUBLIC_CHECK.lean) · [Plan](../research-plan/PLAN.md)
 
 | ID | Current state | Dependency or release |
 | --- | --- | --- |
 | F3-RTS-B01 | Frozen and checked at M2 | Continuous densities, smooth centered real tests, finite full-support Borel measure and unit integral of the spin density. |
 | F3-RTS-E01 | Checked at M2 | From these tests and a supplied zero, the nonnegative residual density vanishes at every point. |
-| F3-RTS-B02 | Partial comparison delivered to parent B02 | The round lift on a supplied cover and the section derivative for supplied fiber isometries are checked. The missing smooth principal spin atlas and corresponding equivariance are specified in the decision. |
+| F3-RTS-B02 | Smooth marked principal atlas and associated half-spin bundles checked at MS-M2 | Lift the actual Levi–Civita connection and verify its inhomogeneous gauge change on these overlaps. The earlier round comparison and M1 fiber conventions remain inputs. [M2 decision](../notes/03_MARKED_METRIC_SPIN_ATLAS.md) |
 | F3-RTS-E02 | Awaiting geometric suppliers | Derive the tests on real positive spin sections, force the zero by the Chern number, and prove the global twistor curvature implication. |
 | F3-RTS-B03 | Available on activation | Independent pointwise Clifford symbol. |
 | F3-RTS-E03 | Reserved | B03 adapted-frame and coordinate-quotient type. |
@@ -17,6 +17,16 @@
 | F3-RTS-E05 | Reserved | B05 types, E03 shear symbol, round solution and marked coordinate suppliers for (1)–(9). |
 
 The [paper register](../../../../papers/investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/research-progress/REGISTER.md) records the exact moving-zero orbit and the failure of the specified first-commuted forward energy bound on smooth jets. The paper's derivative-loss follow-up remains a separate open input.
+
+## Set 03 return · Marked principal atlas
+
+4 December 2026, for Edward B. Baker III. Lead gpt-6.2-astra / ultra, bounded disjoint gpt-6.2-sol / ultra helpers, baseline `4181028aab6d` with M1. The based right action on the actual restricted cover preserves its projected metric frame; the simultaneous minus exchanges sheets. Signed division gives product charts through either prescribed sheet. The overlap is smooth into the product three-sphere Lie group, has the stated frame matrix and satisfies the unreduced triple law. The inverted charts supply `Bundle.IsPrincipalBundle` over exactly the subtypes of actual marked frames at each carrier point. The two smooth representations descend to the associated bundles with invariant metrics. Parent E01 uses the positive half in M1’s chart-supported normalization. The next identity to check is the Levi–Civita transformation in these marked coordinates, including the derivative of the transition. [Native adapter](../../../SmoothPoincare/Master3/RealTime/MetricSpinPrincipalBundle.lean) · [Associated bundles](../../../SmoothPoincare/Master3/RealTime/MetricSpinAssociated.lean) · [Signed overlaps](../../../SmoothPoincare/Master3/RealTime/MetricSpinAtlas.lean) · [Public audit](../../research-progress/handoffs/09_MS_M2_PUBLIC_CHECK.lean)
+
+The sole-public-import replay checked 103 frame, atlas and associated declarations, plus the parent's 16 domain declarations and five inherited comparisons. Every report listed exactly `[propext, Classical.choice, Quot.sound]`. The native left torsor inverse recovers the right action on actual elements. The two transported representations preserve the **complex** Hermitian pairing on the literal M1 fiber. The group law, central exchange, metric projection and triple overlap all use the specified cover. [Verification and commands](../../research-progress/03_REGISTER.md#m2-public-verification) · [Resume](../../continuation-notes/05_AFTER_MARKED_SPIN_ATLAS.md)
+
+## Set 03 return · Half-spin frame comparison
+
+4 December 2026, for Edward B. Baker III. OpenAI Codex gpt-6.2-astra / ultra lead and gpt-6.2-sol / ultra bounded fiber proof at `288c32d8244f`. In the actual quaternion cover the left factor acts on positive spinors and the right factor on negative spinors, both by left multiplication. Their actions preserve norm, commute with the chosen right complex structure, and intertwine the repository's graded Clifford operator with the covered rotation. Central sheet exchange changes the sign of a spinor. All 13 fiber declarations reported exactly `[propext, Classical.choice, Quot.sound]`. This checks transition compatibility on the model fibers. The parent requests smooth equivariant local trivializations over the restricted spin cover of every fixed spin carrier, with overlap and cocycle verification. [Pointwise Lean result](../../../SmoothPoincare/Master3/RealTime/HalfSpinFrameAction.lean) · [Parent domain decision](../../notes/01_MS_B01_NORMALIZED_METRIC_SPINOR.md) · [Public replay](../../research-progress/handoffs/07_MS_M1_PUBLIC_CHECK.lean)
 
 ## M2 proof returns
 

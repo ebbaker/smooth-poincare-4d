@@ -1,0 +1,11 @@
+# Metric component of F3-MS-B01 · Frozen implementation check
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. Lead gpt-6.2-astra / ultra, helper gpt-6.2-sol / ultra. Implementation checkout 288c32d8244f. The [parent register](../03_REGISTER.md) owns the result. See the [pinned source edition](../../research-overview/03_OVERVIEW.md#source-edition-and-dependencies).
+
+Own only `formalization/SmoothPoincare/Master3/NormalizedMetricSpinor.lean`. The lead freezes the metric component on `DifferentialGeometry.Topology.ConnectedClosedOrientedManifold 4` in boundaryless Euclidean charts. Supply the same-carrier forgetful conversion from `OrientedHomotopyFourSphere` if one is needed, the subtype of **all** smooth metrics whose own volume of the whole space is `ENNReal.ofReal (8 * Real.pi^2 / 3)`, and `traceFreeRicciCost` on this domain, the real integral of `intrinsicTraceFreeRicciSq` against the same metric's Riemannian measure. Reuse the frame-identity theorem and the existing curvature continuity facts to prove integrability, equality with the integrated orthonormal-frame Ricci charge, and nonnegativity. Preserve arbitrary universe for the metric when possible. Check names and axioms at the declared pins. No changes to shared files.
+
+These are the metric fields of NMS `eq:costs`. Stop with these fields or report the precise missing input. The lead retains the spin design and the release decision for the complete F3-MS-E01 pair.
+
+## Follow-up after the metric return
+
+Same date, lead and pins. The first implementation returned with the stated integral. To discharge the metric-domain nonemptiness needed at 11, a second bounded Sol 6.2 / ultra proof may now use the pinned `exists_finiteBumpMetric`, positivity and finiteness of the Riemannian volume of the whole carrier, and `volume_scale_apply`. For every smooth metric find a positive constant rescaling in `NormalizedMetric M`. Deduce `Nonempty (NormalizedMetric M)` on every such carrier with no additional hypotheses. The helper owns only a temporary Lean proof importing the returned metric module, and the lead integrates the checked proof in that module. Report the actual types and axiom sets and stop there.

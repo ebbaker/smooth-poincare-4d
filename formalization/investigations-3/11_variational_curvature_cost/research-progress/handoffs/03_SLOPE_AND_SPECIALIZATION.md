@@ -1,0 +1,20 @@
+# F3-VCC-E01/E02 and B01 · Scalar returns and geometric specialization
+
+4 December 2026 (America/New_York), for Edward B. Baker III with OpenAI Codex. Lead `gpt-6.2-astra` / ultra, bounded E01 and E02 `gpt-6.2-sol` / ultra, sequential edits at implementation baseline `288c32d8244f`. The [issue for sublevels](01_ISSUE_SUBLEVELS.md) and [issue for near-minimizers](02_ISSUE_PENALIZED_SLOPE.md) fix the questions. The primary manuscript statements are [master `prop:case-slope`](../../../../../papers/master-3/manuscript/normalized_twistor_selection.tex) and [NMS `thm:slope`](../../../../../papers/investigations-3/07_normalized_metric_spinor/manuscript/selection.tex), SHA-256 prefixes `73a417a0d260` and `ab5f0c1a6138`.
+
+## E01 and E02
+
+Take a nonempty type \(A\), \(F,C:A\to\mathbb R\), and \(D\in\mathbb R\). The full hypothesis `SmallDefectRecovery` is
+\[
+  \forall a\in A,\ \forall s,\eta>0,\quad
+  \exists q\in A:\quad F(q)\le s,\quad C(q)\le C(a)+D+\eta.
+\]
+The four real values are the infimum of the range of \(C\), the infimum of the \(C\)-image of the defect sublevel, the supremum of the latter infima over **positive** thresholds, and the infimum of the range of \(F+\varepsilon C\). Recovery gives nonempty sublevels, \(C\ge0\) gives a common lower bound, and comparison at every \(a\), for all \(\eta>0\), gives \(m_s\le c+D\) without an attained \(c\). Positive-threshold antitonicity yields \(\lim_{s\to0^+}m_s=m\). `smallDefectCost_bounds` and `sublevelCost_tendsto` need only nonemptiness, nonnegative \(C\) and recovery. The source's nonnegative \(D\) and \(F\) specialize these statements.
+
+For nonnegative \(F,C\), `penalizedInf_div_tendsto` gives the limit \(m\) on the **whole** positive right filter. `curvatureCost_and_scaledDefect_tendsto` takes every positive null sequence, every sequence \(q_j\), and real \(e_j\) with \(e_j/\varepsilon_j\to0\) and the objective inequality eventually. It concludes \(C(q_j)\to m\) and \(F(q_j)/\varepsilon_j\to0\). The proof uses an \(\varepsilon^2\)-sublevel comparison to bound \(I_\varepsilon/\varepsilon\le m+2\varepsilon\). Each fixed positive sublevel eventually contains \(q_j\), giving the matching lower cost bound. `exists_penalizedApproximation` produces the quadratic tolerance witnesses at every index. The proofs work without a monotonicity hypothesis on the parameter sequence. [Public module](../../../../SmoothPoincare/Master3/VariationalCurvatureCost.lean) · [Sole-import replay, including exact axiom checks](../../../research-progress/handoffs/07_MS_M1_PUBLIC_CHECK.lean)
+
+## B01 · Applying the scalar result
+
+For each fixed \((M,s)\) the target specialization takes \(B=\mathrm{NormalizedMetric}(M)\), \(A=\sum_{g:B}\mathrm{MetricUnitSection}(g,S^+_{s,g})\), projection \(\pi=\mathrm{fst}\), cost \(C=\mathrm{traceFreeRicciCost}\) on \(B\), and defect \(F\) the geometric half-integral on \(A\). The metric type is inhabited by constant rescaling. Given the genuine family \(S^+_{s,g}\), the checked smooth bump theorem gives \(\pi\) surjective. `curvatureCostInf_comp_of_surjective` identifies the pair and metric infima for this projection. The [parent](../../../notes/01_MS_B01_NORMALIZED_METRIC_SPINOR.md) owns the final pair and \(F\), with [09](../../../09_dirac_twistor_evolution/research-progress/REGISTER.md) supplying the smooth spin geometry.
+
+Use `smallDefectRecovery_of_background_trials` with \(D=32\pi^2\). Its premise needs for **every** \(b:B\) a sequence of normalized pairs with \(F(q_j)\to0\) and \(C(\pi q_j)\to C(b)+D\). For any required \(s,\eta\) the two strict upper tests eventually hold together. The sequence can be selected from 12's normal-ball family as \(r\to0^+\). The [chart return](../../../12_conformal_chart_inflation/research-progress/REGISTER.md) supplies a conditional curvature subtraction, while the construction and the two limits remain open there. Only after this premise and the spin bundle are discharged does the public scalar slope specialize to the manuscript proposition. The fixed flat-ball lower bound and compact selection enter neither scalar proof.

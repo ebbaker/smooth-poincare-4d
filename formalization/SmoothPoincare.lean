@@ -13,8 +13,16 @@ import SmoothPoincare.Master3.TurnedTubeChoice
 import SmoothPoincare.Master3.TubeSpinExistence
 import SmoothPoincare.Master3.SurgeryEnergy
 import SmoothPoincare.Master3.FibredTwoKnotSpheres
+import SmoothPoincare.Master3.ConformalRicciCost
+import SmoothPoincare.Master3.MetricUnitSection
+import SmoothPoincare.Master3.PhysicalMetricSpinor
+import SmoothPoincare.Master3.NormalizedMetricSpinor
+import SmoothPoincare.Master3.VariationalCurvatureCost
 import SmoothPoincare.Master3.RealTime.ConformalStationarity
 import SmoothPoincare.Master3.RealTime.GraphKernel
+import SmoothPoincare.Master3.RealTime.HalfSpinFrameAction
+import SmoothPoincare.Master3.RealTime.MetricSpinAssociated
+import SmoothPoincare.Master3.RealTime.ComplexHalfSpinModel
 import SmoothPoincare.Master3.RealTime.RoundFrameLift
 import SmoothPoincare.Master3.RealTime.RoundSpinSection
 import SmoothPoincare.Master3.RealTime.SymmetricFrameDerivative

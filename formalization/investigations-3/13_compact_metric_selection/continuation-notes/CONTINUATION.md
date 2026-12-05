@@ -1,5 +1,7 @@
 # Continue from the compact-selection corollary
 
+**After activation.** [Current branch progress](../research-progress/REGISTER.md) · [M1 handoff](../../continuation-notes/04_AFTER_METRIC_AND_SLOPE.md). The opening packet below is retained as issued.
+
 4 December 2026 (America/New_York), prepared for Edward B. Baker III with OpenAI Codex. Exact serving model and effort unavailable. Setup at `d47e08f55576`; [versions and mathematical target](../research-overview/OVERVIEW.md). The [live register](../research-progress/REGISTER.md) governs readiness. [Plan](../research-plan/PLAN.md)
 
 | Next packet | Lead and scope | Dated dependency and return |

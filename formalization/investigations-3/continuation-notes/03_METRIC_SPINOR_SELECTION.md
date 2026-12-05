@@ -1,5 +1,7 @@
 # 03 · Start the revised master-3 formalization
 
+**Activation completed.** [Resume from F3-MS-M2](05_AFTER_MARKED_SPIN_ATLAS.md). The setup instructions below record the original release.
+
 4 December 2026 (America/New_York). For Edward B. Baker III with OpenAI Codex. Setup at `d47e08f55576`, serving model and effort unavailable. The scientific inputs are master §7.2 and its normalized metric–spinor companion. Formalization has reached F3-MS-M0. The [register](../research-progress/03_REGISTER.md) owns current readiness. [Source edition and conventions](../research-overview/03_OVERVIEW.md) · [Parent plan and integrations](../research-plan/03_PLAN.md)
 
 | First work after activation | Why and where it returns |

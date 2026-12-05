@@ -426,7 +426,7 @@ theorem mfderiv_northMeridianColumns {A : SpinCase} (T : CircleExterior.Chart A)
     simp [CircleTube.inFrame]
     rfl
 
-private theorem changeFrame_identity (a : PositiveFrame V) : changeFrame a identityPositiveFrameMap = a := by
+theorem changeFrame_identity (a : PositiveFrame V) : changeFrame a identityPositiveFrameMap = a := by
   change ((frameFiberCoordinates a).symm identityPositiveFrameMap).1 = a
   rw [← frameFiberCoordinates_self a, Homeomorph.symm_apply_apply]
 
@@ -530,7 +530,7 @@ theorem frameMapFromSection_basis (a : C(Boundary, PositiveFrame V)) (b : Bounda
   change ((frameFiberCoordinates (a b)).symm (inCoordinates (rotationProjection 1))).1 = a b
   rw [inCoordinates_identity, ← frameFiberCoordinates_self (a b), Homeomorph.symm_apply_apply]
 
-private theorem changeFrame_fullTurn (a : PositiveFrame V) (t : unitInterval) :
+theorem changeFrame_fullTurn (a : PositiveFrame V) (t : unitInterval) :
     changeFrame a (inCoordinates (fullTurn t)) = normalFrameTurn a t := by
   let b : FrameFiber a := ⟨normalFrameTurn a t, normalFrameTurn_point a t⟩
   change ((frameFiberCoordinates a).symm (inCoordinates (fullTurn t))).1 = b.1

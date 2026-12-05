@@ -1,6 +1,401 @@
 \section{Curvature cost and compact selection on the original manifold}
 
+\begin{lemma}[Normalized metrics and intrinsic Ricci cost]\label{m3:ms-metric-cost}
+\lean{SmoothPoincare.OrientedHomotopyFourSphere.toConnectedClosedOrientedManifold,
+SmoothPoincare.Master3.NormalizedMetric,
+SmoothPoincare.Master3.exists_normalizedMetric_homothety,
+SmoothPoincare.Master3.normalizedMetric_nonempty,
+SmoothPoincare.Master3.traceFreeRicciCost,
+SmoothPoincare.Master3.integrable_intrinsicTraceFreeRicciSq,
+SmoothPoincare.Master3.integrable_frameRicciCharge,
+SmoothPoincare.Master3.traceFreeRicciCost_eq_frameIntegral,
+SmoothPoincare.Master3.traceFreeRicciCost_nonneg}
+\leanok
+On each fixed connected closed oriented smooth four-manifold the type
+of smooth Riemannian metrics of volume $8\pi^2/3$ is inhabited.
+Any smooth metric can be normalized by a positive constant. For each
+normalized metric the integral of the intrinsic trace-free Ricci square
+is finite, nonnegative and agrees with the integral of the sum of squares
+in any oriented orthonormal frames. A homotopy four-sphere specializes
+this carrier with its given atlas and orientation.
+\end{lemma}
+\begin{proof}
+\leanok
+Choose a smooth metric from a finite bump cover. For initial volume $v$
+and target volume $V$ multiply its covariant tensor by $\sqrt{V/v}$.
+Contraction in orthonormal frames identifies the density. Continuity
+and compactness give integrability in the metric's Riemannian measure.
+\end{proof}
+
+\begin{lemma}[Unit sections in a supplied bundle]\label{m3:ms-unit-section}
+\uses{m3:ms-metric-cost}
+\lean{SmoothPoincare.Master3.MetricUnitSection,
+SmoothPoincare.Master3.exists_metricUnitSection_tsupport_subset,
+SmoothPoincare.Master3.metricUnitSection_fst_surjective}
+\leanok
+At each normalized metric let a smooth vector bundle modeled on the real
+space underlying $\mathbb C^2$ have continuous fiber norm. Every
+neighborhood of any point supports a smooth section of unit $L^2(g)$
+norm. Given such a bundle for each metric, the projection from the
+dependent sum of its unit sections onto metrics is surjective.
+\end{lemma}
+\begin{proof}
+\leanok
+Extend a nonzero fiber vector to a smooth section and multiply by a
+smooth bump which equals one at the point. The squared norm has
+strictly positive integral. Divide by the square root of that integral.
+\end{proof}
+
+\begin{lemma}[The two half-spin actions in a frame]\label{m3:ms-half-spin-frame}
+\lean{SmoothPoincare.Master3.RealTime.positiveHalfSpinAction,
+SmoothPoincare.Master3.RealTime.negativeHalfSpinAction,
+SmoothPoincare.Master3.RealTime.gradedHalfSpinAction,
+SmoothPoincare.Master3.RealTime.positiveHalfSpinAction_norm,
+SmoothPoincare.Master3.RealTime.negativeHalfSpinAction_norm,
+SmoothPoincare.Master3.RealTime.positiveHalfSpinAction_right_mul,
+SmoothPoincare.Master3.RealTime.negativeHalfSpinAction_right_mul,
+SmoothPoincare.Master3.RealTime.gradedHalfSpinAction_one,
+SmoothPoincare.Master3.RealTime.gradedHalfSpinAction_mul,
+SmoothPoincare.Master3.RealTime.gradedHalfSpinAction_neg_pair,
+SmoothPoincare.Master3.RealTime.negativeFrameClifford_eq_quaternion,
+SmoothPoincare.Master3.RealTime.positiveFrameClifford_eq_neg_star_quaternion,
+SmoothPoincare.Master3.RealTime.gradedSpinClifford_intertwines_halfSpinAction}
+\leanok
+On the quaternion model $(l,r)$ covers the rotation $v\mapsto lvr^{-1}$.
+Left multiplication by $l$ and $r$ on the positive and negative halves
+preserves their norms, commutes with right multiplication, and
+intertwines the graded Clifford action under this rotation.
+\end{lemma}
+\begin{proof}
+\leanok
+On the two components Clifford multiplication is left multiplication by
+$v$ from the negative half and by $-\bar v$ from the positive half.
+Use quaternion associativity and the unit norm of both factors.
+\end{proof}
+
+\begin{lemma}[Oriented orthonormal frames through a prescribed basis]\label{m3:ms-ordinary}
+\uses{m3:spin-host}
+\lean{SmoothPoincare.Master3.RealTime.changeFrame_spin_mem,
+SmoothPoincare.Master3.RealTime.exists_changeFrame_spin_eq,
+SmoothPoincare.Master3.RealTime.exists_smoothLocalMetricFrame,
+SmoothPoincare.Master3.RealTime.metricRotation_coefficient,
+SmoothPoincare.Master3.RealTime.contMDiff_spinAction_of_metricFrames}
+\leanok
+For each smooth positive metric on the fixed oriented carrier and each oriented
+orthonormal frame there is a smooth local ordinary section through that frame.
+The quaternion rotations act transitively on each oriented metric frame fiber.
+Their matrix entries between two smooth sections are the metric pairings of the
+two sets of tangent columns.
+\end{lemma}
+\begin{proof}
+\leanok
+Use metric Gram--Schmidt and the positive determinant locus. In a reference
+orthonormal basis a positive change of orthonormal frame is a determinant-one
+isometry. The quaternion projection represents every such isometry.
+\end{proof}
+
+\begin{lemma}[The marked right spin action]\label{m3:ms-right}
+\uses{m3:ms-ordinary,m3:normal-turn}
+\lean{SmoothPoincare.Master3.Cap.changeFrame_identity,
+SmoothPoincare.Master3.Cap.changeFrame_fullTurn,
+SmoothPoincare.Master3.RealTime.markedSpinRotation,
+SmoothPoincare.Master3.RealTime.markedSpinRotation_one,
+SmoothPoincare.Master3.RealTime.markedSpinRotation_projection,
+SmoothPoincare.Master3.RealTime.markedSpinRotation_mul,
+SmoothPoincare.Master3.RealTime.continuous_markedSpinRotation,
+SmoothPoincare.Master3.RealTime.markedSpinRotation_central_ne,
+SmoothPoincare.Master3.RealTime.metricSpinRotate,
+SmoothPoincare.Master3.RealTime.metricSpinRotate_projection,
+SmoothPoincare.Master3.RealTime.metricSpinRotate_one,
+SmoothPoincare.Master3.RealTime.metricSpinRotate_mul,
+SmoothPoincare.Master3.RealTime.continuous_metricSpinRotate,
+SmoothPoincare.Master3.RealTime.metricSpinRotate_injective,
+SmoothPoincare.Master3.RealTime.existsUnique_metricSpinRotate,
+SmoothPoincare.Master3.RealTime.markedSpinTransition,
+SmoothPoincare.Master3.RealTime.markedSpinTransition_spec,
+SmoothPoincare.Master3.RealTime.markedSpinTransition_cocycle}
+\leanok
+In the given spin cover each lifted frame admits a jointly continuous right
+quaternion-pair action with its specified tangent-frame projection.
+The simultaneous minus exchanges the marked sheets. On each metric fiber the
+action is simply transitive and the marked division between continuous
+sections is continuous.
+\end{lemma}
+\begin{proof}
+\leanok
+Lift the orbit through the given sheet from the simply connected spin group.
+Use uniqueness for multiplication and the actual full-turn monodromy for the
+central element. The graph of signed division is closed, and its range lies
+in the compact quaternion group.
+\end{proof}
+
+\begin{lemma}[Smooth principal charts on the marked metric cover]\label{m3:ms-charts}
+\uses{m3:ms-right,m3:ms-half-spin-frame}
+\lean{SmoothPoincare.Master3.RealTime.contMDiffAt_spinPair_components,
+SmoothPoincare.Master3.RealTime.unitQuaternionFinrank,
+SmoothPoincare.Master3.RealTime.spinPairModel,
+SmoothPoincare.Master3.RealTime.contMDiff_unitQuaternion_of_coe,
+SmoothPoincare.Master3.RealTime.contMDiff_spinPair_of_components,
+SmoothPoincare.Master3.RealTime.unitQuaternionLieGroup,
+SmoothPoincare.Master3.RealTime.contMDiff_spinPair_mul,
+SmoothPoincare.Master3.RealTime.contMDiff_spinPair_inv,
+SmoothPoincare.Master3.RealTime.metricSpinBase,
+SmoothPoincare.Master3.RealTime.metricSpinBase_rotate,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection,
+SmoothPoincare.Master3.RealTime.exists_markedMetricSection_through,
+SmoothPoincare.Master3.RealTime.exists_markedMetricSection,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.chart,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.chart_symm_val,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.restrict,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition_spec,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition_projection,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.contMDiff_transition,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.chart_change,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.contMDiff_chart_change,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition_cocycle,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition_self,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition_reverse,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.transition_clifford}
+\leanok
+The original carrier is covered by domains with equivariant product charts
+for its actual metric spin frames. On the overlap of sections $a,b$ the change
+from $b$ to $a$ is $(x,p)\mapsto(x,k_{ab}(x)p)$, smooth jointly in $x,p$ for
+the product three-sphere Lie model. It satisfies $a k_{ab}=b$ on the given
+cover, $k_{ab} k_{bc}=k_{ac}$ on triple intersections, and intertwines
+Clifford multiplication for the two chiralities.
+\end{lemma}
+\begin{proof}
+\leanok
+Lift the local ordinary section through the specified sheet. The signed
+division is continuous and its rotation matrix is smooth. Translate the pair
+to the identity at a chosen point and recover the left factor by normalizing
+$\sum_v R(v)\bar v$ over the four quaternion basis vectors. The image of one
+recovers the right factor. Uniqueness of marked coordinates proves the cocycle.
+\end{proof}
+
+\begin{lemma}[Native principal bundle on the original marked fibers]\label{m3:ms-left}
+\uses{m3:ms-charts}
+\lean{SmoothPoincare.Master3.RealTime.MetricSpinFiber,
+SmoothPoincare.Master3.RealTime.metricSpinFiberTorsor,
+SmoothPoincare.Master3.RealTime.metricSpinFiber_smul_val,
+SmoothPoincare.Master3.RealTime.metricSpinFiberTotalTopology,
+SmoothPoincare.Master3.RealTime.metricSpinTotalHomeomorph,
+SmoothPoincare.Master3.RealTime.metricSpinTotalHomeomorph_apply,
+SmoothPoincare.Master3.RealTime.metricSpinTotalHomeomorph_base,
+SmoothPoincare.Master3.RealTime.metricSpinTotalHomeomorph_symm_proj,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.principalChart,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.principalChart_fst,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.principalChart_snd,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.principalChart_symm_val,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.trivialization,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.trivialization_baseSet,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.trivialization_apply,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.trivialization_symm_actual,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.trivialization_smul,
+SmoothPoincare.Master3.RealTime.metricSpinFiberBundle,
+SmoothPoincare.Master3.RealTime.metricSpin_mem_trivializationAtlas_iff,
+SmoothPoincare.Master3.RealTime.metricSpinIsPrincipalBundle,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.mem_trivializationAtlas}
+\leanok
+The fiber over $x$ consists of the marked metric spin frames above $x$.
+The total space is homeomorphic over the base to the actual restricted cover.
+Inverse right rotation makes each fiber a left torsor, and the local charts
+give a principal fiber bundle in the pinned left-action convention.
+\end{lemma}
+\begin{proof}
+\leanok
+Invert the quaternion coordinate of each right principal chart. The
+resulting coordinate of a left translate by $p$ is left multiplication by
+$p$. These trivializations cover the base.
+\end{proof}
+
+\begin{lemma}[Smooth associated half-spin bundles]\label{m3:ms-halves}
+\uses{m3:ms-left,m3:ms-half-spin-frame}
+\lean{SmoothPoincare.Master3.RealTime.positiveHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.negativeHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.positiveHalfSpinRepresentation_apply,
+SmoothPoincare.Master3.RealTime.negativeHalfSpinRepresentation_apply,
+SmoothPoincare.Master3.RealTime.contMDiff_positiveHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.contMDiff_negativeHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.positiveHalfSpinRepresentation_inner,
+SmoothPoincare.Master3.RealTime.negativeHalfSpinRepresentation_inner,
+SmoothPoincare.Master3.RealTime.complexHalfSpinCoordinates,
+SmoothPoincare.Master3.RealTime.complexHalfSpinCoordinates_apply,
+SmoothPoincare.Master3.RealTime.complexHalfSpinCoordinates_symm_apply,
+SmoothPoincare.Master3.RealTime.complexHalfSpinCoordinates_right_axisI,
+SmoothPoincare.Master3.RealTime.positiveComplexHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.negativeComplexHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.positiveComplexHalfSpinRepresentation_apply,
+SmoothPoincare.Master3.RealTime.negativeComplexHalfSpinRepresentation_apply,
+SmoothPoincare.Master3.RealTime.contMDiff_positiveComplexHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.contMDiff_negativeComplexHalfSpinRepresentation,
+SmoothPoincare.Master3.RealTime.positiveComplexHalfSpinRepresentation_inner,
+SmoothPoincare.Master3.RealTime.negativeComplexHalfSpinRepresentation_inner,
+SmoothPoincare.Master3.RealTime.positiveComplexHalfSpinRepresentation_complex_smul,
+SmoothPoincare.Master3.RealTime.negativeComplexHalfSpinRepresentation_complex_smul,
+SmoothPoincare.Master3.RealTime.positiveComplexHalfSpinRepresentation_complex_inner,
+SmoothPoincare.Master3.RealTime.negativeComplexHalfSpinRepresentation_complex_inner,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.principalSection_val,
+SmoothPoincare.Master3.RealTime.MarkedMetricSection.principalSection_sdiv,
+SmoothPoincare.Master3.RealTime.metricSpinAtlas_smooth_sdiv,
+SmoothPoincare.Master3.RealTime.metricSpinAssociatedFiber,
+SmoothPoincare.Master3.RealTime.metricSpinAssociatedTopology,
+SmoothPoincare.Master3.RealTime.metricSpinAssociatedFiberBundle,
+SmoothPoincare.Master3.RealTime.metricSpinAssociatedVectorBundle,
+SmoothPoincare.Master3.RealTime.metricSpinAssociatedSmooth,
+SmoothPoincare.Master3.RealTime.metricSpinAssociatedMetric}
+\leanok
+The two quaternion factors act by left multiplication and define smooth
+orthogonal representations. Writing $q=z+jw$ identifies each with the
+underlying real space of $\mathbb C^2$, with right multiplication by $i$
+giving its complex structure. The associated bundles on the original marked
+fibers have smooth transitions and the descended invariant metric.
+\end{lemma}
+\begin{proof}
+\leanok
+Conjugate left multiplication by the real isometry $q\mapsto (z,w)$.
+The native section division is $k_{ab}^{-1}$, smooth on the whole overlap.
+Apply the associated vector bundle and associated Riemannian metric
+constructions to the verified principal atlas.
+\end{proof}
+
+\begin{lemma}[Physical normalized pairs and their curvature infimum]\label{m3:ms-domain}
+\uses{m3:ms-halves,m3:ms-unit-section,m3:ms-metric-cost}
+\lean{SmoothPoincare.Master3.PositiveMetricHalfSpinFiber,
+SmoothPoincare.Master3.positiveMetricHalfSpinTopology,
+SmoothPoincare.Master3.positiveMetricHalfSpinFiberBundle,
+SmoothPoincare.Master3.positiveMetricHalfSpinVectorBundle,
+SmoothPoincare.Master3.positiveMetricHalfSpinSmooth,
+SmoothPoincare.Master3.positiveMetricHalfSpinMetric,
+SmoothPoincare.Master3.positiveMetricHalfSpinNormedAddCommGroup,
+SmoothPoincare.Master3.positiveMetricHalfSpinNormedSpace,
+SmoothPoincare.Master3.positiveMetricHalfSpin_norm_eq,
+SmoothPoincare.Master3.positiveMetricHalfSpin_norm_eq_evaluation,
+SmoothPoincare.Master3.continuous_positiveMetricHalfSpin_norm,
+SmoothPoincare.Master3.exists_unitPositiveMetricHalfSpinSection_tsupport_subset,
+SmoothPoincare.Master3.NormalizedMetricSpinorPair,
+SmoothPoincare.Master3.normalizedMetricSpinorPair_fst_surjective,
+SmoothPoincare.Master3.exists_normalizedPair_over_metric,
+SmoothPoincare.Master3.normalizedMetricSpinorPair_curvatureCostInf}
+\leanok
+For every normalized metric on the given spin carrier there is a smooth
+positive half-spinor of unit $L^2(g)$ norm supported in any prescribed
+neighborhood of a point. The infimum of the intrinsic trace-free Ricci
+cost over these unrestricted pairs equals its infimum over all normalized
+metrics.
+\end{lemma}
+\begin{proof}
+\leanok
+The descended norm equals evaluation in every marked frame and is continuous
+on the total bundle. Normalize the chart-supported section in the Riemannian
+volume of $g$. The resulting projection onto normalized metrics is surjective.
+\end{proof}
+
+\begin{lemma}[Conformal curvature subtraction with equal Euler integrals]\label{m3:ms-euler-subtraction}
+\uses{m3:ms-metric-cost}
+\lean{SmoothPoincare.Master3.conformalRicciCostDifference_log,
+SmoothPoincare.Master3.conformalRicciCostDifference}
+\leanok
+Suppose $b,g$ are normalized metrics on the carrier,
+$g=(Af)^2 b$ for smooth $f>0$ and constant $A>0$, and the integrals
+of their intrinsic Euler densities agree in their respective measures.
+With $\Delta_b=\operatorname{div}_b\nabla_b$,
+\[
+  12(C(g)-C(b))=\int_M[(R_b-6\Delta_b f/f)^2-R_b^2]\,dV_b .
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+Conformal scaling cancels the weights of both Weyl operator squares
+against the volume factor. In the Euler density the remaining terms
+are $R^2/24$ and $-|\operatorname{Ric}^\circ|^2/2$. Subtract their
+integrals and apply the conformal scalar formula with logarithmic factor
+$\log A+\log f$. The constant drops out of both derivative terms.
+\end{proof}
+
+\begin{definition}[Abstract values and recovery]\label{m3:ms-abstract-values}
+\lean{SmoothPoincare.Master3.curvatureCostInf,
+SmoothPoincare.Master3.sublevelCostValues,
+SmoothPoincare.Master3.sublevelCost,
+SmoothPoincare.Master3.smallDefectCost,
+SmoothPoincare.Master3.penalizedInf,
+SmoothPoincare.Master3.SmallDefectRecovery}
+\leanok
+On a nonempty type $A$ put $c=\inf C(A)$,
+$m_s=\inf C(\{F\le s\})$, $m=\sup_{s>0}m_s$, and
+$I(\varepsilon)=\inf_A(F+\varepsilon C)$.
+Recovery with budget $D$ means that for every $a\in A$ and $s,\eta>0$
+there is $q\in A$ with $F(q)\le s$ and $C(q)\le C(a)+D+\eta$.
+\end{definition}
+
+\begin{lemma}[Projection and background trials]\label{m3:ms-recovery-bridge}
+\uses{m3:ms-abstract-values}
+\lean{SmoothPoincare.Master3.curvatureCostInf_comp_of_surjective,
+SmoothPoincare.Master3.smallDefectRecovery_of_background_trials}
+\leanok
+An onto projection $\pi:A\to B$ preserves the unrestricted infimum
+of a cost pulled back from $B$. If each $b\in B$ has a sequence
+with $F(q_j)\to0$ and $C(\pi q_j)\to C(b)+D$, then
+$F,C\circ\pi$ satisfy recovery.
+\end{lemma}
+\begin{proof}
+\leanok
+Surjectivity identifies the two ranges. The two strict upper tests
+eventually hold at a common index of the trial at $\pi(a)$.
+\end{proof}
+
+\begin{lemma}[Cost on positive defect sublevels]\label{m3:ms-sublevels}
+\uses{m3:ms-abstract-values}
+\lean{SmoothPoincare.Master3.sublevelCostValues_nonempty,
+SmoothPoincare.Master3.sublevelCostValues_bddBelow,
+SmoothPoincare.Master3.penalizedCostValues_bddBelow,
+SmoothPoincare.Master3.sublevelCost_antitoneOn,
+SmoothPoincare.Master3.curvatureCostInf_le_sublevelCost,
+SmoothPoincare.Master3.sublevelCost_le_recoveryCost,
+SmoothPoincare.Master3.sublevelCost_le_curvatureCostInf_add,
+SmoothPoincare.Master3.smallDefectCostValues_bddAbove,
+SmoothPoincare.Master3.sublevelCost_le_smallDefectCost,
+SmoothPoincare.Master3.sublevelCost_tendsto,
+SmoothPoincare.Master3.smallDefectCost_bounds}
+\leanok
+Suppose $C\ge0$ and recovery holds. Positive sublevels are nonempty,
+$m_s$ is antitone there, $m_s\to m$ as $s\to0^+$,
+and $c\le m\le c+D$.
+\end{lemma}
+\begin{proof}
+\leanok
+Each sublevel has lower bound zero. Recovery gives $m_s\le C(a)+D$
+for every $a$ by sending the tolerance to zero. Take the infimum over
+$a$ and then the positive-threshold supremum. Monotonicity gives
+the right-hand limit.
+\end{proof}
+
+\begin{lemma}[Penalized slope with recovery]\label{m3:ms-abstract-slope}
+\uses{m3:ms-sublevels}
+\lean{SmoothPoincare.Master3.curvatureCost_and_scaledDefect_tendsto,
+SmoothPoincare.Master3.exists_penalizedApproximation,
+SmoothPoincare.Master3.penalizedInf_div_tendsto}
+\leanok
+Suppose $F,C\ge0$ and recovery holds.
+Then $I(\varepsilon)/\varepsilon\to m$ on the positive right filter.
+For every positive null sequence $\varepsilon_j$ and every sequence
+satisfying $F(q_j)+\varepsilon_j C(q_j)\le I(\varepsilon_j)+e_j$
+eventually, with $e_j/\varepsilon_j\to0$, one has $C(q_j)\to m$
+and $F(q_j)/\varepsilon_j\to0$. Quadratic-tolerance approximants exist.
+\end{lemma}
+\begin{proof}
+\leanok
+Use the $\varepsilon^2$ sublevel to get $I(\varepsilon)/\varepsilon
+\le m+2\varepsilon$. Nonnegativity bounds the cost from above along the
+given sequence and forces $F(q_j)\to0$. Eventual membership in every
+positive sublevel gives the matching lower bound. Subtract the cost to
+bound the scaled defect, and take quadratic-tolerance approximants to
+get the lower value slope.
+\end{proof}
+
 \begin{definition}[Normalized pairs and their two costs]\label{m3:normalized-pair-cost}
+\uses{m3:ms-domain,m3:ms-charts}
 On a closed connected oriented smooth spin four-manifold fix its spin
 structure and $V=8\pi^2/3$. An admissible pair consists of a smooth
 Riemannian metric of volume $V$ and a smooth untwisted positive
@@ -16,7 +411,7 @@ normalizing a nonzero section supported inside a trivializing ball.
 \end{definition}
 
 \begin{proposition}[Recovery in a normal chart]\label{m3:normal-chart-recovery}
-\uses{m3:normalized-pair-cost}
+\uses{m3:normalized-pair-cost,m3:ms-euler-subtraction}
 For each smooth background $b$ of volume $V$, choose a normal ball.
 The cut-off inflation $f_r=1+\theta r/(r^2+\rho^2)$, its volume
 normalizer $A_r$, and the normalized cut-off spinor of the wide-neck
@@ -29,7 +424,7 @@ diffeomorphic pullbacks.
 \end{proposition}
 
 \begin{proposition}[Unrestricted slope and near-minimizers]\label{m3:variational-curvature-cost}
-\uses{m3:normalized-pair-cost,m3:normal-chart-recovery}
+\uses{m3:normalized-pair-cost,m3:normal-chart-recovery,m3:ms-recovery-bridge,m3:ms-abstract-slope}
 Take the infima over all smooth normalized metrics or pairs on this carrier.
 \[
  c_M=\inf_g C(g),\qquad m_M=\lim_{s\downarrow0}\inf_{F\le s}C,\qquad

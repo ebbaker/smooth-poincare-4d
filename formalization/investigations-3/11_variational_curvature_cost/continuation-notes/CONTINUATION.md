@@ -1,5 +1,7 @@
 # Continue with the positive defect sublevels
 
+**After activation.** [Current branch progress](../research-progress/REGISTER.md) · [M2 handoff](../../continuation-notes/05_AFTER_MARKED_SPIN_ATLAS.md). The opening packet below is retained as issued.
+
 4 December 2026 (America/New_York). Prepared for Edward B. Baker III with OpenAI Codex at `d47e08f55576`. Actual serving model and effort unavailable. The setup identifies the unrestricted proposition and its geometric dependencies. [Sole live register](../research-progress/REGISTER.md) · [Parent set 03](../../research-plan/03_PLAN.md)
 
 | Routing at setup | Reason and output |
