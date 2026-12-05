@@ -9,3 +9,5 @@
 | `Pachner1991ElementaryShellings` | Moves between triangulations of PL-homeomorphic manifolds | Not opened here; abstract recorded by 09/02 | CEN-E05 |
 | `Burke2025PracticalSoftware` | Software for triangulating and simplifying four-manifolds | Not opened here; recorded by 09/02 | CEN-E02 |
 | `Gompf2010MoreCappellShaneson` | The theorem that settles the Cappell–Shaneson pair used for \(Q\) | Abstract and excerpts | CEN-E03, with FTK-E04 |
+
+4 December 2026, M3-E17/E20. Faber–Murphy §1 (1) fixes the input, and Burke–Burton–Spreer §2.1 gives the facet and link conventions. Their §5 cut-open object is a separate test. The [two cone disks](../notes/02_E20_TWO_BASED_CONE_DISKS.md) use He–Sedgwick–Spreer, Example 15, for the edge knot types. [Canonical source receipt](../../../../references/README.md#edge-knots-in-a-vertex-link-of-census-q)

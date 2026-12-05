@@ -15,6 +15,8 @@ The tables name targets in namespace `SmoothPoincare.Master3.RealTime`. File ste
 
 ### Round spectral problem
 
+At M2, child 09 supplies the frame velocity, the continuous symmetric frame lift and the metric half-density derivative to B02. The handoff specifies the actual chiral bundle data needed to join them before E02 can accept the geometric partial map. Child E01 also supplies the smooth-test implication at a given zero. [Checked substatements and remaining hypotheses](../09_dirac_twistor_evolution/notes/01_RTS_B01_B02_ROUND_COMPARISON.md)
+
 | Parent task | Paper passage → blueprint label | Intended output, dependency and completion check |
 | --- | --- | --- |
 | F3-RTD-B01 | Parent `rt:gap`, gap note §1 → `m3:rtd-rayleigh` | Decide how the constrained real space, graph closure, kernel as a subspace of the ambient space and form-domain unit sphere are represented. Compare the pinned Mathlib partial-linear-map graph/adjoint API with a direct set of squared residuals. Freeze E01's declaration, recording which analytic facts it actually consumes. |

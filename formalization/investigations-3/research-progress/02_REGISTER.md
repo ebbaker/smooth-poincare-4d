@@ -1,5 +1,7 @@
 # 02 · Real-time dynamics formalization register
 
+**F3-RTD-M2 · Round comparison, 4 December 2026.** For a supplied double cover, Lean lifts the symmetric change of round frames over the identity. For supplied unitary fiber comparisons on smooth sections it proves the half-density norm integral and the trace-quarter derivative using the actual metric volume ratio. The first missing bundle operation for (1) is the marked smooth principal spin reduction and its equivariant action on positive spinors. [09 decision](../09_dirac_twistor_evolution/notes/01_RTS_B01_B02_ROUND_COMPARISON.md) · [09 returns](../09_dirac_twistor_evolution/research-progress/REGISTER.md#m2-proof-returns) · [Public replay](handoffs/F3_RTD_M2_PUBLIC_CHECK.lean)
+
 **F3-RTD-M1 · Active, 4 December 2026.** Lean checks the transverse-infimum implication and the characterization of every closed-kernel vector by graph convergence from the core. Branch 07 separately checks the scalar Weyl shear coefficient. The next round dependency is the symmetric-frame half-density comparison in 09, followed by identification and closure of the geometric operator. [Domain and exact E01 type](../notes/F3_RTD_B01_TRANSVERSE_GAP.md) · [Public replay](handoffs/F3_RTD_M1_PUBLIC_CHECK.lean) · [Resume the round comparison](../continuation-notes/02_REAL_TIME_DYNAMICS.md)
 
 **F3-RTD-M0 · Setup, 4 December 2026.** Six equation owners and their proof targets were assigned. Setup accepted zero new Lean declarations. [Versioned overview](../research-overview/02_OVERVIEW.md) · [Proof plan](../research-plan/02_PLAN.md) · [Scientific register](../../../papers/investigations-3/06_real_time_dynamics/research-progress/REGISTER.md)
@@ -10,7 +12,7 @@ This is the sole live register for **F3-RTD**. Child leads own their local tasks
 | --- | --- | --- |
 | F3-RTD-B01 | Frozen at M1 | The domain subtype uses the ambient kinetic norm and the orthogonal complement of the partial map’s entire kernel in the source. [Domain, pairing, graph core and E01 type](../notes/F3_RTD_B01_TRANSVERSE_GAP.md) |
 | F3-RTD-E01 | Checked at M1 | `transverseInf_eq_zero_of_sequence` takes an actual sequence of transverse unit vectors. The controls below test a nontrivial kernel. |
-| F3-RTD-B02 | Awaiting 09’s round spin comparison | B01 supplies the target. The first missing geometric operation is the symmetric-frame spin lift along the varying metric and its half-density action on positive sections. [09 plan, F3-RTS-B02](../09_dirac_twistor_evolution/research-plan/PLAN.md) |
+| F3-RTD-B02 | Compared through M2 | The symmetric frame change and its continuous lift are typed on the fixed outward round host. The section derivative needs the principal spin reduction to supply the actual positive-spinor family and equivariant comparison. [09 decision and chart construction to resume](../09_dirac_twistor_evolution/notes/01_RTS_B01_B02_ROUND_COMPARISON.md#first-missing-bundle-operation-for-1) |
 | F3-RTD-E02 | Awaiting B02 | The full curved round residual derivative, dense constrained smooth core and verified graph closure. |
 | F3-RTD-E02.graph | Checked at M1 | `mem_ker_closure_iff_exists_sequence`, assuming closability of the supplied partial map. E02 still owns the geometric identification and closability proof. |
 | F3-RTD-E02a | Awaiting E02 | Two exact weighted shell integrals for the chosen round pair. |
@@ -24,6 +26,28 @@ This is the sole live register for **F3-RTD**. Child leads own their local tasks
 | F3-RTD-E04a | Reserved after B04 and the conformal rest family | Nearby inequivalent rest pairs separated by curvature oscillation. |
 | F3-RTD-E04b | Reserved after B04 and spectral suppliers | Strong graph-norm limit for each finite-energy datum. |
 | F3-RTD-E04c | Awaiting B04, E02c and the energy solution | Failure of uniform transverse decay at the chosen pair. |
+
+## M2 verification
+
+For Edward B. Baker III with OpenAI Codex, 4 December 2026. The selected lead ran `gpt-6.2-astra` / ultra at checkout `1c7c4dc8b301`. Branch 09 owns the [frozen packet returns, types and source links](../09_dirac_twistor_evolution/research-progress/REGISTER.md#m2-proof-returns). Its E01 now derives the pointwise trace from smooth centered tests and eliminates the residual at a supplied zero. The geometric critical-pair theorem still needs the normalized conformal variation and a compulsory spinor zero.
+
+For (1), the unweighted frame derivative is the half-density velocity minus one quarter of the metric trace times the initial spinor. The missing principal atlas, compatible chiral action and spin connection prevent identifying (1) as a linear partial map on the marked geometric core. E02 retains density of all constrained smooth pairs and closability into the real Clifford-trace-free target. M1's abstract graph lemma has no geometric instantiation yet. E02a–c retain (5) for the actual shell norms, (7) for every closed-kernel vector, and the construction of the kinetically normalized transverse sequence. [Exact representation and continuation](../09_dirac_twistor_evolution/notes/01_RTS_B01_B02_ROUND_COMPARISON.md)
+
+### Public import
+
+From `formalization/`, `lake build` passed with 13,185 jobs. The [M2 replay](handoffs/F3_RTD_M2_PUBLIC_CHECK.lean) imports only `SmoothPoincare` and exposes all 41 new declarations from 14 modules. The four topological frame-lift properties and the section comparison can be used through that import.
+
+### Theorem types
+
+`lake env lean investigations-3/research-progress/handoffs/F3_RTD_M2_PUBLIC_CHECK.lean` passed. In the frame-lift type the round spin cover and joint Gram continuity are arguments. In the smooth-section derivative type the metric weight is computed, the fiber isometry and unweighted derivative are arguments, and the conclusion is a derivative at each fixed point. The replay checks the original sphere carrier by definitional equality and specializes the derivative at a spinor zero.
+
+### Axioms
+
+`#print axioms` on each of the 41 declarations reported exactly `[propext, Classical.choice, Quot.sound]`.
+
+### Blueprint and repository checks
+
+`make -C formalization/blueprint-3` rebuilt the print and web editions. The PDF contains the four new lemmas. The rendered dependency graph marks their statements and proofs checked, with edges to the open critical-pair and round-operator claims. The shell, full-kernel pairing and round-gap nodes also remain open. The repository hygiene check and the scoped whitespace check passed. [Blueprint source](../../blueprint-3/src/real_time_dynamics.tex)
 
 ## M1 verification
 

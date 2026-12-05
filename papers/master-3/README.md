@@ -5,6 +5,8 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 | Start here | What it supplies |
 | --- | --- |
 | [03 · Geometric descent overview](research-overview/03_OVERVIEW.md) | How recognition on a capped region could justify a smaller presentation of the same smooth four-sphere. |
+| [03 · Native cut, refinement and selector assessment](reviews/01_SET_03_NATIVE_SELECTION.md) | Fourteen native exclusions on Q, the relative price, and a constructive stopping rule for stacked four-spheres. |
+| [03 · After the Q test](continuation-notes/04_AFTER_NATIVE_Q_20261204.md) | The necessary six-cell predecessor, marked return and current crosswalk. |
 | [03 · Research plan](research-plan/03_PLAN.md) | A marked stellar calibration, a native census test, and comparison with the two prism belts. |
 | [03 · Progress register](research-progress/03_PROGRESS.md) | Sole live master status, inherited results, competing predictions and next decision. |
 | [03 · Sustained-research prompt](continuation-notes/03_GEOMETRIC_DESCENT_20261204.md) | Activate the joint program with its original markings and bounded checks. |

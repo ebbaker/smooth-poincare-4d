@@ -8,7 +8,7 @@ This series supports Edward B. Baker III’s [third master](../../papers/master-
 
 **Set 02** formalizes the [real-time dynamics investigation](../../papers/investigations-3/06_real_time_dynamics/README.md). The parent owns recognition on the original carrier and the linearized twistor dynamics. Its six children own the equation-specific targets.
 
-[02 overview](research-overview/02_OVERVIEW.md) · [02 plan](research-plan/02_PLAN.md) · [02 progress](research-progress/02_REGISTER.md) · [Continue from F3-RTD-M1](continuation-notes/02_REAL_TIME_DYNAMICS.md)
+[02 overview](research-overview/02_OVERVIEW.md) · [02 plan](research-plan/02_PLAN.md) · [02 progress](research-progress/02_REGISTER.md) · [Continue from F3-RTD-M2](continuation-notes/02_REAL_TIME_DYNAMICS.md)
 
 - [05 · Punctured hypercomplex waves](05_punctured_hypercomplex_waves/README.md)
 - [06 · Two-puncture form flows](06_two_puncture_form_flows/README.md)

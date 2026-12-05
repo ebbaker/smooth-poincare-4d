@@ -2,7 +2,7 @@
   {
     "title": "Test RTD-B04 spectral gap",
     "create_time": 1796420554.684,
-    "update_time": 1796423544.904,
+    "update_time": 1796432405.623,
     "mapping": {
       "root": {
         "id": "root",
@@ -518,10 +518,214 @@
           "recipient": "all"
         },
         "parent": "msg_06c54056fd53ed5c016b133f094db887d284d8a6ea702e10dc",
+        "children": [
+          "01a243ac-1dea-7680-9bdf-b3b09f8e9ab9"
+        ]
+      },
+      "01a243ac-1dea-7680-9bdf-b3b09f8e9ab9": {
+        "id": "01a243ac-1dea-7680-9bdf-b3b09f8e9ab9",
+        "message": {
+          "id": "01a243ac-1dea-7680-9bdf-b3b09f8e9ab9",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796431683.052,
+          "update_time": 1796431683.052,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "I activated it, but just wondering, does it seem like the Dirac-twistor recognition will be a useful tool for this program? Does it show promise over other methods?\n"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a243ac-1d7f-77a2-8465-da5f8d913c40",
+            "phase": null,
+            "created_at_utc": "2026-12-05T00:48:03.052Z",
+            "completed_at_utc": "2026-12-05T00:48:03.052Z",
+            "created_at_local": "2026-12-04T19:48:03.052-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_06c54056fd53ed5c016b133f6ff68087d2ad02deb9b9233366",
+        "children": [
+          "msg_06c54056fd53ed5c016b135f47d3cc87d2989cde92893e5530"
+        ]
+      },
+      "msg_06c54056fd53ed5c016b135f47d3cc87d2989cde92893e5530": {
+        "id": "msg_06c54056fd53ed5c016b135f47d3cc87d2989cde92893e5530",
+        "message": {
+          "id": "msg_06c54056fd53ed5c016b135f47d3cc87d2989cde92893e5530",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796431687.863,
+          "update_time": 1796431689.23,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "I’ll check what the activated program has found so far and compare what the spinor, two-form, and topological methods each need on the same capped region."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a243ac-1d7f-77a2-8465-da5f8d913c40",
+            "phase": "commentary",
+            "created_at_utc": "2026-12-05T00:48:07.863Z",
+            "completed_at_utc": "2026-12-05T00:48:09.230Z",
+            "created_at_local": "2026-12-04T19:48:07.863-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "01a243ac-1dea-7680-9bdf-b3b09f8e9ab9",
+        "children": [
+          "msg_06c54056fd53ed5c016b135f78867c87d2b56e69e5e175b074"
+        ]
+      },
+      "msg_06c54056fd53ed5c016b135f78867c87d2b56e69e5e175b074": {
+        "id": "msg_06c54056fd53ed5c016b135f78867c87d2b56e69e5e175b074",
+        "message": {
+          "id": "msg_06c54056fd53ed5c016b135f78867c87d2b56e69e5e175b074",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796431736.587,
+          "update_time": 1796431758.066,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "**Yes. I’d keep Dirac–twistor recognition as a way to finish a difficult case. For finding the next descent move, I’d currently give direct topology priority.**\n\nThe spinor method has a distinctive advantage. On a smooth homotopy four-sphere, every positive half-spinor has a zero. The child manuscript uses that fact to show that if a smooth normalized metric–spinor pair is stationary under volume-preserving conformal variations, its twistor defect vanishes *everywhere*. The metric is then conformally round. So a construction on a capped region could recognize its smooth type by proving stationarity, even before anyone has found an explicit sequence of simplifying moves. [Stationarity argument](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/manuscript/inertial_twistor_energy.tex:196)\n\nThe difficulty is **attaining** that stationary pair. Spinor concentration can drive the normalized defect arbitrarily close to zero in every conformal class. Even at the round solution, the finite-energy linearization has no uniform transverse gap. Smooth nonlinear existence near the moving zero, compactness on marked late intervals, and construction on an unknown smooth type remain separate open steps. That makes a small computed defect weak evidence for recognition. [Concentration theorem](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-1/03_first_order_twistor/02_dirac_and_twistor_spinors/manuscript/dirac_twistor_and_yamabe_rigidity.tex:375) · [Round countersequence](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-3/06_real_time_dynamics/notes/01_RTD_B04_ZERO_TRANSVERSE_GAP_20261204.md) · [Moving-zero result](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-3/06_real_time_dynamics/research-progress/handoffs/16_FROM_RTS_MOVING_SIMPLE_ZERO_20261204.md)\n\nFor the **current descent test**, direct topology already gives the marked boundary map and the ten-to-six saving on the calibration. The two-puncture form method also fits the refined census example more naturally so far: the cut supplies two charts in which its inequalities can be tested. Closed spinor recognition would still owe the relative boundary identification and the final cell count. [Calibration replay](/Users/ebbaker/Documents/smooth-poincare-4d/papers/master-3/research-progress/handoffs/03_E16_STELLAR_REPLAY.md) · [Refined census test](/Users/ebbaker/Documents/smooth-poincare-4d/papers/master-3/research-progress/handoffs/05_ISSUE_E18_REFINED_Q_FORMS.md)\n\n**What would change my ranking** is a metric dictated by the gluing itself, together with spinor data that match across its collar. There’s a quick first test on such a metric: compute its self-dual Weyl curvature \\(W^+\\) at the seam. One nonzero value rules out a positive twistor throughout that conformal class, while an integral curvature-pinching criterion can still tolerate it. If the gluing instead forces the needed spinor compatibility, that would be the first concrete reason to favor Dirac–twistor recognition on that family. [Twistor integrability](https://dml.cz/bitstream/handle/10338.dmlcz/701462/WSGP_09-1989-1_7.pdf#page=5) · [Curvature-pinching theorem](https://www.numdam.org/item/10.1007/s10240-003-0017-z.pdf#page=3)"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a243ac-1d7f-77a2-8465-da5f8d913c40",
+            "phase": "final_answer",
+            "created_at_utc": "2026-12-05T00:48:56.587Z",
+            "completed_at_utc": "2026-12-05T00:49:18.066Z",
+            "created_at_local": "2026-12-04T19:48:56.587-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_06c54056fd53ed5c016b135f47d3cc87d2989cde92893e5530",
+        "children": [
+          "01a243b5-c1c5-7501-a6de-075d74290799"
+        ]
+      },
+      "01a243b5-c1c5-7501-a6de-075d74290799": {
+        "id": "01a243b5-c1c5-7501-a6de-075d74290799",
+        "message": {
+          "id": "01a243b5-c1c5-7501-a6de-075d74290799",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796432314.822,
+          "update_time": 1796432314.822,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Are there any other children in 06_real_time_dynamics that could also be useful for this purpose? Is there any chance that one could approach this more directly for an arbitrary smooth manifold, without the extra descent argument, or is the descent framework helping a lot?\n"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a243b5-c19d-7fd3-abe2-492c7f78e73f",
+            "phase": null,
+            "created_at_utc": "2026-12-05T00:58:34.822Z",
+            "completed_at_utc": "2026-12-05T00:58:34.822Z",
+            "created_at_local": "2026-12-04T19:58:34.822-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_06c54056fd53ed5c016b135f78867c87d2b56e69e5e175b074",
+        "children": [
+          "msg_06c54056fd53ed5c016b1361c1681887d2948a653de98c2cff"
+        ]
+      },
+      "msg_06c54056fd53ed5c016b1361c1681887d2948a653de98c2cff": {
+        "id": "msg_06c54056fd53ed5c016b1361c1681887d2948a653de98c2cff",
+        "message": {
+          "id": "msg_06c54056fd53ed5c016b1361c1681887d2948a653de98c2cff",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796432321.44,
+          "update_time": 1796432323.112,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "I’ll compare the six children against two questions: which could recognize a whole smooth homotopy sphere directly, and which gain something from working on a marked piece in the descent program."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a243b5-c19d-7fd3-abe2-492c7f78e73f",
+            "phase": "commentary",
+            "created_at_utc": "2026-12-05T00:58:41.440Z",
+            "completed_at_utc": "2026-12-05T00:58:43.112Z",
+            "created_at_local": "2026-12-04T19:58:41.440-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "01a243b5-c1c5-7501-a6de-075d74290799",
+        "children": [
+          "msg_06c54056fd53ed5c016b1361f8ed1087d292a711102d461a26"
+        ]
+      },
+      "msg_06c54056fd53ed5c016b1361f8ed1087d292a711102d461a26": {
+        "id": "msg_06c54056fd53ed5c016b1361f8ed1087d292a711102d461a26",
+        "message": {
+          "id": "msg_06c54056fd53ed5c016b1361f8ed1087d292a711102d461a26",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796432376.955,
+          "update_time": 1796432405.623,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Yes. **I’d give the Weyl-metric child first priority for direct recognition, and the two-puncture forms child first priority when a cut supplies useful geometric data.** Either could, in principle, bypass descent entirely.\n\nFor SPC4, “arbitrary” means starting with **any closed smooth homotopy four-sphere \\(M\\)**, knowing only its topology. A direct proof needs to construct one recognizing geometry on each such \\(M\\). One successful metric, or one successful time slice of one evolution, suffices. Proving that every initial condition flows to the round sphere is a much stronger demand. The open part is constructing that one successful geometry on a manifold whose smooth type is unknown. [RTD overview](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-3/06_real_time_dynamics/research-overview/OVERVIEW.md)\n\n**The Weyl route has the clearest advantage over Dirac–twistor.** It can tolerate some curvature error. On a smooth homotopy four-sphere, a metric with positive Yamabe constant and \\(\\int_M |W^+|^2\\,dV<4\\pi^2\\), in the project’s curvature-operator norm, already recognizes \\(M\\). There is no need to produce an exact spinor or run an evolution indefinitely. The most promising concrete application is to the spherical-host surgeries: the project already constructs positive-scalar-curvature metrics there whose Weyl curvature is confined to the surgery region. That leaves a specific direct question: **can the correctly framed surgery region be built with energy below the threshold?** The known unknot construction meets the bound, while its tube geometry fails on the prism. A new prism collar estimate would therefore add something. [Chang–Gursky–Yang, Theorem A](https://www.numdam.org/item/10.1007/s10240-003-0017-z.pdf#page=3) · [Matched metric and prism obstruction](/Users/ebbaker/Documents/smooth-poincare-4d/papers/master-3/research-progress/handoffs/RETURN_E06.md)\n\n**The two-puncture route has the strongest head start on an arbitrary input.** The project’s relative existence result already supplies a positive exact triple on the twice-punctured manifold with one end calibrated. The missing step is to make that same triple tame the prescribed structures throughout a punctured ball at the other end. The refined census test showed why this is genuinely global: the forms passed both local end tests, yet their square became negative in between. A construction that carries positivity across that intervening region would address the direct problem as well as the descent program. [Two-puncture criterion](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-3/06_real_time_dynamics/02_two_puncture_form_flows/research-overview/OVERVIEW.md) · [Exact census test](/Users/ebbaker/Documents/smooth-poincare-4d/papers/master-3/research-progress/handoffs/06_E18_REFINED_FORMS_REPLAY.md)\n\nThe other three children have more specific obstacles. **One-puncture hypercomplex waves** could recognize \\(M\\) from an integrable triple whose conformal geometry extends smoothly across the original pole. Even the flat linear test shows that decay in value can coexist with failure of high-derivative convergence there. **Yang–Mills** could recognize \\(M\\) at one perfect connection, but the demonstrated crossing starts from a supplied round endpoint. **Expanding Einstein metrics** have the weakest selection mechanism so far: expansion alone permits an arbitrary smooth future boundary metric. [Six-child analytical comparison](/Users/ebbaker/Documents/smooth-poincare-4d/papers/investigations-3/06_real_time_dynamics/research-progress/handoffs/13_RETURN_RTD_SYNTHESIS_20261204.md)\n\n**Descent is helping most where it actually makes the remaining problem smaller.** On stacked triangulated spheres, the program now has a rule that saves four pentachora at each step and reaches the standard root. On the refined census example \\(Q\\), removing one simplex and capping its complement reconstructs \\(Q\\) itself. There, analytic recognition of the cap still carries the full difficulty of recognizing \\(Q\\). My judgment is to keep both routes open: try the whole-manifold Weyl estimate directly when the geometry localizes the curvature, and use descent when a move produces a demonstrably simpler successor. [Master assessment, R11](/Users/ebbaker/Documents/smooth-poincare-4d/papers/master-3/research-progress/03_PROGRESS.md:78)"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "metadata": {
+            "source": "Codex completed public message",
+            "source_turn_id": "01a243b5-c19d-7fd3-abe2-492c7f78e73f",
+            "phase": "final_answer",
+            "created_at_utc": "2026-12-05T00:59:36.955Z",
+            "completed_at_utc": "2026-12-05T01:00:05.623Z",
+            "created_at_local": "2026-12-04T19:59:36.955-05:00"
+          },
+          "recipient": "all"
+        },
+        "parent": "msg_06c54056fd53ed5c016b1361c1681887d2948a653de98c2cff",
         "children": []
       }
     },
-    "current_node": "msg_06c54056fd53ed5c016b133f6ff68087d2ad02deb9b9233366",
+    "current_node": "msg_06c54056fd53ed5c016b1361f8ed1087d292a711102d461a26",
     "conversation_id": "01a24302-4fb6-7212-a17b-812005787128",
     "id": "01a24302-4fb6-7212-a17b-812005787128",
     "archive_metadata": {
@@ -536,7 +740,7 @@
         "subagent messages",
         "binary and runtime state"
       ],
-      "source_public_message_records": 15,
+      "source_public_message_records": 21,
       "model_configurations": [],
       "turns": {
         "01a24302-50a3-7501-a166-7d878a3e045a": {
@@ -553,6 +757,16 @@
           "status": "completed",
           "started_at": 1796422782,
           "completed_at": 1796423544
+        },
+        "01a243ac-1d7f-77a2-8465-da5f8d913c40": {
+          "status": "completed",
+          "started_at": 1796431682,
+          "completed_at": 1796431758
+        },
+        "01a243b5-c19d-7fd3-abe2-492c7f78e73f": {
+          "status": "completed",
+          "started_at": 1796432314,
+          "completed_at": 1796432405
         }
       },
       "source_create_time": 1796420554.684,
@@ -560,8 +774,8 @@
       "first_captured_at_utc": "2026-12-04T21:45:44.660Z",
       "first_captured_at_local": "2026-12-04T16:45:44.660-05:00",
       "history_number": 2,
-      "captured_at_utc": "2026-12-04T22:32:25.172Z",
-      "captured_at_local": "2026-12-04T17:32:25.172-05:00"
+      "captured_at_utc": "2026-12-05T01:00:05.856Z",
+      "captured_at_local": "2026-12-04T20:00:05.856-05:00"
     }
   }
 ]

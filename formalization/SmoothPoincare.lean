@@ -13,7 +13,12 @@ import SmoothPoincare.Master3.TurnedTubeChoice
 import SmoothPoincare.Master3.TubeSpinExistence
 import SmoothPoincare.Master3.SurgeryEnergy
 import SmoothPoincare.Master3.FibredTwoKnotSpheres
+import SmoothPoincare.Master3.RealTime.ConformalStationarity
 import SmoothPoincare.Master3.RealTime.GraphKernel
+import SmoothPoincare.Master3.RealTime.RoundFrameLift
+import SmoothPoincare.Master3.RealTime.RoundSpinSection
+import SmoothPoincare.Master3.RealTime.SymmetricFrameDerivative
+import SmoothPoincare.Master3.RealTime.SymmetricFrameEquivariance
 import SmoothPoincare.Master3.RealTime.TransverseGap
 import SmoothPoincare.Master3.RealTime.WeylShear
 import SmoothPoincare.Heights.MarkedSeparatorDegree

@@ -13,3 +13,7 @@ Scripts use the Python standard library and are run with `python3 -B`. Numbers q
 ## Stage A and B
 
 The [E03 independent signed-action checker](e03/verify.py) and [dataset](e03/signed_actions.json) cover the frozen range. E04's [signed right actions](E04_SIGNED_RIGHT_ACTIONS.tsv) accompany the marked hand argument. For E05 the [coordinate diagram](e05/diagram.py) produces the marked presentations; the [finite terminal verifier](e05/verify_terminals.py) proves the exact orders from signed actions by eliminating the full stabilizer. Each mathematical scope is stated in the [sole register](../research-progress/REGISTER.md).
+
+## Set 03
+
+With Regina 7.4.1 on Python's import path, run the [three-subdivision reconstruction](refined_q.py) for the labelled cap and the [bounded searches](relative_q_moves.py) for the relative path and the single-vertex intervention. Run the latter with no argument for E24 and with the single-star option for E27. The [census sibling](../../investigations-3/03_census_spheres/notes/01_E17_NATIVE_Q.md) holds the native and marked-graph replays. Counts and mathematical scopes are in the [set 03 register](../research-progress/03_PROGRESS.md).

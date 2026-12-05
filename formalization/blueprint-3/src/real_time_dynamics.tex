@@ -2,8 +2,9 @@
 
 Formalization set 02 takes its statements from the real-time dynamics
 manuscript, its six companion papers and the subsequent round-twistor
-notes of 4 December 2026. The checked steps below concern the transverse
-infimum, the kernel of a graph closure, and the scalar shear coefficient.
+notes of 4 December 2026. The checked steps below concern the conformal
+trace, marked frame comparison, spinor half-density, transverse infimum,
+kernel of a graph closure and scalar shear coefficient.
 The owner plans identify the source labels, intended declarations and
 which geometric inputs each proof must construct.
 
@@ -30,7 +31,25 @@ The signature identity yields $E_+=E_-$ and the full four-index Weyl
 integral is $8E_+$.
 \end{proposition}
 
+\begin{lemma}[Conformal trace at a supplied zero]\label{m3:rtd-trace-zero}
+\lean{SmoothPoincare.Master3.RealTime.residual_eq_zero_of_smooth_conformal_tests}
+\leanok
+On a compact smooth manifold let a finite Borel measure of mass $V>0$
+be positive on every nonempty open set. Let $d,s$ be continuous real
+functions, $d\geq0$, $\int s=1$, $\lambda=\int d$, and suppose $s$
+has a zero. If $\int(f-\bar f)(3d-5\lambda s)=0$ for every smooth
+real $f$, with $\bar f=(\int f)/V$, then $d=0$ everywhere.
+\end{lemma}
+\begin{proof}
+\leanok
+The continuous function $3d-5\lambda s$ equals its integral mean
+almost everywhere by smooth testing, hence everywhere by full support.
+Its integral is $-2\lambda$. At a zero of $s$ this gives
+$3d=-2\lambda/V$, so $\lambda=0$. The pointwise identity now gives $d=0$.
+\end{proof}
+
 \begin{theorem}[Critical pairs]\label{m3:rtd-twistor-critical}
+\uses{m3:rtd-trace-zero}
 For a smooth metric of volume $V=8\pi^2/3$ on the oriented smooth
 homotopy sphere and a unit $L^2$ untwisted positive spinor, stationarity
 of $\frac12\int|P_g\psi|^2$ under normalized conformal variations
@@ -102,7 +121,65 @@ $(k,0)$ in this closed set is equivalent to the stated pair of
 limits because the product is metrizable.
 \end{proof}
 
+\begin{lemma}[Velocity of the symmetric frame]\label{m3:rtd-frame-velocity}
+\lean{SmoothPoincare.Master3.RealTime.hasDerivAt_symmetricFrameMatrix}
+\leanok
+For a real $4$-by-$4$ matrix path $G$ positive definite near zero,
+if $G(0)=I$ and $G'(0)=H$, then $(G^{-1/2})'(0)=-H/2$.
+\end{lemma}
+\begin{proof}
+\leanok
+Write $B=G^{-1/2}$. From $B^2G=I$ one obtains
+$B-I=-(B+I)^{-1}B^2(G-I)$. As $G$ tends to $I$ through positive
+definite matrices, the prefactor tends to $-I/2$. Taking the difference
+quotient proves the formula.
+\end{proof}
+
+\begin{lemma}[Symmetric lift on marked round frames]\label{m3:rtd-symmetric-lift}
+\lean{SmoothPoincare.Master3.RealTime.liftRoundSymmetricFrames_projection,
+SmoothPoincare.Master3.RealTime.liftRoundSymmetricFrames_zero,
+SmoothPoincare.Master3.RealTime.liftRoundSymmetricFrames_mem,
+SmoothPoincare.Master3.RealTime.liftRoundSymmetricFrames_point}
+\leanok
+Supply a double cover of the positive frames of the outward-oriented
+standard four-sphere. Let $g_t$ start at the unit round metric with
+continuous Gram matrices jointly in time and initial spin frame.
+The positive frame change $a\mapsto aG^{-1/2}$ has a continuous lift
+from the identity on the round spin frames. At each time its projection
+is the specified $g_t$-orthonormal frame at the original point.
+\end{lemma}
+\begin{proof}
+\leanok
+Positive definiteness gives the inverse square root, a positive determinant
+and $B^tGB=I$. The columns of the changed tangent basis vary continuously.
+At $t=0$ the Gram matrix is the identity, so covering homotopy lifting
+applies with the given initial frame.
+\end{proof}
+
+\begin{lemma}[Half-density on smooth round sections]\label{m3:rtd-spin-density}
+\lean{SmoothPoincare.Master3.RealTime.integral_normSq_roundHalfDensitySection,
+SmoothPoincare.Master3.RealTime.hasDerivAt_roundHalfDensitySection}
+\leanok
+Let $g_t$ start at the unit round metric with smooth joint chart Gram
+matrices near zero. On a supplied family of complex two-plane bundles
+let $\beta_t$ be fiber isometries over the identity, starting at the
+identity, with spatially smooth inverse. For smooth sections $\psi_t$ put
+$U_t\psi_t=\sqrt{dV_{g_t}/dV_{g_0}}\,\beta_t^{-1}\psi_t$.
+Its squared norm integrates in the round measure to the moving squared
+norm. If the unweighted pullback has pointwise derivative $\zeta$ at
+zero, the pointwise derivative of $U_t\psi_t$ is
+$\zeta+\operatorname{tr}_{g_0}(\dot g_0)\psi_0/4$.
+\end{lemma}
+\begin{proof}
+\leanok
+The isometries preserve each fiber norm, and the squared weight changes
+the volume measure. The volume ratio has derivative
+$\operatorname{tr}_{g_0}(\dot g_0)/2$ at value one.
+Differentiate its square root and apply the product rule in the initial fiber.
+\end{proof}
+
 \begin{proposition}[The round residual as a closed operator]\label{m3:rtd-round-operator}
+\uses{m3:rtd-symmetric-lift,m3:rtd-frame-velocity,m3:rtd-spin-density}
 On the specified pure round pair, differentiate $P_g\psi$ using the
 symmetric-frame identification and the half-density spin velocity. On
 the core of all smooth variations satisfying the two linearized integral

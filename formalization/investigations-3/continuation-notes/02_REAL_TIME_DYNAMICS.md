@@ -1,5 +1,11 @@
 # 02 · Continue the real-time formalization
 
+## After F3-RTD-M2 · 4 December 2026
+
+The public replay checks the frame velocity at the round metric, a continuous lift in a supplied cover, the integrated squared norm and the pointwise trace-quarter derivative on smooth sections given their spin comparison. Branch 09 also checks the conformal trace argument with a supplied spinor-density zero. The positive associated spin bundle and its metric connection remain to be realized on the original sphere. [Child decision](../09_dirac_twistor_evolution/notes/01_RTS_B01_B02_ROUND_COMPARISON.md) · [Public replay](../research-progress/handoffs/F3_RTD_M2_PUBLIC_CHECK.lean)
+
+> Continue formalization set 02 from F3-RTD-M2. Use the two original stereographic domains of the outwardRoundHost. For 09 B02 construct positive round frame charts, lift their transition to Spin(4) with the marked sheet and check projection, smoothness and the cocycle. Use the positive half-spin representation and the symmetric frame comparison to construct the actual bundle and section isometry. Then identify the differentiated spin connection in (1) on all constrained smooth pairs. Prove density and closability there before applying the M1 graph lemma. Reserve (5) for the actual shells with kinetic normalization and (7) for every closed-kernel vector. Preserve the lead settings and issue only frozen E packets.
+
 ## After F3-RTD-M1 · 4 December 2026
 
 For Edward B. Baker III with OpenAI Codex, lead configuration `gpt-6.2-astra` / ultra at checkout `24505fa14141`. The public replay checks the sequence implication, the approximation of the full closed kernel by graph sequences, and 07’s scalar shear coefficient. The geometric round operator is the next dependency. [Exact domain and paper equations](../notes/F3_RTD_B01_TRANSVERSE_GAP.md) · [Parent register](../research-progress/02_REGISTER.md) · [Replay](../research-progress/handoffs/F3_RTD_M1_PUBLIC_CHECK.lean)

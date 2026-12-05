@@ -1,4 +1,12 @@
-# Start with the conformal trace at a compulsory zero
+# Continue the positive spin comparison
+
+## 4 December 2026 · Parent F3-RTD-M2
+
+B01 and E01 check the centered-test trace argument with a supplied zero. B02 has returned the round frame lift, its initial frame coefficient and the conditional smooth-section half-density comparison. The [decision](../notes/01_RTS_B01_B02_ROUND_COMPARISON.md) gives the marked bundle type and the [register](../research-progress/REGISTER.md) owns the individual proof returns.
+
+> Resume child 09 B02 from the actual round principal spin reduction. On the original north and south stereographic domains give the lifted positive round transitions, fix the marked sheet, and verify projection, smoothness and the cocycle. Use these charts to supply the positive half-spin representation, its smooth equivariant frame transport and compatibility with Clifford multiplication. Return that supplier to parent F3-RTD-B02 for (1). The compulsory zero and normalized conformal tests are separate global E02 inputs. Preserve the selected lead and release only fixed E types in disjoint files.
+
+## Original activation at setup
 
 4 December 2026 · Prepared for Edward B. Baker III with OpenAI Codex. Exact model and effort unavailable. The [register](../research-progress/REGISTER.md) owns readiness. [Theorem 3.1](../../../../papers/investigations-3/06_real_time_dynamics/05_dirac_twistor_evolution/manuscript/inertial_twistor_energy.tex) and the [versioned overview](../research-overview/OVERVIEW.md) fix the source.
 
