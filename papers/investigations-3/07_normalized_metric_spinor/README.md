@@ -4,7 +4,7 @@ Can one obtain a smooth normalized twistor rest pair on **every** closed, connec
 
 **Current result, 4 December 2026.** Each point carrying limiting spinor mass costs a full round scalar-curvature quantum when conformal volume overlap survives in a compact comparison. In a positive limiting class this recovers a smooth normalized twistor on the original carrier from unrestricted near-minimizers. Strong \(W^{1,s}\) convergence of representatives to a smooth metric suffices for \(s>4\). Finding one such comparison with overlap on an arbitrary target remains open. [NMS-M4](research-progress/REGISTER.md#nms-m4--partial-spinor-loss-and-varying-conformal-classes)
 
-**Counterexample search.** The punctured equation has an exact solution on every target. A signed knot with a disk in the punctured candidate #75 gives an ordinary-ball obstruction test. One second-square coordinate vanishes and three remain open. [NMS-M5](research-progress/REGISTER.md#nms-m5--reverse-tests-on-a-puncture-a-cap-and-sphere-75)
+**Counterexample search.** The punctured equation has an exact solution on every target. A signed knot with a disk in the punctured candidate #75 gives an ordinary-ball obstruction test. One second-square coordinate vanishes and three remain open. [NMS-M5](research-progress/REGISTER.md#nms-m5--reverse-tests-on-a-puncture-a-cap-and-sphere-75) · [Sibling 08 now owns the reverse-tool program](../08_counterexample_tools/README.md)
 
 | Start here | Use |
 | --- | --- |

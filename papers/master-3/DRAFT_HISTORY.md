@@ -27,3 +27,5 @@
 - 4 December 2026, set 04 / R22. B23 received the sharp partial-mass price, the weaker conformal compactness criterion, the two-point \(C^2\) counterexample and the exterior-independent order-nine cap obstruction. [R22](research-progress/04_PROGRESS.md#r22--partial-spinor-loss-and-selection-of-representatives) · [Continuation 10](continuation-notes/10_AFTER_SPINOR_MASS_PRICE_20261204.md)
 
 - 4 December 2026, set 04 / R23. Recorded the all-target puncture construction, the boundary-jet obstruction on the order-nine filling, and the partial inverse test on the signed knot of sphere #75. [Master decision](research-progress/04_PROGRESS.md#r23--reverse-tests-on-a-specified-carrier) · [Continuation 11](continuation-notes/11_AFTER_REVERSE_TESTS_20261204.md)
+
+- 5 December 2026, set 04 / R24. Opened [branch 08, counterexample tools](../investigations-3/08_counterexample_tools/README.md), with source-owned signed dossiers and one CET test register. [B24 continuation](../investigations-3/08_counterexample_tools/continuation-notes/01_ACTIVATE_COUNTEREXAMPLE_TOOLS_20261205.md)

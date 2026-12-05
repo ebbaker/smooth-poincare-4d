@@ -4,6 +4,8 @@ Start with the [native Miller–Schupp sphere](miller_schupp_native/README.md) f
 
 The parent maintains the shared inputs and case dossiers. The three children own their respective research decisions. [Obstruction search](../01_obstruction_search/README.md) · [Standard-sphere recognition](../02_standard_sphere_recognition/README.md) · [Marked disk witnesses](../03_marked_disk_witnesses/README.md) · [Shared input contract](INPUTS.md)
 
+For third-series tests using these signed inputs, see the [counterexample tools register](../../../investigations-3/08_counterexample_tools/research-progress/REGISTER.md#work-on-examples). This directory remains the source for the underlying disk movies, maps and case dossiers.
+
 ## Native sphere, named candidates and surgery comparisons
 
 | Case | Recorded result |
