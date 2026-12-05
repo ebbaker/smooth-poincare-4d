@@ -1,6 +1,6 @@
 # 02 · SP4-M3 progress register
 
-**Sole live register for SP4-M3 from set 02 onward.** 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Source baseline **d4c410dab8d6** plus the previous working-tree [Stage B discussion](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_20261204.md). Actual lead model and realized effort unavailable. Two read-only source reviews were configured as gpt-6.2-sol/ultra. The lead is the sole writer. [Overview](../research-overview/02_OVERVIEW.md) · [Task specifications](../research-plan/02_PLAN.md) · [Continuation](../continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md)
+**Historical set 02.** Live ownership passed on 4 December 2026 to the [set 03 register and dated crosswalk](03_PROGRESS.md). 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex. Source baseline **d4c410dab8d6** plus the previous working-tree [Stage B discussion](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_20261204.md). Actual lead model and realized effort unavailable. Two read-only source reviews were configured as gpt-6.2-sol/ultra. The lead is the sole writer. [Overview](../research-overview/02_OVERVIEW.md) · [Task specifications](../research-plan/02_PLAN.md) · [Continuation](../continuation-notes/02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md)
 
 ## R00 · Transfer from the opening set, 4 December 2026
 

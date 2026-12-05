@@ -11,3 +11,5 @@
 - 4 December 2026. Opened [SP4-GTA](../investigations-3/05_group_trisections_and_andrews_curtis/README.md) under B09 to compare a based Andrews–Curtis product with a fully marked trisection move. The [set 02 register](research-progress/02_PROGRESS.md) records the assignment and the branch's activation boundary.
 
 - 4 December 2026. Opened [SP4-RTD](../investigations-3/06_real_time_dynamics/README.md) after the author proposed geometric attractors. [Brainstorm 03](brainstorm/notes/03_REAL_TIME_ATTRACTORS_20261204.md) records the recognition criterion and first flat calculation. The six child investigations have separate activation prompts.
+
+- 4 December 2026. Set up [03 · Geometric recognition and descent](research-overview/03_OVERVIEW.md) for Edward B. Baker III with OpenAI Codex, at 24505fa14141. The [new master register](research-progress/03_PROGRESS.md) carries forward the prism and dynamics returns. The [plan](research-plan/03_PLAN.md) and [sustained-research prompt](continuation-notes/03_GEOMETRIC_DESCENT_20261204.md) specify the marked regional replacement, its cost and a first native test on census Q. Scientific execution awaits activation.

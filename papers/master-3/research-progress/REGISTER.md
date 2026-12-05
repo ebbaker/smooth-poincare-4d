@@ -1,6 +1,6 @@
 # SP4-M3 · Historical set 01 progress register
 
-**4 December 2026 transition.** The [set 02 progress register](02_PROGRESS.md) is now the sole live SP4-M3 register. Its R00 crosswalk carries the existing task IDs and the Stage B boundary forward. The entries below record the opening set.
+**4 December 2026 transition.** The [set 02 progress register](02_PROGRESS.md) succeeded this file. The [set 03 progress register](03_PROGRESS.md) now owns live SP4-M3 status. Its R00 crosswalk carries the existing task IDs and the Stage B boundary forward. The entries below record the opening set.
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III by Claude (Anthropic), model `claude-fable-5-2`, reasoning effort at the session's configured maximum, in a Cowork session. Setup baseline `03d016df`; the session's files are uncommitted. The setup session used no subagents. This register tracks the task family **SP4-M3** of the third master. [Overview](../research-overview/OVERVIEW.md) · [Plan and task specifications](../research-plan/PLAN.md) · [Manuscript](../manuscript/README.md) · [Continuation and launch prompt](../continuation-notes/CONTINUATION.md)
 

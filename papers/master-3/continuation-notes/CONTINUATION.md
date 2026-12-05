@@ -1,6 +1,6 @@
 # Continuation — Third master
 
-**Current entry point.** Use the [set 02 continuation](02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) and [live register](../research-progress/02_PROGRESS.md) for further discussion or activation.
+**Current entry point.** Use the [set 03 sustained-research prompt](03_GEOMETRIC_DESCENT_20261204.md) and [live register](../research-progress/03_PROGRESS.md) for geometric descent. The [set 02 continuation](02_CASES_AND_EXHAUSTIVE_INPUTS_20261204.md) preserves the earlier named-case and trisection routes.
 
 **Boundary of set 01.** The [Stage B CLOSING note](CLOSING_STAGE_B_20261204.md) supersedes the historical launch directions below. The [B03 review](../reviews/B03_CONTEST_REVIEW_20261204.md) assesses M3-M1.
 

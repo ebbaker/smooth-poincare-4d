@@ -40,3 +40,9 @@ The [discussion of descent](../brainstorm/notes/STAGE_B_RESULTS_AND_PATHS_202612
 ## Stage A and B readings
 
 4 December 2026. The [lead's primary passages](STAGE_AB_LEAD_PASSAGES_20261204.md) and [E02 crosswalk and retrieval record](../research-progress/handoffs/RETURN_E02.md) supersede the setup reading levels where specified. The published and revised Hillman locators are distinct. Montesinos, the original Fintushel papers and Pao remain historical pointers here. The smooth extension uses Laudenbach–Poénaru and circle recognition uses the printed Galaz-García–Searle Theorem 3.2. The shared bibliography records both Hillman editions and Teragaito's thesis.
+
+## Set 03 · Inputs for geometric descent
+
+4 December 2026. For the [joint test](../research-plan/03_PLAN.md), Faber–Murphy §1, equation (1) supplies the native signature of Q, and Theorem 1.1 and its surrounding discussion identify its existing recognition. This setup inspected the passage and did not replay the filling. Burke–Burton–Spreer §2.1 fixes the triangulation convention. The [census source owner](../../investigations-3/03_census_spheres/references/README.md) holds the canonical bibliography routing. [Faber–Murphy, v1](https://arxiv.org/html/2610.27283v1#S1) · [Burke–Burton–Spreer, v2](https://arxiv.org/pdf/2412.04768v2#page=4)
+
+For the alternate Weyl test, Chang–Gursky–Yang Theorem A and Remark 2 specify the positive-Yamabe hypothesis, strict integral pinching and curvature norm. Apply the signature identity on an oriented homotopy sphere and the normalization in the child receipt. [Original paper](https://www.numdam.org/item/10.1007/s10240-003-0017-z.pdf#page=3) · [RTW normalization and transfer](../../investigations-3/06_real_time_dynamics/03_inertial_weyl_metrics/research-overview/OVERVIEW.md)

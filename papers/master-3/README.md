@@ -4,9 +4,13 @@ The third master organizes the smooth four-dimensional Poincaré conjecture as a
 
 | Start here | What it supplies |
 | --- | --- |
+| [03 · Geometric descent overview](research-overview/03_OVERVIEW.md) | How recognition on a capped region could justify a smaller presentation of the same smooth four-sphere. |
+| [03 · Research plan](research-plan/03_PLAN.md) | A marked stellar calibration, a native census test, and comparison with the two prism belts. |
+| [03 · Progress register](research-progress/03_PROGRESS.md) | Sole live master status, inherited results, competing predictions and next decision. |
+| [03 · Sustained-research prompt](continuation-notes/03_GEOMETRIC_DESCENT_20261204.md) | Activate the joint program with its original markings and bounded checks. |
 | [02 · Research overview](research-overview/02_OVERVIEW.md) | The open prism closings, working representations of all smooth homotopy spheres and the provisional broader objective. |
 | [02 · Research plan](research-plan/02_PLAN.md) | The named-case route, the comparison of exhaustive formats and the tests that could change their priority. |
-| [02 · Progress register](research-progress/02_PROGRESS.md) | Sole live status for SP4-M3 from set 02 onward. |
+| [02 · Progress register](research-progress/02_PROGRESS.md) | Historical master status through R02, with its original tasks and predictions. |
 | [02 · Exhaustive inputs](brainstorm/notes/02_EXHAUSTIVE_INPUTS_20261204.md) | Three surface-group maps, marked surgery diagrams and other exhaustive descriptions. |
 | [Group trisections and Andrews–Curtis moves](../investigations-3/05_group_trisections_and_andrews_curtis/README.md) | B09's branch for lifting one based relator move, then testing a marked prism return. |
 | [Real-time dynamics and geometric attractors](../investigations-3/06_real_time_dynamics/README.md) | [Master brainstorm 03](brainstorm/notes/03_REAL_TIME_ATTRACTORS_20261204.md) and six candidate equation families. |
