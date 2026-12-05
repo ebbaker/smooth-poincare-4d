@@ -1,4 +1,8 @@
-# Start with the fixed Weyl shear
+# Continue from the fixed Weyl shear
+
+**After F3-RTW-E01, 4 December 2026.** The scalar coefficient passed the public check. Resume at F3-RTW-B01 with the marked round TT subspace, fixed kinetic pairing and projected fourth-order operator. Trace the support-preserving packet in paper §3 to the unrestricted round Hessian, and identify the first missing Lean supplier of the support and norm estimates. [Owning register and public evidence](../research-progress/REGISTER.md)
+
+## Original activation handoff
 
 4 December 2026. For Edward B. Baker III with OpenAI Codex. Setup model and effort unavailable. [Inputs and versions](../research-overview/OVERVIEW.md) · [Sole live register](../research-progress/REGISTER.md) · [Requested scalar test](../../research-progress/handoffs/01_FROM_RTW_FROZEN_COEFFICIENT_20261204.md)
 

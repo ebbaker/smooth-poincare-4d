@@ -2,7 +2,8 @@
 
 Formalization set 02 takes its statements from the real-time dynamics
 manuscript, its six companion papers and the subsequent round-twistor
-notes of 4 December 2026. All nodes in this section are proposed.
+notes of 4 December 2026. The checked steps below concern the transverse
+infimum, the kernel of a graph closure, and the scalar shear coefficient.
 The owner plans identify the source labels, intended declarations and
 which geometric inputs each proof must construct.
 
@@ -71,12 +72,35 @@ neighborhood in the indicated $C^2$ metric topology.
 \subsection{The closed Hessian and its round transverse gap}
 
 \begin{lemma}[Infimum from a transverse sequence]\label{m3:rtd-rayleigh}
+\lean{SmoothPoincare.Master3.RealTime.transverseInf_eq_zero_of_sequence}
+\leanok
 Let $T$ be a densely defined closed operator between real Hilbert spaces.
 If unit displacements in its domain, orthogonal in the ambient kinetic
 space to every element of $\ker T$, have squared residual norms tending
 to zero along a sequence, the infimum of $\|Tu\|^2$ over that unit
 transverse domain is zero.
 \end{lemma}
+\begin{proof}
+\leanok
+The first sequence value witnesses nonemptiness, and zero is a lower
+bound for every squared norm. The infimum is at most each sequence
+value, so passage to the limit gives the other inequality.
+\end{proof}
+
+\begin{lemma}[Core sequences for the closed kernel]\label{m3:rtd-graph-kernel}
+\lean{SmoothPoincare.Master3.RealTime.mem_ker_closure_iff_exists_sequence}
+\leanok
+For a closable partial linear map $T_0$ between real normed spaces,
+$k\in\ker\overline T_0$ if and only if there are
+$v_j\in D(T_0)$ with $v_j\to k$ in the source and $T_0v_j\to0$ in
+the target.
+\end{lemma}
+\begin{proof}
+\leanok
+The graph of the closure is the closure of the graph. Membership of
+$(k,0)$ in this closed set is equivalent to the stated pair of
+limits because the product is metrizable.
+\end{proof}
 
 \begin{proposition}[The round residual as a closed operator]\label{m3:rtd-round-operator}
 On the specified pure round pair, differentiate $P_g\psi$ using the
@@ -102,7 +126,7 @@ that tensor the squared kinetic and residual norms are respectively
 \end{lemma}
 
 \begin{lemma}[Orthogonality to the full closed kernel]\label{m3:rtd-kernel-pairing}
-\uses{m3:rtd-round-operator}
+\uses{m3:rtd-round-operator,m3:rtd-graph-kernel}
 For the graph closure $\overline T$ of the constrained round residual
 derivative, every kernel vector has metric component $h$ with both
 $DW^+[h]$ and $DW^-[h]$ zero distributionally. The compact radial
@@ -174,9 +198,18 @@ $A_i^0$ beyond the collar. Their curvatures form a positive triple.
 \end{theorem}
 
 \begin{lemma}[Weyl shear coefficient]\label{m3:rtd-weyl-shear}
+\lean{SmoothPoincare.Master3.RealTime.weylShearCoefficient_spec}
+\leanok
 For $c(t)=\sqrt{1-t^2}/(8(1+t)^2)$ one has $c(0)=1/8$,
 $c'(0)=-1/4$ and $0<c(1/1000)<c(0)$.
 \end{lemma}
+\begin{proof}
+\leanok
+The numerator has value one and derivative zero at zero. The
+denominator has value eight and derivative sixteen, so the quotient
+rule gives the derivative. At $1/1000$ the numerator lies strictly
+between zero and one and the denominator exceeds eight.
+\end{proof}
 
 \begin{proposition}[Fixed-chart spatial loss]\label{m3:rtd-weyl-loss}
 At a smooth positive metric in the fixed round transverse-traceless chart,

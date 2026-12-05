@@ -1,4 +1,12 @@
-# 02 · Start the real-time formalization
+# 02 · Continue the real-time formalization
+
+## After F3-RTD-M1 · 4 December 2026
+
+For Edward B. Baker III with OpenAI Codex, lead configuration `gpt-6.2-astra` / ultra at checkout `24505fa14141`. The public replay checks the sequence implication, the approximation of the full closed kernel by graph sequences, and 07’s scalar shear coefficient. The geometric round operator is the next dependency. [Exact domain and paper equations](../notes/F3_RTD_B01_TRANSVERSE_GAP.md) · [Parent register](../research-progress/02_REGISTER.md) · [Replay](../research-progress/handoffs/F3_RTD_M1_PUBLIC_CHECK.lean)
+
+> Continue formalization set 02 from F3-RTD-M1. Read the parent register and the live 09 register and plan. For the parent F3-RTD-B02 comparison, take up 09’s F3-RTS-B01/B02 prerequisites. In the fixed outward round marking, type the symmetric-frame lift on positive spin sections along a metric path and the derivative of its half-density comparison. Identify the actual map on the constrained smooth pairs for equation (1), or record its first missing bundle operation. Once identified, supply the density and closability proofs for the geometric core before using the abstract graph theorem. Reserve (5) and (7) for the actual normalized shells and all closed-kernel vectors. Preserve the selected lead settings and release only fixed E types in disjoint files.
+
+## Original activation handoff
 
 4 December 2026, America/New_York. Prepared for Edward B. Baker III with OpenAI Codex assistance. Exact serving model and effort unavailable. This handoff records the setup on 0e15cd5bfefc plus the working-tree round-gap derivation. The [02 register](../research-progress/02_REGISTER.md) gives current readiness. [Overview](../research-overview/02_OVERVIEW.md) · [Proof plan](../research-plan/02_PLAN.md) · [Formalization workflow](../../FORMALIZATION_SETUP_WORKFLOW.md) · [Known traps](../../../AVOID.md)
 
